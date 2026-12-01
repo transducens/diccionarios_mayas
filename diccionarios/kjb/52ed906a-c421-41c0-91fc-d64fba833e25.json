@@ -1,0 +1,24 @@
+{
+  "entryWord": "Jatxʼwan",
+  "entryWordDialect": null,
+  "altEntryWord": "Chinjatxʼwi, jatxʼwinaq, aqʼ jatxʼwoq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tapizcar",
+  "definitionDialect": "general",
+  "additional_text": "VI VID Jatxʼ T",
+  "examples": [
+    {
+      "example_maya": "Chi jatxʼwi ix Matal wetoq yekal",
+      "example_spa": "Magdalena irá a tapizcar conmigo mañana",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chi ekʼ jatxʼwoq",
+      "example_spa": "Andar de casa en casa tapizcando",
+      "dialect": null
+    }
+  ],
+  "uuid": "52ed906a-c421-41c0-91fc-d64fba833e25"
+}

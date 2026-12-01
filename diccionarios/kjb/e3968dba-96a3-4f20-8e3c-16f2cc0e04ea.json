@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼalabʼ pat",
+  "entryWordDialect": null,
+  "altEntryWord": "Inkʼalabʼ pat",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "ixim",
+  "altEntryWordDialect2": null,
+  "definition": "Tortilla con frijol",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "scl vt Kʼal s Pat",
+  "examples": [
+    {
+      "example_maya": "Manxa swatxʼiloq sloji ixim kʼalabʼ pat",
+      "example_spa": "La tortilla con frijol es muy sabrosa",
+      "dialect": null
+    }
+  ],
+  "uuid": "e3968dba-96a3-4f20-8e3c-16f2cc0e04ea"
+}

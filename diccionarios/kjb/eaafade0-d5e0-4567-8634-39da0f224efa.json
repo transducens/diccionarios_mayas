@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xekan",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Terrón, Carga Coment Prácticamente no se puede usar solo, siempre va antes de un número por ser una medida",
+  "definitionDialect": "general",
+  "additional_text": "Med Ox xekan Sinón Wekan PT Xek",
+  "examples": [
+    {
+      "example_maya": "Max bʼet wiʼ, kabʼ xekan chʼen tan yet xim ixim",
+      "example_spa": "Yo fui a traer dos terrones de cal para el maíz",
+      "dialect": null
+    }
+  ],
+  "uuid": "eaafade0-d5e0-4567-8634-39da0f224efa"
+}

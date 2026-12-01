@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼaxpenej",
+  "entryWordDialect": null,
+  "altEntryWord": "qʼaxponej",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pasar, cruzar",
+  "definitionDialect": "General",
+  "additional_text": "vt Chinqʼaxpenewi, qʼaxpenebʼil vt //Qʼaxpene//",
+  "examples": [
+    {
+      "example_maya": "Max qʼaxponej no chej jun olan",
+      "example_spa": "La bestia cruzó un hoyo",
+      "dialect": null
+    }
+  ],
+  "uuid": "f224dbf4-6651-4dde-b035-facd37912783"
+}

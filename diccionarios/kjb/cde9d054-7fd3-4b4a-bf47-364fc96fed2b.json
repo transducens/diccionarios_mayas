@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼatil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Largo de terreno o casa",
+  "definitionDialect": "General",
+  "additional_text": "Adj Sqʼatil P Qʼat",
+  "examples": [
+    {
+      "example_maya": "Te na jun txʼanil sqʼatil teʼ",
+      "example_spa": "El largo de la casa es de una cuerda",
+      "dialect": null
+    }
+  ],
+  "uuid": "cde9d054-7fd3-4b4a-bf47-364fc96fed2b"
+}

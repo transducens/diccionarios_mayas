@@ -1,0 +1,19 @@
+{
+  "entryWord": "Litxʼxantoq",
+  "entryWordDialect": null,
+  "altEntryWord": "Chi litxʼxitoq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Moverse una cosa extendida",
+  "definitionDialect": "general",
+  "additional_text": "VI",
+  "examples": [
+    {
+      "example_maya": "An qʼapej litxʼan ajoq chi litxʼxitoq an",
+      "example_spa": "La tela extendida está moviéndose",
+      "dialect": null
+    }
+  ],
+  "uuid": "67d6414c-b8e3-4515-8936-c83b79436aa7"
+}

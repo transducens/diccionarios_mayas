@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kanal konkis",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Baile de la conquista",
+  "definitionDialect": "Español",
+  "additional_text": "scl Inkanal konkis Kan",
+  "examples": [
+    {
+      "example_maya": "Naq wushtaq puch wal peqʼ naq yilon kanal konkis",
+      "example_spa": "Mi hermano le gusta mirar el baile de conquista",
+      "dialect": null
+    }
+  ],
+  "uuid": "43d369a7-0ed1-424f-8e97-f4f11390cb7a"
+}

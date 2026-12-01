@@ -1,0 +1,19 @@
+{
+  "entryWord": "Waxaqʼeji",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hace ocho días",
+  "definitionDialect": "Spanish",
+  "additional_text": "Adv NS Wax",
+  "examples": [
+    {
+      "example_maya": "Waxaqʼeji tax max yaqʼ kan nabʼ",
+      "example_spa": "Hace ocho días que llovió",
+      "dialect": null
+    }
+  ],
+  "uuid": "e924470d-b481-44f5-b5e6-2d00c8e4411a"
+}

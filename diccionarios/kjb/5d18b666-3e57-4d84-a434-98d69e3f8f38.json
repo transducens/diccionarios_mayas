@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xonon",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Trompo hecho con bellota de encino de tierra caliente",
+  "definitionDialect": "General",
+  "additional_text": "sInv Inxonon, teʼ Chicharra, Sinón Xon P Xon",
+  "examples": [
+    {
+      "example_maya": "Max inman jun inxonon txombʼal",
+      "example_spa": "Compré una chicharra en el mercado",
+      "dialect": null
+    }
+  ],
+  "uuid": "5d18b666-3e57-4d84-a434-98d69e3f8f38"
+}

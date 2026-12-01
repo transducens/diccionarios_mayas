@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ewan",
+  "entryWordDialect": null,
+  "altEntryWord": "Syewanil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "yenel",
+  "altEntryWordDialect2": null,
+  "definition": "Sombra Lugar escondido Escondite",
+  "definitionDialect": "Español",
+  "additional_text": "snp s //Ewan// Sinón s Ewan",
+  "examples": [
+    {
+      "example_maya": "Miman syewanil jun teʼ taj",
+      "example_spa": "El pino tiene mucha sombra",
+      "dialect": "Sol"
+    }
+  ],
+  "uuid": "d8f5f7e6-c1d4-4533-90f9-d99e07508624"
+}

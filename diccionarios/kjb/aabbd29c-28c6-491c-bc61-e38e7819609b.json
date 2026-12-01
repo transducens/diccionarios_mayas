@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xal niʼej",
+  "entryWordDialect": null,
+  "altEntryWord": "xala niej",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Suegra del hombre",
+  "definitionDialect": "general",
+  "additional_text": "s Ni",
+  "examples": [
+    {
+      "example_maya": "Xal sniʼ naq Xhuxhep, yaʼ ay xal Xala sniʼ naq Xhuxhep eqʼom xala",
+      "example_spa": "La suegra de José está enferma",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "aabbd29c-28c6-491c-bc61-e38e7819609b"
+}

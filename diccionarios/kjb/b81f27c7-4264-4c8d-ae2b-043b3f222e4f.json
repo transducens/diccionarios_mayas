@@ -1,0 +1,19 @@
+{
+  "entryWord": "Wil",
+  "entryWordDialect": null,
+  "altEntryWord": "Tzʼikin",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pájaro que se agarra en el chival",
+  "definitionDialect": "",
+  "additional_text": "SNP Noʼ s Wil Tzʼikin, noʼ",
+  "examples": [
+    {
+      "example_maya": "Chi el yaw no wil xol teʼ",
+      "example_spa": "En el bosque grita ese pájaro de chival",
+      "dialect": null
+    }
+  ],
+  "uuid": "b81f27c7-4264-4c8d-ae2b-043b3f222e4f"
+}

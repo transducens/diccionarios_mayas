@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mokʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Una mata Montón de tres o cuatro matas",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "Med Jun mokʼan",
+  "examples": [
+    {
+      "example_maya": "Xol an itaj ay oxebʼ mokʼan is",
+      "example_spa": "Entre las verduras hay tres matas de papa",
+      "dialect": null
+    }
+  ],
+  "uuid": "ac51068c-447f-4303-a01d-ffd75c57571a"
+}

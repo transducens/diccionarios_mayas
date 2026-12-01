@@ -1,0 +1,24 @@
+{
+  "entryWord": "Saqbʼanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Saqbʼaneʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Asear el Cuerpo, ropa",
+  "definitionDialect": "",
+  "additional_text": "VT Chinsaqbʼanej, chinsaqbʼanewi, saqbʼanebʼil T //Saqbʼane// Adj Saq",
+  "examples": [
+    {
+      "example_maya": "Naq unin chi saqbʼanej naq sat",
+      "example_spa": "El niño se lava la cara",
+      "dialect": null
+    },
+    {
+      "example_maya": "Naq unin chi saqbʼanej naq sat",
+      "example_spa": "La niña se lava la cara",
+      "dialect": null
+    }
+  ],
+  "uuid": "6962beca-8c92-4768-9fbc-e9508359cf13"
+}

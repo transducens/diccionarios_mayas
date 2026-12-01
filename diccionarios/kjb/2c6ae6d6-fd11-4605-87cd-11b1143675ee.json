@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mayji",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Durar Tardar",
+  "definitionDialect": "",
+  "additional_text": "vi Chinmayji, chi mayji vi //Mayj// pt May",
+  "examples": [
+    {
+      "example_maya": "Inmam max mayji sjayi",
+      "example_spa": "Mi papá tardó en llegar",
+      "dialect": null
+    }
+  ],
+  "uuid": "2c6ae6d6-fd11-4605-87cd-11b1143675ee"
+}

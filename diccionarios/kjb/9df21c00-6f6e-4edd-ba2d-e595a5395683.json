@@ -1,0 +1,19 @@
+{
+  "entryWord": "Cherxi",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer ruido destemplado, sonar destemplado",
+  "definitionDialect": "",
+  "additional_text": "vI Chi cherxi T",
+  "examples": [
+    {
+      "example_maya": "Mayal qʼaj chʼen asaron, toxa kʼal chi cherxi chʼen",
+      "example_spa": "El azadón suena destemplado porque ya se quebró",
+      "dialect": null
+    }
+  ],
+  "uuid": "9df21c00-6f6e-4edd-ba2d-e595a5395683"
+}

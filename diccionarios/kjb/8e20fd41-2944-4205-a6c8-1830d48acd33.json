@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jonjoni",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer ruido sordo como palo hueco o podrido",
+  "definitionDialect": "",
+  "additional_text": "vi Chi jonjoni //Jonjon// i Jon p",
+  "examples": [
+    {
+      "example_maya": "Chi jonjon yul jun tajti axka tol olan yul",
+      "example_spa": "Ese pino suena como si tuviera hoyos",
+      "dialect": null
+    }
+  ],
+  "uuid": "8e20fd41-2944-4205-a6c8-1830d48acd33"
+}

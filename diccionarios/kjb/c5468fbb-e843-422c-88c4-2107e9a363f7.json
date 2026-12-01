@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yaqjabʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Inyaqjabʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "teʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Flor de muerto",
+  "definitionDialect": "s.Inv.",
+  "additional_text": "Var Yaqabʼ",
+  "examples": [
+    {
+      "example_maya": "Max tzokʼel ebʼ an yaqjabʼ stilaq bʼe",
+      "example_spa": "Ellos cortaron flor de muerto en la orilla del camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "c5468fbb-e843-422c-88c4-2107e9a363f7"
+}

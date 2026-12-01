@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼoloʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "kʼolip",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "Etkʼolnej",
+  "altEntryWordDialect2": null,
+  "definition": "Redondear Hacer redondo Apurar Tantear, calcular",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt KʼolChinkʼoloʼ, kʼolbʼil, chinkʼolwi, kʼoloj, kʼolwal vtc Kʼol ep vtc (etkʼolneʼ, Sol) vt Kʼol",
+  "examples": [
+    {
+      "example_maya": "Oq akʼol ixim kawejtuʼ",
+      "example_spa": "Vos vas a hacer redonda la masa",
+      "dialect": null
+    }
+  ],
+  "uuid": "b75b8665-f801-4a8e-84c2-5e1675f9632c"
+}

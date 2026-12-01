@@ -1,0 +1,19 @@
+{
+  "entryWord": "Joj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cuervo",
+  "definitionDialect": "Español",
+  "additional_text": "sInv Injoj, noʼ s Joj Tzʼikin Noʼ",
+  "examples": [
+    {
+      "example_maya": "max aj jupnaj oxkʼon joj insataq",
+      "example_spa": "Tres cuervos volaron frente a mi",
+      "dialect": null
+    }
+  ],
+  "uuid": "4c6ceeec-86c1-48ee-ae65-8cf215d96323"
+}

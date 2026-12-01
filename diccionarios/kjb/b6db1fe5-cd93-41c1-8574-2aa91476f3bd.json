@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pukʼuʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Chinpukʼuʼ, pukʼbil, pukʼoj",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Dar un puñetazo, golpear con el puño",
+  "definitionDialect": "Spanish",
+  "additional_text": "VT VT Epukʼ",
+  "examples": [
+    {
+      "example_maya": "Naq unin maxpukʼ naq yichin ix unin",
+      "example_spa": "El niño le dio un puñetazo a la niña",
+      "dialect": null
+    }
+  ],
+  "uuid": "b6db1fe5-cd93-41c1-8574-2aa91476f3bd"
+}

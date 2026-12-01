@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yikabʼ, yikabʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Arena de río o lago",
+  "definitionDialect": "General",
+  "additional_text": "ssp s Ikabʼ",
+  "examples": [
+    {
+      "example_maya": "Max bʼet wiʼ chʼen yikabʼil aʼ najabʼ",
+      "example_spa": "Fui a traer arena al lago",
+      "dialect": null
+    }
+  ],
+  "uuid": "6e34da72-14d2-4916-9ec5-d09abf310982"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Amxi",
+  "entryWordDialect": null,
+  "altEntryWord": "Chi amxi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Caminar a tientas en la oscuridad, Arder fuego a llamaradas",
+  "definitionDialect": "",
+  "additional_text": "vi //Amx// p Am",
+  "examples": [
+    {
+      "example_maya": "Txʼoqxa staqinal te kʼax toxa kʼal chi amxi xaq qʼaqʼ",
+      "example_spa": "Las ramas secas están ardiendo a llamaradas",
+      "dialect": null
+    }
+  ],
+  "uuid": "c187cc65-827b-4dfa-bc5c-61c2d83eb984"
+}

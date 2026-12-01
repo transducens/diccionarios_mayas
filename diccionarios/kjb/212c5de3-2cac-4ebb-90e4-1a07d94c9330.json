@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼeq kaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Negro con rojo",
+  "definitionDialect": "General",
+  "additional_text": "Adj TP Qʼe Adj Kaq",
+  "examples": [
+    {
+      "example_maya": "Jun an melyaxh chi txonlayi qʼeq kaq yili",
+      "example_spa": "El suéter que venden es de color negro con rojo",
+      "dialect": null
+    }
+  ],
+  "uuid": "212c5de3-2cac-4ebb-90e4-1a07d94c9330"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼumbʼinaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cansado",
+  "definitionDialect": "",
+  "additional_text": "Adj Adj Kʼun",
+  "examples": [
+    {
+      "example_maya": "No inchej kʼumbʼinaq noʼ, maxja toq no bʼay akʼal",
+      "example_spa": "Mi bestia ya está cansada, no irá al campo",
+      "dialect": null
+    }
+  ],
+  "uuid": "d215ac1d-fb94-4005-86c4-435e9a22a590"
+}

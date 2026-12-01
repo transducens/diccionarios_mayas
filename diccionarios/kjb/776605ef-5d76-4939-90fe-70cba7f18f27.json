@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yaxkʼainaq",
+  "entryWordDialect": null,
+  "altEntryWord": "Somchaj nabʼal",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Precipitado, arrebatado, sonámbulo, Loco, exagerado para actuar o hablar",
+  "definitionDialect": "Spanish",
+  "additional_text": "Adj Chinyaxkʼai sinón //Yaxkʼai// as Yax",
+  "examples": [
+    {
+      "example_maya": "Yaxkʼainaq smulnaj ebʼ naq josomteʼ",
+      "example_spa": "Los carpinteros trabajan muy precipitados",
+      "dialect": null
+    }
+  ],
+  "uuid": "776605ef-5d76-4939-90fe-70cba7f18f27"
+}

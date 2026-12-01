@@ -1,0 +1,19 @@
+{
+  "entryWord": "Piltzikʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "piltis",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Molleja",
+  "definitionDialect": "general",
+  "additional_text": "SInv Inpiltzikʼ, noʼ Var (Eul) PS Pil P Tzikʼ",
+  "examples": [
+    {
+      "example_maya": "No piltzikʼ yet kaxhlan mimeq noʼ",
+      "example_spa": "La molleja de la gallina es grande",
+      "dialect": null
+    }
+  ],
+  "uuid": "cc721852-ba65-459c-9cb5-1c00f9f1b2cb"
+}

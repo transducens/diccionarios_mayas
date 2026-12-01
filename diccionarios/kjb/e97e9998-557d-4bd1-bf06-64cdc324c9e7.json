@@ -1,0 +1,24 @@
+{
+  "entryWord": "Jobʼal, jobʼalej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Limpiador, trapeador Hoz Guadaña trigo Papel higiénico o monte en caso de necesidad",
+  "definitionDialect": "Español",
+  "additional_text": "sos Injobʼal, an, chʼen sInstr Jobʼal sInstr Jobʼal chopej",
+  "examples": [
+    {
+      "example_maya": "Tzʼiltaq an sjobʼal ix Xhuwin",
+      "example_spa": "El limpiador de Juana está sucio",
+      "dialect": null
+    },
+    {
+      "example_maya": "Max qʼajtoq chʼen sjobʼal inmam",
+      "example_spa": "La hoz de mi papá se quebró",
+      "dialect": null
+    }
+  ],
+  "uuid": "e97e9998-557d-4bd1-bf06-64cdc324c9e7"
+}

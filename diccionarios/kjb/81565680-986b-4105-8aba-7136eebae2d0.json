@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kachʼ kachʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ruido al masticar (principalmente de coches o perros)",
+  "definitionDialect": "",
+  "additional_text": "Afec T Kachʼ",
+  "examples": [
+    {
+      "example_maya": "Kachʼ, kachʼ xhi ye jun txitam sloon awal",
+      "example_spa": "El cerdo hace mucho ruido al masticar la milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "81565680-986b-4105-8aba-7136eebae2d0"
+}

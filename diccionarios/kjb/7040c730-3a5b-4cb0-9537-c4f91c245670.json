@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kuk",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Kukay",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": "Skukayil",
+  "altEntryWordDialect2": null,
+  "definition": "Luciérnaga Cocuyo",
+  "definitionDialect": "general",
+  "additional_text": "SInv noʼ Kʼaj noʼ",
+  "examples": [
+    {
+      "example_maya": "Max oktoq jun kukay yul na",
+      "example_spa": "Una luciérnaga entró a la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "7040c730-3a5b-4cb0-9537-c4f91c245670"
+}

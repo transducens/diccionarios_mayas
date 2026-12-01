@@ -1,0 +1,19 @@
+{
+  "entryWord": "Taynej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Tayneʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Velar, vigilar, cuidar Tener cuidado de algo Cuidador",
+  "definitionDialect": "Spanish",
+  "additional_text": "VT Chintaynewi, taynebʼil, taynoj T //Tayne// SAg Taynem tzetaqyetai",
+  "examples": [
+    {
+      "example_maya": "Taynej yet kʼam chi elajoq",
+      "example_spa": "Hay que vigilarlo para que no se huya",
+      "dialect": null
+    }
+  ],
+  "uuid": "f0ba14ca-d684-4a3b-a5a2-15ad2783b386"
+}

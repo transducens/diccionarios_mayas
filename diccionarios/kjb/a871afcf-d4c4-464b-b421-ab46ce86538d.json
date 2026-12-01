@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chuktaq",
+  "entryWordDialect": null,
+  "altEntryWord": "Chuktaqil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Delgado y alto, como persona, o cosa",
+  "definitionDialect": "General",
+  "additional_text": "Adj Sinón jiltaq",
+  "examples": [
+    {
+      "example_maya": "Chuktaq schʼibʼ an keneya yuj tzʼabʼ",
+      "example_spa": "Los guineales crecen muy delgados por el argeño",
+      "dialect": null
+    }
+  ],
+  "uuid": "a871afcf-d4c4-464b-b421-ab46ce86538d"
+}

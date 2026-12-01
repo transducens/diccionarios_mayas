@@ -1,0 +1,29 @@
+{
+  "entryWord": "Saq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Blanco, limpio Rayo de sol; claridad Traslucir, ser transparente",
+  "definitionDialect": "",
+  "additional_text": "Adj Saqil, aqʼ saqbʼoq Adj Saq",
+  "examples": [
+    {
+      "example_maya": "Max tzʼilbʼi an insaq kamixh",
+      "example_spa": "Mi camisa blanca se ensució",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yaqan saqil qʼinal",
+      "example_spa": "Rayo de sol; claridad",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chi yaqʼ saqil",
+      "example_spa": "Traslucir, ser transparente",
+      "dialect": null
+    }
+  ],
+  "uuid": "0fbcee9e-9fe8-4375-aa62-a18ea65eee0c"
+}

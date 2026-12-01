@@ -1,0 +1,23 @@
+{
+  "entryWord": "Tanhwej",
+  "definition": "Esperar a una persona; cuidar; tener esperanza",
+  "additional_text": "vt Tztanhwej; tanhbʼil; tanhwj RVT Tanh",
+  "examples": [
+    {
+      "example_maya": "Tanhwej ʼayin",
+      "example_spa": "Esperame!",
+      "dialect": null
+    },
+    {
+      "example_maya": "ʼAykʼ Xuwn hatik? Pálta may mach tiknek tanhwej ʼojjawk ʼa jun ráto",
+      "example_spa": "Está Juan aquí? No está ahorita, espere va a venir entre un rato",
+      "dialect": null
+    }
+  ],
+  "uuid": "f0c98f32-a70a-4e88-a982-5f27767a483e",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

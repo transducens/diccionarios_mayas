@@ -1,0 +1,19 @@
+{
+  "entryWord": "Polpoj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Matapalo (sus hojas se usan para envolver tamales)",
+  "definitionDialect": "",
+  "additional_text": "sInv Inpolpoj, teʼ vt Pol Teʼej (teej, Sol)",
+  "examples": [
+    {
+      "example_maya": "Ayok jun polpoj yin te ji",
+      "example_spa": "En el encino hay un matapalo",
+      "dialect": null
+    }
+  ],
+  "uuid": "ee9ae5b4-2aee-4e33-b270-8028e687ef2b"
+}

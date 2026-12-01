@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mitxʼqʼabʼej",
+  "entryWordDialect": null,
+  "altEntryWord": "Inmitxʼqʼabʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chʼen, txʼan",
+  "altEntryWordDialect2": null,
+  "definition": "Material, herramientas",
+  "definitionDialect": "",
+  "additional_text": "sos Inmitxʼqʼabʼ, chʼen, txʼan t Mitxʼ s Qʼabʼ",
+  "examples": [
+    {
+      "example_maya": "Kʼam inmitxʼqʼabʼ yet chi waonʼaj junoq inna",
+      "example_spa": "No tengo material para hacer una casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "7079c881-2f79-4483-a83d-98cf07b2fa15"
+}

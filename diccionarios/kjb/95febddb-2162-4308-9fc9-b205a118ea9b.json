@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼaqnaji",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ajustarse, completarse",
+  "definitionDialect": "General",
+  "additional_text": "vi Chi tzʼaqnaji, aqʼ tzʼaqnajoq //Tzʼaqnaj// TI Tzʼaq",
+  "examples": [
+    {
+      "example_maya": "Mayal tzʼaqnaj no inkalnel yin junkʼal",
+      "example_spa": "Mis ovejas se completaron a veinte",
+      "dialect": null
+    }
+  ],
+  "uuid": "95febddb-2162-4308-9fc9-b205a118ea9b"
+}

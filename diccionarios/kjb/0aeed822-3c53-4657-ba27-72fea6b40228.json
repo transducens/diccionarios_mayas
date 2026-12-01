@@ -1,0 +1,19 @@
+{
+  "entryWord": "Cheqbʼejal",
+  "entryWordDialect": null,
+  "altEntryWord": "cheqbʼanil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mandado Mensaje",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "sInv Incheqbʼejal //Cheqbʼ// Var t Cheq",
+  "examples": [
+    {
+      "example_maya": "¿Tzet acheqbʼejal chikay?",
+      "example_spa": "Señora ¿Cuál es su mandado?",
+      "dialect": null
+    }
+  ],
+  "uuid": "0aeed822-3c53-4657-ba27-72fea6b40228"
+}

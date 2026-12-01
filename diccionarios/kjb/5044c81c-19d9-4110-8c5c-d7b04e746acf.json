@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tza chej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Tza kalnel",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Tza kaxhlan",
+  "altEntryWordDialect2": null,
+  "definition": "Estiércol de caballo Estiércol de oveja Gallinaza, estiércol de gallina Estiércol de marrano Estiércol de ganado",
+  "definitionDialect": "general",
+  "additional_text": "sc Intza chej, Noʼ sc sc Tza txitam sc Tza wakax sc Tzaʼ Chej",
+  "examples": [
+    {
+      "example_maya": "Xiwil tza chej yul bʼe",
+      "example_spa": "En el camino hay mucho estiércol de caballo",
+      "dialect": null
+    }
+  ],
+  "uuid": "5044c81c-19d9-4110-8c5c-d7b04e746acf"
+}

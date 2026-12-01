@@ -1,0 +1,18 @@
+{
+  "entryWord": "Taxi",
+  "definition": "Desde",
+  "additional_text": "Adv La =i es marca de frase final, desaparece cuando sigue otro morfema en la misma frase R Adv Tax",
+  "examples": [
+    {
+      "example_maya": "Hat tax ʼewi",
+      "example_spa": "Desde ayer",
+      "dialect": null
+    }
+  ],
+  "uuid": "95040642-58cb-4dec-a387-6a5657960cce",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

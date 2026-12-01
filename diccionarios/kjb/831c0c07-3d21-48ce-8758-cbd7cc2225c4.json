@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼunchiqinaq",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Flojo, débil, agotado, persona o animal",
+  "definitionDialect": "",
+  "additional_text": "Adj Chinkʼunchiqiloq var kʼunjabʼinaq (Eul) Adj Kʼun Chiq",
+  "examples": [
+    {
+      "example_maya": "Naq yaʼay kʼunchiqinaq naq",
+      "example_spa": "El enfermo está muy débil",
+      "dialect": null
+    }
+  ],
+  "uuid": "831c0c07-3d21-48ce-8758-cbd7cc2225c4"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Juchuchi yekʼi",
+  "entryWordDialect": null,
+  "altEntryWord": "Chi juchuchi ekʼoq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Culebrear, como el caminar de las culebras",
+  "definitionDialect": "General",
+  "additional_text": "VAfec //Juchuch// l Juch P Ekʼ l",
+  "examples": [
+    {
+      "example_maya": "Juchuchi yekʼ ebʼ naq unin xol akʼun saqach",
+      "example_spa": "Los niños andan culebreando entre el monte",
+      "dialect": null
+    }
+  ],
+  "uuid": "abc455e0-5ce0-480a-9014-4e99b85989d7"
+}

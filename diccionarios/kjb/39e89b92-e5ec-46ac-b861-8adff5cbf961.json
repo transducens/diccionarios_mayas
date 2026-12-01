@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yaxul",
+  "entryWordDialect": null,
+  "altEntryWord": "Yaxliqʼul",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pájaro azulejo",
+  "definitionDialect": "Español",
+  "additional_text": "s Noʼ Sinón Churukʼ (Eul) Var A Yax",
+  "examples": [
+    {
+      "example_maya": "Naq Matin max sjul naq jun no yaxul",
+      "example_spa": "Mateo cazó un azulejo",
+      "dialect": null
+    }
+  ],
+  "uuid": "39e89b92-e5ec-46ac-b861-8adff5cbf961"
+}

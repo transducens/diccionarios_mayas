@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jukubʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Artesa, canoa Canal de agua",
+  "definitionDialect": "general",
+  "additional_text": "sinv Injukubʼ, teʼ T Juk",
+  "examples": [
+    {
+      "example_maya": "Cham Xhunik chi txonwi jukubʼ cham",
+      "example_spa": "Don Juan vende canoas",
+      "dialect": null
+    }
+  ],
+  "uuid": "9df6f0bf-3e07-4263-9328-ce8f63059bce"
+}

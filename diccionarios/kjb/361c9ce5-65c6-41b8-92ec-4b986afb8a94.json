@@ -1,0 +1,19 @@
+{
+  "entryWord": "Saq ubʼinaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Esta tela es muy blanca",
+  "definitionDialect": "",
+  "additional_text": "ParticPC TAdj Qʼan",
+  "examples": [
+    {
+      "example_maya": "Wal jun qʼapejti toxa kʼal saq ubʼinaq yili",
+      "example_spa": "Esta tela es muy blanca",
+      "dialect": null
+    }
+  ],
+  "uuid": "361c9ce5-65c6-41b8-92ec-4b986afb8a94"
+}

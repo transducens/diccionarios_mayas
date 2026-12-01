@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼakotaneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Bʼakobʼtanej",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Freír",
+  "definitionDialect": "general",
+  "additional_text": "vt Chinbʼakotaneʼ, bʼakotanebʼil //Bʼakotane// t Bʼak",
+  "examples": [
+    {
+      "example_maya": "Ix Malkal chi sbʼakotane ix no jos yul xhalten xol mateka",
+      "example_spa": "Margarita fríe los huevos con manteca en la sartén",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "c2a26a35-8301-4ff2-a786-5e39d06eda48"
+}

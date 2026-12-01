@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chiwxi",
+  "entryWordDialect": null,
+  "altEntryWord": "Chʼiwxi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Chiw",
+  "altEntryWordDialect2": null,
+  "definition": "Piar",
+  "definitionDialect": "Español",
+  "additional_text": "vi Chi chiwxi //Chiwx// Sinón T",
+  "examples": [
+    {
+      "example_maya": "No yune kaxhlan chi chiwchon no yuj sik",
+      "example_spa": "Los pollitos pían por el frío",
+      "dialect": null
+    }
+  ],
+  "uuid": "d12eacbb-7d9c-4464-8e37-e111d8d46028"
+}

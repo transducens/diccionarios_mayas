@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Adentro Interior",
+  "definitionDialect": "general",
+  "additional_text": "sR Yul",
+  "examples": [
+    {
+      "example_maya": "Ayoktoq no kaxhlan yul koral",
+      "example_spa": "Las gallinas están adentro del corral",
+      "dialect": null
+    }
+  ],
+  "uuid": "c4233a11-28b6-42ef-8f31-02c8b461fc47"
+}

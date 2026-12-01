@@ -1,0 +1,23 @@
+{
+  "entryWord": "Yel",
+  "definition": "Verdad; cierto",
+  "additional_text": "sInv Nik yel; hinyel; syelebʼ RAdv Yel",
+  "examples": [
+    {
+      "example_maya": "Yelma to hach jun paxtitik?",
+      "example_spa": "Es cierto que usted dijo esta palabra?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaw yel ʼay hatumin",
+      "example_spa": "Es la mera verdad que usted tiene dinero",
+      "dialect": null
+    }
+  ],
+  "uuid": "326f870d-c518-45da-80c2-3921944a76ee",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

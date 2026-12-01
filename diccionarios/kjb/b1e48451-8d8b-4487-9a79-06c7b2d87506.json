@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kankʼulneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Kamkʼulnej",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estimar, amar, apreciar, Alistar, preparar",
+  "definitionDialect": "Español",
+  "additional_text": "vt Chinkamkʼulneʼ var",
+  "examples": [
+    {
+      "example_maya": "Chʼen inchʼen son max salayi, chinkamkʼulne wal chʼen",
+      "example_spa": "El radio que me regalaron, lo estimo mucho",
+      "dialect": null
+    }
+  ],
+  "uuid": "b1e48451-8d8b-4487-9a79-06c7b2d87506"
+}

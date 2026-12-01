@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chuklabʼi",
+  "entryWordDialect": null,
+  "altEntryWord": "Chonchuklabʼi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ahoyar con macana el suelo Ahoyar la pared",
+  "definitionDialect": "general",
+  "additional_text": "vi vi //Chuklabʼi// T Chuk",
+  "examples": [
+    {
+      "example_maya": "Chuklabʼi yaqʼon ebʼ naq unin yolontoq txʼotxʼ xan",
+      "example_spa": "Los niños se mueven al ahoyar la pared",
+      "dialect": null
+    }
+  ],
+  "uuid": "fd8e1c9e-9a3c-4ac7-979a-ae0da06c2dee"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txokoy",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ixcanal, izcanal arbusto espinoso",
+  "definitionDialect": "general",
+  "additional_text": "SInv Teʼ Teʼej",
+  "examples": [
+    {
+      "example_maya": "Bʼay qʼaʼal txʼotxʼ, xiwil te txokoy",
+      "example_spa": "En tierra caliente hay muchos arbustos espinosos",
+      "dialect": null
+    }
+  ],
+  "uuid": "30be3157-9093-41c3-a6eb-567b704c0f85"
+}

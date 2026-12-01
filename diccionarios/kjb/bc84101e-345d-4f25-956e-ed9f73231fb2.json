@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lajbʼanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Lajbʼaneʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Comparar, igualar",
+  "definitionDialect": "general",
+  "additional_text": "vT Chinlajbʼanej //Lajbʼane// p Laj",
+  "examples": [
+    {
+      "example_maya": "Ix Malin mayal lajbʼanej ix kabʼ kʼalljejtuʼ",
+      "example_spa": "María comparó esas dos fajas",
+      "dialect": null
+    }
+  ],
+  "uuid": "bc84101e-345d-4f25-956e-ed9f73231fb2"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chaylabʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Moverse varios racimos colgados",
+  "definitionDialect": "Spanish",
+  "additional_text": "vI Chi chaylabʼi vI //Chaylabʼ// P Chay",
+  "examples": [
+    {
+      "example_maya": "Toxa kʼal chi chaylabʼi an keneya yuj kaqʼeʼ",
+      "example_spa": "Los racimos de guineos se mueven mucho por el aire",
+      "dialect": null
+    }
+  ],
+  "uuid": "16e3472e-4e4a-4bc5-8db8-2ff3620d9734"
+}

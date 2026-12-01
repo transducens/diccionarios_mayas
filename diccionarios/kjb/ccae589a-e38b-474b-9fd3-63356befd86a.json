@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼayik",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Despejado y caluroso el día Verano Canícula",
+  "definitionDialect": "General",
+  "additional_text": "Adj Stzʼayikal, chi tzʼayikbʼi Sinón Kʼatxan (Eul) TI Tzʼa",
+  "examples": [
+    {
+      "example_maya": "Nabʼa wal tzʼayik max ekʼ kʼu",
+      "example_spa": "El día estuvo muy despejado",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "ccae589a-e38b-474b-9fd3-63356befd86a"
+}

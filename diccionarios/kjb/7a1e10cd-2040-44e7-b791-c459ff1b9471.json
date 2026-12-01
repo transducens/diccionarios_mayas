@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jexhan yeji",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Jexh",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Dañada por enfermedad o caída: persona o animal",
+  "definitionDialect": "Sol.",
+  "additional_text": "P P",
+  "examples": [
+    {
+      "example_maya": "Toxa kʼal jexhan yej sxikʼ no kaxhlan yuj yabʼil",
+      "example_spa": "Las alas de la gallina están muy caídas por la enfermedad",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "7a1e10cd-2040-44e7-b791-c459ff1b9471"
+}

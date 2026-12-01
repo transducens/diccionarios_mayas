@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yaxbʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ponerse verde, volver a vivir",
+  "definitionDialect": "",
+  "additional_text": "vi Chi yaxbʼi eloq, chi yaxbʼi ajoq",
+  "examples": [
+    {
+      "example_maya": "Max yaxbʼi an itaj yuj nabʼ",
+      "example_spa": "La hierba se puso verde por la lluvia",
+      "dialect": null
+    }
+  ],
+  "uuid": "1b1db1f1-25e7-48dd-b57c-49b79a0e54c6"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "Xeʼej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Raíz Tronco Germinar",
+  "definitionDialect": "general",
+  "additional_text": "sqs Inxeʼ, an, teʼ xim s Xe",
+  "examples": [
+    {
+      "example_maya": "Max taqtoq xe an ubʼal",
+      "example_spa": "Las raíces del frijolar se secaron",
+      "dialect": null
+    },
+    {
+      "example_maya": "Qʼojal yich xeʼ",
+      "example_spa": "Tronco",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chi elol xeʼ",
+      "example_spa": "Germinar",
+      "dialect": null
+    }
+  ],
+  "uuid": "22cf34dd-5e9e-46a1-831d-8b1e81eabddb"
+}

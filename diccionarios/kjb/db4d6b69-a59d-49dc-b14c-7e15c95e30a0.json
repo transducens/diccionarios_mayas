@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Líquido para mezclar atol, etc",
+  "definitionDialect": "General",
+  "additional_text": "ssp Skalil",
+  "examples": [
+    {
+      "example_maya": "Ix Elen chi yaytoq ix skal ixim ukʼejaʼ, tol tat ixim",
+      "example_spa": "Elena mezcla la bebida con agua, porque está muy espeso",
+      "dialect": null
+    }
+  ],
+  "uuid": "db4d6b69-a59d-49dc-b14c-7e15c95e30a0"
+}

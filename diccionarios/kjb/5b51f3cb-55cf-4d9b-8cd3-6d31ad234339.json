@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pech",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pato Ganso",
+  "definitionDialect": "",
+  "additional_text": "sInv Inpech, noʼ sMS Mimeq pech s Pech Noʼ",
+  "examples": [
+    {
+      "example_maya": "Ix Ewul max sman ix jun no pech txonbʼal",
+      "example_spa": "Eulalia compró un pato en el mercado",
+      "dialect": null
+    }
+  ],
+  "uuid": "5b51f3cb-55cf-4d9b-8cd3-6d31ad234339"
+}

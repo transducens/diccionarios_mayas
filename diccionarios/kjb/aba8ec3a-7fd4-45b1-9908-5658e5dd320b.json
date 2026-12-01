@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼululi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar lleno de granos algo en forma de volcán Murmullo Hacer ruido el estómago",
+  "definitionDialect": "General",
+  "additional_text": "vAfec Chi bʼululi",
+  "examples": [
+    {
+      "example_maya": "Toxa kʼal chi bʼululi anima yul na, teqan tol ay owal",
+      "example_spa": "En la casa hay mucho murmullo, tal vez están",
+      "dialect": null
+    }
+  ],
+  "uuid": "aba8ec3a-7fd4-45b1-9908-5658e5dd320b"
+}

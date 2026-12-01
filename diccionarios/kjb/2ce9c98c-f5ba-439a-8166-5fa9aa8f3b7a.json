@@ -1,0 +1,24 @@
+{
+  "entryWord": "Txuqan yayji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Txuqan yeji",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Caída: la rama de un árbol por el pesor de las frutas Grande y colgando: panza de animal por crías Embarazada Muchas ramas caídas Embarazada, cargada - animal Panzón",
+  "definitionDialect": "General",
+  "additional_text": "Chintxubʼaj, Chi txuqayi, Chi ay txuqanoq Txuqkixtaq Txuqbʼa Txuq",
+  "examples": [
+    {
+      "example_maya": "A wal jun mansanti toxa kʼal txuqan ay yalan sat",
+      "example_spa": "Las ramas de este manzanal están caídas por el peso de las frutas",
+      "dialect": "Eul."
+    },
+    {
+      "example_maya": "Yet chi ok no txʼiʼ yobʼixal toxa kʼal txuqan yej chi jun skʼul noʼ",
+      "example_spa": "La panza de la perra que está esperando se puso muy grande",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "2ce9c98c-f5ba-439a-8166-5fa9aa8f3b7a"
+}

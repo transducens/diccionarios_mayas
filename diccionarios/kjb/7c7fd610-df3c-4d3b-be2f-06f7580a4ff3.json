@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kokʼpolnej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Kokʼpolneʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Despedazar algo con un cuchillo",
+  "definitionDialect": "general",
+  "additional_text": "VTC Chinkokʼpolnej, kokʼpolnebʼil //Kokʼpolne// A Kokʼ T Pol",
+  "examples": [
+    {
+      "example_maya": "Naq txonom chibʼej chi kokʼpolnej naq no chibʼej yetoq kuchulu",
+      "example_spa": "El carnicero despedaza con el cuchillo la carne",
+      "dialect": null
+    }
+  ],
+  "uuid": "7c7fd610-df3c-4d3b-be2f-06f7580a4ff3"
+}

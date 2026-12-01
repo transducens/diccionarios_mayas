@@ -1,0 +1,19 @@
+{
+  "entryWord": "Joqʼoqʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Roncar, estar roncando",
+  "definitionDialect": "general",
+  "additional_text": "VAfec Chinjoqʼoqʼi Sinón jorori t Joqʼ",
+  "examples": [
+    {
+      "example_maya": "Txʼoqxa sjoqʼoqʼi naq Xhimon yet chi wayi",
+      "example_spa": "Simón ronca mucho cuando está dormido",
+      "dialect": null
+    }
+  ],
+  "uuid": "c33c2b3c-6dad-4db5-b587-1b36b2cabfda"
+}

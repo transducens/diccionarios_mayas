@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ilom patan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cofrade que sale en procesión al campo cada año",
+  "definitionDialect": "",
+  "additional_text": "sAgen",
+  "examples": [
+    {
+      "example_maya": "Ebʼ cham ilom patan, max bʼet ebʼ cham ewi txajloq bʼaytaq ay kurus",
+      "example_spa": "Los cofrades salieron ayer a rezar donde hay cruces",
+      "dialect": null
+    }
+  ],
+  "uuid": "b5a85b5d-5b96-4d85-9cc1-805f30a498d1"
+}

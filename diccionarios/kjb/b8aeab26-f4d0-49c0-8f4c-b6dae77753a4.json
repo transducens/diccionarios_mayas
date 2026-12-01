@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yaltan",
+  "entryWordDialect": null,
+  "altEntryWord": "Inyaltan",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Agua de cal",
+  "definitionDialect": "General",
+  "additional_text": "sInv chʼen s Al s Tan",
+  "examples": [
+    {
+      "example_maya": "Max toj jabʼ chʼen yaltan xol ixim ukʼejaʼ",
+      "example_spa": "En la bebida de masa cayó un poco de agua de cal",
+      "dialect": null
+    }
+  ],
+  "uuid": "b8aeab26-f4d0-49c0-8f4c-b6dae77753a4"
+}

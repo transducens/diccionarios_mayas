@@ -1,0 +1,29 @@
+{
+  "entryWord": "Ajan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Subir Arriba Subida Desde hoy en adelante Subirse desde abajo hacia arriba, montarse Aumentar de precio: agravarse, enfermedad, crecer río, arreciar lluvia, elevarse Montar Techar Está allá arriba",
+  "definitionDialect": "Spanish",
+  "additional_text": "VI Chinʼaji, ajnaq, ajil Adv Yajtiʼ, yajtuʼ (Sol) VI Yaji AdvT Yajtoqtu VID Ajantoq VID Chi ajkan (Eul) VID Ajantoq yibʼan s Aj",
+  "examples": [
+    {
+      "example_maya": "Ebʼ naq unin max ajtoq ebʼ naq yin te china",
+      "example_spa": "Los niños se subieron al naranjal",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chi aj yibʼan na",
+      "example_spa": "Techar",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ayajtoq yajti (ayajtoq yajtuʼ, Sol)",
+      "example_spa": "Está allá arriba",
+      "dialect": null
+    }
+  ],
+  "uuid": "91e9d348-f857-41d7-bb8d-8e8ae4bd697a"
+}

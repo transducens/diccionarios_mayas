@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xhaltin",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sartén, Cazuela Sartén",
+  "definitionDialect": "",
+  "additional_text": "s Inxhaltin, txʼotxʼ, chʼen",
+  "examples": [
+    {
+      "example_maya": "Tol oq inman txʼotxʼ xhaltin bʼay txonbʼal",
+      "example_spa": "Voy a comprar la sartén al mercado",
+      "dialect": null
+    }
+  ],
+  "uuid": "eb8a26ef-e04d-43cc-8d10-ee85f9749a90"
+}

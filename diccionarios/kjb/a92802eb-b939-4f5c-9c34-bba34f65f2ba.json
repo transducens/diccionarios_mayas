@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼupan yayji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Tzʼupan yeji",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Puntiagudo",
+  "definitionDialect": "General",
+  "additional_text": "p Chintzʼupbʼaj, chitzʼupayi PPl Tzʼupkixtaq Puntiagudos: muchas cosas PDir Tzʼupan ajoq Punta hacia arriba PDir Tzʼupan ajteq Punta hacia arriba PDir Tzʼupan ayoq Punta hacia abajo PDir Tzʼupan eloq Punta saliente como de una mesa, o de un puñal PDir Tzʼupan elteq Punta saliente como de una mesa PDir Tzʼupan okoq Esquina contra otra cosa, algo puntiagudo PTS Tzʼup",
+  "examples": [
+    {
+      "example_maya": "Tzʼupan yayji chon jun kuchulutiʼ",
+      "example_spa": "Ese cuchillo es puntiagudo",
+      "dialect": null
+    }
+  ],
+  "uuid": "a92802eb-b939-4f5c-9c34-bba34f65f2ba"
+}

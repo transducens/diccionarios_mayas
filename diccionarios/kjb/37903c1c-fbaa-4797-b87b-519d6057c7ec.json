@@ -1,0 +1,19 @@
+{
+  "entryWord": "Awtej",
+  "entryWordDialect": null,
+  "altEntryWord": "awtebʼil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Llamar, invocar",
+  "definitionDialect": "General",
+  "additional_text": "vt Chi wawtej, chinʼawtewi",
+  "examples": [
+    {
+      "example_maya": "As awtej cham komajan chi tit cham lowoq",
+      "example_spa": "Vaya a decirle al mozo que",
+      "dialect": null
+    }
+  ],
+  "uuid": "37903c1c-fbaa-4797-b87b-519d6057c7ec"
+}

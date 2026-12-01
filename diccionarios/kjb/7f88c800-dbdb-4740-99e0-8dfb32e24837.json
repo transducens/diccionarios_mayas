@@ -1,0 +1,19 @@
+{
+  "entryWord": "Topich",
+  "entryWordDialect": null,
+  "altEntryWord": "Topón",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rollizo, trozos",
+  "definitionDialect": "Spanish",
+  "additional_text": "Adj Stopichal, chi topichbʼi A //Topich// p Topón",
+  "examples": [
+    {
+      "example_maya": "Naq unin max toj yiʼ naq kabʼoq stopich",
+      "example_spa": "El niño se fue a traer unos trozos",
+      "dialect": null
+    }
+  ],
+  "uuid": "7f88c800-dbdb-4740-99e0-8dfb32e24837"
+}

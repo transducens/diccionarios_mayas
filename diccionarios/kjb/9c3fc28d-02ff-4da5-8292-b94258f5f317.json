@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzubʼej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Tzubʼeʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "Chintzubʼej, chintzubʼwi, tzubʼebʼil, tzubʼoj",
+  "altEntryWordDialect2": null,
+  "definition": "Escupir",
+  "definitionDialect": "general",
+  "additional_text": "VT //Tzubʼe// TS Tzubʼ",
+  "examples": [
+    {
+      "example_maya": "Naq Luin, max tzubʼej naq sat ix unin",
+      "example_spa": "Pedro le escupió la cara a la niña",
+      "dialect": null
+    }
+  ],
+  "uuid": "9c3fc28d-02ff-4da5-8292-b94258f5f317"
+}

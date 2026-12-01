@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jisisi yayi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Caer hilo de agua expulsado por una jeringa",
+  "definitionDialect": "general",
+  "additional_text": "VAtec Chi ay jisisoq Jis P",
+  "examples": [
+    {
+      "example_maya": "Pojnaq txʼotxʼ xhalu chi elteq jisisoq aʼ yul",
+      "example_spa": "El agua sale del jarro rajado como un hilo",
+      "dialect": null
+    }
+  ],
+  "uuid": "69f365df-c912-4e24-9df0-9b57886edb13"
+}

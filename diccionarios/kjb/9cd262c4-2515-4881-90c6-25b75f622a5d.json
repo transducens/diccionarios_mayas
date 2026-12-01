@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xewan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Descansar",
+  "definitionDialect": "general",
+  "additional_text": "vi Chinxewi, aqʼ xewoq Descanso s Xewil Descanso ls Xew",
+  "examples": [
+    {
+      "example_maya": "Cham icham chi xew cham yul xhila",
+      "example_spa": "El señor descansa en la silla",
+      "dialect": null
+    }
+  ],
+  "uuid": "9cd262c4-2515-4881-90c6-25b75f622a5d"
+}

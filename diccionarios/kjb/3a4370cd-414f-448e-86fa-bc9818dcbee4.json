@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼutotaneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Bʼutobʼtanej",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Apagar varias veces",
+  "definitionDialect": "general",
+  "additional_text": "vt Bʼutotanewi, bʼutotanebʼil Var",
+  "examples": [
+    {
+      "example_maya": "Lem txololi abʼutoni manchaq abʼutotane kʼal txʼal el",
+      "example_spa": "Apaga rápido, no lo apaga varias veces",
+      "dialect": null
+    }
+  ],
+  "uuid": "3a4370cd-414f-448e-86fa-bc9818dcbee4"
+}

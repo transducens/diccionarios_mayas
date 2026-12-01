@@ -1,0 +1,19 @@
+{
+  "entryWord": "Joyjoni",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ruido que hace un palo hueco al golpearlo",
+  "definitionDialect": "general",
+  "additional_text": "vi Chi joyjoni i //Joyjon// s Joy",
+  "examples": [
+    {
+      "example_maya": "Txʼoqxa chi joyjon yul jun olan tetiʼ",
+      "example_spa": "Este palo hueco hace mucho ruido",
+      "dialect": null
+    }
+  ],
+  "uuid": "778242f2-8535-4415-b1f1-4447561633e7"
+}

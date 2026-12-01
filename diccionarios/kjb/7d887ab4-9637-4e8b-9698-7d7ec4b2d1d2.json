@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xotobʼtanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Xototaneʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cubrirse varias veces la cara",
+  "definitionDialect": "General",
+  "additional_text": "vt Chinxotobʼtanej PT Xot //Xotobʼtane//",
+  "examples": [
+    {
+      "example_maya": "Chinxotobʼtanej sat naq unin bʼay no xen",
+      "example_spa": "Yo le cubrí varias veces la cara al niño por los zancudos",
+      "dialect": null
+    }
+  ],
+  "uuid": "7d887ab4-9637-4e8b-9698-7d7ec4b2d1d2"
+}

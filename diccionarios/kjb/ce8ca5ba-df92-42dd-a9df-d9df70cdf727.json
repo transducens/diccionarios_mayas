@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txajbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Altar, iglesia católica o evangélica",
+  "definitionDialect": "Español",
+  "additional_text": "sL Intxajbʼal Sinón popbʼal (Eul) sT Txaj",
+  "examples": [
+    {
+      "example_maya": "Cham icham winaq lanan txajli cham bʼay txajbʼal",
+      "example_spa": "El señor está rezando en el altar",
+      "dialect": null
+    }
+  ],
+  "uuid": "ce8ca5ba-df92-42dd-a9df-d9df70cdf727"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txon",
+  "entryWordDialect": null,
+  "altEntryWord": "Intxon",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mercadería Venta",
+  "definitionDialect": "",
+  "additional_text": "sInv ts Txon",
+  "examples": [
+    {
+      "example_maya": "Cham Tumaxh ay stxon cham yet pichilej",
+      "example_spa": "El señor Tomás tiene venta de ropa",
+      "dialect": null
+    }
+  ],
+  "uuid": "295282da-dcb6-480a-840e-19e17fcad321"
+}

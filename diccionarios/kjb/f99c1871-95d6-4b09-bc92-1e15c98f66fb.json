@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ajan bʼutx",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Maíz camagua",
+  "definitionDialect": "Spanish",
+  "additional_text": "SCL Wajan bʼutx, ixim (xim, Eul) s Ajan",
+  "examples": [
+    {
+      "example_maya": "Nani oq koloʼ ajan bʼutx pat",
+      "example_spa": "Hoy vamos a comer tortillas de maíz camagua",
+      "dialect": null
+    }
+  ],
+  "uuid": "f99c1871-95d6-4b09-bc92-1e15c98f66fb"
+}

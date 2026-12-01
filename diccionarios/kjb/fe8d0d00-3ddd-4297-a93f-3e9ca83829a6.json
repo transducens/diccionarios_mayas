@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tenomtaq",
+  "entryWordDialect": null,
+  "altEntryWord": "Stenomtaqil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Caprichoso, desobediente, irrespetuos",
+  "definitionDialect": "Español",
+  "additional_text": "Adj sag //Tenom// t Ten",
+  "examples": [
+    {
+      "example_maya": "Naq skʼajol cham Mekel tenomtaq naq",
+      "example_spa": "El hijo de don Miguel es desobediente",
+      "dialect": null
+    }
+  ],
+  "uuid": "fe8d0d00-3ddd-4297-a93f-3e9ca83829a6"
+}

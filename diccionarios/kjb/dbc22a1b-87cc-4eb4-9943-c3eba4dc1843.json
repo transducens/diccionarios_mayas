@@ -1,0 +1,19 @@
+{
+  "entryWord": "Wotʼotʼi stoji",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar agazapado, como gato al cazar, o niño velando un pájaro Volar un pájaro",
+  "definitionDialect": "general",
+  "additional_text": "vi PT Wotʼ",
+  "examples": [
+    {
+      "example_maya": "Wotʼotʼi stoj no mis yin jun txʼow",
+      "example_spa": "El gato está agazapado para coger al ratón",
+      "dialect": null
+    }
+  ],
+  "uuid": "dbc22a1b-87cc-4eb4-9943-c3eba4dc1843"
+}

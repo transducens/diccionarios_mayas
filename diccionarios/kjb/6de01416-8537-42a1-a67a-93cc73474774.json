@@ -1,0 +1,19 @@
+{
+  "entryWord": "Juchutaneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mover como palos en medio de otros",
+  "definitionDialect": "general",
+  "additional_text": "vt var Juchubʼtanej (Eul)",
+  "examples": [
+    {
+      "example_maya": "Ix unin lanan sjuchutanen ix qʼaʼ, yetoq jun teʼ",
+      "example_spa": "La niña está moviendo el fuego con el palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "6de01416-8537-42a1-a67a-93cc73474774"
+}

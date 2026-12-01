@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txolan ayoq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "En fila En fila, en surco como frijol u otra siembra",
+  "definitionDialect": "general",
+  "additional_text": "PDir Chintxolbʼaj ayoq, chi ay txolanoq PPL Txolkixhtaq PT Txol",
+  "examples": [
+    {
+      "example_maya": "Txolan ay te patzabʼ sat txʼotxʼ",
+      "example_spa": "Las vigas están en fila en el suelo",
+      "dialect": null
+    }
+  ],
+  "uuid": "fef1c629-3030-405e-8fec-de81fd9998ad"
+}

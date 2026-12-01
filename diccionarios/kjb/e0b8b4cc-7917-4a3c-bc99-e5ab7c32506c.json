@@ -1,0 +1,19 @@
+{
+  "entryWord": "Majaneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Majannej",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Arrendar terreno Prestar",
+  "definitionDialect": "",
+  "additional_text": "vt Majannebʼil Véase",
+  "examples": [
+    {
+      "example_maya": "Cham wikan max yaqʼ cham inmajaneʼ, lajonebʼ txʼanil stxʼotxʼ",
+      "example_spa": "Mi familiar me arrendó diez cuerdas de terreno",
+      "dialect": null
+    }
+  ],
+  "uuid": "e0b8b4cc-7917-4a3c-bc99-e5ab7c32506c"
+}

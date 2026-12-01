@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼuqʼal",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "bʼuqʼtzinal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Bʼuqʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Comilón",
+  "definitionDialect": "Español",
+  "additional_text": "SSP Sbʼuqʼalil //Bʼuqʼal// Var T",
+  "examples": [
+    {
+      "example_maya": "Ay wal jun intxʼiʼ manxa sbʼuqʼaloq",
+      "example_spa": "Tengo un perro muy comilón",
+      "dialect": null
+    }
+  ],
+  "uuid": "02cb4cf9-66ce-4677-9e1a-477f74a99525"
+}

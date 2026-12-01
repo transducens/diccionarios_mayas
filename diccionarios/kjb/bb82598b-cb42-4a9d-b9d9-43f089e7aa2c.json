@@ -1,0 +1,19 @@
+{
+  "entryWord": "Akʼixh",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Wakʼixh, naq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Akʼixh",
+  "altEntryWordDialect2": null,
+  "definition": "Niño recién nacido",
+  "definitionDialect": "",
+  "additional_text": "SInv Sinón neneʼ A",
+  "examples": [
+    {
+      "example_maya": "Ebʼ akʼixh unin, ya yili ebʼ",
+      "example_spa": "Los niños recién nacidos son muy delicados",
+      "dialect": "Eul."
+    }
+  ],
+  "uuid": "bb82598b-cb42-4a9d-b9d9-43f089e7aa2c"
+}

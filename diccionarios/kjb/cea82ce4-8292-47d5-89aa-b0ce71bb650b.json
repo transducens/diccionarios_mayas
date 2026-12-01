@@ -1,0 +1,19 @@
+{
+  "entryWord": "Letxaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sacar agua con un recipiente Sacar agua desde abajo Sacar agua desde adentro",
+  "definitionDialect": "general",
+  "additional_text": "VT Chinletxaʼ, chinletxwi, letxbʼil, letxoj VTDir Letxajteq VTDir Letxelteq VT Letx",
+  "examples": [
+    {
+      "example_maya": "Ayinti chinletxteq aʼej yetoq jun bʼaso",
+      "example_spa": "Yo saco el agua con un vaso",
+      "dialect": null
+    }
+  ],
+  "uuid": "cea82ce4-8292-47d5-89aa-b0ce71bb650b"
+}

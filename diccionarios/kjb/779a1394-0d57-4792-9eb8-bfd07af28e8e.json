@@ -1,0 +1,29 @@
+{
+  "entryWord": "Yich",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Fondo",
+  "definitionDialect": "",
+  "additional_text": "SR s Ich",
+  "examples": [
+    {
+      "example_maya": "Ata kʼal yich xabʼ max ayapnoq jun saqchobʼal",
+      "example_spa": "El juguete cayó hasta el fondo del pozo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Najat yich",
+      "example_spa": "Profundo, hondo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Txennej yich",
+      "example_spa": "Poco profundo",
+      "dialect": null
+    }
+  ],
+  "uuid": "779a1394-0d57-4792-9eb8-bfd07af28e8e"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lawuxh teʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tarugo de madera",
+  "definitionDialect": "General",
+  "additional_text": "SC Inlawuxh teʼ, teʼ s Teʼej",
+  "examples": [
+    {
+      "example_maya": "Te mexhati watxʼ kawxi, lawuxhteʼ ayok yin",
+      "example_spa": "La mesa está bien hecha, tiene tarugo de madera",
+      "dialect": null
+    }
+  ],
+  "uuid": "e61f2a5b-dad1-44be-b1e8-f80d7695473c"
+}

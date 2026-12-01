@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jaqʼxi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rebuznar",
+  "definitionDialect": "Español",
+  "additional_text": "vi Chi jaqʼxi t //Jaqʼx// t Jaqʼ",
+  "examples": [
+    {
+      "example_maya": "No wuro chi jaqʼxi no yuj taqintial",
+      "example_spa": "El burro rebuzna, por la sed",
+      "dialect": null
+    }
+  ],
+  "uuid": "96bda0e4-68aa-4ec9-ae29-70df3bf3b23f"
+}

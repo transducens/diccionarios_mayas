@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jʼaaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sí",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "PartAfirm",
+  "examples": [
+    {
+      "example_maya": "¿Chachtoj mulnajil wetoq yekal? Kinchi bʼay naq Luin: jʼaaʼ xhi naq",
+      "example_spa": "Le pregunté a Pedro: ¿Se va conmigo a trabajar mañana? _ Sí me dijo él",
+      "dialect": null
+    }
+  ],
+  "uuid": "47b8d8d6-dfac-4c92-aaf5-40076c52c7fc"
+}

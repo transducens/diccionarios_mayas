@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chukil",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Punta",
+  "definitionDialect": "general",
+  "additional_text": "ssp Sinón tzʼupil Sinón kasil (Sol) Chuk",
+  "examples": [
+    {
+      "example_maya": "Max el schukil chon te awbʼal",
+      "example_spa": "La punta de la macana se quebró",
+      "dialect": null
+    }
+  ],
+  "uuid": "9c1d911b-b33a-43a9-bb35-dafb3af650d5"
+}

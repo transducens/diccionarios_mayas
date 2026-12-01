@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jaqʼej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Jaqʼeʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Besar una imagen o tierra",
+  "definitionDialect": "Español",
+  "additional_text": "vt Chinjaqʼej, chinjaqʼwi, jaqʼoj t Jaqʼ",
+  "examples": [
+    {
+      "example_maya": "Max injaqʼej cham kurus",
+      "example_spa": "Besé la Santa Cruz",
+      "dialect": null
+    }
+  ],
+  "uuid": "ea2fc96e-3732-4d7e-884c-86c378541fcb"
+}

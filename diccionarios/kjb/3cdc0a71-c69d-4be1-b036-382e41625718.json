@@ -1,0 +1,19 @@
+{
+  "entryWord": "Wonitej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Txonom wonitej",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": "Qʼoxqʼom",
+  "altEntryWordDialect2": "Sol",
+  "definition": "Sombrero Vendedor de sombreros",
+  "definitionDialect": "",
+  "additional_text": "sqs Inwonit, txʼan, noʼ sas Sinón",
+  "examples": [
+    {
+      "example_maya": "Xiwil txʼan wonitej chi txon cham Matin",
+      "example_spa": "Don Mateo vende muchos sombreros",
+      "dialect": null
+    }
+  ],
+  "uuid": "3cdc0a71-c69d-4be1-b036-382e41625718"
+}

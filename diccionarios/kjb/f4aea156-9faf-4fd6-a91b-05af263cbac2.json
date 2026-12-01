@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chakʼbʼej, chakʼbʼejal",
+  "entryWordDialect": null,
+  "altEntryWord": "Inchakʼbʼej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chʼen",
+  "altEntryWordDialect2": null,
+  "definition": "Herramienta hecha en herrería",
+  "definitionDialect": "general",
+  "additional_text": "SInv Lo machucado s //Chakʼbʼej// T Chakʼ",
+  "examples": [
+    {
+      "example_maya": "Chʼen machit chakʼbʼejal chʼen",
+      "example_spa": "El machete es una herramienta hecha en herrería",
+      "dialect": null
+    }
+  ],
+  "uuid": "f4aea156-9faf-4fd6-a91b-05af263cbac2"
+}

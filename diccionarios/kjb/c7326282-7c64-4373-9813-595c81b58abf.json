@@ -1,0 +1,19 @@
+{
+  "entryWord": "Setan yayji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Está redondo, círculo",
+  "definitionDialect": "esp",
+  "additional_text": "P Chinsetbʼaj, chi setayi, chi ay setanoq P Set",
+  "examples": [
+    {
+      "example_maya": "Toxa kʼal setan yayji te maqil aʼ ukʼbʼalaʼ",
+      "example_spa": "La tapadera del pozo está muy redonda",
+      "dialect": null
+    }
+  ],
+  "uuid": "c7326282-7c64-4373-9813-595c81b58abf"
+}

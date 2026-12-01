@@ -1,0 +1,19 @@
+{
+  "entryWord": "Uuu, uuu",
+  "entryWordDialect": null,
+  "altEntryWord": "Aaa, aaa",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "xhaa, xhaa",
+  "altEntryWordDialect2": null,
+  "definition": "(grito para asustar a los pájaros o gavilanes que comen milpa)",
+  "definitionDialect": "general",
+  "additional_text": "Af Epa, epa Sinón Sinón",
+  "examples": [
+    {
+      "example_maya": "Uuu, uuu xhi naqilom awal",
+      "example_spa": "El que cuida la milpa está gritando",
+      "dialect": null
+    }
+  ],
+  "uuid": "e5620c15-319c-4afc-ab07-e755550c6737"
+}

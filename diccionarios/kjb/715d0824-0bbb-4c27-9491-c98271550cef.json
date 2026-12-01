@@ -1,0 +1,24 @@
+{
+  "entryWord": "Txawan yayji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Txawkixtaq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Txawan ajoq",
+  "altEntryWordDialect2": null,
+  "definition": "Alto y seco: persona, árbol o rama sin hojas Muchas ramas secas, personas o muebles altos Tirada rama, patas arriba: persona o mueble Muy blanca, canche: persona",
+  "definitionDialect": "",
+  "additional_text": "p Chintxawbʼaj, Chi txawayi Chi ay txawanoq PPl PD Saqtxawinaq Adj PT Txaw",
+  "examples": [
+    {
+      "example_maya": "Toxa kʼal txawan yayji max yun stel jun xhilatiʼ",
+      "example_spa": "Esta silla quedó muy alta",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chi ay txawnajoq",
+      "example_spa": "Ver caer un ave de patas largas o ramas secas",
+      "dialect": null
+    }
+  ],
+  "uuid": "715d0824-0bbb-4c27-9491-c98271550cef"
+}

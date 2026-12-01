@@ -1,0 +1,19 @@
+{
+  "entryWord": "Sik yabʼil",
+  "entryWordDialect": null,
+  "altEntryWord": "utx",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Ilyaʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Paludismo",
+  "definitionDialect": "esp",
+  "additional_text": "sms Insik yabʼil, noʼ Sinón",
+  "examples": [
+    {
+      "example_maya": "Max yabʼan inmam yuj sik yabʼil",
+      "example_spa": "Mi papá se enfermó de paludismo",
+      "dialect": null
+    }
+  ],
+  "uuid": "30127da9-cb53-4269-8a7f-85f7fca7424c"
+}

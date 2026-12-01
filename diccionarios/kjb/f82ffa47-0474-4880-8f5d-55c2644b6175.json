@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼixlaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Espinero, lugar con muchas espinas",
+  "definitionDialect": "general",
+  "additional_text": "PPL Txʼotxʼ s Kʼix",
+  "examples": [
+    {
+      "example_maya": "Bʼay jun akʼaltuʼ, kʼixlaq yekʼi",
+      "example_spa": "En ese llano hay muchas espinas",
+      "dialect": null
+    }
+  ],
+  "uuid": "f82ffa47-0474-4880-8f5d-55c2644b6175"
+}

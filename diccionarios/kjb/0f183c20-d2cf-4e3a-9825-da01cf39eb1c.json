@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼeqbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "bʼeqbʼalej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Lazo con mecapal",
+  "definitionDialect": "Spanish",
+  "additional_text": "SInstr Inbʼeqbʼal, txʼan s //Bʼeqbʼal// T Bʼeq",
+  "examples": [
+    {
+      "example_maya": "Max sman ebʼ naq jun sbʼeqbʼal bʼay txombʼal",
+      "example_spa": "Ellos compraron un lazo de carga en el mercado",
+      "dialect": null
+    }
+  ],
+  "uuid": "0f183c20-d2cf-4e3a-9825-da01cf39eb1c"
+}

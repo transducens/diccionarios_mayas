@@ -1,0 +1,19 @@
+{
+  "entryWord": "Abʼlej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Abʼle",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Probar, Saborear, tocar una tela para ver la calidad",
+  "definitionDialect": "",
+  "additional_text": "vt Chi wabʼlej, abʼlebʼil vt st Abʼ",
+  "examples": [
+    {
+      "example_maya": "Abʼlej no chibʼejtu ta tol mayal taj noʼ",
+      "example_spa": "Pruebe la carne para ver si ya está cocida",
+      "dialect": null
+    }
+  ],
+  "uuid": "081b1b08-6094-4dca-a5ed-64fd362b4466"
+}

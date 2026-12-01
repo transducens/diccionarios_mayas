@@ -1,0 +1,24 @@
+{
+  "entryWord": "Ropilej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Capixay (traje típico)",
+  "definitionDialect": "General",
+  "additional_text": "sqs Inropil, noʼ Sinón yal kanal Pichilej",
+  "examples": [
+    {
+      "example_maya": "Max nikʼchaj no inropil",
+      "example_spa": "Mi capixay se rompió",
+      "dialect": null
+    },
+    {
+      "example_maya": "sc Kanal ropilej",
+      "example_spa": "Baile de capixay sc",
+      "dialect": "Eul."
+    }
+  ],
+  "uuid": "ec5842d4-4ab1-487d-8290-9f05d253f3fa"
+}

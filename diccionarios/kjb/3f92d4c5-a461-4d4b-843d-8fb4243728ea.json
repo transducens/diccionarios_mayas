@@ -1,0 +1,19 @@
+{
+  "entryWord": "Matxteneʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Matxtenej",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tocar cosas con los ojos cerrados a tientas",
+  "definitionDialect": "general",
+  "additional_text": "VT Chinmatxteneʼ Var",
+  "examples": [
+    {
+      "example_maya": "Yet qʼeqqʼinal kʼam chi uj kobʼeyi, tol chi komatxtene kobʼe",
+      "example_spa": "En la obscuridad solo a tientas no podemos caminar",
+      "dialect": null
+    }
+  ],
+  "uuid": "3f92d4c5-a461-4d4b-843d-8fb4243728ea"
+}

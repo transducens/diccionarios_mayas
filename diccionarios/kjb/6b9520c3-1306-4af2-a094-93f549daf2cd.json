@@ -1,0 +1,19 @@
+{
+  "entryWord": "Taji",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Chicotear, pegar",
+  "definitionDialect": "es",
+  "additional_text": "vi Chi maqʼlaytajoq",
+  "examples": [
+    {
+      "example_maya": "Txekel mak ay yet jun unin chi maqʼlay tajtuʼ",
+      "example_spa": "A saber de quién será ese niño que le están pegando",
+      "dialect": null
+    }
+  ],
+  "uuid": "6b9520c3-1306-4af2-a094-93f549daf2cd"
+}

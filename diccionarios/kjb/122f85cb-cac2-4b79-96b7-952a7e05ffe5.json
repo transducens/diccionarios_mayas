@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txabʼin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Día del Calendario Maya",
+  "definitionDialect": "Español",
+  "additional_text": "s Cham s Txabʼin",
+  "examples": [
+    {
+      "example_maya": "Ewi, tol txabʼin cham",
+      "example_spa": "Ayer fue un día del calendario maya",
+      "dialect": null
+    }
+  ],
+  "uuid": "122f85cb-cac2-4b79-96b7-952a7e05ffe5"
+}

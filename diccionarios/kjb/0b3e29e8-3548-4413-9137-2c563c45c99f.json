@@ -1,0 +1,19 @@
+{
+  "entryWord": "Taxbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Vado",
+  "definitionDialect": "Spanish",
+  "additional_text": "SLoc T Tax",
+  "examples": [
+    {
+      "example_maya": "Max inʼekʼteq bʼay taxbʼal",
+      "example_spa": "Yo crucé el río por el vado",
+      "dialect": null
+    }
+  ],
+  "uuid": "0b3e29e8-3548-4413-9137-2c563c45c99f"
+}

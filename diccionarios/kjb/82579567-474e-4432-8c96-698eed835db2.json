@@ -1,0 +1,24 @@
+{
+  "entryWord": "Uqubʼixi",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hace siete días, hace una semana pasada",
+  "definitionDialect": "General",
+  "additional_text": "AdvT NumT Uq (Eul)",
+  "examples": [
+    {
+      "example_maya": "Uqubʼixi, maj inbʼet konobʼ",
+      "example_spa": "No fui al pueblo la semana pasada",
+      "dialect": null
+    },
+    {
+      "example_maya": "Uqubʼixi tax max yaqʼ kan nabʼ",
+      "example_spa": "Hace siete días, hace una semana",
+      "dialect": null
+    }
+  ],
+  "uuid": "82579567-474e-4432-8c96-698eed835db2"
+}

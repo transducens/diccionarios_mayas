@@ -1,0 +1,19 @@
+{
+  "entryWord": "Piltis",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Molleja",
+  "definitionDialect": "general",
+  "additional_text": "SInv Inpiltis, noʼ PS Pil",
+  "examples": [
+    {
+      "example_maya": "Ix unin max chiaytoq ix no piltis",
+      "example_spa": "La niña se comió la molleja",
+      "dialect": null
+    }
+  ],
+  "uuid": "bc8ea210-1aef-488d-8a03-54e8fb4dbf99"
+}

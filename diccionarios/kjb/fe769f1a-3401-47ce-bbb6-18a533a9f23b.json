@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lues",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Iwes",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Presumido, creído",
+  "definitionDialect": "Español",
+  "additional_text": "Adj Luesal Var Adj Lues",
+  "examples": [
+    {
+      "example_maya": "Cham Mekel kawal lues cham",
+      "example_spa": "El señor Miguel es muy creído",
+      "dialect": "Eul."
+    }
+  ],
+  "uuid": "fe769f1a-3401-47ce-bbb6-18a533a9f23b"
+}

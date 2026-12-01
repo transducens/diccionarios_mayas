@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lebʼnetoq",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Contagiar de manchas blancas a otra persona",
+  "definitionDialect": "general",
+  "additional_text": "vT Chinlebʼnetoq, lebʼnebʼiltoq",
+  "examples": [
+    {
+      "example_maya": "Max slebʼnetoq jun ix insat yuj tol max intxʼema",
+      "example_spa": "Me contagió de manchas en la cara una mujer porque la insulté",
+      "dialect": null
+    }
+  ],
+  "uuid": "05bac531-d45a-4fb0-a278-ec0d7738b388"
+}

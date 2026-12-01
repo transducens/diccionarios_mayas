@@ -1,0 +1,49 @@
+{
+  "entryWord": "Tzet",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Qué, cómo",
+  "definitionDialect": "",
+  "additional_text": "Part Part Part Part Part Part Part",
+  "examples": [
+    {
+      "example_maya": "¿Tzet chi al ayin?",
+      "example_spa": "¿Qué me decís?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kʼam tzet",
+      "example_spa": "No hay nada",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kʼam tzet chi yalaʼ",
+      "example_spa": "No hay de que, de nada, no dice nada",
+      "dialect": null
+    },
+    {
+      "example_maya": "¿Tzetyetal ay?",
+      "example_spa": "¿Qué hay?",
+      "dialect": null
+    },
+    {
+      "example_maya": "¿Tzet yuj?",
+      "example_spa": "¿Por qué?",
+      "dialect": null
+    },
+    {
+      "example_maya": "¿Tzetbʼil?",
+      "example_spa": "¿Cómo, de qué modo?",
+      "dialect": null
+    },
+    {
+      "example_maya": "¿Tzet utbʼil?",
+      "example_spa": "¿cómo?",
+      "dialect": null
+    }
+  ],
+  "uuid": "6a93d5e2-802a-4708-8da8-8e61d0ade767"
+}

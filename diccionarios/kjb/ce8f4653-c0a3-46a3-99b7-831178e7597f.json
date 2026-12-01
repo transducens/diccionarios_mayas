@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txuyan yeji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Txuyan yayji",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": "Txuy",
+  "altEntryWordDialect2": null,
+  "definition": "Ampollado Hinchado",
+  "definitionDialect": "general",
+  "additional_text": "p Chi txuyayi var",
+  "examples": [
+    {
+      "example_maya": "Ay jun inqabʼ toxa kʼal txuyan yej smal yuj spojowal",
+      "example_spa": "Tengo una mano que está hinchada",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "ce8f4653-c0a3-46a3-99b7-831178e7597f"
+}

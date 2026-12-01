@@ -1,0 +1,24 @@
+{
+  "entryWord": "Kabʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Dos cosas Abeja (Eul) Panela (Sol) Rapadura",
+  "definitionDialect": "",
+  "additional_text": "SInv Inkabʼ, noʼ teʼ NúmOrd Skabʼ Segundo AdvT Kabʼej Pasado mañana AdvT Kabʼji Anteayer NúmDist Kabʼkabʼil De dos en dos vi Kabʼkonan Desconfiar, disgustarse, indeciso SInv Ixkabʼ Cera de abeja sc Snoal kabʼ, snoal aqan (Sol) Abeja sc Wayubʼ kabʼ (swayubʼ aqan, Sol) Colmena, panal sc Yalkabʼ Miel de abeja NúmCard Kawinaq Cuarenta NúmCard Oyebʼ skawinaq Veinticinco Sinón aqan (Sol) NúmCard Kawinaq Cuarenta",
+  "examples": [
+    {
+      "example_maya": "Max inlo kabʼ patej",
+      "example_spa": "Me comí dos tortillas",
+      "dialect": null
+    },
+    {
+      "example_maya": "Max inskis jun kabʼ",
+      "example_spa": "Me picó una abeja",
+      "dialect": null
+    }
+  ],
+  "uuid": "7426801b-9437-434f-abc7-e4766465e4fc"
+}

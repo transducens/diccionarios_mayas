@@ -1,0 +1,19 @@
+{
+  "entryWord": "Saq kʼix",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cardosanto, zarzamora",
+  "definitionDialect": "general",
+  "additional_text": "SMS Insaq kʼix, an, teʼ Adj Saq",
+  "examples": [
+    {
+      "example_maya": "Ay te saq kʼix xol chʼen",
+      "example_spa": "Entre las piedras hay mucho cardosanto",
+      "dialect": null
+    }
+  ],
+  "uuid": "fc1d0349-9a50-4a76-81bb-2a4402039dd2"
+}

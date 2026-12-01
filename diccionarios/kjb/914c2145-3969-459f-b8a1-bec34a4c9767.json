@@ -1,0 +1,24 @@
+{
+  "entryWord": "Wan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Clasificador numérico para personas",
+  "definitionDialect": "Español",
+  "additional_text": "CLN PartInt CLN Wan",
+  "examples": [
+    {
+      "example_maya": "Ay kawan unin chi xubʼli",
+      "example_spa": "Dos niños están silbando",
+      "dialect": null
+    },
+    {
+      "example_maya": "¿Jaywan?",
+      "example_spa": "¿Cuántas personas?",
+      "dialect": null
+    }
+  ],
+  "uuid": "914c2145-3969-459f-b8a1-bec34a4c9767"
+}

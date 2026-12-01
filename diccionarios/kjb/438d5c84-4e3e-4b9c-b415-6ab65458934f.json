@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tuxibʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Akʼun",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "akʼum",
+  "altEntryWordDialect2": "Sol",
+  "definition": "Ionicute, cebollín",
+  "definitionDialect": "General",
+  "additional_text": "SInv Intuxibʼ, an SP Tux Akʼun (akʼum, Sol)",
+  "examples": [
+    {
+      "example_maya": "Xiwil an tuxibʼ xol awal",
+      "example_spa": "Entre la milpa hay mucho cebollín",
+      "dialect": null
+    }
+  ],
+  "uuid": "438d5c84-4e3e-4b9c-b415-6ab65458934f"
+}

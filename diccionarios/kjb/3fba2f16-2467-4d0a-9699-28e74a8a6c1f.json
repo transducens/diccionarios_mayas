@@ -1,0 +1,19 @@
+{
+  "entryWord": "Taji",
+  "entryWordDialect": null,
+  "altEntryWord": "Tajnaq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cocer Madurar frutas Maduro, cocido",
+  "definitionDialect": "es",
+  "additional_text": "vi Chi taji, aqʼ tajoq ParticP l Taj",
+  "examples": [
+    {
+      "example_maya": "Lañan taj no chibʼej yul xij",
+      "example_spa": "La carne se está cociendo en la olla",
+      "dialect": null
+    }
+  ],
+  "uuid": "3fba2f16-2467-4d0a-9699-28e74a8a6c1f"
+}

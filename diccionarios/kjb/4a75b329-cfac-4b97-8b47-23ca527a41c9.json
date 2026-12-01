@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kupuʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Chinkupuʼ, chinkupwi, kupoj",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Enrollar",
+  "definitionDialect": "Spanish",
+  "additional_text": "VT var kupajoq VT Kup",
+  "examples": [
+    {
+      "example_maya": "Matin, jun txʼantiʼ tol chakupuʼ",
+      "example_spa": "Mateo, enrollá esa pita",
+      "dialect": null
+    }
+  ],
+  "uuid": "4a75b329-cfac-4b97-8b47-23ca527a41c9"
+}

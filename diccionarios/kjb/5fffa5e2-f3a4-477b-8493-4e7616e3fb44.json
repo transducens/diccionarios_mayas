@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jinxi",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chi jinxi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer ruido al moler granos tostados",
+  "definitionDialect": "General",
+  "additional_text": "vi //Jinx// i Jin i",
+  "examples": [
+    {
+      "example_maya": "Ix Anixh chi jinxi xim taqin ixim sbʼeon ix",
+      "example_spa": "Ana hace ruido al moler el maíz",
+      "dialect": null
+    }
+  ],
+  "uuid": "5fffa5e2-f3a4-477b-8493-4e7616e3fb44"
+}

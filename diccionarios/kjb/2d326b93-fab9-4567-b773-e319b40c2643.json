@@ -1,0 +1,19 @@
+{
+  "entryWord": "Maqʼotaneʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Somatar, aporrear, pegar",
+  "definitionDialect": "General",
+  "additional_text": "vt Chinmaqʼotaneʼ",
+  "examples": [
+    {
+      "example_maya": "Yobʼ chi komaqʼotane jichín, tol chonkʼabʼkʼonaj yuj",
+      "example_spa": "No es bueno somatar la espalda, tartamudeamos",
+      "dialect": null
+    }
+  ],
+  "uuid": "2d326b93-fab9-4567-b773-e319b40c2643"
+}

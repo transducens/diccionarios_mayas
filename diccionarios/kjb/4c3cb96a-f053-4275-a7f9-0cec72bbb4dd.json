@@ -1,0 +1,19 @@
+{
+  "entryWord": "Wel",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Welkaxh",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Weluk",
+  "altEntryWordDialect2": null,
+  "definition": "Arbol de madera suave y hojas brillosas Manuel, Manuela",
+  "definitionDialect": "Español",
+  "additional_text": "SInv/N Inwel, teʼ, naq, ix var var ST Wel var Nel",
+  "examples": [
+    {
+      "example_maya": "Te welolan yul steal teʼ",
+      "example_spa": "Ese tipo de árbol tiene hoyo al centro",
+      "dialect": null
+    }
+  ],
+  "uuid": "4c3cb96a-f053-4275-a7f9-0cec72bbb4dd"
+}

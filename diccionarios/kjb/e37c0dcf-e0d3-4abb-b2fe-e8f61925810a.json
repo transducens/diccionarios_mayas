@@ -1,0 +1,24 @@
+{
+  "entryWord": "Chotbʼaʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Chotbʼej",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sentar a otro",
+  "definitionDialect": "general",
+  "additional_text": "vt Chotbʼebʼil Var",
+  "examples": [
+    {
+      "example_maya": "Chotbʼaj naq eqʼom sat txʼat yanta chi slo junaq spat",
+      "example_spa": "Sentá al enfermo en la cama talvez coma una tortilla",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chotbʼa kan ay naq unin yul schem yabʼan chachlowe",
+      "example_spa": "Deje sentado al nene en su silla mientras usted come",
+      "dialect": null
+    }
+  ],
+  "uuid": "e37c0dcf-e0d3-4abb-b2fe-e8f61925810a"
+}

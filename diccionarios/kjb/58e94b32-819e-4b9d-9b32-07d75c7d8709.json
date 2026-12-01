@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kankan",
+  "entryWordDialect": null,
+  "altEntryWord": "kankantaq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "De cuatro en cuatro",
+  "definitionDialect": "Español",
+  "additional_text": "NúmDist Sinón Núm Kan",
+  "examples": [
+    {
+      "example_maya": "Ayexti kankan chi yun eyeltoq yina",
+      "example_spa": "Ustedes pueden salir de cuatro en cuatro",
+      "dialect": null
+    }
+  ],
+  "uuid": "58e94b32-819e-4b9d-9b32-07d75c7d8709"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jatxotaneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Chinjatxotaneʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rascarse el cuerpo por alguna picazón",
+  "definitionDialect": "general",
+  "additional_text": "VT T //Jatxotane// Var Jatxobʼtanej (Eul)",
+  "examples": [
+    {
+      "example_maya": "Manchaq ajatxotane ayas, ta kʼamaq oq uninbʼitoq",
+      "example_spa": "No te rasqués la herida, se te va a infectar",
+      "dialect": null
+    }
+  ],
+  "uuid": "1309155e-dff2-4f38-80b5-4e173861e998"
+}

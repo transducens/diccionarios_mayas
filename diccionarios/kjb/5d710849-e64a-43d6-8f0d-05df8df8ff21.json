@@ -1,0 +1,19 @@
+{
+  "entryWord": "Abʼak",
+  "entryWordDialect": null,
+  "altEntryWord": "Kʼual txaj",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Día del calendario Qʼanjobʼal Maya",
+  "definitionDialect": "",
+  "additional_text": "snp Cham sTit Abʼ",
+  "examples": [
+    {
+      "example_maya": "Yet skʼual cham abʼakti atu max aljiq inkʼajol",
+      "example_spa": "Hoy, en este día del calendario Maya, nació mi hijo",
+      "dialect": null
+    }
+  ],
+  "uuid": "5d710849-e64a-43d6-8f0d-05df8df8ff21"
+}

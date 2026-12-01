@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ixnam",
+  "entryWordDialect": null,
+  "altEntryWord": "Wixnam",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "xal",
+  "altEntryWordDialect2": "Eul",
+  "definition": "Anciana Pollita Tatarabuela, bisabuela, abuelita Señora",
+  "definitionDialect": "",
+  "additional_text": "SInv //Ixnam// SCl Txutx ixnam Yal ixnam sc Ixnamil ix Ix s Nam",
+  "examples": [
+    {
+      "example_maya": "Ewi max muqay jun xal, (xala Sol) ixnam",
+      "example_spa": "Ayer enterraron a una anciana",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "a60031f6-dbab-4fba-8137-4b8377d6173e"
+}

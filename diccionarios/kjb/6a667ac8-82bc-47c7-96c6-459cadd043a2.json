@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kokʼpolneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Descuartizar, hacer en pedazos",
+  "definitionDialect": "general",
+  "additional_text": "VT Kokʼpolnebʼil Var Kokʼpolnej (Eul)",
+  "examples": [
+    {
+      "example_maya": "Mak max kokʼpolnentoq spiʼxil inxanabʼ?",
+      "example_spa": "Quién hizo en pedazos la correa de mi caite?",
+      "dialect": null
+    }
+  ],
+  "uuid": "6a667ac8-82bc-47c7-96c6-459cadd043a2"
+}

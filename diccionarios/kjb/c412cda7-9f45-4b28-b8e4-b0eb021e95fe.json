@@ -1,0 +1,19 @@
+{
+  "entryWord": "Karanao",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Granadilla",
+  "definitionDialect": "general",
+  "additional_text": "SInv Inkaranao, an Sinón txʼan Granada",
+  "examples": [
+    {
+      "example_maya": "Yekal chintoj bʼixoj karanao",
+      "example_spa": "Mañana voy a cortar granadillas",
+      "dialect": null
+    }
+  ],
+  "uuid": "c412cda7-9f45-4b28-b8e4-b0eb021e95fe"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼubʼeʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Kubʼej",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Guardar",
+  "definitionDialect": "General",
+  "additional_text": "VT Chinkʼubʼeʼ Guardar Var",
+  "examples": [
+    {
+      "example_maya": "Kʼubʼe aj jabʼ kotumin ti txo wixal",
+      "example_spa": "Esposa, guardá este nuestro dinero",
+      "dialect": null
+    }
+  ],
+  "uuid": "8271ff5f-ad2f-427f-a7e9-b78d3e184f50"
+}

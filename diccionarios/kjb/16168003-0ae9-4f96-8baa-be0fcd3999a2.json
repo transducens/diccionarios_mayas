@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lupupi",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "tzʼapapi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Aguda: punta, puntiagudo",
+  "definitionDialect": "Español",
+  "additional_text": "VAf Slupupial, chi lupupi Sinón P Lup",
+  "examples": [
+    {
+      "example_maya": "Ay jun inkuchulu toxa kʼal chi lupupi stxam",
+      "example_spa": "Tengo un cuchillo muy puntiagudo",
+      "dialect": "Eul."
+    }
+  ],
+  "uuid": "16168003-0ae9-4f96-8baa-be0fcd3999a2"
+}

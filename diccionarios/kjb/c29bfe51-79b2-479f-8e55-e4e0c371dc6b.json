@@ -1,0 +1,19 @@
+{
+  "entryWord": "Cheqaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mandar o enviar",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "vt Chincheqaʼ, chincheqwi, cheqbʼil, cheqoj t Cheq",
+  "examples": [
+    {
+      "example_maya": "Chacheq ul al-lay ayin ta tol jichan chonmulnaji",
+      "example_spa": "Me mandas a avisar si vamos a trabajar",
+      "dialect": null
+    }
+  ],
+  "uuid": "c29bfe51-79b2-479f-8e55-e4e0c371dc6b"
+}

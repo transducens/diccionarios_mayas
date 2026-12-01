@@ -1,0 +1,19 @@
+{
+  "entryWord": "Elwani",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chinʼelwani",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Disfrazarse Persona disfrazada, persona muy chistosa",
+  "definitionDialect": "General",
+  "additional_text": "VI Adj Elawtaq IA El",
+  "examples": [
+    {
+      "example_maya": "Yet qʼin, ay anima peqʼ yelwani",
+      "example_spa": "Para las fiestas hay gente que le gusta disfrazarse",
+      "dialect": "Eul."
+    }
+  ],
+  "uuid": "861c2754-36e8-4c4a-8d44-7fc09e326cbf"
+}

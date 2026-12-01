@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chilej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chileʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "Chinchilej",
+  "altEntryWordDialect2": null,
+  "definition": "Probar el sabor de la comida Probar el cocimiento",
+  "definitionDialect": "",
+  "additional_text": "vT vT //Chilej// (Eul) T Chi",
+  "examples": [
+    {
+      "example_maya": "Chilejto an itajtuʼ, ta mayal taj an",
+      "example_spa": "Pruebe la hierba para ver si ya está cocida",
+      "dialect": null
+    }
+  ],
+  "uuid": "9f59885b-9ad9-466b-b287-f963ef7534b4"
+}

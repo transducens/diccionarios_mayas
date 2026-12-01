@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼoybʼaj",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chinbʼoybʼaj",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Calentar pañales con fuego",
+  "definitionDialect": "",
+  "additional_text": "vt P Bʼoy",
+  "examples": [
+    {
+      "example_maya": "Ix unin lanan sbʼoybʼan ix sbʼal naq koneneʼ",
+      "example_spa": "La niña caliente el pañal de nuestro nene",
+      "dialect": null
+    }
+  ],
+  "uuid": "0298321f-d30c-4dfb-b1dd-e2eee1fdee8f"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jekojal",
+  "entryWordDialect": null,
+  "altEntryWord": "Jekojalil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Fiado",
+  "definitionDialect": "Spanish",
+  "additional_text": "SV",
+  "examples": [
+    {
+      "example_maya": "Yin jekojal max toj no txitam",
+      "example_spa": "Dieron fiado el cerdo",
+      "dialect": null
+    }
+  ],
+  "uuid": "cf3f5322-dea9-441a-bb46-eae41da50805"
+}

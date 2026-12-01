@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jutxutx",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Juego o juguete que consiste en una tabla o palo para resbalarse (resbaladero)",
+  "definitionDialect": "",
+  "additional_text": "SInv Injutxutx teʼ Jutx",
+  "examples": [
+    {
+      "example_maya": "Ebʼ naq unin chi saqchi ebʼ naq yetoq te jutxutx",
+      "example_spa": "Los niños juegan con el resbaladero",
+      "dialect": null
+    }
+  ],
+  "uuid": "3b9c8582-6ad1-4832-bf78-e7ddc20a7ca1"
+}

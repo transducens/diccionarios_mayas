@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jubʼutaneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Chinjubʼutaneʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mover las alas volando, aletear volando",
+  "definitionDialect": "General",
+  "additional_text": "VT //Jubʼutane// T Var",
+  "examples": [
+    {
+      "example_maya": "No joj chi sjubʼutane no xikʼ yet chi toj no kan",
+      "example_spa": "El cuervo mueve mucho las alas al volar",
+      "dialect": null
+    }
+  ],
+  "uuid": "6a0e37c1-6d42-44b1-9678-e69ebec5e482"
+}

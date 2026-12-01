@@ -1,0 +1,19 @@
+{
+  "entryWord": "Almu",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Almud de diez libras",
+  "definitionDialect": "",
+  "additional_text": "Med Walmu, teʼ Al",
+  "examples": [
+    {
+      "example_maya": "Yekal chi toj inman kabʼoq almu wixim",
+      "example_spa": "Mañana me voy a comprar dos almud de maíz",
+      "dialect": null
+    }
+  ],
+  "uuid": "7df8b381-a7e0-4fc3-ab48-1f1c2f5567d7"
+}

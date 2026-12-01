@@ -1,0 +1,19 @@
+{
+  "entryWord": "Loji",
+  "entryWordDialect": null,
+  "altEntryWord": "Chi loji",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ser comestible frutas, o granos",
+  "definitionDialect": "general",
+  "additional_text": "VI VT Lo",
+  "examples": [
+    {
+      "example_maya": "Jun sat teti chi loji",
+      "example_spa": "Esta fruta es comestible",
+      "dialect": null
+    }
+  ],
+  "uuid": "366ee0ff-2253-42a7-91b8-e40b04441eb6"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kawbʼitzʼinaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Duro, como masa, lodo, etc Callado, no habla mucho",
+  "definitionDialect": "general",
+  "additional_text": "Adj Chi kawbʼitzʼiloq Kaw",
+  "examples": [
+    {
+      "example_maya": "Kawbʼitzʼinaq ixim kawej yuj kʼam yal ixim",
+      "example_spa": "La masa está dura por falta de agua",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "befd0fd6-2ec5-4265-8af5-3bdb7189bbad"
+}

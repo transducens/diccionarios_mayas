@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chotobʼtanej",
+  "entryWordDialect": null,
+  "altEntryWord": "chototaneʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "chotobʼtanebʼil",
+  "altEntryWordDialect2": null,
+  "definition": "Sentar varias veces a alguien",
+  "definitionDialect": "General",
+  "additional_text": "vt Chinchotobʼtanej, VT //Chotobʼtane// Chotp",
+  "examples": [
+    {
+      "example_maya": "Chi chotobʼtanej ay naq eqʼom yibʼan stxʼat",
+      "example_spa": "Se sienta al enfermo varias veces en su cama",
+      "dialect": null
+    }
+  ],
+  "uuid": "428b66cc-d936-4cf4-ae0e-7aeb1ccaea37"
+}

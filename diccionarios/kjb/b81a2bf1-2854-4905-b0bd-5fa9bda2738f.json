@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yamita, yamta",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tal vez, quizás",
+  "definitionDialect": "Part.",
+  "additional_text": "Sinón teqan",
+  "examples": [
+    {
+      "example_maya": "Yamita oq pet jay inmam",
+      "example_spa": "Tal vez venga temprano mi papá",
+      "dialect": null
+    }
+  ],
+  "uuid": "b81a2bf1-2854-4905-b0bd-5fa9bda2738f"
+}

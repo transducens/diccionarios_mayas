@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ekʼjabʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Viaje, paseo",
+  "definitionDialect": "",
+  "additional_text": "sv Wekʼjabʼil vi //Ekʼjabʼ//",
+  "examples": [
+    {
+      "example_maya": "Tol chintoj yin ekʼjabʼil Xelajubʼ yekal",
+      "example_spa": "Mañana me voy de viaje a Quetzaltenango",
+      "dialect": null
+    }
+  ],
+  "uuid": "6a189c18-fa41-457b-a095-f5a89a676fcf"
+}

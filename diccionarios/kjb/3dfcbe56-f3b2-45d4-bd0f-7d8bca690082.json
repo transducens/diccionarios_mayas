@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼitbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estilo o manera de cantar",
+  "definitionDialect": "general",
+  "additional_text": "sInv Inbʼitbʼal s Bʼit",
+  "examples": [
+    {
+      "example_maya": "Inbʼitbʼal kʼaltaʼa kʼam chi uj inkʼexon yul innuqʼ",
+      "example_spa": "Yo canto así, ya no puedo cambiar mi voz",
+      "dialect": null
+    }
+  ],
+  "uuid": "3dfcbe56-f3b2-45d4-bd0f-7d8bca690082"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ichneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Enchilar la comida a otra persona",
+  "definitionDialect": "General",
+  "additional_text": "VT Chi wichneʼ, ichnebʼil",
+  "examples": [
+    {
+      "example_maya": "Max yichneʼtoq ix txutxʼej slobʼej naq unin",
+      "example_spa": "La mamá le enchiló la comida al niño",
+      "dialect": null
+    }
+  ],
+  "uuid": "2a3d3165-4828-4e6c-8449-f0d838f51d84"
+}

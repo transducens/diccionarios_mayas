@@ -1,0 +1,19 @@
+{
+  "entryWord": "Icham alkal",
+  "entryWordDialect": null,
+  "altEntryWord": "ajtxaj alkal txaj",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cofrade Alcalde rezador",
+  "definitionDialect": "General",
+  "additional_text": "SCL Wicham alkal, cham Sinón ajtxaj alkal txaj",
+  "examples": [
+    {
+      "example_maya": "Max toj cham icham alkal txajloq sjolom witz",
+      "example_spa": "El señor cofrade se fue a rezar al cerro",
+      "dialect": null
+    }
+  ],
+  "uuid": "ab9ae5eb-d18e-4b0f-94e5-f1b376916189"
+}

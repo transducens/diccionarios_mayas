@@ -1,0 +1,28 @@
+{
+  "entryWord": "Chon Chonej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chon witz",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Chon yiximal qʼabʼej",
+  "altEntryWordDialect2": null,
+  "definition": [
+    {
+      "text": "Punta de cosas o plantas",
+      "dialect": "Español"
+    },
+    {
+      "text": "Punta de cerro, cúspide",
+      "dialect": "Español"
+    }
+  ],
+  "definitionDialect": "Español",
+  "additional_text": "sqs Inchon, schonal, an, teʼ sr sr yiximal",
+  "examples": [
+    {
+      "example_maya": "An chonej yet an intaj manxa schijulinaqloq schiji",
+      "example_spa": "La punta de las hierbas son sabrosas",
+      "dialect": null
+    }
+  ],
+  "uuid": "4160ccd9-e426-40d3-86c8-c5e31267b869"
+}

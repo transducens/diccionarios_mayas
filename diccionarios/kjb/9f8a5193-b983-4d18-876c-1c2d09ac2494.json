@@ -1,0 +1,19 @@
+{
+  "entryWord": "Iqej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cumplir Honrar, respetar, obedecer",
+  "definitionDialect": "General",
+  "additional_text": "vt Chi wiqej, Iqebʼil",
+  "examples": [
+    {
+      "example_maya": "Naq unin chi yiqej naq tzet chi yal smam",
+      "example_spa": "El niño le obedece a sus",
+      "dialect": null
+    }
+  ],
+  "uuid": "9f8a5193-b983-4d18-876c-1c2d09ac2494"
+}

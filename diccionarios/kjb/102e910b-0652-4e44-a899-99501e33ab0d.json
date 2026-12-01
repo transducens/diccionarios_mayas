@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tojlenej, tojlonej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Tojlenebʼil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pagar Enderezar",
+  "definitionDialect": "General",
+  "additional_text": "vt Tojlenej, tojlonej, tojlenebʼil si Toj",
+  "examples": [
+    {
+      "example_maya": "Ix ix maj tojlonej ix te on bʼay ix Katal",
+      "example_spa": "La mujer no le pagó el aguacate a Catarina",
+      "dialect": null
+    }
+  ],
+  "uuid": "102e910b-0652-4e44-a899-99501e33ab0d"
+}

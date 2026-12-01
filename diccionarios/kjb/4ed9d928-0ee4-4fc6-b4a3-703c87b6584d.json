@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼum, tzʼumej",
+  "entryWordDialect": null,
+  "altEntryWord": "Sokil",
+  "altEntryWordDialect": "sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Zalea, pelo de carnero, Cuero de ovejas Chicote",
+  "definitionDialect": "General",
+  "additional_text": "sos Intzʼum, noʼ sinón s Tzʼum",
+  "examples": [
+    {
+      "example_maya": "No txʼiʼ, max kʼuxtoq no tzʼum",
+      "example_spa": "El perro se comió el cuero",
+      "dialect": null
+    }
+  ],
+  "uuid": "4ed9d928-0ee4-4fc6-b4a3-703c87b6584d"
+}

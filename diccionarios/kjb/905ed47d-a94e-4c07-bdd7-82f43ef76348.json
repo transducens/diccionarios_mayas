@@ -1,0 +1,19 @@
+{
+  "entryWord": "Serakeneya",
+  "entryWordDialect": null,
+  "altEntryWord": "Insérakeneya",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "an",
+  "altEntryWordDialect2": null,
+  "definition": "Guineo de seda Seda guineo",
+  "definitionDialect": "",
+  "additional_text": "sc",
+  "examples": [
+    {
+      "example_maya": "Ix unin max lo ix kabʼ an serakeneya",
+      "example_spa": "La niña se comió dos guineos de seda",
+      "dialect": null
+    }
+  ],
+  "uuid": "905ed47d-a94e-4c07-bdd7-82f43ef76348"
+}

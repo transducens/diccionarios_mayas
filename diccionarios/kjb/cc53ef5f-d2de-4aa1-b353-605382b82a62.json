@@ -1,0 +1,19 @@
+{
+  "entryWord": "Leman",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Urgente Rápido, pronto",
+  "definitionDialect": "general",
+  "additional_text": "Adv Var ayman",
+  "examples": [
+    {
+      "example_maya": "Al bʼay naq Kuin leman tit naq",
+      "example_spa": "Decile a Pascual que venga rápido",
+      "dialect": null
+    }
+  ],
+  "uuid": "cc53ef5f-d2de-4aa1-b353-605382b82a62"
+}

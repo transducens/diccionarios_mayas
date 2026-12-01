@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼutqʼoni",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cacarear la gallina, cloquear",
+  "definitionDialect": "General",
+  "additional_text": "vi Chi qʼutqʼoni Qʼutqʼon// t Qʼut",
+  "examples": [
+    {
+      "example_maya": "No paqyom kaxhlan chi qʼutqʼon noʼ",
+      "example_spa": "La gallina está cacareando",
+      "dialect": null
+    }
+  ],
+  "uuid": "2d7dbbea-679c-46b3-b978-74cbc7245f9e"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chew aʼej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "ej chew",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Agua muy fría",
+  "definitionDialect": "",
+  "additional_text": "sMS Inchew aʼej Sinón",
+  "examples": [
+    {
+      "example_maya": "Yintaq kʼexwal asanxanej chew aʼej ay sqʼinibʼ",
+      "example_spa": "Después del año nuevo, ya solo agua fría hay por las mañanas",
+      "dialect": null
+    }
+  ],
+  "uuid": "43107bad-8552-4655-83df-8114db03ac52"
+}

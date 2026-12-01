@@ -1,0 +1,19 @@
+{
+  "entryWord": "Su",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Insu",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "teʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Pito o flauta de bambú",
+  "definitionDialect": "General",
+  "additional_text": "sInv s Su Aj",
+  "examples": [
+    {
+      "example_maya": "Xiwil watxʼil yoqʼ te su yuj cham Mekel",
+      "example_spa": "Miguel toca muy bonito ese tipo de bambú",
+      "dialect": null
+    }
+  ],
+  "uuid": "2e480c83-5e03-4a83-930d-2b67266cf8bc"
+}

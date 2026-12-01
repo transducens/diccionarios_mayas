@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yuxal",
+  "entryWordDialect": null,
+  "altEntryWord": "Yuxbʼanil, cheʼn, an, ax",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pedúnculo, gancho de un arete",
+  "definitionDialect": "General",
+  "additional_text": "SSP T Ux",
+  "examples": [
+    {
+      "example_maya": "Max el yuxal an qʼoqʼ",
+      "example_spa": "El pedúnculo del chilacayote se cayó",
+      "dialect": null
+    }
+  ],
+  "uuid": "73117938-e0c4-4dd9-9302-130f3bdcb796"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kotzʼan yayji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Kotzʼan",
+  "altEntryWordDialect": "sol",
+  "altEntryWord2": "Chi kotzʼayi",
+  "altEntryWordDialect2": null,
+  "definition": "Renco, persona o animal por accidente o impedido Torcido, arqueado",
+  "definitionDialect": "general",
+  "additional_text": "P chinʼay kotzʼanoq P Kotzʼ",
+  "examples": [
+    {
+      "example_maya": "Jun txʼiti kotzʼan yayji max yun kan yuj maqʼbʼenal",
+      "example_spa": "Mi perro se quedó renco por el accidente",
+      "dialect": null
+    }
+  ],
+  "uuid": "104aa73e-6cc2-4eb1-bb10-eae227c9ac9b"
+}

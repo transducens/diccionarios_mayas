@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kakaxhteʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cacaxtle, cacaste Kakaxtli en el idioma nahuatl de México",
+  "definitionDialect": "General",
+  "additional_text": "sInv Inkakaxhteʼ, teʼ",
+  "examples": [
+    {
+      "example_maya": "Yul te kakaxhte chi iqlaq no kaxhlan",
+      "example_spa": "Las gallinas se llevan en el cacaxtle",
+      "dialect": null
+    }
+  ],
+  "uuid": "d0575d0a-c6cc-4d3a-8da7-2ffd6d8a4cd6"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Waxaqebʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ocho",
+  "definitionDialect": "Spanish",
+  "additional_text": "Núm",
+  "examples": [
+    {
+      "example_maya": "Waxaqebʼ ixim ajan max skʼux no txitam",
+      "example_spa": "El cerdo se comió ocho elotes",
+      "dialect": null
+    }
+  ],
+  "uuid": "2e1c5e9a-1c6c-407a-b18f-bcd12132387d"
+}

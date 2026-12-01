@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzaqlojan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Seguir para alcanzar animal o persona",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "vi Chintzaqloji, tzaqlojnaq, aqʼ tzaqlojoq",
+  "examples": [
+    {
+      "example_maya": "Ix yalixh unin max tzaqloj ix yintaq stxutx",
+      "example_spa": "La pequeña siguió a su madre",
+      "dialect": null
+    }
+  ],
+  "uuid": "d1507721-d281-486c-af8d-f3bc317a5357"
+}

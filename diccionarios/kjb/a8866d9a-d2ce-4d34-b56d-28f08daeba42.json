@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼakʼobʼtanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar enrollando y desenrollado un objeto",
+  "definitionDialect": "General",
+  "additional_text": "vt Chinbʼakʼobʼtanej vt //Bʼakʼobʼtane// T Bʼakʼ",
+  "examples": [
+    {
+      "example_maya": "Ix lup tokʼal chi bʼakʼobʼtanejix jun txʼal",
+      "example_spa": "Lupe está enrollando y desenrollando el hilo",
+      "dialect": null
+    }
+  ],
+  "uuid": "a8866d9a-d2ce-4d34-b56d-28f08daeba42"
+}

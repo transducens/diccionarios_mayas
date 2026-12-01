@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ej",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "aʼej",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Agua",
+  "definitionDialect": "General",
+  "additional_text": "sInv Aʼ v s Ej",
+  "examples": [
+    {
+      "example_maya": "Xiwil aʼej yul bʼe yuj nabʼ",
+      "example_spa": "En el camino hay mucha agua por la lluvia",
+      "dialect": null
+    }
+  ],
+  "uuid": "5e4e16e4-a645-4541-bb80-93122a2d067e"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Juwi",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Eructar",
+  "definitionDialect": "general",
+  "additional_text": "VI Chi juwi //Juw//",
+  "examples": [
+    {
+      "example_maya": "No txʼi chi juwi oktoq no yul sti na",
+      "example_spa": "El perro eructa en la puerta de la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "d586cde3-4b87-476d-b2fe-14e78e4365e9"
+}

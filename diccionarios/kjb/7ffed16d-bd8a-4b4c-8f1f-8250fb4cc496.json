@@ -1,0 +1,19 @@
+{
+  "entryWord": "Josej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Huevo, huevecillo",
+  "definitionDialect": "general",
+  "additional_text": "SNP Noʼ",
+  "examples": [
+    {
+      "example_maya": "Ay chʼan oxebʼ josej yet jun tzʼikin",
+      "example_spa": "El pájaro tiene tres huevecillos",
+      "dialect": null
+    }
+  ],
+  "uuid": "7ffed16d-bd8a-4b4c-8f1f-8250fb4cc496"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Eqʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cansarse de estar en una sola posición El señor se cansó de estar hincado",
+  "definitionDialect": "Spanish",
+  "additional_text": "vi Chinʼeqʼi, eqʼinaq l //Eqʼl//",
+  "examples": [
+    {
+      "example_maya": "Cham icham max eqʼitoq cham yay jajanoq",
+      "example_spa": "El señor se cansó de estar hincado",
+      "dialect": null
+    }
+  ],
+  "uuid": "016c76c0-2af1-4940-b2a1-765be8d006e2"
+}

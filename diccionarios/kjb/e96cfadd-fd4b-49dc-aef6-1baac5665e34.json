@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kalkixhtaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Varias argamasas Enfriados varios líquidos calientes",
+  "definitionDialect": "General",
+  "additional_text": "Adj T Kal",
+  "examples": [
+    {
+      "example_maya": "Kalkixhtaqa ixim ukʼejaʼ",
+      "example_spa": "Las ollas de atol ya están enfriadas con agua fría",
+      "dialect": null
+    }
+  ],
+  "uuid": "e96cfadd-fd4b-49dc-aef6-1baac5665e34"
+}

@@ -1,0 +1,32 @@
+{
+  "entryWord": "Tzʼapaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": [
+    {
+      "text": "Hacer punta muy aguda",
+      "dialect": "Eul."
+    },
+    {
+      "text": "Chuparse el dedo de la mano los nenes",
+      "dialect": "Sol."
+    },
+    {
+      "text": "Apuñalar, ensartar cosa puntuda",
+      "dialect": ""
+    }
+  ],
+  "definitionDialect": "",
+  "additional_text": "vt Chintzʼapaʼ, tzʼapbʼil, tzʼapoj PT Tzʼap",
+  "examples": [
+    {
+      "example_maya": "Max tzʼaptoq ix unin chʼen akuxha yul inqʼabʼ",
+      "example_spa": "La niña me insertó la aguja en la mano",
+      "dialect": null
+    }
+  ],
+  "uuid": "b9bb5d05-b78d-4f91-bcfc-fd43a7cc4c51"
+}

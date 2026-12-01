@@ -1,0 +1,24 @@
+{
+  "entryWord": "Saqbʼat",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Granizo Granizar, caer granizo",
+  "definitionDialect": "",
+  "additional_text": "SInv Insaqbʼat, chʼen Adj Saq Nabʼ",
+  "examples": [
+    {
+      "example_maya": "Ewi max yaqʼ saqbʼat",
+      "example_spa": "Ayer cayó granizo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chi yaqʼ saqbʼat",
+      "example_spa": "Granizar, caer granizo",
+      "dialect": null
+    }
+  ],
+  "uuid": "bf33e093-29de-4b74-8df7-c809ea99f181"
+}

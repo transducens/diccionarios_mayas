@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ix moso",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Ix",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "sanyora",
+  "altEntryWordDialect2": "Eul",
+  "definition": "Ladina",
+  "definitionDialect": "",
+  "additional_text": "SCl Var",
+  "examples": [
+    {
+      "example_maya": "Kawan ix moso lanan skanalwi bʼay qʼin",
+      "example_spa": "Dos ladinas estaban bailando en la fiesta",
+      "dialect": null
+    }
+  ],
+  "uuid": "4270450d-a7db-47db-8eb1-b9373bffd5bc"
+}

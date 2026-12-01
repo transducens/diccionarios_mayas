@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼamej",
+  "entryWordDialect": null,
+  "altEntryWord": "Intzʼam",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sudadero Coment Objeto que se utiliza para proteger la espalda de alguna carga",
+  "definitionDialect": "General",
+  "additional_text": "SOS noʼ an s Tzʼam",
+  "examples": [
+    {
+      "example_maya": "Naq unin, kʼam stzʼam naq",
+      "example_spa": "El niño no tiene sudadero",
+      "dialect": null
+    }
+  ],
+  "uuid": "5190818c-ddff-4e2e-b27a-34170048d45e"
+}

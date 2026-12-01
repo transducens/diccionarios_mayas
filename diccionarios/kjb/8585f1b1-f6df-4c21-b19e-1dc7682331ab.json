@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼakʼlabʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar enrollando y moviéndose",
+  "definitionDialect": "General",
+  "additional_text": "vi Chibʼakʼlabʼi vi //Bʼakʼlabʼ// T Bʼakʼ",
+  "examples": [
+    {
+      "example_maya": "Ebʼ naq jatnem txʼan toxkʼal chi bʼakʼlabʼi ebʼ naq yion aj stxʼan",
+      "example_spa": "Los que hacen pitas están enrollándolas",
+      "dialect": null
+    }
+  ],
+  "uuid": "8585f1b1-f6df-4c21-b19e-1dc7682331ab"
+}

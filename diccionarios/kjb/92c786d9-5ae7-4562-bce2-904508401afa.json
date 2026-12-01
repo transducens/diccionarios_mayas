@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chikay",
+  "entryWordDialect": null,
+  "altEntryWord": "Inchikay",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "xal, xala",
+  "altEntryWordDialect2": null,
+  "definition": "Abuela Mamá",
+  "definitionDialect": "Sol.",
+  "additional_text": "sInv var txutx ixnam",
+  "examples": [
+    {
+      "example_maya": "Inchikay max toj konobʼ",
+      "example_spa": "Mi abuelita se fue al pueblo",
+      "dialect": null
+    }
+  ],
+  "uuid": "92c786d9-5ae7-4562-bce2-904508401afa"
+}

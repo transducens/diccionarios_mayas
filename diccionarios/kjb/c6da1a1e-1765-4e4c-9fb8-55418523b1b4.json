@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kutan yayji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Kutan yeji",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Corto: una vara, un pantalón, etc",
+  "definitionDialect": "general",
+  "additional_text": "P Skutanil, chi kutayi //Kutan// p Kut",
+  "examples": [
+    {
+      "example_maya": "Jun inwex max inmanaʼ, kutan yayji",
+      "example_spa": "Este pantalón que compré, está corto",
+      "dialect": null
+    }
+  ],
+  "uuid": "c6da1a1e-1765-4e4c-9fb8-55418523b1b4"
+}

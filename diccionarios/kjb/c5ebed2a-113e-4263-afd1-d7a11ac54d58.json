@@ -1,0 +1,19 @@
+{
+  "entryWord": "Inup",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ceiba, pochote",
+  "definitionDialect": "General",
+  "additional_text": "sinv Winup, teʼ s Inup Teʼej",
+  "examples": [
+    {
+      "example_maya": "Ay kabʼ wian te inup yul intxʼotxʼ",
+      "example_spa": "En mi terreno hay dos matas de ceiba",
+      "dialect": null
+    }
+  ],
+  "uuid": "c5ebed2a-113e-4263-afd1-d7a11ac54d58"
+}

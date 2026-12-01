@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yaykurus",
+  "entryWordDialect": null,
+  "altEntryWord": "Skamichal Dios",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Chioxhal",
+  "altEntryWordDialect2": null,
+  "definition": "Semana Santa",
+  "definitionDialect": "Español",
+  "additional_text": "SNP Sinón Sinón A Ya Cruz",
+  "examples": [
+    {
+      "example_maya": "Wal yul yaykurus max kam inmam",
+      "example_spa": "Mi papá se murió para la Semana Santa",
+      "dialect": null
+    }
+  ],
+  "uuid": "eb5cbe1e-0cf7-4b80-aa99-afc65411fc2d"
+}

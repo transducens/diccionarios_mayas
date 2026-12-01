@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txalotane",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Txalobʼtanej",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rascar, escarbar tierra",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "VT Var",
+  "examples": [
+    {
+      "example_maya": "Jun txʼitiʼ teqan ay sqʼaqil tokʼal chi txalxi",
+      "example_spa": "Este perro creo que tiene pulgas, por eso se mantiene rascándose",
+      "dialect": null
+    }
+  ],
+  "uuid": "5f05e8c7-5532-4266-ace2-b2b46e1963f5"
+}

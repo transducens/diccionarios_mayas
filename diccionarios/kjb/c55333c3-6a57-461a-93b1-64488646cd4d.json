@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzuyan ayoq",
+  "entryWordDialect": null,
+  "altEntryWord": "Chintzuybʼaj ayoq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chintzuybʼa ayoq",
+  "altEntryWordDialect2": "Sol",
+  "definition": "Tirado o acostado en el suelo un bolo u otra persona en ese estado",
+  "definitionDialect": "General",
+  "additional_text": "PDir VIDir chi ay tzuyanoq PPl Tzuykixhtaq Tirados en el suelo: bultos, personas PT Tzuy",
+  "examples": [
+    {
+      "example_maya": "Tzuyan ay jun ukʼum an yul bʼe",
+      "example_spa": "El bolo está tirado en el camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "c55333c3-6a57-461a-93b1-64488646cd4d"
+}

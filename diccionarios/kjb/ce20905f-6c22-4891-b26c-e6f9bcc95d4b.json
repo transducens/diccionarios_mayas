@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼuqʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Tzʼikin",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "noʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Quetzal",
+  "definitionDialect": "",
+  "additional_text": "sinv Inqʼuqʼ, noʼ s Qʼuqʼ",
+  "examples": [
+    {
+      "example_maya": "Ay jun qʼuqʼ max wil xol mimeq teʼ",
+      "example_spa": "En la montaña vi un quetzal",
+      "dialect": null
+    }
+  ],
+  "uuid": "ce20905f-6c22-4891-b26c-e6f9bcc95d4b"
+}

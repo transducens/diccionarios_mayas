@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzaqayi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Aguantar con alguna cosa pesada Aguantar a jugar o pelear",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "vi Chintzaqayi, tzaqaynaq, aqʼ tzaqayoq //Tzaqay// p Tzaq",
+  "examples": [
+    {
+      "example_maya": "Naq unin, maj tzaqay bʼay jun iqatz",
+      "example_spa": "El niño no aguantó con la carga",
+      "dialect": null
+    }
+  ],
+  "uuid": "2b63f0ee-98c0-4404-b85b-f1b396f48cae"
+}

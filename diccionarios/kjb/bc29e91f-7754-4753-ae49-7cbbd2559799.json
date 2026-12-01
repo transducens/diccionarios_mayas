@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chipbʼej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chipbʼeʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "Chinchipbʼej",
+  "altEntryWordDialect2": null,
+  "definition": "Dejar unido un extremo de un objeto con otro o un palo con la punta contra la pared",
+  "definitionDialect": "general",
+  "additional_text": "VT chipbʼebʼil //Chipbʼej// (Eul) T Chip",
+  "examples": [
+    {
+      "example_maya": "Max chipbʼej kan ok jun teʼ yin chʼen",
+      "example_spa": "Puso la punta del palo en la piedra",
+      "dialect": null
+    }
+  ],
+  "uuid": "bc29e91f-7754-4753-ae49-7cbbd2559799"
+}

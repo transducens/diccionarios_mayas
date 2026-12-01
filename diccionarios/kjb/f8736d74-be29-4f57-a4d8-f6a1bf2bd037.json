@@ -1,0 +1,19 @@
+{
+  "entryWord": "Iom txolil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Persona que guía un trabajo",
+  "definitionDialect": "General",
+  "additional_text": "sAgen Naq t I t Txol",
+  "examples": [
+    {
+      "example_maya": "A naq niej ayok iom txolil smulnajil cham winaq",
+      "example_spa": "El yerno es el guía del trabajador del señor",
+      "dialect": null
+    }
+  ],
+  "uuid": "f8736d74-be29-4f57-a4d8-f6a1bf2bd037"
+}

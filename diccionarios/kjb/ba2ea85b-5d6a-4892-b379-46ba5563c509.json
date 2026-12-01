@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼuqʼotaneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Bʼuqʼobʼtanej",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tratar de tragar a cada rato",
+  "definitionDialect": "Español",
+  "additional_text": "VT Var",
+  "examples": [
+    {
+      "example_maya": "Ix unin tokʼal chi sbʼuqʼutane ix stzubʼ, teqan ijan chi xabʼ ix",
+      "example_spa": "La niña traga a cada ratos su saliba, parece que quiere vomitar",
+      "dialect": null
+    }
+  ],
+  "uuid": "ba2ea85b-5d6a-4892-b379-46ba5563c509"
+}

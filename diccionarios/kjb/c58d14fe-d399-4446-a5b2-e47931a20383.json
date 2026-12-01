@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼoxoʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cubrir la cabeza, poner algo en la cabeza para cargar",
+  "definitionDialect": "Spanish",
+  "additional_text": "vT Chinqʼoxoʼ, chinqʼoxwi, qʼoxbʼil, qʼoxoj VTP Qʼox",
+  "examples": [
+    {
+      "example_maya": "Ix Ewul max qʼox ix smotx",
+      "example_spa": "Eulalia cargó su canasto en la cabeza",
+      "dialect": null
+    }
+  ],
+  "uuid": "c58d14fe-d399-4446-a5b2-e47931a20383"
+}

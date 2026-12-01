@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chale sbʼa",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Toparse una persona con otra, chocar uno con otro",
+  "definitionDialect": "Español",
+  "additional_text": "vT Chi chale sbʼaʼ Encontraste personas Var",
+  "examples": [
+    {
+      "example_maya": "Max kʼal schale sbʼa kakʼon no txʼi ka max ok ijan no sbʼalon lajwoq sbʼa",
+      "example_spa": "Se encontraron dos perros y se empezaron a pelear",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "54c24552-153d-4d00-819f-a9fa31a66eeb"
+}

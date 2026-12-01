@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼooi toji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "kʼooi stoji",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gatear Caminar agachado",
+  "definitionDialect": "Spanish",
+  "additional_text": "val Kʼoan ajoq, chi aj kʼoanoq p Kʼo",
+  "examples": [
+    {
+      "example_maya": "Kʼooi toj naq unin sat txʼotxʼ",
+      "example_spa": "El niño va gateando por el suelo",
+      "dialect": null
+    }
+  ],
+  "uuid": "1bc89006-4cf6-472c-ba0b-c660237ac7f9"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "Xij",
+  "entryWordDialect": null,
+  "altEntryWord": "Pojil xij",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Stxikin xij",
+  "altEntryWordDialect2": null,
+  "definition": "Olla de barro Parador (parador de color pardo) Olla rajada, pedazo de olla Oreja de olla, asa Ollero, persona que hace ollas, alfarera",
+  "definitionDialect": "general",
+  "additional_text": "sinv Inxij, sxijal, txʼotxʼ, noʼ scl scl sags Tzʼaqom xij s Xij Tzʼikin, noʼ",
+  "examples": [
+    {
+      "example_maya": "Ix Malin max man ix oxebʼ txʼotxʼ xij",
+      "example_spa": "María compró tres ollas de barro",
+      "dialect": null
+    },
+    {
+      "example_maya": "Max jil jun no xij yin jun teʼ teʼ",
+      "example_spa": "Nosotros vimos un pájaro parador en el árbol",
+      "dialect": null
+    }
+  ],
+  "uuid": "76c21cfd-0d18-4903-9365-1787e297bbb8"
+}

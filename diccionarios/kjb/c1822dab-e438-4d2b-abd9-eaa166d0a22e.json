@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lajonwinaq",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Doscientos, siete meses",
+  "definitionDialect": "General",
+  "additional_text": "NumCard Núm //Lajon// Var lajonkʼal TAdj Laj s Winaq",
+  "examples": [
+    {
+      "example_maya": "Naq yalixh unin ayok naq yin lajonwinaq",
+      "example_spa": "El bebé tiene siete meses",
+      "dialect": null
+    }
+  ],
+  "uuid": "c1822dab-e438-4d2b-abd9-eaa166d0a22e"
+}

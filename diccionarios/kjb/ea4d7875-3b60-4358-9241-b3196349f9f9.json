@@ -1,0 +1,19 @@
+{
+  "entryWord": "Loj",
+  "entryWordDialect": null,
+  "altEntryWord": "Slojal, ixim",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Pichil loj",
+  "altEntryWordDialect2": null,
+  "definition": "Comida Servilleta",
+  "definitionDialect": "general",
+  "additional_text": "SSP SDS (spichil loj, Sol) VT Lo",
+  "examples": [
+    {
+      "example_maya": "Kʼam loj chi txonlay bʼay txombʼal",
+      "example_spa": "En el mercado no venden comida",
+      "dialect": null
+    }
+  ],
+  "uuid": "ea4d7875-3b60-4358-9241-b3196349f9f9"
+}

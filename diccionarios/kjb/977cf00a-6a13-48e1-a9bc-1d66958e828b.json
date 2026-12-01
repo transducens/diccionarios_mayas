@@ -1,0 +1,19 @@
+{
+  "entryWord": "Alom",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Animal silvestre o salvaje para domesticar",
+  "definitionDialect": "",
+  "additional_text": "SInv Walom, noʼ Al Noʼ",
+  "examples": [
+    {
+      "example_maya": "Ay kakʼon wuch walomoq max inmanaʼ",
+      "example_spa": "Compré dos palomas silvestres para domesticar",
+      "dialect": null
+    }
+  ],
+  "uuid": "977cf00a-6a13-48e1-a9bc-1d66958e828b"
+}

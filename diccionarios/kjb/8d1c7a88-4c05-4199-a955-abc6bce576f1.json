@@ -1,0 +1,19 @@
+{
+  "entryWord": "Eli",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chinʼeli",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chi eli",
+  "altEntryWordDialect2": null,
+  "definition": "Abortar Salir",
+  "definitionDialect": "General",
+  "additional_text": "VI",
+  "examples": [
+    {
+      "example_maya": "Max el yune ix katal ewi",
+      "example_spa": "Catarina abortó ayer",
+      "dialect": null
+    }
+  ],
+  "uuid": "8d1c7a88-4c05-4199-a955-abc6bce576f1"
+}

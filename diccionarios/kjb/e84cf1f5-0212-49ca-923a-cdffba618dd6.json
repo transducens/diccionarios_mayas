@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yatut",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Casa, hogar",
+  "definitionDialect": "",
+  "additional_text": "ssp Watut, teʼ, txʼotxʼ Sinón Na s Atut",
+  "examples": [
+    {
+      "example_maya": "Ayok wajlejbʼail bʼay yatut cham Palas",
+      "example_spa": "En la casa de don Francisco hay reunión",
+      "dialect": null
+    }
+  ],
+  "uuid": "e84cf1f5-0212-49ca-923a-cdffba618dd6"
+}

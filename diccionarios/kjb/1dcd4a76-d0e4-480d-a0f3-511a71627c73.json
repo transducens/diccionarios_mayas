@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼamami",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Grasa- brillo de la grasa",
+  "definitionDialect": "General",
+  "additional_text": "VAfec Chi tzʼamami Tzʼam",
+  "examples": [
+    {
+      "example_maya": "No chibʼej txitam, toxa kʼal chi tzʼamami yel matinkail noʼ",
+      "example_spa": "La carne de marrano es brillosa por la grasa",
+      "dialect": null
+    }
+  ],
+  "uuid": "1dcd4a76-d0e4-480d-a0f3-511a71627c73"
+}

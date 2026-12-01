@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kawxeneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Preparar, arreglar, componer bien",
+  "definitionDialect": "Spanish",
+  "additional_text": "VT Chinkawxeneʼ Var Kawxenej (Eul)",
+  "examples": [
+    {
+      "example_maya": "Naq Xhinik watzʼ chi yun skawxenen naq txowej",
+      "example_spa": "Juan, hace bien las chamarras",
+      "dialect": null
+    }
+  ],
+  "uuid": "49f048e8-5b5f-43b6-97f7-abe124a220e7"
+}

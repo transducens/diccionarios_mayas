@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼatxom loj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sirvienta, mesera o mesero",
+  "definitionDialect": "Spanish",
+  "additional_text": "sAgen Inbʼatxom loj, naq, ix t Bʼatx t Lo",
+  "examples": [
+    {
+      "example_maya": "Max tzʼatoq ix bʼatxom loj yuj txʼotxʼ sekʼ",
+      "example_spa": "La sirvienta se quemó con los platos de comida",
+      "dialect": null
+    }
+  ],
+  "uuid": "d127ea40-ddec-4b54-95f0-914e9067f79d"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼonbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "bʼonbʼalej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Brocha, escobita de montes o raíces para encalar",
+  "definitionDialect": "general",
+  "additional_text": "sInstr Inbʼonbʼal, noʼ T Bʼon",
+  "examples": [
+    {
+      "example_maya": "Oq inman junoq inbʼonbʼal bʼay konobʼ yekal",
+      "example_spa": "Mañana compraré una brocha en el pueblo",
+      "dialect": null
+    }
+  ],
+  "uuid": "70a2e589-aa67-43c3-b0e3-05a2ce989c5a"
+}

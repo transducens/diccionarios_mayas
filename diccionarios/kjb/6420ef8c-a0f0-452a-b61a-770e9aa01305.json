@@ -1,0 +1,19 @@
+{
+  "entryWord": "Texhelixh",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Noʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tijereta de milpa (animal)",
+  "definitionDialect": "Español",
+  "additional_text": "SNP",
+  "examples": [
+    {
+      "example_maya": "Ay no texhelixh xol ixim nal",
+      "example_spa": "Entre las",
+      "dialect": null
+    }
+  ],
+  "uuid": "6420ef8c-a0f0-452a-b61a-770e9aa01305"
+}

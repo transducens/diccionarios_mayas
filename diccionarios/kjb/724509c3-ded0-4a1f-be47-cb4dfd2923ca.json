@@ -1,0 +1,19 @@
+{
+  "entryWord": "Waxenaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Café oscuro",
+  "definitionDialect": "General",
+  "additional_text": "p PPC Qʼanwaxenaq",
+  "examples": [
+    {
+      "example_maya": "Qʼanwaxenaq yili jun melyaxhtiʼ",
+      "example_spa": "Este calcetín es de color café oscuro",
+      "dialect": null
+    }
+  ],
+  "uuid": "724509c3-ded0-4a1f-be47-cb4dfd2923ca"
+}

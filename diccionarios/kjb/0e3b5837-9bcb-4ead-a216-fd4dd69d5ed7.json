@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ukʼom an",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Borracho, Ebrio Bolo Tomado",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "SAgS Wukʼom an, naq TS s An",
+  "examples": [
+    {
+      "example_maya": "Xiwil ebʼ naq ukʼum an yul bʼe",
+      "example_spa": "En el camino hay muchos bolos",
+      "dialect": null
+    }
+  ],
+  "uuid": "0e3b5837-9bcb-4ead-a216-fd4dd69d5ed7"
+}

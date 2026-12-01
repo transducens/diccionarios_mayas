@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jatxʼwom",
+  "entryWordDialect": null,
+  "altEntryWord": "jatxʼom",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "jatxʼelwom",
+  "altEntryWordDialect2": null,
+  "definition": "Tapizador",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "sAgen Injatxʼwom naq T Jatxʼ",
+  "examples": [
+    {
+      "example_maya": "Kawan ebʼ cham jatxʼelwom max jayi",
+      "example_spa": "Dos de los tapizadores llegaron",
+      "dialect": null
+    }
+  ],
+  "uuid": "4abab18b-65e0-400d-8b7f-d0678dec6b0f"
+}

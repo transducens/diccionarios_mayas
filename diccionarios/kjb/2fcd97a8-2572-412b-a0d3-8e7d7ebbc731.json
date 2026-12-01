@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txalbʼen",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Lugar escarbado por un animal",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "SSP Txʼotxʼ PT Txal",
+  "examples": [
+    {
+      "example_maya": "Xiwilxa txalbʼen tzʼikin xol te max wilaʼ",
+      "example_spa": "Vi muchos lugares escarbados por los pájaros",
+      "dialect": null
+    }
+  ],
+  "uuid": "2fcd97a8-2572-412b-a0d3-8e7d7ebbc731"
+}

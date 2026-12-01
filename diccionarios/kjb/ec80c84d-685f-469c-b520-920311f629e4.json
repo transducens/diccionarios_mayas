@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xal alibʼej",
+  "entryWordDialect": null,
+  "altEntryWord": "xala alibʼej",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "Xal walibʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Suegra de la mujer Lit La señora suegra",
+  "definitionDialect": "general",
+  "additional_text": "s Alibʼ",
+  "examples": [
+    {
+      "example_maya": "Lanan skawni xal alibʼej",
+      "example_spa": "Mi suegra está moliendo",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "ec80c84d-685f-469c-b520-920311f629e4"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yaʼilnej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Yaʼilneʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "Chinyaʼilnej",
+  "altEntryWordDialect2": null,
+  "definition": "Tener ternura, cuidar, estimar",
+  "definitionDialect": "Español",
+  "additional_text": "VT yaʼilnebʼil //Yaʼilne// A Ya",
+  "examples": [
+    {
+      "example_maya": "Ebʼ unin kʼam chi yaʼilnej ebʼ spichil",
+      "example_spa": "Los niños no estiman su ropa",
+      "dialect": null
+    }
+  ],
+  "uuid": "23f58606-da53-45f7-bcb7-eeaec4ba620a"
+}

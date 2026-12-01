@@ -1,0 +1,19 @@
+{
+  "entryWord": "Taxaʼ",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cruzar río a pie",
+  "definitionDialect": "Spanish",
+  "additional_text": "VT Chintaxaʼ, chintaxwi, taxbʼil, taxoj Sinón chʼataʼ T Tax",
+  "examples": [
+    {
+      "example_maya": "Kʼam qʼajaʼ, tol max intax jun aʼej",
+      "example_spa": "Yo crucé el río a pie porque no hay puente",
+      "dialect": null
+    }
+  ],
+  "uuid": "cdd76f5a-e427-44e4-a07b-ac9671d4f39d"
+}

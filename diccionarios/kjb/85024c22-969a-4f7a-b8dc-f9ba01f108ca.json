@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yoloʼ",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Yolayoq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Engrasar, ensebar, sobar Engrasar una cosa",
+  "definitionDialect": "Español",
+  "additional_text": "vt Chinyoloʼ, chinyolwi, yolbʼil, yoloj vtd P Yol",
+  "examples": [
+    {
+      "example_maya": "Naq unin chi yolok naq xhepuʼ yin txʼan lasu",
+      "example_spa": "El niño enseba el lazo",
+      "dialect": null
+    }
+  ],
+  "uuid": "85024c22-969a-4f7a-b8dc-f9ba01f108ca"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼalayi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar en forma de trozo, engordarse",
+  "definitionDialect": "Español",
+  "additional_text": "vi Chi bʼalayi T Bʼal",
+  "examples": [
+    {
+      "example_maya": "Cham Matin max bʼalay el cham yuj bʼaqʼechal",
+      "example_spa": "Don Mateo se engordó mucho",
+      "dialect": null
+    }
+  ],
+  "uuid": "61e7190b-e02d-4c41-b557-b4052885a530"
+}

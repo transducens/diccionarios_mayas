@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼabʼel winaq",
+  "entryWordDialect": null,
+  "altEntryWord": "Bʼabʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Primer hijo",
+  "definitionDialect": "",
+  "additional_text": "SC Inbʼabʼel winaq, primogénito T",
+  "examples": [
+    {
+      "example_maya": "Cham wuxhtaq, bʼabʼel winaq cham",
+      "example_spa": "Mi hermano es primogénito",
+      "dialect": null
+    }
+  ],
+  "uuid": "c510f0de-b6bd-4fdb-a672-af97d806f348"
+}

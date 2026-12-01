@@ -1,0 +1,19 @@
+{
+  "entryWord": "Luui yekʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Moverse, árboles grandes de un lado a otro",
+  "definitionDialect": "Español",
+  "additional_text": "VAf Chi luui ekʼoq PT Lu",
+  "examples": [
+    {
+      "example_maya": "Luui yekʼ jun te yuj kaqʼeʼ",
+      "example_spa": "El árbol está moviéndose por el aire",
+      "dialect": null
+    }
+  ],
+  "uuid": "ea31c0ff-0eb4-45ba-b40b-617f17802906"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Unaʼ, unaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Une, une, une (llanto de nenes)",
+  "definitionDialect": "general",
+  "additional_text": "Al",
+  "examples": [
+    {
+      "example_maya": "Unaʼ unaʼ xhi jun nenes unin bʼay jun na",
+      "example_spa": "Un recién nacido está llorando en una casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "c9686543-ff3b-4a89-ae0d-6911912601f4"
+}

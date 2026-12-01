@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kupich",
+  "entryWordDialect": null,
+  "altEntryWord": "Chi kupichbʼi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Corto y grueso: un palo o cola Trocitos",
+  "definitionDialect": "Spanish",
+  "additional_text": "Adj //Kupich// P Kup",
+  "examples": [
+    {
+      "example_maya": "Ay chʼan jun yalixh kupich ji max witeq",
+      "example_spa": "Yo traje un trocito de encino",
+      "dialect": null
+    }
+  ],
+  "uuid": "fdd730d1-1cee-4d72-9843-940da056ca08"
+}

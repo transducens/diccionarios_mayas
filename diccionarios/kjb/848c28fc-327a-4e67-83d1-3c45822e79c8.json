@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pesotaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Dos por tres, centavo y medio",
+  "definitionDialect": "general",
+  "additional_text": "Adj Sinón kabʼ yin oxebʼ Peso",
+  "examples": [
+    {
+      "example_maya": "Pesotaq chi stxon ebʼ an ich",
+      "example_spa": "Ellos venden los chiles a centavo y medio",
+      "dialect": null
+    }
+  ],
+  "uuid": "848c28fc-327a-4e67-83d1-3c45822e79c8"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mexha",
+  "entryWordDialect": null,
+  "altEntryWord": "Teʼej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mesa",
+  "definitionDialect": "",
+  "additional_text": "SInv Inmexha, teʼ",
+  "examples": [
+    {
+      "example_maya": "Naq josomteʼ chi stxon naq kabʼ mexha",
+      "example_spa": "El carpintero vende dos mesas",
+      "dialect": null
+    }
+  ],
+  "uuid": "98670a61-3df3-49f4-8e93-6a6cda2f44f0"
+}

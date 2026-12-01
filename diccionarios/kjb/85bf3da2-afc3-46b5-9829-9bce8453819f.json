@@ -1,0 +1,19 @@
+{
+  "entryWord": "Melkʼetx",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "kʼalkʼatx",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Kʼetx",
+  "altEntryWordDialect2": null,
+  "definition": "Costilla",
+  "definitionDialect": "",
+  "additional_text": "sInv Inmelkʼetx Sinón P Mel PT Mimanilej",
+  "examples": [
+    {
+      "example_maya": "Max qʼaj smelkʼetx no kalnel",
+      "example_spa": "A la oveja se le quebró la costilla",
+      "dialect": null
+    }
+  ],
+  "uuid": "85bf3da2-afc3-46b5-9829-9bce8453819f"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aqʼbʼalasun",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "kʼuchew",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": "taqin asun",
+  "altEntryWordDialect2": "Sol",
+  "definition": "Neblina",
+  "definitionDialect": "general",
+  "additional_text": "SCL Sinón taqin asum (Sol) Var qʼeq asun, qʼeq asum (Sol) T Aqʼ",
+  "examples": [
+    {
+      "example_maya": "Kʼam chi jeʼ jiloni ayay aqʼbʼalasun",
+      "example_spa": "No podemos ver, hay mucha neblina",
+      "dialect": null
+    }
+  ],
+  "uuid": "3fd958a8-9f6d-4d00-9952-51fc12a5457c"
+}

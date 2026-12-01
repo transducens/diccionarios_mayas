@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chipbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "chipbʼalej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Inchipbʼal",
+  "altEntryWordDialect2": null,
+  "definition": "Mazo, machucador",
+  "definitionDialect": "general",
+  "additional_text": "SInstr teʼ, chʼen T Chip",
+  "examples": [
+    {
+      "example_maya": "Naq unin max yiteq naq jun chipbʼal yetoq siʼ",
+      "example_spa": "El niño trajo un mazo en su leña",
+      "dialect": null
+    }
+  ],
+  "uuid": "acd55d44-fd8d-4ab2-b749-ac6ab2238266"
+}

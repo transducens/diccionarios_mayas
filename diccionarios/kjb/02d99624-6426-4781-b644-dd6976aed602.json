@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kanjobʼen",
+  "entryWordDialect": null,
+  "altEntryWord": "xemelej",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": "txemel",
+  "altEntryWordDialect2": null,
+  "definition": "Dejado resto de cosa, comida",
+  "definitionDialect": "Español",
+  "additional_text": "sInv Inkanjobʼen, noʼ teʼ an, xim Sinón Var Var tibʼin i Kan",
+  "examples": [
+    {
+      "example_maya": "Naq unin max kan skanjobʼen ajan naq",
+      "example_spa": "El niño dejó el resto de su elote",
+      "dialect": null
+    }
+  ],
+  "uuid": "02d99624-6426-4781-b644-dd6976aed602"
+}

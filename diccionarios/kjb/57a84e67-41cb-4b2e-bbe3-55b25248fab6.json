@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kupan",
+  "entryWordDialect": null,
+  "altEntryWord": "Kupbʼaj, (kupbʼaʼ, Sol)",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "chi kupayi",
+  "altEntryWordDialect2": null,
+  "definition": "Enrollado, enroscado un lazo, pita, culebra Grande: frutas largas elote, banano y otras Mayal",
+  "definitionDialect": "Spanish",
+  "additional_text": "P PT Kup",
+  "examples": [
+    {
+      "example_maya": "inkupaj inlasu",
+      "example_spa": "Ya enrollé mi lazo",
+      "dialect": null
+    }
+  ],
+  "uuid": "57a84e67-41cb-4b2e-bbe3-55b25248fab6"
+}

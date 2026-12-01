@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xemtaq",
+  "entryWordDialect": null,
+  "altEntryWord": "Xolco",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Xememi",
+  "altEntryWordDialect2": null,
+  "definition": "Pedazo quitado: muchas cosas, como tortilla",
+  "definitionDialect": "",
+  "additional_text": "Adj Var PT Xem",
+  "examples": [
+    {
+      "example_maya": "Xemtaq stilaq txʼotxʼ sam",
+      "example_spa": "Se le cayó un pedazo de la orilla del comal",
+      "dialect": null
+    }
+  ],
+  "uuid": "7560bd9d-7814-4c76-8249-4887c8b24dae"
+}

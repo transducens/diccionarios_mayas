@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chukbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Palo; instrumento que usan las mujeres para mover basura y cosas calientes",
+  "definitionDialect": "general",
+  "additional_text": "sInstr Inchukbʼal, teʼ chʼen t Chuk",
+  "examples": [
+    {
+      "example_maya": "Max qʼaj te chukbʼal bʼutx yuj ix Anixh",
+      "example_spa": "Ana quebró el palo que sirve para mover el nixtamal",
+      "dialect": null
+    }
+  ],
+  "uuid": "1ed9f0b6-604b-47ba-89ac-d3ec9bcb296e"
+}

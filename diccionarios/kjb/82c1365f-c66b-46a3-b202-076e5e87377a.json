@@ -1,0 +1,19 @@
+{
+  "entryWord": "Joʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Segar Cortar algo con hoz",
+  "definitionDialect": "general",
+  "additional_text": "vt Chinjoʼ, jobʼil, chinjowi, jooj vtd is",
+  "examples": [
+    {
+      "example_maya": "Naq Matin tol chi sjo naq schʼim",
+      "example_spa": "Mateo está cortando paja",
+      "dialect": null
+    }
+  ],
+  "uuid": "82c1365f-c66b-46a3-b202-076e5e87377a"
+}

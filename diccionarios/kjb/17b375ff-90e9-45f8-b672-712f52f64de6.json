@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaqtaninaq",
+  "entryWordDialect": null,
+  "altEntryWord": "Skaqtaninaqil, chi kaqtaniloq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rojo obscuro",
+  "definitionDialect": "es",
+  "additional_text": "Adj //Qaqtani// Adj Kaq s Kan",
+  "examples": [
+    {
+      "example_maya": "Yobʼ yili jun inwextiʼ, kaqtaninaq yili",
+      "example_spa": "Mi pantalón no tiene buen color, es rojo oscuro",
+      "dialect": null
+    }
+  ],
+  "uuid": "17b375ff-90e9-45f8-b672-712f52f64de6"
+}

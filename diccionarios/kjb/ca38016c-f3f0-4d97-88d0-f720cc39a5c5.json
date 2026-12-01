@@ -1,0 +1,24 @@
+{
+  "entryWord": "Bʼoyoʼ, bʼoyneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Calentar pañales Sahumar niños chillones Hay que calentar la chamarra sobre el fuego",
+  "definitionDialect": "General",
+  "additional_text": "vT Chinbʼoyoʼ, bʼoybʼil, chinbʼoywi, bʼoyoj T Bʼoy",
+  "examples": [
+    {
+      "example_maya": "Bʼoy no txowej yibʼan qʼaqʼ",
+      "example_spa": "Hay que calentar la chamarra sobre el fuego",
+      "dialect": "Eul."
+    },
+    {
+      "example_maya": "Bʼoy no txowej yibʼan qʼaʼ",
+      "example_spa": "Hay que calentar la chamarra sobre el fuego",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "ca38016c-f3f0-4d97-88d0-f720cc39a5c5"
+}

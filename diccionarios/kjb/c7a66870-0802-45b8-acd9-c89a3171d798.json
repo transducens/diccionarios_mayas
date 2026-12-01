@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kix",
+  "entryWordDialect": null,
+  "altEntryWord": "Skix, noʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rabadilla",
+  "definitionDialect": "General",
+  "additional_text": "SSP s Kix",
+  "examples": [
+    {
+      "example_maya": "Kʼamxa xil skix jun mam kaxhlan",
+      "example_spa": "El gallo ya no tiene plumas en su rabadilla",
+      "dialect": null
+    }
+  ],
+  "uuid": "c7a66870-0802-45b8-acd9-c89a3171d798"
+}

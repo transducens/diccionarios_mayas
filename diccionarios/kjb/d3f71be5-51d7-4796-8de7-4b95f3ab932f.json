@@ -1,0 +1,19 @@
+{
+  "entryWord": "Atzay",
+  "entryWordDialect": null,
+  "altEntryWord": "Teʼej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "teej",
+  "altEntryWordDialect2": "Sol",
+  "definition": "Arbusto de hojas anchas y muy retorcido",
+  "definitionDialect": "General",
+  "additional_text": "sInv Watzay, teʼ s Atzay Teʼej (teej, Sol)",
+  "examples": [
+    {
+      "example_maya": "No kalnel chi slo no xaqte atzay",
+      "example_spa": "Las ovejas comen de las hojas de este arbusto",
+      "dialect": null
+    }
+  ],
+  "uuid": "d3f71be5-51d7-4796-8de7-4b95f3ab932f"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼoxox patej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tortillas tostadas",
+  "definitionDialect": "general",
+  "additional_text": "sCl Inkʼoxox pat, xim, ixim",
+  "examples": [
+    {
+      "example_maya": "Aqʼ junoq inkʼoxox pat",
+      "example_spa": "Dame una tortilla tostada por favor",
+      "dialect": null
+    }
+  ],
+  "uuid": "20fbb3c6-4501-4815-a1fd-75f21c16ec9b"
+}

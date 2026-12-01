@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jaxtoq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Quemar cohetes de vara",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "vtd Chinjaxtoq, chinjaxwitoq, jaxojtoq P Jax",
+  "examples": [
+    {
+      "example_maya": "A naq Antil chi jaxontoq naq te aj yet qʼin",
+      "example_spa": "Andrés quemó los cohetes para la fiesta",
+      "dialect": null
+    }
+  ],
+  "uuid": "b658b2ea-652f-40ae-88b1-d64f805b710d"
+}

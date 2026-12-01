@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzepan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cortada con machete",
+  "definitionDialect": "general",
+  "additional_text": "vAux Jun tzepan Tzep",
+  "examples": [
+    {
+      "example_maya": "Naq unin max tzep naq jun tzepan te teʼ yetoq chʼen machit",
+      "example_spa": "El niño le hizo una cortada con el machete al árbol",
+      "dialect": null
+    }
+  ],
+  "uuid": "9e5627cc-9e25-4a60-82e2-b2ba1f338bfd"
+}

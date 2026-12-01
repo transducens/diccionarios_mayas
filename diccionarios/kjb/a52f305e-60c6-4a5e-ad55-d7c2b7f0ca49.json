@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txoltxoni",
+  "entryWordDialect": null,
+  "altEntryWord": "Chintxoltxoni",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "txoltxonnaq",
+  "altEntryWordDialect2": null,
+  "definition": "Hablar mucho Hablar mucho y rápido",
+  "definitionDialect": "",
+  "additional_text": "vI //Txoltxon// Sinón txʼukli PT Txol",
+  "examples": [
+    {
+      "example_maya": "Ix Malin, tokʼal chi txoltxon ix",
+      "example_spa": "María está hablando mucho",
+      "dialect": null
+    }
+  ],
+  "uuid": "a52f305e-60c6-4a5e-ad55-d7c2b7f0ca49"
+}

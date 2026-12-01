@@ -1,0 +1,19 @@
+{
+  "entryWord": "Poyobʼtanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chinpoyobʼtanej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tocar una cosa esponjosa",
+  "definitionDialect": "Spanish",
+  "additional_text": "VT //Poyobʼtane// VT Poy",
+  "examples": [
+    {
+      "example_maya": "Naq unin chi poyobʼtanej naq jun chem poyoyi",
+      "example_spa": "El niño toca un asiento esponjoso",
+      "dialect": null
+    }
+  ],
+  "uuid": "bf632c3a-5586-41dc-9003-9773770e4dd1"
+}

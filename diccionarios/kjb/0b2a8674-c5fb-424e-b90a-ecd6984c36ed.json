@@ -1,0 +1,19 @@
+{
+  "entryWord": "Witʼitʼi yekʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar encogido por enfermedad o ataque",
+  "definitionDialect": "",
+  "additional_text": "VAtc Chi witʼitʼi P Witʼ",
+  "examples": [
+    {
+      "example_maya": "Witʼitʼi yekʼ naq unin bʼay sna",
+      "example_spa": "El niño está encogido por el dolor de estómago",
+      "dialect": null
+    }
+  ],
+  "uuid": "0b2a8674-c5fb-424e-b90a-ecd6984c36ed"
+}

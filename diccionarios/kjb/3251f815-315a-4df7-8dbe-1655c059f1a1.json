@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yaxtaqʼin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tortilla medio cocida",
+  "definitionDialect": "Spanish",
+  "additional_text": "sInv Inyaxtaqʼin, xim ixim a Yax",
+  "examples": [
+    {
+      "example_maya": "Ix unin chi slo ix ixim yaxtaqʼin pat",
+      "example_spa": "La niña come tortillas medio cocidas",
+      "dialect": null
+    }
+  ],
+  "uuid": "3251f815-315a-4df7-8dbe-1655c059f1a1"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ukʼlebʼej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "ukʼlew",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Amigo Compañero Camarada",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "SQS Wukʼlebʼ, naq, ix //Ukʼlebʼ// var",
+  "examples": [
+    {
+      "example_maya": "Max toj naq ukʼlebʼej yetoq ix qʼopoj",
+      "example_spa": "El niño acompañó a la señorita",
+      "dialect": null
+    }
+  ],
+  "uuid": "f7d91c29-6aea-408e-b0c7-ea9f138b3c74"
+}

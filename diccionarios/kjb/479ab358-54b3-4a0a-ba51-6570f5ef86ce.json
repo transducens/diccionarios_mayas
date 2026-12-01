@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lebʼnejtoq",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Contagiar de manchas blancas a otra persona",
+  "definitionDialect": "general",
+  "additional_text": "VTDir Chinlebʼnejtoq, lebʼnebʼil T //Lebʼne// s Lebʼ",
+  "examples": [
+    {
+      "example_maya": "Mayal inslebʼnejtoq naq unin",
+      "example_spa": "El niño ya me contagió de la mancha blanca",
+      "dialect": null
+    }
+  ],
+  "uuid": "479ab358-54b3-4a0a-ba51-6570f5ef86ce"
+}

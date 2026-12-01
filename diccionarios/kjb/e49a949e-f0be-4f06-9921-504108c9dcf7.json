@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jooi",
+  "entryWordDialect": "Atec",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Limpiar trigo o zacate rápidamente y bien Limpiar bien con un trapo",
+  "definitionDialect": "",
+  "additional_text": "VAtec Chi jooi Jo T",
+  "examples": [
+    {
+      "example_maya": "Ix jatnem loj jooi chi yun sat te mexha yuj ix",
+      "example_spa": "La cocinera limpia bien la mesa",
+      "dialect": null
+    }
+  ],
+  "uuid": "e49a949e-f0be-4f06-9921-504108c9dcf7"
+}

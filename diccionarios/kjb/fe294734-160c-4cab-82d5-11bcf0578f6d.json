@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ayex, ayextiʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ustedes",
+  "definitionDialect": "",
+  "additional_text": "Pron Pers Coment Pron independiente 2da persona plural",
+  "examples": [
+    {
+      "example_maya": "Ayextiʼ kʼam chex toj konobʼ yekal",
+      "example_spa": "Ustedes no se van mañana al pueblo",
+      "dialect": null
+    }
+  ],
+  "uuid": "fe294734-160c-4cab-82d5-11bcf0578f6d"
+}

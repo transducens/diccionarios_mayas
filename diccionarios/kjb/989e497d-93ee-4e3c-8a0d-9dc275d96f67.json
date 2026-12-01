@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mayayi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar bien claro Estar bien barrido Verse bien, como de un mirador",
+  "definitionDialect": "general",
+  "additional_text": "vAfec Chi mayayi PT May",
+  "examples": [
+    {
+      "example_maya": "Yet kʼuti mayayi yili kʼamxa asun",
+      "example_spa": "Hoy está bien claro, no hay nubes",
+      "dialect": null
+    }
+  ],
+  "uuid": "989e497d-93ee-4e3c-8a0d-9dc275d96f67"
+}

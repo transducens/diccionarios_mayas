@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼajlatxʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Skʼajlatxʼil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Noʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Piojillo",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "sc s Kʼaj s Latxʼ",
+  "examples": [
+    {
+      "example_maya": "No kaxhlan ay kʼajlatxʼ yin noʼ",
+      "example_spa": "La gallina tiene piojillos",
+      "dialect": "Eul"
+    }
+  ],
+  "uuid": "164b5e38-06b7-43d6-88ce-75dc5658765d"
+}

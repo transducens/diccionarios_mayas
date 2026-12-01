@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txuljobʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "txuljobʼalej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Servicio sanitario Inodoro Excusado",
+  "definitionDialect": "General",
+  "additional_text": "sLoc Intxuljobʼal, txʼotxʼ, teʼ //Txulj// TS Txul",
+  "examples": [
+    {
+      "example_maya": "Masanil anima ay stxuljobʼal",
+      "example_spa": "Toda la gente tiene inodoros",
+      "dialect": null
+    }
+  ],
+  "uuid": "c1877011-8442-434f-b99d-82e9f1db183e"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lokbʼej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Culpa, delito Tener la culpa",
+  "definitionDialect": "",
+  "additional_text": "sInv Inlokbʼej Ay lokbʼej Sinón tenomal (Eul) Sinón mul TP Lok",
+  "examples": [
+    {
+      "example_maya": "A naq wuxhtaq ay slokbʼej, mainnaq",
+      "example_spa": "Mi hermano tiene la culpa y no yo",
+      "dialect": null
+    }
+  ],
+  "uuid": "492e1ae3-9710-4e55-b4a7-6c94aba37185"
+}

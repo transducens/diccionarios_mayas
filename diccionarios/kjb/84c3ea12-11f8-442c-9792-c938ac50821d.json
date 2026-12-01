@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kawmichinaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Duro y arrugado, como cuero",
+  "definitionDialect": "",
+  "additional_text": "Adj Chi kawmichiloq //Kawmichi// Kaw Mich",
+  "examples": [
+    {
+      "example_maya": "Ay jun kalnel max inqʼoloʼ, kawmichinaq yel stzʼumal",
+      "example_spa": "Me costó despellejar a la oveja porque el cuero estaba duro y arrugado",
+      "dialect": null
+    }
+  ],
+  "uuid": "84c3ea12-11f8-442c-9792-c938ac50821d"
+}

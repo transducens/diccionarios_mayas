@@ -1,0 +1,24 @@
+{
+  "entryWord": "Mak",
+  "entryWordDialect": null,
+  "altEntryWord": "maq",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "¿Quién? Coment Partícula que no se puede expresar sola, se expresa acompañada por otro elemento",
+  "definitionDialect": "",
+  "additional_text": "Pint var",
+  "examples": [
+    {
+      "example_maya": "¿Mak max jay bʼay na?",
+      "example_spa": "¿Quién llegó a la casa?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Mak yetoq",
+      "example_spa": "Con quién",
+      "dialect": null
+    }
+  ],
+  "uuid": "558de7d2-a41f-4951-8466-437b63623c85"
+}

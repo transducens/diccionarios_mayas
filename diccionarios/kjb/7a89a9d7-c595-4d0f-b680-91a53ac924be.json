@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txinxi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sonar instrumento musical",
+  "definitionDialect": "general",
+  "additional_text": "vi Chi txinxi PT Txin",
+  "examples": [
+    {
+      "example_maya": "Txʼoqxa chi txinxi chʼen kampanu",
+      "example_spa": "La campana está sonando",
+      "dialect": null
+    }
+  ],
+  "uuid": "7a89a9d7-c595-4d0f-b680-91a53ac924be"
+}

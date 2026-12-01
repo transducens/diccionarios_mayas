@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chemej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Apretar, oprimir",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "vt Chinchemej Chem",
+  "examples": [
+    {
+      "example_maya": "Chemej ay jun txitamtuʼ, el ta",
+      "example_spa": "Apriete al marrano para que no se vaya",
+      "dialect": null
+    }
+  ],
+  "uuid": "2a541666-fe2f-424e-b02f-e88764514c95"
+}

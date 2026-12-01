@@ -1,0 +1,19 @@
+{
+  "entryWord": "Wektaq",
+  "entryWordDialect": null,
+  "altEntryWord": "Wikʼtaq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Flaco, persona o animal",
+  "definitionDialect": "Español",
+  "additional_text": "Adj Var P Wek",
+  "examples": [
+    {
+      "example_maya": "Wektaq xakʼal jun chejti yuj ilyaʼ",
+      "example_spa": "Esta bestia está muy flaca por la enfermedad",
+      "dialect": null
+    }
+  ],
+  "uuid": "1dae3cf2-bd4a-4e6c-acff-c8226414c1e9"
+}

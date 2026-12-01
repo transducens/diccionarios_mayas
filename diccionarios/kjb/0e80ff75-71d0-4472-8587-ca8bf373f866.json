@@ -1,0 +1,19 @@
+{
+  "entryWord": "Uch",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Expresión para arrear a los marranos",
+  "definitionDialect": "",
+  "additional_text": "al Var tuch (Eul) T Uch",
+  "examples": [
+    {
+      "example_maya": "Uch xhi naq Luin bʼay no txitam",
+      "example_spa": "Uch dice Pedro al marrano para arrearlo",
+      "dialect": null
+    }
+  ],
+  "uuid": "0e80ff75-71d0-4472-8587-ca8bf373f866"
+}

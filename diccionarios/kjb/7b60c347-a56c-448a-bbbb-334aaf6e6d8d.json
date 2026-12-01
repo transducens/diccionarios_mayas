@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chach",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Acaso Es una partícula que expresa negación, suceso imprevisto, de casualidad, quizá, talvez",
+  "definitionDialect": "general",
+  "additional_text": "Part Coment T Cha",
+  "examples": [
+    {
+      "example_maya": "Chach, kʼamtaʼ chi uj jejmachʼli eyetoq xin",
+      "example_spa": "Acaso no podemos bromear con ustedes",
+      "dialect": null
+    }
+  ],
+  "uuid": "7b60c347-a56c-448a-bbbb-334aaf6e6d8d"
+}

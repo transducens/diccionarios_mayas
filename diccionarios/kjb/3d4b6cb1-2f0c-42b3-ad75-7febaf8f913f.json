@@ -1,0 +1,19 @@
+{
+  "entryWord": "Etbʼinej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Etbʼineʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Acompañar María acompañó al niño",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt Chi wetbʼinej, etbʼinebʼil t //Etbʼene// Et",
+  "examples": [
+    {
+      "example_maya": "Ix Malin max yetbʼinej ix naq unin",
+      "example_spa": "María acompañó al niño",
+      "dialect": null
+    }
+  ],
+  "uuid": "3d4b6cb1-2f0c-42b3-ad75-7febaf8f913f"
+}

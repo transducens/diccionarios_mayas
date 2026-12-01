@@ -1,0 +1,28 @@
+{
+  "entryWord": "ʼA",
+  "definition": "A, en, de",
+  "additional_text": "PREP var Ha",
+  "examples": [
+    {
+      "example_maya": "Xwil win xuwn ʼa chonhlabʼ",
+      "example_spa": "Vi a Juan en el mercado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tzinmunlj ʼa ʼaʼwal",
+      "example_spa": "Trabajo de noche",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tzmunlj hinmam petl ʼa waríyas",
+      "example_spa": "Mi tío Pedro trabaja en Barillas",
+      "dialect": null
+    }
+  ],
+  "uuid": "bb07be57-59b2-4037-ae72-44d931a7a31e",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

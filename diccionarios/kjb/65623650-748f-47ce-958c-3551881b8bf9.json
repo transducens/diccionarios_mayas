@@ -1,0 +1,19 @@
+{
+  "entryWord": "Japaytoq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Comer rápido cosa espesa, como recado o atol",
+  "definitionDialect": "general",
+  "additional_text": "vtd Chinjapaytoq p Jap",
+  "examples": [
+    {
+      "example_maya": "No yal txʼi jun wal chʼan bʼeq max sjapaytoq no slobʼej",
+      "example_spa": "El perrito se comió rápido el recado espeso",
+      "dialect": null
+    }
+  ],
+  "uuid": "65623650-748f-47ce-958c-3551881b8bf9"
+}

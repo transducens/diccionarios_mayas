@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼalan Yeji",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar en forma de trozo, engordarse",
+  "definitionDialect": "General",
+  "additional_text": "p Chi bʼalayi",
+  "examples": [
+    {
+      "example_maya": "Cham Aluxh max bʼalay el cham yuj bʼaqʼechal",
+      "example_spa": "Don Alonso se engordó",
+      "dialect": null
+    }
+  ],
+  "uuid": "fe310e3b-049f-434a-87b7-8b9c67bf6baf"
+}

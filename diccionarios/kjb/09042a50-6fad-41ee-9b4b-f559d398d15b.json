@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yaxtaninaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Morado brillante, verde desteñido",
+  "definitionDialect": "Spanish",
+  "additional_text": "Adj Chi yaxtaniloq a Yax s Tan",
+  "examples": [
+    {
+      "example_maya": "Yaxtaninaq yili sqʼapejal an skamixh inmam",
+      "example_spa": "La camisa de mi papá es de color verde desteñido",
+      "dialect": null
+    }
+  ],
+  "uuid": "09042a50-6fad-41ee-9b4b-f559d398d15b"
+}

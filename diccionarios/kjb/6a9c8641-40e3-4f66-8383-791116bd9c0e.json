@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kanalwom",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Bailador, danzador",
+  "definitionDialect": "Español",
+  "additional_text": "sAgen Inkanalwom, naq, ix",
+  "examples": [
+    {
+      "example_maya": "Yekal chi jay ebʼ cham kanalwom bʼay qin",
+      "example_spa": "Los bailadores vienen mañana a la fiesta",
+      "dialect": null
+    }
+  ],
+  "uuid": "6a9c8641-40e3-4f66-8383-791116bd9c0e"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txʼinini",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Tzukʼukʼi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Txʼin",
+  "altEntryWordDialect2": null,
+  "definition": "Cortar puntas de hierbas con las uñas",
+  "definitionDialect": "General",
+  "additional_text": "VAtec Chi txʼinini sinón",
+  "examples": [
+    {
+      "example_maya": "Txʼinini xakʼal max yun chon an itaj yuj ebʼ elqʼom",
+      "example_spa": "Todas las puntas de las hierbas fueron cortadas por los ladrones",
+      "dialect": "Eul."
+    }
+  ],
+  "uuid": "86ea87d5-ced3-4881-aa64-349c611a69ba"
+}

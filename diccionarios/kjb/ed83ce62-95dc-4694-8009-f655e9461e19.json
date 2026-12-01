@@ -1,0 +1,19 @@
+{
+  "entryWord": "Matzaqteʼ",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "matzaj",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Piña",
+  "definitionDialect": "general",
+  "additional_text": "sc Inmatzaqteʼ, teʼ, an Var",
+  "examples": [
+    {
+      "example_maya": "Txʼoqxa spajil te matzaqteʼ",
+      "example_spa": "La piña es muy ácida",
+      "dialect": null
+    }
+  ],
+  "uuid": "ed83ce62-95dc-4694-8009-f655e9461e19"
+}

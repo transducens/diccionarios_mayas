@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yalibʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Walibʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "xal",
+  "altEntryWordDialect2": null,
+  "definition": "Suegro, suegra de mujer, Nuera",
+  "definitionDialect": "General",
+  "additional_text": "sos Txʼotxʼ cham var Alibʼej TA Al",
+  "examples": [
+    {
+      "example_maya": "Cham Xhuxhep ayxa yalibʼ cham",
+      "example_spa": "Don José ya tiene nuera",
+      "dialect": null
+    }
+  ],
+  "uuid": "869d2ce2-022b-4db6-bb96-0c8e96c314c5"
+}

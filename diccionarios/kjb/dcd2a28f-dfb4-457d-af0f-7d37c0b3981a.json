@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzes kʼu",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Intzes kʼu",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Bledo grande y de hojas anchas",
+  "definitionDialect": "",
+  "additional_text": "sc An Tzes Kʼu Akʼun",
+  "examples": [
+    {
+      "example_maya": "Xiwil an tzes kʼu tilaq aʼej",
+      "example_spa": "En la orilla del río hay muchos bledos grandes",
+      "dialect": null
+    }
+  ],
+  "uuid": "dcd2a28f-dfb4-457d-af0f-7d37c0b3981a"
+}

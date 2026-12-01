@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xhon",
+  "entryWordDialect": "sol",
+  "altEntryWord": "Chon",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Punta de",
+  "definitionDialect": "es",
+  "additional_text": "s Sinón Schon",
+  "examples": [
+    {
+      "example_maya": "Txon junoq topan xhon intzoyol",
+      "example_spa": "Vendeme un manojo de puntas de güisquil",
+      "dialect": null
+    }
+  ],
+  "uuid": "692b4b73-a7e9-4b98-accf-8d33a384e63d"
+}

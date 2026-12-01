@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼon",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Chipe Enfermo: un animal recién nacido",
+  "definitionDialect": "General",
+  "additional_text": "sInv Intzʼon, naq Coment Llorón, un niño cuando su madre está embarazada s Tzʼon",
+  "examples": [
+    {
+      "example_maya": "Tol eqʼan naq intzʼon",
+      "example_spa": "Mi niño chipe está enfermo",
+      "dialect": null
+    }
+  ],
+  "uuid": "14ff3e23-8723-4b0b-8c1c-013e949cf146"
+}

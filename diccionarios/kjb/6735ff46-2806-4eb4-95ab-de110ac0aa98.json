@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ixpix",
+  "entryWordDialect": null,
+  "altEntryWord": "elqʼan pix",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Nudo falso o flojo",
+  "definitionDialect": "",
+  "additional_text": "SNP Sinón s Ix",
+  "examples": [
+    {
+      "example_maya": "Naq unin ixpix chi yut (yuteʼ, Sol) slasu",
+      "example_spa": "El niño hizo un nudo falso con el lazo",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "6735ff46-2806-4eb4-95ab-de110ac0aa98"
+}

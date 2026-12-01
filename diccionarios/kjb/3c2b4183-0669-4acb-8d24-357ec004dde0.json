@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kule, kule, kule",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Jule, jule, jule",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ajotar",
+  "definitionDialect": "general",
+  "additional_text": "Voc",
+  "examples": [
+    {
+      "example_maya": "Kule, kule, kule xhi ix bʼay stxʼi",
+      "example_spa": "La mujer ajotó a su",
+      "dialect": null
+    }
+  ],
+  "uuid": "3c2b4183-0669-4acb-8d24-357ec004dde0"
+}

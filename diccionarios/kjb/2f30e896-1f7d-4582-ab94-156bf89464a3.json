@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xharlabʼi yekʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Andar con el pantalón roto de la costura",
+  "definitionDialect": "",
+  "additional_text": "VI Chi xharlabʼi ekʼoq //Xharlabʼ// PT",
+  "examples": [
+    {
+      "example_maya": "Chi xharlabʼi ekʼ yaqan swex naq",
+      "example_spa": "El anda con el pantalón roto de costura",
+      "dialect": null
+    }
+  ],
+  "uuid": "2f30e896-1f7d-4582-ab94-156bf89464a3"
+}

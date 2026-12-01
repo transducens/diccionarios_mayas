@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jalan yayji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chinjalbʼaj",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chi ekʼ jalanoq",
+  "altEntryWordDialect2": null,
+  "definition": "Entretejido, enredado como pitas o bejucos",
+  "definitionDialect": "general",
+  "additional_text": "P PPL",
+  "examples": [
+    {
+      "example_maya": "Jalantoq an isaqʼ yibʼan ixim awal",
+      "example_spa": "Los bejucos están enredados entre la milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "c9977e55-7917-4830-a7c1-361e576a926f"
+}

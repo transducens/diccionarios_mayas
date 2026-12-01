@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼumbʼi",
+  "entryWordDialect": null,
+  "altEntryWord": "Chinkʼumbʼi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "kʼumbʼinaq, aqʼ kʼumbʼoq",
+  "altEntryWordDialect2": null,
+  "definition": "Cansarse",
+  "definitionDialect": "general",
+  "additional_text": "vi Adj Kʼun",
+  "examples": [
+    {
+      "example_maya": "Mayal inkʼumbʼi inbʼeyi",
+      "example_spa": "Ya me cansé de caminar",
+      "dialect": null
+    }
+  ],
+  "uuid": "ca1c5871-431a-43e0-89dd-955d64c5ba4a"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼasnej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Bʼasneʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "Chinbʼasnej, bʼasnebʼil",
+  "altEntryWordDialect2": null,
+  "definition": "Ser tacaño, negar dar algo",
+  "definitionDialect": "Español",
+  "additional_text": "vt vt //Bʼasne// A Bʼas",
+  "examples": [
+    {
+      "example_maya": "Ix walibʼ max bʼasnej ix jun almu ixim ayin",
+      "example_spa": "Mi nuera me negó un almud de maíz",
+      "dialect": null
+    }
+  ],
+  "uuid": "495a3057-7d8b-49a0-88f6-757be0fa8d8e"
+}

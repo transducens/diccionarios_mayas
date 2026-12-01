@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ko",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Nuestro, nuestra Pronombre del juego A, 1ra persona plural",
+  "definitionDialect": "",
+  "additional_text": "PronPos Coment",
+  "examples": [
+    {
+      "example_maya": "Max koman kolobʼej",
+      "example_spa": "Ya compramos nuestra comida",
+      "dialect": null
+    }
+  ],
+  "uuid": "04be4a47-1b36-4051-ac66-fcde0f07f060"
+}

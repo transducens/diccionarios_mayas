@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kolwal",
+  "entryWordDialect": null,
+  "altEntryWord": "Inkolwal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Socorro Ayuda Favor",
+  "definitionDialect": "general",
+  "additional_text": "sv T Kol",
+  "examples": [
+    {
+      "example_maya": "Yekal chi el yich kolwal bʼay oq aj na",
+      "example_spa": "Ayuda en la construcción de la casa, comenzará mañana",
+      "dialect": null
+    }
+  ],
+  "uuid": "8f392aeb-7c59-44e5-87c3-f68b91f9e512"
+}

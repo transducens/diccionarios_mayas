@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼonil",
+  "entryWordDialect": null,
+  "altEntryWord": "sbʼonil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Color Despintar",
+  "definitionDialect": "general",
+  "additional_text": "ssp Iel bʼonil, iel sbʼonil T Bʼon",
+  "examples": [
+    {
+      "example_maya": "Jun mexhatiʼ, yobʼ yili sbʼonil",
+      "example_spa": "Esta mesa no tiene buen color",
+      "dialect": null
+    }
+  ],
+  "uuid": "1f133844-2fcd-408c-be44-118ea5d07324"
+}

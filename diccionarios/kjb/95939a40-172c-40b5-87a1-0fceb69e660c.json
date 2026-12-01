@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzeqtej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Tzeqteʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "Chintzeqtej, chintzeqtewi, tzeqtebʼil, tzeqtoj",
+  "altEntryWordDialect2": null,
+  "definition": "IluminarAlumbrar",
+  "definitionDialect": "",
+  "additional_text": "vt //Tzeqte// PT Tzeq",
+  "examples": [
+    {
+      "example_maya": "Qʼeq olinaq, tzeqtej intej",
+      "example_spa": "Está oscuro, alúmbrame",
+      "dialect": null
+    }
+  ],
+  "uuid": "95939a40-172c-40b5-87a1-0fceb69e660c"
+}

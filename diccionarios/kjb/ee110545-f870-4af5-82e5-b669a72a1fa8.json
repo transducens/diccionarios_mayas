@@ -1,0 +1,19 @@
+{
+  "entryWord": "Etoq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Con vos, contigo, usted, ustedes",
+  "definitionDialect": "Español",
+  "additional_text": "sr Wetoq",
+  "examples": [
+    {
+      "example_maya": "Max bʼet ix Katal etoq bʼay qʼin",
+      "example_spa": "Catarina se fue con usted a la fiesta",
+      "dialect": null
+    }
+  ],
+  "uuid": "ee110545-f870-4af5-82e5-b669a72a1fa8"
+}

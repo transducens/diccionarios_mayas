@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lokan xol",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Comprometido",
+  "definitionDialect": "",
+  "additional_text": "sr Lokan inxol var ayok xol",
+  "examples": [
+    {
+      "example_maya": "Oq intoq bʼay qʼumbʼalbʼa tol lokan inxol",
+      "example_spa": "Iré a la reunion porque estoy comprometido",
+      "dialect": null
+    }
+  ],
+  "uuid": "c8e91895-0428-47a5-bf9d-f54ca9fbd126"
+}

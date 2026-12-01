@@ -1,0 +1,24 @@
+{
+  "entryWord": "Iqbʼej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Su cargo, su obligación, su profesión Guiar (mandar gente en un trabajo)",
+  "definitionDialect": "General",
+  "additional_text": "vt Wiqbʼej, Chi wibʼej t Iq",
+  "examples": [
+    {
+      "example_maya": "Tzet yiqbʼej naq xol ebʼ anima?",
+      "example_spa": "¿Qué cargo tiene él en la comunidad?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Iqbʼejtoq ix yul bʼe",
+      "example_spa": "Guía a ella en el camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "98fbbb6d-ef71-4f10-89db-02585b8d72e5"
+}

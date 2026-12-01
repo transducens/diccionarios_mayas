@@ -1,0 +1,19 @@
+{
+  "entryWord": "Cheqwajom",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mandadero, mensajero",
+  "definitionDialect": "",
+  "additional_text": "sAgen Incheqwajom, naq, ix vT //Cheqw// T Cheq",
+  "examples": [
+    {
+      "example_maya": "Max apni jun naq cheqwajom bʼay na",
+      "example_spa": "Un mandadero llegó a la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "f0aa1b2f-7536-4855-b647-d9ff7e203b12"
+}

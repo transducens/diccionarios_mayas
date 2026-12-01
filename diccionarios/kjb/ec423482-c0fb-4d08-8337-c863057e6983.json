@@ -1,0 +1,19 @@
+{
+  "entryWord": "Poy",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Inpoy, ixim",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Otro poco de atol de elote Expresión para pedir por segunda vez el atol de elote",
+  "definitionDialect": "Spanish",
+  "additional_text": "SInv Coment S Poy",
+  "examples": [
+    {
+      "example_maya": "Ukʼ jabʼoqxa ixim ulul yet apoy",
+      "example_spa": "Tomá otro poco de atol de elote",
+      "dialect": null
+    }
+  ],
+  "uuid": "ec423482-c0fb-4d08-8337-c863057e6983"
+}

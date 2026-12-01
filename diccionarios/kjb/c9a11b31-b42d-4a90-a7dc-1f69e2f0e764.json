@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼakʼotaneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Bʼakʼobʼtanej",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Enrollar varias veces hilo, lazo o pita",
+  "definitionDialect": "General",
+  "additional_text": "vt Chinbʼakʼotanewi, chinbʼakʼotanewi Var",
+  "examples": [
+    {
+      "example_maya": "Naq Xhunik tokʼal chi sbʼakʼotane naq txʼan lasu, kʼam to chi sbʼakʼaj naq txʼan",
+      "example_spa": "Juan solo está jugando con el lazo, no lo ha enrollado",
+      "dialect": null
+    }
+  ],
+  "uuid": "c9a11b31-b42d-4a90-a7dc-1f69e2f0e764"
+}

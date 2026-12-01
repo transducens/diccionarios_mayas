@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼaqil aqanej",
+  "entryWordDialect": null,
+  "altEntryWord": "Noʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Nigua",
+  "definitionDialect": "general",
+  "additional_text": "sds s Qʼaq",
+  "examples": [
+    {
+      "example_maya": "Bʼay qʼaxanil txʼotxʼ ay no qʼaqil aqanej",
+      "example_spa": "En tierra caliente hay niguas",
+      "dialect": null
+    }
+  ],
+  "uuid": "ea3be068-9df0-46fc-abf7-733e5e480698"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼixom",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cortador de frutas",
+  "definitionDialect": "general",
+  "additional_text": "SAgen Inbʼixom, naq, ix VI //Bʼixw// T Bʼix",
+  "examples": [
+    {
+      "example_maya": "Mayal toj naq bʼixom pajich",
+      "example_spa": "El cortador de tomate ya se fue",
+      "dialect": null
+    }
+  ],
+  "uuid": "671f9554-ba65-4088-8762-ee041754ba3a"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txʼultxʼon yeli",
+  "entryWordDialect": null,
+  "altEntryWord": "Chi el txʼultxʼonoq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Txʼul",
+  "altEntryWordDialect2": null,
+  "definition": "Nacer o salir un chorrito",
+  "definitionDialect": "general",
+  "additional_text": "vid",
+  "examples": [
+    {
+      "example_maya": "Txʼultxʼon yelol nuqʼ jabʼ yal aʼej (Txultxʼon yelol snuqʼ jabʼ yal ej Sol)",
+      "example_spa": "Del manantial sale un chorrito de agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "b8de1c79-18be-465e-9835-561aee15cebd"
+}

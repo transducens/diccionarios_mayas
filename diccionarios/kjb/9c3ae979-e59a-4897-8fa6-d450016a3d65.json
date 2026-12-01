@@ -1,0 +1,19 @@
+{
+  "entryWord": "Uqi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hervir, Hacer espuma el jabón",
+  "definitionDialect": "General",
+  "additional_text": "vi Chi uqi, uqinaq, aqʼuqoq INum Uq",
+  "examples": [
+    {
+      "example_maya": "Lanan yuqi ixim ulul",
+      "example_spa": "El atol está hirviendo",
+      "dialect": null
+    }
+  ],
+  "uuid": "9c3ae979-e59a-4897-8fa6-d450016a3d65"
+}

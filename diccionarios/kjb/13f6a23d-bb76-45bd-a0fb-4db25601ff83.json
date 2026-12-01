@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chulayoqabʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Enrollarse",
+  "definitionDialect": "spa",
+  "additional_text": "VI Chi chulayi, chulaynaq VI //Chulay// T Chul",
+  "examples": [
+    {
+      "example_maya": "Naq unin max schul kan aj naq txʼan pop",
+      "example_spa": "El niño enrolló el petate",
+      "dialect": null
+    }
+  ],
+  "uuid": "13f6a23d-bb76-45bd-a0fb-4db25601ff83"
+}

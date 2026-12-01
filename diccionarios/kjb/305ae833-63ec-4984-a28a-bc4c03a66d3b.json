@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mitxʼlejbʼa",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Conectar, enlazar, unirse",
+  "definitionDialect": "",
+  "additional_text": "sr Chi mitxʼlejbʼa vt Mitxʼ",
+  "examples": [
+    {
+      "example_maya": "Naq Luin max yaqʼ smitxʼle sbʼa kabʼ chemteʼ",
+      "example_spa": "Pedro unió dos tablas",
+      "dialect": null
+    }
+  ],
+  "uuid": "305ae833-63ec-4984-a28a-bc4c03a66d3b"
+}

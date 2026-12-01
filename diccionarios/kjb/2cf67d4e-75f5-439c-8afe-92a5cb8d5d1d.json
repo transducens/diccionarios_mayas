@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼatxleʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pulsar cosas grandes con las manos, como bolsa pequeña",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt Bʼatxlebʼil var Bʼatxlej (Eul)",
+  "examples": [
+    {
+      "example_maya": "Jun qʼajati txʼoqxa yalil, bʼatxleto naniʼ",
+      "example_spa": "Este puente de palo pesa mucho pulsá",
+      "dialect": null
+    }
+  ],
+  "uuid": "2cf67d4e-75f5-439c-8afe-92a5cb8d5d1d"
+}

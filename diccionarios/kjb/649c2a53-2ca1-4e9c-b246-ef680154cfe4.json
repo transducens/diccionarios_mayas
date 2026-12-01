@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzaqan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Siguiendo Venir otras personas",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "p Chintzaqbʼaj, chi tzaqanoq p Tzaq",
+  "examples": [
+    {
+      "example_maya": "Tzaqan jun txʼiʼ yintaq ix unin",
+      "example_spa": "El perro sigue a la niña",
+      "dialect": null
+    }
+  ],
+  "uuid": "649c2a53-2ca1-4e9c-b246-ef680154cfe4"
+}

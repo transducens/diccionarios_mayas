@@ -1,0 +1,24 @@
+{
+  "entryWord": "Mansan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Manzana",
+  "definitionDialect": "",
+  "additional_text": "sInv Inmansan, teʼ Teʼej, lobʼejal",
+  "examples": [
+    {
+      "example_maya": "Naq unin max slo naq kabʼ mansan",
+      "example_spa": "El niño se comió dos manzanas",
+      "dialect": null
+    },
+    {
+      "example_maya": "Mansaniya keneya",
+      "example_spa": "Guineo de manzana",
+      "dialect": null
+    }
+  ],
+  "uuid": "07929597-d307-4be5-9897-77528e780d2b"
+}

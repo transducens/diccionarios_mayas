@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼojqʼoni",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gritar el cerdo rápidamente, gruñir",
+  "definitionDialect": "General",
+  "additional_text": "VI Chi qʼojqʼoni l //Qʼojqʼon// Af Qʼoj",
+  "examples": [
+    {
+      "example_maya": "Chi qʼojqʼon no txitam yin ix unin",
+      "example_spa": "El cerdo le gruñe a la niña",
+      "dialect": null
+    }
+  ],
+  "uuid": "ef8b0949-366f-4f8e-8c26-fea109302dcd"
+}

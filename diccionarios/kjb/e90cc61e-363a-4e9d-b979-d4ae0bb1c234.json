@@ -1,0 +1,19 @@
+{
+  "entryWord": "Alkal txaj",
+  "entryWordDialect": null,
+  "altEntryWord": "ajtxaj",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cofrade Alcalde rezador",
+  "definitionDialect": "",
+  "additional_text": "sc Walkaltxaj, cham Sinón Alcalde",
+  "examples": [
+    {
+      "example_maya": "Ewi max inbʼet bʼay cham alkal txaj",
+      "example_spa": "Ayer me fui con el señor alcalde rezador",
+      "dialect": null
+    }
+  ],
+  "uuid": "e90cc61e-363a-4e9d-b979-d4ae0bb1c234"
+}

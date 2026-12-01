@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jeran yeji",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Desarreglado: niño",
+  "definitionDialect": "",
+  "additional_text": "p var Jeran yayji (Eul)",
+  "examples": [
+    {
+      "example_maya": "Naq wuxhtaq max scha kan naq yul bʼe, jun unin jeran yeji",
+      "example_spa": "Mi hermano encontró a un niño desarreglado en el camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "4e58c721-6f77-44e7-ac31-22631e792ca9"
+}

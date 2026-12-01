@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jati",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rajarse trasto de barro",
+  "definitionDialect": "Español",
+  "additional_text": "vi Chi jati, jatinaq, aqʼ jattoq t Jat",
+  "examples": [
+    {
+      "example_maya": "Max jat txʼotxʼ xij yuj max chʼakay txʼotxʼ",
+      "example_spa": "La olla de barro se rajó por estar mojada",
+      "dialect": null
+    }
+  ],
+  "uuid": "deb4c893-6d67-4837-9990-808dddbff6b1"
+}

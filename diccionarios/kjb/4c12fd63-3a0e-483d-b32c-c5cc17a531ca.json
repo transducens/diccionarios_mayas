@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chiji",
+  "entryWordDialect": null,
+  "altEntryWord": "Chi chiji",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Comestible, animales, verduras y hongos",
+  "definitionDialect": "",
+  "additional_text": "vi vi //Chiji// T Chi",
+  "examples": [
+    {
+      "example_maya": "Man masaniloq an bʼuq chichiji",
+      "example_spa": "Todos los hongos no son comestibles",
+      "dialect": null
+    }
+  ],
+  "uuid": "4c12fd63-3a0e-483d-b32c-c5cc17a531ca"
+}

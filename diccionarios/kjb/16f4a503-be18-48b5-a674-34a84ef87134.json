@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼibʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "bʼibʼalej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Instrumento que sirve para enderezar algo",
+  "definitionDialect": "Español",
+  "additional_text": "SInstr Inbʼibʼal, teʼ s Bʼi",
+  "examples": [
+    {
+      "example_maya": "Oq injatnej junoq inbʼibʼal tzetaq yetal",
+      "example_spa": "Yo haré un instrumento para enderezar las cosas torcidas",
+      "dialect": null
+    }
+  ],
+  "uuid": "16f4a503-be18-48b5-a674-34a84ef87134"
+}

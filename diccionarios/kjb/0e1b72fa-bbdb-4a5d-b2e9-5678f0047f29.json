@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tupan yayji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tronco, cola o rabo",
+  "definitionDialect": "General",
+  "additional_text": "P Chintupbʼaj, chi tupayi, chi kan tupanoq P Tup",
+  "examples": [
+    {
+      "example_maya": "Tupan yayji sne no txʼiʼ",
+      "example_spa": "El perro sólo tiene el tronco de su cola",
+      "dialect": null
+    }
+  ],
+  "uuid": "0e1b72fa-bbdb-4a5d-b2e9-5678f0047f29"
+}

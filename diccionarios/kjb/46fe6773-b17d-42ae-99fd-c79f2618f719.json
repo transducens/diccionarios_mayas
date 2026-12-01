@@ -1,0 +1,19 @@
+{
+  "entryWord": "Sitinaq",
+  "entryWordDialect": null,
+  "altEntryWord": "Qʼeqsitinaq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Muy negro",
+  "definitionDialect": "",
+  "additional_text": "ParticPC",
+  "examples": [
+    {
+      "example_maya": "Qʼeqsitinaq xakʼal yili asun, tol oq jay nabʼ",
+      "example_spa": "La nube está muy negra porque va a llover",
+      "dialect": null
+    }
+  ],
+  "uuid": "46fe6773-b17d-42ae-99fd-c79f2618f719"
+}

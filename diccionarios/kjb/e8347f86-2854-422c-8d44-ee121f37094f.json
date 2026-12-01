@@ -1,0 +1,24 @@
+{
+  "entryWord": "Watʼnej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer, arreglar",
+  "definitionDialect": "Español",
+  "additional_text": "VT Chinwatʼnej, watʼnebʼil, chinwatʼnewi, watʼnoj VT Soy",
+  "examples": [
+    {
+      "example_maya": "Naq Tumaxh chi swatʼnej naq te xhila",
+      "example_spa": "Tomás hace sillas",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ix Malin max soy ix kabʼ yon xol chʼim",
+      "example_spa": "María envolvió sus aguacates con paja",
+      "dialect": null
+    }
+  ],
+  "uuid": "e8347f86-2854-422c-8d44-ee121f37094f"
+}

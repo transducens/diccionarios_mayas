@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jitzʼkan",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Aire que entra en el estómago",
+  "definitionDialect": "General",
+  "additional_text": "sInv Injitzʼkan T Jitzʼ",
+  "examples": [
+    {
+      "example_maya": "Max tit jun jitzʼkan yin inkʼul yuj max waqʼ wanej",
+      "example_spa": "Me duele el estómago por el aire que me entró al correr",
+      "dialect": null
+    }
+  ],
+  "uuid": "125687be-511d-4ecb-aa21-c709fbb58731"
+}

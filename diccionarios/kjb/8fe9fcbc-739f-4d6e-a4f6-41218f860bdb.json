@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lajkawebʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Doce Duodécimo",
+  "definitionDialect": "general",
+  "additional_text": "NumCard NumOrd Slajkaw NumOrd Slajkawebʼ T Laj Num",
+  "examples": [
+    {
+      "example_maya": "Ix katal max loaytoq ix lajkawebʼ an keneya",
+      "example_spa": "Catarina se comió doce guineos",
+      "dialect": null
+    }
+  ],
+  "uuid": "8fe9fcbc-739f-4d6e-a4f6-41218f860bdb"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jetjoni",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cacarear para el gallo",
+  "definitionDialect": "General",
+  "additional_text": "VI Chi jetjoni //Jetjon// Jet",
+  "examples": [
+    {
+      "example_maya": "No txutx kaxhlan oq yay no junoq sjos, txʼoqxa chi jetjon noʼ",
+      "example_spa": "La gallina cacarea mucho porque va a poner",
+      "dialect": null
+    }
+  ],
+  "uuid": "017cab7a-e7b3-405c-b794-e7d392a0a00d"
+}

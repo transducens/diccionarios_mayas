@@ -1,0 +1,19 @@
+{
+  "entryWord": "Maʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Guacamaya, papagayo",
+  "definitionDialect": "",
+  "additional_text": "sInv Inmaʼ, noʼ s Maʼ Tzʼikin",
+  "examples": [
+    {
+      "example_maya": "No maʼ kaqtzʼojinaq yili xil noʼ",
+      "example_spa": "El papagayo tiene plumas rojas brillantes",
+      "dialect": null
+    }
+  ],
+  "uuid": "1bcf57ef-31e3-4c4a-96ed-da5086459cea"
+}

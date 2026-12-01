@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txuqʼlabʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer ruido el agua al moverse",
+  "definitionDialect": "Español",
+  "additional_text": "vi Chi txuqʼlabʼi Txuqʼ",
+  "examples": [
+    {
+      "example_maya": "Toxa kʼal chi txuqʼlabʼi aytoq no pech yulaʼ",
+      "example_spa": "El agua hace ruido al nadar los patos",
+      "dialect": null
+    }
+  ],
+  "uuid": "20a6b7e9-2086-473b-b310-572149b7cd9e"
+}

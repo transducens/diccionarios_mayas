@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kojbʼanil",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "tzubʼanil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Regañada, regaño",
+  "definitionDialect": "",
+  "additional_text": "ssp Inkojbʼanil Cham s Koj",
+  "examples": [
+    {
+      "example_maya": "Cham alkal max yaqʼ cham wal jun kojobʼanil",
+      "example_spa": "El señor alcalde nos dio una gran regañada",
+      "dialect": null
+    }
+  ],
+  "uuid": "864b4fbf-f7a3-48f1-8fb0-9278d60fb53d"
+}

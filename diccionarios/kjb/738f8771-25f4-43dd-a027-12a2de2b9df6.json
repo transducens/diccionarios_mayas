@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chinbʼalnewi",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Brujear, embrujar",
+  "definitionDialect": "Español",
+  "additional_text": "vt",
+  "examples": [
+    {
+      "example_maya": "Maktxel max bʼalnentoq no achej cha Tumaxh?",
+      "example_spa": "Tomás, quién brujeó su caballo?",
+      "dialect": "Eul"
+    }
+  ],
+  "uuid": "738f8771-25f4-43dd-a027-12a2de2b9df6"
+}

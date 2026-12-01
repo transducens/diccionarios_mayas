@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼoqoʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Qʼoqeloq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Qʼoqeltoq",
+  "altEntryWordDialect2": null,
+  "definition": "Apedrear Tirar piedras, objetos o cualquier cosa Tirar algo a la basura Tirar afuera",
+  "definitionDialect": "Spanish",
+  "additional_text": "vT Chinqʼoqoʼ, qʼoqbʼil, qʼoqoj, qʼoqwal VTD (qʼoqbʼil eloq) VTD (qʼoqbʼil eltoq)",
+  "examples": [
+    {
+      "example_maya": "Naq Matin tol chi sqʼoq naq no chʼokil",
+      "example_spa": "Mateo le está tirando piedras al sanate",
+      "dialect": null
+    }
+  ],
+  "uuid": "37d9bddb-3c76-4838-8d7c-b3f12ba819b9"
+}

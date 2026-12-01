@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼuj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gotera",
+  "definitionDialect": "General",
+  "additional_text": "sInv Intzʼuj, stzʼujal, haʼ sl Tzʼuj",
+  "examples": [
+    {
+      "example_maya": "Chi tit tzʼuj yul skanil inna",
+      "example_spa": "Del techo de la casa caen goteras",
+      "dialect": null
+    }
+  ],
+  "uuid": "ea47f4dc-13bc-4ec1-989a-632c53567ffa"
+}

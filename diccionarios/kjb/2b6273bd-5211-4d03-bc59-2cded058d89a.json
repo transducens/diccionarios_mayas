@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼosom",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gallina ciega",
+  "definitionDialect": "Spanish",
+  "additional_text": "SNP Sqʼosomal, noʼ Kʼajnoʼ",
+  "examples": [
+    {
+      "example_maya": "Mayal lajwi el ixim awal yuj no qʼosom",
+      "example_spa": "La gallina ciega se ha terminado la milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "2b6273bd-5211-4d03-bc59-2cded058d89a"
+}

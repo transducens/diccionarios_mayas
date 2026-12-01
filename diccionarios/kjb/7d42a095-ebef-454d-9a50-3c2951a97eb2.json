@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yolanil kamnaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sepultura, panteón, tumba",
+  "definitionDialect": "Español",
+  "additional_text": "scl Yolanil inkamnaq, txʼotxʼ var Olan P Ol L Kam",
+  "examples": [
+    {
+      "example_maya": "Max paxay amnaj yolanil kamnaq",
+      "example_spa": "La sepultura del muerto se hundió",
+      "dialect": null
+    }
+  ],
+  "uuid": "7d42a095-ebef-454d-9a50-3c2951a97eb2"
+}

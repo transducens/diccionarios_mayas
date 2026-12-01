@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yutbʼanil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Forma o modo de hacer o lograr una cosa",
+  "definitionDialect": "General",
+  "additional_text": "AdvM //Uta// t Ut",
+  "examples": [
+    {
+      "example_maya": "¿Tzet yutbʼanil chi yun jion junoq komulnajil?",
+      "example_spa": "¿En qué forma se puede lograr un trabajo?",
+      "dialect": null
+    }
+  ],
+  "uuid": "f28f4a14-2a32-4687-b10b-e3b1b8eb99db"
+}

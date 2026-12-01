@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼupil",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Stzʼupil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Punta de un lápiz o un palo",
+  "definitionDialect": "General",
+  "additional_text": "s Sinón Txam Sinón chon sCl Tzʼupil tiʼ Punta de pico o la mera punta de algo PTS Tzʼup",
+  "examples": [
+    {
+      "example_maya": "Max el stzʼupil chon intzʼibʼbʼal",
+      "example_spa": "La punta de mi lápiz se despuntó",
+      "dialect": null
+    }
+  ],
+  "uuid": "03671644-b9ed-4def-8c1b-79d17d60c427"
+}

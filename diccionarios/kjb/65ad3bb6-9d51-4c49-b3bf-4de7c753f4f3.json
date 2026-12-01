@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lawuxhneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Clavar",
+  "definitionDialect": "Sol",
+  "additional_text": "VT Chinlawuxhneʼ (Sol) Law",
+  "examples": [
+    {
+      "example_maya": "Cha lawuxhne jun mexhatiʼ, pilan wal max ajteq toqlabʼoq slawuxhalteʼ",
+      "example_spa": "Ahí clava esta mesa, porque está toda desclavada",
+      "dialect": "Sol"
+    }
+  ],
+  "uuid": "65ad3bb6-9d51-4c49-b3bf-4de7c753f4f3"
+}

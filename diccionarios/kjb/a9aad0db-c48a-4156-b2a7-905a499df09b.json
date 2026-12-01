@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tximlabʼi okoq",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Moverse bolitas pequeñas colgando de algo",
+  "definitionDialect": "general",
+  "additional_text": "VID Chi tximlabʼi okoq Txim",
+  "examples": [
+    {
+      "example_maya": "Toxa kʼal chi tximlabʼi ok txʼotxʼ txʼotxʼ yin xil no kalnel",
+      "example_spa": "Las bolitas de tierra se mueven en la lana de la oveja",
+      "dialect": null
+    }
+  ],
+  "uuid": "a9aad0db-c48a-4156-b2a7-905a499df09b"
+}

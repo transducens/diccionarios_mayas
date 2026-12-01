@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xherobʼtanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Xherotaneʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Romper ropa a cada rato Jalarse los labios",
+  "definitionDialect": "general",
+  "additional_text": "VT Chincheroʼtanej PT Xher",
+  "examples": [
+    {
+      "example_maya": "Ix unin chi xherobʼtanej ix xaq ti naq unin",
+      "example_spa": "La niña le jala los labios al nene",
+      "dialect": null
+    }
+  ],
+  "uuid": "e8cf1c45-a1ac-4b27-9df6-f872825e6054"
+}

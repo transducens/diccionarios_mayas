@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lajonskawinaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Treinta",
+  "definitionDialect": "general",
+  "additional_text": "NumCard Num //Lajon// T Laj Num Ka s Winaq",
+  "examples": [
+    {
+      "example_maya": "Ix Anixh ay lajon skawinaq skaxhlan ix",
+      "example_spa": "Ana tiene treinta gallinas",
+      "dialect": null
+    }
+  ],
+  "uuid": "d636f007-e8b6-492c-931f-06dd62c498a7"
+}

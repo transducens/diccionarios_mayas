@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lemita",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Inlemíta",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chʼen",
+  "altEntryWordDialect2": null,
+  "definition": "Botella",
+  "definitionDialect": "general",
+  "additional_text": "sInv Chʼenej, ukʼbʼal Limeta",
+  "examples": [
+    {
+      "example_maya": "Cham winaq ay oxebʼ slemita cham",
+      "example_spa": "El señor tiene tres botellas",
+      "dialect": null
+    }
+  ],
+  "uuid": "4cadd3db-0241-4791-a1c1-8f35c6ae5242"
+}

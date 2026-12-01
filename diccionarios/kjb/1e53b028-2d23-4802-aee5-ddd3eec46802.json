@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼilabʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Culebrear",
+  "definitionDialect": "",
+  "additional_text": "vi Chi bʼilabʼi vi //Bʼilabʼ// t Bʼil",
+  "examples": [
+    {
+      "example_maya": "Takʼal chi bʼilabʼi jun luqum sat txʼotxʼ",
+      "example_spa": "La lombriz culebrea en el suelo",
+      "dialect": null
+    }
+  ],
+  "uuid": "1e53b028-2d23-4802-aee5-ddd3eec46802"
+}

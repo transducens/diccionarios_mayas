@@ -1,0 +1,24 @@
+{
+  "entryWord": "Ayinti",
+  "entryWordDialect": null,
+  "altEntryWord": "ayintiʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Yo",
+  "definitionDialect": "",
+  "additional_text": "Pron Pers Coment Pron independiente, la per sg demostrativo",
+  "examples": [
+    {
+      "example_maya": "Ayinti kʼam chi wochej owal",
+      "example_spa": "Yo, no quiero pleito",
+      "dialect": "Eul."
+    },
+    {
+      "example_maya": "Ayintiʼ, kʼam chi woche owal",
+      "example_spa": "Yo, no quiero pleito",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "0e1af337-cbc5-4ea3-9a10-7e9b23b7a64d"
+}

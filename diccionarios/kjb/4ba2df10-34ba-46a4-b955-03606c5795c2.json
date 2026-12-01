@@ -1,0 +1,24 @@
+{
+  "entryWord": "Lan",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tarde, como a las cinco o las seis",
+  "definitionDialect": "",
+  "additional_text": "AdvT",
+  "examples": [
+    {
+      "example_maya": "Yet lan ay jun kowajanil",
+      "example_spa": "Hoy en la mera tarde tendremos una reunión",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yet lan",
+      "example_spa": "En la tarde, de las cinco a las seis",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "4ba2df10-34ba-46a4-b955-03606c5795c2"
+}

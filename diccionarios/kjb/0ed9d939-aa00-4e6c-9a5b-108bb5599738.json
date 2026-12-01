@@ -1,0 +1,24 @@
+{
+  "entryWord": "Teqaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Chinteqaʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "teqbʼil",
+  "altEntryWordDialect2": null,
+  "definition": "Cornear Matar a un animal con cuchillo Mojar tortilla entre la comida Apuñalar, acuchillar",
+  "definitionDialect": "Español",
+  "additional_text": "vt chinteqwi, teqoj, teqwal, chinteqaytoq sv Teqlejbʼail Sinón laaytoq PT Teq",
+  "examples": [
+    {
+      "example_maya": "Jun elqʼom max steq jun naq winaq",
+      "example_spa": "Un ladrón apuñaló a un hombre con un cuchillo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Naq unin chi steqaytoq naq spat xol yal",
+      "example_spa": "El niño moja la tortilla entre el caldo",
+      "dialect": null
+    }
+  ],
+  "uuid": "0ed9d939-aa00-4e6c-9a5b-108bb5599738"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼaloneji",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hace nueve días",
+  "definitionDialect": "Español",
+  "additional_text": "AdvT NC //Bʼalon// T Bʼal",
+  "examples": [
+    {
+      "example_maya": "Bʼaloneji tax max toj kan naq inkʼajol Chinabʼjul",
+      "example_spa": "Mi hijo fue a Huehuetenango hace nueve días",
+      "dialect": null
+    }
+  ],
+  "uuid": "2f4ff8e4-d7ef-44ef-a070-d4bc117d07eb"
+}

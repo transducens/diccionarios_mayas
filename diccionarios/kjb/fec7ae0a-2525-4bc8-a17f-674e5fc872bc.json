@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txitam txay",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hipopótamo",
+  "definitionDialect": "general",
+  "additional_text": "SCL",
+  "examples": [
+    {
+      "example_maya": "Yul aʼ miman najabʼ ay jun no txitam txay",
+      "example_spa": "En el lago hay un hipopótamo, noʼ",
+      "dialect": null
+    }
+  ],
+  "uuid": "fec7ae0a-2525-4bc8-a17f-674e5fc872bc"
+}

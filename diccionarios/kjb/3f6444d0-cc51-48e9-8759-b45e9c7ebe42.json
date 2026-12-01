@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": "Txʼaj",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Lavado (trabajo de la lavar ropa)",
+  "definitionDialect": "General",
+  "additional_text": "SInv Intxʼaj, An",
+  "examples": [
+    {
+      "example_maya": "Intxutx ay stxʼaj kʼam chi toj konobʼ yekal",
+      "example_spa": "Mi mamá no irá al pueblo mañana porque tiene que trabajar en el lavado de ropa",
+      "dialect": null
+    }
+  ],
+  "uuid": "3f6444d0-cc51-48e9-8759-b45e9c7ebe42"
+}

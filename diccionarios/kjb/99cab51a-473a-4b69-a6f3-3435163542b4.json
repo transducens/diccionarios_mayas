@@ -1,0 +1,24 @@
+{
+  "entryWord": "Tinani, tinaniʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ahora Hoy Ahora mismo, en este momento, ahorita",
+  "definitionDialect": "",
+  "additional_text": "AdvT",
+  "examples": [
+    {
+      "example_maya": "Xiwilxa sik tinaniʼ",
+      "example_spa": "Ahora hay mucho frío",
+      "dialect": null
+    },
+    {
+      "example_maya": "Wal tinani, wal tinaniʼ",
+      "example_spa": "Ahora mismo, en este momento",
+      "dialect": null
+    }
+  ],
+  "uuid": "99cab51a-473a-4b69-a6f3-3435163542b4"
+}

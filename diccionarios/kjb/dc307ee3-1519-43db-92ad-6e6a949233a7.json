@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xibʼibʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar bien hinchado, estar bien lleno, como un morral o bolsa",
+  "definitionDialect": "general",
+  "additional_text": "val Chi xibʼibʼi PT Xibʼ",
+  "examples": [
+    {
+      "example_maya": "Txʼan paʼej toxa kʼal xibʼibʼi txʼan yuj an itaj",
+      "example_spa": "El morral está bien lleno de hierba",
+      "dialect": null
+    }
+  ],
+  "uuid": "dc307ee3-1519-43db-92ad-6e6a949233a7"
+}

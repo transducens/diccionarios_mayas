@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xototi yayji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Xototi yeji",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar bien tapado",
+  "definitionDialect": "General",
+  "additional_text": "vAfc Chi xototi PT Xot",
+  "examples": [
+    {
+      "example_maya": "Xototi yayji xim patej",
+      "example_spa": "Las tortillas están bien tapadas",
+      "dialect": null
+    }
+  ],
+  "uuid": "ca73f4b9-c894-428d-a10b-bac7b34120b1"
+}

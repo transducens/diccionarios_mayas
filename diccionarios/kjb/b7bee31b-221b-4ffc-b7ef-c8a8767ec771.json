@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jichnej okoq",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Jichne",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "jichlonej",
+  "altEntryWordDialect2": "Eul",
+  "definition": "Enderezar Hacer recto",
+  "definitionDialect": "",
+  "additional_text": "vtd Jichnebʼil okoq vt Var P Jich",
+  "examples": [
+    {
+      "example_maya": "Jichnej ok jun bʼetiʼ",
+      "example_spa": "Hacé recto el camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "b7bee31b-221b-4ffc-b7ef-c8a8767ec771"
+}

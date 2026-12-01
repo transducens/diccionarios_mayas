@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lemonixh",
+  "entryWordDialect": null,
+  "altEntryWord": "Inlemonixh",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "teʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Limón",
+  "definitionDialect": "general",
+  "additional_text": "sInv (an Sol) Teʼej Limones",
+  "examples": [
+    {
+      "example_maya": "Cham winaq max sman cham oyebʼ slemonixh",
+      "example_spa": "El señor compró cinco limones",
+      "dialect": null
+    }
+  ],
+  "uuid": "5eb094fd-4e3d-4b8f-8fd3-8aad4308b25c"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼelom iqatz",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cargador",
+  "definitionDialect": "Spanish",
+  "additional_text": "SAgen Inbʼelom iqatz, naq Sinón iqom ekʼ iqatz T Bʼel VT Iq",
+  "examples": [
+    {
+      "example_maya": "Bʼay txombʼal xiwilxa ebʼ naq bʼelom iqatz",
+      "example_spa": "En el mercado hay muchos cargadores",
+      "dialect": null
+    }
+  ],
+  "uuid": "cc1e79fb-83cf-45dc-932f-670d43e7542f"
+}

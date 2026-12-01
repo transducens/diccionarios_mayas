@@ -1,0 +1,19 @@
+{
+  "entryWord": "Iloj aqʼbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "iloj aqʼwal",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Velorio",
+  "definitionDialect": "",
+  "additional_text": "sv Wiloj aqʼbʼal t Il t Aqʼ",
+  "examples": [
+    {
+      "example_maya": "Oq intoj iloj aqʼbʼal bʼay kamich naniʼ",
+      "example_spa": "Iré al velorio hoy en la noche",
+      "dialect": null
+    }
+  ],
+  "uuid": "bb8e6645-df66-4291-83a8-23683037ab2f"
+}

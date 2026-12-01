@@ -1,0 +1,23 @@
+{
+  "entryWord": "Oxej",
+  "definition": "De hoy en tres días",
+  "additional_text": "Adv",
+  "examples": [
+    {
+      "example_maya": "ʼOxj domíngo",
+      "example_spa": "De hoy en tres días es domingo",
+      "dialect": null
+    },
+    {
+      "example_maya": "ʼOxj tztzʼakw Xuwn ha sjunkʼlil habʼil",
+      "example_spa": "De hoy en tres días",
+      "dialect": null
+    }
+  ],
+  "uuid": "783200c0-3c21-4168-8dfd-2302dbfab1f1",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Icham winaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Señor de edad avanzada",
+  "definitionDialect": "General",
+  "additional_text": "SCL Wicham winaq, cham (desde treinta años en adelante)",
+  "examples": [
+    {
+      "example_maya": "Icham winaqxa cham Luin",
+      "example_spa": "Pedro ya es un señor",
+      "dialect": null
+    }
+  ],
+  "uuid": "693e1b2c-ebca-48eb-b72d-e952c49c36bf"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jerjoni",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Moverse tela el aire",
+  "definitionDialect": "",
+  "additional_text": "VI Chi jerjoni Jer P",
+  "examples": [
+    {
+      "example_maya": "An qʼapej lokan ajoq toxa kʼal chi jerjon an yuj kaqʼeʼ",
+      "example_spa": "La tela que está colgada, se mueve por el aire",
+      "dialect": null
+    }
+  ],
+  "uuid": "39dc8415-fbbe-4a66-958a-be9b5d632be7"
+}

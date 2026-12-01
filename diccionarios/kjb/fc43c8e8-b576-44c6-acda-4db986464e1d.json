@@ -1,0 +1,19 @@
+{
+  "entryWord": "Wajil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hambre",
+  "definitionDialect": "",
+  "additional_text": "SInv Inwajil PT Waj",
+  "examples": [
+    {
+      "example_maya": "Junabʼi ay wajil",
+      "example_spa": "El año pasado hubo hambre",
+      "dialect": null
+    }
+  ],
+  "uuid": "fc43c8e8-b576-44c6-acda-4db986464e1d"
+}

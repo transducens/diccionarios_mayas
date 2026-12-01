@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzalan",
+  "entryWordDialect": null,
+  "altEntryWord": "Tzal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Unido: cosa",
+  "definitionDialect": "Español",
+  "additional_text": "p Chintzalbʼaj, (chintzalbʼaʼ, Sol) chi tzalayi, chi ok tzalanoq (Eul) PTS",
+  "examples": [
+    {
+      "example_maya": "Kabʼ tetiʼ, tzalan yaqʼon ebʼ",
+      "example_spa": "Esos dos árboles están unidos",
+      "dialect": null
+    }
+  ],
+  "uuid": "1b1fa162-02aa-4368-93dc-ffc713173b98"
+}

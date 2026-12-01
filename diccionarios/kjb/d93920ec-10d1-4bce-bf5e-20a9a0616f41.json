@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xuom chʼen",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Músico que toca instrumento de viento",
+  "definitionDialect": "general",
+  "additional_text": "SAgS Inxuom chʼen, naq T Xu",
+  "examples": [
+    {
+      "example_maya": "Max kam cham xuom chʼen",
+      "example_spa": "El músico se murió",
+      "dialect": null
+    }
+  ],
+  "uuid": "d93920ec-10d1-4bce-bf5e-20a9a0616f41"
+}

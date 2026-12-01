@@ -1,0 +1,24 @@
+{
+  "entryWord": "Kʼetxan yayji",
+  "entryWordDialect": "Bul",
+  "altEntryWord": "Kʼetxan yeji",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Muy alto",
+  "definitionDialect": "Spanish",
+  "additional_text": "P Inkʼetxbʼaj, chi ajkʼetxanoq MedLig",
+  "examples": [
+    {
+      "example_maya": "Naq kʼajol cham Kuin toxa kʼal kʼetxan yayjinaq",
+      "example_spa": "El hijo de Don Pascual es muy alto",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jun kʼetxan",
+      "example_spa": "Una tortilla o pan",
+      "dialect": null
+    }
+  ],
+  "uuid": "805d636e-c2fa-47e0-94b9-6c4c69a63d1b"
+}

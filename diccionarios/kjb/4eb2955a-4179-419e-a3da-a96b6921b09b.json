@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jawjoni",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ladrar a cada rato",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "vi Chi jawjoni //Jawjon// Jaw T",
+  "examples": [
+    {
+      "example_maya": "Txʼoqxa sjawjon no txʼiʼ bʼay yatut cham Exhtep",
+      "example_spa": "El perro ladra a cada rato en la casa de don Esteban",
+      "dialect": null
+    }
+  ],
+  "uuid": "4eb2955a-4179-419e-a3da-a96b6921b09b"
+}

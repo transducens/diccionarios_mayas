@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzokʼlabʼi",
+  "entryWordDialect": null,
+  "altEntryWord": "Chi tzokʼlabʼi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Tzokʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Hacer ruido al estar cortando leños",
+  "definitionDialect": "General",
+  "additional_text": "vi PT",
+  "examples": [
+    {
+      "example_maya": "Toxa kʼal chi tzokʼlabʼi ebʼ naq siwon xol teʼ",
+      "example_spa": "Los que cortan leña entre los bosques hacen mucho ruido",
+      "dialect": null
+    }
+  ],
+  "uuid": "bf6a1e43-5d76-4c01-ba83-c63db5b87fc6"
+}

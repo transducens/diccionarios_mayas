@@ -1,0 +1,19 @@
+{
+  "entryWord": "Paytzej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Paytzeʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Echar más leña al fuego para cocer algo",
+  "definitionDialect": "",
+  "additional_text": "vT Chinpaytzej, chinpaytzewi, paytzebʼil t //Paytze// s Pay",
+  "examples": [
+    {
+      "example_maya": "Paytzej ok sqʼaʼal ixim bʼutx",
+      "example_spa": "Echele más leña al fuego para cocer el nixtamal",
+      "dialect": null
+    }
+  ],
+  "uuid": "bb14585f-d49a-40b9-9208-9edc1d495851"
+}

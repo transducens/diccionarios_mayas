@@ -1,0 +1,19 @@
+{
+  "entryWord": "Anli",
+  "entryWordDialect": null,
+  "altEntryWord": "Chinʼanli",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Curar",
+  "definitionDialect": "general",
+  "additional_text": "vt //Anl// s An",
+  "examples": [
+    {
+      "example_maya": "Cham Matin, max toj cham anloq yin ebunin",
+      "example_spa": "Don Mateo se fue a curar a los niños",
+      "dialect": null
+    }
+  ],
+  "uuid": "9c6ea42c-dc40-45c8-86d7-99036a56772e"
+}

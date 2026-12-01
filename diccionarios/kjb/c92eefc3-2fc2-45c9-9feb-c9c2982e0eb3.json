@@ -1,0 +1,19 @@
+{
+  "entryWord": "Letxan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Medida de agua con un recipiente pequeño, menos en botella",
+  "definitionDialect": "general",
+  "additional_text": "MedLig Jun letxan Yal letxan Medida pequeña de agua en guacal VT Letx",
+  "examples": [
+    {
+      "example_maya": "Ix unin chi yielteq ix jun letxan aʼej yul sekʼ",
+      "example_spa": "La niña saca una medida de agua con una taza",
+      "dialect": null
+    }
+  ],
+  "uuid": "c92eefc3-2fc2-45c9-9feb-c9c2982e0eb3"
+}

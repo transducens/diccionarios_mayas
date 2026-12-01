@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chiqotane",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Chinchiqotaneʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "//Chiqotane//",
+  "altEntryWordDialect2": null,
+  "definition": "Mover varias veces cosas flexibles",
+  "definitionDialect": "general",
+  "additional_text": "vt T Var Chiqobʼtanej (Eul) P Chiq",
+  "examples": [
+    {
+      "example_maya": "Naq unin chi schiqotane naq sjolom jun no kamnaq kaxhlantuʼ",
+      "example_spa": "El niño le mueve la cabeza a esa gallina muerta",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "7f02f087-a77f-438f-b6cd-670f803d8f3b"
+}

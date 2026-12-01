@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼayobʼtaq",
+  "entryWordDialect": null,
+  "altEntryWord": "Kʼayobʼtaqil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Raro, extraño, desconocido",
+  "definitionDialect": "Spanish",
+  "additional_text": "Adj Kʼay",
+  "examples": [
+    {
+      "example_maya": "Ay jun anima max wil konobʼ, kʼayobʼtaq yili",
+      "example_spa": "Yo vi una persona extraña en el pueblo",
+      "dialect": null
+    }
+  ],
+  "uuid": "d8d44799-ef8a-4ff3-9442-27efcd6fd7d8"
+}

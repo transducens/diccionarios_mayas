@@ -1,0 +1,19 @@
+{
+  "entryWord": "Laqʼlobʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "Inlaqʼlobʼal, txʼotxʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "laqʼlobʼal",
+  "altEntryWordDialect2": null,
+  "definition": "Chigualero",
+  "definitionDialect": "General",
+  "additional_text": "SInv TS Laqʼ Txʼotxʼej",
+  "examples": [
+    {
+      "example_maya": "Mayal poj txʼotxʼ laqʼlobʼal",
+      "example_spa": "El chigualero ya se quebró",
+      "dialect": null
+    }
+  ],
+  "uuid": "ce5404d2-7e12-4466-86eb-2fb0fb8f9319"
+}

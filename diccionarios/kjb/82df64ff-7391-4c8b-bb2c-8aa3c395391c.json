@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzeteti yekʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Andar una persona desarreglada",
+  "definitionDialect": "",
+  "additional_text": "VAfec",
+  "examples": [
+    {
+      "example_maya": "Ix ix unin chi tzeteti ek ix xol anima",
+      "example_spa": "La niña anda desarreglada entre la gente",
+      "dialect": null
+    }
+  ],
+  "uuid": "82df64ff-7391-4c8b-bb2c-8aa3c395391c"
+}

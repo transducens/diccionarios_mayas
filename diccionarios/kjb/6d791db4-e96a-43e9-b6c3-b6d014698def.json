@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yalixh",
+  "entryWordDialect": null,
+  "altEntryWord": "Syalixhal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pequeño, chiquito, chico",
+  "definitionDialect": "General",
+  "additional_text": "Adj A //Yalixh// s Yal",
+  "examples": [
+    {
+      "example_maya": "Yalixh max kan an kamixhej win",
+      "example_spa": "La camisa me quedó pequeña",
+      "dialect": null
+    }
+  ],
+  "uuid": "6d791db4-e96a-43e9-b6c3-b6d014698def"
+}

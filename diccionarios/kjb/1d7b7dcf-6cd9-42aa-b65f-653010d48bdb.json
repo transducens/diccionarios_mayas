@@ -1,0 +1,19 @@
+{
+  "entryWord": "Maqil ti na",
+  "entryWordDialect": null,
+  "altEntryWord": "maqil sti na",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Puerta Cortina o puerta del temascal",
+  "definitionDialect": "Español",
+  "additional_text": "SDS Inmaqil ti na, (inmaqil sti na) teʼ SDS Maqil ika VT Maq s Tiʼ s Na Teʼej",
+  "examples": [
+    {
+      "example_maya": "Jun maqil ti na kawal akʼ",
+      "example_spa": "Esta puerta está nueva",
+      "dialect": null
+    }
+  ],
+  "uuid": "1d7b7dcf-6cd9-42aa-b65f-653010d48bdb"
+}

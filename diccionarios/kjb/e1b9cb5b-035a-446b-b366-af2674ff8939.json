@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chawi",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Arder fuego",
+  "definitionDialect": "Spanish",
+  "additional_text": "vI Chi chawi, chawnaq aqʼ chawog vI //Chaw// sinón tzʼai l Chaw",
+  "examples": [
+    {
+      "example_maya": "Manxa watxʼiloq chaw te siʼ ta tol taqin teʼ",
+      "example_spa": "La leña arde bien si está seca",
+      "dialect": null
+    }
+  ],
+  "uuid": "e1b9cb5b-035a-446b-b366-af2674ff8939"
+}

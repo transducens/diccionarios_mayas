@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼislan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Contar",
+  "definitionDialect": "general",
+  "additional_text": "vi Chinbʼisli, aqʼ bʼisloq vi //Bʼisl// t Bʼis",
+  "examples": [
+    {
+      "example_maya": "Ix unin chi xa apni ix yin junkʼal sbʼisli",
+      "example_spa": "La niña puede contar hasta veinte",
+      "dialect": null
+    }
+  ],
+  "uuid": "4d2cbb58-29c1-4d34-9689-97b9db5f9d62"
+}

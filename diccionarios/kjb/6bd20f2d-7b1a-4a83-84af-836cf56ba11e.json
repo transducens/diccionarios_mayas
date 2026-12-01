@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jobʼe, jobʼeʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hoya, hondonada Valle",
+  "definitionDialect": "Español",
+  "additional_text": "sInv Injobʼe, txʼotxʼ",
+  "examples": [
+    {
+      "example_maya": "Yekal tol chintoj iloj kalnel bʼay jobʼeʼ",
+      "example_spa": "Mañana voy a pastorear ovejas en aquel valle",
+      "dialect": null
+    }
+  ],
+  "uuid": "6bd20f2d-7b1a-4a83-84af-836cf56ba11e"
+}

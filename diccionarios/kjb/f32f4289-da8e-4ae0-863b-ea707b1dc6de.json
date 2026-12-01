@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jaxaxi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Delgado y recto: palo o persona",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "vAtec Chi jaxaxi Jax",
+  "examples": [
+    {
+      "example_maya": "Ay kabʼ kʼisis awbʼil bʼay inna, toxa kʼal jaxaxi schʼibʼi",
+      "example_spa": "Tengo dos cipreses sembrados en la casa, están creciendo rectos",
+      "dialect": null
+    }
+  ],
+  "uuid": "f32f4289-da8e-4ae0-863b-ea707b1dc6de"
+}

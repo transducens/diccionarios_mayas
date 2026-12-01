@@ -1,0 +1,19 @@
+{
+  "entryWord": "Imtzeʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Dar de mamar a un niño",
+  "definitionDialect": "general",
+  "additional_text": "vt Imtzebʼil, chi imtzewi var Imtzej (Eul) Im",
+  "examples": [
+    {
+      "example_maya": "Imtze chʼan jun wuninalti ayin chikay ix, tol max kam xala wixal",
+      "example_spa": "Señora, dale de mamar a esta mi criatura; es que se murió mi esposa",
+      "dialect": null
+    }
+  ],
+  "uuid": "fcd7c215-3637-4828-83a6-de3025f4c7e4"
+}

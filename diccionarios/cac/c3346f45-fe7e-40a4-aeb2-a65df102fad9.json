@@ -1,0 +1,23 @@
+{
+  "entryWord": "Yikoʼ",
+  "definition": "Posesión; propio de; en Oʼ es marca de frase final, desaparece cuando sigue otro morfema en la misma frase",
+  "additional_text": "sr Wikoʼ; yikebʼ RSR ʼIk",
+  "examples": [
+    {
+      "example_maya": "Til wal wikoʼ",
+      "example_spa": "Tengo muchas posesiones",
+      "dialect": null
+    },
+    {
+      "example_maya": "Wik kʼen machit",
+      "example_spa": "Es mi propio machete",
+      "dialect": null
+    }
+  ],
+  "uuid": "c3346f45-fe7e-40a4-aeb2-a65df102fad9",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

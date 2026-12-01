@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼisbʼal kʼisbʼalej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Escoba",
+  "definitionDialect": "",
+  "additional_text": "sInv Inkʼisbʼal, teʼ vT Kʼis",
+  "examples": [
+    {
+      "example_maya": "Oq toq insay inkʼisbʼal",
+      "example_spa": "Voy a buscar mi escoba",
+      "dialect": null
+    }
+  ],
+  "uuid": "c44b7ca9-11c7-4b3b-81e6-0070b2607f20"
+}

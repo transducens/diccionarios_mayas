@@ -1,0 +1,24 @@
+{
+  "entryWord": "Icham",
+  "entryWordDialect": null,
+  "altEntryWord": "Wicham",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "noʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Mapache Viejo, anciano Abuelo",
+  "definitionDialect": "General",
+  "additional_text": "SInv cham SCl Mam icham s Ich Xolaq teal noʼ",
+  "examples": [
+    {
+      "example_maya": "Xiwil noʼ icham max loon ixim awal",
+      "example_spa": "Muchos mapaches se comieron la milpa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Max telkʼoj jun cham icham",
+      "example_spa": "El anciano se cayó",
+      "dialect": null
+    }
+  ],
+  "uuid": "b2559812-9931-4b52-9082-478c44020cc8"
+}

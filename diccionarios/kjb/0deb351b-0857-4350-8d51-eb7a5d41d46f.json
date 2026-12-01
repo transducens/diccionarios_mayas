@@ -1,0 +1,19 @@
+{
+  "entryWord": "Sokoki",
+  "entryWordDialect": null,
+  "altEntryWord": "Chi sokoki",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer ruido al pasar entre ramas o al quitarse ropa como nylon",
+  "definitionDialect": "General",
+  "additional_text": "vAte VTP Sok",
+  "examples": [
+    {
+      "example_maya": "Chi sokoki jun txʼow yul txabʼan",
+      "example_spa": "El ratón hace ruido en el tapanco",
+      "dialect": null
+    }
+  ],
+  "uuid": "0deb351b-0857-4350-8d51-eb7a5d41d46f"
+}

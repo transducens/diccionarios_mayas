@@ -1,0 +1,32 @@
+{
+  "entryWord": "Choran yayji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Choran yeji",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "Chorkixhtaq",
+  "altEntryWordDialect2": null,
+  "definition": [
+    {
+      "text": "Ancho como boca de olla o embudo",
+      "dialect": "Español"
+    },
+    {
+      "text": "Muchas cosas bocudas",
+      "dialect": "Español"
+    },
+    {
+      "text": "Bocudo y hacia arriba",
+      "dialect": "Español"
+    }
+  ],
+  "definitionDialect": "Español",
+  "additional_text": "p Chinchornʼaj, chi chorayi, chi el choranoq ppl pd Choran ajoq",
+  "examples": [
+    {
+      "example_maya": "Choran yayji sti jun txʼotxʼ xij tiʼ",
+      "example_spa": "El boca de esta olla está muy ancha",
+      "dialect": null
+    }
+  ],
+  "uuid": "2ef2364e-eec4-4e9a-a0ff-b61e8241b26a"
+}

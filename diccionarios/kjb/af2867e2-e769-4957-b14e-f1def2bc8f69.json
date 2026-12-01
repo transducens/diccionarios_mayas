@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼansaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Amarillo blancuzco o muy pálido",
+  "definitionDialect": "general",
+  "additional_text": "Adj TAdj Qʼan Adj Saq",
+  "examples": [
+    {
+      "example_maya": "Txʼoqxa watxʼil yili jun inqʼansaq kamixh",
+      "example_spa": "Mi camisa amarilla pálida es muy bonita",
+      "dialect": null
+    }
+  ],
+  "uuid": "af2867e2-e769-4957-b14e-f1def2bc8f69"
+}

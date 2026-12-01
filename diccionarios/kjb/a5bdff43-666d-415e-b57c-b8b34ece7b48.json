@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tawux qʼaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Caquis",
+  "definitionDialect": "Spanish",
+  "additional_text": "SCl Intawux qʼaq; teʼ i Taw s Qʼaq Teʼej (teej, Sol)",
+  "examples": [
+    {
+      "example_maya": "Xiwil te tawux qʼaq xol teʼ",
+      "example_spa": "Hay muchos caquis entre los huatales",
+      "dialect": null
+    }
+  ],
+  "uuid": "a5bdff43-666d-415e-b57c-b8b34ece7b48"
+}

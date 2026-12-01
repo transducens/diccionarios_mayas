@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xhabʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Dicen",
+  "definitionDialect": "",
+  "additional_text": "VIR var Xhi",
+  "examples": [
+    {
+      "example_maya": "Tolabʼ kʼam mulnajil bʼay pinka, xhabʼi",
+      "example_spa": "Dicen que no hay trabajo en la finca",
+      "dialect": null
+    }
+  ],
+  "uuid": "3f1d6e3c-f123-4be8-bee3-3e88a89a2bad"
+}

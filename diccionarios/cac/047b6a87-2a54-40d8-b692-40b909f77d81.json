@@ -1,0 +1,23 @@
+{
+  "entryWord": "Kassi",
+  "definition": "Tan gordo que no puede correr",
+  "additional_text": "Adv RP Kas",
+  "examples": [
+    {
+      "example_maya": "Kassi yaʼni, yuj to bʼakʼech",
+      "example_spa": "Por ser gordo, no puede correr",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kassi sbʼey no chej",
+      "example_spa": "El caballo gordo no camina rápido",
+      "dialect": null
+    }
+  ],
+  "uuid": "047b6a87-2a54-40d8-b692-40b909f77d81",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

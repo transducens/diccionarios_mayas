@@ -1,0 +1,19 @@
+{
+  "entryWord": "Siqaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sonarse la nariz",
+  "definitionDialect": "esp",
+  "additional_text": "vT Chinsiqaʼ, siqoj VTI Siq",
+  "examples": [
+    {
+      "example_maya": "Naq unin chi siq naq stxam",
+      "example_spa": "El niño se suena mucho la nariz",
+      "dialect": null
+    }
+  ],
+  "uuid": "c7bbe3ef-7853-4f6a-b96b-f3749bf40601"
+}

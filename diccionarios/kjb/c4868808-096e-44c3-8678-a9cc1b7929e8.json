@@ -1,0 +1,24 @@
+{
+  "entryWord": "Cham",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Señor Coment Clasificador para señores de respeto Clasificador para algunos señores de la naturaleza o divinidades, por ejemplo la señora enfermedad, el señor Sol, etc",
+  "definitionDialect": "Español",
+  "additional_text": "Clas",
+  "examples": [
+    {
+      "example_maya": "Cham kaxhtil, tol yaʼay cham",
+      "example_spa": "El señor Jorge está enfermo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Cham winaq",
+      "example_spa": "Señor = el señor",
+      "dialect": null
+    }
+  ],
+  "uuid": "c4868808-096e-44c3-8678-a9cc1b7929e8"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xhi",
+  "entryWordDialect": null,
+  "altEntryWord": "Tolabʼi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "xhabʼi",
+  "altEntryWordDialect2": null,
+  "definition": "Dice Dicen (que hace tiempo)",
+  "definitionDialect": "general",
+  "additional_text": "VDF Coment Verbo defectivo de 3a persona singular Xhiabʼi Sinón",
+  "examples": [
+    {
+      "example_maya": "Xhi cham pale, tol awas chonʼelqʼani",
+      "example_spa": "El sacerdote dice que es pecado robar",
+      "dialect": null
+    }
+  ],
+  "uuid": "261a8701-9f6a-4d19-9b3a-4bdc10981923"
+}

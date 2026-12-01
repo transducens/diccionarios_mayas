@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ajkʼul",
+  "entryWordDialect": null,
+  "altEntryWord": "Yajkʼulal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Enemigo Contrario Su maldad",
+  "definitionDialect": "General",
+  "additional_text": "sinv Wajkʼul, naq ssp Yajkʼulal s Aj s Kʼul",
+  "examples": [
+    {
+      "example_maya": "Naq wuxtaq ay jun ajkʼul ayok yin naq",
+      "example_spa": "Mi hermano tiene un enemigo",
+      "dialect": null
+    }
+  ],
+  "uuid": "e020fe24-ca80-45a5-8713-47a7ba2a8a12"
+}

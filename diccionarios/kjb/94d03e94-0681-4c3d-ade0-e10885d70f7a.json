@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzemeloq",
+  "entryWordDialect": null,
+  "altEntryWord": "Tzembʼil eloq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Tzemoj eloq",
+  "altEntryWordDialect2": null,
+  "definition": "Cortar las puntas de las plantas con machete",
+  "definitionDialect": "general",
+  "additional_text": "vTD Chintzemwi eloq, Tzem",
+  "examples": [
+    {
+      "example_maya": "Naq Lolen max tzemel naq schon te bʼaqmam yetoq machitej",
+      "example_spa": "Lorenzo cortó todas las puntas de los saúcos con el machete",
+      "dialect": null
+    }
+  ],
+  "uuid": "94d03e94-0681-4c3d-ade0-e10885d70f7a"
+}

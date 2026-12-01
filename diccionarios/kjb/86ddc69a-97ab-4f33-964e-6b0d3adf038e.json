@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xuchum",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Aire fuerte, huracán, torbellino, ciclón, remolino de aire",
+  "definitionDialect": "general",
+  "additional_text": "s sms Kaqxuchum",
+  "examples": [
+    {
+      "example_maya": "Max smaqʼel kaqxuchum yibʼan te na",
+      "example_spa": "El huracán botó el techo de la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "86ddc69a-97ab-4f33-964e-6b0d3adf038e"
+}

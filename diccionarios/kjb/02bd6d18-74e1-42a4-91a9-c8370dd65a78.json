@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼilej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Bʼileʼ",
+  "altEntryWordDialect": "sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Probar enderezar",
+  "definitionDialect": "",
+  "additional_text": "vt Chinbʼilej vt //Bʼile// (sol) t Bʼi",
+  "examples": [
+    {
+      "example_maya": "Bʼilejto jun tetu naniʼ",
+      "example_spa": "Pruebe enderezar ese palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "02bd6d18-74e1-42a4-91a9-c8370dd65a78"
+}

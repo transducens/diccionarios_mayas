@@ -1,0 +1,19 @@
+{
+  "entryWord": "Iqatz",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Carga Descargar",
+  "definitionDialect": "General",
+  "additional_text": "sInv Wiqatz Iel yiqatz (ibʼilʼel yiqatz) t Iq",
+  "examples": [
+    {
+      "example_maya": "Xiwil iqatz ay bʼaytuʼ",
+      "example_spa": "Allí hay muchas cargas",
+      "dialect": null
+    }
+  ],
+  "uuid": "1c3f6b9c-17ba-476f-b8cd-010155e0c074"
+}

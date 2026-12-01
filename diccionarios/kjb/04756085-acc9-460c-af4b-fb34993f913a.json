@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pixlej kanbʼa",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Anudar, enredar",
+  "definitionDialect": "general",
+  "additional_text": "vtc",
+  "examples": [
+    {
+      "example_maya": "Max pixlej kanbʼa no txitam yetoq stxʼanil",
+      "example_spa": "Los cerdos se enredaron con los lazos",
+      "dialect": null
+    }
+  ],
+  "uuid": "04756085-acc9-460c-af4b-fb34993f913a"
+}

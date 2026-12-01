@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kanel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cuatro veces",
+  "definitionDialect": "Español",
+  "additional_text": "NúmDist Núm Kan",
+  "examples": [
+    {
+      "example_maya": "Yet kʼutiʼ, kanel max inbʼet siʼ",
+      "example_spa": "Hoy fui a traer leña cuatro veces",
+      "dialect": null
+    }
+  ],
+  "uuid": "ac1f6d05-362d-46c0-89fe-6806f797aebf"
+}

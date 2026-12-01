@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xotxʼ",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Animal de mal agüero, molestón, insultador",
+  "definitionDialect": "general",
+  "additional_text": "s Noʼ s Xotxʼ",
+  "examples": [
+    {
+      "example_maya": "Max oqʼ jun no xotxʼ kawilal inna",
+      "example_spa": "Cerca de mi casa grita un animal de mal agüero",
+      "dialect": null
+    }
+  ],
+  "uuid": "c2831ebc-d619-4279-a38d-9792f396ec26"
+}

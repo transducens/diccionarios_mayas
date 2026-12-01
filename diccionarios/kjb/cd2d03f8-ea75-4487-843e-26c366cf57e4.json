@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jayebʼ?",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "¿Cuánto? (cosas)",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "Cuant",
+  "examples": [
+    {
+      "example_maya": "¿Jayebʼ abʼil achnani txo Axhul?",
+      "example_spa": "¿Cuántos años tienes ahora Angelina?",
+      "dialect": null
+    }
+  ],
+  "uuid": "cd2d03f8-ea75-4487-843e-26c366cf57e4"
+}

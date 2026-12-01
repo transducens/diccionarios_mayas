@@ -1,0 +1,19 @@
+{
+  "entryWord": "Matxatxi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Caminar despacio Caminar a tientas Trabajar muy despacio por pereza",
+  "definitionDialect": "General",
+  "additional_text": "val Chinmatxatxi vt Matx",
+  "examples": [
+    {
+      "example_maya": "Ix unin matxatxi stoj ix",
+      "example_spa": "La niña camina muy despacio",
+      "dialect": null
+    }
+  ],
+  "uuid": "bd58787c-273e-4739-a4e9-2b467ef09e31"
+}

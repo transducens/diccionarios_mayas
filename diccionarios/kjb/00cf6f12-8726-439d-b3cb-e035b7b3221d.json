@@ -1,0 +1,19 @@
+{
+  "entryWord": "Sutʼuʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Chinsutʼuʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chinsutʼwi, sutʼbʼil, sutʼoj",
+  "altEntryWordDialect2": null,
+  "definition": "Poner lazo en el pescuezo de un animal",
+  "definitionDialect": "general",
+  "additional_text": "VT VTP Sutʼ",
+  "examples": [
+    {
+      "example_maya": "Max insutʼok jun txʼan yin snuqʼ jun txʼiʼ",
+      "example_spa": "Yo le puse un lazo en el pescuezo al perro",
+      "dialect": null
+    }
+  ],
+  "uuid": "00cf6f12-8726-439d-b3cb-e035b7b3221d"
+}

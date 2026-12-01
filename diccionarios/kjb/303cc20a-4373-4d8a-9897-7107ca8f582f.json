@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jelanilal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sabiduría, conocimiento, inteligencia",
+  "definitionDialect": "Spanish",
+  "additional_text": "SSP Injelanilal, injelanil, sjelanilal P Jel",
+  "examples": [
+    {
+      "example_maya": "Chi yaqʼ komam Dyos kojelanilal ta chi koqʼan bʼay",
+      "example_spa": "Dios nos da la sabiduría si se la pedimos",
+      "dialect": null
+    }
+  ],
+  "uuid": "303cc20a-4373-4d8a-9897-7107ca8f582f"
+}

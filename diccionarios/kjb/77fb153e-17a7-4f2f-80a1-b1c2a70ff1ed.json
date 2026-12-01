@@ -1,0 +1,19 @@
+{
+  "entryWord": "Roxax",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rosa",
+  "definitionDialect": "General",
+  "additional_text": "SInv Inroxax, an var roxhaxh (Sol) Xumak, akʼun",
+  "examples": [
+    {
+      "example_maya": "Bʼay tilaq bʼe xiwil an roxax",
+      "example_spa": "En las orillas del camino hay muchas rosas",
+      "dialect": null
+    }
+  ],
+  "uuid": "77fb153e-17a7-4f2f-80a1-b1c2a70ff1ed"
+}

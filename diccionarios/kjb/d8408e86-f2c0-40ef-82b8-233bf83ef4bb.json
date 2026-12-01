@@ -1,0 +1,19 @@
+{
+  "entryWord": "Loqʼtoq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Dar bofetada con el dorso de la mano",
+  "definitionDialect": "General",
+  "additional_text": "vtDir vt Loqʼ",
+  "examples": [
+    {
+      "example_maya": "Ix Matal max sloqʼtoq ix sat yuneʼ",
+      "example_spa": "Magdalena le dio una bofetada a su hijo",
+      "dialect": null
+    }
+  ],
+  "uuid": "d8408e86-f2c0-40ef-82b8-233bf83ef4bb"
+}

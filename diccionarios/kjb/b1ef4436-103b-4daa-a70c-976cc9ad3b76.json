@@ -1,0 +1,19 @@
+{
+  "entryWord": "Amaqʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Patio",
+  "definitionDialect": "",
+  "additional_text": "sInv Wamaqʼ, txʼotxʼ Yet na",
+  "examples": [
+    {
+      "example_maya": "Ixim nal lanan staq ixim bʼay amaqʼ",
+      "example_spa": "Las mazorcas están secándose en el patio",
+      "dialect": null
+    }
+  ],
+  "uuid": "b1ef4436-103b-4daa-a70c-976cc9ad3b76"
+}

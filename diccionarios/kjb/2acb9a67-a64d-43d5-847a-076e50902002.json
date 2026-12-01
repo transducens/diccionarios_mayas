@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼisbʼoni",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Contar en voz baja pensando en algo",
+  "definitionDialect": "General",
+  "additional_text": "vi Chinbʼisbʼoni vi //Bʼisbʼon// t Bʼis",
+  "examples": [
+    {
+      "example_maya": "Ix unin tokʼal chi bʼisbʼon ix sbʼison no kaxhlan",
+      "example_spa": "La niña sigue contando en voz baja las gallinas",
+      "dialect": null
+    }
+  ],
+  "uuid": "2acb9a67-a64d-43d5-847a-076e50902002"
+}

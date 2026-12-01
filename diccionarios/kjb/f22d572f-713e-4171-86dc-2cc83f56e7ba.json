@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Piedra de moler Metate Muela Mano o brazo de la piedra de moler",
+  "definitionDialect": "General",
+  "additional_text": "sInv Inkaʼ, chʼen SDS Qʼabʼ kaʼ (sqʼabʼ kaʼ, Sol) s Kaʼ",
+  "examples": [
+    {
+      "example_maya": "Yekal chinman junoq inkaʼ",
+      "example_spa": "Mañana compraré una piedra de moler",
+      "dialect": null
+    }
+  ],
+  "uuid": "f22d572f-713e-4171-86dc-2cc83f56e7ba"
+}

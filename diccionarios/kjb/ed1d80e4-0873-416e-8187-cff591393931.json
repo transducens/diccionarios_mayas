@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ajan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Elote Elote camagua o macizo Elote tierno Elote cocido",
+  "definitionDialect": "Spanish",
+  "additional_text": "SInv Wajan, yajanil, ixim xim s Ajan SCL Nal ajan Unin ajan SCL Tajnaq ajan",
+  "examples": [
+    {
+      "example_maya": "Bʼay txombʼal xiwil ajan chi txonlayi",
+      "example_spa": "En el mercado venden muchos elotes",
+      "dialect": null
+    }
+  ],
+  "uuid": "ed1d80e4-0873-416e-8187-cff591393931"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Konji",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hace cuatro días",
+  "definitionDialect": "general",
+  "additional_text": "AdvT Sinón ayxa kanebʼ kʼu Núm Kon",
+  "examples": [
+    {
+      "example_maya": "Konji tax max inbʼet kan siʼ",
+      "example_spa": "Hace cuatro días fui a traer leña",
+      "dialect": null
+    }
+  ],
+  "uuid": "37d13f8b-f279-4817-a687-9b4dae37b9ae"
+}

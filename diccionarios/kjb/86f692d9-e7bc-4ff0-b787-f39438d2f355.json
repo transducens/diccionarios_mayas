@@ -1,0 +1,19 @@
+{
+  "entryWord": "Payjil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mateano, persona de San Mateo Ixtatán Palabra vulgar como apodo",
+  "definitionDialect": "",
+  "additional_text": "sNP Naq Coment",
+  "examples": [
+    {
+      "example_maya": "Manxa yowaloq naq payjil",
+      "example_spa": "El mateano está bien enojado",
+      "dialect": null
+    }
+  ],
+  "uuid": "86f692d9-e7bc-4ff0-b787-f39438d2f355"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Us",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mosquito",
+  "definitionDialect": "General",
+  "additional_text": "snp Noʼ s Us",
+  "examples": [
+    {
+      "example_maya": "Xiwil no us xol teʼ",
+      "example_spa": "En el bosque hay muchos mosquitos",
+      "dialect": null
+    }
+  ],
+  "uuid": "4e2bb12b-a4a7-447b-9ba2-454205a6a27e"
+}

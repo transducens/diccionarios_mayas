@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txajan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Perceptible Instrumento muy sonoro",
+  "definitionDialect": "Español",
+  "additional_text": "Adj Stxajanil Txaj",
+  "examples": [
+    {
+      "example_maya": "Ebʼ yal unin txajan txikin ebʼ bʼay junoq aw",
+      "example_spa": "Los niños tienen los oídos muy perceptibles a los gritos",
+      "dialect": null
+    }
+  ],
+  "uuid": "038b20dd-eb8c-4648-aee5-674cc8d9f57d"
+}

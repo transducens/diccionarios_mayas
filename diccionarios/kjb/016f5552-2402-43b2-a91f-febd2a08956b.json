@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼobʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Arbusto de hojas anchas y flores blancas",
+  "definitionDialect": "general",
+  "additional_text": "SInv Inbʼobʼ, teʼ, an S Bʼobʼ",
+  "examples": [
+    {
+      "example_maya": "Naq Kaxhin max tzokʼaj naq te bʼobʼ",
+      "example_spa": "Gaspar botó este tipo de arbusto",
+      "dialect": null
+    }
+  ],
+  "uuid": "016f5552-2402-43b2-a91f-febd2a08956b"
+}

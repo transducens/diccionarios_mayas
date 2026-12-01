@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yaxyin",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Yaxin",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Verde, azul",
+  "definitionDialect": "Español",
+  "additional_text": "Adj Syaxyinal",
+  "examples": [
+    {
+      "example_maya": "Yaxyin yili an skamixh ix unin",
+      "example_spa": "La camisa de la niña es de color verde",
+      "dialect": null
+    }
+  ],
+  "uuid": "67f79b01-05cd-4252-b2e7-1bb93ae6687b"
+}

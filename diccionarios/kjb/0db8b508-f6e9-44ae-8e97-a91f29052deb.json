@@ -1,0 +1,19 @@
+{
+  "entryWord": "Litxʼan ayoq",
+  "entryWordDialect": null,
+  "altEntryWord": "Chinlitxʼbʼaj ayoq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chinlitxʼbʼa ayoq",
+  "altEntryWordDialect2": "Sol",
+  "definition": "Extendido en el suelo",
+  "definitionDialect": "general",
+  "additional_text": "PDir chi ay litxʼanoq Sinón jenan ayoq P Litxʼ",
+  "examples": [
+    {
+      "example_maya": "Litxʼan ay jun txowej sat txʼotxʼ",
+      "example_spa": "La chamarra está extendida en el suelo",
+      "dialect": null
+    }
+  ],
+  "uuid": "0db8b508-f6e9-44ae-8e97-a91f29052deb"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "Bʼesesi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Desocupar bien un lugar Limpiar hierba muy bien",
+  "definitionDialect": "General",
+  "additional_text": "VAtec Chi bʼesesi t Bʼes",
+  "examples": [
+    {
+      "example_maya": "Bʼesesi max yun kan yul te na, yuj ebʼ naq majan nawom",
+      "example_spa": "Los inquilinos dejaron bien desocupada la casa",
+      "dialect": "Eul."
+    },
+    {
+      "example_maya": "Bʼesesi cheyute jan itajtiʼ, tol oq kochi nani",
+      "example_spa": "Limpien bien estas hierbas, porque vamos a comerlo hoy",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "9e41a6e0-5db1-4f6b-89e4-60d430314484"
+}

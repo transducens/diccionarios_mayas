@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kulich",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hongo comestible del pinabete",
+  "definitionDialect": "es",
+  "additional_text": "sInv Inkulich, an, noʼ",
+  "examples": [
+    {
+      "example_maya": "No kulich manxa swatxʼiloq schiji noʼ",
+      "example_spa": "El hongo del pinabete es muy sabroso",
+      "dialect": null
+    }
+  ],
+  "uuid": "99c83df2-d75a-4b7f-8ca0-c885fc5809ab"
+}

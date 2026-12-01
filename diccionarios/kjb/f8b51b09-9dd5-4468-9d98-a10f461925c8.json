@@ -1,0 +1,19 @@
+{
+  "entryWord": "Komix",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Komixal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chi komixbʼi",
+  "altEntryWordDialect2": null,
+  "definition": "Manco Tunco Cuto, sin cola",
+  "definitionDialect": "general",
+  "additional_text": "Adj //Komix// Var kutix Var kupix Var qʼomix Var turix (Sol) P Kom",
+  "examples": [
+    {
+      "example_maya": "Max kam no inkomix txʼiʼ",
+      "example_spa": "Mi perro cuto se murió",
+      "dialect": null
+    }
+  ],
+  "uuid": "f8b51b09-9dd5-4468-9d98-a10f461925c8"
+}

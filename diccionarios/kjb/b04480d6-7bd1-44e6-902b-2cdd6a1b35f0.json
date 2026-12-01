@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼubʼbʼalbʼa",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Escondite Lugar Juego",
+  "definitionDialect": "General",
+  "additional_text": "sInv Inkʼubʼbʼalbʼa, txʼotxʼ P Kʼubʼa",
+  "examples": [
+    {
+      "example_maya": "Bʼay xol teʼ, ay jun kʼukʼbʼal max wilaʼ",
+      "example_spa": "En el bosque encontré un escondite",
+      "dialect": null
+    }
+  ],
+  "uuid": "b04480d6-7bd1-44e6-902b-2cdd6a1b35f0"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Luqutaneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Luqubʼtanej",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mover una varita delgada haciendo curva varias veces",
+  "definitionDialect": "Español",
+  "additional_text": "VT Chinluqutaneʼ Var",
+  "examples": [
+    {
+      "example_maya": "Te kʼax yalixh yin kʼun chʼan koluqutanen teʼ",
+      "example_spa": "Las varitas delgadas son muy suaves al moverlas varias veces",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "8d61380f-4ecc-4c9a-b9d4-9a56d93e93c9"
+}

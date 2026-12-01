@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzokʼokʼi",
+  "entryWordDialect": null,
+  "altEntryWord": "Chi tzokʼokʼi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Xiqiqi",
+  "altEntryWordDialect2": null,
+  "definition": "Cortar en varias partes algo",
+  "definitionDialect": "General",
+  "additional_text": "vAfec Sinón Tzokʼ",
+  "examples": [
+    {
+      "example_maya": "Toxa kʼal chi tzokʼokʼi max yunkantoq te te yuj naq unin",
+      "example_spa": "El niño cortó en varias partes al árbol",
+      "dialect": null
+    }
+  ],
+  "uuid": "7299ad25-df43-421c-88b2-5b5fcf631b47"
+}

@@ -1,0 +1,23 @@
+{
+  "entryWord": "Yich",
+  "definition": "Fondo; rincón; al pie de; principio",
+  "additional_text": "sr Wich, yichebʼ RSR ʼIch",
+  "examples": [
+    {
+      "example_maya": "Xʼilchj kʼen tumn ha yich ha kʼobʼaʼ",
+      "example_spa": "Encontraron dinero al fondo del pozo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ha yich lum witz ʼay jun te jiy",
+      "example_spa": "Al pie del volcán hay un encino",
+      "dialect": null
+    }
+  ],
+  "uuid": "13d98e57-457c-4b24-9fed-1b0c6f34d737",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

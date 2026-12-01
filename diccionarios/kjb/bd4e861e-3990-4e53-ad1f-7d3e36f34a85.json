@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tunkix",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tunco, sin cola",
+  "definitionDialect": "General",
+  "additional_text": "SC",
+  "examples": [
+    {
+      "example_maya": "Max kam no tunkix txʼiʼ",
+      "example_spa": "El perro sin cola se murió",
+      "dialect": null
+    }
+  ],
+  "uuid": "bd4e861e-3990-4e53-ad1f-7d3e36f34a85"
+}

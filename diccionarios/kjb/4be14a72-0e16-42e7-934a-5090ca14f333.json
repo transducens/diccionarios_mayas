@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lekan ajoq",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar parado",
+  "definitionDialect": "general",
+  "additional_text": "PDir Chinlekbʼaj ajoq, (chinlekbʼa ajoq, Sol) chi aj lekanoq p Lek",
+  "examples": [
+    {
+      "example_maya": "Lekan aj ix unin",
+      "example_spa": "La niña está parada",
+      "dialect": null
+    }
+  ],
+  "uuid": "4be14a72-0e16-42e7-934a-5090ca14f333"
+}

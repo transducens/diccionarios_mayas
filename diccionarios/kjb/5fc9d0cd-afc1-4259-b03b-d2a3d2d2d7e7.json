@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzinini",
+  "entryWordDialect": null,
+  "altEntryWord": "Chi tzinini",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sonoro campana o marimba",
+  "definitionDialect": "",
+  "additional_text": "vAtc PT Tzin",
+  "examples": [
+    {
+      "example_maya": "Jun son toxa kʼal chi tzinini yul snuqʼ",
+      "example_spa": "La marimba suena mucho",
+      "dialect": null
+    }
+  ],
+  "uuid": "5fc9d0cd-afc1-4259-b03b-d2a3d2d2d7e7"
+}

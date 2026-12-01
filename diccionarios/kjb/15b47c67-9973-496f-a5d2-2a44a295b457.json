@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼeyloji",
+  "entryWordDialect": null,
+  "altEntryWord": "Chi tzʼeyloji",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "tzʼeylojnaq",
+  "altEntryWordDialect2": null,
+  "definition": "Voltearse Dar vuelta al estar acostado Inclinarse",
+  "definitionDialect": "general",
+  "additional_text": "vi //Tzʼeyloj// Tzʼey",
+  "examples": [
+    {
+      "example_maya": "Max tzʼeyloj te oy",
+      "example_spa": "El poste se inclinó",
+      "dialect": null
+    }
+  ],
+  "uuid": "15b47c67-9973-496f-a5d2-2a44a295b457"
+}

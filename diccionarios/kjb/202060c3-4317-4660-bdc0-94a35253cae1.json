@@ -1,0 +1,19 @@
+{
+  "entryWord": "Cha",
+  "entryWordDialect": null,
+  "altEntryWord": "Vos",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Vos (pronombre personal) Usado solo entre hombres",
+  "definitionDialect": "general",
+  "additional_text": "Voc Coment",
+  "examples": [
+    {
+      "example_maya": "Cha ¿chim ach ok mulnajil wetoq yekal ma kʼamaq?",
+      "example_spa": "Vos, ¿trabajarás conmigo mañana o no?",
+      "dialect": null
+    }
+  ],
+  "uuid": "202060c3-4317-4660-bdc0-94a35253cae1"
+}

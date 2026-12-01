@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yaxtuninaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Verde oscuro, azul oscuro",
+  "definitionDialect": "Spanish",
+  "additional_text": "Adj Chi yaxtuneloq l //Yaxtuni// a Yax p Tun",
+  "examples": [
+    {
+      "example_maya": "Yaxtuninaq yili yul sat no kalnel",
+      "example_spa": "El ojo del carnero se ve azul obscuro",
+      "dialect": null
+    }
+  ],
+  "uuid": "ca4ce666-bba0-4d0a-8e82-2a7decc52fb6"
+}

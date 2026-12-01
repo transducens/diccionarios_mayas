@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼeyjom aʼej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "elom ej",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Río, arroyo",
+  "definitionDialect": "General",
+  "additional_text": "sAgen Aʼ Sinón",
+  "examples": [
+    {
+      "example_maya": "Ay jun bʼeyjom aʼej chi ekʼay kawilal inna",
+      "example_spa": "Cerca de mi casa pasa un arroyo",
+      "dialect": null
+    }
+  ],
+  "uuid": "2bfc9d01-7fa0-4cb5-9238-57c26ff0033a"
+}

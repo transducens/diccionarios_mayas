@@ -1,0 +1,19 @@
+{
+  "entryWord": "Abʼen",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Atoqʼabʼenal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Encomienda, encargo Recomiendalo",
+  "definitionDialect": "",
+  "additional_text": "sInv Wabʼen, xim, noʼ, teʼ, an Abʼ",
+  "examples": [
+    {
+      "example_maya": "Naq Luin max yitoq naq jun abʼen",
+      "example_spa": "Pedro se llevó la encomienda",
+      "dialect": null
+    }
+  ],
+  "uuid": "0274fc3f-ed41-41a4-b0ea-25cb9826ce3c"
+}

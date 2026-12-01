@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pojow",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Materia, pus Infectar, materia o pus Supurar, formar pus",
+  "definitionDialect": "general",
+  "additional_text": "sInv Inpojow, aʼ Chi el spojowal Chi yiq spojowal t Poj Yabʼil",
+  "examples": [
+    {
+      "example_maya": "Xiwil spojowal syas no chej",
+      "example_spa": "La herida de la bestia tiene mucha materia",
+      "dialect": null
+    }
+  ],
+  "uuid": "0a24bc90-f202-45b1-b3c5-f192b851b2d9"
+}

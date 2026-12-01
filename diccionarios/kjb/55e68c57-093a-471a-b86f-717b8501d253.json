@@ -1,0 +1,19 @@
+{
+  "entryWord": "Juyul",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sonido o ruido que hace el estómago cuando está vacío",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "Afec Juy",
+  "examples": [
+    {
+      "example_maya": "Juyul xhi xakʼal toj skʼul no chej yuj wajil",
+      "example_spa": "A la bestia le hace ruido la panza por el hambre",
+      "dialect": null
+    }
+  ],
+  "uuid": "55e68c57-093a-471a-b86f-717b8501d253"
+}

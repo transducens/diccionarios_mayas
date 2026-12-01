@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼoxan ayoq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Con algo en la cabeza y sentado",
+  "definitionDialect": "Spanish",
+  "additional_text": "PDir Chinqʼoxbʼaj ayoq; (chinqʼoxbʼa ayoq, Sol) PT Qʼox",
+  "examples": [
+    {
+      "example_maya": "Qʼoxan ay ix Malin yetoq skol",
+      "example_spa": "María está sentada con su güipil en la cabeza",
+      "dialect": null
+    }
+  ],
+  "uuid": "3c89d92a-006a-49ad-844f-7eaee8d5024f"
+}

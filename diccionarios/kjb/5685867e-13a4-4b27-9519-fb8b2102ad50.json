@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chʼenyal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Trampa de metal",
+  "definitionDialect": "General",
+  "additional_text": "sc Inchʼenyal, chʼen",
+  "examples": [
+    {
+      "example_maya": "Max qʼajtoq chʼen inchʼenyal max inman konobʼ ewi",
+      "example_spa": "La trampa de metal que compré ayer en el mercado, se quebró",
+      "dialect": null
+    }
+  ],
+  "uuid": "5685867e-13a4-4b27-9519-fb8b2102ad50"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼayil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Quemado, quemadura",
+  "definitionDialect": "General",
+  "additional_text": "sInv Intzʼayil T Tzʼa",
+  "examples": [
+    {
+      "example_maya": "Stzʼayil naq unin, ayxa spojowal",
+      "example_spa": "La quemadura del niño ya tiene pus",
+      "dialect": null
+    }
+  ],
+  "uuid": "288b6c6f-77e9-4b99-8d2a-de9450b761d6"
+}

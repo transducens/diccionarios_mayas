@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzokʼ, tzokʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Tzokʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Ruido que se produce al cortar árboles",
+  "definitionDialect": "General",
+  "additional_text": "Onomat PT",
+  "examples": [
+    {
+      "example_maya": "Tzokʼ, tzokʼ xhi jun winaq xol teʼ",
+      "example_spa": "Un hombre hace ruido con el machete para cortar árbol en el bosque",
+      "dialect": null
+    }
+  ],
+  "uuid": "e71cda68-0a86-4cee-a74c-866546f99b5d"
+}

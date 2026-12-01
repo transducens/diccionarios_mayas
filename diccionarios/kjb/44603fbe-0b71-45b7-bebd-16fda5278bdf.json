@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzepaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Chintzepaʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Chintzepwi",
+  "altEntryWordDialect2": null,
+  "definition": "Cortar con machete",
+  "definitionDialect": "general",
+  "additional_text": "vT Tzepbʼil, Tzepoj Tzep",
+  "examples": [
+    {
+      "example_maya": "Cha unin, as tzep kabʼoq kokʼax xol teʼ",
+      "example_spa": "Patojo andá a cortar un poco de chiriviscos al bosque",
+      "dialect": null
+    }
+  ],
+  "uuid": "44603fbe-0b71-45b7-bebd-16fda5278bdf"
+}

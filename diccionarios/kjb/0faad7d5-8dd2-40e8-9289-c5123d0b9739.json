@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tin",
+  "entryWordDialect": null,
+  "altEntryWord": "Qʼeq tin",
+  "altEntryWordDialect": "akʼum Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Planta silvestre con flores verde amarillentas, pegapega Pegapega, mozote",
+  "definitionDialect": "",
+  "additional_text": "SNP An SMS",
+  "examples": [
+    {
+      "example_maya": "Xiwil an tin xolaq awal",
+      "example_spa": "En la milpa hay mucha pegapega",
+      "dialect": null
+    }
+  ],
+  "uuid": "0faad7d5-8dd2-40e8-9289-c5123d0b9739"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chemtenej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chemteneʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "chemtej",
+  "altEntryWordDialect2": null,
+  "definition": "Machimbrar Colocar tablas como pared en una casa",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "vt Chinchemtenej, chemtenebʼil vt //Chemtene// (Eul) Sinón t Chem",
+  "examples": [
+    {
+      "example_maya": "Naq Matin max chemtenej naq sna",
+      "example_spa": "Mateo machimbró su casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "af0a620c-d945-4d3b-b974-e2c88141a1af"
+}

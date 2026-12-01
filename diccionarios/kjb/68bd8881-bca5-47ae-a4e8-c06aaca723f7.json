@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kuchuʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Inkuchuʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "kuchbʼil",
+  "altEntryWordDialect2": null,
+  "definition": "Comer tortilla sola",
+  "definitionDialect": "general",
+  "additional_text": "vt kuchoj vt Kuch",
+  "examples": [
+    {
+      "example_maya": "Kʼam kolobʼej, tokʼal oq kokuch kopat",
+      "example_spa": "No tenemos comida, vamos a comer sólo tortilla",
+      "dialect": null
+    }
+  ],
+  "uuid": "68bd8881-bca5-47ae-a4e8-c06aaca723f7"
+}

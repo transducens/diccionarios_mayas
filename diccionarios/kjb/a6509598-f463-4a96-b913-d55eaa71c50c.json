@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yax",
+  "entryWordDialect": null,
+  "altEntryWord": "yaxto",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Crudo, tierno, falto de cocer",
+  "definitionDialect": "Español",
+  "additional_text": "Adj A Yax",
+  "examples": [
+    {
+      "example_maya": "Yaxto no chibʼejti, ayto staj noʼ",
+      "example_spa": "No ha cocido la carne, todavía está cruda",
+      "dialect": null
+    }
+  ],
+  "uuid": "a6509598-f463-4a96-b913-d55eaa71c50c"
+}

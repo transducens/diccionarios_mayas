@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xhikʼikʼi yekʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Andar una persona enferma Andar una persona muy encogida por el frío",
+  "definitionDialect": "general",
+  "additional_text": "VAfc Chinʼekʼ xhikʼikʼoq P Xhikʼ",
+  "examples": [
+    {
+      "example_maya": "Xhikʼikʼi yekʼ ix unin yaʼay yul bʼe",
+      "example_spa": "La niña enferma anda en el camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "16bc0e4b-60c4-483a-b989-d193daae5593"
+}

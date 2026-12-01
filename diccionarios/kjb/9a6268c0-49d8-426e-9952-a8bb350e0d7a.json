@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pojom",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Palma para hacer sombrero",
+  "definitionDialect": "general",
+  "additional_text": "sInv Inpojom, An (txʼan Eul) Sinón apakʼej Sinón Xan (Eul) ps Poj",
+  "examples": [
+    {
+      "example_maya": "Wal bʼay kotxʼotxʼ ayontiʼ xiwil an pojom",
+      "example_spa": "En el terreno de nosotros hay mucha palma",
+      "dialect": null
+    }
+  ],
+  "uuid": "9a6268c0-49d8-426e-9952-a8bb350e0d7a"
+}

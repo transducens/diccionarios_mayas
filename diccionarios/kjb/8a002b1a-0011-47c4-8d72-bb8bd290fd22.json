@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chitaq",
+  "entryWordDialect": null,
+  "altEntryWord": "Schitaqil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "xhitaqil",
+  "altEntryWordDialect2": "Sol",
+  "definition": "Medio dulce",
+  "definitionDialect": "general",
+  "additional_text": "Adj chi chitaqbʼi t t Chi",
+  "examples": [
+    {
+      "example_maya": "Chitaq wal sloji an matzaj",
+      "example_spa": "La piña está medio dulce",
+      "dialect": null
+    }
+  ],
+  "uuid": "8a002b1a-0011-47c4-8d72-bb8bd290fd22"
+}

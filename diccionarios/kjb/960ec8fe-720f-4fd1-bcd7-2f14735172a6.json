@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jitzantaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Es suficiente, basta",
+  "definitionDialect": "General",
+  "additional_text": "Adj Jitz",
+  "examples": [
+    {
+      "example_maya": "Jitzantaq wal jun intxʼotxʼ max sa inmam icham",
+      "example_spa": "El terreno que me regaló mi abuelito es suficiente",
+      "dialect": null
+    }
+  ],
+  "uuid": "960ec8fe-720f-4fd1-bcd7-2f14735172a6"
+}

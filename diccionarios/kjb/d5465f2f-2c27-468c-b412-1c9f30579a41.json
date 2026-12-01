@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼunbʼal, tzʼunbʼalej",
+  "entryWordDialect": null,
+  "altEntryWord": "Tzʼunbʼal awoj",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Vivero Semillero Semillero para hortalizas",
+  "definitionDialect": "General",
+  "additional_text": "sloc Intzʼunbʼal slocs PT Tzʼun",
+  "examples": [
+    {
+      "example_maya": "Ay jabʼ intzʼunbʼal itaj bʼaytuʼ",
+      "example_spa": "Ahí tengo un semillero para hortaliza",
+      "dialect": null
+    }
+  ],
+  "uuid": "d5465f2f-2c27-468c-b412-1c9f30579a41"
+}

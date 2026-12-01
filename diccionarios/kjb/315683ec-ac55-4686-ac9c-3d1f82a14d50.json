@@ -1,0 +1,19 @@
+{
+  "entryWord": "Salmoso",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ladino que vive y viste como indígena",
+  "definitionDialect": "",
+  "additional_text": "sms Insalmoso; naq",
+  "examples": [
+    {
+      "example_maya": "Payxa bʼay konobʼ ay ebʼ salmoso",
+      "example_spa": "En el pueblo antes había ladinos pobres",
+      "dialect": null
+    }
+  ],
+  "uuid": "315683ec-ac55-4686-ac9c-3d1f82a14d50"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kalotane",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Enfriar con dos trastos o con agua fría",
+  "definitionDialect": "General",
+  "additional_text": "vt Chinkalotaneʼ //Kalotane// Kal",
+  "examples": [
+    {
+      "example_maya": "Kalotaneʼ jabʼoq jan ukʼejatiʼ, nabʼawal kaq ixim",
+      "example_spa": "Enfriame esta bebida con dos tazas porque está caliente",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "270ac16d-4d3d-495c-ac4f-4d510fcb29ee"
+}

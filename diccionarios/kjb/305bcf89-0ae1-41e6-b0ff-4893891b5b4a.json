@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ayon, ayontiʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Nosotros",
+  "definitionDialect": "",
+  "additional_text": "Pron Pers Coment Pron independiente, 2da persona plural",
+  "examples": [
+    {
+      "example_maya": "Axa ayontiʼ chontoj yekal konobʼ",
+      "example_spa": "Nosotros nos toca ir al pueblo, mañana",
+      "dialect": null
+    }
+  ],
+  "uuid": "305bcf89-0ae1-41e6-b0ff-4893891b5b4a"
+}

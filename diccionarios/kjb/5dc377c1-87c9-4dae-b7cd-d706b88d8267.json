@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txajtej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Txajtebʼil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chintxajtewi",
+  "altEntryWordDialect2": null,
+  "definition": "Rezar para hacer mal (brujos)",
+  "definitionDialect": "general",
+  "additional_text": "vT //Txajte// s Txaj",
+  "examples": [
+    {
+      "example_maya": "Naq Mekel chi txajtej kam naq cham Lolen; xhi",
+      "example_spa": "Miguel, dice que reza para hacerle mal a don Lorenzo;",
+      "dialect": null
+    }
+  ],
+  "uuid": "5dc377c1-87c9-4dae-b7cd-d706b88d8267"
+}

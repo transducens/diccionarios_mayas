@@ -1,0 +1,24 @@
+{
+  "entryWord": "Uslukʼebʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Once cosas",
+  "definitionDialect": "General",
+  "additional_text": "NumCard Num //Uslukʼ// ss Us",
+  "examples": [
+    {
+      "example_maya": "Uslukebʼ sway jun xajawti oq tzʼunlay yich inna",
+      "example_spa": "El once de este mes empiezan a construir mi casa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ay uslukʼebʼ wajan max salayi",
+      "example_spa": "Me regalaron once elotes",
+      "dialect": null
+    }
+  ],
+  "uuid": "9c622893-b7d1-4873-8a0a-a513c755f1fa"
+}

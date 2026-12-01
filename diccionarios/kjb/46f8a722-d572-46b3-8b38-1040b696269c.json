@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chʼibʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Akʼun",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Palma",
+  "definitionDialect": "General",
+  "additional_text": "sInv Inchʼibʼ, an (fénix) s Chʼibʼ",
+  "examples": [
+    {
+      "example_maya": "Max inman jun topan inchʼibʼ",
+      "example_spa": "Yo compré un manojo de palmas",
+      "dialect": null
+    }
+  ],
+  "uuid": "46f8a722-d572-46b3-8b38-1040b696269c"
+}

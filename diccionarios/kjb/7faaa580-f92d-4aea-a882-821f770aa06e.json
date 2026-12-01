@@ -1,0 +1,24 @@
+{
+  "entryWord": "Yaqan",
+  "entryWordDialect": null,
+  "altEntryWord": "Waqan",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Teʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Cabo mango Pie (de él), pata",
+  "definitionDialect": "s.q.s.",
+  "additional_text": "chʼen var Aqan s Aqan Te, an",
+  "examples": [
+    {
+      "example_maya": "Max qʼaj yaqan wechej",
+      "example_spa": "El cabo de mi hacha se quebró",
+      "dialect": null
+    },
+    {
+      "example_maya": "Max qʼaj yaqan te xhila",
+      "example_spa": "Se quebraron las patas de la silla",
+      "dialect": null
+    }
+  ],
+  "uuid": "7faaa580-f92d-4aea-a882-821f770aa06e"
+}

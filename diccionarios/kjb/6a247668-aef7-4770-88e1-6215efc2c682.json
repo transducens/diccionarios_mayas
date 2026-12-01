@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xhila",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Silla Escaño Encargado, organizador de los cofrades",
+  "definitionDialect": "es",
+  "additional_text": "s Inxhila, teʼ Kanyaxh xhila Yul xhila",
+  "examples": [
+    {
+      "example_maya": "Max inaman kanebʼ inxhila",
+      "example_spa": "Compré cuatro sillas",
+      "dialect": null
+    }
+  ],
+  "uuid": "6a247668-aef7-4770-88e1-6215efc2c682"
+}

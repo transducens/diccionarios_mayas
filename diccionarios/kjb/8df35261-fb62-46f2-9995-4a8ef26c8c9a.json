@@ -1,0 +1,19 @@
+{
+  "entryWord": "Titan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Venir",
+  "definitionDialect": "",
+  "additional_text": "VI Chintita, titnaq, aqʼ titoq I Tit",
+  "examples": [
+    {
+      "example_maya": "Luin, titan mulnajil wetoq yekal",
+      "example_spa": "Pedro, vení a trabajar conmigo mañana",
+      "dialect": null
+    }
+  ],
+  "uuid": "8df35261-fb62-46f2-9995-4a8ef26c8c9a"
+}

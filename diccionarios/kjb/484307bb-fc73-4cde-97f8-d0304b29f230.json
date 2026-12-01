@@ -1,0 +1,19 @@
+{
+  "entryWord": "Maqʼoj ixim",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Aporrear maíz",
+  "definitionDialect": "general",
+  "additional_text": "sv vt Maqʼ s Ixim",
+  "examples": [
+    {
+      "example_maya": "Yekal chi jay ebʼ ix ix maqʼoj ixim",
+      "example_spa": "Mañana vendrán las mujeres para aporrear el maíz",
+      "dialect": null
+    }
+  ],
+  "uuid": "484307bb-fc73-4cde-97f8-d0304b29f230"
+}

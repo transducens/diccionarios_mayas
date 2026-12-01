@@ -1,0 +1,19 @@
+{
+  "entryWord": "Awas noʼ",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Noʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tuberculosis",
+  "definitionDialect": "General",
+  "additional_text": "scl s Aw s Noʼ",
+  "examples": [
+    {
+      "example_maya": "Naq Antil yaʼay naq yuj no awas noʼ",
+      "example_spa": "Andrés está enfermo de tuberculosis",
+      "dialect": null
+    }
+  ],
+  "uuid": "f06b7412-4e6c-4e04-810f-2040d40fc0cf"
+}

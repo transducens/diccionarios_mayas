@@ -1,0 +1,19 @@
+{
+  "entryWord": "Masan",
+  "entryWordDialect": null,
+  "altEntryWord": "Masanil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Todo, todos",
+  "definitionDialect": "General",
+  "additional_text": "p Chi masambʼi Cabal, medida de granos Pl Sinón tzʼaqan",
+  "examples": [
+    {
+      "example_maya": "Te almu yetoq ixim ixim masan max yun teʼ",
+      "example_spa": "El almúd de maíz está cabal",
+      "dialect": null
+    }
+  ],
+  "uuid": "c39ac799-8dde-4d90-a311-da2ad9ec7fe6"
+}

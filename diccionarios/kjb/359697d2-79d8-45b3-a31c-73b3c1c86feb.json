@@ -1,0 +1,19 @@
+{
+  "entryWord": "Litxʼobʼtanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Litxʼotaneʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "Chinlitxʼobʼtanej",
+  "altEntryWordDialect2": null,
+  "definition": "Mover una cosa extendida",
+  "definitionDialect": "general",
+  "additional_text": "VT VT //Litxʼobʼtane// jenobʼtanej Sinón VT Litxʼ",
+  "examples": [
+    {
+      "example_maya": "Ix unin chi litxʼobʼtanej jun kolej",
+      "example_spa": "La niña mueve un güipil extendido",
+      "dialect": null
+    }
+  ],
+  "uuid": "359697d2-79d8-45b3-a31c-73b3c1c86feb"
+}

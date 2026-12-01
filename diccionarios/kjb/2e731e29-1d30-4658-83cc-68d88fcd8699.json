@@ -1,0 +1,19 @@
+{
+  "entryWord": "Elnaq",
+  "entryWordDialect": null,
+  "altEntryWord": "Elnaqxa",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Elnaq ajan",
+  "altEntryWordDialect2": null,
+  "definition": "Epoca o tiempo de cosecha Tiempo de elotes",
+  "definitionDialect": "General",
+  "additional_text": "PPC",
+  "examples": [
+    {
+      "example_maya": "Elnaq wal ajan yet xajawti",
+      "example_spa": "En este mes es el tiempo de elotes",
+      "dialect": null
+    }
+  ],
+  "uuid": "2e731e29-1d30-4658-83cc-68d88fcd8699"
+}

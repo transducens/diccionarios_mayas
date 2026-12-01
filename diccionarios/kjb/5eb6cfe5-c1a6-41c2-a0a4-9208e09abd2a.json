@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txʼumxi",
+  "entryWordDialect": null,
+  "altEntryWord": "Chintxʼumxi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Txʼum",
+  "altEntryWordDialect2": null,
+  "definition": "Moverse mucho al caminar personas",
+  "definitionDialect": "general",
+  "additional_text": "vi",
+  "examples": [
+    {
+      "example_maya": "Ix Matal chi txʼumxi ix sbʼeyi",
+      "example_spa": "Magdalena se mueve mucho al caminar",
+      "dialect": null
+    }
+  ],
+  "uuid": "5eb6cfe5-c1a6-41c2-a0a4-9208e09abd2a"
+}

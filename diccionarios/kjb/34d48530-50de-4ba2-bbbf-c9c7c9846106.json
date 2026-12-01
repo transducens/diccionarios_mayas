@@ -1,0 +1,19 @@
+{
+  "entryWord": "Labʼaj",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Labʼaʼ",
+  "altEntryWordDialect": "sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Remojar",
+  "definitionDialect": "general",
+  "additional_text": "vT Chinlabʼaj sT Labʼ",
+  "examples": [
+    {
+      "example_maya": "Mayal inlabʼaj an qʼapej",
+      "example_spa": "Ya remojé la tela",
+      "dialect": null
+    }
+  ],
+  "uuid": "34d48530-50de-4ba2-bbbf-c9c7c9846106"
+}

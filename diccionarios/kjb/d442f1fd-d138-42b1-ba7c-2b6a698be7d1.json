@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kanalwan",
+  "entryWordDialect": null,
+  "altEntryWord": "Kanalw",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Bailar",
+  "definitionDialect": "Español",
+  "additional_text": "vi Chinkanalwi, kanalwinaq, aqʼ kanalwoq vi s Kan",
+  "examples": [
+    {
+      "example_maya": "Katal, kanalwan wetoq",
+      "example_spa": "Catarina, bailá conmigo",
+      "dialect": null
+    }
+  ],
+  "uuid": "d442f1fd-d138-42b1-ba7c-2b6a698be7d1"
+}

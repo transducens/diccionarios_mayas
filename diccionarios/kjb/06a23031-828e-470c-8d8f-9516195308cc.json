@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xoyloji",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Encorvarse, estar en curvo Dar vuelta en una curva, como carro",
+  "definitionDialect": "general",
+  "additional_text": "vi Chi xoyloji //Xoyloj// PT Xoy",
+  "examples": [
+    {
+      "example_maya": "Max xoyloj jun teti yuj qʼaʼ",
+      "example_spa": "Este palo se encorvó por el calor",
+      "dialect": null
+    }
+  ],
+  "uuid": "06a23031-828e-470c-8d8f-9516195308cc"
+}

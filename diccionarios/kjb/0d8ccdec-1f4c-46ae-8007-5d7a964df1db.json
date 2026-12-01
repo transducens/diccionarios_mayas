@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼuqʼobʼtanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Bʼuqʼotaneʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "Bʼuqʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Tratar de tragar algo",
+  "definitionDialect": "Español",
+  "additional_text": "VT //Bʼuqʼobʼtanej// (Eul) T",
+  "examples": [
+    {
+      "example_maya": "Txo Katal, ¿tzetyetal chabʼuqʼubʼtanej?",
+      "example_spa": "Catarina, ¿Qué estás tratando de tragar?",
+      "dialect": null
+    }
+  ],
+  "uuid": "0d8ccdec-1f4c-46ae-8007-5d7a964df1db"
+}

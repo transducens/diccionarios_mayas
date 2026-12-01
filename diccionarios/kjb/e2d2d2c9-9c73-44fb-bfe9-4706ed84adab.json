@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼalojteʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Inbʼalojteʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rodar trozos en un lugar pendiente Hacer trozos de madera",
+  "definitionDialect": "Español",
+  "additional_text": "sv T Bʼal s Te",
+  "examples": [
+    {
+      "example_maya": "Yekal chintoj bʼay txʼotxʼ patan bʼaloj teʼ",
+      "example_spa": "Yo iré mañana a la roza a rodar trozos",
+      "dialect": null
+    }
+  ],
+  "uuid": "e2d2d2c9-9c73-44fb-bfe9-4706ed84adab"
+}

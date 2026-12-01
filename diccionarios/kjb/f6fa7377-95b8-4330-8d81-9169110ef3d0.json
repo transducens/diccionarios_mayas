@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzan",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Tzanoqxa",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Los, las, partícula que indica plural Más, otros más",
+  "definitionDialect": "Eul.",
+  "additional_text": "Part Part Part Tzan",
+  "examples": [
+    {
+      "example_maya": "A wal jun tzan uninti txʼoqxa watxʼil sbʼitni ebʼ",
+      "example_spa": "Esos niños como cantan de bonito",
+      "dialect": null
+    }
+  ],
+  "uuid": "f6fa7377-95b8-4330-8d81-9169110ef3d0"
+}

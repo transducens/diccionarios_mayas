@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tixhan ayoq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Regado",
+  "definitionDialect": "",
+  "additional_text": "PDir Chintixhbʼaj ayoq, (chintixhbʼa ayoq, Sol) VIDir chi ay tixhanoq PT Tixh",
+  "examples": [
+    {
+      "example_maya": "Tixhan ay ixim sat txʼotxʼ",
+      "example_spa": "El maíz está regado en el suelo",
+      "dialect": null
+    }
+  ],
+  "uuid": "bb7e6416-d0f0-4193-9810-f4c84ab71a5c"
+}

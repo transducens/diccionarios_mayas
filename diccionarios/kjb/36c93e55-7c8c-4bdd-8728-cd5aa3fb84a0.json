@@ -1,0 +1,19 @@
+{
+  "entryWord": "Akʼbʼanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chi wakʼbʼanej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Akʼbʼenej",
+  "altEntryWordDialect2": "Eul",
+  "definition": "Renovar hacer de nuevo",
+  "definitionDialect": "",
+  "additional_text": "VT Var //Akʼbʼane// Akʼ",
+  "examples": [
+    {
+      "example_maya": "Naq Xhunil chi je yakʼbʼanen naq wonitej",
+      "example_spa": "Juan puede renovar sombreros",
+      "dialect": null
+    }
+  ],
+  "uuid": "36c93e55-7c8c-4bdd-8728-cd5aa3fb84a0"
+}

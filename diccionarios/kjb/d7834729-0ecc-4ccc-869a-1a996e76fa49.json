@@ -1,0 +1,19 @@
+{
+  "entryWord": "Uqul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Jun uqul, haʼ Primera hervida, Una sola hervida",
+  "definitionDialect": "General",
+  "additional_text": "MedLig Indent Uq",
+  "examples": [
+    {
+      "example_maya": "Junixto uqul chi yaqʼ ixim bʼutx",
+      "example_spa": "El nixtamal sólo ha hervido una vez",
+      "dialect": null
+    }
+  ],
+  "uuid": "d7834729-0ecc-4ccc-869a-1a996e76fa49"
+}

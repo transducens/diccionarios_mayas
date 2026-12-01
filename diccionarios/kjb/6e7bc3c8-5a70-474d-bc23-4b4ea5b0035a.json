@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼonom",
+  "entryWordDialect": null,
+  "altEntryWord": "bʼonwom",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pintor",
+  "definitionDialect": "general",
+  "additional_text": "sAgen Inbʼonom, naq T Bʼon",
+  "examples": [
+    {
+      "example_maya": "Yekal chi jay cham bʼonom na",
+      "example_spa": "Mañana viene el pintor",
+      "dialect": null
+    }
+  ],
+  "uuid": "6e7bc3c8-5a70-474d-bc23-4b4ea5b0035a"
+}

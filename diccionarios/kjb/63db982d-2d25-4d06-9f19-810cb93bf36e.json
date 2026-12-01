@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tʼojlabʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Picotearse",
+  "definitionDialect": "Español",
+  "additional_text": "vi Chi tʼojlabʼi //Tʼojlabʼ// PT Tʼoj",
+  "examples": [
+    {
+      "example_maya": "No akʼatx toxa kʼal chi tʼojlabʼi ok no yin ixim ajan",
+      "example_spa": "Los chompipes están picoteando el elote",
+      "dialect": null
+    }
+  ],
+  "uuid": "63db982d-2d25-4d06-9f19-810cb93bf36e"
+}

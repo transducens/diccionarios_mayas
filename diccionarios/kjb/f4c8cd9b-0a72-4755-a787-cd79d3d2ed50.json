@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xoylonej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Xoyloneʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Encorvar",
+  "definitionDialect": "general",
+  "additional_text": "vt Chinxoylonej //Xoylone// PT Xoy",
+  "examples": [
+    {
+      "example_maya": "Naq unin max xoylonej ok naj txʼan lasu yin jun te teʼ",
+      "example_spa": "El niño encorvó el lazo en un palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "f4c8cd9b-0a72-4755-a787-cd79d3d2ed50"
+}

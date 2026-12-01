@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼanpapal",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hoja de milpa amarillenta",
+  "definitionDialect": "General",
+  "additional_text": "SMS Inqʼanpapal, ixim AdjT Qʼan",
+  "examples": [
+    {
+      "example_maya": "No chej kʼam chi slo ixim qʼanpapal",
+      "example_spa": "La bestia no se come las hojas de milpa amarillenta",
+      "dialect": null
+    }
+  ],
+  "uuid": "279ed14e-4a63-4bdc-a82b-ef922a41403c"
+}

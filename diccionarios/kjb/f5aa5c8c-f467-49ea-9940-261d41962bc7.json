@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼoyoyi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar bien caliente el pañal",
+  "definitionDialect": "General",
+  "additional_text": "vAfec Chi bʼoyoyi T Bʼoy",
+  "examples": [
+    {
+      "example_maya": "Tix sbʼal naq unitiʼ, bʼoyoyi max yun wuj",
+      "example_spa": "Aquí está el pañal del nene, está muy caliente",
+      "dialect": null
+    }
+  ],
+  "uuid": "f5aa5c8c-f467-49ea-9940-261d41962bc7"
+}

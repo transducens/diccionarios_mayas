@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txumtxoni",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Adivinar al presentir algo",
+  "definitionDialect": "General",
+  "additional_text": "vi Chi txumtxoni",
+  "examples": [
+    {
+      "example_maya": "Wal jun kukis, maj wal kam wuj toxakʼal chi txumtxom ajtoq yin teʼ",
+      "example_spa": "La ardilla saltó al presentir que la iban a matar",
+      "dialect": null
+    }
+  ],
+  "uuid": "4d080264-c5a3-4bc3-8c31-5047c554df15"
+}

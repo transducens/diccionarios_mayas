@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jalan yeji",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Chi jalayi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chi aj jalanoq",
+  "altEntryWordDialect2": null,
+  "definition": "Dejar verse las costillas por lo flaco",
+  "definitionDialect": "general",
+  "additional_text": "P P Jal",
+  "examples": [
+    {
+      "example_maya": "Yet waresemo ay no noʼ chi bʼaqbʼi, toxa kʼal jalan yej skʼalkʼatx noʼ",
+      "example_spa": "En el verano se les ven las costillas a algunos animales por lo flaco",
+      "dialect": null
+    }
+  ],
+  "uuid": "a8380d0b-4a89-43a4-ab63-9e33a2f96394"
+}

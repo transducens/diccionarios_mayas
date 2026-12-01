@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kopral",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Segundo día de fiesta titular",
+  "definitionDialect": "general",
+  "additional_text": "SNP Sinón tzʼaqnajulaʼ (Eul) Sinón tzʼaqnaj qʼin (Eul)",
+  "examples": [
+    {
+      "example_maya": "Kopral naniʼ",
+      "example_spa": "Hoy es el segundo día de la fiesta",
+      "dialect": null
+    }
+  ],
+  "uuid": "ee10868e-0bed-4008-8d9f-df52af5a0905"
+}

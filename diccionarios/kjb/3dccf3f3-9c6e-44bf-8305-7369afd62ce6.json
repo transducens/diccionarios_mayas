@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzima",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Jícara, Bule",
+  "definitionDialect": "Spanish",
+  "additional_text": "sInv Intzima, teʼ",
+  "examples": [
+    {
+      "example_maya": "Ix Malkal max sman ix jun stzima",
+      "example_spa": "Margarita compró una jícara",
+      "dialect": null
+    }
+  ],
+  "uuid": "3dccf3f3-9c6e-44bf-8305-7369afd62ce6"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼatxoj Sánto",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Llevar imágenes en hombros",
+  "definitionDialect": "Spanish",
+  "additional_text": "sv t Bʼatx Santo",
+  "examples": [
+    {
+      "example_maya": "Tol oq intoq bʼatxoj santo aqʼbʼalil",
+      "example_spa": "Voy a cargar el anda en la procesión en la noche",
+      "dialect": null
+    }
+  ],
+  "uuid": "f180ec74-42ba-4099-b22c-35d2a933e45c"
+}

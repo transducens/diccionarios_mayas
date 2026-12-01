@@ -1,0 +1,19 @@
+{
+  "entryWord": "Leayi",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Guardar agua en un recipiente Agua estancada",
+  "definitionDialect": "general",
+  "additional_text": "vi Chi leayi PT Le",
+  "examples": [
+    {
+      "example_maya": "Manxa aʼejoq max leay yulaq bʼe",
+      "example_spa": "En el camino se estancó mucha agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "d475ba89-12e5-4fe0-8ac9-e4e83804380b"
+}

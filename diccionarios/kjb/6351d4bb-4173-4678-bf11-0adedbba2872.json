@@ -1,0 +1,19 @@
+{
+  "entryWord": "Latan",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Slatanil, chi latayi, chi latanbʼi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "lapan",
+  "altEntryWordDialect2": null,
+  "definition": "Breña, matorral",
+  "definitionDialect": "General",
+  "additional_text": "P var P Lat",
+  "examples": [
+    {
+      "example_maya": "Ay no kuk xol jun latan txʼotxʼtuʼ",
+      "example_spa": "En esa breña hay muchas ardillas",
+      "dialect": null
+    }
+  ],
+  "uuid": "6351d4bb-4173-4678-bf11-0adedbba2872"
+}

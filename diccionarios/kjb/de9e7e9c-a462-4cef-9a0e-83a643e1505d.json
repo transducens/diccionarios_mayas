@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼamaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "No",
+  "definitionDialect": "General",
+  "additional_text": "Neg Sinón maj (Eul)",
+  "examples": [
+    {
+      "example_maya": "Kʼamaq, man kaqtu yaqʼoni",
+      "example_spa": "No, no es así",
+      "dialect": null
+    }
+  ],
+  "uuid": "de9e7e9c-a462-4cef-9a0e-83a643e1505d"
+}

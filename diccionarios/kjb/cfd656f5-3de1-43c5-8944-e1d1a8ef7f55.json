@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼeyan yayji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Tzʼeyan yeji",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "Chintzʼeybʼi",
+  "altEntryWordDialect2": "Sol",
+  "definition": "Inclinado, de canto Acostado de lado, de canto De canto, de lado, acostado de lado en el suelo Recostado e inclinado",
+  "definitionDialect": "general",
+  "additional_text": "P chi tzʼeyanbʼi, chi ay tzʼeyanoq PDir Tzʼeyan ajoq PDir Tzʼeyan ayoq PDir Tzʼeyan ekʼoq PDir Tzʼeyan okoq inclinado Tzʼey",
+  "examples": [
+    {
+      "example_maya": "Yobʼ skawxi jun natiʼ, tzʼeyan yayji",
+      "example_spa": "Esta casa no está bien hecha, está inclinada",
+      "dialect": null
+    }
+  ],
+  "uuid": "cfd656f5-3de1-43c5-8944-e1d1a8ef7f55"
+}

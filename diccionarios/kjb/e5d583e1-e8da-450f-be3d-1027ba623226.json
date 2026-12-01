@@ -1,0 +1,19 @@
+{
+  "entryWord": "Suktaq",
+  "entryWordDialect": null,
+  "altEntryWord": "Suktaqil, chi suktaqbʼi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Medio tonto",
+  "definitionDialect": "Adj.",
+  "additional_text": "Adj //Suktaq// Adj Suk",
+  "examples": [
+    {
+      "example_maya": "Jun uninti suktaq, kʼam chi uj cheqlayi",
+      "example_spa": "Este niño es medio tonto, no puede ser mandadero",
+      "dialect": null
+    }
+  ],
+  "uuid": "e5d583e1-e8da-450f-be3d-1027ba623226"
+}

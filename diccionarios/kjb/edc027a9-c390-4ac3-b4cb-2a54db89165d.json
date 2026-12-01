@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼaqbʼal patej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tortillera, (instrumento)",
+  "definitionDialect": "",
+  "additional_text": "sInstS Intzʼaqbʼal pat, teʼ MT Tzʼaq s Pat",
+  "examples": [
+    {
+      "example_maya": "Max poj te tzʼaqbʼal patej",
+      "example_spa": "La tortillera se quebró",
+      "dialect": null
+    }
+  ],
+  "uuid": "edc027a9-c390-4ac3-b4cb-2a54db89165d"
+}

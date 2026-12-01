@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txonjom",
+  "entryWordDialect": null,
+  "altEntryWord": "Intxonjom",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "naq ix",
+  "altEntryWordDialect2": null,
+  "definition": "Comerciante Vendedor",
+  "definitionDialect": "",
+  "additional_text": "sAg //Txonj// ts Txon",
+  "examples": [
+    {
+      "example_maya": "Xiwilxa ebʼ txonjom yulaq bʼe bʼay konobʼ",
+      "example_spa": "En las calles del pueblo hay muchos vendedores",
+      "dialect": null
+    }
+  ],
+  "uuid": "63d80bf5-ec80-4a27-b1e4-22fb4c359f43"
+}

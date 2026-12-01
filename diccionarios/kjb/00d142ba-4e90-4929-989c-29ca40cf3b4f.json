@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼisaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "bʼisilal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Bʼiskanoq",
+  "altEntryWordDialect2": null,
+  "definition": "Contar Número total Dejar contado",
+  "definitionDialect": "General",
+  "additional_text": "vt Chinbʼisaʼ, bʼisbʼil, chinbʼiswi, bʼisoj ssp vtd t Bʼis",
+  "examples": [
+    {
+      "example_maya": "Naq ilom kalnel mayal sbʼis naq no kalnel",
+      "example_spa": "El pastor ya contó a las ovejas",
+      "dialect": null
+    }
+  ],
+  "uuid": "00d142ba-4e90-4929-989c-29ca40cf3b4f"
+}

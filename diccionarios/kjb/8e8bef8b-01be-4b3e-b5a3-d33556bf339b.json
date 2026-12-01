@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chalejbʼ",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Encontrarse personas",
+  "definitionDialect": "Español",
+  "additional_text": "vRefl Chinchalej inbʼa vT //Chalej// (Eul) T Cha",
+  "examples": [
+    {
+      "example_maya": "Naq Matin max chalejsbʼa naq yetoq skumpare yul bʼe",
+      "example_spa": "Mateo se encontró con su compadre en el camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "8e8bef8b-01be-4b3e-b5a3-d33556bf339b"
+}

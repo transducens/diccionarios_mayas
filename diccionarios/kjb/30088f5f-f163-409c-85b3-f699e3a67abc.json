@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xiqbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Instrumento para cortar madera (machete, hacha)",
+  "definitionDialect": "",
+  "additional_text": "sInstr Inxiqbʼal, chʼen T Xiq",
+  "examples": [
+    {
+      "example_maya": "Max kʼaytoq chʼen inxiqbʼal siʼ",
+      "example_spa": "Mi instrumento para cortar leña se perdió",
+      "dialect": null
+    }
+  ],
+  "uuid": "30088f5f-f163-409c-85b3-f699e3a67abc"
+}

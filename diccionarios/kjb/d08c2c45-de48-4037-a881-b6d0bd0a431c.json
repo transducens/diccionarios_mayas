@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jamxi",
+  "entryWordDialect": null,
+  "altEntryWord": "Jumxi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Comer haciendo ruido como zacate o terrón de sal las bestias",
+  "definitionDialect": "general",
+  "additional_text": "vi Chi jamxi Var t Jam",
+  "examples": [
+    {
+      "example_maya": "Chi jamxi jun kalnel skʼuxontoq yan",
+      "example_spa": "La oveja hace ruido al comer zacate",
+      "dialect": null
+    }
+  ],
+  "uuid": "d08c2c45-de48-4037-a881-b6d0bd0a431c"
+}

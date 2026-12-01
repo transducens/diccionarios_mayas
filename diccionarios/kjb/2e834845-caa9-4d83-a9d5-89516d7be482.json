@@ -1,0 +1,19 @@
+{
+  "entryWord": "Weselem",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "weselem",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Baile de enmascarados",
+  "definitionDialect": "Español",
+  "additional_text": "S Ebʼ SC Kanal weselem (Eul)",
+  "examples": [
+    {
+      "example_maya": "Yet chioxhal ay ebʼ weselem chi kanalwi",
+      "example_spa": "En la semana santa bailan los enmascarados",
+      "dialect": null
+    }
+  ],
+  "uuid": "2e834845-caa9-4d83-a9d5-89516d7be482"
+}

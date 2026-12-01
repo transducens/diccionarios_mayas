@@ -1,0 +1,19 @@
+{
+  "entryWord": "Luestaq",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "leqʼtaq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Presumido, creído",
+  "definitionDialect": "Español",
+  "additional_text": "Adj Luestaqil, chi luestaqbʼi //Luestaq// v lues Sinón",
+  "examples": [
+    {
+      "example_maya": "Ix Axhul luestaq ix",
+      "example_spa": "Angelina está muy presumida",
+      "dialect": "Eul."
+    }
+  ],
+  "uuid": "0bf476e1-4817-4714-9cab-b1537e4178b9"
+}

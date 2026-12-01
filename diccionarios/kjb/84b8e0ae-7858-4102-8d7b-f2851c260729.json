@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xutaxhteʼ",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Arbol de judas",
+  "definitionDialect": "general",
+  "additional_text": "SC Inxutaxhteʼ, teʼ s Te Judas",
+  "examples": [
+    {
+      "example_maya": "Xiwil te xutaxhteʼ xol te kʼolol",
+      "example_spa": "Entre los palos negros hay muchos árboles de judas",
+      "dialect": null
+    }
+  ],
+  "uuid": "84b8e0ae-7858-4102-8d7b-f2851c260729"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chemlabʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar tejiendo muchos al mismo tiempo",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "vi Chonchemlabʼi vi //Chemlabʼ// t Chem",
+  "examples": [
+    {
+      "example_maya": "Bʼay snail jatnebʼal txowej, txʼoqxa chi chemlabi ebʼ mulnajwom",
+      "example_spa": "Los trabajadores se mueven mucho al tejer las chamarras en el taller",
+      "dialect": null
+    }
+  ],
+  "uuid": "d5a3c657-5f99-4742-9636-202d3d6d8c8e"
+}

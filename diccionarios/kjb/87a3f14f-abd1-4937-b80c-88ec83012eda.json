@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tʼintʼin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Arco y flecha",
+  "definitionDialect": "Español",
+  "additional_text": "sc Intʼintʼin, teʼ PT Tʼin",
+  "examples": [
+    {
+      "example_maya": "Ebʼ naq unin, chi saqchi ebʼ naq yetoq tʼintʼin",
+      "example_spa": "Los niños juegan con lo arcos y flechas",
+      "dialect": null
+    }
+  ],
+  "uuid": "87a3f14f-abd1-4937-b80c-88ec83012eda"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Masasiʼ ekʼ yin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer caricias, acariciar",
+  "definitionDialect": "General",
+  "additional_text": "val Chinmasasiʼ ekʼ yin",
+  "examples": [
+    {
+      "example_maya": "Ix Malin chi masasiʼ ekʼ ix yin no yune kalnel",
+      "example_spa": "María acaricia mucho a la ovejita",
+      "dialect": null
+    }
+  ],
+  "uuid": "3bb9bac8-c293-4069-b101-3410e578c8a7"
+}

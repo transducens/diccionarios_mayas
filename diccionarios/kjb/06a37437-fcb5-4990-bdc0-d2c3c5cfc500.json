@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jamtoq",
+  "entryWordDialect": null,
+  "altEntryWord": "Chinjamtoq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Comer un pedazo de sal dura u otra cosa parecida",
+  "definitionDialect": "general",
+  "additional_text": "VTD T Jam",
+  "examples": [
+    {
+      "example_maya": "No chej chi sjamtoq noʼ schʼenal atzʼam",
+      "example_spa": "La bestia está comiendo sal dura",
+      "dialect": null
+    }
+  ],
+  "uuid": "06a37437-fcb5-4990-bdc0-d2c3c5cfc500"
+}

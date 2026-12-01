@@ -1,0 +1,18 @@
+{
+  "entryWord": "Hat taxi",
+  "definition": "Desde",
+  "additional_text": "Adv La -i final, se pierde si sigue otro morfema en la misma frase R Adv Haʼ R Adv Tax",
+  "examples": [
+    {
+      "example_maya": "Hat tax ʼew ʼayn ʼekʼ ha ʼAntíwu",
+      "example_spa": "Desde ayer estoy en Antigua",
+      "dialect": null
+    }
+  ],
+  "uuid": "8c39651c-10a1-4ab9-9ab8-0568b1cd63bb",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

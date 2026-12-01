@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼentxikin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Orejón",
+  "definitionDialect": "Spanish",
+  "additional_text": "Adj",
+  "examples": [
+    {
+      "example_maya": "Max kʼaytoq no inkalnel kʼentxikin",
+      "example_spa": "Mi oveja orejona ya se perdió",
+      "dialect": null
+    }
+  ],
+  "uuid": "a6981840-1237-4d93-b69b-60bed79408c1"
+}

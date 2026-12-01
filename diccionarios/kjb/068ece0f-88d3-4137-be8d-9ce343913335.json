@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chichalon",
+  "entryWordDialect": null,
+  "altEntryWord": "Inchichalon",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Loj",
+  "altEntryWordDialect2": null,
+  "definition": "Chicharrón",
+  "definitionDialect": "general",
+  "additional_text": "sInv noʼ Noʼ Chicharrón",
+  "examples": [
+    {
+      "example_maya": "Ay kabʼ echbʼal inchichalon max inmanaʼ",
+      "example_spa": "Compré dos onzas de chicharrón",
+      "dialect": null
+    }
+  ],
+  "uuid": "068ece0f-88d3-4137-be8d-9ce343913335"
+}

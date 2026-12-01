@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xholaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Desabrido, insípido, cosa jugosa Se aplica sólo a duraznos y güisquiles en San Pedro Soloma",
+  "definitionDialect": "es",
+  "additional_text": "Adj Coment",
+  "examples": [
+    {
+      "example_maya": "Xhola sloji an tzoyol",
+      "example_spa": "El güisquil está desabrido",
+      "dialect": null
+    }
+  ],
+  "uuid": "c1ca033a-b40a-4f84-9aa5-23d44835416b"
+}

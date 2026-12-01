@@ -1,0 +1,28 @@
+{
+  "entryWord": "¿Jantak?",
+  "definition": "¿Cuánto?; ¿qué medida?",
+  "additional_text": "Interr R Interr Jantak",
+  "examples": [
+    {
+      "example_maya": "¿Jantk snájtjl yok?",
+      "example_spa": "¿Qué largo tiene?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jantk skʼojl hoʼtak?",
+      "example_spa": "¿Cómo está tu hermano?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jantk stojl jun niptik?",
+      "example_spa": "¿Cuánto cuesta este güipil?",
+      "dialect": null
+    }
+  ],
+  "uuid": "3e1ad034-13d9-407d-8161-2498634b1cd7",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

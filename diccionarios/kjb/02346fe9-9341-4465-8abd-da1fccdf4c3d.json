@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chikirin",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Chiquirín",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "tzeqelin",
+  "altEntryWordDialect2": null,
+  "definition": "No Chiquirín",
+  "definitionDialect": "",
+  "additional_text": "sInv Var Kʼaj noʼ Chiquirín s Chikay",
+  "examples": [
+    {
+      "example_maya": "Txʼoqxa yekʼ jurlabʼoq no chikirin xolaq teʼ",
+      "example_spa": "Los chiquirines están volando entre los árboles",
+      "dialect": null
+    }
+  ],
+  "uuid": "02346fe9-9341-4465-8abd-da1fccdf4c3d"
+}

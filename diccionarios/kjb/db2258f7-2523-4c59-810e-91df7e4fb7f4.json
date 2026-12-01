@@ -1,0 +1,19 @@
+{
+  "entryWord": "Wakʼobʼtanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Teqobʼtanej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ensartar muchas veces, sembrar bien estacas",
+  "definitionDialect": "es",
+  "additional_text": "VT Chinwakʼobʼtanej //Wakʼobʼtane// sinón PT Wakʼ",
+  "examples": [
+    {
+      "example_maya": "Naq unin chi wakʼobtanej naq jun te yul txʼotxʼ",
+      "example_spa": "El niño ensarta un palo muchas veces en la tierra",
+      "dialect": null
+    }
+  ],
+  "uuid": "db2258f7-2523-4c59-810e-91df7e4fb7f4"
+}

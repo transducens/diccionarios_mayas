@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼumbʼilal",
+  "entryWordDialect": null,
+  "altEntryWord": "Inkʼumbʼilal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cansancio",
+  "definitionDialect": "general",
+  "additional_text": "sInv p Kʼan",
+  "examples": [
+    {
+      "example_maya": "Kʼamxa chi sje wajwan yuj kʼumbʼilal",
+      "example_spa": "Ya no puedo levantarme por el cansancio",
+      "dialect": null
+    }
+  ],
+  "uuid": "55c8fc77-2c46-4ae4-b9b5-3d12b17a1648"
+}

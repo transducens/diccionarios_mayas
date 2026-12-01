@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yalan qʼabʼej",
+  "entryWordDialect": null,
+  "altEntryWord": "Yalan inqʼabʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "Elqʼom yabʼil",
+  "altEntryWordDialect2": "Sol",
+  "definition": "Sobaco, Pulmonía",
+  "definitionDialect": "General",
+  "additional_text": "sc TA Al s Qʼaʼ",
+  "examples": [
+    {
+      "example_maya": "Ay jun yabʼil ayelteqʼ yalan inqʼabʼ",
+      "example_spa": "Tengo un grano en el sobaco",
+      "dialect": null
+    }
+  ],
+  "uuid": "c369040f-8775-443c-a2cf-98aba8a5bea1"
+}

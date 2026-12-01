@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzojnuqʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Intzojnuqʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Qʼaqach nuqʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Tos",
+  "definitionDialect": "General",
+  "additional_text": "sc Sinón",
+  "examples": [
+    {
+      "example_maya": "Cham mamin tol chi kam cham yuj tzojnuqʼ",
+      "example_spa": "Mi abuelito tiene mucha tos",
+      "dialect": null
+    }
+  ],
+  "uuid": "d165c859-5447-4eec-b2b7-6dc63f80d72c"
+}

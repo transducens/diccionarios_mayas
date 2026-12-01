@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txallabʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Escarbar",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "VI Chi txallabʼi PT Txal",
+  "examples": [
+    {
+      "example_maya": "No kaxhlan toxa kʼal chi txal-labʼi no xol ixim awal",
+      "example_spa": "Las gallinas están escarbando la milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "b8665f01-3e9f-456d-a7b7-dd8917c638cb"
+}

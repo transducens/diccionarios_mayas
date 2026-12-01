@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xa",
+  "entryWordDialect": "Encl",
+  "altEntryWord": "Ya",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Partícula que confirma una idea Dicha partícula funciona como sufijo, y por análisis gramatical va ligada a cualquier palabra",
+  "definitionDialect": "general",
+  "additional_text": "Coment",
+  "examples": [
+    {
+      "example_maya": "Watxʼxa inkʼul tinani",
+      "example_spa": "Ahora ya me siento bien",
+      "dialect": null
+    }
+  ],
+  "uuid": "b1c1541a-8f4c-4edd-be5b-8f132833f8eb"
+}

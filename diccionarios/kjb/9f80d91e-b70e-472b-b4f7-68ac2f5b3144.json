@@ -1,0 +1,24 @@
+{
+  "entryWord": "Jelan yayji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Jelkixhtaq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Jelan ekʼoq",
+  "altEntryWordDialect2": null,
+  "definition": "Cruzados: lazos o pitas, entretejidos, entrelazados Muchos hilos o pitas entrecruzados travesados cruzados: pitas, hilos, etc Se siente dolor agudo de un calambre",
+  "definitionDialect": "Spanish",
+  "additional_text": "P Chinjelbʼaj, chi jelayi, chi ok jelanoq PPL PD VID Jel T",
+  "examples": [
+    {
+      "example_maya": "Txʼoqxa yok jelan swayubʼ no xim sat xan",
+      "example_spa": "En la pared hay mucha telaraña entretejida",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chi aj jelnajoq",
+      "example_spa": "Se siente dolor agudo de un calambre",
+      "dialect": null
+    }
+  ],
+  "uuid": "9f80d91e-b70e-472b-b4f7-68ac2f5b3144"
+}

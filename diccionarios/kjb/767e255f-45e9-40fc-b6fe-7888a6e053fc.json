@@ -1,0 +1,19 @@
+{
+  "entryWord": "Konan yayji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Konan yeji",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "Skonanil",
+  "altEntryWordDialect2": null,
+  "definition": "Arqueado Arqueado hacia arriba",
+  "definitionDialect": "general",
+  "additional_text": "P chinkonbʼaj, (chinkonbʼaʼ Sol) chi konayi, chi konlabʼi, chi aj konanoq Konan ajoq P Kon",
+  "examples": [
+    {
+      "example_maya": "Konan yayji max yuntoq te chemte yuj qʼaʼ",
+      "example_spa": "La tabla se quedó arqueada por el sol",
+      "dialect": null
+    }
+  ],
+  "uuid": "767e255f-45e9-40fc-b6fe-7888a6e053fc"
+}

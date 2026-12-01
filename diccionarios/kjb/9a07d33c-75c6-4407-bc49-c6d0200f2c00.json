@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jumxi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer ruido al comer cosas tostadas",
+  "definitionDialect": "general",
+  "additional_text": "vt Chi jumxi //Jumx// t Jum t",
+  "examples": [
+    {
+      "example_maya": "Toxa kʼal chi jumxi jun chej skʼuxon sat ixim",
+      "example_spa": "La bestia hace ruido al comer maíz",
+      "dialect": null
+    }
+  ],
+  "uuid": "9a07d33c-75c6-4407-bc49-c6d0200f2c00"
+}

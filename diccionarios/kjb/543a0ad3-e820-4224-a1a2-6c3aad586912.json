@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ka",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Canto y Juego",
+  "definitionDialect": "",
+  "additional_text": "Part Y",
+  "examples": [
+    {
+      "example_maya": "Chibʼitni ka chinsaqchi",
+      "example_spa": "Canto y Juego",
+      "dialect": null
+    }
+  ],
+  "uuid": "543a0ad3-e820-4224-a1a2-6c3aad586912"
+}

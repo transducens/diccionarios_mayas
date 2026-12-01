@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xulem",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Viuda, zonchiche",
+  "definitionDialect": "General",
+  "additional_text": "snp noʼ Ostok, noʼ",
+  "examples": [
+    {
+      "example_maya": "Jun xulem lanan sloqontoq jun kamnaq pay",
+      "example_spa": "El zopilote viudo se está comiendo a un zorro muerto",
+      "dialect": null
+    }
+  ],
+  "uuid": "b2bce650-4cad-49fa-8a15-e7564b7a48b8"
+}

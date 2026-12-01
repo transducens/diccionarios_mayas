@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kakʼon",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Dos animales",
+  "definitionDialect": "General",
+  "additional_text": "Clas",
+  "examples": [
+    {
+      "example_maya": "Naq Tumaxh max stxonel naq kakʼon no kalnel bʼay cham txonom chibʼej",
+      "example_spa": "Tomás le vendió dos ovejas al carnicero",
+      "dialect": null
+    }
+  ],
+  "uuid": "a8c4c339-a1f4-44f2-b422-7dc4b06950dc"
+}

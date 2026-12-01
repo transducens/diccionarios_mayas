@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jak",
+  "entryWordDialect": null,
+  "altEntryWord": "Jakan ach",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Leman ach",
+  "altEntryWordDialect2": null,
+  "definition": "Apúrese",
+  "definitionDialect": "general",
+  "additional_text": "VI Var",
+  "examples": [
+    {
+      "example_maya": "Jakan ach, mayal ajkʼu",
+      "example_spa": "Apúrese ya es tarde",
+      "dialect": null
+    }
+  ],
+  "uuid": "160c669c-f695-4645-b3a6-2411c83c9be7"
+}

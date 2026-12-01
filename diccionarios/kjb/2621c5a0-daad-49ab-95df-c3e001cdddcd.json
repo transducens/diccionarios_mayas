@@ -1,0 +1,24 @@
+{
+  "entryWord": "Mis",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gato Hongo de las hojas de encino",
+  "definitionDialect": "",
+  "additional_text": "sInv Inmis, smisal, noʼ Jobʼbʼejal noʼ Teʼej s Mis",
+  "examples": [
+    {
+      "example_maya": "No txutx mis ay oxkʼon yune noʼ",
+      "example_spa": "La gata tiene tres crías",
+      "dialect": null
+    },
+    {
+      "example_maya": "Xiwil mis yin sxaq te potxji",
+      "example_spa": "En las hojas de encino hay muchos hongos",
+      "dialect": null
+    }
+  ],
+  "uuid": "2621c5a0-daad-49ab-95df-c3e001cdddcd"
+}

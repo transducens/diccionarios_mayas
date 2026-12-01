@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jolom xikʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Xikʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hombro",
+  "definitionDialect": "general",
+  "additional_text": "sds Jolom inxikʼ Lit cabeza de hombro s",
+  "examples": [
+    {
+      "example_maya": "Ebʼ naq winaq chi yitoq ebʼ naq te son sjolom sxikʼ",
+      "example_spa": "Los hombres llevan la marimba en sus hombros",
+      "dialect": null
+    }
+  ],
+  "uuid": "d93b8040-7cfb-4cef-ab74-ede5d516272c"
+}

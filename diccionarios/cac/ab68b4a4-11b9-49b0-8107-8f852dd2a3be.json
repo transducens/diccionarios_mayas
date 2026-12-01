@@ -1,0 +1,28 @@
+{
+  "entryWord": "Chonhji",
+  "definition": "Hace cuatro días",
+  "additional_text": "Adv RAdv Chonh",
+  "examples": [
+    {
+      "example_maya": "Wyérnes tiknek Lúnes chonhji",
+      "example_spa": "Hoy es viernes, hace 4 días fue lunes",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chonhji xcham hinmam ʼicham",
+      "example_spa": "Hace cuatro días murió mi abuelo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chonhjicho ʼayn ʼekʼ hatik",
+      "example_spa": "Hace cuatro días que estoy aquí",
+      "dialect": null
+    }
+  ],
+  "uuid": "ab68b4a4-11b9-49b0-8107-8f852dd2a3be",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

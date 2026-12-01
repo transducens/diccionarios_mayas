@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chulutaneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Chinchulutaneʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Enrollar varias veces una cosa",
+  "definitionDialect": "General",
+  "additional_text": "(Sol) VT Var Chulubʼtanej (Eul)",
+  "examples": [
+    {
+      "example_maya": "Tal tol chi kochulutane kʼal txʼan popej, chi qʼajtoq txʼan",
+      "example_spa": "Al enrollar repetidas veces el petate, se quiebra",
+      "dialect": null
+    }
+  ],
+  "uuid": "422194a7-237f-49ba-97e9-44e2f88b661a"
+}

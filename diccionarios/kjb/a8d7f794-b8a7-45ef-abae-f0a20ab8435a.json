@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzalaʼ",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Tzal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Unir dos cosas planas",
+  "definitionDialect": "Español",
+  "additional_text": "VT Chintzalaʼ, chintzalwi, tzalbʼil, tzaloj PT",
+  "examples": [
+    {
+      "example_maya": "A kabʼ chemteti, tol oq kotzalaʼ",
+      "example_spa": "Vamos a unir esas dos tablas",
+      "dialect": null
+    }
+  ],
+  "uuid": "a8d7f794-b8a7-45ef-abae-f0a20ab8435a"
+}

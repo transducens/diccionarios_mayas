@@ -1,0 +1,19 @@
+{
+  "entryWord": "Alawen",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hierba buena",
+  "definitionDialect": "",
+  "additional_text": "sInv Walawen, an A Al Akʼun",
+  "examples": [
+    {
+      "example_maya": "Ay an alawen xol an itaj",
+      "example_spa": "En la hortaliza hay mucha hierba buena",
+      "dialect": null
+    }
+  ],
+  "uuid": "558071e6-bca6-4427-a03f-f11482ac01cf"
+}

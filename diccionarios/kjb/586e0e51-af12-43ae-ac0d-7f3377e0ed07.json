@@ -1,0 +1,19 @@
+{
+  "entryWord": "Elom aej, elom aʼej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Yelomal aʼej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Arroyo formado en tiempo de lluvia",
+  "definitionDialect": "General",
+  "additional_text": "sc VI El s Aʼej",
+  "examples": [
+    {
+      "example_maya": "Xiwil elom aʼej max tit xol ixim awal",
+      "example_spa": "Muchos arroyos corrieron entre la milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "586e0e51-af12-43ae-ac0d-7f3377e0ed07"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jatnom txʼalej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Persona que hace hilo",
+  "definitionDialect": "general",
+  "additional_text": "sAgen Injatnom txʼal, ix",
+  "examples": [
+    {
+      "example_maya": "¿Maktaq txel ebʼ ix jatnom txʼalej?",
+      "example_spa": "¿Quiénes son las mujeres que hacen hilo?",
+      "dialect": null
+    }
+  ],
+  "uuid": "739d137b-c9ae-453e-8b1d-fc764b4bb8f1"
+}

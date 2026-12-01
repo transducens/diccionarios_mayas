@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼutzayoq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Echar con los dedos cosas en polvo como sal encima de la comida",
+  "definitionDialect": "general",
+  "additional_text": "vtd",
+  "examples": [
+    {
+      "example_maya": "Bʼutzay jabʼoq atzʼam yibʼan spat naq unin",
+      "example_spa": "Echale un poco de sal a la tortilla del niño",
+      "dialect": null
+    }
+  ],
+  "uuid": "49fe1d83-2cfe-41f9-a05f-86fc8f95a50c"
+}

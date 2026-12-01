@@ -1,0 +1,19 @@
+{
+  "entryWord": "Elqʼaneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Chi elqʼanewi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Elqʼanej",
+  "altEntryWordDialect2": "Eul",
+  "definition": "Robar",
+  "definitionDialect": "General",
+  "additional_text": "VT",
+  "examples": [
+    {
+      "example_maya": "Yobʼ chonʼelqʼanewi kinchi bʼay naq inbʼax",
+      "example_spa": "Le dije a mi cuñado que no es bueno robar",
+      "dialect": null
+    }
+  ],
+  "uuid": "0f3c0334-cf02-4e43-9af7-897e35a0b530"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jolom ti na",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Dintel de puerta",
+  "definitionDialect": "general",
+  "additional_text": "scl Injolom ti na, teʼ S Lit cabeza de puerta",
+  "examples": [
+    {
+      "example_maya": "Max qʼaj te sjolom ti na",
+      "example_spa": "El dintel se quebró",
+      "dialect": null
+    }
+  ],
+  "uuid": "c3a60cba-a868-4873-b96e-d135f0600380"
+}

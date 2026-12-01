@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼitlabʼi",
+  "entryWordDialect": null,
+  "altEntryWord": "Tzʼitlabʼil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Poqʼlabʼi",
+  "altEntryWordDialect2": null,
+  "definition": "Hacer ruido al estallar semillas que se tuestan",
+  "definitionDialect": "General",
+  "additional_text": "vi Chi tzʼitlabʼi //Tzʼitlabʼ// Sinón PT Tzʼit",
+  "examples": [
+    {
+      "example_maya": "Tzʼitlabʼi yel an sachil yul sam",
+      "example_spa": "Las semillas hacen ruido al estallar en el comal",
+      "dialect": null
+    }
+  ],
+  "uuid": "4e883822-4816-4195-ab79-7971a9dffa93"
+}

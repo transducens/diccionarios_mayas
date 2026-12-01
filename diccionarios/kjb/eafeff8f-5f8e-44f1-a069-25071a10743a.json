@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jatzatzi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rasgar, romper una tela Comer rápido pasto los animales",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "vAtec Chi jatzatzi P Jatz",
+  "examples": [
+    {
+      "example_maya": "Jatzatzi xakʼal yaqʼon no kalnel yin an itaj",
+      "example_spa": "La oveja se está comiendo rápido las verduras",
+      "dialect": null
+    }
+  ],
+  "uuid": "eafeff8f-5f8e-44f1-a069-25071a10743a"
+}

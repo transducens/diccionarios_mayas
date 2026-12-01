@@ -1,0 +1,19 @@
+{
+  "entryWord": "Potzʼotzʼi",
+  "entryWordDialect": null,
+  "altEntryWord": "Chi potzʼotzʼi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ser esponjoso",
+  "definitionDialect": "Spanish",
+  "additional_text": "VAf PT Potzʼ",
+  "examples": [
+    {
+      "example_maya": "Jun intxʼat max inmanaʼ toxa kʼal chipotzʼotzʼi",
+      "example_spa": "La cama que compré, tiene el colchón muy esponjoso",
+      "dialect": null
+    }
+  ],
+  "uuid": "9ad37f4b-abcc-4cfa-9065-a5f683529674"
+}

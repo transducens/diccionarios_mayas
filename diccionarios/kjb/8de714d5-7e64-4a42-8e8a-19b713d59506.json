@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kokʼaxoqabʼi",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Despedazarse",
+  "definitionDialect": "",
+  "additional_text": "vi Chi kokʼaxbʼi //Kokʼax// A Kokʼ",
+  "examples": [
+    {
+      "example_maya": "Mayal kokʼaxbʼi ixim tiriwo inmaqʼoni",
+      "example_spa": "El trigo que desgrané, ya está despedazado",
+      "dialect": null
+    }
+  ],
+  "uuid": "8de714d5-7e64-4a42-8e8a-19b713d59506"
+}

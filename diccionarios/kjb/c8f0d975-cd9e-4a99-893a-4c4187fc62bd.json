@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼartzʼis",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mal cosido",
+  "definitionDialect": "Español",
+  "additional_text": "sInv Inbʼartzʼis, an Sinón Partzʼis s Tzʼis",
+  "examples": [
+    {
+      "example_maya": "Ix Malin, bʼartzʼis max yur an kamixhej yuj ix",
+      "example_spa": "María dejó mal cosida la camisa",
+      "dialect": null
+    }
+  ],
+  "uuid": "c8f0d975-cd9e-4a99-893a-4c4187fc62bd"
+}

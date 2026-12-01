@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaqbʼanil",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Falta, error",
+  "definitionDialect": "",
+  "additional_text": "SSP Inkaqbʼanil A Kaq",
+  "examples": [
+    {
+      "example_maya": "Max wak jun inkaqbʼanil yin inmulnajil",
+      "example_spa": "Ya cometí una falta en mi trabajo",
+      "dialect": null
+    }
+  ],
+  "uuid": "3d3ce17b-aa5e-4da8-b15f-effe831e1cc4"
+}

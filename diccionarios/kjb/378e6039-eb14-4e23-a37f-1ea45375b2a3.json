@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼonkʼoni",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Clavar Ruido al tocar varias veces un objeto",
+  "definitionDialect": "Spanish",
+  "additional_text": "vi Chi kʼonkʼoni Kʼon",
+  "examples": [
+    {
+      "example_maya": "Ay mak chikʼonkʼon bʼay ti na",
+      "example_spa": "Alguien está tocando la puerta",
+      "dialect": null
+    }
+  ],
+  "uuid": "378e6039-eb14-4e23-a37f-1ea45375b2a3"
+}

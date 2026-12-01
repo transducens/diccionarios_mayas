@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼaykʼulnejtoq",
+  "entryWordDialect": "Bul",
+  "altEntryWord": "Kʼaykʼulnetoq",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Olvidar",
+  "definitionDialect": "Spanish",
+  "additional_text": "VTDir VT",
+  "examples": [
+    {
+      "example_maya": "Kabʼxa abʼil kam inmam lananxa inkʼay kʼulnentoq",
+      "example_spa": "Hace dos años que se murió mi papá y ya lo estoy olvidando",
+      "dialect": null
+    }
+  ],
+  "uuid": "cefa2f7b-8f55-4bfd-9547-d1e7864e2e15"
+}

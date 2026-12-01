@@ -1,0 +1,28 @@
+{
+  "entryWord": "Jabʼ",
+  "definition": "Algo; poco",
+  "additional_text": "MD var Jabʼok RMD Jabʼ",
+  "examples": [
+    {
+      "example_maya": "ʼAym jak hetʼ ʼayin? Hihiʼ, wetʼ jabʼ",
+      "example_spa": "Me trajiste algo? Si te traje algo",
+      "dialect": null
+    },
+    {
+      "example_maya": "ʼAʼ jabʼok hinpan",
+      "example_spa": "Dame un poco de pan",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jabʼ wal styémpuhal tzonh mulnji",
+      "example_spa": "Trabajamos poco tiempo",
+      "dialect": null
+    }
+  ],
+  "uuid": "3dcbb1aa-db9e-40fd-b659-4264dca9d143",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

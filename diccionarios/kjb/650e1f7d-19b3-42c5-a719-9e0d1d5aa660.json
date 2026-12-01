@@ -1,0 +1,24 @@
+{
+  "entryWord": "Joqoʼ",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Alargar lazos Alargar pita, lazo, pantalón",
+  "definitionDialect": "general",
+  "additional_text": "VT Joqbʼil, chinjoqwi, joqoj VTD t Joq",
+  "examples": [
+    {
+      "example_maya": "Ix unin max joq ix stxʼanil no txitam",
+      "example_spa": "La niña alargó el lazo del cerdo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Joqayoq",
+      "example_spa": "Alargar pita, lazo, pantalón",
+      "dialect": "Eul."
+    }
+  ],
+  "uuid": "650e1f7d-19b3-42c5-a719-9e0d1d5aa660"
+}

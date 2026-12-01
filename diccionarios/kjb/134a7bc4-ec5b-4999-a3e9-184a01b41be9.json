@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jatzan okoq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Agarrado de algo a la fuerza",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "PD Chinʼok jatzanoq P Jatz",
+  "examples": [
+    {
+      "example_maya": "Jatzan ok naq unin yin stxutx",
+      "example_spa": "El niño está agarrado de su mamá",
+      "dialect": null
+    }
+  ],
+  "uuid": "134a7bc4-ec5b-4999-a3e9-184a01b41be9"
+}

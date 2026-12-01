@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chembʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tejido en telar o a mano",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "pp",
+  "examples": [
+    {
+      "example_maya": "Jun txowejtiʼ, chembʼil, yujtuʼ xan puch pim",
+      "example_spa": "Esta chamarra está tejida en telar",
+      "dialect": null
+    }
+  ],
+  "uuid": "8acd23e7-3c47-406c-bc5c-31a68b316cb3"
+}

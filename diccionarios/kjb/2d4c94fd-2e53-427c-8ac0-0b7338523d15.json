@@ -1,0 +1,19 @@
+{
+  "entryWord": "Itaj",
+  "entryWordDialect": null,
+  "altEntryWord": "Witaj",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "an",
+  "altEntryWordDialect2": null,
+  "definition": "Hierba comestible, Verdura",
+  "definitionDialect": "S.Inv.",
+  "additional_text": "//Itaj// SCL Kʼix itaj Lechuguilla SCL Tzʼikin itaj Berro s Itaj Akʼun",
+  "examples": [
+    {
+      "example_maya": "Nabʼa watxʼ xhiji an itaj",
+      "example_spa": "Las hierbas son muy ricas",
+      "dialect": null
+    }
+  ],
+  "uuid": "2d4c94fd-2e53-427c-8ac0-0b7338523d15"
+}

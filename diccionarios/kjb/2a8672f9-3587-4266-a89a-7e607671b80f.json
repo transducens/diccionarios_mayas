@@ -1,0 +1,24 @@
+{
+  "entryWord": "chilbʼil",
+  "entryWordDialect": null,
+  "altEntryWord": "chiloj",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Restregar, frotar Trillar con la mano Amasar",
+  "definitionDialect": "",
+  "additional_text": "T Chil",
+  "examples": [
+    {
+      "example_maya": "Tol chi kam achilon aqʼap txo ix",
+      "example_spa": "Mujer, restriegue bien la ropa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Naq unin chi schil naq sat",
+      "example_spa": "El niño se frota los ojos",
+      "dialect": null
+    }
+  ],
+  "uuid": "2a8672f9-3587-4266-a89a-7e607671b80f"
+}

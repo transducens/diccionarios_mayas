@@ -1,0 +1,19 @@
+{
+  "entryWord": "Imtzem unin",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Xal, ix",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "xala",
+  "altEntryWordDialect2": "Sol",
+  "definition": "Nodriza",
+  "definitionDialect": "general",
+  "additional_text": "SAgen vt //Imtze//",
+  "examples": [
+    {
+      "example_maya": "Yaʼay ix imtzem unin",
+      "example_spa": "La nodriza está enferma",
+      "dialect": null
+    }
+  ],
+  "uuid": "340f5aa2-939a-45c7-a001-04da7825dc42"
+}

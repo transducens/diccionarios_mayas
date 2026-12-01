@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ichmamej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Antepasados, descendientes Bisabuelo, bisabuela Tatarabuelo, tatarabuela",
+  "definitionDialect": "General",
+  "additional_text": "SQS Wichmam, cham s Ich s Mam",
+  "examples": [
+    {
+      "example_maya": "Tolabʼ mimeq winaq ebʼ ichmamej yet payxa xhi",
+      "example_spa": "Dicen que los hombres antepasados eran grandes",
+      "dialect": null
+    }
+  ],
+  "uuid": "2861a499-16cc-4b64-9f27-21b1db4cd148"
+}

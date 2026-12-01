@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼiej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Bautismo, bautizo",
+  "definitionDialect": "Español",
+  "additional_text": "sos Sbʼi t Bʼi",
+  "examples": [
+    {
+      "example_maya": "Uqubʼix kʼam bʼiej oq eloq, xhi cham pale",
+      "example_spa": "El padre dijo que entre siete días no habrá bautizo",
+      "dialect": null
+    }
+  ],
+  "uuid": "dd313ba3-ab29-4101-b862-d0653b0aa8fc"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Sikbʼakom",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "chew",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Temporada o época de frío y nieve",
+  "definitionDialect": "esp",
+  "additional_text": "SNP Sinón (Sol) Adj Sik",
+  "examples": [
+    {
+      "example_maya": "Oxebʼ kʼu max yaqʼ sikbʼakom",
+      "example_spa": "Durante tres días hubo frío por la nieve",
+      "dialect": null
+    }
+  ],
+  "uuid": "95ae5ee5-223e-44cf-b3ca-1bcb4bdbf55a"
+}

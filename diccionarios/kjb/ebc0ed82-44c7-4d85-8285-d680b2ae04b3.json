@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jan, Jan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sonido, ruido al golpear tablas o cualquier madera",
+  "definitionDialect": "general",
+  "additional_text": "Onomat t Jan",
+  "examples": [
+    {
+      "example_maya": "Jan, jan, xhi bʼil xiqlay te panela yibʼan chemteʼ",
+      "example_spa": "Se oye, el ruido al cortar la panela sobre la tabla",
+      "dialect": null
+    }
+  ],
+  "uuid": "ebc0ed82-44c7-4d85-8285-d680b2ae04b3"
+}

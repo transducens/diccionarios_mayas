@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tekxi ayoq",
+  "entryWordDialect": null,
+  "altEntryWord": "Tekxi ekʼoq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Tekxitoq",
+  "altEntryWordDialect2": null,
+  "definition": "Marchar en el mismo lugar Brincar en el mismo lugar Pasar el tiempo sin hacer nada, andar sin hacer nada Estar parado viendo hacia un lado y marcando pasos",
+  "definitionDialect": "",
+  "additional_text": "VIDir Chintekxi ayoq viDir viDir",
+  "examples": [
+    {
+      "example_maya": "Chi tekxi ay ebʼ naq bʼay waan okoq",
+      "example_spa": "Los niños marchan en el mismo lugar",
+      "dialect": null
+    }
+  ],
+  "uuid": "10e62fdb-a6f4-44ec-8523-f8bdcab9f2c7"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼotokʼ",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Caracol del monte Caracol de tierra",
+  "definitionDialect": "Spanish",
+  "additional_text": "sInv Inkʼotokʼ, skʼotokʼal, noʼ Sinón Wotokʼ (Sol)",
+  "examples": [
+    {
+      "example_maya": "Max tekʼtoq naq jun no kʼotokʼ",
+      "example_spa": "El pateó un caracol de tierra",
+      "dialect": null
+    }
+  ],
+  "uuid": "db65ced7-6d10-41cd-9b90-6537ff8f918a"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼeyjom sanik",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Kʼaj noʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hormiga arriera",
+  "definitionDialect": "General",
+  "additional_text": "sAgen Noʼ vi //Bʼey// t Bʼe s Sanik (Eul)",
+  "examples": [
+    {
+      "example_maya": "Xiwil jun tzan bʼeyjom sanik chi qʼaxponen bʼe",
+      "example_spa": "Muchas hormigas arrieras cruzan el camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "9cc409f5-28e8-400e-b26b-f7d2de1ab55a"
+}

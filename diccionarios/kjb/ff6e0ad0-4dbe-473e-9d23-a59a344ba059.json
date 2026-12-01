@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yechel",
+  "entryWordDialect": null,
+  "altEntryWord": "yechelej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Wechel",
+  "altEntryWordDialect2": null,
+  "definition": "Huella, rastro Seña, marca, sello, señal, muestra, imagen, monolito, cicatriz, fotografía",
+  "definitionDialect": "Español",
+  "additional_text": "SOS Var Echelej Ech //Eche//",
+  "examples": [
+    {
+      "example_maya": "Ay yechel yaqan no kʼultaqil chej yul bʼe",
+      "example_spa": "El venado dejó huellas en el camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "ff6e0ad0-4dbe-473e-9d23-a59a344ba059"
+}

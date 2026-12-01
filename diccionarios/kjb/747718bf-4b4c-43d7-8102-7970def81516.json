@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kamojul",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ayuda mutua en unas fiestas, casamientos, construcción, etc",
+  "definitionDialect": "general",
+  "additional_text": "SInv Inkamojul Kam",
+  "examples": [
+    {
+      "example_maya": "Nani ay jun inmulnajil, tol oq nupay naq inkʼajol yekal",
+      "example_spa": "Hoy tenemos mucho trabajo en mi casa porque mañana se va a casar mi hijo",
+      "dialect": null
+    }
+  ],
+  "uuid": "747718bf-4b4c-43d7-8102-7970def81516"
+}

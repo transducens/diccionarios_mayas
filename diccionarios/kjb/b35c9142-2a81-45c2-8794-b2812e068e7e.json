@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ikabʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Yikabʼil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "tzachʼen",
+  "altEntryWordDialect2": null,
+  "definition": "Arena de río",
+  "definitionDialect": "",
+  "additional_text": "SNP chʼen Var var poq (Sol) Var mas (Eul) s Ika",
+  "examples": [
+    {
+      "example_maya": "Bʼay sti aʼ aʼej xiwilxa yikabʼil aʼ",
+      "example_spa": "En la orilla del río hay mucha arena",
+      "dialect": null
+    }
+  ],
+  "uuid": "b35c9142-2a81-45c2-8794-b2812e068e7e"
+}

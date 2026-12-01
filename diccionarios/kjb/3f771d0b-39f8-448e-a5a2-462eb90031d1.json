@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jelan yeji",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Jelan yayji",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Entrecruzados, entrelazados",
+  "definitionDialect": "Spanish",
+  "additional_text": "Var",
+  "examples": [
+    {
+      "example_maya": "Swayubʼ no xim jelan yej skawxi yuj noʼ",
+      "example_spa": "La telaraña está entrejida",
+      "dialect": null
+    }
+  ],
+  "uuid": "3f771d0b-39f8-448e-a5a2-462eb90031d1"
+}

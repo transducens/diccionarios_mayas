@@ -1,0 +1,19 @@
+{
+  "entryWord": "A yayji",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cambiar su forma con el tiempo Era: conjunción del verbo ser, en 1era y 3era persona singular en tiempo pretérito imperfecto que expresa presente en el pasado, y en donde las personas animales y cosas están sujetas a cambio",
+  "definitionDialect": "",
+  "additional_text": "Adv",
+  "examples": [
+    {
+      "example_maya": "A yayji jun bʼeti payxa yalixh, tinani miman bʼexa",
+      "example_spa": "Este camino era angosto, ahora ya es ancho",
+      "dialect": null
+    }
+  ],
+  "uuid": "34b8bdfa-1d45-413e-8b0b-4cddb8d23383"
+}

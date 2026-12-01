@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tuchʼuchʼi toji",
+  "entryWordDialect": null,
+  "altEntryWord": "Chi toj tuchʼuchʼoq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estirándose: animal o persona",
+  "definitionDialect": "general",
+  "additional_text": "VAfc //Tuchʼuchʼ// P Tuchʼ",
+  "examples": [
+    {
+      "example_maya": "Tuchʼuchʼi stoj no mis sat txʼotxʼ",
+      "example_spa": "El gato está estirándose en el suelo",
+      "dialect": null
+    }
+  ],
+  "uuid": "125820f4-9ebe-4125-b2e1-9ac6cb09d351"
+}

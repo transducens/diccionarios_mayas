@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzelekʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gallina colocha",
+  "definitionDialect": "",
+  "additional_text": "SInv Intzelekʼ, Noʼ",
+  "examples": [
+    {
+      "example_maya": "Ay jun intxutx kaxhlan, tzelekʼ kʼal el yune masanil",
+      "example_spa": "Todos los pollitos de mi gallina son colochos",
+      "dialect": null
+    }
+  ],
+  "uuid": "3db02b65-a4bb-4844-9de3-c1f016716492"
+}

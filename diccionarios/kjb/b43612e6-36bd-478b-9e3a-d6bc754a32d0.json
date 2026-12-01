@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼoloj ubʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Despepitar, desvainar frijol",
+  "definitionDialect": "General",
+  "additional_text": "sv VTS Qʼol ST Ubʼ",
+  "examples": [
+    {
+      "example_maya": "Ix unin qʼoloj ubʼal chi yun ix",
+      "example_spa": "La niña está desvainando el frijol",
+      "dialect": null
+    }
+  ],
+  "uuid": "b43612e6-36bd-478b-9e3a-d6bc754a32d0"
+}

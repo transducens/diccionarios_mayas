@@ -1,0 +1,19 @@
+{
+  "entryWord": "Elaw",
+  "entryWordDialect": null,
+  "altEntryWord": "Yelawil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chi elawbʼi",
+  "altEntryWordDialect2": null,
+  "definition": "Diversión Chistoso",
+  "definitionDialect": "General",
+  "additional_text": "Adj //Elaw// VI El",
+  "examples": [
+    {
+      "example_maya": "Yet qʼin xiwil elaw chi jilaʼ",
+      "example_spa": "En la fiesta vimos muchas diversiones",
+      "dialect": null
+    }
+  ],
+  "uuid": "92c05c3a-6e42-4207-a5bd-af2bce7281c9"
+}

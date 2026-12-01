@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼoynej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chinbʼoynej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "bʼoynebʼil",
+  "altEntryWordDialect2": null,
+  "definition": "Incensar",
+  "definitionDialect": "",
+  "additional_text": "vt vt //Bʼoyne// (Eul) Sinón ak mubʼal Bʼoy",
+  "examples": [
+    {
+      "example_maya": "Chikay, bʼoynej naq yaʼaytiʼ",
+      "example_spa": "Abuelita, inciense al enfermo",
+      "dialect": null
+    }
+  ],
+  "uuid": "e0dea99d-4acc-4428-bb06-6b7209c54bd3"
+}

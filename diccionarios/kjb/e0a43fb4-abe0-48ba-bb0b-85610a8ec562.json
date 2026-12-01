@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mok",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tinaja",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "sInv Inmok, smokal, txʼotxʼ s Mok Txʼotxʼej",
+  "examples": [
+    {
+      "example_maya": "Ix Ewul ay kabʼ smok ix",
+      "example_spa": "Eulalia tiene dos tinajas",
+      "dialect": null
+    }
+  ],
+  "uuid": "e0a43fb4-abe0-48ba-bb0b-85610a8ec562"
+}

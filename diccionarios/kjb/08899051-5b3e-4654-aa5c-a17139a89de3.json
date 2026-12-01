@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ukun",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Miche, palo de pito",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "SInv Wukun, teʼ Coment Planta medicinal Sinón Txumbʼal teʼ",
+  "examples": [
+    {
+      "example_maya": "Ambʼal te ukun yin utx",
+      "example_spa": "El palo de pito es medicinal para el paludismo",
+      "dialect": null
+    }
+  ],
+  "uuid": "08899051-5b3e-4654-aa5c-a17139a89de3"
+}

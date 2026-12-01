@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chibʼilej",
+  "entryWordDialect": null,
+  "altEntryWord": "chibʼil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Comida",
+  "definitionDialect": "general",
+  "additional_text": "sDS Inchibʼil, an, no s //Chibʼil// t Chi",
+  "examples": [
+    {
+      "example_maya": "A wal nani, oq kokuch kopat tol kʼam kochibʼil",
+      "example_spa": "Ahora vamos a comer solamente tortillas, no tenemos comida",
+      "dialect": null
+    }
+  ],
+  "uuid": "39f9ada5-360e-4d62-b0bf-5477c94ec9e1"
+}

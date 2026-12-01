@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ustarán",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Chiriviscos, Rama seca cortada",
+  "definitionDialect": "general",
+  "additional_text": "s Wustaran, teʼ Sinón Kʼax",
+  "examples": [
+    {
+      "example_maya": "Ton kowaj kabʼoq koʼustaran",
+      "example_spa": "Vamos a juntar chiriviscos",
+      "dialect": null
+    }
+  ],
+  "uuid": "7e7ec765-4a6a-4ee5-80ea-9ec15114adec"
+}

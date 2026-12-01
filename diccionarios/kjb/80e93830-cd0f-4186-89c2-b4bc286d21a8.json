@@ -1,0 +1,19 @@
+{
+  "entryWord": "Laai",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Volar Afilar: bien afilado",
+  "definitionDialect": "Español",
+  "additional_text": "vAf Chi laai Laai ekʼoq Volar, flotar st La",
+  "examples": [
+    {
+      "example_maya": "Laai yekʼ jun xulem sat kan",
+      "example_spa": "En el cielo está volando un zopilote viudo",
+      "dialect": null
+    }
+  ],
+  "uuid": "80e93830-cd0f-4186-89c2-b4bc286d21a8"
+}

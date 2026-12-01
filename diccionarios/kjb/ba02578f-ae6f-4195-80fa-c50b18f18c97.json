@@ -1,0 +1,24 @@
+{
+  "entryWord": "Kaq",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Ajkaq",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Flor Día del calendario Qʼanjobʼal Dueño de flores",
+  "definitionDialect": "",
+  "additional_text": "sInv Inkaq, an, cham s Adv Kaqlaq",
+  "examples": [
+    {
+      "example_maya": "Chi toj intxutx txonoj kaq yekal",
+      "example_spa": "Mi mamá irá a vender flores mañana",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yekal tol kaq cham xhi",
+      "example_spa": "Mañana es un día del calendario Qʼanjobʼal",
+      "dialect": null
+    }
+  ],
+  "uuid": "ba02578f-ae6f-4195-80fa-c50b18f18c97"
+}

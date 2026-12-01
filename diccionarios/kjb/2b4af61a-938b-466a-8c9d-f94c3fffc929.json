@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼitbʼeʼ",
+  "entryWordDialect": "sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Dejar bolas de masa barro o harina",
+  "definitionDialect": "general",
+  "additional_text": "vt Bʼitbʼebʼil Var Bʼitbʼej (Eul)",
+  "examples": [
+    {
+      "example_maya": "Bʼitbʼeʼ aj lajonebʼoq stxʼotxʼal kopat",
+      "example_spa": "Dejé hechas unas diez bolitas de masa para tortillas",
+      "dialect": null
+    }
+  ],
+  "uuid": "2b4af61a-938b-466a-8c9d-f94c3fffc929"
+}

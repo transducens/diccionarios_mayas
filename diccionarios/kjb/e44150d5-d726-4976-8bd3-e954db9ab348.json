@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mamin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Señor Abuelito",
+  "definitionDialect": "",
+  "additional_text": "voc s Mam",
+  "examples": [
+    {
+      "example_maya": "Mamin, tix alobʼejti",
+      "example_spa": "Abuelito, aquí está tu comida",
+      "dialect": null
+    }
+  ],
+  "uuid": "e44150d5-d726-4976-8bd3-e954db9ab348"
+}

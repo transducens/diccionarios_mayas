@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kanlajoneji",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hace catorce días Hace dos semanas",
+  "definitionDialect": "Español",
+  "additional_text": "AdvT Núm Kan",
+  "examples": [
+    {
+      "example_maya": "Kanlajoneji tax jay inmam kʼultaq",
+      "example_spa": "Hace catorce días vino mi papá de la aldea",
+      "dialect": null
+    }
+  ],
+  "uuid": "0749c159-cd60-4115-8d07-764c22403569"
+}

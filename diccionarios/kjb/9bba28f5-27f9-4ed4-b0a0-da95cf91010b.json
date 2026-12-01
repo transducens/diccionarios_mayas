@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mulej",
+  "entryWordDialect": null,
+  "altEntryWord": "Ajmul",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pecado Delito Falta Pecador Inocente",
+  "definitionDialect": "general",
+  "additional_text": "sinv Inmul, smulejal (wajmul) Kʼam smul Sinón awas",
+  "examples": [
+    {
+      "example_maya": "Ix ix chi jatnen mulej, yobʼ sbʼinaji",
+      "example_spa": "La mujer que peca tiene mala fama",
+      "dialect": null
+    }
+  ],
+  "uuid": "9bba28f5-27f9-4ed4-b0a0-da95cf91010b"
+}

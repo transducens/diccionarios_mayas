@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼeqbʼalil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Lazo con mecapal para cargar algo",
+  "definitionDialect": "General",
+  "additional_text": "sInv Inbʼeqbʼanil s //Bʼeqbʼan// t Bʼeq",
+  "examples": [
+    {
+      "example_maya": "Kan max waʼ yin jun inbʼeqbʼal bʼay txombʼal ewi",
+      "example_spa": "El lazo con mecapal que compré ayer en el mercado es caro",
+      "dialect": null
+    }
+  ],
+  "uuid": "bd7ab5fb-fd40-406d-9992-8118fa1997db"
+}

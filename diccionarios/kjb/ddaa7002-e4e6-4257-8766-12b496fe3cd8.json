@@ -1,0 +1,24 @@
+{
+  "entryWord": "Majan",
+  "entryWordDialect": null,
+  "altEntryWord": "Smajanil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Préstamo Mozo Criada Interés, alquiler, renta Pedir prestado, prestar",
+  "definitionDialect": "Español",
+  "additional_text": "SInv Inmajan, chʼen, naq, ix //Majane// S Okan majan Neg Maj Anima",
+  "examples": [
+    {
+      "example_maya": "Naq Mekel ay smajan naq bʼay cham Rap",
+      "example_spa": "Miguel tiene un préstamo con don Rafael",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ay owan inmajan yekal",
+      "example_spa": "Mañana tendré cinco mozos",
+      "dialect": null
+    }
+  ],
+  "uuid": "ddaa7002-e4e6-4257-8766-12b496fe3cd8"
+}

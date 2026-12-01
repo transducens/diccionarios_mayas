@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼanwaxenaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Amarillo pálido",
+  "definitionDialect": "general",
+  "additional_text": "Adj i //Qʼanwexi// TAdj Qʼan s Wax",
+  "examples": [
+    {
+      "example_maya": "Jun kalnelti, qʼanwaxenaq yili",
+      "example_spa": "Esta oveja es amarilla pálida",
+      "dialect": null
+    }
+  ],
+  "uuid": "8ebef13b-06a0-48c8-8c77-90ee125aefb9"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼonlabʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar pintando varias personas",
+  "definitionDialect": "general",
+  "additional_text": "vi Chonbʼonlabʼi vi",
+  "examples": [
+    {
+      "example_maya": "Ebʼ naq winaq toxa kʼal chi bʼonlabʼi ebʼ naq sbʼonon yatutioxh",
+      "example_spa": "Los hombres están pintando la iglesia",
+      "dialect": null
+    }
+  ],
+  "uuid": "d119aed4-ba31-4e05-a457-15ac892a3b5e"
+}

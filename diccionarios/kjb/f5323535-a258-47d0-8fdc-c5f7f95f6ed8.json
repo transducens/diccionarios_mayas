@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzikaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sacudir, Regar granos o polvo",
+  "definitionDialect": "",
+  "additional_text": "VT Chintzikaʼ, chintzikwi, tzikbʼil, tzikoj VTDir Tzikelog Sacudir PT Tzik",
+  "examples": [
+    {
+      "example_maya": "No kalnel chi tzik no xil yuj nabʼ",
+      "example_spa": "La oveja se sacude el agua",
+      "dialect": "Eul."
+    }
+  ],
+  "uuid": "f5323535-a258-47d0-8fdc-c5f7f95f6ed8"
+}

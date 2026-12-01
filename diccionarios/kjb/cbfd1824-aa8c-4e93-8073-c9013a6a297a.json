@@ -1,0 +1,19 @@
+{
+  "entryWord": "Alaw",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tepezcuintle",
+  "definitionDialect": "",
+  "additional_text": "sInv Walaw, no A Al Noʼ",
+  "examples": [
+    {
+      "example_maya": "No alaw lanan loon aytoq no an kaq is",
+      "example_spa": "El tepezcuintle se está comiendo el camote",
+      "dialect": null
+    }
+  ],
+  "uuid": "cbfd1824-aa8c-4e93-8073-c9013a6a297a"
+}

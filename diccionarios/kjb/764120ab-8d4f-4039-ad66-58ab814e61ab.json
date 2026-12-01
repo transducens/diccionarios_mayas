@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼalontaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "De nueve en nueve",
+  "definitionDialect": "general",
+  "additional_text": "NumDistr NC //Bʼalon// t Bʼal",
+  "examples": [
+    {
+      "example_maya": "Ix Ros bʼalontaq chi yun sbʼison ay ix ixim pan yul te motx",
+      "example_spa": "Rosa pone los panes de nueve en nueve en cada canasto",
+      "dialect": null
+    }
+  ],
+  "uuid": "764120ab-8d4f-4039-ad66-58ab814e61ab"
+}

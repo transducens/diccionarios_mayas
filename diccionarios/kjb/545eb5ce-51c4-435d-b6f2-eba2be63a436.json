@@ -1,0 +1,19 @@
+{
+  "entryWord": "Asan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sólo; solo",
+  "definitionDialect": "general",
+  "additional_text": "Part",
+  "examples": [
+    {
+      "example_maya": "Asan chʼan jun inkʼajol ay",
+      "example_spa": "Tengo sólo un hijo",
+      "dialect": null
+    }
+  ],
+  "uuid": "545eb5ce-51c4-435d-b6f2-eba2be63a436"
+}

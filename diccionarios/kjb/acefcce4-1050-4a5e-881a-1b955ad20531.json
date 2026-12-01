@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chiwtej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Pixhtej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Chiw",
+  "altEntryWordDialect2": null,
+  "definition": "Llamar perro",
+  "definitionDialect": "Español",
+  "additional_text": "vT Chinchiwtej //Chiwte// Sinón T",
+  "examples": [
+    {
+      "example_maya": "Cha Lamon chiwtej no txʼiʼ bʼay skoral",
+      "example_spa": "Ramón llama al perro para que se vaya al corral",
+      "dialect": "Eul."
+    }
+  ],
+  "uuid": "acefcce4-1050-4a5e-881a-1b955ad20531"
+}

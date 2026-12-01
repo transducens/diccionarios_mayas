@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzojtzilek, tzojtzelekʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Tzoj",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pájaro carpintero",
+  "definitionDialect": "General",
+  "additional_text": "s Noʼ PT",
+  "examples": [
+    {
+      "example_maya": "No tzojtzelekʼ, lanan sloqon no ixim ajan",
+      "example_spa": "El pájaro carpintero está picando el elote",
+      "dialect": null
+    }
+  ],
+  "uuid": "6b9a0b66-3abf-40b8-b3f0-471af8ae7300"
+}

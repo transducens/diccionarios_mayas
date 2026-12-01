@@ -1,0 +1,19 @@
+{
+  "entryWord": "Malajwom",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Persona, que vá a la costa",
+  "definitionDialect": "",
+  "additional_text": "sAgen Inmalajwom, naq",
+  "examples": [
+    {
+      "example_maya": "Yekal chi toj ebʼ malajwom",
+      "example_spa": "Las personas viajarán mañana a la costa",
+      "dialect": null
+    }
+  ],
+  "uuid": "fbbc3229-f5ab-4ece-bb41-fe93253b605d"
+}

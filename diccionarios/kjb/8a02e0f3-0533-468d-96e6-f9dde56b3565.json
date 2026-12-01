@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ixhpil",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Yixpil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Espolón",
+  "definitionDialect": "",
+  "additional_text": "SSP",
+  "examples": [
+    {
+      "example_maya": "No mam kaxhlan, memeq chi yun yixhpil noʼ",
+      "example_spa": "Los gallos tiene grandes espolones",
+      "dialect": null
+    }
+  ],
+  "uuid": "8a02e0f3-0533-468d-96e6-f9dde56b3565"
+}

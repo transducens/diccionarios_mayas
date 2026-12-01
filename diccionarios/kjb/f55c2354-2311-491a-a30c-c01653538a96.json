@@ -1,0 +1,19 @@
+{
+  "entryWord": "Cheqbʼej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Alguacil Mensajero Mandadero",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "sInv Incheqbʼej, naq, ix s //Cheqbʼ// t Cheq",
+  "examples": [
+    {
+      "example_maya": "Ayinti chi kʼal sje inkʼul wok cheqbʼejal",
+      "example_spa": "A mí me gusta ser mandadero",
+      "dialect": null
+    }
+  ],
+  "uuid": "f55c2354-2311-491a-a30c-c01653538a96"
+}

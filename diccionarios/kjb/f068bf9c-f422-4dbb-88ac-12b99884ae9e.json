@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lambʼat",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Día del Calendario Qʼanjobʼal Maya",
+  "definitionDialect": "",
+  "additional_text": "SNP Cham Skʼual txaj",
+  "examples": [
+    {
+      "example_maya": "Ewi lambʼat cham",
+      "example_spa": "Ayer fue un día del calendario Qʼanjobʼal Maya",
+      "dialect": null
+    }
+  ],
+  "uuid": "f068bf9c-f422-4dbb-88ac-12b99884ae9e"
+}

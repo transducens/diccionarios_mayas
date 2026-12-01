@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼonobʼtanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Bʼonotaneʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pintar muchas veces en el mismo lugar",
+  "definitionDialect": "general",
+  "additional_text": "vt Chinbʼonobʼtanej vt //Bʼonobʼtane// (Eul) T Bʼon",
+  "examples": [
+    {
+      "example_maya": "Naq unin tokʼal chi bʼonobʼtanej naq saqchobʼal",
+      "example_spa": "El niño está pintando muchas veces su juguete",
+      "dialect": null
+    }
+  ],
+  "uuid": "8bd78a15-af6a-475d-8e52-eb0c9cc2f1de"
+}

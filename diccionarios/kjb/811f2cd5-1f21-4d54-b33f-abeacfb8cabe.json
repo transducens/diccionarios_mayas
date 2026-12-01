@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼutle",
+  "entryWordDialect": null,
+  "altEntryWord": "bʼutlej",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Probar apagar",
+  "definitionDialect": "general",
+  "additional_text": "vt Chinbʼutlej vt //Bʼutle// (Eul) t Bʼut",
+  "examples": [
+    {
+      "example_maya": "Bʼutleto tan jun xaq qʼatu, ach tzʼatatoq",
+      "example_spa": "Apague el fuego porque se puede quemar",
+      "dialect": "sol"
+    }
+  ],
+  "uuid": "811f2cd5-1f21-4d54-b33f-abeacfb8cabe"
+}

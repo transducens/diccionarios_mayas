@@ -1,0 +1,19 @@
+{
+  "entryWord": "Atut",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Casa",
+  "definitionDialect": "general",
+  "additional_text": "SInv Watut, teʼ Atut Sinón na",
+  "examples": [
+    {
+      "example_maya": "Te yatut ix Mikin yalixh teʼ",
+      "example_spa": "La casa de Micaela es pequeña",
+      "dialect": null
+    }
+  ],
+  "uuid": "9de9345e-5a06-48ae-ae6b-58bd958c68d0"
+}

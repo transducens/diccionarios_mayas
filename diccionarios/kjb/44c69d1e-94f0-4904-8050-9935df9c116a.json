@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yuxhtaq",
+  "entryWordDialect": null,
+  "altEntryWord": "Wuxhtaq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hermano de hombre",
+  "definitionDialect": "General",
+  "additional_text": "SQS var Uxhtaqej",
+  "examples": [
+    {
+      "example_maya": "¿Bʼaytal ay naq yuxhtaq cham txonjom?",
+      "example_spa": "¿Dónde está el hermano del vendedor?",
+      "dialect": null
+    }
+  ],
+  "uuid": "44c69d1e-94f0-4904-8050-9935df9c116a"
+}

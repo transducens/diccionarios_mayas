@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yinej",
+  "entryWordDialect": null,
+  "altEntryWord": "Inyinej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "an",
+  "altEntryWordDialect2": null,
+  "definition": "Cáscara",
+  "definitionDialect": "general",
+  "additional_text": "SInv P In",
+  "examples": [
+    {
+      "example_maya": "Xiwil an yin keneya ayay txombʼal",
+      "example_spa": "En el mercado hay muchas cáscaras de guineos tiradas",
+      "dialect": null
+    }
+  ],
+  "uuid": "6047371a-b1fa-482d-b491-d0112a784b96"
+}

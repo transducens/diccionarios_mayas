@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼalonlajonebʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Diecinueve",
+  "definitionDialect": "general",
+  "additional_text": "NumCard NC /Bʼalon// NC //Lajon// t Bʼal",
+  "examples": [
+    {
+      "example_maya": "Bʼalonlajonebʼ kʼu max inbʼet kʼultaq",
+      "example_spa": "Fui a estarme diecinueve días a la aldea",
+      "dialect": null
+    }
+  ],
+  "uuid": "27a8fb34-223c-4f34-9423-49812ebcf404"
+}

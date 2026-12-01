@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼonbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "bʼonbʼalej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pintura",
+  "definitionDialect": "general",
+  "additional_text": "sInstr Bʼonbʼal, bʼonbʼalej sos Inbʼonbʼal, T Bʼon",
+  "examples": [
+    {
+      "example_maya": "Yekal oq inman junoq inbʼonbʼal yet na",
+      "example_spa": "Mañana voy a comprar un bote de pintura para pintar la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "fe643347-9f56-4d7f-b3df-0464a9eb4469"
+}

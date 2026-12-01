@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xukun",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Palo colorado",
+  "definitionDialect": "General",
+  "additional_text": "sInv Inxukun, teʼ Teʼej",
+  "examples": [
+    {
+      "example_maya": "Naq Xhunik max yiteq naq jun te xukun xol teʼ",
+      "example_spa": "Juan trajo un palo colorado del bosque",
+      "dialect": null
+    }
+  ],
+  "uuid": "1998a45d-a6a9-4a02-ba48-e00930a47f0c"
+}

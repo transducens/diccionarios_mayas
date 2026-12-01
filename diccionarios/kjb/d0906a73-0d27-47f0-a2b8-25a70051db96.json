@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chulis",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tipo de culebra Huirse de la casa por regaño",
+  "definitionDialect": "spa",
+  "additional_text": "SNP T Chul Labʼaj",
+  "examples": [
+    {
+      "example_maya": "Max chilay naq unin yuj no chulis",
+      "example_spa": "Al niño le picó una clase de culebra",
+      "dialect": null
+    }
+  ],
+  "uuid": "d0906a73-0d27-47f0-a2b8-25a70051db96"
+}

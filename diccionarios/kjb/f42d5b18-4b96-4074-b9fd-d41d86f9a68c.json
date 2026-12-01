@@ -1,0 +1,19 @@
+{
+  "entryWord": "Atu ay",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar ahí",
+  "definitionDialect": "general",
+  "additional_text": "PartDem",
+  "examples": [
+    {
+      "example_maya": "Txʼan yun naq unin atu, ay bʼaytuʼ",
+      "example_spa": "El cuaderno del niño está ahí",
+      "dialect": null
+    }
+  ],
+  "uuid": "f42d5b18-4b96-4074-b9fd-d41d86f9a68c"
+}

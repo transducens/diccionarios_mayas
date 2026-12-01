@@ -1,0 +1,24 @@
+{
+  "entryWord": "La",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tené, tomá Chichicaste",
+  "definitionDialect": "Español",
+  "additional_text": "sInv Inla, an, teʼ Sinón tixtiʼ s La Kʼix",
+  "examples": [
+    {
+      "example_maya": "La atumintiʼ",
+      "example_spa": "Tené tu dinero",
+      "dialect": null
+    },
+    {
+      "example_maya": "Naq unin max sten naq an la",
+      "example_spa": "Al niño le rozó el chichicaste",
+      "dialect": null
+    }
+  ],
+  "uuid": "361c64fb-b1de-4d0d-82f3-248db301ea19"
+}

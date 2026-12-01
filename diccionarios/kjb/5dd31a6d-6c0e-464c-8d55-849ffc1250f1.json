@@ -1,0 +1,19 @@
+{
+  "entryWord": "Welaʼ",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Tzokʼoʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Bʼelaʼ",
+  "altEntryWordDialect2": "Sol",
+  "definition": "Rajar leña con hacha",
+  "definitionDialect": "Español",
+  "additional_text": "VT Chinwelaʼ, chi welbʼil, weloj Sinón Sinón Pojo PartT Wel",
+  "examples": [
+    {
+      "example_maya": "Naq Nikol chi te taj",
+      "example_spa": "Nicolás está rajando el ocote",
+      "dialect": null
+    }
+  ],
+  "uuid": "5dd31a6d-6c0e-464c-8d55-849ffc1250f1"
+}

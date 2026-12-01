@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jaqʼbʼal",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Injaqʼbʼal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chi jaqʼbʼal",
+  "altEntryWordDialect2": null,
+  "definition": "Copal",
+  "definitionDialect": "Español",
+  "additional_text": "sInv te pom Sinón pom (Eul) Jaqʼ",
+  "examples": [
+    {
+      "example_maya": "Bʼay txombʼal chi txonlay te jaqʼbʼal",
+      "example_spa": "En el mercado se vende copal",
+      "dialect": null
+    }
+  ],
+  "uuid": "c6b0bbec-9476-4c35-b7b9-4d5aace5e3fa"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzuqlan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cortar el pelo o persona rasurar: quitar lana de las ovejas trasquilar",
+  "definitionDialect": "Español",
+  "additional_text": "vi Chintzuqlan, Aqʼ tzuqloq, Tzuqli, Tzuqlinaq, Aqʼ tzuqloq PT Tzuq",
+  "examples": [
+    {
+      "example_maya": "Tol Chintzuqli bʼay cham wuxhtaq yekal",
+      "example_spa": "Mañana trasquilaré a las ovejas de mi hermano",
+      "dialect": null
+    }
+  ],
+  "uuid": "bb8bfb88-a39e-4cc1-9f1a-c816b4e977ba"
+}

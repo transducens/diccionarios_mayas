@@ -1,0 +1,19 @@
+{
+  "entryWord": "Junil",
+  "entryWordDialect": null,
+  "altEntryWord": "Injunil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hijo con familia se separa de su papá para vivir solo",
+  "definitionDialect": "",
+  "additional_text": "sInv Jun",
+  "examples": [
+    {
+      "example_maya": "Naq wuxhtaq mayal el naq yin sjunil",
+      "example_spa": "Mi hermano vive solo con su familia",
+      "dialect": null
+    }
+  ],
+  "uuid": "27e51c63-5c18-48f5-9503-3158b15cdd71"
+}

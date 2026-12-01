@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼeqʼon yekʼi",
+  "entryWordDialect": null,
+  "altEntryWord": "Chinʼekʼ qʼeqʼonoq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chinqʼeqʼon ekʼoq",
+  "altEntryWordDialect2": null,
+  "definition": "Tambalearse, caminar en zig zag",
+  "definitionDialect": "Q'e.",
+  "additional_text": "vi i //Qʼeqʼon// PTP",
+  "examples": [
+    {
+      "example_maya": "Chi qʼeqʼon ekʼ naq ukʼum an yul bʼe",
+      "example_spa": "El bolo se tambalea en el camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "2b5ac02b-c45f-4370-a50a-d0cc8a92f0ac"
+}

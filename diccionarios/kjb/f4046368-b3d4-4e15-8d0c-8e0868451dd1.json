@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chʼak",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Planta de raíz que sirve de pegamento",
+  "definitionDialect": "",
+  "additional_text": "sInv Inchʼak, an Xe akʼum (Sol)",
+  "examples": [
+    {
+      "example_maya": "An chʼaktiʼ, ay an xolaq eltzabʼ",
+      "example_spa": "Esta clase de planta se encuentra en el matorral",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "f4046368-b3d4-4e15-8d0c-8e0868451dd1"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ajal",
+  "entryWordDialect": null,
+  "altEntryWord": "Ajalwom",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Trabajo comunal de construcción gratuito Persona que coopera mucho en construcción",
+  "definitionDialect": "Spanish",
+  "additional_text": "SInv Wajal SAgen Aj",
+  "examples": [
+    {
+      "example_maya": "Inmam chi toj yin ajal bʼay cham Matin yekal",
+      "example_spa": "Mi papá irá mañana a cooperar en la construcción de la casa de don Mateo",
+      "dialect": null
+    }
+  ],
+  "uuid": "d4f4a3f4-dc1f-425a-ba85-d975c3c88ca5"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tu, tuʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ese Esa Aquél Aquélla",
+  "definitionDialect": "General",
+  "additional_text": "Dem Juntuʼ; naqtuʼ",
+  "examples": [
+    {
+      "example_maya": "Rap, as awtej naqtuʼ",
+      "example_spa": "Rafael, andá a llamar a aquél",
+      "dialect": null
+    }
+  ],
+  "uuid": "e53aea2f-3809-4a91-9768-bab8a2717467"
+}

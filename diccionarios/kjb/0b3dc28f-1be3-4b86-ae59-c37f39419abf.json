@@ -1,0 +1,24 @@
+{
+  "entryWord": "Chinchiʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "chinchiwi, chibʼil, chioj, schial, (xhial, Sol) chi chibʼi, chibʼinaq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Morder Comer carne, verduras Comida Dulces Carne para comer Saborear, probar Desabrido, insípido Muy dulce, rico",
+  "definitionDialect": "general",
+  "additional_text": "vt Chibʼej Abʼ schial, abʼ xhial (sol) Kʼam schial (kʼam xhial, Sol) Manxa schialoq (manxa xhialoq, Sol) T Chi",
+  "examples": [
+    {
+      "example_maya": "Ayinti chinchiʼ masanil itaj",
+      "example_spa": "Yo como toda clase de verduras",
+      "dialect": null
+    },
+    {
+      "example_maya": "Toq wal ay schial jun te mansantiʼ",
+      "example_spa": "La manzana no está dulce",
+      "dialect": null
+    }
+  ],
+  "uuid": "0b3dc28f-1be3-4b86-ae59-c37f39419abf"
+}

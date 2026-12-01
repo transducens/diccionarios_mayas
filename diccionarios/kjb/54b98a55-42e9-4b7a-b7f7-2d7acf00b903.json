@@ -1,0 +1,24 @@
+{
+  "entryWord": "Pilan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Todo",
+  "definitionDialect": "General",
+  "additional_text": "AdvT T Pil",
+  "examples": [
+    {
+      "example_maya": "Pilan kʼu max yaqʼ nabʼ",
+      "example_spa": "Todo el día estuvo lloviendo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pilan kʼu",
+      "example_spa": "Todo el día",
+      "dialect": null
+    }
+  ],
+  "uuid": "54b98a55-42e9-4b7a-b7f7-2d7acf00b903"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Rintaq",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Vieja y rota: ropa",
+  "definitionDialect": "General",
+  "additional_text": "Adj Srintaqil, chi rintaqbʼi A //Rintaq// Sinón lantaq p Rin",
+  "examples": [
+    {
+      "example_maya": "Rintaq xakʼal swex naq unin",
+      "example_spa": "El pantalón del niño está todo roto",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "7a98ed2e-ec8e-4d8f-948b-d256f5e3e7ce"
+}

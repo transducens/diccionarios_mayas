@@ -1,0 +1,29 @@
+{
+  "entryWord": "Tʼakan yayji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Tʼakan yeji",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "Tʼakkixhtaq",
+  "altEntryWordDialect2": null,
+  "definition": "Gorda: persona Cosa gruesa y aguanosa; estiércol de ganado, objeto grueso como teja, ladrillo o tabla Gordas: muchas personas",
+  "definitionDialect": "General",
+  "additional_text": "P Chi tʼakay eloq, chintʼakbʼaj, chi ay tʼakanoq PPl Tʼakkixhtaq PT Tʼak",
+  "examples": [
+    {
+      "example_maya": "Ay wal jun xal ix max wilaʼ toxa kʼal tʼakan yayji xal",
+      "example_spa": "Yo vi a una señora muy gorda",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pim max ot jun patejtiʼ toxa kʼal tʼakan yayji",
+      "example_spa": "Usted hizo muy gruesa esta tortilla",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pim max uteʼ jun patejtiʼ,toxa kʼal tʼakan yeji",
+      "example_spa": "Usted hizo muy gruesa esta tortilla",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "bfbb1169-b873-4888-9249-eecab1c533b6"
+}

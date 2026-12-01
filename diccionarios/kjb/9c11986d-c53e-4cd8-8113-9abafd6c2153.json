@@ -1,0 +1,24 @@
+{
+  "entryWord": "Bʼelaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Acarrear, rajar",
+  "definitionDialect": "",
+  "additional_text": "vT Chinbʼelaʼ, chinbʼelwi, bʼeloj vT",
+  "examples": [
+    {
+      "example_maya": "Yet kʼutiʼ, tol ay kabʼ insi oq inbʼelaʼ",
+      "example_spa": "Hoy voy acarrear mi leña",
+      "dialect": null
+    },
+    {
+      "example_maya": "Witzʼan in, tol ay kabʼ insi oq inbʼelaʼ",
+      "example_spa": "No tengo tiempo, es que voy a rajar mi leña",
+      "dialect": null
+    }
+  ],
+  "uuid": "9c11986d-c53e-4cd8-8113-9abafd6c2153"
+}

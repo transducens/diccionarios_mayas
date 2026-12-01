@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ayin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Lagarto",
+  "definitionDialect": "",
+  "additional_text": "SInv Wayin, noʼ Coment Palabra arcaica Txay Noʼ",
+  "examples": [
+    {
+      "example_maya": "No ayin, asan yul mimeq najabʼlaq ay noʼ",
+      "example_spa": "El lagarto vive sólo en lagos",
+      "dialect": null
+    }
+  ],
+  "uuid": "bcc8e0d2-4a6a-477b-b761-a10e27704008"
+}

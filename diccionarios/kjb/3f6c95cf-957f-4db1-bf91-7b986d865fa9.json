@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jisan yeji",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Una faja pequeña de terreno",
+  "definitionDialect": "general",
+  "additional_text": "P Var jisan yayji (Eul) //Jis// P",
+  "examples": [
+    {
+      "example_maya": "Ayinti jisan yej chʼan jabʼ intxʼotxʼ bʼay inna",
+      "example_spa": "En mi casa tengo una fajita de terreno",
+      "dialect": null
+    }
+  ],
+  "uuid": "3f6c95cf-957f-4db1-bf91-7b986d865fa9"
+}

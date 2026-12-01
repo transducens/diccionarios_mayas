@@ -1,0 +1,19 @@
+{
+  "entryWord": "Waychilwan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Soñar",
+  "definitionDialect": "General",
+  "additional_text": "vi Chinwaychilwi, waychilwinaq I //Waychilw// is Way",
+  "examples": [
+    {
+      "example_maya": "Ix unin max waychilwi ix ewi",
+      "example_spa": "La niña soñó ayer",
+      "dialect": null
+    }
+  ],
+  "uuid": "2e641966-d665-4f2f-8411-62573c0fa41e"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Masanil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Todo, todos, todas",
+  "definitionDialect": "general",
+  "additional_text": "Pl",
+  "examples": [
+    {
+      "example_maya": "Masanil kʼu max yaqʼ nabʼ",
+      "example_spa": "Todo el día llovió",
+      "dialect": null
+    }
+  ],
+  "uuid": "a81047fe-dda1-4da4-a9d1-3c4c9b0885c9"
+}

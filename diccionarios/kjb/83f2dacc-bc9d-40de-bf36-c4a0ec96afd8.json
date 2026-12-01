@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mubʼteneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Mubʼtenej",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sahumar varias veces",
+  "definitionDialect": "general",
+  "additional_text": "vt Chinmubʼteneʼ",
+  "examples": [
+    {
+      "example_maya": "Yet payxa chi mubʼtejom cham jiqʼ ojobʼ, kachi sikbʼi",
+      "example_spa": "Antes sahumaban la tos ferina para calmarla",
+      "dialect": null
+    }
+  ],
+  "uuid": "83f2dacc-bc9d-40de-bf36-c4a0ec96afd8"
+}

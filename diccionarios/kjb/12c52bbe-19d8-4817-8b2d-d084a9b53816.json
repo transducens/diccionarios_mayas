@@ -1,0 +1,34 @@
+{
+  "entryWord": "Maqan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Encerrado Tapado Encerrado",
+  "definitionDialect": "",
+  "additional_text": "p Chinmaqbʼaj; (chinmaqbʼaʼ Sol) chi maqayi, chi kan maqanoq pDir PL MedL //Maqa// p Maq",
+  "examples": [
+    {
+      "example_maya": "No kalnel maqan no yul koral",
+      "example_spa": "Las ovejas están encerradas en el corral",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ok maqan sataq",
+      "example_spa": "Obstaculizar un paso o camino",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼay junoq maqan",
+      "example_spa": "En alguna parte",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jun maqan",
+      "example_spa": "Una parte, un tanto",
+      "dialect": null
+    }
+  ],
+  "uuid": "12c52bbe-19d8-4817-8b2d-d084a9b53816"
+}

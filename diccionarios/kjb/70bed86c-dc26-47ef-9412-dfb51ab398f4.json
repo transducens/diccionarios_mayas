@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pitzʼitzʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tener dolor agudo y constante",
+  "definitionDialect": "general",
+  "additional_text": "VAl Sinón chii lajwi",
+  "examples": [
+    {
+      "example_maya": "Pitzʼitzʼi yaqʼon jun kan yin inpixan",
+      "example_spa": "Tengo un dolor agudo en el corazón",
+      "dialect": null
+    }
+  ],
+  "uuid": "70bed86c-dc26-47ef-9412-dfb51ab398f4"
+}

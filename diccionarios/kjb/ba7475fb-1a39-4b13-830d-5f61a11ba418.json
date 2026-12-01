@@ -1,0 +1,19 @@
+{
+  "entryWord": "Wajaji",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer ruido lluvia, catarata o aire Cortar bien la hierba",
+  "definitionDialect": "",
+  "additional_text": "VAfc Chi wajaji PT Waj",
+  "examples": [
+    {
+      "example_maya": "Wajaji bʼil yay nabʼ yina",
+      "example_spa": "La lluvia hace mucho ruido al caer",
+      "dialect": null
+    }
+  ],
+  "uuid": "ba7475fb-1a39-4b13-830d-5f61a11ba418"
+}

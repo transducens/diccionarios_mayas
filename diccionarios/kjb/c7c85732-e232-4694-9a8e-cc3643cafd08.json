@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ta",
+  "entryWordDialect": null,
+  "altEntryWord": "Inta",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chʼen",
+  "altEntryWordDialect2": null,
+  "definition": "Instrumento para sangrar a una persona en una ofrenda o sacrificio",
+  "definitionDialect": "general",
+  "additional_text": "SInv s T",
+  "examples": [
+    {
+      "example_maya": "Cham icham alkal chi yak cham chʼen ta yin yet chi yaqʼon cham xajabʼal",
+      "example_spa": "El alcalde rezador usó este instrumento para hacer un sacrificio",
+      "dialect": null
+    }
+  ],
+  "uuid": "c7c85732-e232-4694-9a8e-cc3643cafd08"
+}

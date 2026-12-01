@@ -1,0 +1,24 @@
+{
+  "entryWord": "Koloʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Chinkoloʼ, kolbʼil, chinkolwi, chinkolwaji, koloj, kolwal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ayudar Favorecer Vaciar, desocupar Salvar Defender, librar",
+  "definitionDialect": "general",
+  "additional_text": "vt vtd Koleloq (kolbʼil loq) T Kol",
+  "examples": [
+    {
+      "example_maya": "Ay inmulnajil yekal, ¿chinalkoloʼ?",
+      "example_spa": "Mañana tengo trabajo, ¿me ayudarás?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Oq inkol yul te na bʼay oq ok kanal",
+      "example_spa": "Voy a desocupar la casa para que baile la gente",
+      "dialect": null
+    }
+  ],
+  "uuid": "3dbb4617-a1e5-4d4d-bed5-bfd9fe237e8d"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kachʼtoq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Masticar algo y tragarlo",
+  "definitionDialect": "",
+  "additional_text": "vtd Chinkachʼtoq, kachʼbʼiltoq Kachʼ",
+  "examples": [
+    {
+      "example_maya": "Cham Lolen chi skachʼtoq cham an kʼutz, yuj syail ye",
+      "example_spa": "Don Lorenzo mastica el tabaco bobo por el dolor de muela",
+      "dialect": null
+    }
+  ],
+  "uuid": "95ccac46-a84a-48ff-8a15-0ce1bdbf395d"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼumbʼanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chinkʼumbʼanej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Suavizar, aflojar",
+  "definitionDialect": "general",
+  "additional_text": "vt",
+  "examples": [
+    {
+      "example_maya": "Kʼumbʼanej ixim kawejtu, ak yal ixim jabʼoqxa",
+      "example_spa": "Echale agua a la masa para suavizarla",
+      "dialect": null
+    }
+  ],
+  "uuid": "08efaeb3-9e6f-42ea-aeec-c45e75fec1ef"
+}

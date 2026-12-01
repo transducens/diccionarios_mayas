@@ -1,0 +1,19 @@
+{
+  "entryWord": "Uchʼej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Apazote, epazote",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "SInv Wuchʼej, an s Akʼun",
+  "examples": [
+    {
+      "example_maya": "An uchʼej ambʼal an",
+      "example_spa": "El apozote es una planta medicinal",
+      "dialect": null
+    }
+  ],
+  "uuid": "4429f352-ed10-4f8f-a164-ed93d99a33dd"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Intam",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Wintam, noʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Iguana",
+  "definitionDialect": "general",
+  "additional_text": "SInv s Intam Chibʼejal noʼ",
+  "examples": [
+    {
+      "example_maya": "Ay kakʼon no intam lanan stxonlay bʼay txombʼal",
+      "example_spa": "En el mercado venden dos iguanas",
+      "dialect": null
+    }
+  ],
+  "uuid": "fd3642ca-8fd6-4ecc-8a50-bafcdb1aa1cf"
+}

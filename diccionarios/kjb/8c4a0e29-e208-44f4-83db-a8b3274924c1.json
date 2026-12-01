@@ -1,0 +1,19 @@
+{
+  "entryWord": "Suqʼtej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chinsuqʼtej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "suqʼtebʼil; suqʼtej",
+  "altEntryWordDialect2": null,
+  "definition": "Olfatear, oler",
+  "definitionDialect": "general",
+  "additional_text": "VT T //Suqʼte// VT Suqʼ",
+  "examples": [
+    {
+      "example_maya": "No txʼiʼ chi suqʼtej no yaqan jun txitx",
+      "example_spa": "El perro olfatea la huella de un conejo",
+      "dialect": null
+    }
+  ],
+  "uuid": "8c4a0e29-e208-44f4-83db-a8b3274924c1"
+}

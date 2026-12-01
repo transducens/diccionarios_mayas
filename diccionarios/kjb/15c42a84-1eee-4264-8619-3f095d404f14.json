@@ -1,0 +1,19 @@
+{
+  "entryWord": "Toktor",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Intoktor",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "an",
+  "altEntryWordDialect2": null,
+  "definition": "Gorra",
+  "definitionDialect": "General",
+  "additional_text": "SInv Intoktor, an",
+  "examples": [
+    {
+      "example_maya": "Max kʼaytoq an stoktor naq unin",
+      "example_spa": "La gorra del nene se perdió",
+      "dialect": null
+    }
+  ],
+  "uuid": "15c42a84-1eee-4264-8619-3f095d404f14"
+}

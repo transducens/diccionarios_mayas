@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼanuqʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ardores, agruras, acidez",
+  "definitionDialect": "",
+  "additional_text": "sc Intzʼanuqʼ l Tzʼa s Nuqʼ",
+  "examples": [
+    {
+      "example_maya": "Ay intzʼanuqʼ yuj nojkʼulal",
+      "example_spa": "Tengo acidez por comer mucho",
+      "dialect": null
+    }
+  ],
+  "uuid": "89ca593a-7da5-45c4-ab55-fc7d7483aaab"
+}

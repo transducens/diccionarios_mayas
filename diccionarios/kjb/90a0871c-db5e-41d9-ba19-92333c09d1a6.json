@@ -1,0 +1,19 @@
+{
+  "entryWord": "Uch",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Paloma silvestre",
+  "definitionDialect": "",
+  "additional_text": "sinv Wuch, noʼ tp Uch Tzʼikin, noʼ",
+  "examples": [
+    {
+      "example_maya": "No uch ay swayubʼ no yin jun taj",
+      "example_spa": "La paloma silvestre tiene el nido en un pino",
+      "dialect": null
+    }
+  ],
+  "uuid": "90a0871c-db5e-41d9-ba19-92333c09d1a6"
+}

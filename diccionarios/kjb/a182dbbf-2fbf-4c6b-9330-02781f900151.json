@@ -1,0 +1,19 @@
+{
+  "entryWord": "Saq txitam",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Coche de monte",
+  "definitionDialect": "",
+  "additional_text": "SP Noʼ Adj Saq s Txitam Noʼ",
+  "examples": [
+    {
+      "example_maya": "Max slotoq no saq txitam ixim awal",
+      "example_spa": "Los coches del monte se comieron la milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "a182dbbf-2fbf-4c6b-9330-02781f900151"
+}

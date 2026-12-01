@@ -1,0 +1,19 @@
+{
+  "entryWord": "Achnan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Bañarse Nadar",
+  "definitionDialect": "general",
+  "additional_text": "vi Chinʼachni, achininaq, aqʼ achnoq t Achn",
+  "examples": [
+    {
+      "example_maya": "Achnan, aminanil xiwilxa tzʼilal yuj poqoq",
+      "example_spa": "Báñese, su cuerpo está muy sucio por el polvo",
+      "dialect": null
+    }
+  ],
+  "uuid": "8314a6ff-e382-4e45-b97d-5e01a303f6f5"
+}

@@ -1,0 +1,23 @@
+{
+  "entryWord": "Wanto",
+  "definition": "Al momento; cuando; acontecimientos todavía ocurriendo; durante; mientras",
+  "additional_text": "ADV R Adj Wan",
+  "examples": [
+    {
+      "example_maya": "Wanto sbʼoʼi, hinkʼochi",
+      "example_spa": "Llegué cuando lo estaban haciendo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Wanto película honhwayi",
+      "example_spa": "Dormimos durante la película",
+      "dialect": null
+    }
+  ],
+  "uuid": "ea082cec-a303-44cc-8483-a1e0f183852b",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

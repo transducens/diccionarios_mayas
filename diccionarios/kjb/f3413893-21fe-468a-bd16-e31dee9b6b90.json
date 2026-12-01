@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaxhlan ubʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "Kaxhin ubʼal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Haba",
+  "definitionDialect": "General",
+  "additional_text": "SCL Inskaxhlan ubʼal, an",
+  "examples": [
+    {
+      "example_maya": "Max tzʼatoq an Kaxhin ubʼal yuj chew",
+      "example_spa": "Las habas se quemaron por el hielo",
+      "dialect": null
+    }
+  ],
+  "uuid": "f3413893-21fe-468a-bd16-e31dee9b6b90"
+}

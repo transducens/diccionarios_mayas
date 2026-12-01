@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼanpapal",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mosquero común (tipo de pájaro) Copetón común",
+  "definitionDialect": "General",
+  "additional_text": "SMS Inqʼanpapal, noʼ AdjT Qʼan Tzʼikin, noʼ",
+  "examples": [
+    {
+      "example_maya": "Bʼay chibʼal chi apni ok no qʼanpapal",
+      "example_spa": "El mosquero común entra en el chival",
+      "dialect": null
+    }
+  ],
+  "uuid": "b7758d12-f391-48a6-95b0-911439193a08"
+}

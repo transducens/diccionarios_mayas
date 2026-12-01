@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼaqbʼal qʼanej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mentira Calumnia",
+  "definitionDialect": "General",
+  "additional_text": "sInstrS MT Tzʼaq TAS Qʼan",
+  "examples": [
+    {
+      "example_maya": "Max aj jun tzʼaqbʼal qʼanej yin ix Malin",
+      "example_spa": "Calumniaron a María",
+      "dialect": null
+    }
+  ],
+  "uuid": "9f490a73-48f5-4cf7-9453-3e4582bdd7d1"
+}

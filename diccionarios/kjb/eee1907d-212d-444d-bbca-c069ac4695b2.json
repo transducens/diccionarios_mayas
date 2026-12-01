@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼetzin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Alacrán",
+  "definitionDialect": "Spanish",
+  "additional_text": "sNP Noʼ P Kʼetz",
+  "examples": [
+    {
+      "example_maya": "Xiwil no kʼetzin xol qʼalem",
+      "example_spa": "En la basura hay muchos alacranes",
+      "dialect": null
+    }
+  ],
+  "uuid": "eee1907d-212d-444d-bbca-c069ac4695b2"
+}

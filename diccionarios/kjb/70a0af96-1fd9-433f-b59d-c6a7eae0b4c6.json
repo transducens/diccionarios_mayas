@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pitan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Un solo: persona, animal o cosas, plantas o dinero Unico",
+  "definitionDialect": "general",
+  "additional_text": "Med Jun pitan PS Pit",
+  "examples": [
+    {
+      "example_maya": "Jun chʼan pitan skʼajol cham Xhuan",
+      "example_spa": "Don Juan tiene solo un hijo",
+      "dialect": null
+    }
+  ],
+  "uuid": "70a0af96-1fd9-433f-b59d-c6a7eae0b4c6"
+}

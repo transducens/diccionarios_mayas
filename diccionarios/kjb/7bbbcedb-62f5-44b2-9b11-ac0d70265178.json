@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ajan ulul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Atol de elote",
+  "definitionDialect": "Spanish",
+  "additional_text": "SCL",
+  "examples": [
+    {
+      "example_maya": "Ix Ewul chi yukʼ ix ajan ulul",
+      "example_spa": "Eulalia toma atol de elote",
+      "dialect": null
+    }
+  ],
+  "uuid": "7bbbcedb-62f5-44b2-9b11-ac0d70265178"
+}

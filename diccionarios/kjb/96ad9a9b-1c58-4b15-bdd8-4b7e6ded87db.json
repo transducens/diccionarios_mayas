@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kux",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tizón",
+  "definitionDialect": "general",
+  "additional_text": "sInv Inkux, teʼ s Kux",
+  "examples": [
+    {
+      "example_maya": "Tol chi toj wi junoq inkux bʼay ix Matal",
+      "example_spa": "Voy a traer un tizón con Magdalena",
+      "dialect": null
+    }
+  ],
+  "uuid": "96ad9a9b-1c58-4b15-bdd8-4b7e6ded87db"
+}

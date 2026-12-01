@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼulkixhtaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Amontonado",
+  "definitionDialect": "General",
+  "additional_text": "Adj Sbʼulkixhtaqil p Bʼul",
+  "examples": [
+    {
+      "example_maya": "Manxa chʼenoq bʼulkixhtaq aj bʼay jun akʼaltuʼ",
+      "example_spa": "En aquel llano hay muchas piedras amontonadas",
+      "dialect": null
+    }
+  ],
+  "uuid": "efc9c029-81ba-4b87-a31b-72210688cd3c"
+}

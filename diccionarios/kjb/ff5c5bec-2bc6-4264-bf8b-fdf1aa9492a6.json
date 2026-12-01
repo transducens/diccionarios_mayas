@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼitnom",
+  "entryWordDialect": null,
+  "altEntryWord": "bʼitwom",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cantante",
+  "definitionDialect": "",
+  "additional_text": "SAgen Véase bʼitwom //Bʼitn/ vi //Bʼitwom s Bʼit",
+  "examples": [
+    {
+      "example_maya": "Inbʼitnom, naq bʼitnom, watxʼ sbʼitni naq",
+      "example_spa": "El cantante canta bonito",
+      "dialect": null
+    }
+  ],
+  "uuid": "ff5c5bec-2bc6-4264-bf8b-fdf1aa9492a6"
+}

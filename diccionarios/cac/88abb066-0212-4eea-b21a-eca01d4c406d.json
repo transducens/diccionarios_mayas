@@ -1,0 +1,23 @@
+{
+  "entryWord": "Unx",
+  "definition": "",
+  "additional_text": "NCL Clasificador para mujeres R NCL ʼUnix",
+  "examples": [
+    {
+      "example_maya": "ʼAj xʼat ʼunx Xuna?",
+      "example_spa": "A dónde se fue Juana?",
+      "dialect": null
+    },
+    {
+      "example_maya": "ʼAj ʼay ʼunx Xuna?",
+      "example_spa": "Dónde está Juana?",
+      "dialect": null
+    }
+  ],
+  "uuid": "88abb066-0212-4eea-b21a-eca01d4c406d",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

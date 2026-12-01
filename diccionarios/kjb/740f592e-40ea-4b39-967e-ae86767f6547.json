@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼeqayan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Dar libre, soltarse",
+  "definitionDialect": "Spanish",
+  "additional_text": "VI Chinbʼeqayi, bʼeqaynaq VI //Bʼeqay// T Bʼeq",
+  "examples": [
+    {
+      "example_maya": "No chej max bʼeqay el noʼ, max toj no stiaʼ",
+      "example_spa": "La bestia se soltó y se fue al río",
+      "dialect": null
+    }
+  ],
+  "uuid": "740f592e-40ea-4b39-967e-ae86767f6547"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yutxʼuʼ",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chinyutxʼuʼ, chinyutxʼwi, yutxʼbʼil, yutxʼoj",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tornear una pata de mueble",
+  "definitionDialect": "General",
+  "additional_text": "vt s Yutxʼ (Eul)",
+  "examples": [
+    {
+      "example_maya": "Naq josom te tol chi yutxʼ naq te yaqan mexha",
+      "example_spa": "El carpintero tornea las patas de la mesa",
+      "dialect": null
+    }
+  ],
+  "uuid": "23bd232e-7434-4797-8728-2f67008dd970"
+}

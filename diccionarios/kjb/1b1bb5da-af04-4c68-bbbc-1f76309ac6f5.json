@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jatzobʼtanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Molestar",
+  "definitionDialect": "Eul.",
+  "additional_text": "vt Chinjatzobʼtanej Jatz PT",
+  "examples": [
+    {
+      "example_maya": "Naq yal Lamón, chi jatzobʼtanej naq stxutx",
+      "example_spa": "Ramoncito está molestando mucho a su mamá",
+      "dialect": "Eul."
+    }
+  ],
+  "uuid": "1b1bb5da-af04-4c68-bbbc-1f76309ac6f5"
+}

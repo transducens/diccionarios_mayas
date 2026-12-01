@@ -1,0 +1,19 @@
+{
+  "entryWord": "Weltebʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "weltobʼal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Weltebʼal qʼaʼ",
+  "altEntryWordDialect2": "Sol",
+  "definition": "Abanico Soplador",
+  "definitionDialect": "Español",
+  "additional_text": "SInstr Inweltebʼal, txʼan TS //Welte// SInstrS (weltebʼal qʼaʼ) ST Wel",
+  "examples": [
+    {
+      "example_maya": "Max tzʼatoq txʼan weltebʼal",
+      "example_spa": "El soplador se quemó",
+      "dialect": null
+    }
+  ],
+  "uuid": "c8c7ad0b-2947-4631-aa61-ac02489c1503"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Atʼixhlan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estornudar",
+  "definitionDialect": "general",
+  "additional_text": "VI Chinʼatʼixhli, aqʼ atʼixhloq",
+  "examples": [
+    {
+      "example_maya": "Naq yalixh unin txʼoqxa chi atʼixhlinaq, tol ya sjolom naq",
+      "example_spa": "El niñito estornuda",
+      "dialect": null
+    }
+  ],
+  "uuid": "cd8ad780-1b9b-4b2f-96f6-88baefdeaabc"
+}

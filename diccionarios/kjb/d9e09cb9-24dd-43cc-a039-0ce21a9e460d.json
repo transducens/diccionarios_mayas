@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chembʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "chembʼalej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Inchembʼal, chʼen, teʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Telar",
+  "definitionDialect": "",
+  "additional_text": "sInstr s //Chembʼ// T Chem Mitxʼqʼabʼej",
+  "examples": [
+    {
+      "example_maya": "Cham Lolen max sman cham jun chembʼal qʼapej",
+      "example_spa": "El señor Lorenzo compró un telar",
+      "dialect": null
+    }
+  ],
+  "uuid": "d9e09cb9-24dd-43cc-a039-0ce21a9e460d"
+}

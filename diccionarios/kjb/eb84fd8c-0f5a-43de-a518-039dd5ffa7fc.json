@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ioj bʼe",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Guía",
+  "definitionDialect": "General",
+  "additional_text": "sv t I s Bʼe",
+  "examples": [
+    {
+      "example_maya": "Naq Tumaxh a naq max ok ioj bʼe",
+      "example_spa": "Tomás fue el guía",
+      "dialect": null
+    }
+  ],
+  "uuid": "eb84fd8c-0f5a-43de-a518-039dd5ffa7fc"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "Kabʼej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pasado mañana",
+  "definitionDialect": "",
+  "additional_text": "AdvT Núm Ka",
+  "examples": [
+    {
+      "example_maya": "Kabʼejto chintoj Xelajubʼ",
+      "example_spa": "Hasta pasado mañana iré a Quetzaltenango",
+      "dialect": null
+    },
+    {
+      "example_maya": "Oqxa jil kabʼej,",
+      "example_spa": "Ay nos vemos, hasta pasado mañana",
+      "dialect": null
+    }
+  ],
+  "uuid": "dbb2d6a0-ea67-4d36-96b3-0a8bd61be842"
+}

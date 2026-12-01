@@ -1,0 +1,19 @@
+{
+  "entryWord": "Maqʼom anima",
+  "entryWordDialect": null,
+  "altEntryWord": "maqʼom kam anima",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Naq",
+  "altEntryWordDialect2": null,
+  "definition": "Asesino",
+  "definitionDialect": "general",
+  "additional_text": "sAgen vt Maqʼ Anima",
+  "examples": [
+    {
+      "example_maya": "Bʼay mimeq konobʼ ay ebʼ maqʼom anima",
+      "example_spa": "En las ciudades hay asesinos",
+      "dialect": null
+    }
+  ],
+  "uuid": "792c8cba-7a93-4aa7-bcd0-b67231287b2d"
+}

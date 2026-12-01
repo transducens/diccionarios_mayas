@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pilalixh",
+  "entryWordDialect": null,
+  "altEntryWord": "Inpilalixh",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pilar, columna, horcón",
+  "definitionDialect": "General",
+  "additional_text": "sInv teʼ ss Chon pilalixh (xhon pilalixh, Sol) Solera Teʼej, yet na",
+  "examples": [
+    {
+      "example_maya": "Qʼayilxa te pilalixh yet te na",
+      "example_spa": "Los pilares de la casa ya están podridos",
+      "dialect": null
+    }
+  ],
+  "uuid": "54d0da29-d76c-459a-9d14-9ed5e2d93d70"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Katxonneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Revender",
+  "definitionDialect": "general",
+  "additional_text": "VT Chinkatxonneʼ var Katxonnej (Eul)",
+  "examples": [
+    {
+      "example_maya": "Ay mak chi katxonnen junoq sabejal chi aqʼlay bʼay",
+      "example_spa": "Hay personas que revenden algún regalo que les dan",
+      "dialect": null
+    }
+  ],
+  "uuid": "7e8ac3f2-b1b4-409f-afc4-019e1f3704c0"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yunal ambʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "Yunal wambʼal, txʼan",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Receta de medicina",
+  "definitionDialect": "General",
+  "additional_text": "scl s Un s An",
+  "examples": [
+    {
+      "example_maya": "As iʼ sat mexha yunal wambʼal",
+      "example_spa": "Andá a traer mi receta que está sobre la mesa",
+      "dialect": null
+    }
+  ],
+  "uuid": "45889160-b52a-405e-bbb5-a88a32d23f02"
+}

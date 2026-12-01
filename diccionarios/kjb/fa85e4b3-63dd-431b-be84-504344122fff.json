@@ -1,0 +1,19 @@
+{
+  "entryWord": "Wisxi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer ruido la leña verde al quemarla o alguna máquina",
+  "definitionDialect": "",
+  "additional_text": "VI Chi wisxi I //Wisx// I Wis",
+  "examples": [
+    {
+      "example_maya": "Txʼoqxa swisxi te si xol qʼaʼ",
+      "example_spa": "La leña verde hace mucho ruido en el fuego",
+      "dialect": null
+    }
+  ],
+  "uuid": "fa85e4b3-63dd-431b-be84-504344122fff"
+}

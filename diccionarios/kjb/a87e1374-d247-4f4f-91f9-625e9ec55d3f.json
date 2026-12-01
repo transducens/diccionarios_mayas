@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chakʼbʼal, chakʼbʼalej",
+  "entryWordDialect": null,
+  "altEntryWord": "Inchakʼbʼal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chʼen, te",
+  "altEntryWordDialect2": null,
+  "definition": "Martillo Mazo",
+  "definitionDialect": "general",
+  "additional_text": "SInstr T Chakʼ",
+  "examples": [
+    {
+      "example_maya": "Yet uqubʼixi max inman jun inchakʼbʼal",
+      "example_spa": "Compré un mazo hace siete días",
+      "dialect": null
+    }
+  ],
+  "uuid": "a87e1374-d247-4f4f-91f9-625e9ec55d3f"
+}

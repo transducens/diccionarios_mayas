@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mulnajil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Obra Trabajo Emplear, dar trabajo Trabajo comunal",
+  "definitionDialect": "Español",
+  "additional_text": "SInv Inmulnajil VI //Mulnaj// Aqʼ smulnajil SCL Komon mulnajil Adj Mul",
+  "examples": [
+    {
+      "example_maya": "Nani kʼam mulnajil",
+      "example_spa": "Ahora no hay trabajo",
+      "dialect": null
+    }
+  ],
+  "uuid": "2d217013-09be-491a-8b3c-e60983438f82"
+}

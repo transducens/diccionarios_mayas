@@ -1,0 +1,18 @@
+{
+  "entryWord": "Tokwali",
+  "definition": "Ojalá La =i es marca de frase final Se pierde si le sigue otro morfema en la misma frase",
+  "additional_text": "par //Tok wal// R par Tokwal",
+  "examples": [
+    {
+      "example_maya": "Tokwal tzsebʼ lajw kiyámʼtzan kʼen tumin",
+      "example_spa": "Ojalá que terminemos temprano de juntar el dinero",
+      "dialect": null
+    }
+  ],
+  "uuid": "01a4867d-5c7b-419d-9b75-55625c1cea6e",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

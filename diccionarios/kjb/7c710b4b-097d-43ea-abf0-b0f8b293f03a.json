@@ -1,0 +1,24 @@
+{
+  "entryWord": "Tzu",
+  "entryWordDialect": null,
+  "altEntryWord": "Intzu",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Animalito parecido a la cargabotija Tecomate, pumpo",
+  "definitionDialect": "general",
+  "additional_text": "SInv noʼ, teʼ s Tzu",
+  "examples": [
+    {
+      "example_maya": "Ay no tzu chi ekʼ xol akʼun",
+      "example_spa": "En el llano hay cargabotijas",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ix Xhepel ay oyebʼ stzu ix",
+      "example_spa": "Isabel tiene cinco pumpos",
+      "dialect": null
+    }
+  ],
+  "uuid": "7c710b4b-097d-43ea-abf0-b0f8b293f03a"
+}

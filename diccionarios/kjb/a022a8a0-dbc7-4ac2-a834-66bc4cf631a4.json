@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jatxan yeji",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Chinjatxbʼaʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Grande casa",
+  "definitionDialect": "general",
+  "additional_text": "P Var jatxan yayji (Eul)",
+  "examples": [
+    {
+      "example_maya": "Te miman jatxan yej na, yet cham wikan, max tzʼatoq te ewi",
+      "example_spa": "La casa grande de mi sobrino se quemó ayer",
+      "dialect": null
+    }
+  ],
+  "uuid": "a022a8a0-dbc7-4ac2-a834-66bc4cf631a4"
+}

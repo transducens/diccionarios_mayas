@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kolwajom",
+  "entryWordDialect": null,
+  "altEntryWord": "Inkolwajom, naq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Testigo Ayudante Salvador",
+  "definitionDialect": "general",
+  "additional_text": "sAgen T Kol",
+  "examples": [
+    {
+      "example_maya": "Ay ebʼ cham kolwajom chi jay wetoq yekal yin inmulnajil",
+      "example_spa": "Mañana vendrán unos ayudantes conmigo a trabajar",
+      "dialect": null
+    }
+  ],
+  "uuid": "6f33b144-7171-4cf2-a115-4c408618fc7a"
+}

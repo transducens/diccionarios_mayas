@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txonjan",
+  "entryWordDialect": null,
+  "altEntryWord": "Chintxonji",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "txonjnaq, ix txonjoq",
+  "altEntryWordDialect2": null,
+  "definition": "Vender",
+  "definitionDialect": "",
+  "additional_text": "vi //Txonj// ts Txon",
+  "examples": [
+    {
+      "example_maya": "Ix Katal lanan stxonji ix bʼay txombʼal",
+      "example_spa": "Catarina está vendiendo en el mercado",
+      "dialect": null
+    }
+  ],
+  "uuid": "11504e2c-951c-4eef-888f-389ed669703c"
+}

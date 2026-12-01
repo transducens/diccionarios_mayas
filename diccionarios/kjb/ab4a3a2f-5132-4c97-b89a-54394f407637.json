@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼitan yayji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Kʼitan yeji",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Raquítico niño o planta",
+  "definitionDialect": "",
+  "additional_text": "p Chinkʼitbʼaj ayoq p Kʼit",
+  "examples": [
+    {
+      "example_maya": "Kʼitan yayji jun unintiʼ, yuj ilyaʼ",
+      "example_spa": "Este niño es muy raquítico por la enfermedad",
+      "dialect": null
+    }
+  ],
+  "uuid": "ab4a3a2f-5132-4c97-b89a-54394f407637"
+}

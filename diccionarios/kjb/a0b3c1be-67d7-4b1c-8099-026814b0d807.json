@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xoymoji",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Encorvarse",
+  "definitionDialect": "general",
+  "additional_text": "vi Chi xoymoji var Xoyloji PT Xoy",
+  "examples": [
+    {
+      "example_maya": "Max xoymoji ok slasu no chej yin ste",
+      "example_spa": "El lazo de la bestia se encorvó con la estaca",
+      "dialect": null
+    }
+  ],
+  "uuid": "a0b3c1be-67d7-4b1c-8099-026814b0d807"
+}

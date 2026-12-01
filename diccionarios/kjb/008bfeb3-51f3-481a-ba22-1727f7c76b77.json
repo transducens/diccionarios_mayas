@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xhaquʼ, xhaquʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "SaQuʼ",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Palabra para amansar al marrano al ponerle el lazo",
+  "definitionDialect": "",
+  "additional_text": "Al Sinón",
+  "examples": [
+    {
+      "example_maya": "Xhaqu, xhaqu xhi ix Malin bʼay no txitam chi yaon ok ix lasual noʼ",
+      "example_spa": "María amansa al marrano para ponerle el lazo",
+      "dialect": null
+    }
+  ],
+  "uuid": "008bfeb3-51f3-481a-ba22-1727f7c76b77"
+}

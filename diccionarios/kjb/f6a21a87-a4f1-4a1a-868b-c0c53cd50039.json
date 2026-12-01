@@ -1,0 +1,19 @@
+{
+  "entryWord": "Choymoji",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Aflojarse",
+  "definitionDialect": "general",
+  "additional_text": "vi Chi choymoji vi //Choymoj// p Choy",
+  "examples": [
+    {
+      "example_maya": "Max choymoj spixil ste no txitam",
+      "example_spa": "El amarre de la puerta del corral del marrano ya se aflojó",
+      "dialect": null
+    }
+  ],
+  "uuid": "f6a21a87-a4f1-4a1a-868b-c0c53cd50039"
+}

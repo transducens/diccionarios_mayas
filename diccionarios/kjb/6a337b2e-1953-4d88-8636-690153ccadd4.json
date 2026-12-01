@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼesan eloq",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Aislado",
+  "definitionDialect": "General",
+  "additional_text": "P Chi el bʼesanoq Var pojan eloq t Bʼes",
+  "examples": [
+    {
+      "example_maya": "Jun winaqti bʼesan el koxol",
+      "example_spa": "Ese hombre está aislado de nosotros",
+      "dialect": null
+    }
+  ],
+  "uuid": "6a337b2e-1953-4d88-8636-690153ccadd4"
+}

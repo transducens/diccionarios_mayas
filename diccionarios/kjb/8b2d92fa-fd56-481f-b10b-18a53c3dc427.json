@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼeykʼulnej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Bʼeykʼulnebʼil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Chinbʼeykʼulnej bʼeykʼulneʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Juzgarse, autoexaminarse",
+  "definitionDialect": "General",
+  "additional_text": "vt vt //Bʼeykʼulne// t Bʼe s Kʼul",
+  "examples": [
+    {
+      "example_maya": "Naq Matin max bʼeykʼulnejbʼa naq, yel aton naq ay smul",
+      "example_spa": "Mateo se juzgó y sí tiene la culpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "8b2d92fa-fd56-481f-b10b-18a53c3dc427"
+}

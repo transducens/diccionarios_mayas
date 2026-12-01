@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mulnajan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Trabajar Compañero de trabajo",
+  "definitionDialect": "Español",
+  "additional_text": "VI Chinmulnaji, mulnajnaq, aqʼ mulnajoq VI //Mulnaj// sc Yet mulnajwomal",
+  "examples": [
+    {
+      "example_maya": "Cham inmam lanan smulnaji",
+      "example_spa": "Mi papá está trabajando",
+      "dialect": null
+    }
+  ],
+  "uuid": "737f6080-ab90-4431-978f-aa6113d73dd4"
+}

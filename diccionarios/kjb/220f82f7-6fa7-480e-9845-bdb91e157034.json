@@ -1,0 +1,19 @@
+{
+  "entryWord": "Japxi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer ruido al lamer, o al tomar algo como perro o marrano",
+  "definitionDialect": "Español",
+  "additional_text": "vi Chi japxi t Jap",
+  "examples": [
+    {
+      "example_maya": "Chi japxi no aytoq yukʼa no txitam",
+      "example_spa": "El perro hace ruido al tomarse el agua de masa del cerdo",
+      "dialect": null
+    }
+  ],
+  "uuid": "220f82f7-6fa7-480e-9845-bdb91e157034"
+}

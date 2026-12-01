@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chemteneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Chemtenej",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Entablar Hacer tablas",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "vt Chinchemteneʼ Var",
+  "examples": [
+    {
+      "example_maya": "Yekal chinchemtene ok yich inna",
+      "example_spa": "Mañana voy a entablar mi casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "b47339e9-bf27-452b-80ea-f21bc6fc3ac4"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txanani",
+  "entryWordDialect": null,
+  "altEntryWord": "txinini",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ser sonoro",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "VAfc Chi txanani sinón PT Txan",
+  "examples": [
+    {
+      "example_maya": "Toxa kʼal chi txanani yul snuqʼ te txintxin",
+      "example_spa": "La guitarra es muy sonora",
+      "dialect": null
+    }
+  ],
+  "uuid": "f4167c6b-6884-489a-9931-74e73a6e8e2c"
+}

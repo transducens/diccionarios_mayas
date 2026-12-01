@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼaqʼsatej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ojo",
+  "definitionDialect": "Español",
+  "additional_text": "sos Inbʼaqʼsat s Bʼaqʼ s Sat Mimanilej",
+  "examples": [
+    {
+      "example_maya": "Max toj jun us yul inbʼaqʼsat",
+      "example_spa": "Me entró un mosquito en el ojo",
+      "dialect": null
+    }
+  ],
+  "uuid": "cc21edb2-a7cd-4509-ac70-b54e837ec871"
+}

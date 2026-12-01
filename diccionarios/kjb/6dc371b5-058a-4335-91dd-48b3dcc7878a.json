@@ -1,0 +1,19 @@
+{
+  "entryWord": "Sekbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "qʼuchbʼal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tinajón para guardar agua",
+  "definitionDialect": "esp",
+  "additional_text": "sInstr Insekbʼal, txʼotxʼ Sinón VT Sek Xij, txʼotxʼej",
+  "examples": [
+    {
+      "example_maya": "Mayal poj txʼotxʼ sekbʼal yuj no txʼiʼ",
+      "example_spa": "El perro quebró la olla para guardar agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "6dc371b5-058a-4335-91dd-48b3dcc7878a"
+}

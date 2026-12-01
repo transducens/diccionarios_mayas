@@ -1,0 +1,19 @@
+{
+  "entryWord": "A",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Indicador de 3a persona",
+  "definitionDialect": "",
+  "additional_text": "Part",
+  "examples": [
+    {
+      "example_maya": "A naq unintuʼ maxloon aytoq an istiʼ",
+      "example_spa": "Ese niño fue el que se comió esta papa",
+      "dialect": null
+    }
+  ],
+  "uuid": "c98ba678-7016-4f6d-bf39-21d6136d6cb7"
+}

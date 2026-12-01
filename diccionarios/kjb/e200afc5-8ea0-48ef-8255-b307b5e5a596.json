@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yip",
+  "entryWordDialect": null,
+  "altEntryWord": "Wip",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Yipejal",
+  "altEntryWordDialect2": null,
+  "definition": "Valor, fuerza Capacidad, fuerza",
+  "definitionDialect": "general",
+  "additional_text": "SOS del niño var Ipej s Ip",
+  "examples": [
+    {
+      "example_maya": "Yetoq yip naq unin max qʼaj junteʼ",
+      "example_spa": "El palo se quebró con la fuerza",
+      "dialect": null
+    }
+  ],
+  "uuid": "e200afc5-8ea0-48ef-8255-b307b5e5a596"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼ-aaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Partícula que se usa al negar alguna cosa",
+  "definitionDialect": "General",
+  "additional_text": "Neg",
+  "examples": [
+    {
+      "example_maya": "Aqʼ junoqxa inpat; tzʼ-aaj, kʼamxa ixim",
+      "example_spa": "Regalame otra tortilla, ya no hay",
+      "dialect": null
+    }
+  ],
+  "uuid": "be436709-c5ff-4df3-871e-7d1ce9fd14b1"
+}

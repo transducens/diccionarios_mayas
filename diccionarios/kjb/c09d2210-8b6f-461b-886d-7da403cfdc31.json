@@ -1,0 +1,19 @@
+{
+  "entryWord": "chinbʼalnewi",
+  "entryWordDialect": null,
+  "altEntryWord": "Bʼalneʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "Bʼalnej",
+  "altEntryWordDialect2": "Eul",
+  "definition": "Hechizar Embrujar, brujear",
+  "definitionDialect": "Español",
+  "additional_text": "vt //Bʼalne// T Bʼal vt Var",
+  "examples": [
+    {
+      "example_maya": "A jun yabʼil no inchejti kʼam chi watxʼji, teqan tol ay mak max bʼalneni",
+      "example_spa": "Este mal que tiene mi bestia no se cura, quizás alguien lo hechizó",
+      "dialect": null
+    }
+  ],
+  "uuid": "c09d2210-8b6f-461b-886d-7da403cfdc31"
+}

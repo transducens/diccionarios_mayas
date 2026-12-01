@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaqkʼulej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Disentería",
+  "definitionDialect": "Spanish",
+  "additional_text": "sms Cham Kaq Kʼul Ilyaʼ",
+  "examples": [
+    {
+      "example_maya": "Naq unin yaʼay naq yuj cham kaqkʼulej",
+      "example_spa": "El niño está enfermo de disentería",
+      "dialect": null
+    }
+  ],
+  "uuid": "f4267aa7-6a48-4560-8544-ef20c8896f0e"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzinil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sonido que produce una moneda al caer o cosa pequeña de metal u otro material sonoro",
+  "definitionDialect": "",
+  "additional_text": "Onomat PT Tzin",
+  "examples": [
+    {
+      "example_maya": "Tzinil, tzinil xhi ebʼ cham kanalwom",
+      "example_spa": "Los bailadores suenan sus chinchines",
+      "dialect": null
+    }
+  ],
+  "uuid": "b8193bfd-e1a6-4269-9e0d-704cda98f3d4"
+}

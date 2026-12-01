@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jule, jule, jule",
+  "entryWordDialect": null,
+  "altEntryWord": "kule, kule, kule",
+  "altEntryWordDialect": "(Eul)",
+  "altEntryWord2": "ule, ule, ule",
+  "altEntryWordDialect2": null,
+  "definition": "(palabra para hostigar a perros)",
+  "definitionDialect": "general",
+  "additional_text": "ATec Jule, jule Var Jul",
+  "examples": [
+    {
+      "example_maya": "Jule, jule, xhi cham winaq bʼay stxʼiʼ",
+      "example_spa": "El señor hostigó a su perro",
+      "dialect": null
+    }
+  ],
+  "uuid": "cf6c4d33-ee8e-456f-bd19-52acf7e3c6d3"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "Kʼabʼanyayji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Kʼabʼanyeji",
+  "altEntryWordDialect": "SoL",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Boca abierta (que se tiene abierta o que está muy distraído) Bocudo",
+  "definitionDialect": "general",
+  "additional_text": "p Chinkʼabʼbʼaj ajoq, chi aj kʼabʼanoq p Kʼabʼ",
+  "examples": [
+    {
+      "example_maya": "Yobʼ kawxi jun xijtiʼ, kʼabʼan yayji stiʼ",
+      "example_spa": "Esta olla está muy bocuda",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kʼabʼan aj stiʼ",
+      "example_spa": "Boca abierta para arriba",
+      "dialect": null
+    }
+  ],
+  "uuid": "82d6c9d6-fca8-4c2f-a6f0-e91a791cb736"
+}

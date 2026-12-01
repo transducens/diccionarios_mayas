@@ -1,0 +1,19 @@
+{
+  "entryWord": "Malaj",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Finca, costa",
+  "definitionDialect": "",
+  "additional_text": "sInv Inmalaj, txʼotxʼ",
+  "examples": [
+    {
+      "example_maya": "Junabʼi max inbʼet malaj",
+      "example_spa": "El año pasado fui a la finca",
+      "dialect": null
+    }
+  ],
+  "uuid": "d8d5de14-ae48-441b-acfd-08c83bc9b3d5"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "Matzʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Caspa Tamo, pelusa Diversión",
+  "definitionDialect": "general",
+  "additional_text": "SInv Inmatzʼ, noʼ s Matzʼ Tzʼil",
+  "examples": [
+    {
+      "example_maya": "Ayinti xiwilxa inmatzʼ",
+      "example_spa": "Yo tengo mucha caspa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaytaq ay qʼin xiwilxa matzʼ",
+      "example_spa": "En las fiestas hay mucha diversión",
+      "dialect": null
+    }
+  ],
+  "uuid": "48dc0b9f-179a-4524-8599-339a5f07e80f"
+}

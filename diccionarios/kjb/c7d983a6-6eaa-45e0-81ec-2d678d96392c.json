@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼanlej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Qʼanleʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Preguntar Preguntar a",
+  "definitionDialect": "General",
+  "additional_text": "VT Chingʼanlej, qʼanlebʼil //Qʼanle// VTDir Qʼanlej eloq Sinón abʼej VT Qʼan",
+  "examples": [
+    {
+      "example_maya": "Max toj qʼanlej ix unin bʼay ix Katal",
+      "example_spa": "La niña se fue a preguntarle a Catarina",
+      "dialect": null
+    }
+  ],
+  "uuid": "c7d983a6-6eaa-45e0-81ec-2d678d96392c"
+}

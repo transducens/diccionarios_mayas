@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼeyi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Caminar Avanzar un trabajo",
+  "definitionDialect": "General",
+  "additional_text": "VI Chinbʼeyi, chi bʼeyi VI //Bʼey// t Bʼe",
+  "examples": [
+    {
+      "example_maya": "No chej kʼam chi yal skʼul no chi bʼeyi",
+      "example_spa": "El caballo no quiere caminar rápido",
+      "dialect": null
+    }
+  ],
+  "uuid": "fe2ee422-700b-4a69-aad8-0d534b79cc28"
+}

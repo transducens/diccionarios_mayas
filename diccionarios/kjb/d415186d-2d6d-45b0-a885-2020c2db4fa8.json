@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jatxlabʼi",
+  "entryWordDialect": null,
+  "altEntryWord": "Chonjatxlabʼi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rascar mucho la cabeza, el cuerpo, etc",
+  "definitionDialect": "general",
+  "additional_text": "VI //Jatxlabʼ// P Jatx",
+  "examples": [
+    {
+      "example_maya": "Ay kakʼon txʼi chi jatxlabʼi ok sti na",
+      "example_spa": "Dos perros están rascando la puerta",
+      "dialect": null
+    }
+  ],
+  "uuid": "d415186d-2d6d-45b0-a885-2020c2db4fa8"
+}

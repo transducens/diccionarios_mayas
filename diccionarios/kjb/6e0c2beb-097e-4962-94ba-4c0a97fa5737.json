@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chayich",
+  "entryWordDialect": null,
+  "altEntryWord": "chaich",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Colgado: racimo pequeño",
+  "definitionDialect": "Spanish",
+  "additional_text": "Adj Adj //Chayich// var P Chay",
+  "examples": [
+    {
+      "example_maya": "Xiwil chayich keneya bʼay sna cham Xhunik",
+      "example_spa": "Hay muchos racimos pequeños de guineos en la casa del señor Juan",
+      "dialect": null
+    }
+  ],
+  "uuid": "6e0c2beb-097e-4962-94ba-4c0a97fa5737"
+}

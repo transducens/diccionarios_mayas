@@ -1,0 +1,19 @@
+{
+  "entryWord": "Maqtzani",
+  "entryWordDialect": null,
+  "altEntryWord": "Maqtzan",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ahogar Tener la nariz tapada",
+  "definitionDialect": "Español",
+  "additional_text": "VI Chinmaqtzani, maqtzannaq, maqʼtzanoq I Maq VTP",
+  "examples": [
+    {
+      "example_maya": "Naq unin max maqtzan naq",
+      "example_spa": "El niño se ahogó",
+      "dialect": null
+    }
+  ],
+  "uuid": "8f8ed01b-dcb2-4182-8803-00a417c7111d"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tonton",
+  "entryWordDialect": null,
+  "altEntryWord": "chulpop",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": "Ton",
+  "altEntryWordDialect2": null,
+  "definition": "Tecolote",
+  "definitionDialect": "Spanish",
+  "additional_text": "sInv (Eul) Intonton, noʼ Sinón chulpop (Eul) ls Ton Tzʼikin, noʼ",
+  "examples": [
+    {
+      "example_maya": "Ay jun tonton chi oqʼ yin taj",
+      "example_spa": "Un tecolote canta en el pino",
+      "dialect": null
+    }
+  ],
+  "uuid": "dadc55de-ecb1-4488-adab-eca08456aa2b"
+}

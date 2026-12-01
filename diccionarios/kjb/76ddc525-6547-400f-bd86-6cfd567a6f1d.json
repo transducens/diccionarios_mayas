@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzoq",
+  "entryWordDialect": null,
+  "altEntryWord": "Noʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Tzoq",
+  "altEntryWordDialect2": null,
+  "definition": "Choconox negro (gusano)",
+  "definitionDialect": "General",
+  "additional_text": "s STP",
+  "examples": [
+    {
+      "example_maya": "No tzoq, lanan sloon no an ubʼal",
+      "example_spa": "El choconox negro se está comiendo el frijol",
+      "dialect": null
+    }
+  ],
+  "uuid": "76ddc525-6547-400f-bd86-6cfd567a6f1d"
+}

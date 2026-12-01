@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chulbʼejal sikʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "chulbʼejal chitan",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cigarro hecho a mano Cigarro hecho de papel amarillo o tusa",
+  "definitionDialect": "spa",
+  "additional_text": "SInv",
+  "examples": [
+    {
+      "example_maya": "Nikol, as man ox kʼetanaq inchulbʼejal sikʼ",
+      "example_spa": "Nicolás andá a comprarme tres cigarros hechos a mano",
+      "dialect": null
+    }
+  ],
+  "uuid": "53589a29-2ade-473a-ac4a-f041fc95a16f"
+}

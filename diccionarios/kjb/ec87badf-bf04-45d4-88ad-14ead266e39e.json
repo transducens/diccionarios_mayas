@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼupbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "Inkʼupbʼal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chʼen",
+  "altEntryWordDialect2": null,
+  "definition": "Cuchillo Navaja Sierras",
+  "definitionDialect": "",
+  "additional_text": "SInstr v Kʼup",
+  "examples": [
+    {
+      "example_maya": "¿Bʼaytal ay inkʼupbʼal chi bʼej?",
+      "example_spa": "¿Dónde está mi cuchillo para la carne?",
+      "dialect": null
+    }
+  ],
+  "uuid": "ec87badf-bf04-45d4-88ad-14ead266e39e"
+}

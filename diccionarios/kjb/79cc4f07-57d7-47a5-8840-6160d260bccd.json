@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txuqʼxi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer ruido un líquido en el estómago o en un trasto Tener hipo",
+  "definitionDialect": "Español",
+  "additional_text": "vi Chi txuqʼxi Txuqʼ",
+  "examples": [
+    {
+      "example_maya": "Txʼoqxa chi txuqʼxi naq unin yuj stxuqʼubʼ",
+      "example_spa": "El niño tiene mucho hipo",
+      "dialect": null
+    }
+  ],
+  "uuid": "79cc4f07-57d7-47a5-8840-6160d260bccd"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kepepi",
+  "entryWordDialect": null,
+  "altEntryWord": "Kepepi toji",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Regarse un líquido espeso sobre algo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vAfec Kep",
+  "examples": [
+    {
+      "example_maya": "Max ay seknaj ixim ulul yibʼan txʼan un kepepi stoj ixim",
+      "example_spa": "El atol espeso se regó sobre el libro",
+      "dialect": null
+    }
+  ],
+  "uuid": "2788e251-1cfc-4382-bee8-6350ac6b3395"
+}

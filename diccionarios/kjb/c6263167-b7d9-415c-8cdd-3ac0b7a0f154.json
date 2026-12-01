@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mojbʼaj",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Mojbʼaʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Unirse Casarse",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "vt Chinmojbʼaj, mojnebʼil Sinón juninej (Eul) PT Moj",
+  "examples": [
+    {
+      "example_maya": "Achʼejxa naq inkʼajol, oq inmojbʼaj naqʼ yetoq ix Xhuwin",
+      "example_spa": "Mi hijo ya está joven, lo casaré con Juana",
+      "dialect": null
+    }
+  ],
+  "uuid": "c6263167-b7d9-415c-8cdd-3ac0b7a0f154"
+}

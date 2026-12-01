@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼaqʼin?, bʼaqʼini?",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "¿Cuándo?",
+  "definitionDialect": "Español",
+  "additional_text": "AdvT Neg Kʼam bʼaqʼin Nunca, jamás s Bʼaqʼ",
+  "examples": [
+    {
+      "example_maya": "¿Cha bʼaqʼini max ach jay chinabʼjul?",
+      "example_spa": "¿Cuándo regresaste de Huehuetenango?",
+      "dialect": null
+    }
+  ],
+  "uuid": "2249fa6d-896e-45cf-9f3f-fea791952ce0"
+}

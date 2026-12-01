@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yoktil",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Inyoktil,",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "noʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Hongo morado",
+  "definitionDialect": "General",
+  "additional_text": "SInv",
+  "examples": [
+    {
+      "example_maya": "Xiwil no yoktil yichlaq ji",
+      "example_spa": "Entre los encinos hay muchos hongos morados",
+      "dialect": null
+    }
+  ],
+  "uuid": "fb0dc1ec-67f0-441a-a5b5-9b64a75e172a"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Sataqtoq",
+  "entryWordDialect": null,
+  "altEntryWord": "yajtoqtuʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Porvenir, futuro",
+  "definitionDialect": "",
+  "additional_text": "AdvT Insataqtoq sinón SSP Sat",
+  "examples": [
+    {
+      "example_maya": "Man jojtaqoq tzet oq jay sataqtoqtiʼ",
+      "example_spa": "No sabemos que habrá en el futuro",
+      "dialect": null
+    }
+  ],
+  "uuid": "ceb6164e-c137-4870-91d1-e9cc9c3737b2"
+}

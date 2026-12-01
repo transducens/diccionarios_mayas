@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ukʼis",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Piojo",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "SInv Wukʼis, noʼ ST Ukʼ var Ukʼ",
+  "examples": [
+    {
+      "example_maya": "Ay no ukʼis xol sxil ix unin",
+      "example_spa": "La niña tiene piojos",
+      "dialect": null
+    }
+  ],
+  "uuid": "eab3041c-85b1-4e54-aa41-1566888ce6fc"
+}

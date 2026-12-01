@@ -1,0 +1,19 @@
+{
+  "entryWord": "Janxi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer ruido fuerte como de tablas o azadón",
+  "definitionDialect": "general",
+  "additional_text": "vi Chi janxi t //Janx// p Jan",
+  "examples": [
+    {
+      "example_maya": "Naq josomteʼ chi janxi naq bʼay sna",
+      "example_spa": "El carpintero hace ruido al trabajar en su casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "7662d7a9-82ca-4d90-a17e-deb8ad8663e6"
+}

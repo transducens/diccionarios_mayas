@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tochan yayji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Tochan yeji",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "Chintochbʼaj",
+  "altEntryWordDialect2": null,
+  "definition": "Ordinario, mal hecho como casa, morral, capixay o mueble Larga o grande: ropa",
+  "definitionDialect": "General",
+  "additional_text": "P Chintochbʼaj, chi tochayi, chi aj tochanoq P Toch",
+  "examples": [
+    {
+      "example_maya": "Tochan yayji max yun no inropil",
+      "example_spa": "Mi capixay quedó mal hecho",
+      "dialect": null
+    }
+  ],
+  "uuid": "c879ae1d-48ec-4670-b61d-d281715a7158"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yoqech",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tenamazte, tenamaste",
+  "definitionDialect": "Español",
+  "additional_text": "sinv Inyoqech, chʼen, txʼotxʼ s Yoqech",
+  "examples": [
+    {
+      "example_maya": "Max poj chʼen yoqech",
+      "example_spa": "El tenamaste se quebró",
+      "dialect": null
+    }
+  ],
+  "uuid": "b644822a-7bca-4ecf-b57c-c528785e7b47"
+}

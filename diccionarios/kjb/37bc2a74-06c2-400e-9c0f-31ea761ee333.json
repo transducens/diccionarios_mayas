@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼeper",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Bizco",
+  "definitionDialect": "General",
+  "additional_text": "P Tzʼepin Var:",
+  "examples": [
+    {
+      "example_maya": "Tzʼeper jun kalnelti tol yaljubʼ",
+      "example_spa": "Esta oveja es bizca de nacimiento",
+      "dialect": null
+    }
+  ],
+  "uuid": "37bc2a74-06c2-400e-9c0f-31ea761ee333"
+}

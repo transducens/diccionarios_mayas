@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼeyxi",
+  "entryWordDialect": null,
+  "altEntryWord": "Chi tzʼeyxi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Caminar de un lado a otro, como los patos Cogear",
+  "definitionDialect": "general",
+  "additional_text": "vi //Tzʼeyx// PTI Tzʼey",
+  "examples": [
+    {
+      "example_maya": "Jun intxʼiʼ, chi tzʼeyxi sbʼeyi",
+      "example_spa": "Mi perro cogea para caminar",
+      "dialect": null
+    }
+  ],
+  "uuid": "6eb8ddcb-420a-4fbd-b0e4-8d1f50f38fbd"
+}

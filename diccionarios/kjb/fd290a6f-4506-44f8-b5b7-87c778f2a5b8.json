@@ -1,0 +1,19 @@
+{
+  "entryWord": "Janoqxa",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Más, otros, otras",
+  "definitionDialect": "general",
+  "additional_text": "Part",
+  "examples": [
+    {
+      "example_maya": "Tumaxh, txon janoqxa inchemteʼ",
+      "example_spa": "Tomás, vendeme otras tablas",
+      "dialect": null
+    }
+  ],
+  "uuid": "fd290a6f-4506-44f8-b5b7-87c778f2a5b8"
+}

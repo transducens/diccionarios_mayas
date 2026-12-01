@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tap",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mes del calendario agrícola o correspondiente a febrero, contiene veinte días",
+  "definitionDialect": "",
+  "additional_text": "s Cham s Tap",
+  "examples": [
+    {
+      "example_maya": "Yul tap max waw janikʼ wawal",
+      "example_spa": "En este mes agrícola maya, sembré otro poco de milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "5d5ef718-ea24-4baa-b23d-59257a1661a0"
+}

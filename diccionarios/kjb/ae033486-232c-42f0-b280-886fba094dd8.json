@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼewan yayji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Qʼewan yeji",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gorda: persona",
+  "definitionDialect": "Q'ew.",
+  "additional_text": "P Chi ay qʼewanoq P",
+  "examples": [
+    {
+      "example_maya": "Wal jun ix qʼopoj, toxa kʼal qʼewan yayji ix",
+      "example_spa": "La joven está muy gorda",
+      "dialect": null
+    }
+  ],
+  "uuid": "ae033486-232c-42f0-b280-886fba094dd8"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Laqʼlejbʼail",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Abrazo",
+  "definitionDialect": "General",
+  "additional_text": "SR VT Laqʼ SR Bʼa",
+  "examples": [
+    {
+      "example_maya": "Ay laqʼlejbʼail yet kʼexwal",
+      "example_spa": "Para el año nuevo hay muchos abrazos",
+      "dialect": null
+    }
+  ],
+  "uuid": "f9808004-70e6-40fe-b77e-f3031d87bcbc"
+}

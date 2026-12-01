@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼup",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pluma larga Soplador hecho de plumas largas del chompipe",
+  "definitionDialect": "General",
+  "additional_text": "sInv Intzʼup, noʼ Sinón Xil PTS Tzʼup",
+  "examples": [
+    {
+      "example_maya": "Xiwil no mimeq tzʼup xol qʼalem",
+      "example_spa": "En la basura hay muchas plumas largas",
+      "dialect": null
+    }
+  ],
+  "uuid": "7bca4afe-ed42-4a83-b4da-9b6812bcf11c"
+}

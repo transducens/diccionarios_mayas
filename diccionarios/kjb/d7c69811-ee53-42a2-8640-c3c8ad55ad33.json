@@ -1,0 +1,32 @@
+{
+  "entryWord": "Joxan ayoq",
+  "entryWordDialect": null,
+  "altEntryWord": "Joxkixhtaq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Kawjoxinaq",
+  "altEntryWordDialect2": null,
+  "definition": [
+    {
+      "text": "Amontonado, regado, como leña mazorca o granos",
+      "dialect": "Eul."
+    },
+    {
+      "text": "Muchos montones de leña",
+      "dialect": "general"
+    },
+    {
+      "text": "Dura: tierra para raspar con azadón",
+      "dialect": "general"
+    }
+  ],
+  "definitionDialect": "general",
+  "additional_text": "pd Chinjoxbʼaj ayoq (chinjoxbʼa ayoq Sol), chi joxayi, chi ay joxanoq ppl Adj Jox",
+  "examples": [
+    {
+      "example_maya": "Te siʼ joxan ay amaqʼ lanan staq teʼ",
+      "example_spa": "El montón de leña se está secando en el patio",
+      "dialect": "Eul."
+    }
+  ],
+  "uuid": "d7c69811-ee53-42a2-8640-c3c8ad55ad33"
+}

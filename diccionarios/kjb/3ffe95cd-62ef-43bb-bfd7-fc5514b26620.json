@@ -1,0 +1,24 @@
+{
+  "entryWord": "Chemej ayoq",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Aplastar cosas en el suelo",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "vtd Chinchemej ayoq, chemebʼil ayoq t //Cheme// (Eul) t Chem",
+  "examples": [
+    {
+      "example_maya": "Naq unin max chemej ay naq txʼan wonitej yetoq sqʼabʼ",
+      "example_spa": "El niño aplastó el sombrero con su mano",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chemej ay paqʼanoq",
+      "example_spa": "Aplastar en el suelo para que no se mueva",
+      "dialect": null
+    }
+  ],
+  "uuid": "3ffe95cd-62ef-43bb-bfd7-fc5514b26620"
+}

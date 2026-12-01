@@ -1,0 +1,19 @@
+{
+  "entryWord": "Saltxʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Bejuco silvestre",
+  "definitionDialect": "",
+  "additional_text": "sc Insaltxʼan, an, txʼan s Sal s Txʼan",
+  "examples": [
+    {
+      "example_maya": "Xiwil txʼan saltxʼan xol eltzabʼ",
+      "example_spa": "En el matorral hay muchos bejucos silvestres",
+      "dialect": null
+    }
+  ],
+  "uuid": "a0c25edc-6613-4ee4-a623-395baa0c8304"
+}

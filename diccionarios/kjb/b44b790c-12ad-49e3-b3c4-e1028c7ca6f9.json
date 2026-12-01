@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼeyqʼabʼ",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Jun tzʼeyqʼabʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Medio puño",
+  "definitionDialect": "general",
+  "additional_text": "MedL var Bʼetxqʼabʼ Tzʼey",
+  "examples": [
+    {
+      "example_maya": "Cha Matin saʼ chʼan junoq tzʼeyqʼabʼ winat itaj",
+      "example_spa": "Mateo regalame un medio puño de semilla de verduras",
+      "dialect": null
+    }
+  ],
+  "uuid": "b44b790c-12ad-49e3-b3c4-e1028c7ca6f9"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Motx",
+  "entryWordDialect": null,
+  "altEntryWord": "Wajbʼal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Canasto",
+  "definitionDialect": "",
+  "additional_text": "sInv Inmotx, smotxal, teʼ Var Wajbʼal s Motx xuk",
+  "examples": [
+    {
+      "example_maya": "Ix Malin max man ix jun smiman motx",
+      "example_spa": "María compró un canasto grande",
+      "dialect": null
+    }
+  ],
+  "uuid": "f9fd21ae-c79d-44c0-8398-34a376fd3dc5"
+}

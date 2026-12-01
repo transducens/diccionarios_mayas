@@ -1,0 +1,19 @@
+{
+  "entryWord": "Matzʼeʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Matzʼej",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Divertirse Mirar por divertirse",
+  "definitionDialect": "general",
+  "additional_text": "VT Chinmatzʼeʼ Var",
+  "examples": [
+    {
+      "example_maya": "Yobʼ chi komatzʼe sat kʼu, chi kʼay kosat yuj",
+      "example_spa": "No es bueno mirar el sol, nos daña la vista",
+      "dialect": null
+    }
+  ],
+  "uuid": "064381ff-5a8f-4f61-ab4a-b1df99818b78"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xhereri yekʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Andar persona o animales enfermo Caminar un bolo",
+  "definitionDialect": "general",
+  "additional_text": "VAfc Chinʼekʼ xhereroq PT Xher",
+  "examples": [
+    {
+      "example_maya": "Xhereri yekʼ jun tzʼon akʼatx sti na",
+      "example_spa": "El chompipe enfermo anda en el corredor",
+      "dialect": null
+    }
+  ],
+  "uuid": "0caed9f2-926c-4087-85d4-2bb537fc5acf"
+}

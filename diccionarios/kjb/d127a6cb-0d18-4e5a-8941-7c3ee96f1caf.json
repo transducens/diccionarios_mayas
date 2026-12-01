@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pelaxh",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pera",
+  "definitionDialect": "Spanish",
+  "additional_text": "sInv Inpelaxh, teʼ Teʼej",
+  "examples": [
+    {
+      "example_maya": "Ebʼ naq unin lanan sloon ebʼ naq te pelaxh",
+      "example_spa": "Los niños están comiendo peras",
+      "dialect": null
+    }
+  ],
+  "uuid": "d127a6cb-0d18-4e5a-8941-7c3ee96f1caf"
+}

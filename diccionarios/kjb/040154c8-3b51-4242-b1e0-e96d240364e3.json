@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼeqtisinaq",
+  "entryWordDialect": null,
+  "altEntryWord": "Chi qʼeqtisiloq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "muy negro",
+  "definitionDialect": "general",
+  "additional_text": "Adj l //Qʼeqtisi// TP Qʼe",
+  "examples": [
+    {
+      "example_maya": "El comal está muy negro por el humo",
+      "example_spa": "El comal está muy negro por el humo",
+      "dialect": null
+    }
+  ],
+  "uuid": "040154c8-3b51-4242-b1e0-e96d240364e3"
+}

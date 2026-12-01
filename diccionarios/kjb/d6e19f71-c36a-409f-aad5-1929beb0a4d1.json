@@ -1,0 +1,19 @@
+{
+  "entryWord": "Joy",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tol Tortillera echa de tol",
+  "definitionDialect": "general",
+  "additional_text": "sinv Injoy, teʼ s Joy",
+  "examples": [
+    {
+      "example_maya": "Ix Ewul ay jun sjoy ix",
+      "example_spa": "Eulalia tiene un tol",
+      "dialect": null
+    }
+  ],
+  "uuid": "d6e19f71-c36a-409f-aad5-1929beb0a4d1"
+}

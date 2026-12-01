@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pujinaq",
+  "entryWordDialect": null,
+  "altEntryWord": "Arrebol",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Kaqpujinaq",
+  "altEntryWordDialect2": null,
+  "definition": "Arrebol Rojo arrebol, como celajes",
+  "definitionDialect": "Spanish",
+  "additional_text": "Adj Adj",
+  "examples": [
+    {
+      "example_maya": "Toxa kʼal kaqpujinaq yili asun stoj kʼu",
+      "example_spa": "El arrebol es muy bonito al ocultarse el sol",
+      "dialect": null
+    }
+  ],
+  "uuid": "6536b363-954d-449b-9b06-4d4a905b6c41"
+}

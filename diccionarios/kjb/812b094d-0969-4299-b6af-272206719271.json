@@ -1,0 +1,19 @@
+{
+  "entryWord": "Moylabʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Nublarse la vista",
+  "definitionDialect": "general",
+  "additional_text": "vi Chi moylabʼi //Moylabʼ// vt Moy",
+  "examples": [
+    {
+      "example_maya": "Chi moylabʼi yul insat yuj kʼu",
+      "example_spa": "Se me nubla la vista por el sol",
+      "dialect": null
+    }
+  ],
+  "uuid": "812b094d-0969-4299-b6af-272206719271"
+}

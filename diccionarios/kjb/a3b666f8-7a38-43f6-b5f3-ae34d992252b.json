@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tut",
+  "entryWordDialect": null,
+  "altEntryWord": "tziapʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Suyacal",
+  "definitionDialect": "General",
+  "additional_text": "SInv Intut, txʼan (zoyate=palma) Coment Palabra muy antigua Sinón",
+  "examples": [
+    {
+      "example_maya": "Max tzʼatoq txʼan tut",
+      "example_spa": "El suyacal se quemó",
+      "dialect": null
+    }
+  ],
+  "uuid": "a3b666f8-7a38-43f6-b5f3-ae34d992252b"
+}

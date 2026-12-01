@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xh, xh",
+  "entryWordDialect": null,
+  "altEntryWord": "Sh, sh",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Xhii, xhii",
+  "altEntryWordDialect2": "Eul",
+  "definition": "sonido para asustar gallinas",
+  "definitionDialect": "",
+  "additional_text": "Al sinón",
+  "examples": [
+    {
+      "example_maya": "Xh xh ix Katal bʼay no kaxhlan yuqtentoq",
+      "example_spa": "Catarina dice sh, sh al arrear a las gallinas",
+      "dialect": null
+    }
+  ],
+  "uuid": "b1386d1d-062d-4d32-ae15-69d3c0d6d15d"
+}

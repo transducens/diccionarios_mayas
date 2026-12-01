@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yanabʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Wanabʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "ix",
+  "altEntryWordDialect2": null,
+  "definition": "Su hermana (de hombre)",
+  "definitionDialect": "s.q.s.",
+  "additional_text": "var Anabʼej",
+  "examples": [
+    {
+      "example_maya": "Max nupay ix yanabʼ naq Mekel ewi",
+      "example_spa": "La hermana de Miguel se casó ayer",
+      "dialect": null
+    }
+  ],
+  "uuid": "73e13e54-29c9-4be3-9b58-393640e04414"
+}

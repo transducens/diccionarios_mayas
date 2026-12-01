@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txipchʼen",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Piedrín",
+  "definitionDialect": "general",
+  "additional_text": "sc Chʼen PT Txip s Chʼen",
+  "examples": [
+    {
+      "example_maya": "Ay chʼen txipchʼen yul intxʼotxʼ",
+      "example_spa": "En mi terreno hay mucho piedrín",
+      "dialect": null
+    }
+  ],
+  "uuid": "ff7a32c1-c0b3-496e-85c2-28235e317607"
+}

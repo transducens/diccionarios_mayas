@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼakʼxi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Enredarse animales al estar amarrado",
+  "definitionDialect": "General",
+  "additional_text": "vi Chi bʼakʼxi vi //Bʼakʼx// T Bʼakʼ",
+  "examples": [
+    {
+      "example_maya": "No txitam tokʼal chi bʼakʼxi no yetoq stxʼanil",
+      "example_spa": "El cerdo se enreda con el lazo al estar amarrado",
+      "dialect": null
+    }
+  ],
+  "uuid": "75fb0543-e798-4226-805c-987de4be7e2a"
+}

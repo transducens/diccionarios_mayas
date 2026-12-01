@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzet-xi ekʼoq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Andar una persona haraposa o harapienta",
+  "definitionDialect": "",
+  "additional_text": "VI //Tzetx// PT Tzet",
+  "examples": [
+    {
+      "example_maya": "Chi tzet-xi ekʼ jun ix unin yul bʼe",
+      "example_spa": "La niña harapienta anda en el camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "7fddbbd7-fad6-486e-b4ce-267881dca6a1"
+}

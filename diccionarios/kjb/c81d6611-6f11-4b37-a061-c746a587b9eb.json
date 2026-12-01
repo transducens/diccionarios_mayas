@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jalbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "jalbʼalej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Injalbʼal, chʼen",
+  "altEntryWordDialect2": null,
+  "definition": "Aguja para tejer",
+  "definitionDialect": "general",
+  "additional_text": "SInv T Jal",
+  "examples": [
+    {
+      "example_maya": "Ix qʼopoj max sman ix jun jalbʼalej yet chi jalwi",
+      "example_spa": "La señorita compró una aguja para tejer",
+      "dialect": null
+    }
+  ],
+  "uuid": "c81d6611-6f11-4b37-a061-c746a587b9eb"
+}

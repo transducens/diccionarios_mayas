@@ -1,0 +1,19 @@
+{
+  "entryWord": "Maqcheʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cerrar Encerrar Tapar",
+  "definitionDialect": "Español",
+  "additional_text": "VT Maqchebʼil VT Maqchej",
+  "examples": [
+    {
+      "example_maya": "Cha Xhimon maqche sti tena inqʼanaʼ",
+      "example_spa": "por favor cerrá la puerta de la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "a1d4a34d-2cfe-4c2d-a210-9e39cabe6e10"
+}

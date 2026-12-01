@@ -1,0 +1,19 @@
+{
+  "entryWord": "Buqʼlabʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Varias personas o animales tratando de tragar algo",
+  "definitionDialect": "Español",
+  "additional_text": "VI Chonbʼuqʼlabʼi",
+  "examples": [
+    {
+      "example_maya": "No yune kaxhlan toxa kʼal chi bʼuqʼlabʼi no sturuntoq yixim",
+      "example_spa": "Los pollitos están tratando de tragar el maíz",
+      "dialect": null
+    }
+  ],
+  "uuid": "b89ce33b-63db-477b-b206-2e726899a208"
+}

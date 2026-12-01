@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jelqʼabʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Injelqʼabʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Trabajo alternado o por turno Coment Trabajo recíproco sin pagar",
+  "definitionDialect": "General",
+  "additional_text": "sInv Jel P Qʼabʼ s",
+  "examples": [
+    {
+      "example_maya": "Konateq kojelqʼabʼ bʼaycham Matin",
+      "example_spa": "Con don Mateo acordamos un trabajo recíproco sin pagarnos",
+      "dialect": null
+    }
+  ],
+  "uuid": "0e05aecc-d820-4b6d-a8d0-20fc3b9bdd2f"
+}

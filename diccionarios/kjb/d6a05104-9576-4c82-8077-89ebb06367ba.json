@@ -1,0 +1,19 @@
+{
+  "entryWord": "Akʼatx",
+  "entryWordDialect": null,
+  "altEntryWord": "No",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ponerse la piel como de chompipe por miedo o frío, erizarse",
+  "definitionDialect": "",
+  "additional_text": "SNP",
+  "examples": [
+    {
+      "example_maya": "Max elteq nilnaj no akʼatx win yuj max inqʼolel inpichil xol sik",
+      "example_spa": "Se me puso la piel como de gallina por el frío, porque me quité la ropa",
+      "dialect": null
+    }
+  ],
+  "uuid": "d6a05104-9576-4c82-8077-89ebb06367ba"
+}

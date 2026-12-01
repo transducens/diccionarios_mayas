@@ -1,0 +1,19 @@
+{
+  "entryWord": "Texhelixh",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Intexhelixh",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chʼen",
+  "altEntryWordDialect2": null,
+  "definition": "Tijeras",
+  "definitionDialect": "Español",
+  "additional_text": "SInv Chʼenej",
+  "examples": [
+    {
+      "example_maya": "Ay jun akʼ texhelixh max inmanaʼ",
+      "example_spa": "Compré unas nuevas tijeras",
+      "dialect": null
+    }
+  ],
+  "uuid": "15146be8-310f-488b-a0e4-085a5b460423"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzujuw",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Wiwoj",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Tzujwiiʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Melena de maíz; Pelo del maíz",
+  "definitionDialect": "Español",
+  "additional_text": "SInv Intzujuw, stzujuwal, xim sinón var",
+  "examples": [
+    {
+      "example_maya": "Txʼoqxa watxʼ stzujuwal ixim awal",
+      "example_spa": "La melena del maíz es muy linda",
+      "dialect": null
+    }
+  ],
+  "uuid": "018d2b30-ae5d-42da-ae74-89a2823464fd"
+}

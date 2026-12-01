@@ -1,0 +1,19 @@
+{
+  "entryWord": "Josbʼal teʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cepillo de carpintero Banco de carpintero",
+  "definitionDialect": "general",
+  "additional_text": "SInstr Injosbʼal teʼ, teʼ VT Jos s Teʼ",
+  "examples": [
+    {
+      "example_maya": "Naq Matin, ay jun sjosbʼalte naq",
+      "example_spa": "Mateo tiene un cepillo de carpintero",
+      "dialect": null
+    }
+  ],
+  "uuid": "0be60da0-01ac-45ee-9113-1c73624592ed"
+}

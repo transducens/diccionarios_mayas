@@ -1,0 +1,23 @@
+{
+  "entryWord": "Manh",
+  "definition": "No Este negativo se usa con formas verbales no finitas, adjetivos y sustantivos en frases no existenciales",
+  "additional_text": "NEG",
+  "examples": [
+    {
+      "example_maya": "Manh níwnok no chʼik xin mila",
+      "example_spa": "No maté muchos pájaros",
+      "dialect": null
+    },
+    {
+      "example_maya": "Mánhxaʼ ʼixim",
+      "example_spa": "No hay más maíz",
+      "dialect": null
+    }
+  ],
+  "uuid": "246cc6ce-9a62-41b3-8592-2dbc1779afb8",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

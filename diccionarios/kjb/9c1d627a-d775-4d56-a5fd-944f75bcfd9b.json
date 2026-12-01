@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lajonbʼaqʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Frijol de vara",
+  "definitionDialect": "general",
+  "additional_text": "sc Inlajon bʼaqʼ, an T Laj s Bʼaq Ubʼal, akʼun (qakʼum Sol)",
+  "examples": [
+    {
+      "example_maya": "Kʼun staj an lajonbʼaqʼ",
+      "example_spa": "El frijol de vara se cuece luego",
+      "dialect": null
+    }
+  ],
+  "uuid": "9c1d627a-d775-4d56-a5fd-944f75bcfd9b"
+}

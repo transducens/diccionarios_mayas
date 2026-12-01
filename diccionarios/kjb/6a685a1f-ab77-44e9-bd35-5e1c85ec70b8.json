@@ -1,0 +1,24 @@
+{
+  "entryWord": "Tʼuqxi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Palpitar, latir el pulso o corazón Palpita fuerte el corazón",
+  "definitionDialect": "Español",
+  "additional_text": "vi Chi tʼuqxi T Tʼuq",
+  "examples": [
+    {
+      "example_maya": "Chi tʼuqxi inpíxan yuj xiwilal",
+      "example_spa": "Mi corazón palpita por miedo",
+      "dialect": null
+    },
+    {
+      "example_maya": "//Tʼuqxi vi Chi tʼuqxi inpíxan",
+      "example_spa": "Palpita fuerte el corazón",
+      "dialect": null
+    }
+  ],
+  "uuid": "6a685a1f-ab77-44e9-bd35-5e1c85ec70b8"
+}

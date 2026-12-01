@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ichʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Arador, animalito pequeño y rojo",
+  "definitionDialect": "General",
+  "additional_text": "SNP Yichʼal, noʼ s Ichʼ Kʼaj noʼ",
+  "examples": [
+    {
+      "example_maya": "Xiwil no ichʼ yalan sqʼabʼ naq unin",
+      "example_spa": "Debajo de la axila del niño hay muchos aradores",
+      "dialect": null
+    }
+  ],
+  "uuid": "02db4483-4689-47ff-9c31-485b7ae176c5"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "Aj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cohete de vara",
+  "definitionDialect": "Spanish",
+  "additional_text": "SInv Waj, te Sl Aj",
+  "examples": [
+    {
+      "example_maya": "Yet qʼin xiwilxa aj chi tzʼaʼi",
+      "example_spa": "En la fiesta se queman muchos cohetes de vara",
+      "dialect": "Eul"
+    },
+    {
+      "example_maya": "Yet qʼin xiwilxa aj chi tzʼai",
+      "example_spa": "En la fiesta se queman muchos cohetes de vara",
+      "dialect": "Sol"
+    }
+  ],
+  "uuid": "87d231ed-956a-42db-a0fb-980e958aba11"
+}

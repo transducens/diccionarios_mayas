@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chuktoq yich",
+  "entryWordDialect": null,
+  "altEntryWord": "Chinchuktoq yich",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ahondar con macana",
+  "definitionDialect": "General",
+  "additional_text": "vtd",
+  "examples": [
+    {
+      "example_maya": "Naq Xhunik chi chuktoq naq yich txʼotxʼ txʼotxʼ yetoq te awbʼal",
+      "example_spa": "Juan ahonda la tierra con macana",
+      "dialect": null
+    }
+  ],
+  "uuid": "c1a334fc-956d-4af0-b5d8-5925031cf4d7"
+}

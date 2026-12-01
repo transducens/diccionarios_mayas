@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kanyabʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tuberculosis",
+  "definitionDialect": "Spanish",
+  "additional_text": "SInv Inkanyabʼil Kan Ya Ilyaʼ",
+  "examples": [
+    {
+      "example_maya": "Kanyabʼil max yun kam naq Exhtep",
+      "example_spa": "Esteban se murió de tuberculosis",
+      "dialect": "Eul."
+    }
+  ],
+  "uuid": "795c2005-d34c-4ca2-9b3b-b8b78f32d333"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzojtzoni",
+  "entryWordDialect": null,
+  "altEntryWord": "Chintzojtzoni, tzojtzonnaq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Tzojtzon",
+  "altEntryWordDialect2": null,
+  "definition": "Toser",
+  "definitionDialect": "General",
+  "additional_text": "vi i PT Tzoj",
+  "examples": [
+    {
+      "example_maya": "Jun yal unin txʼoqxa chi tzojtzoni",
+      "example_spa": "El niño tose mucho",
+      "dialect": null
+    }
+  ],
+  "uuid": "b842020f-13d7-4b5c-9f81-963f96739bca"
+}

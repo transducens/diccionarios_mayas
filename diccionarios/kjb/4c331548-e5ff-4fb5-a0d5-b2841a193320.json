@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kachʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tener escalofríos",
+  "definitionDialect": "",
+  "additional_text": "sv Chinkachʼi Kachʼ",
+  "examples": [
+    {
+      "example_maya": "Xiwil chinkachʼi yuj max inʼachni xol sikilaʼ",
+      "example_spa": "Tengo escalofríos por bañarme con agua fría",
+      "dialect": null
+    }
+  ],
+  "uuid": "4c331548-e5ff-4fb5-a0d5-b2841a193320"
+}

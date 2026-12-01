@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xit - xi",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Xejxi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Moverse la panza de animales",
+  "definitionDialect": "Español",
+  "additional_text": "vi Chi xit-xi var PT Xit //Xit-x//",
+  "examples": [
+    {
+      "example_maya": "Chi xit-xi skʼul no yal kaxhlan",
+      "example_spa": "La panza del pollito se mueve mucho",
+      "dialect": null
+    }
+  ],
+  "uuid": "9c7dd95c-f741-495c-b5f4-02147e1ed67d"
+}

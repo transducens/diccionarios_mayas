@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pitzʼkʼul",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Inpitzʼkʼul",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Dolor de estómago",
+  "definitionDialect": "general",
+  "additional_text": "SC VI Pitzʼ s Kʼul Ilya",
+  "examples": [
+    {
+      "example_maya": "Max tit jun inpitzʼkʼul yuj pural max inlowi",
+      "example_spa": "Me dio dolor de estómago por comer tarde",
+      "dialect": null
+    }
+  ],
+  "uuid": "9778141f-f2c1-4b49-a56c-99db0d1f235d"
+}

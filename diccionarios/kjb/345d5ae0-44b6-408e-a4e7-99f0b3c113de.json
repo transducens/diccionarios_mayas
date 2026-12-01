@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ayin kaw",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Yo mismo",
+  "definitionDialect": "",
+  "additional_text": "Pron Pers",
+  "examples": [
+    {
+      "example_maya": "Ayin kaw max bʼet wal bʼay cham",
+      "example_spa": "Yo mismo fui a informarle al señor",
+      "dialect": null
+    }
+  ],
+  "uuid": "345d5ae0-44b6-408e-a4e7-99f0b3c113de"
+}

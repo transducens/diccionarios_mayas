@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xapon akʼun",
+  "entryWordDialect": null,
+  "altEntryWord": "Inxapón akʼun",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "an",
+  "altEntryWordDialect2": null,
+  "definition": "Jabón de plantas (cualquiera de las conocidas)",
+  "definitionDialect": "general",
+  "additional_text": "scl Akʼun",
+  "examples": [
+    {
+      "example_maya": "Katal, as say kabʼoq xapon akʼun",
+      "example_spa": "Catarina, andá a buscar un poco jabón de monte",
+      "dialect": null
+    }
+  ],
+  "uuid": "1d25a1a8-841b-45bb-b01f-3aa07a31c53a"
+}

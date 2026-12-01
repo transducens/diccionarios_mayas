@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼumbʼaneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Kʼumbʼanebʼil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Aflojar",
+  "definitionDialect": "general",
+  "additional_text": "vt Var Kúmbʼanej (Eul)",
+  "examples": [
+    {
+      "example_maya": "A naq unin a naq max kʼumbʼenen chʼen makina",
+      "example_spa": "El niño fue el que aflojó la máquina",
+      "dialect": null
+    }
+  ],
+  "uuid": "3c8e8635-2afb-49d6-b411-18c40e8fc97c"
+}

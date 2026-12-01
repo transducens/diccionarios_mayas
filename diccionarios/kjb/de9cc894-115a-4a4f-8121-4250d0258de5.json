@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzateʼ",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Intzateʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "teʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Aserrín",
+  "definitionDialect": "Español",
+  "additional_text": "sc Sinón Puqʼaq teʼ s Tza s Te",
+  "examples": [
+    {
+      "example_maya": "Bʼay chi kʼuplay te chemteʼ xiwil tzateʼ",
+      "example_spa": "En el aserradero hay mucho aserrín",
+      "dialect": null
+    }
+  ],
+  "uuid": "de9cc894-115a-4a4f-8121-4250d0258de5"
+}

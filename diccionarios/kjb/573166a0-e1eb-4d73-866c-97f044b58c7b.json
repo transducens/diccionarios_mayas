@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kabʼjwi",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Anteayer, hace dos días",
+  "definitionDialect": "",
+  "additional_text": "AdvT var Kabʼji (Eul)",
+  "examples": [
+    {
+      "example_maya": "Naq wuxhtaq kabʼjwi tax max xhakan ok naq siel jolomej",
+      "example_spa": "Mi hermano ya tiene dos días que está con dolor de cabeza",
+      "dialect": null
+    }
+  ],
+  "uuid": "573166a0-e1eb-4d73-866c-97f044b58c7b"
+}

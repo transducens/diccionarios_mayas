@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txutx qʼabʼej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Txutx",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Qʼabʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Dedo pulgar",
+  "definitionDialect": "general",
+  "additional_text": "scl Txutx inqʼabʼ intelkʼoji Qʼabʼej, mimanilej",
+  "examples": [
+    {
+      "example_maya": "Max kʼal mayal wal qʼajtoq txutx inqʼabʼ",
+      "example_spa": "Cuando me caí se me quebró el dedo pulgar",
+      "dialect": null
+    }
+  ],
+  "uuid": "43f8e2d8-fff1-4120-ae60-5ee033c7d137"
+}

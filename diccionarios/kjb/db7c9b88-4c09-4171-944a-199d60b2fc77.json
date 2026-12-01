@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ukʼej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tomar, Beber",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "VT Chi wukʼej, ukʼbʼil, chinʼukʼwi, ukʼoj, ukʼuj TS Ukʼ",
+  "examples": [
+    {
+      "example_maya": "Mayal wukʼ jun bʼaso wulul",
+      "example_spa": "Ya me tomé un vaso de atol",
+      "dialect": null
+    }
+  ],
+  "uuid": "db7c9b88-4c09-4171-944a-199d60b2fc77"
+}

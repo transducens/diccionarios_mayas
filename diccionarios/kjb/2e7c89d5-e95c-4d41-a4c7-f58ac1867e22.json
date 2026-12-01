@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼaqil eej",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mandíbula",
+  "definitionDialect": "general",
+  "additional_text": "sc Var Bʼaqil eʼej (Eul)",
+  "examples": [
+    {
+      "example_maya": "Bʼay muqay aytoq naq wuxhtaq, xiwilxa sbʼaqil eej max ajteq",
+      "example_spa": "Donde fue enterrado mi hermano, sacaron muchos huesos de mandíbulas",
+      "dialect": "Eul."
+    }
+  ],
+  "uuid": "2e7c89d5-e95c-4d41-a4c7-f58ac1867e22"
+}

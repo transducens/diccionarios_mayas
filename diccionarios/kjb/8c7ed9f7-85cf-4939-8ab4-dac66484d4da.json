@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tʼotʼom",
+  "entryWordDialect": null,
+  "altEntryWord": "Qʼantʼotʼom",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tánga Tángara (clase de pájaro)",
+  "definitionDialect": "",
+  "additional_text": "SMS Intʼotʼon, noʼ SMS",
+  "examples": [
+    {
+      "example_maya": "Watxʼ yel yaw jun qʼantʼotʼom xol teʼ",
+      "example_spa": "El tángara está cantando muy bonito en el bosque",
+      "dialect": null
+    }
+  ],
+  "uuid": "8c7ed9f7-85cf-4939-8ab4-dac66484d4da"
+}

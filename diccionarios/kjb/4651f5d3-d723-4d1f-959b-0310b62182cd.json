@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kotxan yayji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Kotxan",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "Skotxanil",
+  "altEntryWordDialect2": null,
+  "definition": "Torcido, arqueado",
+  "definitionDialect": "general",
+  "additional_text": "P chi kotxayi, kotxambʼi P Kotx",
+  "examples": [
+    {
+      "example_maya": "Jun teti yobʼ, kʼam yopisoq kotxan yayji",
+      "example_spa": "Este palo no sirve, está torcido",
+      "dialect": null
+    }
+  ],
+  "uuid": "4651f5d3-d723-4d1f-959b-0310b62182cd"
+}

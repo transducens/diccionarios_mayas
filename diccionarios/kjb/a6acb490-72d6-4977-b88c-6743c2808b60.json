@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txajej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Txajebʼil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Bendecir",
+  "definitionDialect": "general",
+  "additional_text": "vT //Txaje// s Txaj",
+  "examples": [
+    {
+      "example_maya": "Cham Pale chi txajej jun kamnaq",
+      "example_spa": "El sacerdote bendice al muerto",
+      "dialect": null
+    }
+  ],
+  "uuid": "a6acb490-72d6-4977-b88c-6743c2808b60"
+}

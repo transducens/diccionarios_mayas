@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chʼim akʼum",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Chʼim akʼun",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": "Chʼim",
+  "altEntryWordDialect2": null,
+  "definition": "Grama, césped",
+  "definitionDialect": "General",
+  "additional_text": "scs Inchʼim akʼum, an v s",
+  "examples": [
+    {
+      "example_maya": "An chʼim akʼum chi slo no chej an",
+      "example_spa": "La bestia está comiendo grama",
+      "dialect": null
+    }
+  ],
+  "uuid": "baa4f0de-4f11-44fe-ac45-f9fe78d7fa09"
+}

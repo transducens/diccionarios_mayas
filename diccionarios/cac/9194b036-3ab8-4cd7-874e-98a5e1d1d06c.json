@@ -1,0 +1,18 @@
+{
+  "entryWord": "Toto",
+  "definition": "Recién; hace poco La segunda \"o\" se pierde cuando sigue otro morfema en la misma frase",
+  "additional_text": "Adv Sinón ʼAkʼ R Adv To",
+  "examples": [
+    {
+      "example_maya": "Tot jawnak Xuwan",
+      "example_spa": "Juan es recién llegado",
+      "dialect": null
+    }
+  ],
+  "uuid": "9194b036-3ab8-4cd7-874e-98a5e1d1d06c",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

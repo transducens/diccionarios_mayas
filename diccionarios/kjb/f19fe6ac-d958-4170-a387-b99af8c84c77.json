@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kon",
+  "entryWordDialect": null,
+  "altEntryWord": "Inkon",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "noʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Taltuza",
+  "definitionDialect": "general",
+  "additional_text": "SInv Yul txʼotxʼal noʼ",
+  "examples": [
+    {
+      "example_maya": "Max skʼuxtoq no kon an ubʼal",
+      "example_spa": "La taltuza se comió el frijolar",
+      "dialect": null
+    }
+  ],
+  "uuid": "f19fe6ac-d958-4170-a387-b99af8c84c77"
+}

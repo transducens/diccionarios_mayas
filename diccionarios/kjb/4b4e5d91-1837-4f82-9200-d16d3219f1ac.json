@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mitxʼoj txay",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pescar Pesca",
+  "definitionDialect": "",
+  "additional_text": "sv vt Mitxʼ s Txay",
+  "examples": [
+    {
+      "example_maya": "Chontoj mitxʼoj txay yekal",
+      "example_spa": "Mañana iremos a pescar",
+      "dialect": null
+    }
+  ],
+  "uuid": "4b4e5d91-1837-4f82-9200-d16d3219f1ac"
+}

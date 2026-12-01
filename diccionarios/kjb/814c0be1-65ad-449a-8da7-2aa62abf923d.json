@@ -1,0 +1,33 @@
+{
+  "entryWord": "Bʼesom",
+  "entryWordDialect": null,
+  "altEntryWord": "bʼeswom",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": [
+    {
+      "text": "Persona encargada de desocupar un lugar",
+      "dialect": "General"
+    },
+    {
+      "text": "Persona encargada da de limpiar hierbas",
+      "dialect": "Eul."
+    }
+  ],
+  "definitionDialect": "General",
+  "additional_text": "SAgen Inbʼesom, naq t Bʼes",
+  "examples": [
+    {
+      "example_maya": "Mayal toj ebʼ naq bʼesom yul na bʼay konobʼ",
+      "example_spa": "Los encargados de desocupar la casa en el pueblo, ya se fueron",
+      "dialect": "Sol."
+    },
+    {
+      "example_maya": "Mayal wal max toj ebʼ ix bʼesom itaj",
+      "example_spa": "Las encargadas de limpiar hierbas, ya se fueron",
+      "dialect": "Eul."
+    }
+  ],
+  "uuid": "814c0be1-65ad-449a-8da7-2aa62abf923d"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaqkʼominaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rojizo, como el zapote",
+  "definitionDialect": "Spanish",
+  "additional_text": "Adj Chi kaqkʼomiloq //Kaqkʼomi// Kaq Kʼom",
+  "examples": [
+    {
+      "example_maya": "Wal yul jun chulul toxa kaʼl kaqkʼominaq yili",
+      "example_spa": "Este zapote tiene la carnaza bien rojiza",
+      "dialect": null
+    }
+  ],
+  "uuid": "7c9fea49-e78c-4f78-8791-6c3978db63b3"
+}

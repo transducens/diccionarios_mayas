@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xiqlabʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ruido al hachar varias personas al cortar algo",
+  "definitionDialect": "",
+  "additional_text": "vi Chonxiqlabʼi PT Xiq //Xiqlabʼ//",
+  "examples": [
+    {
+      "example_maya": "Txʼoqxa xiqlabʼi ebʼ siwom tzokʼon te teʼ",
+      "example_spa": "Los leñadores hacen mucho ruido al cortar árboles",
+      "dialect": null
+    }
+  ],
+  "uuid": "1010d23d-c1c5-4a70-a6b6-62a7d1881065"
+}

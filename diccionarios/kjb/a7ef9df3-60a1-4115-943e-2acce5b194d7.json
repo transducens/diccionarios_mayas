@@ -1,0 +1,24 @@
+{
+  "entryWord": "Bʼal-labʼi",
+  "entryWordDialect": null,
+  "altEntryWord": "Bʼal-labʼi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Bʼal-labʼi ekʼoq",
+  "altEntryWordDialect2": null,
+  "definition": "Revolcarse niño por berrinche o un bolo Rodar persona o trozo Revolcándose de aquí para allá Revolcándose en el mismo lugar",
+  "definitionDialect": "Español",
+  "additional_text": "vi Chi bʼal-labʼi vi //Bʼal-labʼ// vid",
+  "examples": [
+    {
+      "example_maya": "No chej se-bʼal-labʼi stoj no sat jotxʼ",
+      "example_spa": "La bestia se fue rodando al barranco",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼal-labʼi stoji",
+      "example_spa": "Revolcándose allá",
+      "dialect": null
+    }
+  ],
+  "uuid": "a7ef9df3-60a1-4115-943e-2acce5b194d7"
+}

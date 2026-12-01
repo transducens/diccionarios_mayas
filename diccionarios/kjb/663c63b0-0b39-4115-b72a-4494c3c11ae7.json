@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txololi",
+  "entryWordDialect": null,
+  "altEntryWord": "Chi txololi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Chi ekʼ txololoq",
+  "altEntryWordDialect2": null,
+  "definition": "Estar en fila o surco",
+  "definitionDialect": "",
+  "additional_text": "vAfec Sinón jitʼitʼi Txol",
+  "examples": [
+    {
+      "example_maya": "Mayal ajol ixim awal, toxa kʼal chi txololi ixim",
+      "example_spa": "La milpa ya está saliendo en los surcos",
+      "dialect": null
+    }
+  ],
+  "uuid": "663c63b0-0b39-4115-b72a-4494c3c11ae7"
+}

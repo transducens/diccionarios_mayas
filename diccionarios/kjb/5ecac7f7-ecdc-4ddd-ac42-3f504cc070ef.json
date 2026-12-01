@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txʼolayi",
+  "entryWordDialect": null,
+  "altEntryWord": "Txʼol",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Terminar de cocinar Casarse por costumbre antigua",
+  "definitionDialect": "General",
+  "additional_text": "vi Chintxʼolayi",
+  "examples": [
+    {
+      "example_maya": "Ix Malin mayal txʼolay ix yin slobʼej",
+      "example_spa": "María ya terminó de cocinar la comida",
+      "dialect": "sol."
+    }
+  ],
+  "uuid": "5ecac7f7-ecdc-4ddd-ac42-3f504cc070ef"
+}

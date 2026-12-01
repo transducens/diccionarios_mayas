@@ -1,0 +1,19 @@
+{
+  "entryWord": "Uxh",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Xubʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Silbido",
+  "definitionDialect": "general",
+  "additional_text": "s Wuxh Sinón s Uxh",
+  "examples": [
+    {
+      "example_maya": "Ay jun uxh chi ok xol teʼ",
+      "example_spa": "Oí un silbido en el bosque",
+      "dialect": null
+    }
+  ],
+  "uuid": "987cad4a-a2cc-45e0-b7c5-8fdc90c9c828"
+}

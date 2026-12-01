@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Caña de carrizo",
+  "definitionDialect": "Spanish",
+  "additional_text": "SInv Waj, te",
+  "examples": [
+    {
+      "example_maya": "Naq Luin max smaqʼok naq jun aj win",
+      "example_spa": "Pedro me pegó con una vara de caña de carrizo",
+      "dialect": null
+    }
+  ],
+  "uuid": "7e13f897-d4a4-4172-8b36-ee25af4c8511"
+}

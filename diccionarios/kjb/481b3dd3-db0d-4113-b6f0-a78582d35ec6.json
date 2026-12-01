@@ -1,0 +1,19 @@
+{
+  "entryWord": "¿Jantaq jun?",
+  "entryWordDialect": null,
+  "altEntryWord": "jayebʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "¿Qué tamaño?",
+  "definitionDialect": "general",
+  "additional_text": "Part Var",
+  "examples": [
+    {
+      "example_maya": "¿Jantaq jun stel te xuxultuʼ?",
+      "example_spa": "¿Qué tamaño tiene el travesaño?",
+      "dialect": null
+    }
+  ],
+  "uuid": "481b3dd3-db0d-4113-b6f0-a78582d35ec6"
+}

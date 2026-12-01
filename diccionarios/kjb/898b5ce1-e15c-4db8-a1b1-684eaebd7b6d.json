@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ex",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ustedes",
+  "definitionDialect": "General",
+  "additional_text": "PronPers",
+  "examples": [
+    {
+      "example_maya": "¿Maktxel ex maxesikʼ chʼen machit?",
+      "example_spa": "¿Quién de ustedes recogió el machete?",
+      "dialect": null
+    }
+  ],
+  "uuid": "898b5ce1-e15c-4db8-a1b1-684eaebd7b6d"
+}

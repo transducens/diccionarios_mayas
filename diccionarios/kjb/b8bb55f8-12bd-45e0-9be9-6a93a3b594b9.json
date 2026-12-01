@@ -1,0 +1,29 @@
+{
+  "entryWord": "Kan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Calambre Alto, alta Tapanco Aires - los aires Aire del estómago Agravarse, enfermedad Dolor de oído Embolia",
+  "definitionDialect": "general",
+  "additional_text": "sInv Noʼ skanil, inkan, teʼ sInv Jitzʼkan sNP Kankʼul Aj kan, chi aj kan sc Kantxikin (inkantxikin) Txʼixkan Sinón txabʼan Sinón yul kan (Eul) S Kan",
+  "examples": [
+    {
+      "example_maya": "Ya waqan yuj jun kan",
+      "example_spa": "Me duele el pie por el calambre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jun nati kan max yun yalan",
+      "example_spa": "La pared de esta casa quedó muy alta",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yekal oq inkawxene inkan",
+      "example_spa": "Mañana voy a hacer mi tapanco",
+      "dialect": null
+    }
+  ],
+  "uuid": "b8bb55f8-12bd-45e0-9be9-6a93a3b594b9"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼoxoj ti na",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "kʼoxoj sti na",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tocar a la puerta",
+  "definitionDialect": "general",
+  "additional_text": "sv vt Kʼox s Tiʼ Na",
+  "examples": [
+    {
+      "example_maya": "Ay jun mak chi ekʼ kʼoxoj ti na",
+      "example_spa": "Alguien pasa tocando a la puerta",
+      "dialect": null
+    }
+  ],
+  "uuid": "77e278a8-9f93-4e66-8ed7-3b1e2e9bb672"
+}

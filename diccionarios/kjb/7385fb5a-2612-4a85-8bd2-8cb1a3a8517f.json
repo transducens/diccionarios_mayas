@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼeqtaq",
+  "entryWordDialect": null,
+  "altEntryWord": "Sqʼeqtaqil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Moreno, pardo",
+  "definitionDialect": "general",
+  "additional_text": "Adj TP Qʼe",
+  "examples": [
+    {
+      "example_maya": "Qʼeqtaq yili an swex naq unin",
+      "example_spa": "El pantalón del niño es de color pardo",
+      "dialect": null
+    }
+  ],
+  "uuid": "7385fb5a-2612-4a85-8bd2-8cb1a3a8517f"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "Junxa",
+  "entryWordDialect": null,
+  "altEntryWord": "Junoqxa",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Otro, otra, El siguiente",
+  "definitionDialect": "",
+  "additional_text": "NúmPropor Jun",
+  "examples": [
+    {
+      "example_maya": "Naq wuxhtaq, mayal sman naq junxa schej",
+      "example_spa": "Mi hermano ya compró otra bestia",
+      "dialect": null
+    },
+    {
+      "example_maya": "Iteq junxa xhilatuʼ",
+      "example_spa": "Traé esa otra silla",
+      "dialect": null
+    }
+  ],
+  "uuid": "6617c27d-c19a-48b8-a4a9-c0f34d1c430b"
+}

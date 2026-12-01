@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yaxʼoninaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Azul obscuro, celeste",
+  "definitionDialect": "Español",
+  "additional_text": "Adj Chi yaxʼoniloq //Yaxʼoni// A Yax P On",
+  "examples": [
+    {
+      "example_maya": "Yaxʼoninaq yili sat jun aʼ yalixh najabʼ",
+      "example_spa": "La laguna tiene un color azul obscuro",
+      "dialect": null
+    }
+  ],
+  "uuid": "cdd52252-4786-4147-b10a-2152c33e4b51"
+}

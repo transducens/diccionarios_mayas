@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xhi, xhi",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Xh",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "xh",
+  "altEntryWordDialect2": null,
+  "definition": "Shi (palabra para asustar a las gallinas)",
+  "definitionDialect": "general",
+  "additional_text": "Af Sinón",
+  "examples": [
+    {
+      "example_maya": "Xhi, Xhi, Xhi ix Ewul yuqtentoq no kaxhlan",
+      "example_spa": "Eulalia dice shi, shi para arrear a las gallinas",
+      "dialect": null
+    }
+  ],
+  "uuid": "9883450a-2d6f-41a9-a726-75be3ed45398"
+}

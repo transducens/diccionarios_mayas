@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mojan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Unido (hombre con mujer) Casado",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "p Chinmojbʼaj, (chinmojbʼaʼ, Sol) chi mojayi PS Moj",
+  "examples": [
+    {
+      "example_maya": "Naq skʼajol cham Palas mojanxa naq yetoq ix Malin",
+      "example_spa": "El hijo del señor Francisco ya está unido con María",
+      "dialect": null
+    }
+  ],
+  "uuid": "0fbbef4f-ca68-4d17-9012-95346a881596"
+}

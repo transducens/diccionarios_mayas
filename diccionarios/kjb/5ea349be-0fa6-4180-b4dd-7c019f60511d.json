@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jaqʼeʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Chinjaqʼeʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Besar imágenes o la tierra",
+  "definitionDialect": "Español",
+  "additional_text": "vt Var Jaqʼej (Eul)",
+  "examples": [
+    {
+      "example_maya": "Masanil ebʼ anima ayok yin txaj yet ebʼjicham payxa chi sjaqʼeʼ ebʼ santo",
+      "example_spa": "Toda la gente que tiene la costumbre de nuestros antepasados besa a los santos",
+      "dialect": null
+    }
+  ],
+  "uuid": "5ea349be-0fa6-4180-b4dd-7c019f60511d"
+}

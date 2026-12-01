@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xhartoq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Romper ropa con las manos",
+  "definitionDialect": "",
+  "additional_text": "VTDir Chinxhartoq, xharbʼiltoq PT Xhar",
+  "examples": [
+    {
+      "example_maya": "Max xhartoq naq inkamixh",
+      "example_spa": "El me rompió la camisa",
+      "dialect": null
+    }
+  ],
+  "uuid": "14ed5fc0-4b01-4f3e-a7ea-8f774c5c1a43"
+}

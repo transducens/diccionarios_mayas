@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xiraʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Anudar, hacer un nudo",
+  "definitionDialect": "general",
+  "additional_text": "vt Chinxiraʼ, Xirbʼil PT Xir",
+  "examples": [
+    {
+      "example_maya": "Naq Luin max xir naq snan txʼan lasu",
+      "example_spa": "Pedro hizo un nudo en medio del lazo",
+      "dialect": null
+    }
+  ],
+  "uuid": "72f0d666-d547-45aa-bed1-2a7fb636fb2e"
+}

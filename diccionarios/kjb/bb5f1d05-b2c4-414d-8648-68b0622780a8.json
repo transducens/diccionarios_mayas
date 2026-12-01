@@ -1,0 +1,19 @@
+{
+  "entryWord": "Roxhaxh",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rosa blanca",
+  "definitionDialect": "General",
+  "additional_text": "SInv Inroxhaxh, an var roxax (Eul) Akʼum, kaq",
+  "examples": [
+    {
+      "example_maya": "Xiwil an saq roxhaxh bʼay stilaq ej",
+      "example_spa": "En la orilla del río hay rosas blancas",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "bb5f1d05-b2c4-414d-8648-68b0622780a8"
+}

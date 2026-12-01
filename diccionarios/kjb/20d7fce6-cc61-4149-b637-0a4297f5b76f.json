@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼiayi",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Quedar enderezado, como alambre o palos algo delgados y suaves",
+  "definitionDialect": "Español",
+  "additional_text": "vi Chinbʼiayi P Bʼi",
+  "examples": [
+    {
+      "example_maya": "Jun teʼ koxan mayal bʼiayi",
+      "example_spa": "Este palo que estaba torcido, quedó bien enderezado",
+      "dialect": null
+    }
+  ],
+  "uuid": "20d7fce6-cc61-4149-b637-0a4297f5b76f"
+}

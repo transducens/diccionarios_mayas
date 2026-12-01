@@ -1,0 +1,36 @@
+{
+  "entryWord": "Puqʼaq",
+  "entryWordDialect": null,
+  "altEntryWord": "Puqʼaq teʼ",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": [
+    {
+      "text": "Polvo de tierra",
+      "dialect": "general"
+    },
+    {
+      "text": "Polvo de madera",
+      "dialect": "Sol."
+    },
+    {
+      "text": "Polvo de madera",
+      "dialect": "Eul."
+    },
+    {
+      "text": "Polvo de madera apolillada",
+      "dialect": "Eul."
+    }
+  ],
+  "definitionDialect": "general",
+  "additional_text": "sInv Inpuqʼaqil, txʼotxʼ SCl Var poqoq (Eul)",
+  "examples": [
+    {
+      "example_maya": "Xiwil puqʼaq te qʼayil qʼoj",
+      "example_spa": "El tronco podrido tiene mucho polvo",
+      "dialect": null
+    }
+  ],
+  "uuid": "b3e4465e-8792-4f03-bedb-21305931a520"
+}

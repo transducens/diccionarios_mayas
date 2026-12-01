@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txalobʼtanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rascar Escarbar la tierra",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "VT Chintxalobʼtanej PT Txal",
+  "examples": [
+    {
+      "example_maya": "Naq unin chi txalobʼtanej naq yichin yuj yabʼil",
+      "example_spa": "El niño se rasca la espalda por los granos",
+      "dialect": null
+    }
+  ],
+  "uuid": "a1d5c335-eea0-4c89-9c26-5b250fbd003c"
+}

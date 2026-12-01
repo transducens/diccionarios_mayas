@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cierto, verdadero, claro Es verdad, seguramente Sincero",
+  "definitionDialect": "Español",
+  "additional_text": "Part Part Wal yel Part Yin yelal",
+  "examples": [
+    {
+      "example_maya": "¿Yelmi tol max kam amam cha Kaxhin?",
+      "example_spa": "Gaspar, ¿Es cierto que se murió su papá?",
+      "dialect": null
+    }
+  ],
+  "uuid": "cd47adb1-5740-4334-a7f8-3c30a8542ea4"
+}

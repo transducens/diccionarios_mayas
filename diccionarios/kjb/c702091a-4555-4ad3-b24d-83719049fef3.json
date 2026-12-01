@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tziktzoni",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Moverse, sacudirse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt Chi tziktzoni Tzik",
+  "examples": [
+    {
+      "example_maya": "Toxa kʼal chi tziktzon te te yuj kixkabʼ",
+      "example_spa": "Los árboles se mueven mucho por el temblor",
+      "dialect": null
+    }
+  ],
+  "uuid": "c702091a-4555-4ad3-b24d-83719049fef3"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kachʼpat",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Agrietaduras en los dedos del pie",
+  "definitionDialect": "",
+  "additional_text": "SInv Inkachʼpat Yabʼil (Eul)",
+  "examples": [
+    {
+      "example_maya": "Manxa syailoq skachʼpat ix unin kʼamxa chi uj sbʼey ix",
+      "example_spa": "A la niña le duelen los dedos de los pies por las agrietaduras",
+      "dialect": null
+    }
+  ],
+  "uuid": "cf4ef271-663c-4389-91a3-d434d481cc79"
+}

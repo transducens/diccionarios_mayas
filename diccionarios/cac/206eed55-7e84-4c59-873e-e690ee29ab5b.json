@@ -1,0 +1,28 @@
+{
+  "entryWord": "Tekan",
+  "definition": "Tal vez",
+  "additional_text": "Adv R Adv Tekan",
+  "examples": [
+    {
+      "example_maya": "Tekn jyaʼ nhabʼ",
+      "example_spa": "Tal vez va a llover",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jaʼat Watemála kʼikʼan?",
+      "example_spa": "Te vas a Guatemala mañana?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tekn jin ʼati",
+      "example_spa": "Tal vez vaya",
+      "dialect": null
+    }
+  ],
+  "uuid": "206eed55-7e84-4c59-873e-e690ee29ab5b",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jolom kamnaq",
+  "entryWordDialect": null,
+  "altEntryWord": "sjolom kamnaq",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "bʼaqil kamnaq",
+  "altEntryWordDialect2": null,
+  "definition": "Calavera",
+  "definitionDialect": "general",
+  "additional_text": "scl var l Kam",
+  "examples": [
+    {
+      "example_maya": "Ebʼ mulnajwon max ilchaj jun sbʼaqil jolom kamnaq yuj ebʼ sat jotxʼ",
+      "example_spa": "Los trabajadores encontraron una calavera en el barranco",
+      "dialect": null
+    }
+  ],
+  "uuid": "621033ce-b5f4-4c60-8f5a-010c9fa1642a"
+}

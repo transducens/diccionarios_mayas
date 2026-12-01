@@ -1,0 +1,19 @@
+{
+  "entryWord": "Way",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Zapoyol, puyulo, Pepita de zapote",
+  "definitionDialect": "General",
+  "additional_text": "sInv Inway, teʼ sInv Way Teʼej",
+  "examples": [
+    {
+      "example_maya": "Xiwil te way chi txonlay txombʼal",
+      "example_spa": "En el mercado venden muchas pepitas de zapote",
+      "dialect": null
+    }
+  ],
+  "uuid": "ef85b459-9bb8-4717-9339-f5775317b0a3"
+}

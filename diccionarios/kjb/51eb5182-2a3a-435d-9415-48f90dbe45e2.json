@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzelon",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gallina colocha",
+  "definitionDialect": "general",
+  "additional_text": "SInv Intzelon, Noʼ Tzel Kaxhlan, noʼ",
+  "examples": [
+    {
+      "example_maya": "No tzelon txutx kaxhlan chi sloq no ixim ixim",
+      "example_spa": "La gallina colocha está comiendo maíz",
+      "dialect": null
+    }
+  ],
+  "uuid": "51eb5182-2a3a-435d-9415-48f90dbe45e2"
+}

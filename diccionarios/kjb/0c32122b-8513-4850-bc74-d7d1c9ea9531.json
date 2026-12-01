@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kanebʼtaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "De cuatro en cuatro",
+  "definitionDialect": "Español",
+  "additional_text": "NúmDistr Núm Kan",
+  "examples": [
+    {
+      "example_maya": "Kanebʼtaq oq wut wiontoq te xhilati",
+      "example_spa": "Llevaré las sillas de cuatro en cuatro",
+      "dialect": null
+    }
+  ],
+  "uuid": "0c32122b-8513-4850-bc74-d7d1c9ea9531"
+}

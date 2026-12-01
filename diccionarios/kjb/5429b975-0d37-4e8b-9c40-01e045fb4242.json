@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tilaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Borde, orilla, alrededor",
+  "definitionDialect": "Spanish",
+  "additional_text": "ssP Stilaq, stilaqil, txʼotxʼ, teʼ s Ti",
+  "examples": [
+    {
+      "example_maya": "Ay te bʼaqmam stilaq bʼe",
+      "example_spa": "En la orilla del camino hay saúcos",
+      "dialect": null
+    }
+  ],
+  "uuid": "5429b975-0d37-4e8b-9c40-01e045fb4242"
+}

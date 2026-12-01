@@ -1,0 +1,23 @@
+{
+  "entryWord": "Hanhej",
+  "definition": "Solamente; completamente",
+  "additional_text": "Adv R Pron Haʼ",
+  "examples": [
+    {
+      "example_maya": "Hanhj tik hekach?",
+      "example_spa": "Solamente éste es tuyo?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Hihiʼ hanhej",
+      "example_spa": "Sí, solamente",
+      "dialect": null
+    }
+  ],
+  "uuid": "a8d1af04-2fbd-4642-8f51-92e5786da811",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

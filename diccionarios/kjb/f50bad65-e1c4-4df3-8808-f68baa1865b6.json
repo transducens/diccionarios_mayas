@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼisli",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Coser",
+  "definitionDialect": "General",
+  "additional_text": "vi Chintzʼisli, tzʼislinaq, aqʼ tzʼisloq //Tzʼisl// sT Tzʼis",
+  "examples": [
+    {
+      "example_maya": "Lanan stzʼisli ix Petlon",
+      "example_spa": "Petrona está cosiendo",
+      "dialect": null
+    }
+  ],
+  "uuid": "f50bad65-e1c4-4df3-8808-f68baa1865b6"
+}

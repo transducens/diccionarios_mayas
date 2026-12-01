@@ -1,0 +1,19 @@
+{
+  "entryWord": "Juplabʼi yekʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Andar volando un ave o muchas aves",
+  "definitionDialect": "General",
+  "additional_text": "viD Chi juplabʼi ekʼoq //Juplabʼ// Jup",
+  "examples": [
+    {
+      "example_maya": "Chi juplabʼi ekʼ no paramuch schon te na",
+      "example_spa": "Las palomas vuelan encima de la casa continuamente",
+      "dialect": null
+    }
+  ],
+  "uuid": "b6ae2b09-ebe4-4925-8c51-9711a9bfae4b"
+}

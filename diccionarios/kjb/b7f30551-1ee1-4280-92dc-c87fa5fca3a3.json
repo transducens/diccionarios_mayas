@@ -1,0 +1,19 @@
+{
+  "entryWord": "Luqloni",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar nervioso Temblar Tiritar",
+  "definitionDialect": "Español",
+  "additional_text": "VI Chinluqloni, chi luqloni I //Luqlon// VT Luq",
+  "examples": [
+    {
+      "example_maya": "Naq unin toxa kʼal chi luqlon naq yuj sik",
+      "example_spa": "El niño está temblando de frío",
+      "dialect": null
+    }
+  ],
+  "uuid": "b7f30551-1ee1-4280-92dc-c87fa5fca3a3"
+}

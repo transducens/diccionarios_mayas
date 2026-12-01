@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kapey",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Café",
+  "definitionDialect": "",
+  "additional_text": "sInv Inkapey, teʼ Kapeylaq s Cafetal (terreno con café) Kʼaʼ kapey Café amargo Kojnaq kapey Café molido Café",
+  "examples": [
+    {
+      "example_maya": "Yekal tol oq inman inkapey",
+      "example_spa": "No tengo café, compraré el mío mañana",
+      "dialect": null
+    }
+  ],
+  "uuid": "3e4b7952-f376-4da0-9e47-43b27e221a11"
+}

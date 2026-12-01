@@ -1,0 +1,19 @@
+{
+  "entryWord": "Muchin",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "moxhin",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "muchu",
+  "altEntryWordDialect2": null,
+  "definition": "Animal sin cuernos, muca",
+  "definitionDialect": "general",
+  "additional_text": "sinv Inmuchin, smuchinal, noʼ",
+  "examples": [
+    {
+      "example_maya": "Max inman jun inmuchin kalnel",
+      "example_spa": "Compré un carnero sin cuernos",
+      "dialect": null
+    }
+  ],
+  "uuid": "419a43e7-041a-45db-9552-8e4e4888b03a"
+}

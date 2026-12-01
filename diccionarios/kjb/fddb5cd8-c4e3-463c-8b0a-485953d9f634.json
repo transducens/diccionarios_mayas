@@ -1,0 +1,29 @@
+{
+  "entryWord": "Jos",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Huevo, blanquillo Yema del huevo Clara del huevo",
+  "definitionDialect": "general",
+  "additional_text": "SInv Injos, sjosal, noʼ SDS",
+  "examples": [
+    {
+      "example_maya": "Jun kaxhlan lajonebʼ sjos max yayoq",
+      "example_spa": "La gallina puso diez huevos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Sqʼanil jos",
+      "example_spa": "Yema del huevo",
+      "dialect": "Sol."
+    },
+    {
+      "example_maya": "Saqil jos",
+      "example_spa": "Clara del huevo",
+      "dialect": null
+    }
+  ],
+  "uuid": "fddb5cd8-c4e3-463c-8b0a-485953d9f634"
+}

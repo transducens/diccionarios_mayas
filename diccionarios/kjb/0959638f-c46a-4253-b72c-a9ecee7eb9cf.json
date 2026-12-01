@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tortaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mal hecho: mueble, trasto o ropa",
+  "definitionDialect": "general",
+  "additional_text": "Adj Stortaqil, chi tortaqbʼi A //Tortaql// PT Tor",
+  "examples": [
+    {
+      "example_maya": "Te mexha tortaq skawxi teʼ",
+      "example_spa": "La mesa está mal hecha",
+      "dialect": null
+    }
+  ],
+  "uuid": "0959638f-c46a-4253-b72c-a9ecee7eb9cf"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kusilal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Duelo, tristeza, pena",
+  "definitionDialect": "general",
+  "additional_text": "sInv Inkusilal Var kuskʼulal",
+  "examples": [
+    {
+      "example_maya": "No alom max kam no yuj kusilal",
+      "example_spa": "La paloma se murió por tristeza",
+      "dialect": null
+    }
+  ],
+  "uuid": "e07c4e70-87c0-4056-a46d-b6652b733dea"
+}

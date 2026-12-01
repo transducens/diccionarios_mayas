@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kichan ayoq",
+  "entryWordDialect": null,
+  "altEntryWord": "Chinkichbʼaj ayoq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Chi ay kichanoq",
+  "altEntryWordDialect2": null,
+  "definition": "Puesta ropa en el suelo No tan común De vez en cuando",
+  "definitionDialect": "Spanish",
+  "additional_text": "PD Man kichanoq Kich",
+  "examples": [
+    {
+      "example_maya": "Kichan kan ay swex naq unin sat txʼotxʼ",
+      "example_spa": "El niño dejó tirado el pantalón en el suelo",
+      "dialect": null
+    }
+  ],
+  "uuid": "14ca09d2-4983-43e1-aaeb-6081f19b0991"
+}

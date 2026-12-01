@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ilwal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Visión Pesadilla Observación",
+  "definitionDialect": "Spanish",
+  "additional_text": "sv vt //Ilwa// t II",
+  "examples": [
+    {
+      "example_maya": "Xiwil ilwal max wun yet jun aqʼbʼalilʼ",
+      "example_spa": "Anoche tuve muchas pesadillas",
+      "dialect": null
+    }
+  ],
+  "uuid": "c0dee8db-cd67-48b5-b94f-2c8770a92598"
+}

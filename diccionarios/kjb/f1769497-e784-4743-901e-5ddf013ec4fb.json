@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yijul bʼaq",
+  "entryWordDialect": null,
+  "altEntryWord": "Inyijul bʼaq, teʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tablilla para entablillar la quebradura",
+  "definitionDialect": "",
+  "additional_text": "scl s Ij s Bʼaq",
+  "examples": [
+    {
+      "example_maya": "Bʼay cham jeqom qʼajil xiwil te yijul bʼaq",
+      "example_spa": "El osteólogo tiene muchas tablillas para entablillar quebraduras",
+      "dialect": null
+    }
+  ],
+  "uuid": "f1769497-e784-4743-901e-5ddf013ec4fb"
+}

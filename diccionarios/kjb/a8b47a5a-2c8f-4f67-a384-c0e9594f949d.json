@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yaʼay",
+  "entryWordDialect": null,
+  "altEntryWord": "Yainʼay",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Enfermo",
+  "definitionDialect": "Español",
+  "additional_text": "VIC",
+  "examples": [
+    {
+      "example_maya": "Maj inlowoq tol yaʼay",
+      "example_spa": "No voy a comer, porque estoy enfermo",
+      "dialect": null
+    }
+  ],
+  "uuid": "a8b47a5a-2c8f-4f67-a384-c0e9594f949d"
+}

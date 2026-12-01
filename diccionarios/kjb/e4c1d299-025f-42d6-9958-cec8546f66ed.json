@@ -1,0 +1,24 @@
+{
+  "entryWord": "Tzʼikin",
+  "entryWordDialect": null,
+  "altEntryWord": "Intzʼikin",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pájaro Día del Calendario Maya (Qʼanjobʼal) Pájaros que se cazan en el chival Macho de aves Hembra de aves Pico de pájaro Jaula",
+  "definitionDialect": "S.Inv. S.N.P.",
+  "additional_text": "SInv SNP cham; noʼ SCL Chibʼal tzʼikin SCL Mam tzʼikin, mamej tzʼikin SC Txutx tzʼikin SC Ti tzʼikin SDS Yatut tzʼikin Noʼ",
+  "examples": [
+    {
+      "example_maya": "Xiwil no tzʼikin xol teʼ",
+      "example_spa": "En el bosque hay muchos pájaros",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yekal tol tzʼikin cham xhi",
+      "example_spa": "Dicen que mañana es un día Tzʼikin en el calendario Maya Qʼanjobʼal",
+      "dialect": null
+    }
+  ],
+  "uuid": "e4c1d299-025f-42d6-9958-cec8546f66ed"
+}

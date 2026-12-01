@@ -1,0 +1,19 @@
+{
+  "entryWord": "Loqloni",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Borbollar la comida Hervir comida",
+  "definitionDialect": "General",
+  "additional_text": "vi Chi loqloni vt Loq",
+  "examples": [
+    {
+      "example_maya": "An qʼoqʼ toxa kʼal chi loqlon an taj yul xij",
+      "example_spa": "El chilacayote estaʼ borbollando en la olla",
+      "dialect": null
+    }
+  ],
+  "uuid": "8c026d1d-d7c1-41b4-b4b1-12864387ed33"
+}

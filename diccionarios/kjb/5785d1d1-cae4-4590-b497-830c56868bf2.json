@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaqmu",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pájaro de tierra caliente, canta como paloma silvestre",
+  "definitionDialect": "",
+  "additional_text": "sInv Inkaqmu, Noʼ Kaq Mu Tzʼikin Noʼ",
+  "examples": [
+    {
+      "example_maya": "No kaqmu chi el yaw no xol teʼ",
+      "example_spa": "Esta clase de paloma canta en el bosque",
+      "dialect": null
+    }
+  ],
+  "uuid": "5785d1d1-cae4-4590-b497-830c56868bf2"
+}

@@ -1,0 +1,23 @@
+{
+  "entryWord": "Spatik",
+  "definition": "Fuera; atrás de; detrás de",
+  "additional_text": "sr Hinpatik; spatkebʼ RSR Patik",
+  "examples": [
+    {
+      "example_maya": "Tzkan no tzʼiʼ ha spatk ha ʼaʼwal",
+      "example_spa": "El perro se queda afuera de noche",
+      "dialect": null
+    },
+    {
+      "example_maya": "Te chuljubʼ yaj ha spatk nha",
+      "example_spa": "El excusado está atrás de la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "3525277b-67f4-467a-84d3-4b60b7b46091",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼitzʼaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rellenar hoyos de las paredes de bajareque Tocar tamales para ver si ya están cocidos",
+  "definitionDialect": "general",
+  "additional_text": "VT Chinbʼitzʼwi, bʼitzʼbʼil, bʼitzʼoj T Bʼitzʼ",
+  "examples": [
+    {
+      "example_maya": "Bʼitzʼto ixim txʼixtuʼ, ta mayal taj ixim",
+      "example_spa": "Toque los tamales para ver si ya están cocidos",
+      "dialect": null
+    }
+  ],
+  "uuid": "ff3da29b-22ae-4624-b973-31b9cebb7420"
+}

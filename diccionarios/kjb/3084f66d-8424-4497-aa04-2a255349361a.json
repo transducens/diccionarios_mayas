@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chiwaji",
+  "entryWordDialect": null,
+  "altEntryWord": "Chi chiwaji",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ladrar Sufrir un dolor muy fuerte",
+  "definitionDialect": "Español",
+  "additional_text": "VI VI //Chiwaj// T Chi",
+  "examples": [
+    {
+      "example_maya": "Txʼoqxa chi chiwaj yulaq inchibʼejal",
+      "example_spa": "Siento un dolor fuerte dentro de mi cuerpo",
+      "dialect": null
+    }
+  ],
+  "uuid": "3084f66d-8424-4497-aa04-2a255349361a"
+}

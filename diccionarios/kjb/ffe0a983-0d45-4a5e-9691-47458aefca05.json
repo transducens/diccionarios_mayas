@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xal",
+  "entryWordDialect": null,
+  "altEntryWord": "xala",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "Xal ix",
+  "altEntryWordDialect2": "xala ix, Sol",
+  "definition": "Clasificador para señoras de cuarenta años en adelante La señora",
+  "definitionDialect": "general",
+  "additional_text": "cls",
+  "examples": [
+    {
+      "example_maya": "Max kam xal txonom ox Max kam xala txonom ox",
+      "example_spa": "La señora vendedora de achiote se murió",
+      "dialect": null
+    }
+  ],
+  "uuid": "ffe0a983-0d45-4a5e-9691-47458aefca05"
+}

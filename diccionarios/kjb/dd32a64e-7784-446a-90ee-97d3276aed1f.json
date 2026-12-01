@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chulpop",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tecolote Correcaminos",
+  "definitionDialect": "spa",
+  "additional_text": "SNP Noʼ (Eul) (Sol) Sinón tonton T Chul S Pop Noʼ",
+  "examples": [
+    {
+      "example_maya": "Chi oqʼ jun chulpop yin sqʼabʼ taj",
+      "example_spa": "El tecolote canta en la rama del pino",
+      "dialect": null
+    }
+  ],
+  "uuid": "dd32a64e-7784-446a-90ee-97d3276aed1f"
+}

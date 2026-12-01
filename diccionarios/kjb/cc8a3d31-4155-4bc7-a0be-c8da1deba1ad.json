@@ -1,0 +1,19 @@
+{
+  "entryWord": "Labʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Animal de mal agüero",
+  "definitionDialect": "general",
+  "additional_text": "sInv Inlabʼ, noʼ s Labʼ",
+  "examples": [
+    {
+      "example_maya": "Ta chi oqʼ no wax labʼ noʼ",
+      "example_spa": "Cuando grita el gato de monte es mal agüero",
+      "dialect": null
+    }
+  ],
+  "uuid": "cc8a3d31-4155-4bc7-a0be-c8da1deba1ad"
+}

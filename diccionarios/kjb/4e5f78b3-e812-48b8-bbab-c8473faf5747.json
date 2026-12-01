@@ -1,0 +1,19 @@
+{
+  "entryWord": "Junep",
+  "entryWordDialect": null,
+  "altEntryWord": "Junepxa",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hace un buen rato",
+  "definitionDialect": "general",
+  "additional_text": "Adv",
+  "examples": [
+    {
+      "example_maya": "Junepxa wal stoj ix katal bʼay txombʼal",
+      "example_spa": "Hace un buen rato que se",
+      "dialect": null
+    }
+  ],
+  "uuid": "4e5f78b3-e812-48b8-bbab-c8473faf5747"
+}

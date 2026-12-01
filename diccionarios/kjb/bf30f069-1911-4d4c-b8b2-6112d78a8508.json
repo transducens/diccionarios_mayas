@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼatzʼabʼte",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Arbusto del que comen las ovejas",
+  "definitionDialect": "",
+  "additional_text": "SInv Inbʼatzʼabʼteʼ, teʼ T Bʼatz s Teʼ Teʼej",
+  "examples": [
+    {
+      "example_maya": "No kalnel miman te bʼatzʼabʼteʼ max lo noʼ",
+      "example_spa": "Las ovejas comieron mucho de este tipo de arbusto",
+      "dialect": null
+    }
+  ],
+  "uuid": "bf30f069-1911-4d4c-b8b2-6112d78a8508"
+}

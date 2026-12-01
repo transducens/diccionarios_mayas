@@ -1,0 +1,19 @@
+{
+  "entryWord": "Waxaqkʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ciento sesenta",
+  "definitionDialect": "Spanish",
+  "additional_text": "NúmCard NS Wax Núm Kʼal",
+  "examples": [
+    {
+      "example_maya": "Waxaqkʼal topan an chʼim max jolayi",
+      "example_spa": "Cortaron ciento sesenta manojos de pajas",
+      "dialect": null
+    }
+  ],
+  "uuid": "37c2cdcf-1f90-4aa0-b114-9571d850535e"
+}

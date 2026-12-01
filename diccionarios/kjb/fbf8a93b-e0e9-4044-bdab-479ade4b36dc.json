@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼanuqʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "an",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pitahaya",
+  "definitionDialect": "general",
+  "additional_text": "sinv Inbʼanuqʼ Akʼun",
+  "examples": [
+    {
+      "example_maya": "Ix unin chi slo ix sat an bʼanuqʼ",
+      "example_spa": "La niña come pitahayas",
+      "dialect": null
+    }
+  ],
+  "uuid": "fbf8a93b-e0e9-4044-bdab-479ade4b36dc"
+}

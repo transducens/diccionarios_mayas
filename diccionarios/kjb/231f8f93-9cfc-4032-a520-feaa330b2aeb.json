@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yiqelal",
+  "entryWordDialect": null,
+  "altEntryWord": "Wiqelal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Honor, respeto",
+  "definitionDialect": "general",
+  "additional_text": "SSP T //Iyqe// Iq",
+  "examples": [
+    {
+      "example_maya": "Naq unin ay yiqelal naq bʼay icham, ixnam",
+      "example_spa": "El niño le tiene mucho respeto los ancianos",
+      "dialect": null
+    }
+  ],
+  "uuid": "231f8f93-9cfc-4032-a520-feaa330b2aeb"
+}

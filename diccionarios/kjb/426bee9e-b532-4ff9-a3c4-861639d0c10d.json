@@ -1,0 +1,19 @@
+{
+  "entryWord": "Waʼej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Astilla",
+  "definitionDialect": "General",
+  "additional_text": "sos Swaʼ, teʼ Sinón Chʼelep teʼ Waʼ",
+  "examples": [
+    {
+      "example_maya": "Xiwil te waʼej bʼay chi xiqlay te siʼ",
+      "example_spa": "Donde cortan leña hay muchas astillas",
+      "dialect": null
+    }
+  ],
+  "uuid": "426bee9e-b532-4ff9-a3c4-861639d0c10d"
+}

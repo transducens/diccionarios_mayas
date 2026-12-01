@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzalil sat",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Yonal sat",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Tzal",
+  "altEntryWordDialect2": null,
+  "definition": "Cheles, legaña",
+  "definitionDialect": "Español",
+  "additional_text": "SDS Tzalil insat sinón PTS s Sat",
+  "examples": [
+    {
+      "example_maya": "Chi elol tzalil sat naq unin",
+      "example_spa": "El niño tiene cheles",
+      "dialect": null
+    }
+  ],
+  "uuid": "21983686-c132-4008-b48d-d9537a4b24cb"
+}

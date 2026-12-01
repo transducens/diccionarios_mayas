@@ -1,0 +1,23 @@
+{
+  "entryWord": "Sebʼto",
+  "definition": "Temprano",
+  "additional_text": "Adv Xsebʼbʼi R Adv Sebʼ",
+  "examples": [
+    {
+      "example_maya": "Tzin sebʼ ʼat kʼikʼan",
+      "example_spa": "Me voy temprano mañana",
+      "dialect": null
+    },
+    {
+      "example_maya": "Sebʼto hin ʼat Watemála",
+      "example_spa": "Me fui temprano a Guatemala",
+      "dialect": null
+    }
+  ],
+  "uuid": "f8fcbb9a-a08f-4b77-9223-4e74656d4ef2",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

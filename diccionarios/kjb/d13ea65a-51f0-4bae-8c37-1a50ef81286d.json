@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼatbʼaj ayoq",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Atravesar",
+  "definitionDialect": "General",
+  "additional_text": "VTDir Chingʼatbʼaj ayoq",
+  "examples": [
+    {
+      "example_maya": "Naq Rap max qʼatbʼaj ay naq te teʼ yibʼan aʼej",
+      "example_spa": "Rafael atravesó el palo sobre el río",
+      "dialect": null
+    }
+  ],
+  "uuid": "d13ea65a-51f0-4bae-8c37-1a50ef81286d"
+}

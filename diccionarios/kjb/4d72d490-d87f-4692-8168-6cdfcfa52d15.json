@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chiwo",
+  "entryWordDialect": null,
+  "altEntryWord": "Inchiwo",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "noʼ, schiwoal",
+  "altEntryWordDialect2": null,
+  "definition": "Cabra, chivo Chivo",
+  "definitionDialect": "Español",
+  "additional_text": "sInv Noʼ",
+  "examples": [
+    {
+      "example_maya": "Oq kopotxʼ kakʼonoq kochiwo yet jun qʼinaltiʼ",
+      "example_spa": "Vamos a destazar dos chivos para esta feria",
+      "dialect": null
+    }
+  ],
+  "uuid": "4d72d490-d87f-4692-8168-6cdfcfa52d15"
+}

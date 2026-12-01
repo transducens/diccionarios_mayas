@@ -1,0 +1,19 @@
+{
+  "entryWord": "Komon mulnajil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Trabajo realizado en comunidad",
+  "definitionDialect": "general",
+  "additional_text": "s Inkomon mulnajil, txʼotxʼ Común",
+  "examples": [
+    {
+      "example_maya": "Yekal ay komon mulnajil yuj qʼin",
+      "example_spa": "Mañana habrá trabajo en comunidad por la fiesta",
+      "dialect": null
+    }
+  ],
+  "uuid": "78aef26b-b4ae-4032-b03e-2536a32ede89"
+}

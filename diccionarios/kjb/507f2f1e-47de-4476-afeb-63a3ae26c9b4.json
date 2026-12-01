@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chiq",
+  "entryWordDialect": null,
+  "altEntryWord": "Kʼunchiqinaq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Débil persona",
+  "definitionDialect": "general",
+  "additional_text": "ppc Adj Adj",
+  "examples": [
+    {
+      "example_maya": "Kʼunchiqinaq xakʼal ix unin yuj cham jiqʼ ojobʼ",
+      "example_spa": "La niña está muy débil por la tos ferina",
+      "dialect": null
+    }
+  ],
+  "uuid": "507f2f1e-47de-4476-afeb-63a3ae26c9b4"
+}

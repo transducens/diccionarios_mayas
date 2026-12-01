@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chukan okoq",
+  "entryWordDialect": null,
+  "altEntryWord": "Chukbʼaj okoq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ensartado en algo",
+  "definitionDialect": "general",
+  "additional_text": "pd chi ok chukanoq p Chuk",
+  "examples": [
+    {
+      "example_maya": "Chukan ok te awbʼal yijoloq te mansan",
+      "example_spa": "La macana está ensartada en el mansanal para sostenerlo",
+      "dialect": null
+    }
+  ],
+  "uuid": "5972ef56-4db9-41ae-9d49-ae63b8083b2d"
+}

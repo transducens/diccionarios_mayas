@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ayto kʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Todavía, todavía hay, todavía tiene",
+  "definitionDialect": "",
+  "additional_text": "Part",
+  "examples": [
+    {
+      "example_maya": "Mayal inkʼumbʼi palta ayto kʼal japni",
+      "example_spa": "Ya me cansé, pero todavía nos falta para llegar",
+      "dialect": null
+    }
+  ],
+  "uuid": "bb97a99b-d2f8-4807-9367-9f51afa2293a"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kayel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Dos veces",
+  "definitionDialect": "General",
+  "additional_text": "NúmDistr Núm Ka",
+  "examples": [
+    {
+      "example_maya": "Kayel max inbʼet konobʼ yet kʼutiʼ",
+      "example_spa": "Hoy fui dos veces al pueblo",
+      "dialect": null
+    }
+  ],
+  "uuid": "88b9e8a9-63f8-49a2-86ec-03c524a7a507"
+}

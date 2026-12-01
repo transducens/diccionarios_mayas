@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kumpare",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Compadre",
+  "definitionDialect": "es",
+  "additional_text": "sInv Inkumpare, cham, naq",
+  "examples": [
+    {
+      "example_maya": "Eqʼan cham inkumpare xhi",
+      "example_spa": "Mi compadre dice que está enfermo",
+      "dialect": null
+    }
+  ],
+  "uuid": "25a9598e-a63f-4031-8e9e-2bd8813a7524"
+}

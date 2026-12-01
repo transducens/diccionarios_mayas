@@ -1,0 +1,24 @@
+{
+  "entryWord": "Tenaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Chintenaʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chintenwi",
+  "altEntryWordDialect2": null,
+  "definition": "Tentar, tocar Mover Bajar frutas moviendo el árbol Desobedecer Levantar cosa pesada, despertar Empujar Derrumbar Despertar a otro Llamada de atención Impedir, no permitir, suspender",
+  "definitionDialect": "Español",
+  "additional_text": "vt tenbʼil, tenoj VTDir Te najoq VTDir Tentoq VTDir Tenel jotxʼ vtdir Tenel wayan, tenel swayan vt Ten snabʼal vtc Ten wayoq t Ten",
+  "examples": [
+    {
+      "example_maya": "Tenaʼ, kax ka chi el wayan",
+      "example_spa": "Movelo para que se despierte",
+      "dialect": "Eul."
+    },
+    {
+      "example_maya": "tenaʼ, ka chi el swayan",
+      "example_spa": "Movelo para que se despierte",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "b6d5b06c-4a4e-4b21-828d-efbbb2650d0c"
+}

@@ -1,0 +1,48 @@
+{
+  "entryWord": "Ich",
+  "entryWordDialect": null,
+  "altEntryWord": "Wich",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "yichal",
+  "altEntryWordDialect2": null,
+  "definition": [
+    {
+      "text": "Chile",
+      "dialect": "General"
+    },
+    {
+      "text": "Chiltepe",
+      "dialect": "General"
+    },
+    {
+      "text": "Chile siete caldos o loco",
+      "dialect": "General"
+    },
+    {
+      "text": "Chiltepe o de ratón",
+      "dialect": "Eul."
+    },
+    {
+      "text": "Chile de manzano o siete caldos",
+      "dialect": "General"
+    },
+    {
+      "text": "Chile de manzano o loco",
+      "dialect": "Sol."
+    },
+    {
+      "text": "Chile verde, chile crudo",
+      "dialect": "General"
+    }
+  ],
+  "definitionDialect": "General",
+  "additional_text": "SInv an SMS Kokʼ ich SMS Mimeq ich SCl Mochʼ ich SCl Ponkon ich SCl Ronkon ich SMS Yax ich s Ich Akʼun (akʼum Sol) loj",
+  "examples": [
+    {
+      "example_maya": "Ix Matal max sman ix kanebʼ yich",
+      "example_spa": "Magdalena compró cuatro chiles",
+      "dialect": null
+    }
+  ],
+  "uuid": "035c911f-b30b-4f4e-9522-45b0d749a03c"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jetan yejyi",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Jetan yayji",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gordo y bajo: gallina o gallo",
+  "definitionDialect": "General",
+  "additional_text": "P Var Jetan yayji (Eul)",
+  "examples": [
+    {
+      "example_maya": "Max inman jun intxutx kaxhlan toxa kʼal jetan yeji",
+      "example_spa": "Compré una gallina bajita y gorda",
+      "dialect": null
+    }
+  ],
+  "uuid": "a826da73-021a-4b8d-a9d8-485ab1b2cd7a"
+}

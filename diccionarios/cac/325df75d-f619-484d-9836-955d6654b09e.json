@@ -1,0 +1,23 @@
+{
+  "entryWord": "Maʼay",
+  "definition": "No hay otra cosa que hacer",
+  "additional_text": "Neg No; sin var May RNeg Maʼay",
+  "examples": [
+    {
+      "example_maya": "May junkxo tas tzkibʼoʼo",
+      "example_spa": "No hay otra cosa que hacer",
+      "dialect": null
+    },
+    {
+      "example_maya": "May ye hinmachit",
+      "example_spa": "Mi machete no tiene filo",
+      "dialect": null
+    }
+  ],
+  "uuid": "325df75d-f619-484d-9836-955d6654b09e",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

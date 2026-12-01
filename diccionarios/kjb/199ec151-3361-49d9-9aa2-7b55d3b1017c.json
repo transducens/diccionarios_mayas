@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼexwal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cambio de autoridad",
+  "definitionDialect": "General",
+  "additional_text": "sv Año nuevo (fiesta) vT Kʼex",
+  "examples": [
+    {
+      "example_maya": "Max ok qʼin yet kʼexwal",
+      "example_spa": "Para el año nuevo hubo fiesta",
+      "dialect": null
+    }
+  ],
+  "uuid": "199ec151-3361-49d9-9aa2-7b55d3b1017c"
+}

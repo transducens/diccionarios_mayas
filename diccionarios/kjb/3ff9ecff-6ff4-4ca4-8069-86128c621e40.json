@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼochoʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "kʼochbʼil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "kʼochoj",
+  "altEntryWordDialect2": null,
+  "definition": "Desgranar elote Desgranar",
+  "definitionDialect": "general",
+  "additional_text": "VT Chinkʼochoʼ, chinkʼochwi, VTDir Kʼocheloq T Kʼoch",
+  "examples": [
+    {
+      "example_maya": "Tol oq inkʼoch kabʼ ajantiʼ",
+      "example_spa": "Voy a desgranar estos elotes",
+      "dialect": null
+    }
+  ],
+  "uuid": "3ff9ecff-6ff4-4ca4-8069-86128c621e40"
+}

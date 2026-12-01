@@ -1,0 +1,32 @@
+{
+  "entryWord": "Pit",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": [
+    {
+      "text": "Rudo Desobediente, grosero",
+      "dialect": "general"
+    },
+    {
+      "text": "Callo",
+      "dialect": "general"
+    },
+    {
+      "text": "Hongo, que sale entre palos secos, daldinia",
+      "dialect": "general"
+    }
+  ],
+  "definitionDialect": "general",
+  "additional_text": "Adj Spital, chi pitbʼi SDS Pital yul qʼabʼ (spital yul sqʼabʼ, Sol) SSP Spital teʼ SP",
+  "examples": [
+    {
+      "example_maya": "Wal jun naq uninti txʼoqxa spital",
+      "example_spa": "Ese niño es muy desobediente",
+      "dialect": null
+    }
+  ],
+  "uuid": "e025a6ef-80fa-4f25-86fc-fc27aae92ca7"
+}

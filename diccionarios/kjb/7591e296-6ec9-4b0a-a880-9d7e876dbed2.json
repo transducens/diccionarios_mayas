@@ -1,0 +1,28 @@
+{
+  "entryWord": "Qʼochan yayji",
+  "entryWordDialect": null,
+  "altEntryWord": "Qʼochkixhtaq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": [
+    {
+      "text": "Arrugado o áspero: persona, algunos animales o palos Gordo",
+      "dialect": "Eul."
+    },
+    {
+      "text": "Arrugadas: varias personas o palos (se usa para palos gruesos en Santa Eulalia), gordas: personas",
+      "dialect": ""
+    }
+  ],
+  "definitionDialect": "",
+  "additional_text": "p Chi qʼochayi, chi ayqʼochanoq ppl p Qʼoch",
+  "examples": [
+    {
+      "example_maya": "Jun yal uninti toxa kʼal qʼochan yayji",
+      "example_spa": "Este bebé está muy gordo",
+      "dialect": null
+    }
+  ],
+  "uuid": "7591e296-6ec9-4b0a-a880-9d7e876dbed2"
+}

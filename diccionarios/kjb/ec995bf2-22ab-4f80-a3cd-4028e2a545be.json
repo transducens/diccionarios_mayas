@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chayobʼtanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chayotaneʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mover un racimo colgado o manojo de mazorcas",
+  "definitionDialect": "Spanish",
+  "additional_text": "vT Chinchayobʼtanej v //Chayobʼtane// (Eul) P Chay",
+  "examples": [
+    {
+      "example_maya": "Luin manchaq achayobʼtanej ixim nal",
+      "example_spa": "Pedro, no mueva los manojos de mazorcas",
+      "dialect": null
+    }
+  ],
+  "uuid": "ec995bf2-22ab-4f80-a3cd-4028e2a545be"
+}

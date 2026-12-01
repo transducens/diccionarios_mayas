@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼachtaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mal hecho, lazo",
+  "definitionDialect": "general",
+  "additional_text": "Adj Sbʼachtaqil t Bʼach",
+  "examples": [
+    {
+      "example_maya": "Txʼan txʼan chi stxon ix Anixh, yobʼ kawxi txʼan, bʼachtaq",
+      "example_spa": "El lazo que vende Ana, está mal hecho",
+      "dialect": null
+    }
+  ],
+  "uuid": "c26002ca-6a60-48fe-a15c-5f7ab7e1682c"
+}

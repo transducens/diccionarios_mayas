@@ -1,0 +1,19 @@
+{
+  "entryWord": "Antilchʼabʼ",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Wantilchʼabʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "noʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Mosquerito cejiblanco (pájaro que aparece en los chibʼal)",
+  "definitionDialect": "general",
+  "additional_text": "scl Var chibʼal tzʼikin s Chʼabʼ Tzʼikin Noʼ",
+  "examples": [
+    {
+      "example_maya": "No antilchʼabʼ watxʼ chʼan chiji noʼ",
+      "example_spa": "La carne del pájaro mosquerito es muy sabrosa",
+      "dialect": "Eul."
+    }
+  ],
+  "uuid": "7a3a7c66-95cb-44a7-b3fb-6cb31a002d93"
+}

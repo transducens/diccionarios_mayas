@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chon pilalixh",
+  "entryWordDialect": null,
+  "altEntryWord": "chon oy",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Solera",
+  "definitionDialect": "Español",
+  "additional_text": "sc Teʼ var",
+  "examples": [
+    {
+      "example_maya": "Te schon pilalixh manxa skaniloq stojol teʼ",
+      "example_spa": "Las soleras están muy caras",
+      "dialect": null
+    }
+  ],
+  "uuid": "269874cc-62b5-449c-83e9-8a0e68129516"
+}

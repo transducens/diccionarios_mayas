@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaqlejbʼa",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Disgustarse, aburrir, enojarse",
+  "definitionDialect": "Spanish",
+  "additional_text": "sr Chinkaqlej inbʼa Kaq",
+  "examples": [
+    {
+      "example_maya": "Ix Malin max kaqlejbʼa ix yetoq yalibʼ yujtu max elaj ix",
+      "example_spa": "María se disgustó con su suegra por eso se huyó de la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "5ac29f10-3511-42d8-b2c8-e22ab6bb32ea"
+}

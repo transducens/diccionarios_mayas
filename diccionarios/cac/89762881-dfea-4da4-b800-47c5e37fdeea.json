@@ -1,0 +1,23 @@
+{
+  "entryWord": "Ha spatk ʼeli",
+  "definition": "Alrededor; cerca de",
+  "additional_text": "SLoc R Loc Patik RVI ʼEl",
+  "examples": [
+    {
+      "example_maya": "ʼAkʼ ʼejm ha spatk ʼel nha",
+      "example_spa": "Ponlo afuera de la casa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tílwalej te teʼ ha spatk ʼel nha",
+      "example_spa": "Hay muchos árboles alrededor de la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "89762881-dfea-4da4-b800-47c5e37fdeea",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

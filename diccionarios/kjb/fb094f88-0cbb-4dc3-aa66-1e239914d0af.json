@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ajkamnaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pariente del muerto, doliente más cercano",
+  "definitionDialect": "General",
+  "additional_text": "scl Cham s Aj s Kam s Te",
+  "examples": [
+    {
+      "example_maya": "Tol oq toq wakan injawtumin bʼay cham ajkamnaq",
+      "example_spa": "Yo iré a dejar mi colaboración económica, con el pariente del muerto",
+      "dialect": null
+    }
+  ],
+  "uuid": "fb094f88-0cbb-4dc3-aa66-1e239914d0af"
+}

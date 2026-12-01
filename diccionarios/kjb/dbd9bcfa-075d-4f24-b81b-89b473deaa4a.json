@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kuywom",
+  "entryWordDialect": null,
+  "altEntryWord": "kuyom",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estudiante Maestro",
+  "definitionDialect": "general",
+  "additional_text": "sAgen Inkuywom, naq, ix vt Kuy",
+  "examples": [
+    {
+      "example_maya": "Max ekʼtoq jun cham kuyom unin yul bʼe",
+      "example_spa": "El maestro pasó por el camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "dbd9bcfa-075d-4f24-b81b-89b473deaa4a"
+}

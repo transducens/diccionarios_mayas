@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yetzan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Calmada: una enfermedad, barato, de bajo precio",
+  "definitionDialect": "",
+  "additional_text": "Adj Syetzanil, chi yetzambʼi A //Yetzan//",
+  "examples": [
+    {
+      "example_maya": "Yetzanxa waj cham ilya win",
+      "example_spa": "Ya se me está calmando la enfermedad",
+      "dialect": null
+    }
+  ],
+  "uuid": "b02c4f23-74f0-438c-bae9-de17341982d0"
+}

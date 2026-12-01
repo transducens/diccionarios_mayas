@@ -1,0 +1,19 @@
+{
+  "entryWord": "Itxikʼoq",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Etxekʼoq",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "chi witxikʼoq",
+  "altEntryWordDialect2": null,
+  "definition": "Regar granos con la mano en el patio para que se sequen",
+  "definitionDialect": "V.T.D.",
+  "additional_text": "T Itx",
+  "examples": [
+    {
+      "example_maya": "Naq Xhunik chi yitxikʼ naq te kapey taq amaqʼ",
+      "example_spa": "Juan riega el café con la mano en el patio para que se seque",
+      "dialect": null
+    }
+  ],
+  "uuid": "5e66cf4c-4b91-4350-a430-3d35c2db28e6"
+}

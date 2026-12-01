@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xam",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Txamej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Su nariz Punta de una cosa",
+  "definitionDialect": "general",
+  "additional_text": "s Sinón",
+  "examples": [
+    {
+      "example_maya": "Max malaj xam naq unin",
+      "example_spa": "La nariz del niño se inflamó",
+      "dialect": null
+    }
+  ],
+  "uuid": "3a51a376-544d-44c1-a0f3-d61fd07b30f1"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Wotʼlabʼi ekʼoq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Acurrucarse a cada rato, andar acurrucándose persona, mico o conejo",
+  "definitionDialect": "general",
+  "additional_text": "viDir Chinwotʼlabʼi ekʼoq PT Wotʼ",
+  "examples": [
+    {
+      "example_maya": "Chi wotʼlabʼi ekʼ jun no txitx xol akʼun",
+      "example_spa": "El conejo anda acurrucándose entre el monte",
+      "dialect": null
+    }
+  ],
+  "uuid": "704f12d4-a170-4208-ad65-c3d64751c68e"
+}

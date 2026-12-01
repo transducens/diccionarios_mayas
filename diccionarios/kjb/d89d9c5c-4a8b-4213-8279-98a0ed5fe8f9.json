@@ -1,0 +1,19 @@
+{
+  "entryWord": "Uj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Por",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "SR Wuj, yuj IP Uj",
+  "examples": [
+    {
+      "example_maya": "Yuj kʼal no txʼiʼ, max yiqon naq unin",
+      "example_spa": "Al niño le pegaron por culpa del perro",
+      "dialect": null
+    }
+  ],
+  "uuid": "d89d9c5c-4a8b-4213-8279-98a0ed5fe8f9"
+}

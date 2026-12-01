@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼeqlejbʼa",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Bʼeqlejbʼa",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Separarse, divorciarse",
+  "definitionDialect": "General",
+  "additional_text": "VR",
+  "examples": [
+    {
+      "example_maya": "Ayxa bʼeqlejbʼa naq yetoq yistil",
+      "example_spa": "Ya hace tiempo que se divorció él con su mujer",
+      "dialect": null
+    }
+  ],
+  "uuid": "50c3c541-d855-4f95-bc7a-4f0516526197"
+}

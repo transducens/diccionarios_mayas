@@ -1,0 +1,24 @@
+{
+  "entryWord": "Mamej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Padre Papá gallo",
+  "definitionDialect": "Español",
+  "additional_text": "sos Inmamej, noʼ Kabʼ mam Padrastro sds Yuxhtaq mam (yuxhtaq inmam) Tío s Mam",
+  "examples": [
+    {
+      "example_maya": "Naq inmam max sman naq jun inkamixh",
+      "example_spa": "Mi papá me compró una camisa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jun mamejtu txʼoqxa swatxʼil yoqʼi",
+      "example_spa": "Ese gallo canta muy bonito",
+      "dialect": null
+    }
+  ],
+  "uuid": "28e62857-d3de-4935-b5bd-48e778808b44"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tonyen",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Yen",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Tzʼikin, noʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Pájaro del chibʼal de color café obscuro Semillerito piguigrueso Jaulín piguigrueso",
+  "definitionDialect": "Spanish",
+  "additional_text": "sc Intonyen, noʼ sl Ton s Yen Tzʼikin, noʼ",
+  "examples": [
+    {
+      "example_maya": "Xiwil no tonyen chi ekʼ xol awal",
+      "example_spa": "Muchos pájaros piguigruesos pasan entre la milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "5b0cb7c0-36fb-430c-b72a-0f847928836d"
+}

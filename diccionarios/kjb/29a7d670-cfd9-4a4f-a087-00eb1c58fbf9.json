@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jitzʼotaneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rayar repetidas veces una cosa",
+  "definitionDialect": "General",
+  "additional_text": "vt //Jitzʼotane// T Var Jitzʼobʼtanej (Eul)",
+  "examples": [
+    {
+      "example_maya": "Ix yal Lusin chi sjitzʼotane ix jun un yetoq stzʼibʼbʼal",
+      "example_spa": "La niña Lucía raya un papel con el lápiz",
+      "dialect": null
+    }
+  ],
+  "uuid": "29a7d670-cfd9-4a4f-a087-00eb1c58fbf9"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yakʼakʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar tiernas las puntas de unas hierbas para comer",
+  "definitionDialect": "",
+  "additional_text": "vAtec Chi yakʼakʼi",
+  "examples": [
+    {
+      "example_maya": "Toxa kʼal chi yakʼakʼi an chon koleyo",
+      "example_spa": "Las puntas de colinabos son muy tiernas",
+      "dialect": null
+    }
+  ],
+  "uuid": "d7ee9473-051f-42a8-b980-5a8ba9200d50"
+}

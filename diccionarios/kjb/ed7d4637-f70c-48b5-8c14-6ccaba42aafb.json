@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ilaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mirar, ver, observar, leer",
+  "definitionDialect": "",
+  "additional_text": "VT Chi wilaʼ, ilbʼil, iloj, ilwal",
+  "examples": [
+    {
+      "example_maya": "Naq Mekel chi yil naq txʼan un",
+      "example_spa": "Miguel está",
+      "dialect": null
+    }
+  ],
+  "uuid": "ed7d4637-f70c-48b5-8c14-6ccaba42aafb"
+}

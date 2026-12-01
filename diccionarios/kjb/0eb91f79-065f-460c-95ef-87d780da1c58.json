@@ -1,0 +1,19 @@
+{
+  "entryWord": "Altej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Alte",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ofrecer",
+  "definitionDialect": "",
+  "additional_text": "vT Chi waltej, chinʼaltewi, altebʼil vT A Al",
+  "examples": [
+    {
+      "example_maya": "Yekal chintoj altej chibʼej xolaq na",
+      "example_spa": "Mañana iré a ofrecer carne a las casas",
+      "dialect": null
+    }
+  ],
+  "uuid": "0eb91f79-065f-460c-95ef-87d780da1c58"
+}

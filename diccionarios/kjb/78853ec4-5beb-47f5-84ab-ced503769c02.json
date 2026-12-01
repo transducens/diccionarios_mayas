@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼuqan yayji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Tzʼuqan yeji",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Alto y puntiagudo",
+  "definitionDialect": "general",
+  "additional_text": "p Chintzʼuqbʼaj, chi tzʼuqayi, chi aj tzʼuqanoq PT Tzʼuq",
+  "examples": [
+    {
+      "example_maya": "Jun witztuʼ, toxa kʼal tzʼuqan yayji",
+      "example_spa": "Ese cerro es muy alto y puntiagudo",
+      "dialect": null
+    }
+  ],
+  "uuid": "78853ec4-5beb-47f5-84ab-ced503769c02"
+}

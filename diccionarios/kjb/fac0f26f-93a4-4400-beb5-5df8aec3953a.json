@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaqxuchum",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Remolino Torbellino",
+  "definitionDialect": "",
+  "additional_text": "snp Cham A Kaq",
+  "examples": [
+    {
+      "example_maya": "Bʼay konobʼ ay wal jun miman kaqxuchum max ekʼi",
+      "example_spa": "En el pueblo hubo un remolino muy fuerte",
+      "dialect": null
+    }
+  ],
+  "uuid": "fac0f26f-93a4-4400-beb5-5df8aec3953a"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Awal an",
+  "entryWordDialect": null,
+  "altEntryWord": "An",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Akʼun",
+  "altEntryWordDialect2": "akʼum Sol",
+  "definition": "Cizaña",
+  "definitionDialect": "General",
+  "additional_text": "sCL Wawal an, an t Aw s An Akʼun (akʼum Sol)",
+  "examples": [
+    {
+      "example_maya": "No txitx chi slo noʼ an awal an",
+      "example_spa": "El conejo se come la cizaña",
+      "dialect": null
+    }
+  ],
+  "uuid": "a556d524-f1cc-4137-a6f0-62eac7fd57fb"
+}

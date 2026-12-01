@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼexbʼe",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Extravío, vereda",
+  "definitionDialect": "General",
+  "additional_text": "sc Inkʼexbʼe, txʼotxʼ PT Kʼex s Bʼe",
+  "examples": [
+    {
+      "example_maya": "Atu oq intoq yul jun kʼexbʼeti",
+      "example_spa": "Me iré por este extravío",
+      "dialect": null
+    }
+  ],
+  "uuid": "48058bbc-b854-4573-a1c8-756490eec89d"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chiptaq",
+  "entryWordDialect": null,
+  "altEntryWord": "//Chiptaq//",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Despuntado o punta roma",
+  "definitionDialect": "general",
+  "additional_text": "Adj t Chip Adj",
+  "examples": [
+    {
+      "example_maya": "Chiptaq xakʼal stxam te awbʼal yuj chʼen chʼen",
+      "example_spa": "La macana está despuntada por las piedras",
+      "dialect": null
+    }
+  ],
+  "uuid": "f7c53548-c63c-43f5-961e-85d425bc8de1"
+}

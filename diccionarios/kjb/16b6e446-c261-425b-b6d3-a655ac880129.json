@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lekan okoq",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar parado Donde se para una persona",
+  "definitionDialect": "general",
+  "additional_text": "PDir Chinlekbʼaj okoq, (chinlekbʼa okoq, Sol) chi ok lekanoq Bʼay chi ok lekanoq",
+  "examples": [
+    {
+      "example_maya": "Lekan ok naq winaq yul bʼe",
+      "example_spa": "El hombre está parado en el camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "16b6e446-c261-425b-b6d3-a655ac880129"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ixaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Altamisa",
+  "definitionDialect": "general",
+  "additional_text": "sInv Wixaj, an s Ix Ambʼal, akʼun",
+  "examples": [
+    {
+      "example_maya": "Ix unin max yukʼ ix jun bʼaso ixaj",
+      "example_spa": "La niña tomó un vaso de altamisa",
+      "dialect": null
+    }
+  ],
+  "uuid": "ae6a51e8-0b66-4f0f-a674-d32fb4e420e0"
+}

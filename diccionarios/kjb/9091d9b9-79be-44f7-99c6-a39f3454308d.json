@@ -1,0 +1,19 @@
+{
+  "entryWord": "Koyin pajich",
+  "entryWordDialect": null,
+  "altEntryWord": "Inkoyin pajich",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "an",
+  "altEntryWordDialect2": null,
+  "definition": "Tomate manzano",
+  "definitionDialect": "general",
+  "additional_text": "sms var ixpix pajich (sol)",
+  "examples": [
+    {
+      "example_maya": "Max inman jun echbʼal kokoyin pajich yet kolobʼej",
+      "example_spa": "Compré una libra de tomate manzano para la comida",
+      "dialect": null
+    }
+  ],
+  "uuid": "9091d9b9-79be-44f7-99c6-a39f3454308d"
+}

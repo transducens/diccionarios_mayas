@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aqan xhalu",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Jarro delgado de loza",
+  "definitionDialect": "general",
+  "additional_text": "sCL Waqan xhalu, txʼotxʼ Var Aqan xij s Aqan s Xhalu",
+  "examples": [
+    {
+      "example_maya": "Max inman jun Txʼotxʼ Aqan Xhalu",
+      "example_spa": "A compré un jarro de loza",
+      "dialect": null
+    }
+  ],
+  "uuid": "fe79ce34-6db4-4f5c-8233-e650330dc28f"
+}

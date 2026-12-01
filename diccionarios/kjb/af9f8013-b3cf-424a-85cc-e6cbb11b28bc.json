@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaqʼeʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Skaqʼeal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Viento, aire Viento, aire de algo",
+  "definitionDialect": "general",
+  "additional_text": "SInv Var Kaqʼeqʼ (Eul) Kaqʼeʼ",
+  "examples": [
+    {
+      "example_maya": "Max yak xala sikʼom unin skaqʼe naq unin",
+      "example_spa": "Le sopló a la boca del nene la señora comadrona",
+      "dialect": null
+    }
+  ],
+  "uuid": "af9f8013-b3cf-424a-85cc-e6cbb11b28bc"
+}

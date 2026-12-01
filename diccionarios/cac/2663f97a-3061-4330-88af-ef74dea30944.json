@@ -1,0 +1,23 @@
+{
+  "entryWord": "ʼAlgo",
+  "definition": "Algo",
+  "additional_text": "Adv Algo RAdv ʼAlgo Algo",
+  "examples": [
+    {
+      "example_maya": "Xin man jun wex ʼalgo kʼochan",
+      "example_spa": "Compré un pantalón algo corto",
+      "dialect": null
+    },
+    {
+      "example_maya": "Xin man jun wex ʼalgo yaʼax",
+      "example_spa": "Compré un pantalón algo verde",
+      "dialect": null
+    }
+  ],
+  "uuid": "2663f97a-3061-4330-88af-ef74dea30944",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

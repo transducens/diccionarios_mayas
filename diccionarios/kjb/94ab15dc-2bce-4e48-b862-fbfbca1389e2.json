@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzojobʼtanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chintzojobʼtanej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Tzoj",
+  "altEntryWordDialect2": null,
+  "definition": "Mover granos en un matate o bolsa",
+  "definitionDialect": "General",
+  "additional_text": "vt PT",
+  "examples": [
+    {
+      "example_maya": "Naq Palas chi tzojobʼtanej naq xim ixim yul pa",
+      "example_spa": "Francisco, mueve el maíz que está en el morral",
+      "dialect": null
+    }
+  ],
+  "uuid": "94ab15dc-2bce-4e48-b862-fbfbca1389e2"
+}

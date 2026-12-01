@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chichoni",
+  "entryWordDialect": null,
+  "altEntryWord": "Chichon kʼul",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Enojarse, incomodarse",
+  "definitionDialect": "general",
+  "additional_text": "vi Chi chichoni vi //Chichon// t Chi",
+  "examples": [
+    {
+      "example_maya": "Tokʼal chi chichon skʼul jun cham winaqtiʼ",
+      "example_spa": "Este señor siempre está enojado",
+      "dialect": null
+    }
+  ],
+  "uuid": "76263a24-17ce-4a6c-8c75-a6ee3562156d"
+}

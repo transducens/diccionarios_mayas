@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kuxhin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cuxín, guama",
+  "definitionDialect": "general",
+  "additional_text": "sInv Inkuxhin, teʼ Sinón chalum Teʼej",
+  "examples": [
+    {
+      "example_maya": "Te kuxhin watxʼ loji sat teʼ",
+      "example_spa": "La guama es una fruta muy sabrosa",
+      "dialect": null
+    }
+  ],
+  "uuid": "4295b3e9-203e-4a16-adca-09f662579fc7"
+}

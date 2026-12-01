@@ -1,0 +1,28 @@
+{
+  "entryWord": "Mach",
+  "definition": "Quién",
+  "additional_text": "Interr RInterr Mach",
+  "examples": [
+    {
+      "example_maya": "Mach xʼin kot chʼanh kárta?",
+      "example_spa": "Quién trajo la carta?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Xwil mach xʼelkʼn kʼen tumin",
+      "example_spa": "Vi quién robó el dinero",
+      "dialect": null
+    },
+    {
+      "example_maya": "Machach?",
+      "example_spa": "Quién sos? Quién es Ud?",
+      "dialect": null
+    }
+  ],
+  "uuid": "3393b53b-43cd-4950-9f77-33ab9f62bfe3",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

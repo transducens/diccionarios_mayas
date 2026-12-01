@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tekʼlabʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Patalear",
+  "definitionDialect": "",
+  "additional_text": "vi Chintekʼlabʼi l //Tekʼlabʼ// PT Tekʼ",
+  "examples": [
+    {
+      "example_maya": "Yet chi komitxʼon ay junoq anima, chi tekʼlabʼi",
+      "example_spa": "Cuando alguien agarra a una persona, ésta empieza a patalear",
+      "dialect": null
+    }
+  ],
+  "uuid": "8dcac9c5-b1df-4c0c-847d-3f06bd3d5391"
+}

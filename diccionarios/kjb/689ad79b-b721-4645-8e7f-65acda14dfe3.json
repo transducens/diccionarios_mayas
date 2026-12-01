@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼumbʼalbʼa",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Visita Conversación Plática Reunión",
+  "definitionDialect": "",
+  "additional_text": "sRefl Inqʼumbʼalbʼa, st Qʼum",
+  "examples": [
+    {
+      "example_maya": "Yekal ay qʼumbʼalbʼa bʼay konobʼ",
+      "example_spa": "Mañana habrá reunión en el pueblo",
+      "dialect": null
+    }
+  ],
+  "uuid": "689ad79b-b721-4645-8e7f-65acda14dfe3"
+}

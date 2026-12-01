@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yaqan xajaw",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Claro de luna, rayo de luna",
+  "definitionDialect": "s.cl.",
+  "additional_text": "s Aqan s Xajaw",
+  "examples": [
+    {
+      "example_maya": "Watxʼ jilon kobʼey yuj yaqan xajaw",
+      "example_spa": "Caminamos bien por el rayo de la luna",
+      "dialect": null
+    }
+  ],
+  "uuid": "4b989c11-da64-412d-bfbd-4c65157e1ba5"
+}

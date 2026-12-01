@@ -1,0 +1,29 @@
+{
+  "entryWord": "Jaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Medir con brazada Mover agua de cal Medir hilos o cuerdas con brazadas Brazada",
+  "definitionDialect": "general",
+  "additional_text": "vt Chinjaʼ, chinjawi, jaoj, jabʼil, jun jaʼ, an, txʼan Med Nanjaʼ Vara T Ja",
+  "examples": [
+    {
+      "example_maya": "Oxebʼ jaʼ jun lasutiʼ",
+      "example_spa": "Este lazo tiene tres brazadas",
+      "dialect": null
+    },
+    {
+      "example_maya": "Txo unin, ja kotan oq jak kobʼutx",
+      "example_spa": "Niña, mové el agua de cal para el nixtamal",
+      "dialect": null
+    },
+    {
+      "example_maya": "Txon oyebʼoq jaʼ intxʼan",
+      "example_spa": "Vendéme cinco brazadas de pita",
+      "dialect": null
+    }
+  ],
+  "uuid": "24cbe136-53eb-434e-808f-b6b299fc9f82"
+}

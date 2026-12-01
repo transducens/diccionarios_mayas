@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yas",
+  "entryWordDialect": null,
+  "altEntryWord": "Inyas",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Herida",
+  "definitionDialect": "s.Inv.",
+  "additional_text": "sc Yechel sat yas",
+  "examples": [
+    {
+      "example_maya": "Ay jun inyas yin waqan",
+      "example_spa": "Yo tengo una herida en el pie",
+      "dialect": null
+    }
+  ],
+  "uuid": "a237e0d1-a2ea-48d3-bc79-a4e8d74bc269"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tukuki yekʼi",
+  "entryWordDialect": null,
+  "altEntryWord": "Chinʼek tukukoq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mirar para todos lados, como al perder o buscar a alguien",
+  "definitionDialect": "general",
+  "additional_text": "VAfc sinón tʼanani yekʼi VAfc //Tukuk// PT Tuk",
+  "examples": [
+    {
+      "example_maya": "Naq unin tukuki yekʼ naq xol anima sayon ekʼ syuxhtaq",
+      "example_spa": "El niño está mirando para todos lados porque busca a su hermano",
+      "dialect": null
+    }
+  ],
+  "uuid": "2652a068-89f3-4233-a4a8-91111ee9a4f6"
+}

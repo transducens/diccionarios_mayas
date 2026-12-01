@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mambʼal petet",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ultimo huevo que pone la gallina en el nido",
+  "definitionDialect": "Español",
+  "additional_text": "scl Inmambʼal petet, noʼ Mam Jos",
+  "examples": [
+    {
+      "example_maya": "No txutx kaxhlan max yay no smambʼal petet",
+      "example_spa": "La gallina puso el último huevo",
+      "dialect": null
+    }
+  ],
+  "uuid": "6cd4810f-0746-4faa-94c2-884ab882427e"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tʼobʼ",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mazorca pequeña y gruesa",
+  "definitionDialect": "Español",
+  "additional_text": "SInv Intʼobʼ, xim, ixim s Tʼobʼ",
+  "examples": [
+    {
+      "example_maya": "No txitam max kʼuxtoq no ixim tobʼ nal",
+      "example_spa": "Los cerdos se comieron las mazorcas pequeñas y gordas",
+      "dialect": null
+    }
+  ],
+  "uuid": "ee00c6f2-13c7-4cd2-96ff-49debc175f5a"
+}

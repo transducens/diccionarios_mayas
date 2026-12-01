@@ -1,0 +1,19 @@
+{
+  "entryWord": "Enxi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Moverse sombra de algo",
+  "definitionDialect": "General",
+  "additional_text": "vi Chi enxi l //Enx// P En",
+  "examples": [
+    {
+      "example_maya": "Max inxiw yuj yenel an qʼapej chi enxiteq bʼaytu",
+      "example_spa": "Yo me asusté con la sombra de la ropa",
+      "dialect": null
+    }
+  ],
+  "uuid": "e6d37995-8d79-4f0f-8cb9-2ac06b0ef47a"
+}

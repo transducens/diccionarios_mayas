@@ -1,0 +1,19 @@
+{
+  "entryWord": "Achnej, achinnej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Achnebʼil, chinʼachnewi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Achnej al",
+  "altEntryWordDialect2": null,
+  "definition": "Bañar Sudar",
+  "definitionDialect": "general",
+  "additional_text": "vt t Ach",
+  "examples": [
+    {
+      "example_maya": "Malin achnej naq oneʼ",
+      "example_spa": "María baña a su hijo",
+      "dialect": null
+    }
+  ],
+  "uuid": "393e22c6-b76c-443f-899b-a611fc87d3a1"
+}

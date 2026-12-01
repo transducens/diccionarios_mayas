@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jalali",
+  "entryWordDialect": null,
+  "altEntryWord": "Chi jalali",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar bien tejido matate o morral",
+  "definitionDialect": "general",
+  "additional_text": "VAfec T Jal",
+  "examples": [
+    {
+      "example_maya": "Watxʼ skawxi jun pati, jalali skani",
+      "example_spa": "Este morral está bien tejido",
+      "dialect": null
+    }
+  ],
+  "uuid": "8d340d8f-7cd3-46b3-ab19-53618dae2b4e"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼaykʼulal",
+  "entryWordDialect": null,
+  "altEntryWord": "Inkʼaykʼulalil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Olvido",
+  "definitionDialect": "General",
+  "additional_text": "SInv var Kʼaybʼalkʼulal vi Kʼay s Kʼul Sinón somchaji",
+  "examples": [
+    {
+      "example_maya": "Man yujoq kʼaykʼulal xan maj witeq no chibʼej yuj tol kʼam noʼ",
+      "example_spa": "No le traje la carne por olvido sino porque no había",
+      "dialect": null
+    }
+  ],
+  "uuid": "19c903f2-240e-4372-b0c6-7a5d44196942"
+}

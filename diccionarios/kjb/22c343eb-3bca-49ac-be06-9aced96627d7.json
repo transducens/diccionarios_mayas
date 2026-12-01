@@ -1,0 +1,44 @@
+{
+  "entryWord": "Chaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": [
+    {
+      "text": "Recibir Celebrar Encontrar",
+      "dialect": "Spanish"
+    },
+    {
+      "text": "Dejar o permitir entrar",
+      "dialect": "Spanish"
+    },
+    {
+      "text": "Hacerle caso, aceptar lo que otro dice, creer",
+      "dialect": "Spanish"
+    },
+    {
+      "text": "Aceptar un cargo o compromiso",
+      "dialect": "Spanish"
+    },
+    {
+      "text": "Recepcionista de romería",
+      "dialect": "Spanish"
+    },
+    {
+      "text": "Juez consejero",
+      "dialect": "Spanish"
+    }
+  ],
+  "definitionDialect": "Spanish",
+  "additional_text": "vT Chinchaʼ, chabʼil, chinchawi, chinchawaji, chaoj, chawal VTD Chaoktoq(chabʼil oktoq) Cha abʼej, cha abʼeʼ (Sol) Chaok yibʼan SAgen Chaom sánto Sagen Chaom ti kʼulej T Cha",
+  "examples": [
+    {
+      "example_maya": "Txo wuneʼ, chachaʼ jabʼoq jaʼ yul amok",
+      "example_spa": "Hija, reciba un poco de agua en tu tinaja",
+      "dialect": null
+    }
+  ],
+  "uuid": "22c343eb-3bca-49ac-be06-9aced96627d7"
+}

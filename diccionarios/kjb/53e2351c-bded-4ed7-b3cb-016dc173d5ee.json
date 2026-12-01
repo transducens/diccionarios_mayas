@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼanlebʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pregunta",
+  "definitionDialect": "General",
+  "additional_text": "SInv Inqʼanlebʼal VT //Qʼanle// VTAdj Qʼan",
+  "examples": [
+    {
+      "example_maya": "Max bʼet waqʼ jun inqʼanlebʼal bʼay cham Alkal",
+      "example_spa": "Fui a hacerle una pregunta al señor Alcalde",
+      "dialect": null
+    }
+  ],
+  "uuid": "53e2351c-bded-4ed7-b3cb-016dc173d5ee"
+}

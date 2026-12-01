@@ -1,0 +1,19 @@
+{
+  "entryWord": "Janobʼtanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Golpear, tocar campana, azadón o tabla",
+  "definitionDialect": "general",
+  "additional_text": "vt Chinjanobʼtanej t //Janobʼtane// p Jan",
+  "examples": [
+    {
+      "example_maya": "Ebʼ naq unin chi janobʼtanej ebʼ naq chʼen asaron, yet chi xiwtoq no txʼakbʼaj",
+      "example_spa": "Los niños golpean el azadón para asustar al gavilán",
+      "dialect": null
+    }
+  ],
+  "uuid": "ba8e307a-b2ca-4392-8341-d1336f1174d2"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txol",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Un surco, una fila Se usa solamente después de un número",
+  "definitionDialect": "general",
+  "additional_text": "Med Jun txol",
+  "examples": [
+    {
+      "example_maya": "Sebʼaxeq kaytiʼ, otxol ibʼil ok wuj",
+      "example_spa": "Vénganse, llevo cinco surcos",
+      "dialect": null
+    }
+  ],
+  "uuid": "4c15b9d2-69b8-4310-a659-60bb6e057878"
+}

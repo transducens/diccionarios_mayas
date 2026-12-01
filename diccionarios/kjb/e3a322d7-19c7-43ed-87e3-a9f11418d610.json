@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼinej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Bʼinai",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mencionar mucho a alguien",
+  "definitionDialect": "",
+  "additional_text": "vt Chinbʼinej, bʼinejbʼil vt //Bʼinej// (Eul) Sinón aq bʼinajoq t Bʼil)",
+  "examples": [
+    {
+      "example_maya": "Ix unin akʼalakʼal yaqʼon bʼinaj ix sman",
+      "example_spa": "La niña sigue mencionando a su papá",
+      "dialect": null
+    }
+  ],
+  "uuid": "e3a322d7-19c7-43ed-87e3-a9f11418d610"
+}

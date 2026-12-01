@@ -1,0 +1,19 @@
+{
+  "entryWord": "Laqʼabʼej",
+  "entryWordDialect": null,
+  "altEntryWord": "Inlaqʼabʼ, aʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Agua chiva",
+  "definitionDialect": "General",
+  "additional_text": "SOS VT Laqʼ",
+  "examples": [
+    {
+      "example_maya": "Ayxa ixim laqʼabʼej yet no txitam",
+      "example_spa": "Ya hay agua de chiva para el cerdo",
+      "dialect": null
+    }
+  ],
+  "uuid": "9977ddac-3b10-4b61-b400-811280fddb14"
+}

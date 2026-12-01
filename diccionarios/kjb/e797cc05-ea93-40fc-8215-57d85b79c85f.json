@@ -1,0 +1,19 @@
+{
+  "entryWord": "Eqʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Enfermarse",
+  "definitionDialect": "General",
+  "additional_text": "vi Chin eqʼayi, eqʼaynaq l //Eqʼay// l Eqʼ",
+  "examples": [
+    {
+      "example_maya": "A wal yet jun xajawtiʼ, xiwilxa anima eqʼan",
+      "example_spa": "Durante este mes, se enfermó mucha gente",
+      "dialect": null
+    }
+  ],
+  "uuid": "e797cc05-ea93-40fc-8215-57d85b79c85f"
+}

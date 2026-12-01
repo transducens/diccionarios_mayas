@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kumbʼa ajoq",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Kumbʼaj ajoq",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Amontonar para arriba",
+  "definitionDialect": "es",
+  "additional_text": "vtd Chinkumbʼa ajoq var",
+  "examples": [
+    {
+      "example_maya": "Cha Xhulin kumbʼaj te siʼ yul pat",
+      "example_spa": "Salvador, amontona leña en el rancho",
+      "dialect": null
+    }
+  ],
+  "uuid": "8ef59dd2-d9d5-4db6-92c4-a1b68471b9bc"
+}

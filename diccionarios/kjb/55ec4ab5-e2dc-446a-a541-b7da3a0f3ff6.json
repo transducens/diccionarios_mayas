@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼunum awal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Milpero (el que siembra sólo milpa)",
+  "definitionDialect": "General",
+  "additional_text": "sAgs Naq Sinón Awom awal PT Tzʼun sT Aw",
+  "examples": [
+    {
+      "example_maya": "Cham Xhapin tzʼunum awal cham",
+      "example_spa": "El señor Sebastián es milpero",
+      "dialect": null
+    }
+  ],
+  "uuid": "55ec4ab5-e2dc-446a-a541-b7da3a0f3ff6"
+}

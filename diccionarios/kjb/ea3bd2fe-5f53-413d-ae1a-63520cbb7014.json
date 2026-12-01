@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yanil",
+  "entryWordDialect": null,
+  "altEntryWord": "Wanil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Medicina, pintura",
+  "definitionDialect": "s.s.p.",
+  "additional_text": "Var An s An",
+  "examples": [
+    {
+      "example_maya": "Maj anchaj naq yuj man yaniloq max aqʼlayi",
+      "example_spa": "El no se curó porque no le dieron buena medicina",
+      "dialect": null
+    }
+  ],
+  "uuid": "ea3bd2fe-5f53-413d-ae1a-63520cbb7014"
+}

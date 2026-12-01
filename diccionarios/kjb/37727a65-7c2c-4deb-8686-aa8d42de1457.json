@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xojich",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Reyezuelo, rey, pájaro",
+  "definitionDialect": "",
+  "additional_text": "sInv Inxojich, Noʼ Tzʼikin noʼ",
+  "examples": [
+    {
+      "example_maya": "Max injul jun no xojich xol teʼ",
+      "example_spa": "Yo cacé un Reyezuelo en el bosque",
+      "dialect": null
+    }
+  ],
+  "uuid": "37727a65-7c2c-4deb-8686-aa8d42de1457"
+}

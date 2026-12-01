@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yon maltin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Aguacatillo silvestre",
+  "definitionDialect": "Español",
+  "additional_text": "scl var On s On",
+  "examples": [
+    {
+      "example_maya": "Xiwil te yon maltin xol teʼ",
+      "example_spa": "En la montaña hay muchos aguacatillos silvestres",
+      "dialect": null
+    }
+  ],
+  "uuid": "1eb4041a-fcd2-423a-b062-b8ccf3aed319"
+}

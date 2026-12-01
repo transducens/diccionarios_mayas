@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jechʼotaneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Jechʼobʼtanej",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Arruinar una cosa",
+  "definitionDialect": "Spanish",
+  "additional_text": "VT Chinjechʼotaneʼ //Jechʼotane// T Var",
+  "examples": [
+    {
+      "example_maya": "Lanan sjechʼotanen naq unin yaqan te mexha",
+      "example_spa": "El niño está arruinando las patas de la mesa",
+      "dialect": null
+    }
+  ],
+  "uuid": "91b5e28a-ed6d-40d1-9b0c-c41598f9b5dd"
+}

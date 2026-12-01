@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kabʼnal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Lacandón",
+  "definitionDialect": "",
+  "additional_text": "sc Cham var kabʼnal winaq",
+  "examples": [
+    {
+      "example_maya": "Ebʼnaq kabʼnal kajan ebʼ naq xol mimeq teʼ",
+      "example_spa": "Los lacandones viven en la montaña",
+      "dialect": null
+    }
+  ],
+  "uuid": "b8a135d3-36a3-40da-82f5-4267fbbdfcf2"
+}

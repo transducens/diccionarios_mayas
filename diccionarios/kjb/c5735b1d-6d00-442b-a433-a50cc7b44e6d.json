@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼixhubʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pinol especial hecho con panela, maíz tostado y molido",
+  "definitionDialect": "general",
+  "additional_text": "SInv Inbʼixhubʼ, ixim Sinón Wakabʼ S Bʼixh",
+  "examples": [
+    {
+      "example_maya": "Xala intxutx ixnam chi sjatne xala bʼixhubʼ",
+      "example_spa": "Mi abuelita está preparando este tipo de pinol especial",
+      "dialect": null
+    }
+  ],
+  "uuid": "c5735b1d-6d00-442b-a433-a50cc7b44e6d"
+}

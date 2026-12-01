@@ -1,0 +1,19 @@
+{
+  "entryWord": "Soman",
+  "entryWordDialect": null,
+  "altEntryWord": "Chinsombʼaj",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chi somayi",
+  "altEntryWordDialect2": null,
+  "definition": "Mezclado, surtido, revuelto",
+  "definitionDialect": "General",
+  "additional_text": "p (chinsombʼaʼ Sol) //Som// TP So",
+  "examples": [
+    {
+      "example_maya": "Soman an ubʼal yetoq ixim ixim",
+      "example_spa": "El frijol está mezclando con el maíz",
+      "dialect": null
+    }
+  ],
+  "uuid": "5b0bf30b-f09e-48b7-bbb2-8d86d33703c0"
+}

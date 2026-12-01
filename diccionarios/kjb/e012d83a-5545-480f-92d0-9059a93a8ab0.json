@@ -1,0 +1,24 @@
+{
+  "entryWord": "Lem",
+  "entryWordDialect": null,
+  "altEntryWord": "Slemal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "noʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Gusano verde de plantas, especialmente de verduras Apurate",
+  "definitionDialect": "general",
+  "additional_text": "sInv var lim s Lem Kʼaj noʼ",
+  "examples": [
+    {
+      "example_maya": "Xiwil no lem yin an itaj",
+      "example_spa": "En la verdura hay muchos gusanos verdes",
+      "dialect": null
+    },
+    {
+      "example_maya": "Cha unin lem mayal ay kʼu",
+      "example_spa": "Niño apurate, ya es tarde",
+      "dialect": null
+    }
+  ],
+  "uuid": "e012d83a-5545-480f-92d0-9059a93a8ab0"
+}

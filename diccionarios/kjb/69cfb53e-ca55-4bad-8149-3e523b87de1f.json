@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chemom",
+  "entryWordDialect": null,
+  "altEntryWord": "chemwom",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tejedor",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "sAgen Inchemom, naq, ix vi //Chemw// t Chem",
+  "examples": [
+    {
+      "example_maya": "Cham Pasil ay owan schemom txowej cham",
+      "example_spa": "Don Basilio tiene cinco tejedores de chamarras",
+      "dialect": null
+    }
+  ],
+  "uuid": "69cfb53e-ca55-4bad-8149-3e523b87de1f"
+}

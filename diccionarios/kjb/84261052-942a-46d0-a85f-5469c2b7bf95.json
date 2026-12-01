@@ -1,0 +1,24 @@
+{
+  "entryWord": "Kusi",
+  "entryWordDialect": null,
+  "altEntryWord": "Kusan ajoq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Entristecerse, estar triste Entristecerse, ponerse triste",
+  "definitionDialect": "general",
+  "additional_text": "vi Chinkusi, kusnaq, aqʼ kusoq vic vi Kus",
+  "examples": [
+    {
+      "example_maya": "Ayinti chinkusi",
+      "example_spa": "Yo estoy triste",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chi kus inkʼul",
+      "example_spa": "Estoy triste",
+      "dialect": null
+    }
+  ],
+  "uuid": "84261052-942a-46d0-a85f-5469c2b7bf95"
+}

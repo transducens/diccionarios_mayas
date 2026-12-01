@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jiqʼaʼ",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Una hervida de maíz camagua Ahogarse",
+  "definitionDialect": "general",
+  "additional_text": "VT Jiqʼ T",
+  "examples": [
+    {
+      "example_maya": "Jiqʼaʼ max yun ixim ajan bʼutx yuj ix Anixh",
+      "example_spa": "Ana hirvió sólo una vez el maíz camagua",
+      "dialect": null
+    }
+  ],
+  "uuid": "266960f4-bf71-43a6-af6f-021c0704c6a6"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Siwi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer leña, leñar",
+  "definitionDialect": "",
+  "additional_text": "VI Chinsiwi, siwinaq, aqʼ siwoq I //Siw// SI Si",
+  "examples": [
+    {
+      "example_maya": "Lanan siwi jun naq winaq xol teʼ",
+      "example_spa": "Un hombre está haciendo leña en el bosque",
+      "dialect": null
+    }
+  ],
+  "uuid": "d66019af-0b79-4294-a3d9-b64bce8a8616"
+}

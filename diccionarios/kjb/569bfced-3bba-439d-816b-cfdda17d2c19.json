@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mubʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Humo Chimenea, sahumador, incensario Echar humo",
+  "definitionDialect": "general",
+  "additional_text": "sinv Inmubʼ, smubʼal Ak smubʼal s Mubʼ Qʼaqʼ (qʼaʼ, Sol)",
+  "examples": [
+    {
+      "example_maya": "Xiwil mubʼ yul chʼenika",
+      "example_spa": "En el temascal hay mucho humo",
+      "dialect": null
+    }
+  ],
+  "uuid": "569bfced-3bba-439d-816b-cfdda17d2c19"
+}

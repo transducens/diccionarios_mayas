@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chemlan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tejer",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "vi Chinchemli, chemlinaq vi //Cheml// t Chem",
+  "examples": [
+    {
+      "example_maya": "Chemlan nani txo wuneʼ majxa ontoq konobʼ",
+      "example_spa": "Hija, tejé ya no vamos a ir al pueblo",
+      "dialect": null
+    }
+  ],
+  "uuid": "eb024e02-eb94-4c4d-ac23-186a48d744f2"
+}

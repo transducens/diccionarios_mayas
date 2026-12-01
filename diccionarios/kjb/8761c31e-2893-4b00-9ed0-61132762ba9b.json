@@ -1,0 +1,19 @@
+{
+  "entryWord": "Katxonjom",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Regatona, revendedora, revendedor",
+  "definitionDialect": "general",
+  "additional_text": "sAgen Inkatxonjom, naq, ix vt //Katxonj// Núm Ka s Txon",
+  "examples": [
+    {
+      "example_maya": "Cham Luin katxonjom cham",
+      "example_spa": "Don Pedro es revendedor",
+      "dialect": null
+    }
+  ],
+  "uuid": "8761c31e-2893-4b00-9ed0-61132762ba9b"
+}

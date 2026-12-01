@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼannam",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "qʼan tzolol",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mariposa amarilla",
+  "definitionDialect": "General",
+  "additional_text": "SMS Inqʼannam, noʼ Var TAdj Qʼan s Nam Nam (Sol) Kʼajnoʼ",
+  "examples": [
+    {
+      "example_maya": "Txʼoqxa no qʼannam xol an itaj",
+      "example_spa": "En la hortaliza hay muchas mariposas amarillas",
+      "dialect": "sol"
+    }
+  ],
+  "uuid": "75351c67-1e1b-410e-b727-e8fdd8ecb332"
+}

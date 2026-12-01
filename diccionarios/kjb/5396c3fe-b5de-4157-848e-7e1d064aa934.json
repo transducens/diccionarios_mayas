@@ -1,0 +1,19 @@
+{
+  "entryWord": "Meliaxh",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Calcetín Medias Suéter",
+  "definitionDialect": "",
+  "additional_text": "SInv Inmelyaxh, an (Eul) Pichilej Medias",
+  "examples": [
+    {
+      "example_maya": "Max kʼaytoq an meliaxh",
+      "example_spa": "Los calcetines se perdieron",
+      "dialect": null
+    }
+  ],
+  "uuid": "5396c3fe-b5de-4157-848e-7e1d064aa934"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼun txʼai kʼun stxʼai",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Masticable, suave para masticar",
+  "definitionDialect": "",
+  "additional_text": "vi",
+  "examples": [
+    {
+      "example_maya": "Te saq waleʼ kʼun stxʼai teʼ",
+      "example_spa": "La caña blanca es muy suave para masticar",
+      "dialect": null
+    }
+  ],
+  "uuid": "e963e397-3c5d-46c6-bec5-2aaae771d782"
+}

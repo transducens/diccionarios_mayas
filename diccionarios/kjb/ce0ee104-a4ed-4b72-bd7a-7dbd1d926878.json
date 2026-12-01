@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼeq qʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Color café claro",
+  "definitionDialect": "general",
+  "additional_text": "Adj TP Qʼe Adj Qʼan",
+  "examples": [
+    {
+      "example_maya": "An skamixh ix unin qʼeq qʼan yili an",
+      "example_spa": "La blusa de la niña es de color negro y amarillo",
+      "dialect": null
+    }
+  ],
+  "uuid": "ce0ee104-a4ed-4b72-bd7a-7dbd1d926878"
+}

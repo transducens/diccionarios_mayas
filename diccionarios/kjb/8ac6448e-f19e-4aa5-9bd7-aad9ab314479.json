@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tʼanxi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mirar a cada rato",
+  "definitionDialect": "",
+  "additional_text": "VI Chintʼanxi t //Tʼanx// P Tʼan",
+  "examples": [
+    {
+      "example_maya": "Tokʼal chi tʼanxi eloq naq unin yilon stxutx",
+      "example_spa": "El niño está mirando a cada rato a su mamá",
+      "dialect": null
+    }
+  ],
+  "uuid": "8ac6448e-f19e-4aa5-9bd7-aad9ab314479"
+}

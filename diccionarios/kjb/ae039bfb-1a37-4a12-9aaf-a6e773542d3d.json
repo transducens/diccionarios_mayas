@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼam",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Nada No hay No Falta",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "Neg",
+  "examples": [
+    {
+      "example_maya": "Kʼam atzʼam bʼay txombʼal",
+      "example_spa": "No hay sal en el mercado",
+      "dialect": null
+    }
+  ],
+  "uuid": "ae039bfb-1a37-4a12-9aaf-a6e773542d3d"
+}

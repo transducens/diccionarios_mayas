@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ulawom",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Visitante, visita",
+  "definitionDialect": "general",
+  "additional_text": "sAg Wulawom, naq, ix //Ula// sI Ul",
+  "examples": [
+    {
+      "example_maya": "Ay ebʼ naq ulawom max ekʼ stilaq na",
+      "example_spa": "Algunos visitantes pasaron a las casas",
+      "dialect": null
+    }
+  ],
+  "uuid": "a2da959f-a1ca-4d98-a1a1-c1fa27a1b720"
+}

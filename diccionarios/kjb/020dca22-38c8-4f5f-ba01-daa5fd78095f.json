@@ -1,0 +1,19 @@
+{
+  "entryWord": "Junabʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hace un año",
+  "definitionDialect": "general",
+  "additional_text": "AdvT Jun NC",
+  "examples": [
+    {
+      "example_maya": "Junabʼi tax max inbʼet kan Baríyas",
+      "example_spa": "Hace un año que fui a Barillas",
+      "dialect": null
+    }
+  ],
+  "uuid": "020dca22-38c8-4f5f-ba01-daa5fd78095f"
+}

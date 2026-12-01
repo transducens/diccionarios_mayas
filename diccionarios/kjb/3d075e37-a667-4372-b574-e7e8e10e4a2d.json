@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chalejbʼail",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Encuentro de personas",
+  "definitionDialect": "Español",
+  "additional_text": "vRefl Inchalejbʼail",
+  "examples": [
+    {
+      "example_maya": "Tolabʼ ay chalejbʼail yekal konobʼ yetoq ebʼ cham yajawil",
+      "example_spa": "Dice que mañana habrá un encuentro en el pueblo con las autoridades",
+      "dialect": null
+    }
+  ],
+  "uuid": "3d075e37-a667-4372-b574-e7e8e10e4a2d"
+}

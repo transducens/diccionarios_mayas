@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jotzʼobʼtanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chinjotzʼobʼtanej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rayar continuamente",
+  "definitionDialect": "general",
+  "additional_text": "vt //Jotzʼobʼtane// t Jotzʼ t",
+  "examples": [
+    {
+      "example_maya": "Naq unin chi sjotzʼobʼtanej naq yul yun",
+      "example_spa": "El niño raya continuamente el cuaderno",
+      "dialect": null
+    }
+  ],
+  "uuid": "41026118-462e-42f7-ad7e-0a4e277096f2"
+}

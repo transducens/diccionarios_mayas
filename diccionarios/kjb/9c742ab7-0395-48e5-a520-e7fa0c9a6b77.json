@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yaxliqʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Arbolito o arbusto negro, oscura",
+  "definitionDialect": "Spanish",
+  "additional_text": "sInv Inayaxliqʼan, teʼ",
+  "examples": [
+    {
+      "example_maya": "Max inbʼixel jun sat te yaxliqʼan",
+      "example_spa": "Yo corté la fruta de un arbusto negro",
+      "dialect": null
+    }
+  ],
+  "uuid": "9c742ab7-0395-48e5-a520-e7fa0c9a6b77"
+}

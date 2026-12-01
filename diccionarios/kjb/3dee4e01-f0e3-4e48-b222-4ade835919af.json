@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzawawi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar muy secas, ramas, hojas, etc Andar una persona que lleva cargada ramas secas",
+  "definitionDialect": "Español",
+  "additional_text": "VAtec Chi tzawawi Chi ekʼ tzawawoq Tzaw",
+  "examples": [
+    {
+      "example_maya": "Tzawawi xakʼal ixim xaq awal yuj qʼaʼ",
+      "example_spa": "Las hojas de la milpa están muy secas por el calor del sol",
+      "dialect": null
+    }
+  ],
+  "uuid": "3dee4e01-f0e3-4e48-b222-4ade835919af"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xel abʼa",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Xil abʼa",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "Chil abʼa",
+  "altEntryWordDialect2": "Sol",
+  "definition": "Adiós Cuídese",
+  "definitionDialect": "general",
+  "additional_text": "VRefl Sinón Kaywaltuʼ vt Il",
+  "examples": [
+    {
+      "example_maya": "Xel abʼa Malin, oqxa jil yekal",
+      "example_spa": "Adiós María, ay nos vemos mañana",
+      "dialect": null
+    }
+  ],
+  "uuid": "cc534cb8-25ab-4ed8-94be-661fb1fd16e3"
+}

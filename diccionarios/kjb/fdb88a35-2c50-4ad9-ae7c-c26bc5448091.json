@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jixlabʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer ruido al aporrear trigo con vara delgada",
+  "definitionDialect": "General",
+  "additional_text": "vi Chi jixlabʼi //Jixlabʼ// T Jix T",
+  "examples": [
+    {
+      "example_maya": "Ebʼ cham maqʼom tiriwo toxa kʼal chi jixlabʼi ebʼ cham",
+      "example_spa": "Las varas delgadas con las que están aporreando trigo hacen mucho ruido",
+      "dialect": null
+    }
+  ],
+  "uuid": "fdb88a35-2c50-4ad9-ae7c-c26bc5448091"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yabʼan, yaqbʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mientras",
+  "definitionDialect": "es",
+  "additional_text": "Part",
+  "examples": [
+    {
+      "example_maya": "Lowoqon, yaqbʼan chi qʼanjabʼ ebʼ",
+      "example_spa": "Comamos mientras ellos platican",
+      "dialect": null
+    }
+  ],
+  "uuid": "52f62a5b-914d-44c5-b53d-35ae49222034"
+}

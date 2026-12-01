@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jeʼix",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "¡Caramba!, (palabra que se dice al oír algo extraño o molesto)",
+  "definitionDialect": "general",
+  "additional_text": "Adm Var",
+  "examples": [
+    {
+      "example_maya": "¡Jeʼix! ¿mak max alon juntuʼ?",
+      "example_spa": "¡Caramba!, ¿Quién dijo eso?",
+      "dialect": null
+    }
+  ],
+  "uuid": "bd3ba385-1010-4bc8-82d5-a0bed382d908"
+}

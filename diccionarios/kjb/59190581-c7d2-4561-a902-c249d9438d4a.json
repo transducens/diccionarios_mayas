@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kachʼbʼen",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Bagazo Huella de algo que está masticado",
+  "definitionDialect": "",
+  "additional_text": "SInv Skachʼbʼen T Kachʼ",
+  "examples": [
+    {
+      "example_maya": "Xiwil kachʼbʼen txitam kaytiʼ",
+      "example_spa": "Aquí hay muchos bagazos del cerdo",
+      "dialect": null
+    }
+  ],
+  "uuid": "59190581-c7d2-4561-a902-c249d9438d4a"
+}

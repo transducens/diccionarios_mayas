@@ -1,0 +1,19 @@
+{
+  "entryWord": "Taxax",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Carne salada seca Cecina",
+  "definitionDialect": "Spanish",
+  "additional_text": "SInv Intaxax, noʼ Sinón taqin chibʼej Tasajo Loc Chibʼej, noʼ",
+  "examples": [
+    {
+      "example_maya": "Chi txonlay no taxax konobʼ",
+      "example_spa": "En el pueblo venden carne seca",
+      "dialect": null
+    }
+  ],
+  "uuid": "b117dacf-4fea-453e-9121-cd7b92704209"
+}

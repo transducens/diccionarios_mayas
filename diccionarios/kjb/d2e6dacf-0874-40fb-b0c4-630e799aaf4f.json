@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xhoqlabʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer ruido al hervir cosa líquidas",
+  "definitionDialect": "es",
+  "additional_text": "vi Chi xhoqlabʼi t //Xhoqlabʼ p Xhoq",
+  "examples": [
+    {
+      "example_maya": "Txʼoqxa xhoqlabʼi yuqʼ ixim bʼutx",
+      "example_spa": "El nixtamal está hirviendo y hace mucho ruido",
+      "dialect": null
+    }
+  ],
+  "uuid": "d2e6dacf-0874-40fb-b0c4-630e799aaf4f"
+}

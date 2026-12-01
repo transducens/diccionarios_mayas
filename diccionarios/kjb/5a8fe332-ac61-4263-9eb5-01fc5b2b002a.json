@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chememi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tejer rápido Quedar bien aplastado, como monte",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "vAtec t Chem",
+  "examples": [
+    {
+      "example_maya": "Chememi xolaq an akʼun bʼay max saqchi no txʼiʼ",
+      "example_spa": "El monte donde jugaron los perros está bien aplastado",
+      "dialect": null
+    }
+  ],
+  "uuid": "5a8fe332-ac61-4263-9eb5-01fc5b2b002a"
+}

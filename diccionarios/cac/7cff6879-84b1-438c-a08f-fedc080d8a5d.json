@@ -1,0 +1,23 @@
+{
+  "entryWord": "Yik",
+  "definition": "Cuando; propio de",
+  "additional_text": "cnj var Bʼakʼinh R ncj ʼIk",
+  "examples": [
+    {
+      "example_maya": "ʼAtkni yik hin jawi",
+      "example_spa": "Se fue cuando yo vine",
+      "dialect": null
+    },
+    {
+      "example_maya": "ʼAtin yik sjawi",
+      "example_spa": "Me fui cuando él vino",
+      "dialect": null
+    }
+  ],
+  "uuid": "7cff6879-84b1-438c-a08f-fedc080d8a5d",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

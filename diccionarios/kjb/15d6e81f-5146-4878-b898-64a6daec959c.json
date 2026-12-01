@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pinol Pinol de trigo",
+  "definitionDialect": "general",
+  "additional_text": "sInv Inkʼaj, ixim",
+  "examples": [
+    {
+      "example_maya": "Ix unin chi jutxʼ ix ixim kʼaj",
+      "example_spa": "La niña está moliendo el pinol de trigo",
+      "dialect": null
+    }
+  ],
+  "uuid": "15d6e81f-5146-4878-b898-64a6daec959c"
+}

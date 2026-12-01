@@ -1,0 +1,24 @@
+{
+  "entryWord": "Xew",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Azulejo, pájaro Después De ahí, luego",
+  "definitionDialect": "general",
+  "additional_text": "SInv\\Part Inxew, noʼ Part Xewtuʼ Después Topón Ya xew Lugar en la montaña de San Pedro Soloma Xew Tzʼikin, noʼ Xew",
+  "examples": [
+    {
+      "example_maya": "No xew max loq no xim ajan",
+      "example_spa": "Los azulejos se comieron el elote",
+      "dialect": null
+    },
+    {
+      "example_maya": "Max onbʼet lowoq, xewtu kax max onsaqchi",
+      "example_spa": "Fuimos a comer y de ahí a jugar",
+      "dialect": null
+    }
+  ],
+  "uuid": "6fa77889-14c7-432c-bffc-ae0c9223a5ad"
+}

@@ -1,0 +1,34 @@
+{
+  "entryWord": "Kʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Y siempre Hasta Atrevido, abusivo, sin respeto En vano, debalde Más abajo Siempre, de todos modos Según, depende de De vez en cuando Hasta Al mismo tiempo, simultáneo: lo mismo Cada vez Aún Aunque Más arriba Doscientos Sesenta Cincuenta Ciento cuarenta",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "Part Coment Sufijo usado con los números veinte, cincuenta, sesenta, noventa y de cien en adelante, contando de veinte en veinte Part Komon kʼal Part Nabʼa kʼal Part Takʼal yaytiʼ(ta kʼal yaytuʼ, Sol) Takʼal yalan Part Tokʼaltaʼa Part Atakʼalaʼ (Eul) Part Bʼaytaqkʼalmi Part Atakʼala (Sol) Akʼalakʼal Part Junjun kʼal el Part Kaxkʼal Part Kaxkʼalmi Part Ta kʼal yajtiʼ (ta kʼal yajtuʼ, Sol) NumCard Lajonkʼal NumCard Oxkʼal Lajon yoxkʼal NumCard Uqkʼal NumCard Véase junkʼal Var Winaq Part Kʼal",
+  "examples": [
+    {
+      "example_maya": "Ay junkʼal intxitam max intxonoʼ",
+      "example_spa": "Vendí veinte cerdos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Junjun kʼal el chinbʼet yichkan chinyabʼani",
+      "example_spa": "Cada vez que iba a Ixcán me enfermaba",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ato kʼal yekal",
+      "example_spa": "Hasta mañana",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chinbʼet kʼaltaʼ konobʼ",
+      "example_spa": "Yo siempre iba al pueblo",
+      "dialect": null
+    }
+  ],
+  "uuid": "49c80612-15f2-445e-9d29-ae4916bf5c8f"
+}

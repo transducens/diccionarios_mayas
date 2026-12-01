@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jom",
+  "entryWordDialect": null,
+  "altEntryWord": "pechʼan",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": "joy",
+  "altEntryWordDialect2": null,
+  "definition": "Escudilla, guacal hecho de la mitad de un tol",
+  "definitionDialect": "",
+  "additional_text": "sInv Injom, teʼ Sinón Var",
+  "examples": [
+    {
+      "example_maya": "Max inman oxebʼ injom txombʼal",
+      "example_spa": "Compré tres escudillas en el mercado",
+      "dialect": null
+    }
+  ],
+  "uuid": "5f57bcf1-8fb8-435c-ac79-1a8d3a406952"
+}

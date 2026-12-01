@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tuktuk",
+  "entryWordDialect": null,
+  "altEntryWord": "Intuktuk, noʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pájaro carpintero",
+  "definitionDialect": "general",
+  "additional_text": "SInv P Tuk Tzʼikin, noʼ",
+  "examples": [
+    {
+      "example_maya": "Chi el yaw jun tuktuk xol teʼ",
+      "example_spa": "El pájaro carpintero canta en el bosque",
+      "dialect": null
+    }
+  ],
+  "uuid": "9ef380bb-df6b-4500-9178-b92378d9124e"
+}

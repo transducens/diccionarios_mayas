@@ -1,0 +1,19 @@
+{
+  "entryWord": "Potzʼkinej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chinpotozʼkinej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Magullar Al tocar una fruta para saber si ya está buena para comer",
+  "definitionDialect": "Spanish",
+  "additional_text": "VT Coment T //Potzʼkine// PT Potzʼ",
+  "examples": [
+    {
+      "example_maya": "Ix unin chi potzʼkinej ix skʼul an qʼoqʼ",
+      "example_spa": "La niña magulla el chilacayote",
+      "dialect": null
+    }
+  ],
+  "uuid": "d01dce99-8546-4747-9301-f17fc74e4416"
+}

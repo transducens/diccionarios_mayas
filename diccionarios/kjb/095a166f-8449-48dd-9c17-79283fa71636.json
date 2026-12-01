@@ -1,0 +1,19 @@
+{
+  "entryWord": "Wixhwoni",
+  "entryWordDialect": null,
+  "altEntryWord": "Wixhwon",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Chiwchoni",
+  "altEntryWordDialect2": null,
+  "definition": "Piar los pollitos, chompipe o pajaritos",
+  "definitionDialect": "",
+  "additional_text": "vi Chi wixhwoni Sinón I Wixh",
+  "examples": [
+    {
+      "example_maya": "No yune kaxhlan chi wixhwon no yuj sik",
+      "example_spa": "Los pollitos están piando por el frío",
+      "dialect": null
+    }
+  ],
+  "uuid": "095a166f-8449-48dd-9c17-79283fa71636"
+}

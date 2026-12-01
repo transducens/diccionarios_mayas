@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼasneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Bʼasnebʼil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ser tacaño, negar dar algo",
+  "definitionDialect": "Español",
+  "additional_text": "vt Var Bʼatxlej (Eul)",
+  "examples": [
+    {
+      "example_maya": "Ay anima puchal bʼas yetoq tzetaq yetal",
+      "example_spa": "Hay personas miserables con sus cosas",
+      "dialect": null
+    }
+  ],
+  "uuid": "e856c545-db3e-4267-a53f-12bf2eba76a2"
+}

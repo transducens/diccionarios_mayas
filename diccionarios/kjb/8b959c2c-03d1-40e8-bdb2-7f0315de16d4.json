@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kuchulu",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "kuchulu",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Inkuchulu",
+  "altEntryWordDialect2": null,
+  "definition": "Cuchillo",
+  "definitionDialect": "general",
+  "additional_text": "sInv chʼen Sinón nawux (Eul) Cuchillo",
+  "examples": [
+    {
+      "example_maya": "Max kʼaytoq chʼen inkuchulu",
+      "example_spa": "Mi cuchillo se perdió",
+      "dialect": null
+    }
+  ],
+  "uuid": "8b959c2c-03d1-40e8-bdb2-7f0315de16d4"
+}

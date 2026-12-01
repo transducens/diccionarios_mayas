@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kanpakʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cuatro lados",
+  "definitionDialect": "Español",
+  "additional_text": "MedL Skanpakʼil Núm Kan",
+  "examples": [
+    {
+      "example_maya": "Te inna max poj skanpakʼil te yuj kixkabʼ",
+      "example_spa": "Mi casa se rajó de los cuatro lados por el terremoto",
+      "dialect": null
+    }
+  ],
+  "uuid": "c7fb5ff8-56fc-4afa-899a-7e1964299e53"
+}

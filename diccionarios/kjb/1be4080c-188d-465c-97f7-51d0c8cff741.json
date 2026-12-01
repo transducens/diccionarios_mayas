@@ -1,0 +1,19 @@
+{
+  "entryWord": "Suqʼxi",
+  "entryWordDialect": null,
+  "altEntryWord": "Chinsuqʼxi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Jalar mocos con la nariz",
+  "definitionDialect": "general",
+  "additional_text": "VI VI //Suqʼx// VIT Suqʼ",
+  "examples": [
+    {
+      "example_maya": "Chi suqʼxi ix unin yetoq stxam, yuj tol kʼam stxʼambʼal ix",
+      "example_spa": "La niña jala los mocos con la nariz porque no tiene pañuelo",
+      "dialect": null
+    }
+  ],
+  "uuid": "1be4080c-188d-465c-97f7-51d0c8cff741"
+}

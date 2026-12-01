@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ajxul tzoyol",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Wajxul tzoyol",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Güisquilillo silvestre",
+  "definitionDialect": "General",
+  "additional_text": "scl an",
+  "examples": [
+    {
+      "example_maya": "Xiwil an ajxul tzoyol xol ixim awal",
+      "example_spa": "Entre la milpa hay muchos güisquilillos silvestres",
+      "dialect": null
+    }
+  ],
+  "uuid": "fadccd39-46c5-446d-bbfc-be0623b7df46"
+}

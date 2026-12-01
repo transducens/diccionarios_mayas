@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yalan nawon",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ayudante del cofrade que va a la cueva de yalan na",
+  "definitionDialect": "General",
+  "additional_text": "SAgen",
+  "examples": [
+    {
+      "example_maya": "Cham Matin yalan nawom cham yetoq ebʼ icham alkal",
+      "example_spa": "Don mateo es ayudante de los cofrades para ir a ver señales en la cueva",
+      "dialect": null
+    }
+  ],
+  "uuid": "5ce028cd-0732-4a63-8ea7-8bb408451cf0"
+}

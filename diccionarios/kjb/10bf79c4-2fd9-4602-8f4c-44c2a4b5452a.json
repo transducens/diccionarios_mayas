@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jewobʼtanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Jewobʼtane",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Jew",
+  "altEntryWordDialect2": null,
+  "definition": "Abrir mucho la boca de una cosa, estirar",
+  "definitionDialect": "Eul.",
+  "additional_text": "VT Chinjewobʼtanej //Jewobʼtane// T P",
+  "examples": [
+    {
+      "example_maya": "Chi jewobʼtanej ix unin sti txʼan pa",
+      "example_spa": "La niña estira mucho la boca del morral",
+      "dialect": "Eul."
+    }
+  ],
+  "uuid": "10bf79c4-2fd9-4602-8f4c-44c2a4b5452a"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chapaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Comer granos cocidos, como trigo o maíz",
+  "definitionDialect": "Spanish",
+  "additional_text": "vT Chinchapaʼ, chinchapwi, chapbʼil, chapoj T Chap",
+  "examples": [
+    {
+      "example_maya": "No txitam tokʼal chi schap no ixim sat ixim",
+      "example_spa": "El cerdo sólo come granos de maíz cocido",
+      "dialect": null
+    }
+  ],
+  "uuid": "e384a290-974c-48cd-9a02-4665a5d60af3"
+}

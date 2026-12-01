@@ -1,0 +1,19 @@
+{
+  "entryWord": "Emachʼlan",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Chinʼemachʼli",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "emachʼlinaq",
+  "altEntryWordDialect2": null,
+  "definition": "Chancear, bromear",
+  "definitionDialect": "General",
+  "additional_text": "VI //Emachʼl// Var ejmachʼlan s Emachʼ",
+  "examples": [
+    {
+      "example_maya": "Katal, emachʼlan yetoq ebʼ naq unin",
+      "example_spa": "Catarina bromea con los niños",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "e68759b7-4ac5-4b82-9da3-6740a6c04114"
+}

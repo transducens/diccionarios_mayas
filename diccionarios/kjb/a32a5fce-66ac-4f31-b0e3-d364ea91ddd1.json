@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼanaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Día del calendario Qʼanjobʼal Maya",
+  "definitionDialect": "General",
+  "additional_text": "s Cham",
+  "examples": [
+    {
+      "example_maya": "Chachtoj txajloq konobʼ yekal tol kʼanaʼ cham",
+      "example_spa": "Mañana es día del calendario Qʼanjobʼal Maya, andá a rezar al pueblo",
+      "dialect": null
+    }
+  ],
+  "uuid": "a32a5fce-66ac-4f31-b0e3-d364ea91ddd1"
+}

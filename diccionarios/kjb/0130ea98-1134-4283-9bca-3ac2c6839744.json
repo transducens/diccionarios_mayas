@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txultxon yekʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Caminar rápido animales",
+  "definitionDialect": "General",
+  "additional_text": "viDir //Txultxon// ST Txul",
+  "examples": [
+    {
+      "example_maya": "Txultxon yekʼ jun txʼow yul kan",
+      "example_spa": "El ratón camina muy rápido en el tapanco",
+      "dialect": null
+    }
+  ],
+  "uuid": "0130ea98-1134-4283-9bca-3ac2c6839744"
+}

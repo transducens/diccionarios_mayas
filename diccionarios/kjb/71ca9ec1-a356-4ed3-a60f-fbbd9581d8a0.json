@@ -1,0 +1,19 @@
+{
+  "entryWord": "Wax",
+  "entryWordDialect": null,
+  "altEntryWord": "Inwax, noʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gato de monte",
+  "definitionDialect": "Spanish",
+  "additional_text": "SIV s Wax Noʼ",
+  "examples": [
+    {
+      "example_maya": "Ay yolan jun wax xol teʼ",
+      "example_spa": "El gato de monte tiene su cueva en el bosque",
+      "dialect": null
+    }
+  ],
+  "uuid": "71ca9ec1-a356-4ed3-a60f-fbbd9581d8a0"
+}

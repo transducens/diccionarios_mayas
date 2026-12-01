@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yaqabʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Inyaqabʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "teʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Flor de muerto",
+  "definitionDialect": "s.Inv.",
+  "additional_text": "an Var Yaqjabʼ A Yaq",
+  "examples": [
+    {
+      "example_maya": "Cham Tumaxh max yaw cham an yaqabʼ yul stxʼotxʼ",
+      "example_spa": "Don Tomás sembró flor de muerto en su terreno",
+      "dialect": null
+    }
+  ],
+  "uuid": "e82bc102-9157-47ac-8b10-3bd6d20ef904"
+}

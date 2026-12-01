@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼiskixtaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Contado por pequeños grupos",
+  "definitionDialect": "General",
+  "additional_text": "Adj A //Bʼiskixtaq// t Bʼis",
+  "examples": [
+    {
+      "example_maya": "Ixim pan bʼiskixtaq max yun skan ixim yuj cham jatnem pan",
+      "example_spa": "El pan fue contado por pequeños grupos por el panadero",
+      "dialect": null
+    }
+  ],
+  "uuid": "a9f82cb8-695a-48c5-9f44-8452d86ce710"
+}

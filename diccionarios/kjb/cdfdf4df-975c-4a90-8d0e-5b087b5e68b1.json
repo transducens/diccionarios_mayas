@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaqtzʼojinaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rojo claro",
+  "definitionDialect": "es",
+  "additional_text": "Adj vi //Qaqtzʼoji// A Kaq",
+  "examples": [
+    {
+      "example_maya": "Jun txʼambʼalejtiʼ, kaqtzʼojinaq yili",
+      "example_spa": "Este pañuelo es rojo claro",
+      "dialect": null
+    }
+  ],
+  "uuid": "cdfdf4df-975c-4a90-8d0e-5b087b5e68b1"
+}

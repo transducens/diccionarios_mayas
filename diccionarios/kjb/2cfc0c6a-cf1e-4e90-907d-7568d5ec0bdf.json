@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xop sat",
+  "entryWordDialect": null,
+  "altEntryWord": "Xoqʼ sat",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Puches, pluma que tiene la gallina en los oídos, Ojo morado por golpe",
+  "definitionDialect": "General",
+  "additional_text": "sCl Var P Xop",
+  "examples": [
+    {
+      "example_maya": "Yaʼay no xopsat kaxhlan",
+      "example_spa": "La gallina que tiene plumas en los oídos, está enferma",
+      "dialect": null
+    }
+  ],
+  "uuid": "2cfc0c6a-cf1e-4e90-907d-7568d5ec0bdf"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ubʼej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Ubʼuʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Matar o tirar con cerbatana",
+  "definitionDialect": "general",
+  "additional_text": "vt Chi wubʼej ubʼbʼil chinʼubʼwi, ubʼuj, ubʼoj Var PT Ubʼ",
+  "examples": [
+    {
+      "example_maya": "Max bʼet wubʼej jun no tzʼikin",
+      "example_spa": "Fui a matar un pájaro con cerbatana",
+      "dialect": null
+    }
+  ],
+  "uuid": "1a16b3a3-0282-4395-8240-6b8129eb44ed"
+}

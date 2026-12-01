@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaqbʼanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Kaqbʼaneʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Calentar",
+  "definitionDialect": "",
+  "additional_text": "vt Chinkaqbʼanej vt //Kaqbʼane// A Kaq",
+  "examples": [
+    {
+      "example_maya": "Kaqbʼanej jabʼoq waʼ inqʼanaʼ, tol chi taq intiʼ",
+      "example_spa": "Calentame un poco de agua por favor, tengo sed",
+      "dialect": null
+    }
+  ],
+  "uuid": "8c2e91bd-5732-40f4-a229-eb09e89cd6e7"
+}

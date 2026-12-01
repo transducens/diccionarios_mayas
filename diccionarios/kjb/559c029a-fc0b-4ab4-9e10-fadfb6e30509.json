@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xuk",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Canasta Petaquilla",
+  "definitionDialect": "General",
+  "additional_text": "sInv Inxuk, teʼ //Xujx// s Xuk",
+  "examples": [
+    {
+      "example_maya": "Ayay an ubʼal yul te xuk",
+      "example_spa": "El frijol está en la canasta",
+      "dialect": null
+    }
+  ],
+  "uuid": "559c029a-fc0b-4ab4-9e10-fadfb6e30509"
+}

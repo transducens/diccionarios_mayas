@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼaqbʼejal txʼotxʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Trasto de barro",
+  "definitionDialect": "General",
+  "additional_text": "scl Intzʼaqbʼejal txʼotxʼ, txʼotxʼ MT Tzʼaq s Txʼotxʼ",
+  "examples": [
+    {
+      "example_maya": "Jun txʼotxʼ sekʼti, tzʼaqbʼejal txʼotxʼ",
+      "example_spa": "Esta taza es de barro",
+      "dialect": null
+    }
+  ],
+  "uuid": "d9f9c4ed-ec08-451c-9878-c64273db69e6"
+}

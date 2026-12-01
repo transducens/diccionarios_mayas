@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼotxbʼaneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Kʼotxbʼanej",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer corto, acortar",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt Kʼotxbʼanebʼil var",
+  "examples": [
+    {
+      "example_maya": "Mak max kʼotxbʼanen kan stxʼan no chej?",
+      "example_spa": "¿Quién dejó corto el lazo de la bestia?",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "f1700a10-b737-4cc2-ba8a-1fbbc6c7926c"
+}

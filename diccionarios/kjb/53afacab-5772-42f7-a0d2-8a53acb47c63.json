@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ajaw",
+  "entryWordDialect": null,
+  "altEntryWord": "Yajaw",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Día sagrado del calendario Maya Dios de los Mayas Líder, presidente, jefe",
+  "definitionDialect": "Spanish",
+  "additional_text": "SNP Cham SSP s Aj",
+  "examples": [
+    {
+      "example_maya": "A bʼay cham ajawti atu chi qʼanlay skawil no jobʼbʼejal noʼ, yetoq chʼen tumin",
+      "example_spa": "En este día sagrado maya se pide salud de los animales domésticos, también el dinero",
+      "dialect": null
+    }
+  ],
+  "uuid": "53afacab-5772-42f7-a0d2-8a53acb47c63"
+}

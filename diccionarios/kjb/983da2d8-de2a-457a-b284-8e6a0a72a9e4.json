@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼexel",
+  "entryWordDialect": null,
+  "altEntryWord": "kʼex",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tuco Tocayo",
+  "definitionDialect": "General",
+  "additional_text": "sInv Inkʼexel, naq, ix Skʼexeloq En lugar de tocayo Var kʼex p Kʼex",
+  "examples": [
+    {
+      "example_maya": "Naq uninti tol inkʼexel naq",
+      "example_spa": "Este niño es mi tocayo",
+      "dialect": null
+    }
+  ],
+  "uuid": "983da2d8-de2a-457a-b284-8e6a0a72a9e4"
+}

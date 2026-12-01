@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kanal Wakax",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Baile de toritos",
+  "definitionDialect": "Español",
+  "additional_text": "scl Inkanal wakax, noʼ Kan Wakax",
+  "examples": [
+    {
+      "example_maya": "A yet qʼin chi ayoltiʼ ay kanal wakax oq qʼin chi okoq",
+      "example_spa": "Para la próxima fiesta habrá baile del torito",
+      "dialect": null
+    }
+  ],
+  "uuid": "e350bfd5-5ccf-4982-b428-4131700a7c87"
+}

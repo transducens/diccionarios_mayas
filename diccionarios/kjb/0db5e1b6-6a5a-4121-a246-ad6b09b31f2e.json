@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ix ukʼaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Wix ukʼaʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "noʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Oveja que tiene cuernos",
+  "definitionDialect": "",
+  "additional_text": "SCl s Ix s Ukʼ",
+  "examples": [
+    {
+      "example_maya": "Max kʼaytoq no kalnel ix ukʼaʼ",
+      "example_spa": "La oveja sin cuernos se perdió",
+      "dialect": null
+    }
+  ],
+  "uuid": "0db5e1b6-6a5a-4121-a246-ad6b09b31f2e"
+}

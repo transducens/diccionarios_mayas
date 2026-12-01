@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xiwi",
+  "entryWordDialect": null,
+  "altEntryWord": "Xiwan ʼajoq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tener miedo Asustar Espantarse Asustarse",
+  "definitionDialect": "Español",
+  "additional_text": "vi Chinxiwi, xiwnaq, aqʼxiwoq i //Xiw// vidir",
+  "examples": [
+    {
+      "example_maya": "Max xiw ix yuj no oq",
+      "example_spa": "Ella se asustó por el coyote",
+      "dialect": null
+    }
+  ],
+  "uuid": "d754bfed-f2af-46aa-afc8-073b26405fed"
+}

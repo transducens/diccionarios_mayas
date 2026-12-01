@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tolobʼtaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Aguanoso: muchos tamales",
+  "definitionDialect": "Spanish",
+  "additional_text": "Adj Stolobʼtaqil, chi tolobʼtaqbʼi s //Tolobʼ//",
+  "examples": [
+    {
+      "example_maya": "Maj inlo ixim txʼixti tolobʼtaq ixim",
+      "example_spa": "No me gustan los tamales aguanosos",
+      "dialect": null
+    }
+  ],
+  "uuid": "58b4ceb9-d8da-4310-945b-f7962c5713f8"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aman yeji",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Aman yayji",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hundido: terreno",
+  "definitionDialect": "",
+  "additional_text": "P Chi wambʼaʼ var Am",
+  "examples": [
+    {
+      "example_maya": "Aman yej txʼotxʼ yuj ej",
+      "example_spa": "La tierra está hundida por el agua",
+      "dialect": "Sol"
+    }
+  ],
+  "uuid": "5c0e4033-2a59-415c-9a7d-05fe4fbb23d6"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ilom santo",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cuidador de santos",
+  "definitionDialect": "Spanish",
+  "additional_text": "sAgen Cham Sinón taynom santo t II",
+  "examples": [
+    {
+      "example_maya": "Ay jun cham ilom Santo chi wayoktoq yul yatutioxh",
+      "example_spa": "El cuidador de Santos está durmiendo en la iglesia",
+      "dialect": null
+    }
+  ],
+  "uuid": "7d1176d0-fba5-40e9-85e3-c5078c943f03"
+}

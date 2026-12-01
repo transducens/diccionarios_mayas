@@ -1,0 +1,24 @@
+{
+  "entryWord": "Poychan",
+  "entryWordDialect": null,
+  "altEntryWord": "Inpoychan, an",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "tinchan",
+  "altEntryWordDialect2": null,
+  "definition": "Vestido o corte típico rizado o plegado Malva (planta medicinal para curar asientos)",
+  "definitionDialect": "Spanish",
+  "additional_text": "SInv Sinón P Poy S Chan Qʼapej Pichilej",
+  "examples": [
+    {
+      "example_maya": "Ix unin watxʼ yili ix yetoq spoychan",
+      "example_spa": "La niña está muy linda con su vestido plegado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Xiwil an poychan xol ixim awal",
+      "example_spa": "Entre la milpa hay mucha malva",
+      "dialect": null
+    }
+  ],
+  "uuid": "49cc09ab-93ee-43a0-a27d-90d21e849d1c"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "Peqey",
+  "entryWordDialect": null,
+  "altEntryWord": "Yax peqey",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sapo Brinco de sapo, brincar como sapo Rana verde",
+  "definitionDialect": "Spanish",
+  "additional_text": "sInv Inpeqey, noʼ (juego) SMS s Peqey",
+  "examples": [
+    {
+      "example_maya": "Txuqʼlabʼi yekʼ no peqey yul txʼajbʼal",
+      "example_spa": "Los sapos nadan en el agua del lavadero",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ebʼ naq unin chi saqchi ebʼ naq yet peqey",
+      "example_spa": "Los niños juegan al brinco de sapo",
+      "dialect": null
+    }
+  ],
+  "uuid": "156d1734-c5d2-4b70-8060-cc3f84371c7c"
+}

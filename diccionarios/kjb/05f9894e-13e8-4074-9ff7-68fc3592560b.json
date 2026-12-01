@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lobʼalej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Inlobʼal, txʼotxʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Trasto para servir comida",
+  "definitionDialect": "general",
+  "additional_text": "SInv Sinón sekʼ VT Lo",
+  "examples": [
+    {
+      "example_maya": "Kʼam txʼial kolobʼal, oq inman kabʼoqxa jet",
+      "example_spa": "No tenemos suficiente trasto, compraré otros dos",
+      "dialect": null
+    }
+  ],
+  "uuid": "05f9894e-13e8-4074-9ff7-68fc3592560b"
+}

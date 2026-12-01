@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yalan xanabʼej",
+  "entryWordDialect": null,
+  "altEntryWord": "Yalan innanabʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Suela",
+  "definitionDialect": "General",
+  "additional_text": "SDS noʼ TA Al s Xan",
+  "examples": [
+    {
+      "example_maya": "Max nulbʼitoq no yalan innanabʼ",
+      "example_spa": "La suela de mis zapatos se gastó",
+      "dialect": null
+    }
+  ],
+  "uuid": "4d7ca89d-bf48-45d9-a023-c558a0c53ba7"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼaxej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cuñado",
+  "definitionDialect": "",
+  "additional_text": "sQs Inbʼax, naq s Bʼax",
+  "examples": [
+    {
+      "example_maya": "Max toj naq inbʼax siʼ",
+      "example_spa": "Mi cuñado se fue a traer leña",
+      "dialect": null
+    }
+  ],
+  "uuid": "e84c0e60-224d-4e6b-861d-0b0dd9d9c91a"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Katxon",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Regateo Reventa",
+  "definitionDialect": "general",
+  "additional_text": "SInv Inkatxon",
+  "examples": [
+    {
+      "example_maya": "Ix Malin katxon chi yun ix yetoq an is",
+      "example_spa": "María hace reventa de papas",
+      "dialect": null
+    }
+  ],
+  "uuid": "c0c1ebf5-d463-4f02-b60c-d43fbfbd52a2"
+}

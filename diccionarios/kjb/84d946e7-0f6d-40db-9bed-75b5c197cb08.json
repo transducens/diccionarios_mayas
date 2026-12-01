@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chawbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Leño seco u ocote que se usa para encender un fuego",
+  "definitionDialect": "Spanish",
+  "additional_text": "sInv Inchawbʼal, teʼ l Chaw",
+  "examples": [
+    {
+      "example_maya": "Ix Malin chi say ix chawbʼal sat sqʼaqʼ",
+      "example_spa": "María busca un leño seco para encender el fuego",
+      "dialect": null
+    }
+  ],
+  "uuid": "84d946e7-0f6d-40db-9bed-75b5c197cb08"
+}

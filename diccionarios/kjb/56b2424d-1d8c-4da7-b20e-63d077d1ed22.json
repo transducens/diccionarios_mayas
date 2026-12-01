@@ -1,0 +1,24 @@
+{
+  "entryWord": "Pilili",
+  "entryWordDialect": null,
+  "altEntryWord": "Spililial",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chi pilili",
+  "altEntryWordDialect2": null,
+  "definition": "Ponerse el sol Estar bien redonda una cosa",
+  "definitionDialect": "General",
+  "additional_text": "val pilili toj kʼu P Pil",
+  "examples": [
+    {
+      "example_maya": "Pilili wal toj kʼu max el intxʼan",
+      "example_spa": "El sol estaba ocultándose cuando hice mi tarea",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pilili skawxi txʼotxʼ bʼaqʼ uybʼal",
+      "example_spa": "Los bodoques están bien redondos",
+      "dialect": null
+    }
+  ],
+  "uuid": "56b2424d-1d8c-4da7-b20e-63d077d1ed22"
+}

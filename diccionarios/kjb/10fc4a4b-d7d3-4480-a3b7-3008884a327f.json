@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chukteneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Chuktenebʼil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Batir atol o bebida; mover recado o nistamal",
+  "definitionDialect": "General",
+  "additional_text": "vt Var Chuktenej (Eul)",
+  "examples": [
+    {
+      "example_maya": "Chuktene ixim ukʼija txo malkal xhi kotxutx",
+      "example_spa": "Margarita, dice mi mamá que hay que batir la bebida",
+      "dialect": null
+    }
+  ],
+  "uuid": "10fc4a4b-d7d3-4480-a3b7-3008884a327f"
+}

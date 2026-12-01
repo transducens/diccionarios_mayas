@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xekʼel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tipo de árbol recto, con hojas largas",
+  "definitionDialect": "general",
+  "additional_text": "sInv Inxekʼel, teʼ Teʼej",
+  "examples": [
+    {
+      "example_maya": "Xiwil te xekʼel bʼay stxʼotxʼ inmam",
+      "example_spa": "En el terreno de mi papá hay muchos árboles de este tipo",
+      "dialect": null
+    }
+  ],
+  "uuid": "1703a995-afa8-4507-a4cd-b3c895ab6f48"
+}

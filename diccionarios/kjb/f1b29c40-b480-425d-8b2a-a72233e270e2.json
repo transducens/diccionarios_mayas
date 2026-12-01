@@ -1,0 +1,28 @@
+{
+  "entryWord": "Chk, chk, chk, chk, chk",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": [
+    {
+      "text": "Llamado a ovejas",
+      "dialect": "Sol"
+    },
+    {
+      "text": "Llamado a los marranos",
+      "dialect": "Eul."
+    }
+  ],
+  "definitionDialect": "",
+  "additional_text": "Afec",
+  "examples": [
+    {
+      "example_maya": "Chk, chk, chk, chk, chk, chk, chk xhi ix Malin yawten skalnel yin atzʼam",
+      "example_spa": "María llama a sus ovejas para darles de comer sal",
+      "dialect": null
+    }
+  ],
+  "uuid": "f1b29c40-b480-425d-8b2a-a72233e270e2"
+}

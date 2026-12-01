@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jewotaneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Jewotane",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Jewobʼtanej",
+  "altEntryWordDialect2": "Eul",
+  "definition": "Estirar una cosa flexible como el cuello de un suéter",
+  "definitionDialect": "Sol.",
+  "additional_text": "VT //Jewotane// T Var Jewobʼtanej (Eul)",
+  "examples": [
+    {
+      "example_maya": "Ix unin chi sjewotane ix snuqʼ an melyaxh",
+      "example_spa": "La niña está estirando el cuello de un calcetín",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "0ef0d542-d036-4aaa-a509-4325e0beaac0"
+}

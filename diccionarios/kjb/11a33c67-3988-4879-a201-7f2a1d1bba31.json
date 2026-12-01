@@ -1,0 +1,24 @@
+{
+  "entryWord": "Maltin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mico Mono Chango Mazo Martillo de madera",
+  "definitionDialect": "Español",
+  "additional_text": "sInv Inmaltin, noʼ, teʼ scl Yon maltin Aguacatillo Sinón max (Eul) var kʼoy Noʼ Teʼej Martillo",
+  "examples": [
+    {
+      "example_maya": "Xolaq mimeq teʼ, xiwil no Maltín",
+      "example_spa": "En la montaña hay muchos monos",
+      "dialect": "Eul"
+    },
+    {
+      "example_maya": "Yekal oq injatnej junoq inmaltin teʼ",
+      "example_spa": "Mañana haré un mi mazo",
+      "dialect": null
+    }
+  ],
+  "uuid": "11a33c67-3988-4879-a201-7f2a1d1bba31"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jomli",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Poqʼli",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Jugar las gallinas con tierra o bañarse las gallinas con tierra",
+  "definitionDialect": "",
+  "additional_text": "vi Chi jomli //Joml// i Sinón Jom s",
+  "examples": [
+    {
+      "example_maya": "No kaxhlan chi jomli no xol awal",
+      "example_spa": "La gallina juega con la tierra entre la milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "7953a798-bc0f-4d9d-8cf1-c91321f659f8"
+}

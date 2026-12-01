@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼalonkʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ciento ochenta",
+  "definitionDialect": "general",
+  "additional_text": "NumCar NC //Bʼalon// t Bʼal",
+  "examples": [
+    {
+      "example_maya": "Bʼalon kʼal, max yaqʼ an inchʼim max injoʼ",
+      "example_spa": "Yo corté ciento ochenta manojos de paja",
+      "dialect": null
+    }
+  ],
+  "uuid": "70cdb2a0-d2ac-4e94-940c-ecb542151dcb"
+}

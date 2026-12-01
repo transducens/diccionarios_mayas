@@ -1,0 +1,19 @@
+{
+  "entryWord": "Koyoyi",
+  "entryWordDialect": null,
+  "altEntryWord": "Skoyoyial",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chi koyoyi",
+  "altEntryWordDialect2": null,
+  "definition": "Demasiado flojo Desvestirse rápidamente",
+  "definitionDialect": "general",
+  "additional_text": "vAfc P Koy",
+  "examples": [
+    {
+      "example_maya": "Naq unin koyoyi yion el naq spichil",
+      "example_spa": "El niño se desvistió rápidamente",
+      "dialect": null
+    }
+  ],
+  "uuid": "fe2df54f-46d6-4768-8237-e45f9b82872d"
+}

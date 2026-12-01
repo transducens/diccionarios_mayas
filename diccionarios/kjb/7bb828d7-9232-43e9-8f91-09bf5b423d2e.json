@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kamel yin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Encariñarse con alguien o algo morirse de amor",
+  "definitionDialect": "General",
+  "additional_text": "vr Chinkamel yin Lit",
+  "examples": [
+    {
+      "example_maya": "Naq unin chi kamel naq yin jun kalnel",
+      "example_spa": "El niño se encariñó con la oveja",
+      "dialect": null
+    }
+  ],
+  "uuid": "7bb828d7-9232-43e9-8f91-09bf5b423d2e"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaqchop",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Escaldadura de ano, que se sale por muchos asientos",
+  "definitionDialect": "",
+  "additional_text": "sms Inkaqchon",
+  "examples": [
+    {
+      "example_maya": "Naq unin max yaqʼ naq kaqchop yuj ekʼujul",
+      "example_spa": "El niño sufrió una escaldadura en el ano por muchos asientos",
+      "dialect": null
+    }
+  ],
+  "uuid": "15dbc48f-a21b-406f-b966-0cedc1cf2a54"
+}

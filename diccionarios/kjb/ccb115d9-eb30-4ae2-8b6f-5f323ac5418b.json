@@ -1,0 +1,24 @@
+{
+  "entryWord": "Kax",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Después Y de ahí, y después Después",
+  "definitionDialect": "Spanish",
+  "additional_text": "Part Y Kaxtu (Eul)",
+  "examples": [
+    {
+      "example_maya": "Ebʼ naq kuywom yet max xew low ebʼ, kax ayman max toj ebʼ",
+      "example_spa": "Los estudiantes almorzaron y se fueron rápido",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kax max tu",
+      "example_spa": "Y de ahí, y después Después",
+      "dialect": "Eul"
+    }
+  ],
+  "uuid": "ccb115d9-eb30-4ae2-8b6f-5f323ac5418b"
+}

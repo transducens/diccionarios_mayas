@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzip",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Stzipal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pellejito que se levanta en las uñas (padrastro)",
+  "definitionDialect": "",
+  "additional_text": "sInv var Tzipich (Eul) s Tzip",
+  "examples": [
+    {
+      "example_maya": "Xiwil stzipal yich wisqʼaq",
+      "example_spa": "Tengo muchos padrastros en las uñas",
+      "dialect": null
+    }
+  ],
+  "uuid": "e15ab4b0-8005-49a2-8aee-a7b7477b4213"
+}

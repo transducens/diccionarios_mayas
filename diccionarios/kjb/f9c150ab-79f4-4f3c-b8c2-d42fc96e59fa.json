@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jomal tiej",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Jolomxikʼnej",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Paladar",
+  "definitionDialect": "",
+  "additional_text": "scl Jomal intiʼ Var",
+  "examples": [
+    {
+      "example_maya": "Xiwil syel jomal intiʼ",
+      "example_spa": "Me duele",
+      "dialect": null
+    }
+  ],
+  "uuid": "f9c150ab-79f4-4f3c-b8c2-d42fc96e59fa"
+}

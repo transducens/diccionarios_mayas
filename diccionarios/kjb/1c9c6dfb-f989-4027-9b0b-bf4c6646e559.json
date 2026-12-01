@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼilis",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cosquillas",
+  "definitionDialect": "General",
+  "additional_text": "sInv Inkʼilis",
+  "examples": [
+    {
+      "example_maya": "Ay inkʼilis yul waqan",
+      "example_spa": "Tengo cosquillas en la planta del pie",
+      "dialect": null
+    }
+  ],
+  "uuid": "1c9c6dfb-f989-4027-9b0b-bf4c6646e559"
+}

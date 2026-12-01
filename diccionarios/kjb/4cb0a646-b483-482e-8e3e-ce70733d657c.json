@@ -1,0 +1,19 @@
+{
+  "entryWord": "Maqʼeloq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Aporrear granos básicos Sacudir",
+  "definitionDialect": "general",
+  "additional_text": "vtc vt Maqʼ",
+  "examples": [
+    {
+      "example_maya": "Ix Axhul max smaqʼel ix kabʼ txim ixim nal ewi",
+      "example_spa": "Angelina aporreó ayer dos redes de mazorca",
+      "dialect": null
+    }
+  ],
+  "uuid": "4cb0a646-b483-482e-8e3e-ce70733d657c"
+}

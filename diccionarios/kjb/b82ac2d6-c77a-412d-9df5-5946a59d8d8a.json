@@ -1,0 +1,19 @@
+{
+  "entryWord": "Wotzan",
+  "entryWordDialect": null,
+  "altEntryWord": "Chinwotzbʼaj",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chinwotzbʼaʼ",
+  "altEntryWordDialect2": "Sol",
+  "definition": "Un puño de granos, montes secos o basura agarrado con las dos manos o sacando con los dedos de una mano",
+  "definitionDialect": "general",
+  "additional_text": "P chi ay wotzanoq PartT Wotz",
+  "examples": [
+    {
+      "example_maya": "Xhuxhep, txon junoq wotzan winat",
+      "example_spa": "José, vendeme un puño de semilla",
+      "dialect": null
+    }
+  ],
+  "uuid": "b82ac2d6-c77a-412d-9df5-5946a59d8d8a"
+}

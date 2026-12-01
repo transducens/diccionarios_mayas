@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yekal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mañana",
+  "definitionDialect": "Español",
+  "additional_text": "Adv Var",
+  "examples": [
+    {
+      "example_maya": "Yekal chonmulnaj skawilal innaʼ",
+      "example_spa": "Mañana trabajaremos cerca de mi casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "f6aca658-928c-4c62-8474-bf956e12299d"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Melyu",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Dos por un centavo, a medio Dinero Medio",
+  "definitionDialect": "",
+  "additional_text": "SInv Inmelyu",
+  "examples": [
+    {
+      "example_maya": "Payxa ay tzetaqyetalyin melyu",
+      "example_spa": "Antes vendían algunas cosas de dos por un centavo",
+      "dialect": null
+    }
+  ],
+  "uuid": "91826599-bed9-446a-9204-ed5f2b4c8f03"
+}

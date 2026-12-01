@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tokʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "Tokʼalta",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Oqtokʼal",
+  "altEntryWordDialect2": null,
+  "definition": "Porque si, porque no (sin negar ni afirmar) Siempre Todavía, aún",
+  "definitionDialect": "General",
+  "additional_text": "Part Part Part",
+  "examples": [
+    {
+      "example_maya": "¿Tzet yuj xan max amitxʼ inpoy?, tokʼal",
+      "example_spa": "¿Por qué agarraste mi mecapal? -porque sí",
+      "dialect": null
+    }
+  ],
+  "uuid": "bf989a35-b47e-4381-a6be-48aed3ed7e8e"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼulbʼal qʼalem",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Basurero",
+  "definitionDialect": "General",
+  "additional_text": "sInstr Inbʼulbʼal qʼalem, txʼotxʼ, chʼen p Bʼul",
+  "examples": [
+    {
+      "example_maya": "A bʼay bʼulbʼal qʼalem, xiwilxa no ostok chi ekʼi",
+      "example_spa": "En el basurero, hay muchos zopilotes",
+      "dialect": null
+    }
+  ],
+  "uuid": "490e5a50-33b3-4494-9151-ec15cf57a62f"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "Sat, satej",
+  "entryWordDialect": null,
+  "altEntryWord": "Insat, an, ixim, teʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Granos básicos comestibles Frutas Cáscara de fruta Dar fruta Maíz en grano Granos de maíz pinto de varios colores Maíz amarillo Maíz blanco",
+  "definitionDialect": "",
+  "additional_text": "sos scl Satteʼ scl Tzʼumal satteʼ scl Sat ixim scl Tzʼibʼ sat ixim scl Qʼansat scl Saqsat s Sat",
+  "examples": [
+    {
+      "example_maya": "Max yaqʼ ix Axhul sat ixim bʼay no kaxhlan",
+      "example_spa": "Angelina le dio granos de maíz a los pollos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Max puq te sat mansan yuj tzʼabʼ",
+      "example_spa": "Las frutas del manzano se cayeron por el argeño",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chi yaqʼ sat",
+      "example_spa": "Dar fruta",
+      "dialect": null
+    }
+  ],
+  "uuid": "f3a43e51-f540-4e3a-89ee-4fdc2928e247"
+}

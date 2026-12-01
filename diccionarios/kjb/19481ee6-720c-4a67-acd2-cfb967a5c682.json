@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼotbʼa ayoq",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Kʼotbʼaj ayok",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Entregar cosa robada (indica insulto) Poner una cosa en el suelo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt Chinkʼotbʼa ayoq Var",
+  "examples": [
+    {
+      "example_maya": "Ta max kʼaytoq wakuxha uj, kʼotbʼa ay skexel kʼam wok in",
+      "example_spa": "Si perdiste mi aguja yo no sé, entregame otra",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "19481ee6-720c-4a67-acd2-cfb967a5c682"
+}

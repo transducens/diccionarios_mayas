@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aqʼbʼal noʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Animal nocturno",
+  "definitionDialect": "general",
+  "additional_text": "SCL Noʼ",
+  "examples": [
+    {
+      "example_maya": "Pilan max lajwi el ixim awal yuj no aqʼbʼal noʼ",
+      "example_spa": "El animal nocturno se terminó toda la milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "cd9c5857-de47-46f8-ae43-71c4cc496b0b"
+}

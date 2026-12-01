@@ -1,0 +1,24 @@
+{
+  "entryWord": "Ayin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mí, a mí Yo",
+  "definitionDialect": "",
+  "additional_text": "Pron Pers Coment Pron independiente, la per sg",
+  "examples": [
+    {
+      "example_maya": "Ayinmi chinʼawtej ma kʼamnaq",
+      "example_spa": "A mí me estás llamando o no",
+      "dialect": "Eul."
+    },
+    {
+      "example_maya": "Ayinmi chinʼawteʼ ma kʼamnaq",
+      "example_spa": "A mí me estás llamando o no",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "3805569d-0258-460f-b46a-9d816f0d031f"
+}

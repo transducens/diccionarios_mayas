@@ -1,0 +1,19 @@
+{
+  "entryWord": "Cheqleʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Cheqlej",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Probar mandar, mandar",
+  "definitionDialect": "",
+  "additional_text": "vT Cheq var",
+  "examples": [
+    {
+      "example_maya": "Cheqleto jun unintuʼ, oq jila ta tol oq syiqeʼ ayach",
+      "example_spa": "Probá mandar a ese niño, a ver si obedece",
+      "dialect": null
+    }
+  ],
+  "uuid": "a15e8e90-3410-49fb-b60b-cd44d7a0f6ff"
+}

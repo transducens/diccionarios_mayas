@@ -1,0 +1,19 @@
+{
+  "entryWord": "Iqlej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Iqleʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Aguantar, sufrir Tener paciencia",
+  "definitionDialect": "",
+  "additional_text": "vt Chi wiqlej",
+  "examples": [
+    {
+      "example_maya": "Max wiqlej aytoq wajil",
+      "example_spa": "Aguanté un poco el hambre",
+      "dialect": null
+    }
+  ],
+  "uuid": "b57c4c7e-ee38-4522-8a06-bd4548eb44c0"
+}

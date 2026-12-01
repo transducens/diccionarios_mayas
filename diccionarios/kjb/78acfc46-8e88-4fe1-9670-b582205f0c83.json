@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chipayi",
+  "entryWordDialect": null,
+  "altEntryWord": "Chi chipayi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chipaynaq",
+  "altEntryWordDialect2": null,
+  "definition": "Aplastarse punta o despuntarse, macana o estaca",
+  "definitionDialect": "general",
+  "additional_text": "VI //Chipay// T Chip",
+  "examples": [
+    {
+      "example_maya": "Max chipay el txam te awbʼal yuj chʼen chʼen",
+      "example_spa": "Esta macana se despuntó por las piedras",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "78acfc46-8e88-4fe1-9670-b582205f0c83"
+}

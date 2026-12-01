@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jatxal yeli",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Acción de resbalar en una pendiente",
+  "definitionDialect": "general",
+  "additional_text": "Afec t Jatx",
+  "examples": [
+    {
+      "example_maya": "Jatxal yel jun kalnel sat witz, jabʼxanej maj kamoq",
+      "example_spa": "La oveja se resbaló en el barranco, por poco se muere",
+      "dialect": null
+    }
+  ],
+  "uuid": "75604652-f87e-40e1-863e-7e0969947c9c"
+}

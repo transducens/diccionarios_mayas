@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kape",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Kapey",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Café en mata o en grano",
+  "definitionDialect": "",
+  "additional_text": "sInv Inkape, teʼ Kapelaq Cafetal (terreno con café) var",
+  "examples": [
+    {
+      "example_maya": "Asannej bʼay txʼotxʼ qʼaxan txʼotxʼ chi sje te kape",
+      "example_spa": "El café se da sólo en tierra caliente",
+      "dialect": null
+    }
+  ],
+  "uuid": "76335038-1d94-420e-9ac7-24f11718399e"
+}

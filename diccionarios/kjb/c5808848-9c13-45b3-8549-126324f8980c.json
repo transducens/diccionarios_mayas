@@ -1,0 +1,19 @@
+{
+  "entryWord": "Iom bʼe",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Guía (persona)",
+  "definitionDialect": "General",
+  "additional_text": "sAgen Wiom bʼe, naq, ix t I s Bʼe",
+  "examples": [
+    {
+      "example_maya": "Tol iombʼe inyuj ebʼ cham yajawil",
+      "example_spa": "Las autoridades me mandaron de guía",
+      "dialect": null
+    }
+  ],
+  "uuid": "c5808848-9c13-45b3-8549-126324f8980c"
+}

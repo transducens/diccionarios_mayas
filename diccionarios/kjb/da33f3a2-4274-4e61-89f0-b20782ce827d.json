@@ -1,0 +1,19 @@
+{
+  "entryWord": "Utx",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Paludismo",
+  "definitionDialect": "general",
+  "additional_text": "sInv Wutx, noʼ Sinón Sik yabʼil s Utx",
+  "examples": [
+    {
+      "example_maya": "Eqʼan inmam yuj utx",
+      "example_spa": "Mi papá está enfermo de paludismo",
+      "dialect": null
+    }
+  ],
+  "uuid": "da33f3a2-4274-4e61-89f0-b20782ce827d"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yuchuchi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Andar una persona con un manojo de algo Vestido o corte bien rizado (Eul)",
+  "definitionDialect": "general",
+  "additional_text": "VAfec Chi yuchuchi ekʼoq P Yuch",
+  "examples": [
+    {
+      "example_maya": "Ix unin yuchuchi yekʼ ix yetoq an itaj xol anima",
+      "example_spa": "La niña anda entre la gente con un manojo de hierbas",
+      "dialect": null
+    }
+  ],
+  "uuid": "2b5c1193-e75b-462f-84de-91f4d872bc64"
+}

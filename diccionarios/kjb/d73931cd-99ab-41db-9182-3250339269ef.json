@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼabʼkʼoni",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tartamudear Tartajear",
+  "definitionDialect": "general",
+  "additional_text": "vi Chinkʼabʼkʼoni vi //Kʼabkon// Kʼabʼ",
+  "examples": [
+    {
+      "example_maya": "Jun unintiʼ, chi kʼabʼkʼon sqʼanjabʼi",
+      "example_spa": "Este niño tartamudea mucho",
+      "dialect": null
+    }
+  ],
+  "uuid": "d73931cd-99ab-41db-9182-3250339269ef"
+}

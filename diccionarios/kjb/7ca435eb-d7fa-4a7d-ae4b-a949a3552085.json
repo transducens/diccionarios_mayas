@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼanpatzinaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Amarillento como hojas secas",
+  "definitionDialect": "General",
+  "additional_text": "Adj //Qʼanpatzi// TAdj Qʼan s Patz",
+  "examples": [
+    {
+      "example_maya": "Qʼanpatzinaq yili sxaq ixim awal yuj tzʼabʼ",
+      "example_spa": "Las hojas de la milpa son de color amarillento por el argeño",
+      "dialect": null
+    }
+  ],
+  "uuid": "7ca435eb-d7fa-4a7d-ae4b-a949a3552085"
+}

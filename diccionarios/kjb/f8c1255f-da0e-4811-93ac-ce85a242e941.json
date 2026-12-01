@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jereri ekʼoq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ver volando un pájaro o insecto",
+  "definitionDialect": "",
+  "additional_text": "VAtec Chi ekʼ jereroq //Jerer// t Jer P",
+  "examples": [
+    {
+      "example_maya": "No tzʼunun chi jereri ekʼ no yi nan xumakil ubʼal",
+      "example_spa": "El colibrí anda volando entre las flores del frijolar",
+      "dialect": null
+    }
+  ],
+  "uuid": "f8c1255f-da0e-4811-93ac-ce85a242e941"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Toqʼtoni",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Persona que le gusta quitar alguna cosa a sus vecinos",
+  "definitionDialect": "general",
+  "additional_text": "vi Chintoqʼtoni I //Toqʼton// PT Toqʼ",
+  "examples": [
+    {
+      "example_maya": "Naq unin max stoqʼekʼ naq stumin yanabʼ",
+      "example_spa": "El niño le quitó el dinero a su hermanita",
+      "dialect": null
+    }
+  ],
+  "uuid": "6c06f10b-7eaa-4189-9cdd-c67800601a89"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "Jaqaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Abrir Guiar una oración Informar a la autoridad por un problema Denunciar",
+  "definitionDialect": "Español",
+  "additional_text": "vt Chinjaqaʼ, Chinjaqwaji, Chinjaqwaj, jaqwal vtc Jaq tiʼ, jaq stiʼ Destapar vt Jaq",
+  "examples": [
+    {
+      "example_maya": "Jaq oq jiloni tzetyetal ayaytoq yul",
+      "example_spa": "Abrí el cofre para ver que tiene",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jaqanxa kan wuj bʼay ebʼ cham yajawil",
+      "example_spa": "Ya está informado a las autoridades",
+      "dialect": null
+    }
+  ],
+  "uuid": "82383613-237e-45f1-8754-b81e600ad573"
+}

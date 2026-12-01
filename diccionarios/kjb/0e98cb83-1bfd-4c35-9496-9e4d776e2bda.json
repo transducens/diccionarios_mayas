@@ -1,0 +1,19 @@
+{
+  "entryWord": "Janani",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Vacío, Muy seco",
+  "definitionDialect": "general",
+  "additional_text": "vAfec Chi janani P Jan",
+  "examples": [
+    {
+      "example_maya": "Toxa kʼal janani te siʼ staqtoq yuj qʼaʼ",
+      "example_spa": "La leña está muy seca por el calor del sol",
+      "dialect": null
+    }
+  ],
+  "uuid": "0e98cb83-1bfd-4c35-9496-9e4d776e2bda"
+}

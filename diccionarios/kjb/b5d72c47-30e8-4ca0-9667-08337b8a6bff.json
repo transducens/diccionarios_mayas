@@ -1,0 +1,19 @@
+{
+  "entryWord": "Watzʼxi",
+  "entryWordDialect": null,
+  "altEntryWord": "Chi watzʼxi, aqʼ watzʼxoq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rechinar Chirriar",
+  "definitionDialect": "Spanish",
+  "additional_text": "VI //Watzʼx// F Watzʼ",
+  "examples": [
+    {
+      "example_maya": "Chi watzʼxi chʼen chʼen sbʼeyi",
+      "example_spa": "El carro rechina cuando corre",
+      "dialect": null
+    }
+  ],
+  "uuid": "b5d72c47-30e8-4ca0-9667-08337b8a6bff"
+}

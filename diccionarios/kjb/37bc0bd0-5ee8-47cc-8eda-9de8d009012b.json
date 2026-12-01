@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kalan",
+  "entryWordDialect": null,
+  "altEntryWord": "Kalantoq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Surtido Mezclado",
+  "definitionDialect": "General",
+  "additional_text": "p Kalbʼaj, (kalbʼaʼ, Sol) chi kalayi PD Kalantoq",
+  "examples": [
+    {
+      "example_maya": "Jabʼ intxonti kalan yetoq tzetaqyetal",
+      "example_spa": "Mi tienda está surtida",
+      "dialect": null
+    }
+  ],
+  "uuid": "37bc0bd0-5ee8-47cc-8eda-9de8d009012b"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼajilej",
+  "entryWordDialect": null,
+  "altEntryWord": "Inkʼajil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "teʼ xim, chʼen",
+  "altEntryWordDialect2": null,
+  "definition": "Miga Migaja Miseria",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "sos s Kʼaj",
+  "examples": [
+    {
+      "example_maya": "Asan wal chʼan jabʼ kʼajil pan max aqʼlay ayin",
+      "example_spa": "A mí me dieron sólo una migaja de pan",
+      "dialect": null
+    }
+  ],
+  "uuid": "de8da89f-5235-4b9e-976f-d84c0ee906fc"
+}

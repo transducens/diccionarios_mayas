@@ -1,0 +1,49 @@
+{
+  "entryWord": "Chej",
+  "entryWordDialect": null,
+  "altEntryWord": "xhejal",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": [
+    {
+      "text": "Bestia Día del calendario Qʼanjobʼal maya Juego de niños",
+      "dialect": "Spanish"
+    },
+    {
+      "text": "Baile del venado",
+      "dialect": "Spanish"
+    },
+    {
+      "text": "Venado",
+      "dialect": "Spanish"
+    },
+    {
+      "text": "Caballeriza",
+      "dialect": "Spanish"
+    },
+    {
+      "text": "Venado",
+      "dialect": "Spanish"
+    },
+    {
+      "text": "Casco",
+      "dialect": "Spanish"
+    }
+  ],
+  "definitionDialect": "Spanish",
+  "additional_text": "sInv Inchej, chejal, no SCL Kanal chej SCL Kʼultaqlil chej SCL Pat chej Txʼuk chej SCL Yisqʼaq chej Chej Jobʼbʼejal noʼ Noʼ",
+  "examples": [
+    {
+      "example_maya": "Junabʼi max inman jun inchej, yetzanto wal max waqʼ yin",
+      "example_spa": "El año pasado compré una bestia muy barata",
+      "dialect": null
+    },
+    {
+      "example_maya": "Awal ebʼ naq unintiʼ, manxa speqʼaloq ebʼ naq yin saqach chej",
+      "example_spa": "A los niños les gusta jugar de cabalgar",
+      "dialect": null
+    }
+  ],
+  "uuid": "1a11c336-ce98-4aaa-a74e-d873ca69cd70"
+}

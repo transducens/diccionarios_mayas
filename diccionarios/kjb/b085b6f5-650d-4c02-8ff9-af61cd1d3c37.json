@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼewaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Partir una fruta redonda con la mano, como la anona",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt Chinkʼewaʼ, kʼewbʼil, kʼewoj vt Kʼew",
+  "examples": [
+    {
+      "example_maya": "Txutx kʼeway snan jun kʼokʼewextiʼ",
+      "example_spa": "Mamá, partí esta nuestra anona",
+      "dialect": null
+    }
+  ],
+  "uuid": "b085b6f5-650d-4c02-8ff9-af61cd1d3c37"
+}

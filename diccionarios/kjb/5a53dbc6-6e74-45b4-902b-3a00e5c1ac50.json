@@ -1,0 +1,19 @@
+{
+  "entryWord": "Alteʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Altej",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ofrecer",
+  "definitionDialect": "",
+  "additional_text": "vT Chinʼaltewi Var",
+  "examples": [
+    {
+      "example_maya": "Chinkʼajol, mak bʼay max bʼet alte txʼotxʼotxʼ?",
+      "example_spa": "Hijo ¿Con quién fuiste a ofrecer el terreno?",
+      "dialect": "Sol"
+    }
+  ],
+  "uuid": "5a53dbc6-6e74-45b4-902b-3a00e5c1ac50"
+}

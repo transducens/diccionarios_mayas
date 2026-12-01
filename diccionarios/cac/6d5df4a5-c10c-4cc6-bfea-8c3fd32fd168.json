@@ -1,0 +1,23 @@
+{
+  "entryWord": "Yaji",
+  "definition": "Está",
+  "additional_text": "vB =i es marca de frase final, desaparece cuando siguen otros morfemas en la misma frase RVI ʼAj",
+  "examples": [
+    {
+      "example_maya": "Kʼen slímítahil yalchabʼ yaj ha smoch kʼen swótahil mantkaʼ",
+      "example_spa": "La botella de miel está al lado del bote de manteca",
+      "dialect": null
+    },
+    {
+      "example_maya": "Hebʼte hinkʼokʼ yaj kʼe hebʼteʼ ha yibʼnh nha",
+      "example_spa": "Mis chilacayotes están encima de la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "6d5df4a5-c10c-4cc6-bfea-8c3fd32fd168",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

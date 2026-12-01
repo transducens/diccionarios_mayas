@@ -1,0 +1,24 @@
+{
+  "entryWord": "Yintaq",
+  "entryWordDialect": null,
+  "altEntryWord": "Wintaq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Yintaqil",
+  "altEntryWordDialect2": null,
+  "definition": "Atrás Después Hacia atrás Atrasar",
+  "definitionDialect": "general",
+  "additional_text": "SR Adv Aqʼ kan yintaqil var Intaq P In",
+  "examples": [
+    {
+      "example_maya": "Ata yintaq na ay te koral txitam",
+      "example_spa": "Atrás de la casa está el chiquero",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ata bʼay yintaq",
+      "example_spa": "Hacia atrás",
+      "dialect": null
+    }
+  ],
+  "uuid": "ea50d775-39be-462a-a339-480fa4edb672"
+}

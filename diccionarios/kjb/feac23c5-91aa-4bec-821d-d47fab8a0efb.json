@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kolej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Güipil",
+  "definitionDialect": "general",
+  "additional_text": "SQS Inkol, an S Qʼapej, pichilej",
+  "examples": [
+    {
+      "example_maya": "Max nikʼchaj an inkol yuj jun teʼ",
+      "example_spa": "Mi güipil se rompió por un palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "feac23c5-91aa-4bec-821d-d47fab8a0efb"
+}

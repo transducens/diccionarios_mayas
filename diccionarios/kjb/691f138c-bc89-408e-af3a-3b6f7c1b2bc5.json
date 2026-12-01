@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼaqal",
+  "entryWordDialect": null,
+  "altEntryWord": "teʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "ixim",
+  "altEntryWordDialect2": null,
+  "definition": "Olote",
+  "definitionDialect": "general",
+  "additional_text": "sInv Inbʼaqal s Bʼaq",
+  "examples": [
+    {
+      "example_maya": "No txitam txʼoqxa skʼuxon no bʼaqal",
+      "example_spa": "El cerdo come mucho olote",
+      "dialect": null
+    }
+  ],
+  "uuid": "691f138c-bc89-408e-af3a-3b6f7c1b2bc5"
+}

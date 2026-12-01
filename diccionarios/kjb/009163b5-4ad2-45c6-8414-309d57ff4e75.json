@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lanan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar Tiempo progresivo Están Está",
+  "definitionDialect": "",
+  "additional_text": "AdvT Sinón ipan",
+  "examples": [
+    {
+      "example_maya": "Naq Xhunik lanan slow naq",
+      "example_spa": "Juan está comiendo",
+      "dialect": null
+    }
+  ],
+  "uuid": "009163b5-4ad2-45c6-8414-309d57ff4e75"
+}

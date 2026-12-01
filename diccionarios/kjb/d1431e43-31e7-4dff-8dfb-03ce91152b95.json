@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼintebʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Arrullo a un niño para calmarlo Juguete para calmar a un niño",
+  "definitionDialect": "General",
+  "additional_text": "sInstr Stzʼintebʼal, an, teʼ, chʼen //Tzʼinte// Tzʼin",
+  "examples": [
+    {
+      "example_maya": "Say junoq stzʼintebʼal naq unin txo Malin",
+      "example_spa": "María, búscale juguetes al niño para calmarlo",
+      "dialect": null
+    }
+  ],
+  "uuid": "d1431e43-31e7-4dff-8dfb-03ce91152b95"
+}

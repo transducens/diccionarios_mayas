@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaq aʼej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Agua caliente",
+  "definitionDialect": "",
+  "additional_text": "SMS Inkaq aʼej, aʼ Kaq Aʼej",
+  "examples": [
+    {
+      "example_maya": "Ix Katal chi qʼan ix kaq aʼej txʼajiloq snet",
+      "example_spa": "Catarina usa agua caliente para lavar sus trastos",
+      "dialect": null
+    }
+  ],
+  "uuid": "53511d8a-9e31-492a-9a9e-a8a42a0a7ca2"
+}

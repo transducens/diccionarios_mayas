@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txijan okoq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rociada, rocío",
+  "definitionDialect": "",
+  "additional_text": "PDir PT Txij",
+  "examples": [
+    {
+      "example_maya": "Txijan ok yal aqʼbʼal yin akʼun (Eul)",
+      "example_spa": "En la mañana se ve mucho rocío sobre los llanos",
+      "dialect": null
+    }
+  ],
+  "uuid": "51f6a838-8374-496d-9c7d-c565fbc18ade"
+}

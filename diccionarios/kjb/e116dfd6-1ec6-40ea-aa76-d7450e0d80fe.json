@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼatxan",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Skʼatxanil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "kʼatxanbʼi",
+  "altEntryWordDialect2": null,
+  "definition": "Despejado el cielo Tiempo seco Verano Canícula Sequía, despejado el día",
+  "definitionDialect": "General",
+  "additional_text": "Adj s Skʼatxanil Vea tzʼayik (Sol)",
+  "examples": [
+    {
+      "example_maya": "Yet kʼutiʼ, kawal kʼatxan",
+      "example_spa": "Hoy está despejado el día",
+      "dialect": null
+    }
+  ],
+  "uuid": "e116dfd6-1ec6-40ea-aa76-d7450e0d80fe"
+}

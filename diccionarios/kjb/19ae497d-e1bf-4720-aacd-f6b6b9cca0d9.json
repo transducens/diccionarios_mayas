@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jotzjolteʼ",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Injotzjolteʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "an, teʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Clase de bejuco silvestre, frutas comestibles y de sabor dulce y ácido seco de la res",
+  "definitionDialect": "general",
+  "additional_text": "sInv Var Josjolteʼ Jotx p",
+  "examples": [
+    {
+      "example_maya": "Ix ilom kalnel, lanan sloon ix sat te jotzjolteʼ",
+      "example_spa": "La pastora de ovejas está comiendo frutas de esta clase de bejuco",
+      "dialect": null
+    }
+  ],
+  "uuid": "19ae497d-e1bf-4720-aacd-f6b6b9cca0d9"
+}

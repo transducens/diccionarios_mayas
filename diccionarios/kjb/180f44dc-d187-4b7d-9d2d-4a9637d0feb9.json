@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jaaí yekʼi",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Andar corriendo",
+  "definitionDialect": "general",
+  "additional_text": "vafec Chinʼekʼ jaaoq p Ja l Ekʼ",
+  "examples": [
+    {
+      "example_maya": "Naq unin chi jaai ekʼ naq sayon stxutx xol anima",
+      "example_spa": "El niño anda corriendo entre la gente en búsqueda de su mamá",
+      "dialect": null
+    }
+  ],
+  "uuid": "180f44dc-d187-4b7d-9d2d-4a9637d0feb9"
+}

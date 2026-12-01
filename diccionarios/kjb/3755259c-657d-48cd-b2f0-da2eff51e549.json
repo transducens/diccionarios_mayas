@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pumponi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer ruido al tocar tambor o golpear como cajones",
+  "definitionDialect": "",
+  "additional_text": "vi Chi pumponi //Pumpon// PT Pum",
+  "examples": [
+    {
+      "example_maya": "Chi pumpon te wajabʼ yuj cham Lolen",
+      "example_spa": "Don Lorenzo hace mucho ruido cuando toca el tambor",
+      "dialect": null
+    }
+  ],
+  "uuid": "3755259c-657d-48cd-b2f0-da2eff51e549"
+}

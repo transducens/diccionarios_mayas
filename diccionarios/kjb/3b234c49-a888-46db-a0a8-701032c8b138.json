@@ -1,0 +1,19 @@
+{
+  "entryWord": "Laqʼlombʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "Inlaqʼlombʼal, txʼotxʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "laqʼlobʼal",
+  "altEntryWordDialect2": null,
+  "definition": "Chigualero",
+  "definitionDialect": "General",
+  "additional_text": "SInv VT Laqʼ",
+  "examples": [
+    {
+      "example_maya": "Max inman jun txʼotxʼ laqʼlombʼal",
+      "example_spa": "Compré un chigualero",
+      "dialect": null
+    }
+  ],
+  "uuid": "3b234c49-a888-46db-a0a8-701032c8b138"
+}

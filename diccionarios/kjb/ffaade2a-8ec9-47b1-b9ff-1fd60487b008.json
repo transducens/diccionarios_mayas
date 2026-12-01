@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼoyol",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hizote",
+  "definitionDialect": "",
+  "additional_text": "sInv Inkʼoyol, skʼoyolal, an (Sol) Arbol Sinón",
+  "examples": [
+    {
+      "example_maya": "An kʼoyol kʼun chʼibʼ chʼech an",
+      "example_spa": "El hizote crece muy rápido",
+      "dialect": null
+    }
+  ],
+  "uuid": "ffaade2a-8ec9-47b1-b9ff-1fd60487b008"
+}

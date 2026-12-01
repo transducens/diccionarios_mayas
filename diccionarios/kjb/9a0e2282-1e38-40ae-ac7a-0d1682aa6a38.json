@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aqʼej",
+  "entryWordDialect": null,
+  "altEntryWord": "Waqʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Lengua Dorso de la lengua",
+  "definitionDialect": "general",
+  "additional_text": "SOS SOS Yich aqʼej (yich waqʼ) s Aqʼ Mimanil",
+  "examples": [
+    {
+      "example_maya": "Manxa yabʼiloq max aj sat waqʼ",
+      "example_spa": "Me salieron unos granos en la lengua",
+      "dialect": null
+    }
+  ],
+  "uuid": "9a0e2282-1e38-40ae-ac7a-0d1682aa6a38"
+}

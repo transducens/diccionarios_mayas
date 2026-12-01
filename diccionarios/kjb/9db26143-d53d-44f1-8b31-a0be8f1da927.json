@@ -1,0 +1,19 @@
+{
+  "entryWord": "Koyan",
+  "entryWordDialect": null,
+  "altEntryWord": "Chinkoybʼaj",
+  "altEntryWordDialect": "sol",
+  "altEntryWord2": "chinkoybʼaʼ",
+  "altEntryWordDialect2": "sol",
+  "definition": "Flojo: prenda de vestir o cuerdas",
+  "definitionDialect": "general",
+  "additional_text": "P chi koyayi P //Koyan// P Koy",
+  "examples": [
+    {
+      "example_maya": "Koyan max kan jun inwexti win",
+      "example_spa": "Este pantalón me queda flojo",
+      "dialect": null
+    }
+  ],
+  "uuid": "9db26143-d53d-44f1-8b31-a0be8f1da927"
+}

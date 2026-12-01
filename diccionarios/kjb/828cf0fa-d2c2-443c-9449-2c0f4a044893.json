@@ -1,0 +1,24 @@
+{
+  "entryWord": "Tzunan",
+  "entryWordDialect": null,
+  "altEntryWord": "Tzunan unin",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Llegar de último Atrás, detrás Muy atrasado en camino o trabajo Hijo menor",
+  "definitionDialect": "Español",
+  "additional_text": "vi (chintzunbʼaʼ, Sol), chi tzunayi, chi ok tzunanoq vic sc",
+  "examples": [
+    {
+      "example_maya": "Tzunan max jay cham Mekel",
+      "example_spa": "El señor Miguel, llegó de último",
+      "dialect": null
+    },
+    {
+      "example_maya": "Najat tzunan",
+      "example_spa": "Muy atrasado en camino o trabajo",
+      "dialect": null
+    }
+  ],
+  "uuid": "828cf0fa-d2c2-443c-9449-2c0f4a044893"
+}

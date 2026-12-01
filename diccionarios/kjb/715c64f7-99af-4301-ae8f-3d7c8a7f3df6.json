@@ -1,0 +1,19 @@
+{
+  "entryWord": "Latzʼlabʼi yaqan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Trotar un caballo Marchar llevando bien el paso",
+  "definitionDialect": "General",
+  "additional_text": "VI VT Latzʼ",
+  "examples": [
+    {
+      "example_maya": "No chej toxa kʼal chi latzʼlabʼi yaqan no sbʼey yul bʼe",
+      "example_spa": "Las bestias trotan en la calle",
+      "dialect": null
+    }
+  ],
+  "uuid": "715c64f7-99af-4301-ae8f-3d7c8a7f3df6"
+}

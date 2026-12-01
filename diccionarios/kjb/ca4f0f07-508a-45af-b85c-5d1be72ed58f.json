@@ -1,0 +1,19 @@
+{
+  "entryWord": "Alusel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mandadero del alcalde rezador Maya",
+  "definitionDialect": "",
+  "additional_text": "SInv Walusel, naq Palabra arcaica",
+  "examples": [
+    {
+      "example_maya": "Naq alusel a naq iqom taj bʼay cham alkal txaj",
+      "example_spa": "El mandadero del señor alcalde rezador, es el que lleva los ocotes",
+      "dialect": null
+    }
+  ],
+  "uuid": "ca4f0f07-508a-45af-b85c-5d1be72ed58f"
+}

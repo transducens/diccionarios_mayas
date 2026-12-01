@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yumubʼtanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chinyumubʼtanej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mover algo dando vueltas, girar algo muy rápido",
+  "definitionDialect": "General",
+  "additional_text": "vt //Yumubʼtane// t Yum",
+  "examples": [
+    {
+      "example_maya": "Chi yumubʼtanej naq txʼan lasu yetoq sqʼabʼ",
+      "example_spa": "El gira el lazo con la mano",
+      "dialect": null
+    }
+  ],
+  "uuid": "5ec0308e-c498-4814-9b89-f7fe35f2f458"
+}

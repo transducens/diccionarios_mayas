@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txintxin, txintxin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sonido de la guitarra",
+  "definitionDialect": "general",
+  "additional_text": "Onomat PT Txin",
+  "examples": [
+    {
+      "example_maya": "Txintxin, txintxin xhi jun txintxin yul na",
+      "example_spa": "En una casa se oyó el sonido de una guitarra",
+      "dialect": null
+    }
+  ],
+  "uuid": "5ebdb9b5-d2ef-43b6-a0ab-059e1192c8e4"
+}

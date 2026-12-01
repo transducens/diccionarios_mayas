@@ -1,0 +1,19 @@
+{
+  "entryWord": "Wajlajbʼail",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Wajbʼalbʼail",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Junta Reunión",
+  "definitionDialect": "",
+  "additional_text": "SRel Var PT Waj",
+  "examples": [
+    {
+      "example_maya": "Ewi max ok wajlajbʼail bʼay sna xala Lolen",
+      "example_spa": "Ayer hubo reunión en la casa de la señora Lorenza",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "2f2ed0ea-966a-4dab-83b1-ce2a29646c64"
+}

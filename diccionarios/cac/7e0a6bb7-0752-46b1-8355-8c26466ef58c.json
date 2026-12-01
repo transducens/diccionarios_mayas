@@ -1,0 +1,23 @@
+{
+  "entryWord": "To",
+  "definition": "Todavía",
+  "additional_text": "Adv R Adv To",
+  "examples": [
+    {
+      "example_maya": "Wan to hinwaʼi",
+      "example_spa": "Todavía estoy comiendo",
+      "dialect": null
+    },
+    {
+      "example_maya": "ʼAyn to ʼekʼ ha ʼAntíwu",
+      "example_spa": "Todavía estoy en Antigua",
+      "dialect": null
+    }
+  ],
+  "uuid": "7e0a6bb7-0752-46b1-8355-8c26466ef58c",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

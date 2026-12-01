@@ -1,0 +1,19 @@
+{
+  "entryWord": "Turusna",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Durazno",
+  "definitionDialect": "General",
+  "additional_text": "SInv Inturusna, teʼ Durazno Sat teʼ, lobʼejal",
+  "examples": [
+    {
+      "example_maya": "Ay turusna chi txonlay txombʼal",
+      "example_spa": "En el mercado venden duraznos",
+      "dialect": null
+    }
+  ],
+  "uuid": "38d3f8ce-59fd-4ba7-999a-18b2794328ca"
+}

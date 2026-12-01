@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txajlan",
+  "entryWordDialect": null,
+  "altEntryWord": "Chintxajli",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "txajlinaq",
+  "altEntryWordDialect2": null,
+  "definition": "Rezar",
+  "definitionDialect": "general",
+  "additional_text": "vI aqʼ txajloq sAg Txajelwom Rezador s Txaj",
+  "examples": [
+    {
+      "example_maya": "Chi txajli ebʼ anima yuj yuninal",
+      "example_spa": "Los padres rezan por sus hijos",
+      "dialect": null
+    }
+  ],
+  "uuid": "823da0b5-20a7-45d1-8a72-8ae64a84e6b7"
+}

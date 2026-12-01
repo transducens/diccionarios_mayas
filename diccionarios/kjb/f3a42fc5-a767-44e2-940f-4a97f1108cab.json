@@ -1,0 +1,24 @@
+{
+  "entryWord": "Ka",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "De dónde viniste? ¿A dónde vas?",
+  "definitionDialect": "",
+  "additional_text": "Pre De A",
+  "examples": [
+    {
+      "example_maya": "Bʼaytal max ka ajayi?",
+      "example_spa": "De dónde viniste?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaytal chi ka hatoji?",
+      "example_spa": "¿A dónde vas?",
+      "dialect": null
+    }
+  ],
+  "uuid": "f3a42fc5-a767-44e2-940f-4a97f1108cab"
+}

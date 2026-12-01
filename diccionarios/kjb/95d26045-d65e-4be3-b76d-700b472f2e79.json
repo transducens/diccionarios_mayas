@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chotbʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sentar a otro",
+  "definitionDialect": "",
+  "additional_text": "vt Chinchotbʼaj, chotbʼebʼil T Chot",
+  "examples": [
+    {
+      "example_maya": "Chotbʼaj naq yul junoq chem, tol oq low naq",
+      "example_spa": "Sentálo en una silla, porque v a comer",
+      "dialect": null
+    }
+  ],
+  "uuid": "95d26045-d65e-4be3-b76d-700b472f2e79"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txinaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tocar instrumento musical (guitarra)",
+  "definitionDialect": "general",
+  "additional_text": "vt Chintxinaʼ, chintxinwi, txinbʼil, txinoj PT Txin",
+  "examples": [
+    {
+      "example_maya": "Naq winaq chi stxin naq stxinkin",
+      "example_spa": "El hombre toca su guitarra",
+      "dialect": null
+    }
+  ],
+  "uuid": "ab3315fb-67f3-441b-8ab5-53e82174539e"
+}

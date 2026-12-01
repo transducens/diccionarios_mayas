@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yotzʼxi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar amansado Estar sobando a una persona",
+  "definitionDialect": "general",
+  "additional_text": "VI Chi yotzʼxi T Yotzʼ",
+  "examples": [
+    {
+      "example_maya": "Tokʼal chi yotzʼxi ebʼ ix yetoq ixim kawej",
+      "example_spa": "Ellas están sólo amasando la masa de maíz",
+      "dialect": null
+    }
+  ],
+  "uuid": "f667430e-c52c-4ccf-ae84-179d0d653899"
+}

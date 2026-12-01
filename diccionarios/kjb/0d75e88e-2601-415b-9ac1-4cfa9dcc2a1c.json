@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txʼumubʼtanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chintxʼumubʼtanej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Txʼum",
+  "altEntryWordDialect2": null,
+  "definition": "Mover o dar vueltas sobre sí a una cosa, atornillar, desatornillar",
+  "definitionDialect": "general",
+  "additional_text": "VT",
+  "examples": [
+    {
+      "example_maya": "Naq unin chi stxʼumubʼtanej naq stxʼap te mexha",
+      "example_spa": "El patojo está destornillando la mesa",
+      "dialect": null
+    }
+  ],
+  "uuid": "0d75e88e-2601-415b-9ac1-4cfa9dcc2a1c"
+}

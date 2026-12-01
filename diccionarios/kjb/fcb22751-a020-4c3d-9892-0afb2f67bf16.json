@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ilbʼej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Animal que se cuida, o se pastorea",
+  "definitionDialect": "",
+  "additional_text": "sinv Wilbʼej t Il",
+  "examples": [
+    {
+      "example_maya": "Ayinti junjun kʼal kʼu ay wilbʼej chi wilaʼ",
+      "example_spa": "Cada día tengo más animales que cuidar",
+      "dialect": null
+    }
+  ],
+  "uuid": "fcb22751-a020-4c3d-9892-0afb2f67bf16"
+}

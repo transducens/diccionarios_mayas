@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ajtzʼibʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Wajtzʼibʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "AjTzʼibʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Escribiente, escritor, secretario",
+  "definitionDialect": "General",
+  "additional_text": "sInv naq,ix s Aj st",
+  "examples": [
+    {
+      "example_maya": "Asan naq ajtzʼibʼ ayekʼoq max inʼapni",
+      "example_spa": "Solo el secretario estaba cuando llegué",
+      "dialect": null
+    }
+  ],
+  "uuid": "9509f8ba-332f-4f40-8a07-3bbe5102d032"
+}

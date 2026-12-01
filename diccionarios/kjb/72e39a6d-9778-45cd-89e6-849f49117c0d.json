@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼutlabʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar apagando un fuego varias personas",
+  "definitionDialect": "general",
+  "additional_text": "vi Chonbʼutlabʼi vi //Bʼutlabʼ// t Bʼut",
+  "examples": [
+    {
+      "example_maya": "Toxakʼal chonbʼutlabʼi yetoq koxaq teʼ, kobʼutun jun bʼolobʼ",
+      "example_spa": "Estabamos apagando el incendio con nuestras ramas",
+      "dialect": null
+    }
+  ],
+  "uuid": "72e39a6d-9778-45cd-89e6-849f49117c0d"
+}

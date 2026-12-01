@@ -1,0 +1,24 @@
+{
+  "entryWord": "Kolan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Desocupado: lugar o persona",
+  "definitionDialect": "general",
+  "additional_text": "P Skolanil, chinkolayi P Kol",
+  "examples": [
+    {
+      "example_maya": "Kolan yul jun nati chi sje kokajay yul",
+      "example_spa": "Esta casa está desocupada, la podemos habitar",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kawal kolan (kolan wal, Sol)",
+      "example_spa": "Hay lugar",
+      "dialect": null
+    }
+  ],
+  "uuid": "dc8af4f4-041d-4a28-9418-81b4527cedd6"
+}

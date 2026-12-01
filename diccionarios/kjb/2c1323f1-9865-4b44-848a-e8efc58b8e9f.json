@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chʼean",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Instrumento punzante ensartado en una pared Dolor agudo en el tórax",
+  "definitionDialect": "general",
+  "additional_text": "p Chʼean okoq",
+  "examples": [
+    {
+      "example_maya": "Chʼean kan ok jun te oy yin txʼotxʼ xan",
+      "example_spa": "La punta del horcón está ensartado en la pared",
+      "dialect": null
+    }
+  ],
+  "uuid": "2c1323f1-9865-4b44-848a-e8efc58b8e9f"
+}

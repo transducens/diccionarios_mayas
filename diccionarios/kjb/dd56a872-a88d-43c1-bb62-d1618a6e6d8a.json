@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tenuqʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Intenuqʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "an",
+  "altEntryWordDialect2": null,
+  "definition": "Algodón Semilla de algodón",
+  "definitionDialect": "Español",
+  "additional_text": "sc scl Inat tenuqʼ s Tenuqʼ sc Akʼun (akʼum Sol)",
+  "examples": [
+    {
+      "example_maya": "Ay an tenuqʼ chi txon cham Welaxh",
+      "example_spa": "Don Velázquez vende algodón",
+      "dialect": null
+    }
+  ],
+  "uuid": "dd56a872-a88d-43c1-bb62-d1618a6e6d8a"
+}

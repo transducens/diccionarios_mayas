@@ -1,0 +1,24 @@
+{
+  "entryWord": "Aqʼinnej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "aqʼinneʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Limpiar, el monte entre las plantaciones",
+  "definitionDialect": "general",
+  "additional_text": "VT Chi waqʼinnej, (chi waʼqinneʼ, Sol) aqʼinnebʼil chinʼaqʼinwi VT Aqʼinne (Sol) VT Aqʼ",
+  "examples": [
+    {
+      "example_maya": "Aqʼinej jun tzan awalti, mayal pimbʼi an aqʼin xol",
+      "example_spa": "Limpie la milpa ya tiene mucho monte",
+      "dialect": "Eul."
+    },
+    {
+      "example_maya": "Aqʼine jan awalti, mayal pimbʼi akʼun xol",
+      "example_spa": "Limpie la milpa ya tiene mucho monte",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "89e79ba5-e403-443b-be52-8b4b4f9ea3dc"
+}

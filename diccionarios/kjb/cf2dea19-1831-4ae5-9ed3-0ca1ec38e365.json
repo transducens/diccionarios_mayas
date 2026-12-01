@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kan = satkan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cielo, en el aire Cuatro personas Cuatro animales Dentro de cuatro años Hace cuatro años",
+  "definitionDialect": "Spanish",
+  "additional_text": "SNP ClasN Kanwan (kambʼan Sol) ClasN Kankʼon AdvT Kanabʼ AdvT Kanabʼi s Kan",
+  "examples": [
+    {
+      "example_maya": "Ay jun joj chi ekʼ satkan",
+      "example_spa": "En el aire está volando un cuervo",
+      "dialect": null
+    }
+  ],
+  "uuid": "cf2dea19-1831-4ae5-9ed3-0ca1ec38e365"
+}

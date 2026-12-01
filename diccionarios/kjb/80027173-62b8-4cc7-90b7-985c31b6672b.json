@@ -1,0 +1,24 @@
+{
+  "entryWord": "Ilbʼal, ilbʼalej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Largavista Mirador Huevo de señal en el nido de gallina para que ponga allí",
+  "definitionDialect": "",
+  "additional_text": "sinstr Yilbʼal, chʼen t Il",
+  "examples": [
+    {
+      "example_maya": "Ay chʼen ilbʼal ibʼil yuj ebʼ naq staynemal kokonobʼ",
+      "example_spa": "Los soldados traen larga vista",
+      "dialect": null
+    },
+    {
+      "example_maya": "¿Aymi no ilbʼal max akan ay bʼay no kaxhlan?",
+      "example_spa": "¿Dejó el huevo de señal a la gallina?",
+      "dialect": null
+    }
+  ],
+  "uuid": "80027173-62b8-4cc7-90b7-985c31b6672b"
+}

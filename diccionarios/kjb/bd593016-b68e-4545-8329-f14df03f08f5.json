@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼumal",
+  "entryWordDialect": null,
+  "altEntryWord": "Al sqʼumal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Chisme de una persona; crítica de una persona Noticia de alguien Burlarse; criticar, hablar mal de alguien",
+  "definitionDialect": "",
+  "additional_text": "sinv Inqʼumal, sqʼumal st Qʼum",
+  "examples": [
+    {
+      "example_maya": "Max kocha sqʼumal naq wuxhtaq",
+      "example_spa": "Ya recibimos noticia de mi hermano",
+      "dialect": null
+    }
+  ],
+  "uuid": "bd593016-b68e-4545-8329-f14df03f08f5"
+}

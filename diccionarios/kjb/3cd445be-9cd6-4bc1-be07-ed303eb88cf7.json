@@ -1,0 +1,19 @@
+{
+  "entryWord": "Itzʼat swayi",
+  "entryWordDialect": null,
+  "altEntryWord": "Itzʼat inwayi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Dormir alertado (a)",
+  "definitionDialect": "V.I.C.",
+  "additional_text": "l Way",
+  "examples": [
+    {
+      "example_maya": "Ix Axhul itzʼat sway yuj snoal",
+      "example_spa": "Angelina duerme alertada por los animales",
+      "dialect": null
+    }
+  ],
+  "uuid": "3cd445be-9cd6-4bc1-be07-ed303eb88cf7"
+}

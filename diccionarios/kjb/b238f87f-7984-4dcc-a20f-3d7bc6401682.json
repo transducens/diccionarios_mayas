@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xikin",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Txikin",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Su oreja",
+  "definitionDialect": "",
+  "additional_text": "s Sinón",
+  "examples": [
+    {
+      "example_maya": "Xikin jun txʼitu mimeq stel",
+      "example_spa": "La oreja de ese perro es muy larga",
+      "dialect": null
+    }
+  ],
+  "uuid": "b238f87f-7984-4dcc-a20f-3d7bc6401682"
+}

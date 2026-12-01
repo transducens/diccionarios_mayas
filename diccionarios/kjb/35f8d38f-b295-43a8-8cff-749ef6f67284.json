@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jotxʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Injotxʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "ixim = xim",
+  "altEntryWordDialect2": null,
+  "definition": "Resto de mazorca que se encuentra en el rastrojo después de haberse hecho la tapizca",
+  "definitionDialect": "general",
+  "additional_text": "sInv",
+  "examples": [
+    {
+      "example_maya": "Miman ixim jotxʼ max inwaj yet kʼutiʼ",
+      "example_spa": "Hoy junté mucho restos de mazorcas",
+      "dialect": null
+    }
+  ],
+  "uuid": "35f8d38f-b295-43a8-8cff-749ef6f67284"
+}

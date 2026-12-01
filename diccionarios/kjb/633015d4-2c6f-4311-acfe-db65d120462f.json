@@ -1,0 +1,54 @@
+{
+  "entryWord": "Watxʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Bueno Bien Sirve Grato Bonito Amigo, amiga Sano, bueno Amable, cariñoso",
+  "definitionDialect": "Español",
+  "additional_text": "Adj Swatxʼil, chiwatxʼji PartInt SCL Adj Watxʼ",
+  "examples": [
+    {
+      "example_maya": "Naq Kuxin, watxʼxa skʼul naq",
+      "example_spa": "Marcos ya está bien de salud",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼay swatxʼ",
+      "example_spa": "A la derecha",
+      "dialect": null
+    },
+    {
+      "example_maya": "Il yin watxʼ",
+      "example_spa": "Cuidar bien",
+      "dialect": null
+    },
+    {
+      "example_maya": "¿Tzet watxʼ?",
+      "example_spa": "¿En qué forma?",
+      "dialect": null
+    },
+    {
+      "example_maya": "¡Watxʼmi! ¡watxʼmi akʼul!",
+      "example_spa": "¡Qué tal! ¡cómo estás?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Watxʼil ʼánima",
+      "example_spa": "Bonito",
+      "dialect": null
+    },
+    {
+      "example_maya": "Watxʼxa skʼul",
+      "example_spa": "Amigo, amiga",
+      "dialect": null
+    },
+    {
+      "example_maya": "Xiwil watxʼil skʼul",
+      "example_spa": "Sano, bueno",
+      "dialect": null
+    }
+  ],
+  "uuid": "633015d4-2c6f-4311-acfe-db65d120462f"
+}

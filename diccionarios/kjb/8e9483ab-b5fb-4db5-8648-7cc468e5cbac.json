@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼultaqwom",
+  "entryWordDialect": null,
+  "altEntryWord": "Inkʼultaqwom",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "aq",
+  "altEntryWordDialect2": null,
+  "definition": "Gente de la tierra templada, gente de aldeas",
+  "definitionDialect": "general",
+  "additional_text": "sInv Kʼul",
+  "examples": [
+    {
+      "example_maya": "Ay ebʼ naq kʼultaqwom max jay konobʼ",
+      "example_spa": "En el pueblo vinieron gente de tierra templada",
+      "dialect": null
+    }
+  ],
+  "uuid": "8e9483ab-b5fb-4db5-8648-7cc468e5cbac"
+}

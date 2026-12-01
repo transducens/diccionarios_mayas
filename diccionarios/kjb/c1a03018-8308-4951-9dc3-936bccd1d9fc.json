@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tol",
+  "entryWordDialect": null,
+  "altEntryWord": "Tolto",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Es que Porque Poco tiempo, hace poco",
+  "definitionDialect": "Spanish",
+  "additional_text": "Part Part",
+  "examples": [
+    {
+      "example_maya": "Tol max inyasji xan maj injayoq",
+      "example_spa": "Es que me lastimé, por eso no vine",
+      "dialect": null
+    }
+  ],
+  "uuid": "c1a03018-8308-4951-9dc3-936bccd1d9fc"
+}

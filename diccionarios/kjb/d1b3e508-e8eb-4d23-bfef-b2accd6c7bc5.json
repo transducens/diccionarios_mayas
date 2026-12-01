@@ -1,0 +1,24 @@
+{
+  "entryWord": "Sataq",
+  "entryWordDialect": null,
+  "altEntryWord": "Ata bʼay sataq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Ay sataq",
+  "altEntryWordDialect2": "Eul",
+  "definition": "Herencia Enfrente de, frente a Dar parte; enfrentar; hacer testamento a favor de otro Hacia adelante; hasta allá; adelante de Poner algo enfrente de alguien",
+  "definitionDialect": "",
+  "additional_text": "SIVSR Insataq; txʼotxʼ VT Aqʼ sataq (abʼil ay sataq) s Sat",
+  "examples": [
+    {
+      "example_maya": "Miman sataq naq wuxhtaq max kan yuj inmam",
+      "example_spa": "Mi papá le dejó mucha herencia a mi hermano",
+      "dialect": "Eul."
+    },
+    {
+      "example_maya": "Naq unin, bʼabʼel naq sataq ix Xhuwin",
+      "example_spa": "El niño va delante de Juana",
+      "dialect": null
+    }
+  ],
+  "uuid": "d1b3e508-e8eb-4d23-bfef-b2accd6c7bc5"
+}

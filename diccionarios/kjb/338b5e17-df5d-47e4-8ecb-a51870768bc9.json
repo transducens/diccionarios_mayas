@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaqzetinaq",
+  "entryWordDialect": null,
+  "altEntryWord": "Chi kaqzetiloq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Amarillenta: Planta al marchitarse",
+  "definitionDialect": "es",
+  "additional_text": "Adj //Kaqzeti// Kaq Tzet",
+  "examples": [
+    {
+      "example_maya": "Kaqzetinaq schʼibʼ ixim awal yuj qʼaʼ",
+      "example_spa": "La milpa crece amarillenta por la sequía",
+      "dialect": null
+    }
+  ],
+  "uuid": "338b5e17-df5d-47e4-8ecb-a51870768bc9"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chuktej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chukteʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "Chuktebʼil, chinchuktewi",
+  "altEntryWordDialect2": null,
+  "definition": "Buscar escarbando algo en la tierra con macana Empujar algo con un instrumento puntiagudo en un recipiente Batir Batir nixtamal, etc",
+  "definitionDialect": "General",
+  "additional_text": "vt //Chukte// Chuktenej aytoq T Chuk",
+  "examples": [
+    {
+      "example_maya": "Luin, chuktej ajteq jun olanti yetoq awbʼal",
+      "example_spa": "Pedro escarba el hoyo con la macana",
+      "dialect": null
+    }
+  ],
+  "uuid": "038b95c7-e527-4b1f-bc38-19e38abef12f"
+}

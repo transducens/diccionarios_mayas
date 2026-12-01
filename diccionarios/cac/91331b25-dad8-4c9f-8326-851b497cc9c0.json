@@ -1,0 +1,23 @@
+{
+  "entryWord": "Tiknek",
+  "definition": "Ahora; hoy; hasta ahora; todavía",
+  "additional_text": "Adv var Hat tiknek RAdv Tiknek",
+  "examples": [
+    {
+      "example_maya": "Mantzak lajw hinmunlj tiknek",
+      "example_spa": "Hasta ahora no he terminado de trabajar",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tiknek bʼiʼan",
+      "example_spa": "Ahora sí",
+      "dialect": null
+    }
+  ],
+  "uuid": "91331b25-dad8-4c9f-8326-851b497cc9c0",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

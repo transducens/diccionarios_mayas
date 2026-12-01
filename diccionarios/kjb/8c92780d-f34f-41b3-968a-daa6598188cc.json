@@ -1,0 +1,24 @@
+{
+  "entryWord": "Ajam, yajamil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Segunda molida de nixtamal Molé por segunda vez",
+  "definitionDialect": "Spanish",
+  "additional_text": "SSP",
+  "examples": [
+    {
+      "example_maya": "Ix Malin mayal yiekʼ ix yajamil ixim kawey",
+      "example_spa": "María molió el nixtamal por segunda vez",
+      "dialect": null
+    },
+    {
+      "example_maya": "Iekʼ yajamil",
+      "example_spa": "Molé por segunda vez",
+      "dialect": null
+    }
+  ],
+  "uuid": "8c92780d-f34f-41b3-968a-daa6598188cc"
+}

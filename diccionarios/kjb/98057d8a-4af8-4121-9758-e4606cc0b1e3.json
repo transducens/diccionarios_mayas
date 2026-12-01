@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lensa",
+  "entryWordDialect": null,
+  "altEntryWord": "Inlensa",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chʼen",
+  "altEntryWordDialect2": null,
+  "definition": "Vidrio",
+  "definitionDialect": "general",
+  "additional_text": "sInv Chʼenej Lensa",
+  "examples": [
+    {
+      "example_maya": "Chʼen lensa mayal poj chʼen",
+      "example_spa": "El vidrio se quebró",
+      "dialect": null
+    }
+  ],
+  "uuid": "98057d8a-4af8-4121-9758-e4606cc0b1e3"
+}

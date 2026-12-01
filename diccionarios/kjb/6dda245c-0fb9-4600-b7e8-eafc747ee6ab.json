@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼoyneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Bʼoynebʼil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Calentar un pañal en el fuego Incensar cosa sagrada o enfermedad",
+  "definitionDialect": "",
+  "additional_text": "vt Var Bʼoynej (Eul)",
+  "examples": [
+    {
+      "example_maya": "Yet payxa chi bʼoynejom cham jiqʼojobʼ, kachi sikbʼi cham",
+      "example_spa": "Antes la gente sahumaba la tos ferina para calmar la enfermedad",
+      "dialect": "Sol"
+    }
+  ],
+  "uuid": "6dda245c-0fb9-4600-b7e8-eafc747ee6ab"
+}

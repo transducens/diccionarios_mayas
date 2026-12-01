@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chipbʼeʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Chipbʼebʼil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Chipbʼej",
+  "altEntryWordDialect2": "Eul",
+  "definition": "Dejar pegado contra alguna cosa",
+  "definitionDialect": "general",
+  "additional_text": "VT Var",
+  "examples": [
+    {
+      "example_maya": "Manchq wal a chipbʼa kan ok chʼen kamyon yintaq junxatuʼ",
+      "example_spa": "No dejés tan pegado el camión atrás de ese otro",
+      "dialect": null
+    }
+  ],
+  "uuid": "6eadb0d7-5340-4b16-83ea-1e15c53192ad"
+}

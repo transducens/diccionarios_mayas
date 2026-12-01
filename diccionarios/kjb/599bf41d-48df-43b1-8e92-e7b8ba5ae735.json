@@ -1,0 +1,19 @@
+{
+  "entryWord": "Maqom bʼe",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Policía",
+  "definitionDialect": "Español",
+  "additional_text": "SAgent Naq VTP Maq ST Bʼe",
+  "examples": [
+    {
+      "example_maya": "Ay ebʼ cham maqom bʼe ayekʼ sti konobʼ",
+      "example_spa": "En la entrada del pueblo están los policías",
+      "dialect": null
+    }
+  ],
+  "uuid": "599bf41d-48df-43b1-8e92-e7b8ba5ae735"
+}

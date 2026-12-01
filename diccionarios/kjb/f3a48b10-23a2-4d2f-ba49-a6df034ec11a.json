@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txanan",
+  "entryWordDialect": null,
+  "altEntryWord": "txinan",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sonora: guitarra, marimba o tambor Duro para tocar (las cuerdas un instrumento)",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "P Chi txanayi, chi txananbʼi PPC Kawtxaninaq Var PT Txan",
+  "examples": [
+    {
+      "example_maya": "Watxʼ jun sontiʼ, txanan yul snuqʼ",
+      "example_spa": "Esta marimba es muy sonora",
+      "dialect": null
+    }
+  ],
+  "uuid": "f3a48b10-23a2-4d2f-ba49-a6df034ec11a"
+}

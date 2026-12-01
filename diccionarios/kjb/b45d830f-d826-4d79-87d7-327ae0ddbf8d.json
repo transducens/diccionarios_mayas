@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tel",
+  "entryWordDialect": null,
+  "altEntryWord": "Yalixh tel",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Miman tel",
+  "altEntryWordDialect2": null,
+  "definition": "Altura Largo Bajo, corto, estatura Largo,",
+  "definitionDialect": "",
+  "additional_text": "sInv Intel sCl yalixh stel sCl miman stel",
+  "examples": [
+    {
+      "example_maya": "Wal jun taj txʼoqxa jun stel",
+      "example_spa": "El pino es muy alto",
+      "dialect": null
+    }
+  ],
+  "uuid": "b45d830f-d826-4d79-87d7-327ae0ddbf8d"
+}

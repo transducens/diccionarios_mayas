@@ -1,0 +1,19 @@
+{
+  "entryWord": "ili!",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ah (exclamación de admiración de una cosa que agrada)",
+  "definitionDialect": "",
+  "additional_text": "Adm Coment",
+  "examples": [
+    {
+      "example_maya": "iLi! manxa chʼan watxʼiloq yili jun asekʼtiʼ ¿bʼaytal max amanaʼ?",
+      "example_spa": "¡Ah! tan bonita tu escudilla ¿Dónde la compraste?",
+      "dialect": null
+    }
+  ],
+  "uuid": "e81ffac6-ff85-410a-911c-21b4da0c1223"
+}

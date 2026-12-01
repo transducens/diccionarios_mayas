@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼajuj",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Intzʼajuj",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Akʼun",
+  "altEntryWordDialect2": null,
+  "definition": "Granadilla silvestre (venenosa)",
+  "definitionDialect": "General",
+  "additional_text": "SInv An Tzʼajuj txʼan (akʼum Sol)",
+  "examples": [
+    {
+      "example_maya": "Xiwil an tzʼajuj xol teʼ",
+      "example_spa": "En el bosque hay mucha granadilla silvestre",
+      "dialect": null
+    }
+  ],
+  "uuid": "4a2d5b04-5118-420d-8d55-218a9bb24520"
+}

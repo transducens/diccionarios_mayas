@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tet",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Bʼaytet",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Bay tet",
+  "altEntryWordDialect2": null,
+  "definition": "Cuál Quién, cuál Cualquiera",
+  "definitionDialect": "Español",
+  "additional_text": "Part Part Cuál Part Maq tet (Eul) maktet Part Mak kʼaltet",
+  "examples": [
+    {
+      "example_maya": "Bʼaytet junoq akalnel chasikʼaʼ",
+      "example_spa": "¿Cuál de estás ovejas querés?",
+      "dialect": null
+    }
+  ],
+  "uuid": "a4af48cb-ae9f-41a8-aac6-97eaf0abc8b9"
+}

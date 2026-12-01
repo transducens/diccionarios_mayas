@@ -1,0 +1,19 @@
+{
+  "entryWord": "Koqom",
+  "entryWordDialect": null,
+  "altEntryWord": "Skoqomal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "noʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Carbón de maíz (honguillo que ataca al maíz desde que salen los granos)",
+  "definitionDialect": "general",
+  "additional_text": "SAS Koqom Yabʼil awal",
+  "examples": [
+    {
+      "example_maya": "Ixim ajan max injatxʼaʼ, koqom ixim",
+      "example_spa": "El elote que corté tiene honguillo",
+      "dialect": null
+    }
+  ],
+  "uuid": "0cf199de-3a31-4f3b-a294-604417f70d14"
+}

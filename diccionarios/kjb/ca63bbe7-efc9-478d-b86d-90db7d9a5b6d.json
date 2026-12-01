@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pukʼlabʼi",
+  "entryWordDialect": null,
+  "altEntryWord": "Chi pukʼlabʼi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer ruido al caer frutas del árbol",
+  "definitionDialect": "Spanish",
+  "additional_text": "VI I //Pukʼlabʼ//",
+  "examples": [
+    {
+      "example_maya": "Pukʼlabʼi yaykʼay te sat on sat txʼotxʼ",
+      "example_spa": "La caída de los aguacates en la tierra hace ruido",
+      "dialect": null
+    }
+  ],
+  "uuid": "ca63bbe7-efc9-478d-b86d-90db7d9a5b6d"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "Alaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Kokʼ alnej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Nanʼalnej",
+  "altEntryWordDialect2": "Sol",
+  "definition": "Decir, explicar, declarar, contar (cuentos) Derecho Contar o decir algo, no todo Mediodecir Anunciar, publicar Quiere decir Quejarse para obtener justicia Dejar dicho Aconsejar Burlarse de Avisar, advertir Maldecir",
+  "definitionDialect": "",
+  "additional_text": "vt Albʼil, chinʼalwi, aloj vt vt (nanʼalneʼSol) vt Aleloq Al abʼa (chi wal inbʼa) vt Alkanoq (albʼil kanoq) Alok yul jolom (alok yul sjolom Sol) Alqʼumal (alsqʼumal) Alyabʼej (alyabʼeʼ Sol) Yobʼ chala t Al",
+  "examples": [
+    {
+      "example_maya": "¿Alaʼ, maktxel max elqʼanentoq atumin?",
+      "example_spa": "¿Decime, quién te robó el dinero?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yalon yet yin (ay walon wet yin)",
+      "example_spa": "Derecho",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chi yal elamoq (chi yal elapnoq)",
+      "example_spa": "Quiere decir",
+      "dialect": null
+    }
+  ],
+  "uuid": "f3a27707-d49e-41e9-8032-b1c04d06ad2f"
+}

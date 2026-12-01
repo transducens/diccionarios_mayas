@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzekʼel yayi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ver y oír caer ramas secas",
+  "definitionDialect": "general",
+  "additional_text": "Afec",
+  "examples": [
+    {
+      "example_maya": "Axa max wabʼoni tzekʼel yaykʼay te taqin kʼax yuj no chej",
+      "example_spa": "Oí el ruido que hicieron las ramas secas al caerse del caballo",
+      "dialect": null
+    }
+  ],
+  "uuid": "a4a9451e-8b29-409e-a135-5be8f5859646"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xow",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Txow",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Chamarra",
+  "definitionDialect": "general",
+  "additional_text": "s Sinón",
+  "examples": [
+    {
+      "example_maya": "Max tzʼatoq sxow naq unin",
+      "example_spa": "Al niño se le quemó su chamarra",
+      "dialect": null
+    }
+  ],
+  "uuid": "0d63b5eb-8062-41c5-8603-e8b864c9d1ea"
+}

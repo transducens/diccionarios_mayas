@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼuqubʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cincel, Formón",
+  "definitionDialect": "general",
+  "additional_text": "sInv Intzʼuqubʼ, chʼen PT Tzʼuq",
+  "examples": [
+    {
+      "example_maya": "Max el ye chʼen tzʼuqubʼ",
+      "example_spa": "Al formón se le quitó el filo",
+      "dialect": null
+    }
+  ],
+  "uuid": "ddc619cc-b6ac-4291-92b1-3c7fc8a102a5"
+}

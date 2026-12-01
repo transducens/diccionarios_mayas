@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼinajbʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Conocido, famoso, mentado",
+  "definitionDialect": "",
+  "additional_text": "pp vi //Bʼinaj// t Bʼi",
+  "examples": [
+    {
+      "example_maya": "Bʼinajbʼil kʼal cham Matin yuj tol watxʼ skʼul cham",
+      "example_spa": "Don Mateo es bien conocido por amigable",
+      "dialect": null
+    }
+  ],
+  "uuid": "3693145c-30b3-4dd4-8896-cfadc7cae1bb"
+}

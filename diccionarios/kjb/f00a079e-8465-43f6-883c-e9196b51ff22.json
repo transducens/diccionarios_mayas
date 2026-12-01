@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chʼim",
+  "entryWordDialect": null,
+  "altEntryWord": "Chʼim akʼun",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chʼim akʼum",
+  "altEntryWordDialect2": "Sol",
+  "definition": "Pajonal Paja delgada Paja para techo",
+  "definitionDialect": "General",
+  "additional_text": "sInv Inchʼim, schimal, an sCL Kʼunchʼim SDS Schʼimal na",
+  "examples": [
+    {
+      "example_maya": "Max tzʼatoq an chʼim yuj ebʼ naq unin",
+      "example_spa": "Los niños quemaron el pajonal",
+      "dialect": null
+    }
+  ],
+  "uuid": "f00a079e-8465-43f6-883c-e9196b51ff22"
+}

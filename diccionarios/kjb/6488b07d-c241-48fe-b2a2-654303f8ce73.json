@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pipipipi",
+  "entryWordDialect": null,
+  "altEntryWord": "patixh",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "tunuk",
+  "altEntryWordDialect2": "Sol",
+  "definition": "Llamada a los patos (Eul) Pi, pi, pi (llamada a los chompipes chiquitos, Sol)",
+  "definitionDialect": "general",
+  "additional_text": "Af Sinón patixh, patixh Var tunuk, tunuk (Sol)",
+  "examples": [
+    {
+      "example_maya": "Pipipipi xhi ix qʼopoj yawten no pech",
+      "example_spa": "La señorita dice pi,pi,pi, al llamar a los patitos",
+      "dialect": null
+    }
+  ],
+  "uuid": "6488b07d-c241-48fe-b2a2-654303f8ce73"
+}

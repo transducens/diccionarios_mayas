@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aqʼwal",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Noche",
+  "definitionDialect": "general",
+  "additional_text": "SNP var aqʼbʼal s Aqʼ",
+  "examples": [
+    {
+      "example_maya": "Aqʼwalilxa max inway yet ewi",
+      "example_spa": "Ya tarde me dormí anoche",
+      "dialect": null
+    }
+  ],
+  "uuid": "0d0fa8f8-cc81-46dd-9900-a47d24e64857"
+}

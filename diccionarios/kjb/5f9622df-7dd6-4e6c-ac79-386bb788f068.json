@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jolomxikʼneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Jolomxikʼnej",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cargar con el hombro, llevar carga en el hombro",
+  "definitionDialect": "",
+  "additional_text": "vt Chin jolomxikʼnexi Var",
+  "examples": [
+    {
+      "example_maya": "Ta tol kʼam apoy jolomxikʼnetoq jun asaqtetiʼ",
+      "example_spa": "Si no tenés mecapal lleva esta regla en el hombro",
+      "dialect": null
+    }
+  ],
+  "uuid": "5f9622df-7dd6-4e6c-ac79-386bb788f068"
+}

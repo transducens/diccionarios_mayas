@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txinobʼtanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tocar continuamente una campanita o guitarra",
+  "definitionDialect": "general",
+  "additional_text": "VT Chintxinobʼtanej Txin",
+  "examples": [
+    {
+      "example_maya": "Jun unin chi txinobʼtanej jun stzintzin yintaq kalnel",
+      "example_spa": "El patojo toca la campanita continuamente atrás de las ovejas",
+      "dialect": "Eul."
+    }
+  ],
+  "uuid": "a3329742-5b29-4b1f-982a-c3b28fc1f59f"
+}

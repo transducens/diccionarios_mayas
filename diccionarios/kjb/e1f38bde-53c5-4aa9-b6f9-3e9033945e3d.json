@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ichbʼi",
+  "entryWordDialect": null,
+  "altEntryWord": "Aqʼ ichbʼoq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Enchilarse",
+  "definitionDialect": "General",
+  "additional_text": "VI Mayal VI //Ichbʼ// (chi waqʼ ichbʼoq) s Ich",
+  "examples": [
+    {
+      "example_maya": "ichbʼitoq inlobʼej, majxa inloʼ",
+      "example_spa": "La comida ya no me la como, tiene mucho chile",
+      "dialect": null
+    }
+  ],
+  "uuid": "e1f38bde-53c5-4aa9-b6f9-3e9033945e3d"
+}

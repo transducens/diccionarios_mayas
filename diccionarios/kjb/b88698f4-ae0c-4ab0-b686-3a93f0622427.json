@@ -1,0 +1,19 @@
+{
+  "entryWord": "May",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hace ratos Ponerse tibio, líquido",
+  "definitionDialect": "general",
+  "additional_text": "PartT Adj Kaqmayinaq Conito Adj Kʼunmayinaq",
+  "examples": [
+    {
+      "example_maya": "Yet may, max inman jun inkaxha",
+      "example_spa": "Hace ratos compré un cofre",
+      "dialect": null
+    }
+  ],
+  "uuid": "b88698f4-ae0c-4ab0-b686-3a93f0622427"
+}

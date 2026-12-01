@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yalan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Abajo, debajo, antes",
+  "definitionDialect": "",
+  "additional_text": "SR Walan Sinón payxa Al",
+  "examples": [
+    {
+      "example_maya": "Yalan te mexha ayoktoq no mis",
+      "example_spa": "El gato está debajo de la mesa",
+      "dialect": null
+    }
+  ],
+  "uuid": "d2c64461-c942-4f58-ad4d-12bf63c30364"
+}

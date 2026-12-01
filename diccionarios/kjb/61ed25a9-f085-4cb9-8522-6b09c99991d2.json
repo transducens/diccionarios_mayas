@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xikʼinaq",
+  "entryWordDialect": null,
+  "altEntryWord": "Kaqxikʼinaq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rojo claro",
+  "definitionDialect": "",
+  "additional_text": "ppc //Kaqxikʼi// ppc",
+  "examples": [
+    {
+      "example_maya": "Kaqikʼinaq yili no tzʼikin",
+      "example_spa": "El pájaro es rojo claro",
+      "dialect": null
+    }
+  ],
+  "uuid": "61ed25a9-f085-4cb9-8522-6b09c99991d2"
+}

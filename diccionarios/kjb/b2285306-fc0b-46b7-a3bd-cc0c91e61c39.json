@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kanukʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Animal de cuatro cachos, principalmente los carneros",
+  "definitionDialect": "Spanish",
+  "additional_text": "SInv Inkanukʼ, noʼ",
+  "examples": [
+    {
+      "example_maya": "Naq inmam max sman naq jun icham kalnel kanukʼ",
+      "example_spa": "Mi papá compró un carnero con cuatro cachos",
+      "dialect": null
+    }
+  ],
+  "uuid": "b2285306-fc0b-46b7-a3bd-cc0c91e61c39"
+}

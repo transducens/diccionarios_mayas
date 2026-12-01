@@ -1,0 +1,19 @@
+{
+  "entryWord": "Choybʼaʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Choybʼaj",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Aflojar, dejar flojo",
+  "definitionDialect": "general",
+  "additional_text": "vt Chinchoybʼaʼ Var",
+  "examples": [
+    {
+      "example_maya": "Choybʼa kan spixil te na bʼay naq unin, ta kʼamaq maj jaqchaj te yuj naq",
+      "example_spa": "Deje aflojado el amarrador de la casa con el niño, si no, no va a poder abrir",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "a3699b18-bb34-474f-916d-f163e18be225"
+}

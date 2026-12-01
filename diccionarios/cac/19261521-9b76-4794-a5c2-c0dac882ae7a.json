@@ -1,0 +1,28 @@
+{
+  "entryWord": "Tas",
+  "definition": "Asunto; cosa",
+  "additional_text": "sInv Jun tas; hintas; stasebʼ RS Tas",
+  "examples": [
+    {
+      "example_maya": "Tzinnibʼj tzkimol halj jun tas",
+      "example_spa": "Quiero que discutamos un asunto",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tas ʼay ha ʼa",
+      "example_spa": "Hay una posibilidad",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tas wali? May tas",
+      "example_spa": "Qué es pues? Nada",
+      "dialect": null
+    }
+  ],
+  "uuid": "19261521-9b76-4794-a5c2-c0dac882ae7a",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

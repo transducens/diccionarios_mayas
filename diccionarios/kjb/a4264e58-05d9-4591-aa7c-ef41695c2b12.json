@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jaxhaxhi",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer ruido con los dientes al mascar piedrecitas entre la comida",
+  "definitionDialect": "Eul.",
+  "additional_text": "vAtec Chi jaxhaxhi T Jaxh",
+  "examples": [
+    {
+      "example_maya": "Toxa kʼal chi jaxhaxhi chʼen tan xol xim patej",
+      "example_spa": "Al mascar las tortillas se oyó el ruido de las piedrecitas de cal",
+      "dialect": "Eul."
+    }
+  ],
+  "uuid": "a4264e58-05d9-4591-aa7c-ef41695c2b12"
+}

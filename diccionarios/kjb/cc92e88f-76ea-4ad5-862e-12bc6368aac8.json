@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼey",
+  "entryWordDialect": null,
+  "altEntryWord": "Intzʼey",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "an",
+  "altEntryWordDialect2": null,
+  "definition": "Quequexque (clase de planta) No debe mencionar su nombre porque se pone amargo",
+  "definitionDialect": "general",
+  "additional_text": "sInv sp Tzʼey",
+  "examples": [
+    {
+      "example_maya": "Kʼam chi uj jalon sbʼi an tzʼey, ta kʼamaq, chi kʼabʼi an yet chi taji",
+      "example_spa": "Cuando se está cocinado el quequexque",
+      "dialect": null
+    }
+  ],
+  "uuid": "cc92e88f-76ea-4ad5-862e-12bc6368aac8"
+}

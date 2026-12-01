@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chukan kanoq",
+  "entryWordDialect": null,
+  "altEntryWord": "Chukbʼaj kanoq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chukbʼa kanoq",
+  "altEntryWordDialect2": "Sol",
+  "definition": "Ensartado",
+  "definitionDialect": "general",
+  "additional_text": "pd chi kan chukanoq p Chuk",
+  "examples": [
+    {
+      "example_maya": "Chukan kan ok jun te oy yijoloq txʼotxʼ xan",
+      "example_spa": "El horcón para sostener la pared está ensartado",
+      "dialect": null
+    }
+  ],
+  "uuid": "c6dae8ec-a6ef-40ac-b804-b0d6423af4ad"
+}

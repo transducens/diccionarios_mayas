@@ -1,0 +1,19 @@
+{
+  "entryWord": "Maqna, smaqil na",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Puerta",
+  "definitionDialect": "Español",
+  "additional_text": "SDS Teʼ",
+  "examples": [
+    {
+      "example_maya": "Max poj te smaqil na yuj naq unin",
+      "example_spa": "El niño quebró la puerta",
+      "dialect": null
+    }
+  ],
+  "uuid": "ed6e8c73-e12f-4a13-ad45-a7c15a260085"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chuklej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chukleʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "Chinchuklej, chuklebʼil",
+  "altEntryWordDialect2": null,
+  "definition": "Probar batir",
+  "definitionDialect": "general",
+  "additional_text": "vt",
+  "examples": [
+    {
+      "example_maya": "Malin, chuklej ixim ukʼejaʼ yul txʼotxʼ xhalu",
+      "example_spa": "María, batí el atol que está en la jarra",
+      "dialect": null
+    }
+  ],
+  "uuid": "2e472f18-fe17-4fd1-ad46-09c2b3edf3f2"
+}

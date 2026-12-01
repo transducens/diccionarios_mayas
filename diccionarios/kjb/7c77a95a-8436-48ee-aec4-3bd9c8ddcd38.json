@@ -1,0 +1,24 @@
+{
+  "entryWord": "Aqan xij",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Olla de loza Ollas de barro",
+  "definitionDialect": "general",
+  "additional_text": "sCL Waqan xij, txʼotxʼ Coment Semánticamente quiere decir olla en forma de panal o de pie s Aqan s Xij",
+  "examples": [
+    {
+      "example_maya": "Ix Elen max poj txʼotxʼ aqan xij yuj ix",
+      "example_spa": "Elena quebró la olla de loza",
+      "dialect": null
+    },
+    {
+      "example_maya": "Mayal poj txʼotxʼ aqan xij yuj ix unin",
+      "example_spa": "La niña ya quebró la olla de barro",
+      "dialect": null
+    }
+  ],
+  "uuid": "7c77a95a-8436-48ee-aec4-3bd9c8ddcd38"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzinobʼtanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chintzinobʼtanej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tocar una campana o cualquier instrumento varias veces",
+  "definitionDialect": "",
+  "additional_text": "vT Tzin",
+  "examples": [
+    {
+      "example_maya": "Naq Matin chi tzinobʼtanej naq chʼen machit",
+      "example_spa": "Mateo toca varias veces el machete",
+      "dialect": null
+    }
+  ],
+  "uuid": "c06ab1cc-489d-4876-b150-ce15eae3d441"
+}

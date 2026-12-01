@@ -1,0 +1,19 @@
+{
+  "entryWord": "Wirwon toji",
+  "entryWordDialect": null,
+  "altEntryWord": "wirwon stoji",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "Kʼitkʼon toji",
+  "altEntryWordDialect2": null,
+  "definition": "Caminar muy rápido (trotar)",
+  "definitionDialect": "",
+  "additional_text": "VI Sinón Kʼitkʼon toji P Wir",
+  "examples": [
+    {
+      "example_maya": "Wirwon stoj naq unin yintaq stxutx",
+      "example_spa": "El niño camina rápido de trds de su mamá",
+      "dialect": null
+    }
+  ],
+  "uuid": "934c3ac6-1f42-43f0-ab14-6db96062705b"
+}

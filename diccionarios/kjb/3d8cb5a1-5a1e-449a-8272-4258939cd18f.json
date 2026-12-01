@@ -1,0 +1,19 @@
+{
+  "entryWord": "Etbʼineʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Etbʼenej",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Acompañar Margarita, espera al niño, que se vaya contigo al pueblo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt Chi wetbʼineʼ Var vi //Etbʼ// Pos",
+  "examples": [
+    {
+      "example_maya": "Txo malkal etbʼenetoq naq unin konobʼ",
+      "example_spa": "Margarita, espera al niño, que se vaya contigo al pueblo",
+      "dialect": null
+    }
+  ],
+  "uuid": "3d8cb5a1-5a1e-449a-8272-4258939cd18f"
+}

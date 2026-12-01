@@ -1,0 +1,29 @@
+{
+  "entryWord": "Tojol",
+  "entryWordDialect": null,
+  "altEntryWord": "Stojolal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chi tojolbʼi",
+  "altEntryWordDialect2": null,
+  "definition": "Firme Recto Pago Salario, sueldo Precio, costo, valor",
+  "definitionDialect": "General",
+  "additional_text": "PSInv Stojolal, chi tojolbʼi Intojol, chʼen Sinón jichan Adj Tojol",
+  "examples": [
+    {
+      "example_maya": "Tojol chi wutok lekan inbʼa",
+      "example_spa": "Tengo que estar firme",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maj aqʼlay stojol naq unin",
+      "example_spa": "No le dieron el pago al niño",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chi aj kan stojol, chi aj stojol",
+      "example_spa": "Subir de precio una cosa",
+      "dialect": null
+    }
+  ],
+  "uuid": "6b9270fa-3c07-4a91-a56d-a7ecf66f1593"
+}

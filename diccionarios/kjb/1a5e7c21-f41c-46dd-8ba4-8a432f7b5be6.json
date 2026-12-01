@@ -1,0 +1,19 @@
+{
+  "entryWord": "In",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mi, me",
+  "definitionDialect": "general",
+  "additional_text": "PronPers",
+  "examples": [
+    {
+      "example_maya": "Max inwayaj bʼay wajlejbʼail",
+      "example_spa": "Me dormí en la reunión",
+      "dialect": null
+    }
+  ],
+  "uuid": "1a5e7c21-f41c-46dd-8ba4-8a432f7b5be6"
+}

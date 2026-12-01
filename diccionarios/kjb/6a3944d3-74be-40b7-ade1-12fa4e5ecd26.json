@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yelakʼul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Apurarse Se utiliza sólo para 2a persona singular y plural",
+  "definitionDialect": "Español",
+  "additional_text": "AdvM",
+  "examples": [
+    {
+      "example_maya": "Yelakʼul cha Matin, mayal ajkʼu",
+      "example_spa": "Mateo, apurate ya es tarde",
+      "dialect": null
+    }
+  ],
+  "uuid": "6a3944d3-74be-40b7-ade1-12fa4e5ecd26"
+}

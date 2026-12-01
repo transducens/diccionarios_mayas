@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chiqtaq",
+  "entryWordDialect": null,
+  "altEntryWord": "Chiqtaqil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "//Chiqtaq//",
+  "altEntryWordDialect2": null,
+  "definition": "Torpe Flojo o débil: persona o animal",
+  "definitionDialect": "general",
+  "additional_text": "Adj Adj Sinón kotztaq (Eul) Chiq",
+  "examples": [
+    {
+      "example_maya": "Kʼam wal chi stenel naq jabʼoq yibʼan, chiqtaq kʼal yok naq",
+      "example_spa": "El no levanta el ánimo, actúa muy débilmente",
+      "dialect": null
+    }
+  ],
+  "uuid": "c7d141af-6a04-4e0b-ade9-12e21d165d49"
+}

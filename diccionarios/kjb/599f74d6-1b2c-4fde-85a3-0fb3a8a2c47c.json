@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ukʼaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cuerno, cacho",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "SInv Wukʼaʼ, yukʼaʼ, noʼ TS Ukʼ",
+  "examples": [
+    {
+      "example_maya": "Mimeq yukʼaʼ jun no icham kalnel",
+      "example_spa": "El carnero tiene cachos muy grandes",
+      "dialect": null
+    }
+  ],
+  "uuid": "599f74d6-1b2c-4fde-85a3-0fb3a8a2c47c"
+}

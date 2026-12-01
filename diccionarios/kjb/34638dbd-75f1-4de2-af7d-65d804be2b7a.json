@@ -1,0 +1,19 @@
+{
+  "entryWord": "Wiwoj",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Melena",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Tzujuw",
+  "altEntryWordDialect2": "Eul",
+  "definition": "Pelo de maíz",
+  "definitionDialect": "",
+  "additional_text": "SInv Inwiwoj, xim (ixim Sol) Sinón P Wi",
+  "examples": [
+    {
+      "example_maya": "Ix Malin max waj ix ixim wiwoj xol jatxʼwen",
+      "example_spa": "María juntó un poco de melena entre el rastrojo",
+      "dialect": null
+    }
+  ],
+  "uuid": "34638dbd-75f1-4de2-af7d-65d804be2b7a"
+}

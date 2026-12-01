@@ -1,0 +1,19 @@
+{
+  "entryWord": "Toqtoni",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cacarear gallina después de poner o al asustarse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vi Chi toqtoni l //Toqton//",
+  "examples": [
+    {
+      "example_maya": "Txʼoqxa chi toqton jun kaxhlan xol awal",
+      "example_spa": "La gallina cacarea entre la milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "e60a7d01-61e7-4eac-bc68-ebabdbe67667"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼibʼlan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Escribir",
+  "definitionDialect": "General",
+  "additional_text": "vi Chintzʼibʼli, tzʼibʼlinaq, aqʼ tzʼibʼloq //Tzʼibʼl// STI Tzʼibʼ",
+  "examples": [
+    {
+      "example_maya": "Lanan stzʼibʼli naq unin",
+      "example_spa": "El niño está escribiendo",
+      "dialect": null
+    }
+  ],
+  "uuid": "ab34a365-6298-4e3c-a49d-99e617f9aff0"
+}

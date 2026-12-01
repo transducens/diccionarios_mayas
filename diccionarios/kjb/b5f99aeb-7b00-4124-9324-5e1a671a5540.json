@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xhululi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Jalar aire por la boca por el ardor al comer chile",
+  "definitionDialect": "es",
+  "additional_text": "vi Chinxululi s Xhul",
+  "examples": [
+    {
+      "example_maya": "Chi xhululi ix unin yuj an ich",
+      "example_spa": "La niña jala mucho el aire con la boca por el ardor del chile",
+      "dialect": null
+    }
+  ],
+  "uuid": "b5f99aeb-7b00-4124-9324-5e1a671a5540"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Taʼa",
+  "entryWordDialect": null,
+  "altEntryWord": "Payxataʼa",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Es una partícula que se usa antes o después de los prefijos de tiempo pasado y futuro Siempre Hace tiempo",
+  "definitionDialect": "",
+  "additional_text": "Part Part",
+  "examples": [
+    {
+      "example_maya": "Ayinti chinbʼitni kʼal taʼa",
+      "example_spa": "Yo siempre he cantado",
+      "dialect": null
+    }
+  ],
+  "uuid": "4a6cb2e5-ddd9-472a-80bb-b9579c360b98"
+}

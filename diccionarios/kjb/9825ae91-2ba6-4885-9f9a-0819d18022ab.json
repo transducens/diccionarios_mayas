@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kolqʼabʼej",
+  "entryWordDialect": null,
+  "altEntryWord": "Inkolqʼabʼ, chʼen",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Anillo",
+  "definitionDialect": "general",
+  "additional_text": "sqs T Kol s Qʼab",
+  "examples": [
+    {
+      "example_maya": "Akʼ jun inkolqʼabʼtiʼ",
+      "example_spa": "Este mi anillo es nuevo",
+      "dialect": null
+    }
+  ],
+  "uuid": "9825ae91-2ba6-4885-9f9a-0819d18022ab"
+}

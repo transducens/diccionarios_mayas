@@ -1,0 +1,29 @@
+{
+  "entryWord": "Chʼololi",
+  "entryWordDialect": null,
+  "altEntryWord": "Chʼolelteq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Chʼol",
+  "altEntryWordDialect2": null,
+  "definition": "Hacer ruido un río pequeño Hacer ruido el estómago Hacer ruido el estómago Tomar un líquido de un recipiente sin parar, sacar algo de un rincón, moldear, hacer cauce",
+  "definitionDialect": "",
+  "additional_text": "VAfec Chi chʼololi VTD P",
+  "examples": [
+    {
+      "example_maya": "Chʼololi stoj inkʼul yuj wajil",
+      "example_spa": "Mi estómago me está haciendo ruido por el hambre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chi toj chʼololoq kʼul",
+      "example_spa": "Hacer ruido el estómago",
+      "dialect": "Eul."
+    },
+    {
+      "example_maya": "chi toj chʼololoq skʼul",
+      "example_spa": "Hacer ruido el estómago",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "47f0a735-f71c-4247-822c-db553f42f017"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yen",
+  "entryWordDialect": null,
+  "altEntryWord": "Inyen",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "xim",
+  "altEntryWordDialect2": "Sol",
+  "definition": "Alboroto (tipo de maíz con azúcar), Poporopo",
+  "definitionDialect": "General",
+  "additional_text": "sInv s Yen",
+  "examples": [
+    {
+      "example_maya": "Xiwil txonom yen txombʼal",
+      "example_spa": "En el mercado hay muchos vendedores de alborotos",
+      "dialect": null
+    }
+  ],
+  "uuid": "f5464422-9195-42e0-951a-e64032c2a4a7"
+}

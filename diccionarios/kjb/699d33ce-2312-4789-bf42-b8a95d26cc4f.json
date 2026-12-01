@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼoloj",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Santa Catarina, hierba comestible",
+  "definitionDialect": "General",
+  "additional_text": "sInv Intzʼoloj, an s Tzʼoloj",
+  "examples": [
+    {
+      "example_maya": "An tzʼoloj asan bʼay qʼaxanil txʼotxʼ ay an",
+      "example_spa": "La hierba Santa Catarina solo hay en tierra templada",
+      "dialect": null
+    }
+  ],
+  "uuid": "699d33ce-2312-4789-bf42-b8a95d26cc4f"
+}

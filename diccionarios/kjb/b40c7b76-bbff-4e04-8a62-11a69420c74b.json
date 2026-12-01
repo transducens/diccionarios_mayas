@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kawkʼetinaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Muy tieso",
+  "definitionDialect": "general",
+  "additional_text": "Adj Skawkʼetinaqil, chi kawkʼetiloq //Kawkʼeti// Adj Kaw P Kʼet",
+  "examples": [
+    {
+      "example_maya": "Kawkʼetinaq waqan yuj jun kan",
+      "example_spa": "Mi pie está muy tieso por el calambre",
+      "dialect": null
+    }
+  ],
+  "uuid": "b40c7b76-bbff-4e04-8a62-11a69420c74b"
+}

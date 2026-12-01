@@ -1,0 +1,19 @@
+{
+  "entryWord": "Isbʼen",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Wisbʼen",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "txʼotxʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Lugar donde se han cultivado papas",
+  "definitionDialect": "S.L.",
+  "additional_text": "(Eul) s Is",
+  "examples": [
+    {
+      "example_maya": "Wisbʼen kayti tax payxa",
+      "example_spa": "Antes sembraba papas aquí",
+      "dialect": null
+    }
+  ],
+  "uuid": "f3c11ec5-5f7a-46d2-963a-966578057961"
+}

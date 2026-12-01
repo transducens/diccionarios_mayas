@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chʼicheloq",
+  "entryWordDialect": null,
+  "altEntryWord": "joeloq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Limpiar un líquido sobre una mesa",
+  "definitionDialect": "General",
+  "additional_text": "vtD Sinón joeloq",
+  "examples": [
+    {
+      "example_maya": "Lusin, chʼichel tzʼil sat te mexha",
+      "example_spa": "Lucía, limpiá la mesa",
+      "dialect": null
+    }
+  ],
+  "uuid": "7a4cbf2b-98f8-4e32-844f-3206ace31655"
+}

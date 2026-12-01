@@ -1,0 +1,18 @@
+{
+  "entryWord": "Mul",
+  "definition": "Pecado; delito",
+  "additional_text": "sInv Nik mul; hinmul; smulebʼ RS Mul",
+  "examples": [
+    {
+      "example_maya": "May hinmul",
+      "example_spa": "No tengo delito",
+      "dialect": null
+    }
+  ],
+  "uuid": "fddfcc54-6e48-484a-902f-aa9cf19c4bdf",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "Kanebʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cuatro",
+  "definitionDialect": "Español",
+  "additional_text": "NúmCard NúmDist NúmCard Núm Kan",
+  "examples": [
+    {
+      "example_maya": "Ay kanebʼ inpoy max inmanaʼ",
+      "example_spa": "Compré cuatro mecapales",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ayxa kanebʼ kʼu",
+      "example_spa": "Hace cuatro días",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kanebʼ skawinaq",
+      "example_spa": "Veinticuatro",
+      "dialect": null
+    }
+  ],
+  "uuid": "8d050c00-59c4-4d26-9b9c-714fafa497dc"
+}

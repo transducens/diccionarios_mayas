@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼasaʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Bʼasbʼil, chinbʼaswi, bʼasoj",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Desgranar mazorca con la yema de los dedos",
+  "definitionDialect": "Español",
+  "additional_text": "vt var bʼatzaʼ (Eul) A Bʼas (Sol)",
+  "examples": [
+    {
+      "example_maya": "Ato yekal chi sbʼas ix inxutx ixim nal",
+      "example_spa": "Mi mamá va a desgranar las mazorcas hasta mañana",
+      "dialect": null
+    }
+  ],
+  "uuid": "5ee94154-1f25-45ee-9ee2-ed45b8cc8ede"
+}

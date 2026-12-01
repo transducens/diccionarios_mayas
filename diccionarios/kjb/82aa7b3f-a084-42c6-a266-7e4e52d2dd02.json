@@ -1,0 +1,29 @@
+{
+  "entryWord": "Chinkam",
+  "entryWordDialect": null,
+  "altEntryWord": "Inchinkam, schinkamil, noʼ, naq, ix",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Chillón, berrinchudo: niño Cargabotija Delicada persona, como las que buscan juzgados por un problema sencillo",
+  "definitionDialect": "general",
+  "additional_text": "sInv Sinón thibʼal Pron Chin l Kam Kʼaj noʼ",
+  "examples": [
+    {
+      "example_maya": "Ato wal jun no chimkam max aqʼon tzʼinjoq naq unin tzʼon",
+      "example_spa": "El nene chillón se calmó por medio del cargabotija",
+      "dialect": null
+    },
+    {
+      "example_maya": "Wal jun ix ixtiʼ, chinkam ix",
+      "example_spa": "Esta mujer es muy delicada",
+      "dialect": null
+    },
+    {
+      "example_maya": "A wal jun yune ix ixti, manxa schinkamiloq",
+      "example_spa": "El hijo de esta señora es muy chillón",
+      "dialect": null
+    }
+  ],
+  "uuid": "82aa7b3f-a084-42c6-a266-7e4e52d2dd02"
+}

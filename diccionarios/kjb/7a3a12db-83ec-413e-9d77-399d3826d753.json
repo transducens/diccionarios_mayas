@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chem",
+  "entryWordDialect": null,
+  "altEntryWord": "Inchem",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "teʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Banca",
+  "definitionDialect": "",
+  "additional_text": "sInv s Chem Teʼej",
+  "examples": [
+    {
+      "example_maya": "Max poj te chem yuj naq unin",
+      "example_spa": "El niño quebró la banca",
+      "dialect": null
+    }
+  ],
+  "uuid": "7a3a12db-83ec-413e-9d77-399d3826d753"
+}

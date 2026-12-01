@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yaxliqʼul",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chulubʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "jaro azul parecido al azulejo",
+  "definitionDialect": "Spanish",
+  "additional_text": "sInv Inyaxliqʼul, noʼ sinón Tzʼikin, noʼ",
+  "examples": [
+    {
+      "example_maya": "Juplabʼi yekʼ jun tzan no yaxliqʼul xol awal",
+      "example_spa": "Los pájaros de color azul vuelan en la milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "2e02e0d9-3dac-468b-8897-7a49549e9c5d"
+}

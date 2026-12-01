@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaqniʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Palo colorado",
+  "definitionDialect": "",
+  "additional_text": "sInv Inkaqniʼ, teʼ Teʼej",
+  "examples": [
+    {
+      "example_maya": "Xiwil te kaqniʼ xol teʼ",
+      "example_spa": "En el bosque hay muchos palos colorados",
+      "dialect": null
+    }
+  ],
+  "uuid": "e34668e3-cf4a-4e5b-9087-b38c2c1d8821"
+}

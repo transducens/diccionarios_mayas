@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaqtaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rosado pálido Tibio",
+  "definitionDialect": "es",
+  "additional_text": "Adj A Kaq",
+  "examples": [
+    {
+      "example_maya": "Janikʼ chʼan kaqtaq ixim ukʼejatiʼ",
+      "example_spa": "La bebida está tibia",
+      "dialect": null
+    }
+  ],
+  "uuid": "ccf27ba2-b4ec-4710-944f-e666518e1e59"
+}

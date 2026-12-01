@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼutz",
+  "entryWordDialect": null,
+  "altEntryWord": "Inkʼutz",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "skʼutzal",
+  "altEntryWordDialect2": null,
+  "definition": "Tabaco bobo Tabaco cimarrón",
+  "definitionDialect": "",
+  "additional_text": "sInv an s Kʼutz",
+  "examples": [
+    {
+      "example_maya": "An kʼutz ambʼal an yin yakʼul",
+      "example_spa": "El tabaco cimarrón es bueno para el dolor de estómago",
+      "dialect": null
+    }
+  ],
+  "uuid": "8f7e4be4-19dc-444a-9fbe-4fb87f342824"
+}

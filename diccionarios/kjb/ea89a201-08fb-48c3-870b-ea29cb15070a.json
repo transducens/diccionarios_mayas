@@ -1,0 +1,19 @@
+{
+  "entryWord": "Uquqtaq",
+  "entryWordDialect": null,
+  "altEntryWord": "Uqtaq",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "De siete en siete El pastor cuenta la ovejas de siete en siete",
+  "definitionDialect": "General",
+  "additional_text": "NumDistr Var Uqtaq (Eul) Num Uq",
+  "examples": [
+    {
+      "example_maya": "Uquqtaq yay ebʼ naq unin yul schem",
+      "example_spa": "Los niños están sentados en las bancas de siete en siete",
+      "dialect": null
+    }
+  ],
+  "uuid": "ea89a201-08fb-48c3-870b-ea29cb15070a"
+}

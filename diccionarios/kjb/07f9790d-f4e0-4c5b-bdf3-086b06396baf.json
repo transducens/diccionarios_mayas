@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzamami",
+  "entryWordDialect": null,
+  "altEntryWord": "tutuli",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar comidas las puntitas, de las hierbas",
+  "definitionDialect": "",
+  "additional_text": "vAfec Chi tzamami sin: Tzam",
+  "examples": [
+    {
+      "example_maya": "Tzamami max yun an itaj yuj no kalnel",
+      "example_spa": "Las ovejas se comieron todas las puntas de las verduras",
+      "dialect": null
+    }
+  ],
+  "uuid": "07f9790d-f4e0-4c5b-bdf3-086b06396baf"
+}

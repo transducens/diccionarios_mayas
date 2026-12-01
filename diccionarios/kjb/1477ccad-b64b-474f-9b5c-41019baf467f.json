@@ -1,0 +1,24 @@
+{
+  "entryWord": "Jayan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Venir",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "vi Chinjayi, jaynaq T Jay",
+  "examples": [
+    {
+      "example_maya": "Mekel, jayan mulnajil wetoq yekal",
+      "example_spa": "Miguel, vení a trabajar conmigo mañana",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chi jay kʼul",
+      "example_spa": "Suspirar, respirar, resucitar, recuperarse de una enfermedad",
+      "dialect": null
+    }
+  ],
+  "uuid": "1477ccad-b64b-474f-9b5c-41019baf467f"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chiom anima",
+  "entryWordDialect": null,
+  "altEntryWord": "Inchiom anima",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Fiera",
+  "definitionDialect": "general",
+  "additional_text": "SAgen noʼ",
+  "examples": [
+    {
+      "example_maya": "Xolaq mimeq teʼ xiwil noʼ chiom anima",
+      "example_spa": "Entre las montañas hay animales feroces",
+      "dialect": null
+    }
+  ],
+  "uuid": "478b2c7b-9bf6-4214-b6ee-5f9b896996b0"
+}

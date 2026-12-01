@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼit",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Canción Canto Música",
+  "definitionDialect": "general",
+  "additional_text": "sInv Inbʼit s Bʼit",
+  "examples": [
+    {
+      "example_maya": "Sbʼit no txoqtxoq txʼoqxa swatxʼil yoki",
+      "example_spa": "El canto del cenzontle es bonito",
+      "dialect": null
+    }
+  ],
+  "uuid": "e86f8559-39c9-40f1-b64e-6a2a7701f689"
+}

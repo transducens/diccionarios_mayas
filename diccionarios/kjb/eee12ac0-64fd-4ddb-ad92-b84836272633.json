@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼoxbʼoni",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Criticar indirectamente a alguien",
+  "definitionDialect": "general",
+  "additional_text": "vi Chi bʼoxbʼoni vi //Bʼoxbʼon// T Bʼox",
+  "examples": [
+    {
+      "example_maya": "Jun winaqtuʼ tokʼal chi bʼoxbʼonteq win",
+      "example_spa": "Aquel hombre me está criticando",
+      "dialect": null
+    }
+  ],
+  "uuid": "eee12ac0-64fd-4ddb-ad92-b84836272633"
+}

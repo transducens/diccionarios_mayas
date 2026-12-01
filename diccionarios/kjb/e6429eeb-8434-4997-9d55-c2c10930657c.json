@@ -1,0 +1,19 @@
+{
+  "entryWord": "Luqubʼtanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Luqutaneʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mover una varita delgada",
+  "definitionDialect": "Español",
+  "additional_text": "T Chinluqubʼtanej VT //Luqubʼtane// VT Luq",
+  "examples": [
+    {
+      "example_maya": "Chinluqubʼtanej jun kʼaxtiʼ",
+      "example_spa": "Yo muevo esta varita delgada",
+      "dialect": "Eul."
+    }
+  ],
+  "uuid": "e6429eeb-8434-4997-9d55-c2c10930657c"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jay?",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "¿Qué, qué manda?",
+  "definitionDialect": "Eul.",
+  "additional_text": "Conj",
+  "examples": [
+    {
+      "example_maya": "Jay, tzet chalaʼ?",
+      "example_spa": "¿Qué, qué dice?",
+      "dialect": "Eul."
+    }
+  ],
+  "uuid": "eade4749-a363-4186-89d8-9cb6bb0ff85d"
+}

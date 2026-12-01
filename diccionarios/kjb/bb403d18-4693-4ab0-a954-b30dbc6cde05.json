@@ -1,0 +1,19 @@
+{
+  "entryWord": "Etkʼolneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tantear, calcular Calculá cuanto de carga podes llevar",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt Chi wetkʼolneʼ, etkʼonebʼil vt //Etkʼolne// Et",
+  "examples": [
+    {
+      "example_maya": "Cha, etkʼolne jantaq iqatz chi iqaʼ",
+      "example_spa": "Calculá cuanto de carga podes llevar",
+      "dialect": null
+    }
+  ],
+  "uuid": "bb403d18-4693-4ab0-a954-b30dbc6cde05"
+}

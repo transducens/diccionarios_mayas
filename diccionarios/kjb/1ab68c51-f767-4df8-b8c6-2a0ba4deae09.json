@@ -1,0 +1,24 @@
+{
+  "entryWord": "Abʼeʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Oír, probar comida",
+  "definitionDialect": "",
+  "additional_text": "vt Sinón Abʼ",
+  "examples": [
+    {
+      "example_maya": "Abʼeʼ mak chi jay yina",
+      "example_spa": "Oiga quién viene allá afuera",
+      "dialect": "Sol."
+    },
+    {
+      "example_maya": "Xhuwin, abʼ wal yaqʼon nabʼ",
+      "example_spa": "Juan, oí el ruido de la lluvia",
+      "dialect": null
+    }
+  ],
+  "uuid": "1ab68c51-f767-4df8-b8c6-2a0ba4deae09"
+}

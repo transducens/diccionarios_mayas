@@ -1,0 +1,19 @@
+{
+  "entryWord": "Awnubʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Yawnubʼal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Epoca o tiempo de siembra Epoca propia de una siembra",
+  "definitionDialect": "General",
+  "additional_text": "sInv Wawnubʼ ssp ts Aw",
+  "examples": [
+    {
+      "example_maya": "Yet tapil miman awnubʼ yet awal",
+      "example_spa": "En el mes del calendario agrícola llamado tap se siembra la milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "fd6a1be0-19e0-4483-84d6-13c8b3160a23"
+}

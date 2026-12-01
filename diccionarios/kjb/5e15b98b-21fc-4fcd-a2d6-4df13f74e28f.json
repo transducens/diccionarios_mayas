@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼulbʼeʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Amontonar, dejar amontonado",
+  "definitionDialect": "General",
+  "additional_text": "vT Bʼulnebʼil",
+  "examples": [
+    {
+      "example_maya": "Maktxel max bʼulbʼen kan jan txʼotxʼti kaytiʼ?",
+      "example_spa": "¿Quién dejó amontonada la tierra aquí?",
+      "dialect": null
+    }
+  ],
+  "uuid": "5e15b98b-21fc-4fcd-a2d6-4df13f74e28f"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Turunkuʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Trompo",
+  "definitionDialect": "General",
+  "additional_text": "SInv Inturunkuʼ, teʼ Saqchobʼal",
+  "examples": [
+    {
+      "example_maya": "Naq unin chi saqchi naq yetoq sturunkuʼ",
+      "example_spa": "El niño juega con su trompo",
+      "dialect": null
+    }
+  ],
+  "uuid": "fb7a056f-cf16-4f0e-b213-180a176d6aed"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yoktuʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Norte",
+  "definitionDialect": "General",
+  "additional_text": "AdvR",
+  "examples": [
+    {
+      "example_maya": "Yoktuʼ, chontoj mulnajil yekal",
+      "example_spa": "Mañana iremos a trabajar al poniente del",
+      "dialect": null
+    }
+  ],
+  "uuid": "3f3f1b70-4e70-4c27-80ee-8fa87ced41e5"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼaqne",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Culebra venenosa con la cola muy delgada",
+  "definitionDialect": "",
+  "additional_text": "sNP s Bʼaq s NeLabʼaj Noʼ",
+  "examples": [
+    {
+      "example_maya": "Ay jun no bʼaqne labʼaj, max wil xol chʼim",
+      "example_spa": "Yo vi una culebra negra de cola delgada entre el pajonal",
+      "dialect": null
+    }
+  ],
+  "uuid": "1dfb8888-ae42-47c7-bf28-f88fc8de859e"
+}

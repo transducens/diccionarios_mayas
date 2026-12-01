@@ -1,0 +1,19 @@
+{
+  "entryWord": "Abʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Yal abʼ",
+  "altEntryWordDialect": "SCL",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hamaca Hamaquita",
+  "definitionDialect": "",
+  "additional_text": "sInv Wabʼ, txʼan sTit Abʼ",
+  "examples": [
+    {
+      "example_maya": "Naq unin lanan sway naq yul txʼan abʼ",
+      "example_spa": "El niño está durmiendo en la hamaca",
+      "dialect": null
+    }
+  ],
+  "uuid": "0afcb34b-e90f-4a24-b632-8d255d345700"
+}

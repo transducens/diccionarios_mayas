@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼajnaq",
+  "entryWordDialect": null,
+  "altEntryWord": "Qʼaj",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Quebrado",
+  "definitionDialect": "General",
+  "additional_text": "p Sqʼajnaqil vi",
+  "examples": [
+    {
+      "example_maya": "Jun kalnelti kʼam chi je sbʼeyi tol qʼajnaq yaqan",
+      "example_spa": "Esa oveja tiene quebrada la pata no puede caminar",
+      "dialect": null
+    }
+  ],
+  "uuid": "c14aa902-85e7-47e0-80a8-dd16fb03d2cd"
+}

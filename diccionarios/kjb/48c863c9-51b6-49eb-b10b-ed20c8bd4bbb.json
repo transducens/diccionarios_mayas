@@ -1,0 +1,19 @@
+{
+  "entryWord": "Uy",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Flor de chilacayote, güicoyito, calabaza o ayote",
+  "definitionDialect": "general",
+  "additional_text": "sInv Wuy, an Wuy, an Flor de chilacayote, güicoyito, calabaza o ayote s Uy",
+  "examples": [
+    {
+      "example_maya": "Max puqil an uy yuj tzʼabʼ",
+      "example_spa": "Las flores del chilacayote se cayeron por el argeño",
+      "dialect": null
+    }
+  ],
+  "uuid": "48c863c9-51b6-49eb-b10b-ed20c8bd4bbb"
+}

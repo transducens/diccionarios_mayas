@@ -1,0 +1,19 @@
+{
+  "entryWord": "Joytzin",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Sjoytzinal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Comilón, hartón Ser comilón",
+  "definitionDialect": "general",
+  "additional_text": "sinv Injoytzin ssp var Bʼuqʼtzin Joy p",
+  "examples": [
+    {
+      "example_maya": "Wal jun wuxhtaq txʼoqxa wal sjoytzinal",
+      "example_spa": "Mi hermano, es muy comilón",
+      "dialect": null
+    }
+  ],
+  "uuid": "01e8bc2a-0bb2-40b6-b948-7697fa85e73c"
+}

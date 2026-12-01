@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yul qʼabʼej",
+  "entryWordDialect": null,
+  "altEntryWord": "Yul inqʼabʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Palma de la mano",
+  "definitionDialect": "es",
+  "additional_text": "sos l Ul s Qʼabʼ",
+  "examples": [
+    {
+      "example_maya": "Max aj aʼ yul inqʼabʼ maqʼoj poj siʼ",
+      "example_spa": "Se me ampolló la palma de la mano por rajar leña",
+      "dialect": null
+    }
+  ],
+  "uuid": "54fba03d-e7cc-40d8-ace5-b073ecc065a2"
+}

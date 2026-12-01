@@ -1,0 +1,28 @@
+{
+  "entryWord": "Tzʼin",
+  "definition": "Silencio",
+  "additional_text": "AI R AI Tzʼin",
+  "examples": [
+    {
+      "example_maya": "Tzʼin xechi",
+      "example_spa": "Ustedes hagan silencio",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tzʼin xachi",
+      "example_spa": "Vos callate",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tzʼin xchi",
+      "example_spa": "Está callado",
+      "dialect": null
+    }
+  ],
+  "uuid": "77ee87c3-3fb9-4d32-a1c9-39628b16d277",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

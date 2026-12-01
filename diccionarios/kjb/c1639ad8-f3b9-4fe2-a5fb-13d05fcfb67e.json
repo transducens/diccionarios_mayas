@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kanal txʼambʼalej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Baile de pañuelos, baile cultural",
+  "definitionDialect": "Español",
+  "additional_text": "scl",
+  "examples": [
+    {
+      "example_maya": "Bʼay nupayil, max ok kanal txʼambʼalej",
+      "example_spa": "En el casamiento hubo baile del pañuelo",
+      "dialect": null
+    }
+  ],
+  "uuid": "c1639ad8-f3b9-4fe2-a5fb-13d05fcfb67e"
+}

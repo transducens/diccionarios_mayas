@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chirima",
+  "entryWordDialect": null,
+  "altEntryWord": "Inchirima",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "teʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Flauta Chirimía",
+  "definitionDialect": "general",
+  "additional_text": "SInv Sinón xubʼal Son",
+  "examples": [
+    {
+      "example_maya": "Txoqxa spuxxi sti ebʼ cham xuom chirima",
+      "example_spa": "La boca de los que tocan chirimía, cómo se infla",
+      "dialect": null
+    }
+  ],
+  "uuid": "ab61b276-94ea-41c1-aec3-76457fcbf59a"
+}

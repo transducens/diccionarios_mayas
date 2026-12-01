@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kalbʼal",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Bejuco con espinas se usa para canastos",
+  "definitionDialect": "General",
+  "additional_text": "sInv Inkalbʼal, teʼ Kal",
+  "examples": [
+    {
+      "example_maya": "Naq Mekel max yiteq naq te kalbʼal xol teʼ yetoq motx",
+      "example_spa": "Miguel trajo del bosque este tipo de bejucos para hacer canastos",
+      "dialect": null
+    }
+  ],
+  "uuid": "1ee3f07a-150e-4c27-82f5-e07155074760"
+}

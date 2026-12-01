@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lobʼobʼtanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Lobʼotaneʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "Chinlobʼobʼtanej",
+  "altEntryWordDialect2": null,
+  "definition": "Mover una cosa flexible",
+  "definitionDialect": "general",
+  "additional_text": "VT PT Lobʼ",
+  "examples": [
+    {
+      "example_maya": "Naq unin chi lobʼobʼtanej naq txʼan lasu",
+      "example_spa": "El niño mueve el lazo",
+      "dialect": null
+    }
+  ],
+  "uuid": "09916f8f-6bb0-4fd5-a3ce-716b010ebf32"
+}

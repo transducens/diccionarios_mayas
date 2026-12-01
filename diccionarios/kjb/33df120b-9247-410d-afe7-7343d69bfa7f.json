@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xultaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Desgastado",
+  "definitionDialect": "General",
+  "additional_text": "Adj ST Xul",
+  "examples": [
+    {
+      "example_maya": "Xultaq xakʼal stilaq inwex",
+      "example_spa": "La orilla de mi pantalón está desgastada",
+      "dialect": null
+    }
+  ],
+  "uuid": "33df120b-9247-410d-afe7-7343d69bfa7f"
+}

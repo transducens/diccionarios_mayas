@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzeqaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Chintzeqaʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chintzeqwi",
+  "altEntryWordDialect2": null,
+  "definition": "Encender la luz, iluminar, alumbrar",
+  "definitionDialect": "general",
+  "additional_text": "vT tzeqbʼil, tzeqoj PT Tzeq",
+  "examples": [
+    {
+      "example_maya": "Kotzeq kotaj mayal qʼeqbʼi",
+      "example_spa": "Vamos a encender los ocotes porque ya es noche",
+      "dialect": null
+    }
+  ],
+  "uuid": "865b5f2d-82de-46c7-8af1-5ed946107429"
+}

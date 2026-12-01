@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzajaji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chi tzajaji",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Dolor de cuerpo o cansancio, como por resfrío",
+  "definitionDialect": "general",
+  "additional_text": "VAfc",
+  "examples": [
+    {
+      "example_maya": "Toxa kʼal chi tzajaji injolom yuj inpoy",
+      "example_spa": "Tengo dolor de",
+      "dialect": null
+    }
+  ],
+  "uuid": "f5829c85-80f2-4f69-a4da-7fe9c34b7696"
+}

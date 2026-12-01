@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jatzotaneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Molestar, jugar",
+  "definitionDialect": "Sol.",
+  "additional_text": "vt Chinjatzotaneʼ Var Jatzobʼtanej (Eul)",
+  "examples": [
+    {
+      "example_maya": "Ebʼ naq unin chi sjatzotane ebʼ naq spichil yuj saqach",
+      "example_spa": "Los niños se jalan mucho la ropa por estar jugando",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "7d8df0e2-a64f-4a60-86ca-d653e55ce565"
+}

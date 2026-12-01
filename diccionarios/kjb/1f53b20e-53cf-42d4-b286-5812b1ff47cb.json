@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lajbʼaneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Lajbʼeneʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "Lajbʼanej, lajbʼenej",
+  "altEntryWordDialect2": "Eul",
+  "definition": "Comparar",
+  "definitionDialect": "general",
+  "additional_text": "vT Chinlajbʼaneʼ Var Laj",
+  "examples": [
+    {
+      "example_maya": "Lajbʼane stel jan tetiʼ, oq ila tatol lajan stel teʼ",
+      "example_spa": "Comparar estos palos, va a ver si son iguales",
+      "dialect": null
+    }
+  ],
+  "uuid": "1f53b20e-53cf-42d4-b286-5812b1ff47cb"
+}

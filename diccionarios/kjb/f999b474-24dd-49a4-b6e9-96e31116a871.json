@@ -1,0 +1,34 @@
+{
+  "entryWord": "Akʼum",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Planta, monte, huatal, yerba Matorral Zacate, yerba tierna Flor de planta que da fruta",
+  "definitionDialect": "",
+  "additional_text": "SInv Wakʼum, an scl A Akʼ",
+  "examples": [
+    {
+      "example_maya": "Yich ste no txitam xiwilxa an akʼum",
+      "example_spa": "Alrededor del chiquero, hay mucho monte",
+      "dialect": "Sol"
+    },
+    {
+      "example_maya": "Txʼotxʼ lapan akʼum",
+      "example_spa": "Matorral",
+      "dialect": "Sol"
+    },
+    {
+      "example_maya": "Unin akʼum",
+      "example_spa": "Zacate, yerba tierna",
+      "dialect": "Sol"
+    },
+    {
+      "example_maya": "Xumak akʼum",
+      "example_spa": "Flor de planta que da fruta",
+      "dialect": "Sol"
+    }
+  ],
+  "uuid": "f999b474-24dd-49a4-b6e9-96e31116a871"
+}

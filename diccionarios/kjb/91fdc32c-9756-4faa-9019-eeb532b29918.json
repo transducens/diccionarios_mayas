@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "Ajbʼal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Ilyaʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Hechicería Brujería Brujo",
+  "definitionDialect": "General",
+  "additional_text": "snp Noʼ snp s",
+  "examples": [
+    {
+      "example_maya": "Jun ilyaʼ chi on naq wuxhtaq bʼal",
+      "example_spa": "La enfermedad que tiene mi hermano es de brujería",
+      "dialect": null
+    }
+  ],
+  "uuid": "91fdc32c-9756-4faa-9019-eeb532b29918"
+}

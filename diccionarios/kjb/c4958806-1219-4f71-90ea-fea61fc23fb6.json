@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txʼanlan",
+  "entryWordDialect": null,
+  "altEntryWord": "Aqʼ txʼanloq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Txʼan",
+  "altEntryWordDialect2": null,
+  "definition": "Trabajar por cuerda",
+  "definitionDialect": "General",
+  "additional_text": "vi Chintxʼanli,",
+  "examples": [
+    {
+      "example_maya": "Bʼay stxʼotxʼ cham Matin max inbʼet txʼanloq",
+      "example_spa": "Al terreno de don Mateo fui a trabajar por cuerda",
+      "dialect": null
+    }
+  ],
+  "uuid": "c4958806-1219-4f71-90ea-fea61fc23fb6"
+}

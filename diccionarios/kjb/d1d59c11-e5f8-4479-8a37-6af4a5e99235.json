@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzekʼtaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Raquítica planta y marchita",
+  "definitionDialect": "general",
+  "additional_text": "Adj Stzekʼtaqil, Chi tzekʼtaqbʼi Tzekʼ",
+  "examples": [
+    {
+      "example_maya": "Tzekʼtaq ixim awal yuj qʼaʼ",
+      "example_spa": "La milpa está marchita por el sol",
+      "dialect": null
+    }
+  ],
+  "uuid": "d1d59c11-e5f8-4479-8a37-6af4a5e99235"
+}

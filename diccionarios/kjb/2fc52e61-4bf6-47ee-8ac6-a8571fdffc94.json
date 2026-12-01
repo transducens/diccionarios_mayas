@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼiskʼulal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Preocupación, Pena",
+  "definitionDialect": "",
+  "additional_text": "sInv Inbʼiskʼulal t Bʼis s Kʼul",
+  "examples": [
+    {
+      "example_maya": "Kʼam chi low ix intxutx yuj sbʼiskʼulal yuj yowal naq wuxhtaq",
+      "example_spa": "Mi mamá no come por la preocupación del problema de mi hermano",
+      "dialect": null
+    }
+  ],
+  "uuid": "2fc52e61-4bf6-47ee-8ac6-a8571fdffc94"
+}

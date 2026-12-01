@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chulubtanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chulutaneʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Enrollar varias veces una misma cosa",
+  "definitionDialect": "spa",
+  "additional_text": "VT Chinchulubʼtanej, chulubʼtanebʼil VT //Chulubʼtane// Var bakʼobʼtanej T Chul",
+  "examples": [
+    {
+      "example_maya": "Matin, manchaq achulubʼtanej jun untuʼ",
+      "example_spa": "Mateo, no enrolle varias veces ese papel",
+      "dialect": null
+    }
+  ],
+  "uuid": "720fc14d-0af0-4ad7-b67e-0e0698cfa458"
+}

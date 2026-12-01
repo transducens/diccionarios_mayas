@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzayej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Defecar, cagar, popear",
+  "definitionDialect": "Español",
+  "additional_text": "vt Chintzayej, chintzayewi, tzayebʼil, tzayoj //Tzaye// s Tza",
+  "examples": [
+    {
+      "example_maya": "No kaxhlan mayal tzayejtoq no an pichilej",
+      "example_spa": "La gallina cagó la ropa",
+      "dialect": null
+    }
+  ],
+  "uuid": "65e007e1-164e-4731-b35c-bb7f42fe57c9"
+}

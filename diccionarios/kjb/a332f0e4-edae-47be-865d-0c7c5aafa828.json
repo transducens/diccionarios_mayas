@@ -1,0 +1,19 @@
+{
+  "entryWord": "Junal anima",
+  "entryWordDialect": "(Eul)",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Solito en su hogar o uno mismo",
+  "definitionDialect": "general",
+  "additional_text": "SCl Junal wanima Jun Anima",
+  "examples": [
+    {
+      "example_maya": "Xal Ewul junal yanima xal, yul yatut",
+      "example_spa": "Doña Eulalia vive sola en su casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "a332f0e4-edae-47be-865d-0c7c5aafa828"
+}

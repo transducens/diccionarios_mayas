@@ -1,0 +1,19 @@
+{
+  "entryWord": "Sokoʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Chinsokoʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chinsokbʼil",
+  "altEntryWordDialect2": null,
+  "definition": "Vaciar algo con las manos",
+  "definitionDialect": "General",
+  "additional_text": "vT sokoj VTP Sok",
+  "examples": [
+    {
+      "example_maya": "Ix Matal max sok ix yul spaʼ yet max jay ix txombʼal",
+      "example_spa": "Magdalena vació su matate cuando vino del mercado",
+      "dialect": null
+    }
+  ],
+  "uuid": "5e1bb79f-7743-4762-9e19-0ebb2e6b1470"
+}

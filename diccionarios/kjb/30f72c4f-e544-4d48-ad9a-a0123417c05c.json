@@ -1,0 +1,19 @@
+{
+  "entryWord": "Choyloji",
+  "entryWordDialect": null,
+  "altEntryWord": "choylojnaq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Aflojarse",
+  "definitionDialect": "General",
+  "additional_text": "vi Chi choyloji, vi //Choyloj// P Choy",
+  "examples": [
+    {
+      "example_maya": "Max choyloj yijul te mansan yuj owal kaqʼeʼ",
+      "example_spa": "La tutor que tiene el manzanal se aflojó por el viento fuerte",
+      "dialect": null
+    }
+  ],
+  "uuid": "30f72c4f-e544-4d48-ad9a-a0123417c05c"
+}

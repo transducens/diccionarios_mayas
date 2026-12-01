@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼijaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Quitarle un pedazo a algo",
+  "definitionDialect": "Español",
+  "additional_text": "vt Chinbʼijaʼ, chinbʼijwi, bʼijoj //Bʼij// t Bʼij",
+  "examples": [
+    {
+      "example_maya": "Bʼij chʼanʼel jabʼoq sti apan bʼay naq unin",
+      "example_spa": "Quítele un pedazo de pan al nene",
+      "dialect": null
+    }
+  ],
+  "uuid": "32f178b5-e66f-43c1-b5b3-ec441a732fb5"
+}

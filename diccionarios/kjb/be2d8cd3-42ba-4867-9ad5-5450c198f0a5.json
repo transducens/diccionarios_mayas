@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tilnej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sólo, solamente",
+  "definitionDialect": "Spanish",
+  "additional_text": "Part",
+  "examples": [
+    {
+      "example_maya": "Tilnej jun skol ix Xhuwin ay",
+      "example_spa": "Juana tiene sólo un güipil",
+      "dialect": null
+    }
+  ],
+  "uuid": "be2d8cd3-42ba-4867-9ad5-5450c198f0a5"
+}

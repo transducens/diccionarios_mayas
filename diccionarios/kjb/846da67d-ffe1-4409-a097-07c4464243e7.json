@@ -1,0 +1,19 @@
+{
+  "entryWord": "Sewolia",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cebolla",
+  "definitionDialect": "esp",
+  "additional_text": "s Insewolia, sewoliail, an",
+  "examples": [
+    {
+      "example_maya": "Chi txonlay an sewolia bʼay txombʼal",
+      "example_spa": "En el mercado venden cebolla Cebolla",
+      "dialect": null
+    }
+  ],
+  "uuid": "846da67d-ffe1-4409-a097-07c4464243e7"
+}

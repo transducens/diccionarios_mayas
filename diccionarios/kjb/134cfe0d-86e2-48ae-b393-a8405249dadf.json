@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mexhtol",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Maestro",
+  "definitionDialect": "",
+  "additional_text": "SInv Inmexhtol, naq, ix",
+  "examples": [
+    {
+      "example_maya": "Yul konobʼ ay owan mexhtol",
+      "example_spa": "En el pueblo hay cinco maestros Maestro",
+      "dialect": null
+    }
+  ],
+  "uuid": "134cfe0d-86e2-48ae-b393-a8405249dadf"
+}

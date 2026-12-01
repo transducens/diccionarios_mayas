@@ -1,0 +1,19 @@
+{
+  "entryWord": "Stza chej",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Instza chej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estiércol de caballo Estiércol de ovejas Estiércol de gallinas Estiércol de marrano Estiércol de ganado",
+  "definitionDialect": "General",
+  "additional_text": "ss Noʼ Stza kalnel sc Stza kaxhlan sc Gallinaza, Stza txitam sc Stza wakax sc Véase tza chej (Eul) Stza Chej",
+  "examples": [
+    {
+      "example_maya": "A wal xol no stza chej, manxa swatxʼiloq chi yun an qʼoʼ",
+      "example_spa": "Entre el estiércol de las bestias se reproduce bien el chilacayote",
+      "dialect": "sol."
+    }
+  ],
+  "uuid": "be739c09-d19d-4e19-b241-af1da5866e05"
+}

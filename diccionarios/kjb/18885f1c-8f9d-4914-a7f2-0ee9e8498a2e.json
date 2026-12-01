@@ -1,0 +1,19 @@
+{
+  "entryWord": "Wentena",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ventana",
+  "definitionDialect": "Español",
+  "additional_text": "SInv Inwentena, teʼ chʼen Ventana",
+  "examples": [
+    {
+      "example_maya": "Watxʼ yili jun te wentenatiʼ",
+      "example_spa": "Esta ventana es muy bonita",
+      "dialect": null
+    }
+  ],
+  "uuid": "18885f1c-8f9d-4914-a7f2-0ee9e8498a2e"
+}

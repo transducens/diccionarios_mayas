@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txʼabʼabʼi",
+  "entryWordDialect": null,
+  "altEntryWord": "Txʼabʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Babearse Infectarse una herida",
+  "definitionDialect": "General",
+  "additional_text": "VAtec Chi txʼabʼabʼi",
+  "examples": [
+    {
+      "example_maya": "Jun yal unin txʼabʼabʼi yel yal stiʼ yuj lanan yajol yeʼ",
+      "example_spa": "El niño está babeando porque le están saliendo los dientes",
+      "dialect": null
+    }
+  ],
+  "uuid": "da5f21ad-3002-45c8-ac3a-29d89210b5f3"
+}

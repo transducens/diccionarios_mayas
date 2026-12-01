@@ -1,0 +1,19 @@
+{
+  "entryWord": "Petzi",
+  "entryWordDialect": null,
+  "altEntryWord": "Chinpetzi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Paralizarse Dormirse parte del cuerpo",
+  "definitionDialect": "general",
+  "additional_text": "vi vi Petz var potzi Ilyaʼ",
+  "examples": [
+    {
+      "example_maya": "Mayal petz waqan way chʼojanoq",
+      "example_spa": "Se me durmieron los pies por estar acurrucado",
+      "dialect": null
+    }
+  ],
+  "uuid": "a1af2c8a-af02-476f-9096-3067c420b159"
+}

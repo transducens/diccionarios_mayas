@@ -1,0 +1,19 @@
+{
+  "entryWord": "Choxh, chioxh",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "tíoxh",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gemelo",
+  "definitionDialect": "General",
+  "additional_text": "SInv Inchoxh var",
+  "examples": [
+    {
+      "example_maya": "Chioxh yune jun no inchej max alji",
+      "example_spa": "La cría de mi bestia que nació es gemela",
+      "dialect": null
+    }
+  ],
+  "uuid": "ce42f263-b532-4871-ba16-d8bf47ff0457"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txajul",
+  "entryWordDialect": null,
+  "altEntryWord": "Stxajulal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sagrado; lugar, cerro, altar imágenes, etc Delicado",
+  "definitionDialect": "general",
+  "additional_text": "s s Txaj",
+  "examples": [
+    {
+      "example_maya": "txajbʼal kʼam chi tenlayi tol txajul",
+      "example_spa": "El altar no se toca, porque es sagrado",
+      "dialect": null
+    }
+  ],
+  "uuid": "162a5351-c214-4048-9112-1e5ccf947a5a"
+}

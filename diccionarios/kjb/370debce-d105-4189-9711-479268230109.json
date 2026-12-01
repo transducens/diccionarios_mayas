@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ewan saqach",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Juego de escondite",
+  "definitionDialect": "Español",
+  "additional_text": "scl s Ewan A Saq",
+  "examples": [
+    {
+      "example_maya": "Ebʼ naq unin ewan saqach chiyaqʼ ebʼ",
+      "example_spa": "Los niños juegan al escondite",
+      "dialect": null
+    }
+  ],
+  "uuid": "370debce-d105-4189-9711-479268230109"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Julqʼoji",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar para florecer la milpa o reventar las flores",
+  "definitionDialect": "general",
+  "additional_text": "vt Chi julqʼoji //Julqʼoj// t Jul",
+  "examples": [
+    {
+      "example_maya": "Mayal julqʼoj ixim awal, toxa chi poj ixim",
+      "example_spa": "La milpa ya está para florecer",
+      "dialect": null
+    }
+  ],
+  "uuid": "769c9b56-1c3f-46de-a523-c74ba15943b2"
+}

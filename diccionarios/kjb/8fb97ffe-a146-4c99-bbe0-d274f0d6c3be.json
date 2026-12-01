@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼiʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estirar, enderezar",
+  "definitionDialect": "general",
+  "additional_text": "VT Chinbʼiʼ, bʼibʼil, chinbʼiwi, bʼioj T Bʼi",
+  "examples": [
+    {
+      "example_maya": "Kotxanxa jun wuybʼaltiʼ, tol oq inbʼiʼ",
+      "example_spa": "Esta cerbatana está torcida, la voy a enderezar",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "8fb97ffe-a146-4c99-bbe0-d274f0d6c3be"
+}

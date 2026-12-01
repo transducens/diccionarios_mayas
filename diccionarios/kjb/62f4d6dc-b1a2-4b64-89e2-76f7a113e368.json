@@ -1,0 +1,19 @@
+{
+  "entryWord": "Abʼteq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Traer noticia de lejos y oral",
+  "definitionDialect": "",
+  "additional_text": "vtd Chi wabʼteq, abʼbʼilteq, abʼojteq",
+  "examples": [
+    {
+      "example_maya": "Naq Yakin max yabʼteq naq tol abʼ ay wajbʼalbʼa yekʼal",
+      "example_spa": "Diego nos trajo la noticia de que sí habrá reunión mañana",
+      "dialect": null
+    }
+  ],
+  "uuid": "62f4d6dc-b1a2-4b64-89e2-76f7a113e368"
+}

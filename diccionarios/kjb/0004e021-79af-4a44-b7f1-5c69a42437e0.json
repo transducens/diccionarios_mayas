@@ -1,0 +1,19 @@
+{
+  "entryWord": "Maj",
+  "entryWordDialect": null,
+  "altEntryWord": "kʼamaq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "No",
+  "definitionDialect": "Español",
+  "additional_text": "PartNeg Sinón",
+  "examples": [
+    {
+      "example_maya": "Naq inkʼajol maj toq naq",
+      "example_spa": "Mi hijo no irá",
+      "dialect": null
+    }
+  ],
+  "uuid": "0004e021-79af-4a44-b7f1-5c69a42437e0"
+}

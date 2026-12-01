@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txikom aqʼal",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Carbonero, persona",
+  "definitionDialect": "general",
+  "additional_text": "SAgS Intxikom aqʼal; naq Sinón jatnem tzaqʼaʼ T Txik s",
+  "examples": [
+    {
+      "example_maya": "Tol abʼ mayal kam cham txikom aqʼal; xhi",
+      "example_spa": "Dicen que se murió el carbonero",
+      "dialect": null
+    }
+  ],
+  "uuid": "f2215be5-47f9-418e-b7cb-4fbd75c166de"
+}

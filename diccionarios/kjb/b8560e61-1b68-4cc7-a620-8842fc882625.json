@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ilom unin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Niñera (persona que cuida niños)",
+  "definitionDialect": "Spanish",
+  "additional_text": "sAgen Wilom unin, ix t II s Unin",
+  "examples": [
+    {
+      "example_maya": "Bʼay mimeq konobʼlaq chi ochelay ebʼ ix ilom unin",
+      "example_spa": "En las ciudades necesitan niñeras",
+      "dialect": null
+    }
+  ],
+  "uuid": "b8560e61-1b68-4cc7-a620-8842fc882625"
+}

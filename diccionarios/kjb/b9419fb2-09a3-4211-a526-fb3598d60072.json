@@ -1,0 +1,19 @@
+{
+  "entryWord": "Sikʼoj jolom tiriwo",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Recoger, coger las espigas de trigo que han quedado en el rastrojo",
+  "definitionDialect": "esp",
+  "additional_text": "sv VTS Sikʼ s Jolom",
+  "examples": [
+    {
+      "example_maya": "Ebʼ unin max toj ebʼ sikʼoj jolom tiriwo",
+      "example_spa": "Los niños se fueron a recoger las espigas de trigo",
+      "dialect": null
+    }
+  ],
+  "uuid": "b9419fb2-09a3-4211-a526-fb3598d60072"
+}

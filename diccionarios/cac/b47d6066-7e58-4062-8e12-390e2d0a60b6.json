@@ -1,0 +1,23 @@
+{
+  "entryWord": "Kʼuxn",
+  "definition": "Por suerte; por casualidad",
+  "additional_text": "Adv R Adv Kʼux",
+  "examples": [
+    {
+      "example_maya": "Kʼuxn lajn xkichaj kibʼa",
+      "example_spa": "Por casualidad nos juntamos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kʼuxn wal slajw hinpan xmakchj merkado",
+      "example_spa": "Por suerte se terminó mi pan antes de que se cerrara el mercado",
+      "dialect": null
+    }
+  ],
+  "uuid": "b47d6066-7e58-4062-8e12-390e2d0a60b6",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

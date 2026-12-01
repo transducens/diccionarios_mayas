@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chochol",
+  "entryWordDialect": null,
+  "altEntryWord": "Chochol",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Akʼun",
+  "altEntryWordDialect2": null,
+  "definition": "Cebolla silvestre, cebollín",
+  "definitionDialect": "Español",
+  "additional_text": "sInv Inchochol, an s (akʼum Sol)",
+  "examples": [
+    {
+      "example_maya": "Ix Torol max sloaytoq ix xe an chochol",
+      "example_spa": "Dolores comió cebollas silvestres",
+      "dialect": null
+    }
+  ],
+  "uuid": "abe12160-14c6-4fc6-9a50-ac1e9cf3b313"
+}

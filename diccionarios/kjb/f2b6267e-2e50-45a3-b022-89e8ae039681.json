@@ -1,0 +1,19 @@
+{
+  "entryWord": "Maqʼbʼal bʼutx",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Palo especial para aporrear maíz",
+  "definitionDialect": "Español",
+  "additional_text": "SInv",
+  "examples": [
+    {
+      "example_maya": "Te maqʼbʼal bʼutx max qʼaj teʼ",
+      "example_spa": "El palo para aporrear el maíz, se quebró",
+      "dialect": null
+    }
+  ],
+  "uuid": "f2b6267e-2e50-45a3-b022-89e8ae039681"
+}

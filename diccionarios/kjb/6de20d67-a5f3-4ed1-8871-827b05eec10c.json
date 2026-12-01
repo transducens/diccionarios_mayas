@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chuu",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "¿Ay alguien? Expresión que se usa para saber si hay alguien en casa",
+  "definitionDialect": "General",
+  "additional_text": "Voc Coment Var",
+  "examples": [
+    {
+      "example_maya": "¡Chuu!, ayexmi ek oq tol chi ul wi junoq echbʼal wixim",
+      "example_spa": "¿Ay alguien? vengo a traer una medida de maíz",
+      "dialect": null
+    }
+  ],
+  "uuid": "6de20d67-a5f3-4ed1-8871-827b05eec10c"
+}

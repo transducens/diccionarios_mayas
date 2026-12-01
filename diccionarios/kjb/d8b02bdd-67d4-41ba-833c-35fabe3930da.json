@@ -1,0 +1,19 @@
+{
+  "entryWord": "Wakan yayji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Wakan yeji",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Algo grande, como piedras o carga",
+  "definitionDialect": "",
+  "additional_text": "P Chinwakbʼaj, chi wakayi, chi aj wakanoq",
+  "examples": [
+    {
+      "example_maya": "Wal jun miman chʼenej ayay yul bʼe, toxa kʼal wakan yayji",
+      "example_spa": "La piedra que está en el camino es muy grande",
+      "dialect": null
+    }
+  ],
+  "uuid": "d8b02bdd-67d4-41ba-833c-35fabe3930da"
+}

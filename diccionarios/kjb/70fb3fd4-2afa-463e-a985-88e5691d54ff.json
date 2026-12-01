@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼewex",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Chirimoya Anona",
+  "definitionDialect": "General",
+  "additional_text": "sInv Inkʼewex, teʼ PT Kʼew Teʼej",
+  "examples": [
+    {
+      "example_maya": "Chi txonlay kewex bʼay txombʼal",
+      "example_spa": "En el mercado venden anonas",
+      "dialect": null
+    }
+  ],
+  "uuid": "70fb3fd4-2afa-463e-a985-88e5691d54ff"
+}

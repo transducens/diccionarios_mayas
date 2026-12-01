@@ -1,0 +1,29 @@
+{
+  "entryWord": "Max",
+  "entryWordDialect": null,
+  "altEntryWord": "maltin",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mico Mono Chango Prefijo de tiempo pasado Y de ahí",
+  "definitionDialect": "general",
+  "additional_text": "SInv Inmax, noʼ Sinón s Max",
+  "examples": [
+    {
+      "example_maya": "Ewi max bʼet ix intxutx konobʼ",
+      "example_spa": "Mi mamá fue ayer al mercado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼay xolaq mimeq te ay no max",
+      "example_spa": "En la selva hay monos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kax max tu (ka max, Sol)",
+      "example_spa": "Y de ahí",
+      "dialect": null
+    }
+  ],
+  "uuid": "8a6b0071-e656-4b0d-a939-21a5027f5874"
+}

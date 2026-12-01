@@ -1,0 +1,24 @@
+{
+  "entryWord": "Tzʼutzʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Ak stzʼutzʼal",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": "Yijul ti na",
+  "altEntryWordDialect2": null,
+  "definition": "Pasador de la puerta Pizote Poner pasador a la puerta o ventana",
+  "definitionDialect": "general",
+  "additional_text": "sInv SNP Stzʼutzʼal, teʼ, noʼ vt Sinón s Tzʼutzʼ",
+  "examples": [
+    {
+      "example_maya": "Te wentena ay stzʼutzʼal teʼ",
+      "example_spa": "La ventana tiene pasador",
+      "dialect": null
+    },
+    {
+      "example_maya": "Max lajwi el ixim awal yuj no tzʼutzʼ",
+      "example_spa": "El pizote se comió toda la milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "fe69a222-2faf-4f59-a1a5-c034e0f18ca8"
+}

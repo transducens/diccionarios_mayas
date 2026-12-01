@@ -1,0 +1,24 @@
+{
+  "entryWord": "Jisan yayji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Jiskixhtaq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Angosto: listón, tira, etc Muchas tiras de tela angostas Cayendo hilo de agua: como expulsado de una jeringa",
+  "definitionDialect": "general",
+  "additional_text": "P Chinjisbʼaj, chi jisayi, chi ay jisanoq PPl Jis P",
+  "examples": [
+    {
+      "example_maya": "An slixhton ix unin jisan chʼan yayji sat an",
+      "example_spa": "El listón de la niña es muy angosto",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chi ay jisnajoq",
+      "example_spa": "Cayendo hilo de agua: como expulsado de una jeringa",
+      "dialect": null
+    }
+  ],
+  "uuid": "92965416-86cf-4a63-b8d7-b42b95274a87"
+}

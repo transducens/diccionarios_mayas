@@ -1,0 +1,19 @@
+{
+  "entryWord": "Awneʼ",
+  "entryWordDialect": "sol",
+  "altEntryWord": "Awenej",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Resembrar",
+  "definitionDialect": "General",
+  "additional_text": "vt Chinʼawnewi Var Awenej (Eul)",
+  "examples": [
+    {
+      "example_maya": "Maktxel chi toj awnen ixim awal yekal?",
+      "example_spa": "¿Quién se irá mañana a resembrar la milpa?",
+      "dialect": null
+    }
+  ],
+  "uuid": "d2026af3-96d2-403a-aca2-f4f28a740d53"
+}

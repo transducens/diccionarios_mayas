@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼixi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Moverse al caminar, mover cosa flexible",
+  "definitionDialect": "general",
+  "additional_text": "VI Chi bʼixi T //Bʼix// T Bʼi",
+  "examples": [
+    {
+      "example_maya": "Txʼoqxa chi bʼixi sbʼey jun winaqtiʼ",
+      "example_spa": "Este hombre se mueve mucho al caminar",
+      "dialect": null
+    }
+  ],
+  "uuid": "0d22a239-7e7f-45cd-9bc7-fc42878f2a3b"
+}

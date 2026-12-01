@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼeqqʼinal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Obscuridad, tinieblas",
+  "definitionDialect": "general",
+  "additional_text": "snp TP Qʼe s Qʼin",
+  "examples": [
+    {
+      "example_maya": "Chinixiw inbʼey yuj qʼeqqʼinal",
+      "example_spa": "Tengo miedo de caminar en la obscuridad",
+      "dialect": null
+    }
+  ],
+  "uuid": "a6980716-ad5b-40de-8aef-a0b0760f18e9"
+}

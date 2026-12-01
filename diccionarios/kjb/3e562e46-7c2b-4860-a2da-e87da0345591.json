@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼultzaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cagón",
+  "definitionDialect": "General",
+  "additional_text": "sInv Naq, noʼ p Bʼul s Tzaʼ",
+  "examples": [
+    {
+      "example_maya": "Jun stxʼiʼ naq wikan junilnej bʼultzaʼ txʼial",
+      "example_spa": "El perro de mi tío es muy cagón",
+      "dialect": null
+    }
+  ],
+  "uuid": "3e562e46-7c2b-4860-a2da-e87da0345591"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼonlej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Bʼonleʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Probar pintar",
+  "definitionDialect": "general",
+  "additional_text": "vt Chinbʼonlej vt //Bʼonle// (Eul) T Bʼon",
+  "examples": [
+    {
+      "example_maya": "Bʼonlejto nani ta tol watxʼ oq yun yili sbʼonil",
+      "example_spa": "Pruebe pintar, para ver si el color está bien",
+      "dialect": null
+    }
+  ],
+  "uuid": "678c4b37-7b17-403d-9fc1-b5e4b97317f1"
+}

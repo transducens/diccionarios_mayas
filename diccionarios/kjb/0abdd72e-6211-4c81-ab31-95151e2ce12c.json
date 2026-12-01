@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yubʼuʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Llevar algo escondido en una tela o güipil",
+  "definitionDialect": "general",
+  "additional_text": "VT Chinyubʼuʼ T Yubʼ",
+  "examples": [
+    {
+      "example_maya": "Ix Lolen max syubʼtoq ix an itaj yul skol",
+      "example_spa": "Lorenza se llevó un manojo de hierbas en su güipil",
+      "dialect": null
+    }
+  ],
+  "uuid": "0abdd72e-6211-4c81-ab31-95151e2ce12c"
+}

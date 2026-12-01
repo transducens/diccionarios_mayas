@@ -1,0 +1,19 @@
+{
+  "entryWord": "Matzʼej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Matzʼeʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "Matzʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Divertirse Mirar",
+  "definitionDialect": "general",
+  "additional_text": "VT Chinmatzʼej, matzʼebʼil, matzʼoj //Matzʼe// Ajmatzʼ Mirón ST",
+  "examples": [
+    {
+      "example_maya": "Xhuwin, ¿maktxel chamatzʼej?",
+      "example_spa": "Juana, ¿a quién está mirando?",
+      "dialect": null
+    }
+  ],
+  "uuid": "7fa8ca5d-e51e-4ad8-8973-335b46c49dad"
+}

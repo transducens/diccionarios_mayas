@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼislej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Bʼisleʼ",
+  "altEntryWordDialect": "sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Probar contar",
+  "definitionDialect": "general",
+  "additional_text": "vt Chinbʼislej vt //Bʼisl// (sol) T Bʼis",
+  "examples": [
+    {
+      "example_maya": "Mekel, bʼislejto lajonebʼ ta tol mayal kan yul anabʼal",
+      "example_spa": "Miguelito, pruebe contar hasta diez, para ver si ya lo sabe",
+      "dialect": null
+    }
+  ],
+  "uuid": "416e22bc-971e-4d0f-ba8b-29735fa902c1"
+}

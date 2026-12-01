@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kuk",
+  "entryWordDialect": null,
+  "altEntryWord": "Inkuk",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "noʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Ardilla Clase de ardilla pequeña",
+  "definitionDialect": "general",
+  "additional_text": "sInv sCl Txʼow kuk s Kuk Noʼ",
+  "examples": [
+    {
+      "example_maya": "Max kʼuxtoq no kuk ixim ajan",
+      "example_spa": "La ardilla se comió el elote",
+      "dialect": null
+    }
+  ],
+  "uuid": "4848b4af-d3d7-4849-8bf6-8a2101e8a4d4"
+}

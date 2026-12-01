@@ -1,0 +1,24 @@
+{
+  "entryWord": "Manxa",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Bastante, mucho",
+  "definitionDialect": "",
+  "additional_text": "Partc",
+  "examples": [
+    {
+      "example_maya": "Bʼay qʼin manxa animaoq",
+      "example_spa": "En la fiesta había mucha gente",
+      "dialect": null
+    },
+    {
+      "example_maya": "Manxa eloq",
+      "example_spa": "Muchas veces",
+      "dialect": null
+    }
+  ],
+  "uuid": "86a4fa80-e8b9-4c1f-9447-3df780973d86"
+}

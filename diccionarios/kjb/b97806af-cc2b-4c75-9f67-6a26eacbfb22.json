@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chayan ajoq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar colgado un racimo",
+  "definitionDialect": "Spanish",
+  "additional_text": "PD sinón tʼubʼan ajoq P Chay",
+  "examples": [
+    {
+      "example_maya": "Yet max inʼapni bʼay sna cham Yakin, chayan xakʼal aj skeneya cham yuj",
+      "example_spa": "Cuando llegué a la casa de don Diego, había colgado un racimo de banano",
+      "dialect": null
+    }
+  ],
+  "uuid": "b97806af-cc2b-4c75-9f67-6a26eacbfb22"
+}

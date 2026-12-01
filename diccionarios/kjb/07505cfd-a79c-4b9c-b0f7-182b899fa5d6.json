@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼitotaneʼ",
+  "entryWordDialect": "sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mover o tocar bolas pequeñas",
+  "definitionDialect": "general",
+  "additional_text": "vt Chinbʼitotaneʼ Var Bʼitobʼtanej (Eul)",
+  "examples": [
+    {
+      "example_maya": "Ix unin lanan sbʼitotanen ix ixim kawej",
+      "example_spa": "La niña está moviendo la bola de masa",
+      "dialect": null
+    }
+  ],
+  "uuid": "07505cfd-a79c-4b9c-b0f7-182b899fa5d6"
+}

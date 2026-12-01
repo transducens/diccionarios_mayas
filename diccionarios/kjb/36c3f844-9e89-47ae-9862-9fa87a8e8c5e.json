@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaqxikʼinaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rojo brillante",
+  "definitionDialect": "es",
+  "additional_text": "Adj vi //Kaqxikʼi// A",
+  "examples": [
+    {
+      "example_maya": "kaqxikʼinaq yili sne jun mam kaxhlan",
+      "example_spa": "La cola del gallo es de color rojo brillante",
+      "dialect": null
+    }
+  ],
+  "uuid": "36c3f844-9e89-47ae-9862-9fa87a8e8c5e"
+}

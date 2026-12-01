@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txʼeneni yekʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Andar sin sombrero o con un bulto cargado",
+  "definitionDialect": "General",
+  "additional_text": "VAtec Chi ekʼ txʼenenoq",
+  "examples": [
+    {
+      "example_maya": "Txʼeneni yekʼ sjolom jun unin xol qʼaʼ",
+      "example_spa": "El niño anda sin sombrero bajo el sol",
+      "dialect": null
+    }
+  ],
+  "uuid": "e89cae8d-e7eb-43c2-92b0-5f9386653971"
+}

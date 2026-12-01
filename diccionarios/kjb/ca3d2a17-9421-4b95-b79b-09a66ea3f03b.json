@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼatoq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Podrirse Infectarse Se ha podrido, se ha infectado",
+  "definitionDialect": "General",
+  "additional_text": "VIDir Chi qʼatoq vi Qʼanaqtoq Sinón Qʼanaqtoq tinitoq (Sol) vi Qʼa",
+  "examples": [
+    {
+      "example_maya": "Syas naq unin, max qʼatoq",
+      "example_spa": "La herida del niño se infectó",
+      "dialect": null
+    }
+  ],
+  "uuid": "ca3d2a17-9421-4b95-b79b-09a66ea3f03b"
+}

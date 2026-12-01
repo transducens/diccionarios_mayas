@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txʼanwom",
+  "entryWordDialect": null,
+  "altEntryWord": "Txʼan",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Persona que trabaja por cuerda",
+  "definitionDialect": "General",
+  "additional_text": "SAgen Intxʼanwom, Naq, cham",
+  "examples": [
+    {
+      "example_maya": "Tinani kʼamxa wal ebʼ cham txʼanwom",
+      "example_spa": "Ahora ya no hay muchas personas que trabajen por cuerda",
+      "dialect": null
+    }
+  ],
+  "uuid": "2f4e78e2-1742-4fbf-af4a-0700acfdfb34"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tururi",
+  "entryWordDialect": null,
+  "altEntryWord": "kiwiwi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ser o estar resbaloso un lugar",
+  "definitionDialect": "General",
+  "additional_text": "VAtc Chi tururi; stururial PT Tur Sinón",
+  "examples": [
+    {
+      "example_maya": "Txʼoqxa chi tururi yul bʼe yuj tzʼotzʼew",
+      "example_spa": "El camino está muy resbaloso por el lodo",
+      "dialect": null
+    }
+  ],
+  "uuid": "a6d5b7c4-5a31-4e07-ab02-ee10c812fd4a"
+}

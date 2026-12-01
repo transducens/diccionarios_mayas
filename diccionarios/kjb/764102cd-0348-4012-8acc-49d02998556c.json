@@ -1,0 +1,19 @@
+{
+  "entryWord": "Koral txitam",
+  "entryWordDialect": null,
+  "altEntryWord": "Inkoral txitam",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "skoral intxitam, teʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Chiquero",
+  "definitionDialect": "general",
+  "additional_text": "sCL Sinón pajte txitam Txitam",
+  "examples": [
+    {
+      "example_maya": "Mayal telkʼoj te koral txitam",
+      "example_spa": "El chiquero se cayó",
+      "dialect": null
+    }
+  ],
+  "uuid": "764102cd-0348-4012-8acc-49d02998556c"
+}

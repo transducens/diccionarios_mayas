@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaqbʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Calentarse el agua Ponerse roja la fruta al madurar",
+  "definitionDialect": "",
+  "additional_text": "vi Chi kaqbʼi",
+  "examples": [
+    {
+      "example_maya": "Mayalmi kaqbʼi ixim ulultuʼ?",
+      "example_spa": "¿Ya está caliente el atol?",
+      "dialect": null
+    }
+  ],
+  "uuid": "cdd9f13f-c037-4f1f-bb33-898d06b29d55"
+}

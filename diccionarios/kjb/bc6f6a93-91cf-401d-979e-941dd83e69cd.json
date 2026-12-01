@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼanbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "Qʼan",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Súplica a Dios, petición Resultado de una bendición o maldición",
+  "definitionDialect": "General",
+  "additional_text": "sInv Inqʼanbʼal vtAdj",
+  "examples": [
+    {
+      "example_maya": "Ayok txaj yuj ebʼ icham alkal, qʼanbʼal nabʼ",
+      "example_spa": "La súplica de los cofrades a Dios es para que llueva",
+      "dialect": null
+    }
+  ],
+  "uuid": "bc6f6a93-91cf-401d-979e-941dd83e69cd"
+}

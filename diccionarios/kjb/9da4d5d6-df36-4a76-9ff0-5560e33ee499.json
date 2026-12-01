@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼitbʼej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Bʼitbʼeʼ",
+  "altEntryWordDialect": "sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Poner bolitas en un lugar",
+  "definitionDialect": "general",
+  "additional_text": "vt Chinbʼitbʼej //Bʼitbʼ// (Eul) Sinón bʼitxaʼ Var bʼitaʼ s Bʼit",
+  "examples": [
+    {
+      "example_maya": "Atu max bʼitbʼej ay ix ixim kawej yibʼan te xhila",
+      "example_spa": "Ella dejó la bolita de masa sobre la silla",
+      "dialect": null
+    }
+  ],
+  "uuid": "9da4d5d6-df36-4a76-9ff0-5560e33ee499"
+}

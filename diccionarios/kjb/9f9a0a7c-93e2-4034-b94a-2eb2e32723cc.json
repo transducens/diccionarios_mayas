@@ -1,0 +1,24 @@
+{
+  "entryWord": "Kaqsaninaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Colorado por buena salud o por asarearse Pelado: Lugar para amarrar animales",
+  "definitionDialect": "",
+  "additional_text": "Adj Chi kaqsaniloq //Kaqsani// Kaq San",
+  "examples": [
+    {
+      "example_maya": "Kaqsaninaq xakʼal bʼay chi way no chej",
+      "example_spa": "El lugar donde duerme la bestia está pelado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaqsaninaq xakʼal max yun jun winaq yuj kʼixwilal",
+      "example_spa": "El hombre se puso colorado por la vergüenza",
+      "dialect": null
+    }
+  ],
+  "uuid": "9f9a0a7c-93e2-4034-b94a-2eb2e32723cc"
+}

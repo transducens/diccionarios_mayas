@@ -1,0 +1,32 @@
+{
+  "entryWord": "Tzolol",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Intzolol, noʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Tzolol ij",
+  "altEntryWordDialect2": "Eul",
+  "definition": [
+    {
+      "text": "Mariposa",
+      "dialect": "General"
+    },
+    {
+      "text": "Aguja del diablo, libélula",
+      "dialect": "Sol."
+    },
+    {
+      "text": "Polilla",
+      "dialect": "General"
+    }
+  ],
+  "definitionDialect": "General",
+  "additional_text": "sInv scl Sinón Nam (Sol)",
+  "examples": [
+    {
+      "example_maya": "Xiwil no tzolol chi ekʼ yin an itaj",
+      "example_spa": "En la hortaliza hay muchas mariposas",
+      "dialect": null
+    }
+  ],
+  "uuid": "ec42caad-45da-45c5-ad7d-e4eaa85dbcfa"
+}

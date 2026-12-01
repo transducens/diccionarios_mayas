@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jatznajoq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Despegarse",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "vi Chi el jatznajoq, elnaq jatznajoq //Jatznaj// P Jatz",
+  "examples": [
+    {
+      "example_maya": "Max kʼal el jatznaj jun spichil inya",
+      "example_spa": "Se me despegó la venda de mi herida",
+      "dialect": null
+    }
+  ],
+  "uuid": "8651c721-1b16-4133-ae9f-0313b0f552f9"
+}

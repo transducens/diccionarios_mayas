@@ -1,0 +1,24 @@
+{
+  "entryWord": "Xibʼtem anima",
+  "entryWordDialect": null,
+  "altEntryWord": "Kokoʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Nawix",
+  "altEntryWordDialect2": "Sol",
+  "definition": "Espanto, Fantasma",
+  "definitionDialect": "general",
+  "additional_text": "sags Inxibʼtem anima, naq //Xibʼte// Sinón Kokoʼ Sinón Nawix (Sol) Sinón Icham s Xibʼ Kokoʼ s Anima",
+  "examples": [
+    {
+      "example_maya": "Max onxibʼtej jun xibʼtem anima",
+      "example_spa": "Nos asustó un espanto",
+      "dialect": null
+    },
+    {
+      "example_maya": "Max onxibʼteʼ jun xibʼtem anima",
+      "example_spa": "Nos asustó un espanto",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "f5cb2a85-9452-41db-84b8-d7d27a8a67c5"
+}

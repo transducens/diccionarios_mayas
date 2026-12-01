@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yajti",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Yajtuʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Arriba",
+  "definitionDialect": "",
+  "additional_text": "AdvRum Var Ajelbʼa (Sol) is Aj",
+  "examples": [
+    {
+      "example_maya": "Yajti kajan cham inniʼ",
+      "example_spa": "Mi suegro vive allá arriba",
+      "dialect": null
+    }
+  ],
+  "uuid": "9973f5fd-59cf-4f62-aae0-8fee13208bab"
+}

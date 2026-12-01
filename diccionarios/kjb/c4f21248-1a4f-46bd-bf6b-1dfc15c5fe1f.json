@@ -1,0 +1,24 @@
+{
+  "entryWord": "Kʼetan yayji",
+  "entryWordDialect": "Bul",
+  "altEntryWord": "Kʼetan yeji",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Torcido, palo",
+  "definitionDialect": "Spanish",
+  "additional_text": "P Chinkʼetbʼaj, skʼetanil, chi kʼetayi, chi aj kʼetanoq P Kʼet",
+  "examples": [
+    {
+      "example_maya": "Kʼetan yayji jun uybʼalti",
+      "example_spa": "Esta cerbatana está torcida",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jun kʼetan pat",
+      "example_spa": "Una tortilla",
+      "dialect": null
+    }
+  ],
+  "uuid": "c4f21248-1a4f-46bd-bf6b-1dfc15c5fe1f"
+}

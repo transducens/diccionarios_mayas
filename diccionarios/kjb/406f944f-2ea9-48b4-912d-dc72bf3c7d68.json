@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ma",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "O",
+  "definitionDialect": "Español",
+  "additional_text": "PT",
+  "examples": [
+    {
+      "example_maya": "¿Chach toji ma kʼamaq?",
+      "example_spa": "¿Se va a ir o no?",
+      "dialect": null
+    }
+  ],
+  "uuid": "406f944f-2ea9-48b4-912d-dc72bf3c7d68"
+}

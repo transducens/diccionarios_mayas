@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chibʼen",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cicatriz de una mordida",
+  "definitionDialect": "general",
+  "additional_text": "sInv Inchibʼen s //Chibʼen// t Chi",
+  "examples": [
+    {
+      "example_maya": "Txekel schibʼen jun txʼiʼ yin waqan",
+      "example_spa": "La cicatriz de la mordida del perro se ve en mi pie",
+      "dialect": null
+    }
+  ],
+  "uuid": "713adff3-2070-4568-8d4d-69d062255b22"
+}

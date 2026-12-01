@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chon chʼech",
+  "entryWordDialect": null,
+  "altEntryWord": "Chʼech",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Akʼun",
+  "altEntryWordDialect2": null,
+  "definition": "Punta de mecate",
+  "definitionDialect": "Español",
+  "additional_text": "sc Inchon chʼech, an",
+  "examples": [
+    {
+      "example_maya": "An schon chʼech yet chi chʼibʼ steal an chi yaqʼ sat",
+      "example_spa": "La punta del mecate da frutas cuando crece mucho el tallo",
+      "dialect": null
+    }
+  ],
+  "uuid": "e6515960-5e01-4eb7-b33a-0263fd109e77"
+}

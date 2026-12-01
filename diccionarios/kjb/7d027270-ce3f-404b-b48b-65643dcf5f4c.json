@@ -1,0 +1,19 @@
+{
+  "entryWord": "Witzoj",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Asarón",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Piqueta, de herramienta parecida al azadón Arcaica",
+  "definitionDialect": "general",
+  "additional_text": "sInv Chʼen Sinón s Witz",
+  "examples": [
+    {
+      "example_maya": "Naq Xhun unik ay kabʼ icham switzoj naq",
+      "example_spa": "Juan tiene dos piquetas viejas",
+      "dialect": null
+    }
+  ],
+  "uuid": "7d027270-ce3f-404b-b48b-65643dcf5f4c"
+}

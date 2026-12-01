@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzak",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Persona que muere para pagar el mal que otro hace (esto se hace con un brujo) Huesos enterrados para hacer daño a otra persona",
+  "definitionDialect": "Español",
+  "additional_text": "s T Tzak",
+  "examples": [
+    {
+      "example_maya": "Max kam jun unin yuj stzak ix txutxej",
+      "example_spa": "El niño se murió por el mal que hizo su madre",
+      "dialect": null
+    }
+  ],
+  "uuid": "7ce1cad4-037f-4d82-ab93-ec6d45564757"
+}

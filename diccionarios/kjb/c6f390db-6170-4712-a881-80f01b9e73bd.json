@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼobʼxi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer ruido los cerdos al tomar (agua chiva)",
+  "definitionDialect": "General",
+  "additional_text": "vi Chi tzʼobʼxi Tzʼobʼ, tzʼobʼ (agua chiva) t Tzʼobʼ",
+  "examples": [
+    {
+      "example_maya": "Tzʼobʼ xi chi yukʼon jun txitam yukʼaʼ",
+      "example_spa": "El cerdo hace ruido cuando toma su agua chiva",
+      "dialect": null
+    }
+  ],
+  "uuid": "c6f390db-6170-4712-a881-80f01b9e73bd"
+}

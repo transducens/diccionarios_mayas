@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yannoʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Inyannoʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "an",
+  "altEntryWordDialect2": null,
+  "definition": "Forraje, zacate",
+  "definitionDialect": "s.Inv.",
+  "additional_text": "Var An s An s No Akʼun (akʼum Sol)",
+  "examples": [
+    {
+      "example_maya": "Xiwil an yannoʼ stilaq bʼe",
+      "example_spa": "En la orilla del camino hay mucho zacate",
+      "dialect": null
+    }
+  ],
+  "uuid": "96f3fdf9-a570-4b39-b584-44f1a464d9eb"
+}

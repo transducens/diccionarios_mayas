@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yelomal ej",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Elom aʼej",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": "Melomal aʼej",
+  "altEntryWordDialect2": "Eul",
+  "definition": "Arroyo, zanja, cuneta",
+  "definitionDialect": "Español",
+  "additional_text": "SCl Var Var I El s Aʼ",
+  "examples": [
+    {
+      "example_maya": "Max toj aʼ yelomal ej xol ixim awal",
+      "example_spa": "El arroyo pasa entre la milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "05e6cb9d-aec9-40c9-8617-28f33817419d"
+}

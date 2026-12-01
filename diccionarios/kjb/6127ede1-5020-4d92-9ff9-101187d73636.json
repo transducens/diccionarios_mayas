@@ -1,0 +1,19 @@
+{
+  "entryWord": "Awen",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "awnebʼal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "ixim",
+  "altEntryWordDialect2": "Sol",
+  "definition": "Resiembra (semilla para resembrar)",
+  "definitionDialect": "General",
+  "additional_text": "sInv Wawen, xim, an, s Aw Inat",
+  "examples": [
+    {
+      "example_maya": "Ixim awen majxa ajol ixim",
+      "example_spa": "La resiembra ya no salió",
+      "dialect": null
+    }
+  ],
+  "uuid": "6127ede1-5020-4d92-9ff9-101187d73636"
+}

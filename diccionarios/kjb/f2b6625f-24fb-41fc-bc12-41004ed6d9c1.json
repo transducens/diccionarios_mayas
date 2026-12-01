@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼak",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Intzʼak",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pájaro carpintero de color corinto",
+  "definitionDialect": "General",
+  "additional_text": "SInv noʼ s Tzʼak",
+  "examples": [
+    {
+      "example_maya": "No tzʼak, lanan sloqon no ixim awal",
+      "example_spa": "El pájaro carpintero corinto está picando la milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "f2b6625f-24fb-41fc-bc12-41004ed6d9c1"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Expresión que indica afecto a los hijos",
+  "definitionDialect": "",
+  "additional_text": "Coment",
+  "examples": [
+    {
+      "example_maya": "Chin kutzʼin aqʼ jabʼoq inlobʼej tol ay inwajil",
+      "example_spa": "Hija mía, preparáme un poco de comida porque tengo hambre",
+      "dialect": null
+    }
+  ],
+  "uuid": "9424b3af-95cd-496b-b2a8-c5eb801b2e4e"
+}

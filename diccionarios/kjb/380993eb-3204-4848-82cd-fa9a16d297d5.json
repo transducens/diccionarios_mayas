@@ -1,0 +1,19 @@
+{
+  "entryWord": "Toran yayji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Toran yeji",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mal hecho: mueble, trasto o morral",
+  "definitionDialect": "general",
+  "additional_text": "P Chintorbʼaj, chi torayi, chi aj toranoq PT Tor",
+  "examples": [
+    {
+      "example_maya": "Yobʼ kawxi jun kaxhati, toran yayji",
+      "example_spa": "Esta caja está mal hecha",
+      "dialect": null
+    }
+  ],
+  "uuid": "380993eb-3204-4848-82cd-fa9a16d297d5"
+}

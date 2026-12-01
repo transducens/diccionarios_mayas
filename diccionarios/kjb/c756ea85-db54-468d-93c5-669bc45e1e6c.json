@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼanqʼoni",
+  "entryWordDialect": null,
+  "altEntryWord": "Chingʼanqʼoni",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Preguntón",
+  "definitionDialect": "general",
+  "additional_text": "vi //Qʼanqʼon// Tokʼal chi qʼanqʼoni Pedigüeño VTAdj Qʼan",
+  "examples": [
+    {
+      "example_maya": "Jun naq uninti, tokʼal chi qʼanqʼon naq",
+      "example_spa": "Este niño es muy preguntón",
+      "dialect": null
+    }
+  ],
+  "uuid": "c756ea85-db54-468d-93c5-669bc45e1e6c"
+}

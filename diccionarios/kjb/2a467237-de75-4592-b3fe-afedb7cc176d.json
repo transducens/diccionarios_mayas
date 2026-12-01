@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼalonebʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Nueve",
+  "definitionDialect": "Español",
+  "additional_text": "NumCard NC //Bʼalon// T Bʼal",
+  "examples": [
+    {
+      "example_maya": "As bʼix bʼalonebʼoq kopajich",
+      "example_spa": "Vaya a traemos unos nueve tomates",
+      "dialect": null
+    }
+  ],
+  "uuid": "2a467237-de75-4592-b3fe-afedb7cc176d"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pojom el un",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cartero Mensajero",
+  "definitionDialect": "general",
+  "additional_text": "sAgen Inpojom el un, naq",
+  "examples": [
+    {
+      "example_maya": "Eqʼan abʼ naq pojom el un xhi",
+      "example_spa": "El mensajero dice que está enfermo",
+      "dialect": null
+    }
+  ],
+  "uuid": "84fe490b-8907-4c5e-a627-a1281b601285"
+}

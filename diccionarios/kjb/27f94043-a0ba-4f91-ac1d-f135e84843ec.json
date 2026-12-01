@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jiqʼwi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ahogarse, atorarse con agua o comida",
+  "definitionDialect": "general",
+  "additional_text": "VI Chinjiqʼwi, jiqʼwinaq VI //Jiqʼw// T Jiqʼ",
+  "examples": [
+    {
+      "example_maya": "Max jiqʼwi naq unin yuj slobʼej",
+      "example_spa": "El niño se ahogó con su comida",
+      "dialect": null
+    }
+  ],
+  "uuid": "27f94043-a0ba-4f91-ac1d-f135e84843ec"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "Kʼixaw",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "kʼixwil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Vergüenza",
+  "definitionDialect": "",
+  "additional_text": "SInv Inkʼixaw, skʼixawil (ay skʼixwil) vT",
+  "examples": [
+    {
+      "example_maya": "Ayinti kʼam inkʼixaw",
+      "example_spa": "Yo no tengo vergüenza",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ay skʼixawil",
+      "example_spa": "Tener vergüenza",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kʼam kʼixaw (kʼam skʼixwil, Sol)",
+      "example_spa": "Suba vergüenza",
+      "dialect": null
+    }
+  ],
+  "uuid": "0c9424ba-fd09-4a62-90b4-83f61846f60b"
+}

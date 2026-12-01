@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xitʼitʼi",
+  "entryWordDialect": null,
+  "altEntryWord": "Xititi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar bien lleno (animales)",
+  "definitionDialect": "Español",
+  "additional_text": "vAfc Chi xitʼitʼi var",
+  "examples": [
+    {
+      "example_maya": "Xitʼitʼi max yun skʼul no yal txitx yuj yan",
+      "example_spa": "El conejito está muy lleno de comer zacate",
+      "dialect": null
+    }
+  ],
+  "uuid": "d62f78ca-5900-489d-9a69-38abf882a39f"
+}

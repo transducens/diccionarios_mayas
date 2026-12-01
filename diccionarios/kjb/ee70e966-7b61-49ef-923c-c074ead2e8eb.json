@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chiwteʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Chiw",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Llamar ovejas o perros",
+  "definitionDialect": "Español",
+  "additional_text": "vT Chinchiwteʼ T //Chiwte// T",
+  "examples": [
+    {
+      "example_maya": "Ix Axhul chi chiwte ix no kalnel yin yan masanil",
+      "example_spa": "Angelina llama a las ovejas para que coman zacate",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "ee70e966-7b61-49ef-923c-c074ead2e8eb"
+}

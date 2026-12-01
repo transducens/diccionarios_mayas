@@ -1,0 +1,19 @@
+{
+  "entryWord": "Motz",
+  "entryWordDialect": null,
+  "altEntryWord": "Waykan",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pléyades Siete cabrillas",
+  "definitionDialect": "",
+  "additional_text": "sNP Chʼen (Astr) s Motz Waykan",
+  "examples": [
+    {
+      "example_maya": "Yet aqʼbʼalil watxʼ jilon chʼen motz",
+      "example_spa": "En la noche miramos las pléyades",
+      "dialect": null
+    }
+  ],
+  "uuid": "050a875c-156b-4dd7-b862-f4943b9510cb"
+}

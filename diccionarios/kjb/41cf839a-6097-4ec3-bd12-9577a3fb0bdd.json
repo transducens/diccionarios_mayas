@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yich Xan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cimiento de casa",
+  "definitionDialect": "",
+  "additional_text": "scl s Ich s Xan",
+  "examples": [
+    {
+      "example_maya": "Wal yich xan atu ay jun no xim",
+      "example_spa": "En el asiento de la casa está una araña",
+      "dialect": null
+    }
+  ],
+  "uuid": "41cf839a-6097-4ec3-bd12-9577a3fb0bdd"
+}

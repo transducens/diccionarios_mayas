@@ -1,0 +1,24 @@
+{
+  "entryWord": "An",
+  "entryWordDialect": null,
+  "altEntryWord": "Wan",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Ukʼom an",
+  "altEntryWordDialect2": null,
+  "definition": "Plátano Trago, licor, aguardiente Borrachera Borracho",
+  "definitionDialect": "",
+  "additional_text": "sInv an An yet xij Cuxa, licor típico s Ukʼoj an SAgen Sinón purtonixh Sinón tonixh (Eul) An Lobʼejal akʼun",
+  "examples": [
+    {
+      "example_maya": "Bʼay txombʼal ewi manxa anoq max txonlayi",
+      "example_spa": "Ayer, en el mercado vendieron muchos plátanos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ix Malin ay an chi txon ix",
+      "example_spa": "María vende aguardiente",
+      "dialect": null
+    }
+  ],
+  "uuid": "fb787f6e-9cf4-4ede-9147-c8e69d29bc5d"
+}

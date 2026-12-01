@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼumnej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Chicotear",
+  "definitionDialect": "General",
+  "additional_text": "vt Chintzʼumnej //Tzʼumne// s Tzʼum",
+  "examples": [
+    {
+      "example_maya": "Cham mamej max tzʼumnej cham skutzʼin",
+      "example_spa": "El padre chicoteó a su hija",
+      "dialect": null
+    }
+  ],
+  "uuid": "4c6d60ae-b4ea-4f4b-9b46-077e8cf9f874"
+}

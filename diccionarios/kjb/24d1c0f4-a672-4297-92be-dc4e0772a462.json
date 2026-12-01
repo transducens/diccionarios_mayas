@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yalkabʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Inyalkabʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Miel de abeja",
+  "definitionDialect": "General",
+  "additional_text": "sInv noʼ s Al s Kabʼ",
+  "examples": [
+    {
+      "example_maya": "Ix Matal max sman ix jabʼ no yalkabʼ",
+      "example_spa": "Magdalena compró un poco de miel de abeja",
+      "dialect": null
+    }
+  ],
+  "uuid": "24d1c0f4-a672-4297-92be-dc4e0772a462"
+}

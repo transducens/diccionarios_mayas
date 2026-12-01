@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼaktan",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mes del calendario agrícola maya que corresponde a agosto",
+  "definitionDialect": "general",
+  "additional_text": "snp Cham",
+  "examples": [
+    {
+      "example_maya": "Yet ayok bʼaktan, kʼamxa chi jeʼ chonawalwi",
+      "example_spa": "Los primeros veinte días de agosto corresponden al calendario agrícola maya, en estos días no se puede sembrar",
+      "dialect": null
+    }
+  ],
+  "uuid": "ea64c3f8-6a9f-4259-809f-09386b408f96"
+}

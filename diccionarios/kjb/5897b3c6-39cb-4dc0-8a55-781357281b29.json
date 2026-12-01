@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jutxan yeji",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Jutxan yayji",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Largo como traje, animal coludo o carro",
+  "definitionDialect": "",
+  "additional_text": "P Var Sinón Toqʼan yeji (Sol)",
+  "examples": [
+    {
+      "example_maya": "Jun txitamti toxa kʼal jutxan yeji yuneʼ",
+      "example_spa": "El cerdo hembra ya va a parir, tiene muy caída la panza",
+      "dialect": null
+    }
+  ],
+  "uuid": "5897b3c6-39cb-4dc0-8a55-781357281b29"
+}

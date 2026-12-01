@@ -1,0 +1,23 @@
+{
+  "entryWord": "Heko",
+  "definition": "Ellos",
+  "additional_text": "Pron R Pron Ko",
+  "examples": [
+    {
+      "example_maya": "Xʼat heko xchawnhil",
+      "example_spa": "Se fueron los dos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Xwil heko wuʼtak xchanhwnhil",
+      "example_spa": "Vi a mis cuatro hermanos",
+      "dialect": null
+    }
+  ],
+  "uuid": "c28645aa-46ac-44c4-beba-fc6a1b6da312",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

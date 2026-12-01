@@ -1,0 +1,19 @@
+{
+  "entryWord": "¿Jantaq?",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "¿Cuánto?",
+  "definitionDialect": "general",
+  "additional_text": "Inter",
+  "examples": [
+    {
+      "example_maya": "Mamin Ixtup, ¿jantaq injek ayach?",
+      "example_spa": "Don Cristóbal ¿Cuánto le debo?",
+      "dialect": null
+    }
+  ],
+  "uuid": "c14068b3-2d1f-4f1f-b71f-a7ddb5a3b42e"
+}

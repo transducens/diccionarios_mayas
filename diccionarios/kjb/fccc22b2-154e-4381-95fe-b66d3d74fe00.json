@@ -1,0 +1,19 @@
+{
+  "entryWord": "Watxʼnej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chinwatxʼnej, chinwatxʼnewi, watxʼnebʼil, watxʼnoj",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Watxʼnejajoq",
+  "altEntryWordDialect2": null,
+  "definition": "Hacer, arreglar, preparar Construir una casa, hacer algo Arreglar un problema solucionar un problema",
+  "definitionDialect": "Spanish",
+  "additional_text": "VT //Watxʼne// VTD VTD T",
+  "examples": [
+    {
+      "example_maya": "Naq Palas, chi watxʼnej naq te txʼat",
+      "example_spa": "Francisco hace camas",
+      "dialect": null
+    }
+  ],
+  "uuid": "fccc22b2-154e-4381-95fe-b66d3d74fe00"
+}

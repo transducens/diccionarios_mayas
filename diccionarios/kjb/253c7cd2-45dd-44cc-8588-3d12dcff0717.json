@@ -1,0 +1,19 @@
+{
+  "entryWord": "Awas",
+  "entryWordDialect": null,
+  "altEntryWord": "mulej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pecado Prohibido, trabajar en los días de fiesta o sagrados",
+  "definitionDialect": "General",
+  "additional_text": "snp s Awas Sinón mulej s Aw",
+  "examples": [
+    {
+      "example_maya": "Awas chonmulnaj yet chioxhal",
+      "example_spa": "Para la Semana Santa es pecado trabajar",
+      "dialect": null
+    }
+  ],
+  "uuid": "253c7cd2-45dd-44cc-8588-3d12dcff0717"
+}

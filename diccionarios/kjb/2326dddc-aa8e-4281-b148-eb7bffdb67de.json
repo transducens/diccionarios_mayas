@@ -1,0 +1,19 @@
+{
+  "entryWord": "Maymoni",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar dando vueltas, querer hacer algo",
+  "definitionDialect": "",
+  "additional_text": "vi Chi maymonʼekʼoq, chi ekʼ maymonoq",
+  "examples": [
+    {
+      "example_maya": "Jun txʼi chi maymonʼekʼ yin ix unin",
+      "example_spa": "El perro está dando vueltas alrededor de la niña",
+      "dialect": null
+    }
+  ],
+  "uuid": "2326dddc-aa8e-4281-b148-eb7bffdb67de"
+}

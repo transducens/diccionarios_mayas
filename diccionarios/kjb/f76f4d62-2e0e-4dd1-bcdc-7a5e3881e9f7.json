@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txum",
+  "entryWordDialect": null,
+  "altEntryWord": "Ajtxum",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pregunta con el adivino Zajorín, adivino",
+  "definitionDialect": "General",
+  "additional_text": "sInv Intxum s Txum",
+  "examples": [
+    {
+      "example_maya": "Xhi intxum, tolabʼ oq inwatxʼjoq",
+      "example_spa": "La respuesta de mi pregunta con el adivino, es que me voy a curar",
+      "dialect": null
+    }
+  ],
+  "uuid": "f76f4d62-2e0e-4dd1-bcdc-7a5e3881e9f7"
+}

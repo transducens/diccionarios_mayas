@@ -1,0 +1,19 @@
+{
+  "entryWord": "Asaron",
+  "entryWordDialect": null,
+  "altEntryWord": "Wasaron",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chʼen",
+  "altEntryWordDialect2": null,
+  "definition": "Azadón",
+  "definitionDialect": "general",
+  "additional_text": "SInv Chʼenej Mitxʼqʼabʼej Azadón",
+  "examples": [
+    {
+      "example_maya": "Max inman jun asaron bʼay txombʼal",
+      "example_spa": "Compré un azadón en el mercado",
+      "dialect": null
+    }
+  ],
+  "uuid": "fce20e12-aa5f-48b6-8031-f03c86bd0e59"
+}

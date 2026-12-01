@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yuninal sat",
+  "entryWordDialect": null,
+  "altEntryWord": "yuninal yul sat",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Yuninal insat",
+  "altEntryWordDialect2": null,
+  "definition": "Iris, pupila, niña del ojo",
+  "definitionDialect": "General",
+  "additional_text": "sds s Un t Sa",
+  "examples": [
+    {
+      "example_maya": "Max elol jun yabʼil yul yuninal sat naq unin",
+      "example_spa": "Al niño le salió un grano en la pupila",
+      "dialect": null
+    }
+  ],
+  "uuid": "7db42c46-9093-43c1-91d0-49a86bf70c50"
+}

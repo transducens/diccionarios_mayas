@@ -1,0 +1,19 @@
+{
+  "entryWord": "Katzʼan yayji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Katzʼan yejiʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Curvo de en medio: un palo",
+  "definitionDialect": "general",
+  "additional_text": "P Chi katzʼay eloq, chi ay katzʼanoq P Katzʼ",
+  "examples": [
+    {
+      "example_maya": "Katzʼan yayji yichin jun inchejtiʼ",
+      "example_spa": "El lomo de mi bestia está curvo",
+      "dialect": null
+    }
+  ],
+  "uuid": "15152b64-4268-4d0c-bccb-fdbf35e5c14d"
+}

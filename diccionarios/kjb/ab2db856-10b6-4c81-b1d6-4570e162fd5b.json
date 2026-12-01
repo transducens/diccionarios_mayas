@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼeyeyi yekʼi",
+  "entryWordDialect": null,
+  "altEntryWord": "Chi ekʼ tzʼeyeyoq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Moverse de un lado a otro",
+  "definitionDialect": "general",
+  "additional_text": "vAfec Tzʼey",
+  "examples": [
+    {
+      "example_maya": "Jun miman teʼ, tzʼeyeyi yekʼ yuj kaqʼeʼ chi ekʼ tzʼeyeyoq",
+      "example_spa": "Este árbol se mueve de un lado a otro por el aire",
+      "dialect": null
+    }
+  ],
+  "uuid": "ab2db856-10b6-4c81-b1d6-4570e162fd5b"
+}

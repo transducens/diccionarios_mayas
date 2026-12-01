@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lextol",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Regidor",
+  "definitionDialect": "",
+  "additional_text": "sInv Inlextol, cham",
+  "examples": [
+    {
+      "example_maya": "Eqʼan naq lextol, xhi inmam",
+      "example_spa": "Mi papá dice que el regidor está enfermo",
+      "dialect": null
+    }
+  ],
+  "uuid": "99f04970-e942-49b0-9511-80f5dca17e4a"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Loknajoq",
+  "entryWordDialect": null,
+  "altEntryWord": "Loknaj",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "loqnajoq",
+  "altEntryWordDialect2": "Sol",
+  "definition": "Descolgarse, despegarse",
+  "definitionDialect": "",
+  "additional_text": "vi Chi el loknajoq, elnaq loknajoq vi // Var PT Lok",
+  "examples": [
+    {
+      "example_maya": "Max el loknaj jun pichilej yin txʼan",
+      "example_spa": "La ropa que estaba en la pita, se descolgó",
+      "dialect": null
+    }
+  ],
+  "uuid": "68637511-091f-4719-b085-7ddb2bc25e41"
+}

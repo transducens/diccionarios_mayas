@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pitxiliqʼon",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Vuelta de gato, voltereta",
+  "definitionDialect": "general",
+  "additional_text": "SInv Inpitxiliqʼon P Pitx",
+  "examples": [
+    {
+      "example_maya": "Ebʼ naq unin lanan yaqʼon ebʼ naq pitxiliqʼon sat akʼal",
+      "example_spa": "Los niños están jugando vueltas de gato en el llano",
+      "dialect": null
+    }
+  ],
+  "uuid": "fc4c33e7-45f7-4888-a0d4-d2649398203a"
+}

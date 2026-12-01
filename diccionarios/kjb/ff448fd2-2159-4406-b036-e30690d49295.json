@@ -1,0 +1,24 @@
+{
+  "entryWord": "Tenchenej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chintenchenej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "tenchenewi",
+  "altEntryWordDialect2": null,
+  "definition": "Corregir Desobediencia",
+  "definitionDialect": "Español",
+  "additional_text": "vt tenchenebʼil t //Tenchene// t Ten Sinón kojoʼ t Ten sinv Intenomal sag Tenomal //Tenom// t Ten",
+  "examples": [
+    {
+      "example_maya": "Tenchenej ebʼ naq unin, kax kʼam chi yaqʼ ebʼ naq owal",
+      "example_spa": "Corregí a los niños para que no se peleen",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yobʼ yet chi jak kotenomal bʼay ebʼ komam",
+      "example_spa": "Es malo tenerle desobediencia a nuestros padres",
+      "dialect": null
+    }
+  ],
+  "uuid": "ff448fd2-2159-4406-b036-e30690d49295"
+}

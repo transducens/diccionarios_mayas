@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pitxkʼul",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Vuelta de gato, voltereta",
+  "definitionDialect": "general",
+  "additional_text": "sc Inpitxkʼul, P Pitx s Kʼul",
+  "examples": [
+    {
+      "example_maya": "Max qʼaj snuqʼ naq unin yaqʼon pitxkʼul",
+      "example_spa": "El niño se quebró la nuca por jugar vuelta de gato",
+      "dialect": null
+    }
+  ],
+  "uuid": "28fd273e-0790-46d7-9e2b-20d4bb740a76"
+}

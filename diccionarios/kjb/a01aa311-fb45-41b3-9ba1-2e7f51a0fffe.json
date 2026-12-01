@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ika",
+  "entryWordDialect": null,
+  "altEntryWord": "Wika",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Maqil ika",
+  "altEntryWordDialect2": null,
+  "definition": "Temascal Puerta o cortina de temascal",
+  "definitionDialect": "",
+  "additional_text": "SInv chʼen s Ika SDS",
+  "examples": [
+    {
+      "example_maya": "Chuj Naq Matin, kʼam yika naq",
+      "example_spa": "Mateo no tiene temascal",
+      "dialect": null
+    }
+  ],
+  "uuid": "a01aa311-fb45-41b3-9ba1-2e7f51a0fffe"
+}

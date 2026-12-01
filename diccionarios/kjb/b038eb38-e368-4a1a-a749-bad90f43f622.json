@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pim",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Grueso Tupido, espeso granos regados o plantas",
+  "definitionDialect": "general",
+  "additional_text": "Adj Spimal, chi pimbʼi",
+  "examples": [
+    {
+      "example_maya": "Yelxa kʼal pim yajol an itaj",
+      "example_spa": "Las hierbas están naciendo muy tupidas",
+      "dialect": null
+    }
+  ],
+  "uuid": "b038eb38-e368-4a1a-a749-bad90f43f622"
+}

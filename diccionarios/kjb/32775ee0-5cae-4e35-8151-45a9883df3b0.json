@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tza kuk",
+  "entryWordDialect": null,
+  "altEntryWord": "Tzaʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Kuk",
+  "altEntryWordDialect2": null,
+  "definition": "Trementina cuajada del pino",
+  "definitionDialect": "Español",
+  "additional_text": "sc Intza kuk, Teʼ",
+  "examples": [
+    {
+      "example_maya": "Te tza kuk, watxʼ te yin nipiloq mok",
+      "example_spa": "La trementina cuajada es buena para el remiendo de tinajas",
+      "dialect": null
+    }
+  ],
+  "uuid": "32775ee0-5cae-4e35-8151-45a9883df3b0"
+}

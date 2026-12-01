@@ -1,0 +1,24 @@
+{
+  "entryWord": "Txulej",
+  "entryWordDialect": null,
+  "altEntryWord": "Txulej sbʼa",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Netal txulej",
+  "altEntryWordDialect2": null,
+  "definition": "Orina, orín Orinar Oxidar Vejiga",
+  "definitionDialect": "General",
+  "additional_text": "sos vt Intxul, chintxulej, chintxulewi, txulebʼil, txuloj, aʼ //Txule// vRefl scl TS Txul",
+  "examples": [
+    {
+      "example_maya": "Bʼay jun chʼolan te na xiwil txulej, yujtu chʼakan",
+      "example_spa": "El rincón de la casa está húmedo de orín",
+      "dialect": null
+    },
+    {
+      "example_maya": "Max instxulej jun pay yet maʼi aqʼbʼalil",
+      "example_spa": "Anoche me orinó un zorro",
+      "dialect": null
+    }
+  ],
+  "uuid": "8ec9ed7b-66ff-4c17-baa2-8946cfe1b220"
+}

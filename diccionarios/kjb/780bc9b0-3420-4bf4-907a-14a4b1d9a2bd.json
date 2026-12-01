@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzoqoʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Chi tzoqoʼ, chi tzoqwi, chi tzoqwaji, tzoqbʼil, tzoqoj",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Tzoqtoq",
+  "altEntryWordDialect2": null,
+  "definition": "Picotear Llevar algo en el pico, tragar",
+  "definitionDialect": "General",
+  "additional_text": "vt VTDir PTS Tzoq",
+  "examples": [
+    {
+      "example_maya": "No akʼatx, max tzoqtoq no ixim awal",
+      "example_spa": "El chompipe picoteó la milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "780bc9b0-3420-4bf4-907a-14a4b1d9a2bd"
+}

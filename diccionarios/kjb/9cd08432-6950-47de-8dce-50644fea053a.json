@@ -1,0 +1,39 @@
+{
+  "entryWord": "Kʼubʼojʼel anima",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Fiel, amable sano Saludo, felicitación, paz Por favor, por tu cariño Parto, parir, dar a luz Odio, infiel, envidia Envidioso",
+  "definitionDialect": "General",
+  "additional_text": "sv Kʼul sInv Watxʼkʼul Watxʼkʼulal Awatxʼkʼulal Watxʼji skʼul Yobʼkʼulal Yobʼtaq skʼul",
+  "examples": [
+    {
+      "example_maya": "Jun ixti ay skamkʼulal yin yuneʼ",
+      "example_spa": "Esta mujer ama mucho a sus hijos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kawal chi kus inkʼul yin jun winaqtiʼ",
+      "example_spa": "Ese hombre me da lástima",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kʼixawtaq skʼul ix",
+      "example_spa": "Ella tiene vergüenza",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chi waqʼ kawil akʼul jun kʼu",
+      "example_spa": "Yo te saludo cada día",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ix inkumare mayal watxʼji skʼul ix yuj uniwal",
+      "example_spa": "Mi comadre ya dio a luz a su bebé",
+      "dialect": null
+    }
+  ],
+  "uuid": "9cd08432-6950-47de-8dce-50644fea053a"
+}

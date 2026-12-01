@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pues Será",
+  "definitionDialect": "general",
+  "additional_text": "Part",
+  "examples": [
+    {
+      "example_maya": "¿Xin ta chintoj konobʼ yekal?",
+      "example_spa": "¿Será que iré mañana al pueblo?",
+      "dialect": null
+    }
+  ],
+  "uuid": "1b05d001-abce-44f4-b6d3-f584c4e3c1ee"
+}

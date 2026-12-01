@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txalali",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar raspado Estar escarbado",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "VAfc PT Txal",
+  "examples": [
+    {
+      "example_maya": "Txalali xakʼal txʼotxʼ xan",
+      "example_spa": "Cómo está raspada la pared",
+      "dialect": null
+    }
+  ],
+  "uuid": "2cdde84b-01a0-4802-ab1f-4c666b9ec3c8"
+}

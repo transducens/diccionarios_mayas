@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼixteʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "teʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Arbol con espinas",
+  "definitionDialect": "general",
+  "additional_text": "SCL Inkʼixteʼ, teʼ Teʼej",
+  "examples": [
+    {
+      "example_maya": "Te kʼixtetiʼ, kawal miman stel",
+      "example_spa": "Este árbol con espinas es muy alto",
+      "dialect": null
+    }
+  ],
+  "uuid": "23701b6c-f209-489a-aba7-f30a5112f665"
+}

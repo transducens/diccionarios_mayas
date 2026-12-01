@@ -1,0 +1,19 @@
+{
+  "entryWord": "Akʼalʼokoq",
+  "entryWordDialect": null,
+  "altEntryWord": "Ayinkʼalʼok yetoq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pariente Familiar",
+  "definitionDialect": "",
+  "additional_text": "Part Sinón ikanej",
+  "examples": [
+    {
+      "example_maya": "Ix max kam ewi, akʼal ok ix yetoq naq Kaxhin",
+      "example_spa": "La mujer, que falleció ayer, es pariente de Gaspar",
+      "dialect": null
+    }
+  ],
+  "uuid": "a655b4a7-569d-4235-8be0-a4097b105e17"
+}

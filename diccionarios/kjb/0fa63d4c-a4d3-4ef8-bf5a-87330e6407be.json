@@ -1,0 +1,19 @@
+{
+  "entryWord": "Etxʼotaneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pellizcar a cada rato",
+  "definitionDialect": "Español",
+  "additional_text": "vt Chi wetxʼotaneʼ t //Etxʼotane// t Etxʼ",
+  "examples": [
+    {
+      "example_maya": "Ix yalixh Malkal chi yetxʼotane ix an qʼoʼ",
+      "example_spa": "Margarita pellizca a cada rato el chilacayote",
+      "dialect": null
+    }
+  ],
+  "uuid": "0fa63d4c-a4d3-4ef8-bf5a-87330e6407be"
+}

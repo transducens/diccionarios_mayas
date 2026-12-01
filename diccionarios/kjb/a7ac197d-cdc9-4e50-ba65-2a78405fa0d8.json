@@ -1,0 +1,19 @@
+{
+  "entryWord": "Watan txʼow",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rata grande",
+  "definitionDialect": "Español",
+  "additional_text": "SNP Noʼ S Watan S Txʼow",
+  "examples": [
+    {
+      "example_maya": "Ay wal jun watan txʼow chi ekʼ yul kan",
+      "example_spa": "En el tapanco hay una rata",
+      "dialect": null
+    }
+  ],
+  "uuid": "a7ac197d-cdc9-4e50-ba65-2a78405fa0d8"
+}

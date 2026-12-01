@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ilwani",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tener pesadillas",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt Chinʼilwani, ilwannaq t //Ilwan// t II",
+  "examples": [
+    {
+      "example_maya": "Txʼoqxa chi ilwan naq eqʼom yuj ilyaʼ",
+      "example_spa": "Al enfermo le dan pesadillas",
+      "dialect": null
+    }
+  ],
+  "uuid": "54d6aa91-a5d3-4903-9d07-26ebc479948d"
+}

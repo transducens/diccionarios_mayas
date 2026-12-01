@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼisilwom",
+  "entryWordDialect": null,
+  "altEntryWord": "Tzʼislom",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sastre, costurera o modista",
+  "definitionDialect": "General",
+  "additional_text": "sAg Intzʼisilwom v Tzʼislom sT Tzʼis",
+  "examples": [
+    {
+      "example_maya": "Yet qʼin xiwil ebʼ cham tzʼisilwom chi jayi",
+      "example_spa": "A la fiesta llegan muchos sastres",
+      "dialect": null
+    }
+  ],
+  "uuid": "713d467d-8c92-4fd9-acf0-8000e55c69bb"
+}

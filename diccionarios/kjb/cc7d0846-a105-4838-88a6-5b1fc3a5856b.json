@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼixbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "bʼixbʼalej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Caña medio rajada que prensa frutas para cortarlas",
+  "definitionDialect": "general",
+  "additional_text": "SInstr Inbʼixbʼal, teʼ, chʼen VT //Bʼix// T Bʼix",
+  "examples": [
+    {
+      "example_maya": "Oq toq insay junoq ajinbʼixbʼaloqon",
+      "example_spa": "Yo buscaré una caña para cortar los aguacates",
+      "dialect": null
+    }
+  ],
+  "uuid": "cc7d0846-a105-4838-88a6-5b1fc3a5856b"
+}

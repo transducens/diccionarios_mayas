@@ -1,0 +1,19 @@
+{
+  "entryWord": "Talil",
+  "entryWordDialect": null,
+  "altEntryWord": "wilux",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "xubʼal",
+  "altEntryWordDialect2": null,
+  "definition": "Ocarina (silbato)",
+  "definitionDialect": "",
+  "additional_text": "sinv Intalil, txʼotxʼ Var Var s Talil Saqchobʼal",
+  "examples": [
+    {
+      "example_maya": "Max poj txʼotxʼ intalil",
+      "example_spa": "Se me quebró la ocarina",
+      "dialect": null
+    }
+  ],
+  "uuid": "1637984b-8c7b-440b-a442-e7073a0a8489"
+}

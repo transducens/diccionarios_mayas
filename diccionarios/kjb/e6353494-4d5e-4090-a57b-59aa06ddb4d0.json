@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xajawteʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Teʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Ajawteʼ",
+  "altEntryWordDialect2": "Eul",
+  "definition": "Matasano",
+  "definitionDialect": "general",
+  "additional_text": "sc var",
+  "examples": [
+    {
+      "example_maya": "Naq Matin max man naq kabʼ xajawteʼ",
+      "example_spa": "Mateo compró dos matasanos",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "e6353494-4d5e-4090-a57b-59aa06ddb4d0"
+}

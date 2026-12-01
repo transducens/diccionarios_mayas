@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼubʼaʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Kʼubʼaj",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Guardar",
+  "definitionDialect": "General",
+  "additional_text": "VT Kʼubʼaʼil Guardar Var",
+  "examples": [
+    {
+      "example_maya": "Kʼubʼa kan aj an pichilej saqxa yul kaxha",
+      "example_spa": "Guardá la ropa en el cofre",
+      "dialect": null
+    }
+  ],
+  "uuid": "65011dc8-d4bf-4899-9361-7b9077efc1ea"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ukʼejaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Bebida de masa",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "TS Ukʼ",
+  "examples": [
+    {
+      "example_maya": "Mayal uqi xim ukʼejaʼ",
+      "example_spa": "La bebida ya hirvió",
+      "dialect": null
+    }
+  ],
+  "uuid": "2fb2fe1b-24f4-41d7-8285-3a7bb5f60741"
+}

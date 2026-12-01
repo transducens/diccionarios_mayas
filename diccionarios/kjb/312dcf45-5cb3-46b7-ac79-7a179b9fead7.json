@@ -1,0 +1,19 @@
+{
+  "entryWord": "Etzʼej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Etzʼom yet",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Aj etzʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Imitar, remedar, hacer gestos Remedón, imitador",
+  "definitionDialect": "Español",
+  "additional_text": "vt Chi wetzʼej, chinʼetzwi, chinʼetzʼwaji, etzʼebʼil, etzʼoj SAgen SSP t Etz",
+  "examples": [
+    {
+      "example_maya": "Naq Luin chi yetzʼej naq yanabʼ",
+      "example_spa": "Pedro remeda a su hermana",
+      "dialect": null
+    }
+  ],
+  "uuid": "312dcf45-5cb3-46b7-ac79-7a179b9fead7"
+}

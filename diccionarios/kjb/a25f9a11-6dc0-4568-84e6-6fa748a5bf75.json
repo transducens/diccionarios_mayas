@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kachʼotaneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Masticar",
+  "definitionDialect": "",
+  "additional_text": "vt Chinkachʼotaneʼ Var Kachʼobʼtanej (Eul)",
+  "examples": [
+    {
+      "example_maya": "Ta tol ay qʼaq yin no txʼi, jujun bʼeq chi skachʼotane no xol xil",
+      "example_spa": "El perro que tiene pulgas, a cada rato se mantiene masticando entre el pelo",
+      "dialect": null
+    }
+  ],
+  "uuid": "a25f9a11-6dc0-4568-84e6-6fa748a5bf75"
+}

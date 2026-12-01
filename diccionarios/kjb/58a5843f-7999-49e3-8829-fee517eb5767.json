@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chuklonej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chinchuklonej,",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chuklonebʼil",
+  "altEntryWordDialect2": null,
+  "definition": "Mover un líquido una sola vez",
+  "definitionDialect": "general",
+  "additional_text": "vt vt",
+  "examples": [
+    {
+      "example_maya": "Kokʼtaq chachuklonej xim ukʼejaʼ tzijbʼi ta xim",
+      "example_spa": "Mueva la bebida para que no se ahume",
+      "dialect": null
+    }
+  ],
+  "uuid": "58a5843f-7999-49e3-8829-fee517eb5767"
+}

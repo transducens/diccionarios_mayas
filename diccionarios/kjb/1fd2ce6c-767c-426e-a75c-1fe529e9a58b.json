@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼeyom",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rico",
+  "definitionDialect": "Español",
+  "additional_text": "sas Inbʼeyomal, naq vi //Bʼey// t Bʼe",
+  "examples": [
+    {
+      "example_maya": "Payxa, inman kawal bʼeyom, nani kʼamaqxa",
+      "example_spa": "Antes, mi papá era rico, ahora ya no",
+      "dialect": null
+    }
+  ],
+  "uuid": "1fd2ce6c-767c-426e-a75c-1fe529e9a58b"
+}

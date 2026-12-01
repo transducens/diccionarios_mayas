@@ -1,0 +1,19 @@
+{
+  "entryWord": "Toqabʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "man abʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "kʼam abʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Dice que no",
+  "definitionDialect": "Spanish",
+  "additional_text": "Part Sinón man abʼ Sinón kʼam abʼ",
+  "examples": [
+    {
+      "example_maya": "Toq abʼ chi yochej chi toji",
+      "example_spa": "Dice que no quiere ir",
+      "dialect": "Eul."
+    }
+  ],
+  "uuid": "42a17775-dae5-4259-a005-83760dc15331"
+}

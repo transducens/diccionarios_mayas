@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaqux",
+  "entryWordDialect": null,
+  "altEntryWord": "Inkaqux, chʼen",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Piedra roja, usada antiguamente como piedra de moler",
+  "definitionDialect": "es",
+  "additional_text": "sInv s //Kaqux// A Kaq Chʼenej",
+  "examples": [
+    {
+      "example_maya": "Payxa a chʼen kaqux chi qʼan ebʼ anima skaoq",
+      "example_spa": "La gente usaba antes la piedra roja como piedra de moler",
+      "dialect": null
+    }
+  ],
+  "uuid": "cded8546-260d-4f7b-8d08-4df796932179"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ix chulul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Zapotillo, chicozapote",
+  "definitionDialect": "general",
+  "additional_text": "scl Wix chulul, teʼ s Ix s Chulul Teʼej = teej",
+  "examples": [
+    {
+      "example_maya": "Ay ix chulul chi txon naq Palas",
+      "example_spa": "Francisco vende zapotillos",
+      "dialect": null
+    }
+  ],
+  "uuid": "d9ad6fbe-9280-43e4-8dc8-077f4ca01c8f"
+}

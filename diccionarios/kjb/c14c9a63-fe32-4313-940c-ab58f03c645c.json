@@ -1,0 +1,28 @@
+{
+  "entryWord": "Xumak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": [
+    {
+      "text": "Flor",
+      "dialect": "Eul."
+    },
+    {
+      "text": "Flor de frijol",
+      "dialect": "Sol."
+    }
+  ],
+  "definitionDialect": "Multiple",
+  "additional_text": "sInv Inxumak, an SPL Xumaklaq (Eul) Jardín SAg Tzʼubʼom yal xumak Chupa flor, colibrí SCL Xaq xumak Cáliz (parte de la flor) SCL Yunenal xumak Botón de flor Sinón Kaq (Sol) Akʼun",
+  "examples": [
+    {
+      "example_maya": "Ayxa xumak xolaq awal",
+      "example_spa": "Entre la milpa ya hay frijol con flores",
+      "dialect": null
+    }
+  ],
+  "uuid": "c14c9a63-fe32-4313-940c-ab58f03c645c"
+}

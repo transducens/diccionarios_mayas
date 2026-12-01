@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaq ej",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Kaq aʼej",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Agua caliente",
+  "definitionDialect": "",
+  "additional_text": "SMS Inkaq ej, Aʼ var Kaq Ej",
+  "examples": [
+    {
+      "example_maya": "Iteq jabʼoq kokaq ej tol oq inxojel inqʼabʼ",
+      "example_spa": "Traeme un poco de agua caliente para lavarme las manos",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "b806d1a9-bb80-450f-a874-aadf51877a79"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Poybʼal poybʼalej",
+  "entryWordDialect": null,
+  "altEntryWord": "Inpoybʼal, an",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Vestido, falda",
+  "definitionDialect": "Spanish",
+  "additional_text": "SInv VT Poy Pichilej",
+  "examples": [
+    {
+      "example_maya": "Ix Xhuwin max sman ix jun spoybʼal",
+      "example_spa": "Juana compró un vestido",
+      "dialect": null
+    }
+  ],
+  "uuid": "6d2d49b3-aacf-47b4-8a84-272565b373ec"
+}

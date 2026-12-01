@@ -1,0 +1,19 @@
+{
+  "entryWord": "Toneq",
+  "entryWordDialect": null,
+  "altEntryWord": "toji",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Ton",
+  "altEntryWordDialect2": null,
+  "definition": "Vámonos, vayámonos",
+  "definitionDialect": "Spanish",
+  "additional_text": "vi Coment Imperativo plural irregular del vi \"toji\" var toji l Ton",
+  "examples": [
+    {
+      "example_maya": "Toneq saqchoq bʼay aʼej",
+      "example_spa": "Vamos a jugar al río",
+      "dialect": null
+    }
+  ],
+  "uuid": "f5eab829-05bd-4a58-b38a-13ae4b18370e"
+}

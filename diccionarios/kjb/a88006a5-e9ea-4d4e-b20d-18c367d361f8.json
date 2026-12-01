@@ -1,0 +1,19 @@
+{
+  "entryWord": "Elqʼanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Elqʼaneʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "Chi welqʼanej",
+  "altEntryWordDialect2": null,
+  "definition": "Robar",
+  "definitionDialect": "General",
+  "additional_text": "VT elqʼanebʼil, chinʼelqʼanewi, elqʼoj TI El",
+  "examples": [
+    {
+      "example_maya": "Lusin, manchaq elqʼanej ixim ajan",
+      "example_spa": "Lucía, no robes elotes",
+      "dialect": null
+    }
+  ],
+  "uuid": "a88006a5-e9ea-4d4e-b20d-18c367d361f8"
+}

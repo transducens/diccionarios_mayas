@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼalobʼtanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chinbʼalobʼtanej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mover la masa para darle forma de bola o cilíndrica Mover un poco un objeto que tiene forma cilíndrica",
+  "definitionDialect": "Español",
+  "additional_text": "vt //Bʼalobʼtane// T Bʼal",
+  "examples": [
+    {
+      "example_maya": "Kobʼalobʼtanej jun miman tetiʼ, ta oq bʼil juj",
+      "example_spa": "Vamos a probar mover la troza, para ver si se mueve",
+      "dialect": null
+    }
+  ],
+  "uuid": "075cc582-90db-44a6-92aa-2020d68b1676"
+}

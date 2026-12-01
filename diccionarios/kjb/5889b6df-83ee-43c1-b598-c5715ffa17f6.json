@@ -1,0 +1,19 @@
+{
+  "entryWord": "Uyal",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ombligo, cordón umbilical Hijos o nietos",
+  "definitionDialect": "general",
+  "additional_text": "sinv Wuyal, yuyal Coment Término de cariño s Uy",
+  "examples": [
+    {
+      "example_maya": "Max qʼatoq yuyal naq nenes",
+      "example_spa": "El ombligo del bebé se infectó",
+      "dialect": null
+    }
+  ],
+  "uuid": "5889b6df-83ee-43c1-b598-c5715ffa17f6"
+}

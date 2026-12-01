@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼajaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Puente Puente grande de Cantel que va hacia el pueblo de San Pedro Soloma",
+  "definitionDialect": "General",
+  "additional_text": "sInv Inqʼajaʼ, teʼ Topón Xam Qʼaja Qʼantel",
+  "examples": [
+    {
+      "example_maya": "Max qʼaj te qʼajaʼ",
+      "example_spa": "El puente se quebró",
+      "dialect": null
+    }
+  ],
+  "uuid": "3b81a65d-801f-40ad-9648-32a20f775db9"
+}

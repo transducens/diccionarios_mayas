@@ -1,0 +1,19 @@
+{
+  "entryWord": "Latati",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chi latati",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "lapapi",
+  "altEntryWordDialect2": "Sol",
+  "definition": "Estar bien tupido un matorral, selva o montaña",
+  "definitionDialect": "General",
+  "additional_text": "VAl var P Lat",
+  "examples": [
+    {
+      "example_maya": "Latati toj akʼun xol teʼ teʼ",
+      "example_spa": "El matorral que está en la selva, está muy tupido",
+      "dialect": null
+    }
+  ],
+  "uuid": "a9bd0f01-4754-4826-8a43-247c9af84f30"
+}

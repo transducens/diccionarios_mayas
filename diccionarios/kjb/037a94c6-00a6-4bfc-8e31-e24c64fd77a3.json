@@ -1,0 +1,19 @@
+{
+  "entryWord": "Potxan yayji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Potxan yeji",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ancha: hoja",
+  "definitionDialect": "",
+  "additional_text": "p Chinpotxbʼaj, chi ay potxanoq pt Potx",
+  "examples": [
+    {
+      "example_maya": "Ay jun awal potxan yayji xaq",
+      "example_spa": "Una milpa tiene hojas anchas",
+      "dialect": null
+    }
+  ],
+  "uuid": "037a94c6-00a6-4bfc-8e31-e24c64fd77a3"
+}

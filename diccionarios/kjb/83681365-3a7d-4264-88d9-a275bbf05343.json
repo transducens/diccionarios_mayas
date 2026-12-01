@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chitan",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Inchitan",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "an",
+  "altEntryWordDialect2": null,
+  "definition": "Cigarro",
+  "definitionDialect": "general",
+  "additional_text": "SInv",
+  "examples": [
+    {
+      "example_maya": "Inmam chi stzʼubʼ oxebʼ schitan jujun kʼu",
+      "example_spa": "Mi papá se fuma tres cigarros cada día",
+      "dialect": null
+    }
+  ],
+  "uuid": "83681365-3a7d-4264-88d9-a275bbf05343"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chotlej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chotleʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sentarse levantarse o pararse Probar sentar a algún enfermo o niño",
+  "definitionDialect": "",
+  "additional_text": "vt Chinchotlej vt //Chotle// (Eul) T",
+  "examples": [
+    {
+      "example_maya": "Chotlej ay naq eqʼomtuʼ, oq jila ta chi xa techaj yuj naq",
+      "example_spa": "Pruebe sentar al enfermo para ver si ya aguanta",
+      "dialect": null
+    }
+  ],
+  "uuid": "4cce906e-2ed6-4ae3-909c-528fa0b36937"
+}

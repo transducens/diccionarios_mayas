@@ -1,0 +1,19 @@
+{
+  "entryWord": "Uxhtej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Xubʼtej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Silbar a alguien",
+  "definitionDialect": "general",
+  "additional_text": "vT Chi wuxhtej, uxhtebʼil //Uxhte// Sinón",
+  "examples": [
+    {
+      "example_maya": "Tol chi wuxhtej no intxʼiʼ",
+      "example_spa": "Le estoy silbando a mi perro",
+      "dialect": null
+    }
+  ],
+  "uuid": "e4d2ae7f-c5c0-4308-88b0-d67c37f76108"
+}

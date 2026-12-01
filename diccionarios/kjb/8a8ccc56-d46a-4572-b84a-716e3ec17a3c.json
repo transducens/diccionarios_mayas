@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzinxi",
+  "entryWordDialect": null,
+  "altEntryWord": "Chi tzinxi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sonar la campanilla, marimba o guitarra",
+  "definitionDialect": "",
+  "additional_text": "vI //Tzinx// PT Tzin",
+  "examples": [
+    {
+      "example_maya": "Watxʼ tzinxi jun txintx",
+      "example_spa": "La guitarra suena bien",
+      "dialect": null
+    }
+  ],
+  "uuid": "8a8ccc56-d46a-4572-b84a-716e3ec17a3c"
+}

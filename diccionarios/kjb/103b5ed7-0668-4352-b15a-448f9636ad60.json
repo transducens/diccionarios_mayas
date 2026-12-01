@@ -1,0 +1,19 @@
+{
+  "entryWord": "Potxʼejbʼail",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Lucha (juego)",
+  "definitionDialect": "",
+  "additional_text": "SR Inpotxʼejbʼail VT Potxʼ Refl Bʼa",
+  "examples": [
+    {
+      "example_maya": "Ebʼ unin kokʼtaq chi potxʼlejbʼa ebʼ ti na",
+      "example_spa": "Los niños luchan muchas veces en el corredor",
+      "dialect": null
+    }
+  ],
+  "uuid": "103b5ed7-0668-4352-b15a-448f9636ad60"
+}

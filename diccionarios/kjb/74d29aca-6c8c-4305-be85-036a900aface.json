@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼotan ayoq",
+  "entryWordDialect": null,
+  "altEntryWord": "Kʼotbʼaj ayoq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "kʼotbʼa ayoq",
+  "altEntryWordDialect2": "Sol",
+  "definition": "Tirado al suelo Acostado",
+  "definitionDialect": "Spanish",
+  "additional_text": "pDir chinʼay kʼotanoq p Kʼot",
+  "examples": [
+    {
+      "example_maya": "Kʼotan ay te wale sat txʼotxʼ",
+      "example_spa": "La caña está tirada al suelo",
+      "dialect": null
+    }
+  ],
+  "uuid": "74d29aca-6c8c-4305-be85-036a900aface"
+}

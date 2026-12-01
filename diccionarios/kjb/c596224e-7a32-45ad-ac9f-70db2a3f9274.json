@@ -1,0 +1,19 @@
+{
+  "entryWord": "Toji",
+  "entryWordDialect": null,
+  "altEntryWord": "tojinaq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Stoj kʼu",
+  "altEntryWordDialect2": "sol",
+  "definition": "Irse",
+  "definitionDialect": "General",
+  "additional_text": "vi Chintoji, tojnaq Irse Coment irregular \"así\" imperativo Var asiʼ t Toj",
+  "examples": [
+    {
+      "example_maya": "Yekalto chintoji",
+      "example_spa": "Me iré hasta mañana",
+      "dialect": null
+    }
+  ],
+  "uuid": "c596224e-7a32-45ad-ac9f-70db2a3f9274"
+}

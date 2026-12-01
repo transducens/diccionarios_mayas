@@ -1,0 +1,24 @@
+{
+  "entryWord": "Txʼubʼubʼi",
+  "entryWordDialect": null,
+  "altEntryWord": "Chi txʼubʼubʼi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Txʼubʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Resbalarse una medida de granos, como canasto o almud Cargarse mucho un árbol de frutas",
+  "definitionDialect": "general",
+  "additional_text": "VAfec",
+  "examples": [
+    {
+      "example_maya": "Txʼubʼubʼi max yun noj te motx yuj te kapulin",
+      "example_spa": "Resbalarse un canasto por las cerezas",
+      "dialect": "Eul."
+    },
+    {
+      "example_maya": "Txʼubʼubʼi xakʼal max yun sat te turisna yet abʼiltiʼ",
+      "example_spa": "Este año el duraznal está bien cargado",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "136cdfd7-909e-4ed1-b65b-bbc5672279a1"
+}

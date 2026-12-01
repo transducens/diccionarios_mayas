@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzutz bʼa",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Secar una herida sin curarla, Sanar una herida sin curarla",
+  "definitionDialect": "General",
+  "additional_text": "VRefl Chi stzutz sbʼa, Sol PI Tzut",
+  "examples": [
+    {
+      "example_maya": "Max tzutzbʼa sat jun inyas",
+      "example_spa": "Mi herida se secó",
+      "dialect": null
+    }
+  ],
+  "uuid": "b762d8d0-eb73-451e-8c1f-cb2e9cfa42ed"
+}

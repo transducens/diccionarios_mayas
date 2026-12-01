@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jotzʼotaneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Chinjotzʼotaneʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rayar continuamente",
+  "definitionDialect": "general",
+  "additional_text": "vt //Jotzʼotane// T Var Jotzʼobʼtanej (Eul)",
+  "examples": [
+    {
+      "example_maya": "Naq Wuel lanan sjotzʼotanen naq yul yun ix Malin",
+      "example_spa": "Manuel está rayando el libro de María",
+      "dialect": null
+    }
+  ],
+  "uuid": "2ff49c68-c284-4455-9539-3771a45d4c55"
+}

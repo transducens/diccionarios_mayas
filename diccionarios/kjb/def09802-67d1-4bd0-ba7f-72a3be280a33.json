@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mebʼail",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Miseria Pobreza",
+  "definitionDialect": "",
+  "additional_text": "SSP Inmebʼail //Mebʼ//",
+  "examples": [
+    {
+      "example_maya": "Yuj mebʼail xan chi toj anima pinka",
+      "example_spa": "La gente se va a la costa por la pobreza",
+      "dialect": null
+    }
+  ],
+  "uuid": "def09802-67d1-4bd0-ba7f-72a3be280a33"
+}

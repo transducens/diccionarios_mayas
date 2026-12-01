@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txʼajotaneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Txʼajobʼtanej",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Lavar repetidas veces la ropa",
+  "definitionDialect": "General",
+  "additional_text": "VT Chintxʼajotaneʼ Var",
+  "examples": [
+    {
+      "example_maya": "Malin txʼajotane jun wexejti jabʼoqxa yelwal ay stzʼilal",
+      "example_spa": "María lava varias veces el pantalón porque está muy sucio",
+      "dialect": null
+    }
+  ],
+  "uuid": "a18b2ace-92e9-41ca-b4ad-c2e42b0ed127"
+}

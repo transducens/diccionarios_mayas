@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mulnajwom",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Trabajador Jornalero Mozo",
+  "definitionDialect": "Español",
+  "additional_text": "SAg Inmulnajwom, naq VI //Mulnaj// Sinón jatnem tzetaqyetel s Mul",
+  "examples": [
+    {
+      "example_maya": "Masanil ebʼ mulnajwom max xew ebʼ ewi",
+      "example_spa": "Todos los trabajadores descansaron ayer",
+      "dialect": null
+    }
+  ],
+  "uuid": "b9ed26d5-1790-4a93-ba6c-af432b817788"
+}

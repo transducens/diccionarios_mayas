@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzubʼli",
+  "entryWordDialect": null,
+  "altEntryWord": "Chintzubʼli",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "tzubʼlinaq",
+  "altEntryWordDialect2": null,
+  "definition": "Escupir",
+  "definitionDialect": "general",
+  "additional_text": "VI //Tzubʼl// TS Tzubʼ",
+  "examples": [
+    {
+      "example_maya": "Txʼoqxa chi tzubʼli ix Katal yuj yail ye",
+      "example_spa": "Catarina escupe mucho por el dolor de muelas",
+      "dialect": null
+    }
+  ],
+  "uuid": "babdebd0-83f8-4d4b-8b59-3f857284cd9d"
+}

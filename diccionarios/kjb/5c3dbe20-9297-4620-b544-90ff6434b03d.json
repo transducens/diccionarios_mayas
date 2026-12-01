@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼaqtzenej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ajustar algo incompleto",
+  "definitionDialect": "General",
+  "additional_text": "vt Chintzʼaqtzenej, tzʼaqtzenebʼil Sinón Txʼubʼtenej (Eul) //Tzʼaqtzen// TI Tzʼaq",
+  "examples": [
+    {
+      "example_maya": "Man tzʼaqanoq chʼen tumintiʼ, ayin max intzʼaqtzenej",
+      "example_spa": "El dinero estaba incompleto, yo lo ajusté",
+      "dialect": null
+    }
+  ],
+  "uuid": "5c3dbe20-9297-4620-b544-90ff6434b03d"
+}

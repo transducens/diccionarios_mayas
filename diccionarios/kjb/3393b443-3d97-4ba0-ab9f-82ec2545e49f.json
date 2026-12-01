@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lajontaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "De diez en diez",
+  "definitionDialect": "general",
+  "additional_text": "NumDistr",
+  "examples": [
+    {
+      "example_maya": "Ebʼ naq unin lajontaq wan chi yun toj ebʼ naq txʼaj sat",
+      "example_spa": "Los niños van de diez en diez",
+      "dialect": null
+    }
+  ],
+  "uuid": "3393b443-3d97-4ba0-ab9f-82ec2545e49f"
+}

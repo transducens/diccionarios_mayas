@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kukis",
+  "entryWordDialect": null,
+  "altEntryWord": "Inkukis",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "noʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Ardilla",
+  "definitionDialect": "general",
+  "additional_text": "sInv s Kuk Noʼ",
+  "examples": [
+    {
+      "example_maya": "Xiwil no kukis xol teʼ",
+      "example_spa": "En el bosque hay muchas ardillas",
+      "dialect": null
+    }
+  ],
+  "uuid": "c079b406-f278-400b-85de-78799fd0b400"
+}

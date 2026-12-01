@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chuktenej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chukteneʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "Chinchuktenej, chuktenebʼil, chinchuktewi",
+  "altEntryWordDialect2": null,
+  "definition": "Batir un líquido",
+  "definitionDialect": "General",
+  "additional_text": "vt //Chuktene// T Chuk",
+  "examples": [
+    {
+      "example_maya": "Ix unin chi chuktenej ix xim bʼutx",
+      "example_spa": "La niña bate el nixtamal",
+      "dialect": null
+    }
+  ],
+  "uuid": "fef56d03-4bb4-49f0-a798-c4da9cbe3724"
+}

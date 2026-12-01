@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txuqʼbʼen",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Resto de comida, sobra de comida desperdicio",
+  "definitionDialect": "Español",
+  "additional_text": "sInv Intxuqʼbʼen, Aʼ, no, an Txuqʼ",
+  "examples": [
+    {
+      "example_maya": "Txuqʼbʼen lobʼej jun unin max loaytoq jun txʼiʼ",
+      "example_spa": "El perro se comió el resto de la comida del nene",
+      "dialect": null
+    }
+  ],
+  "uuid": "2fe7140d-af79-4921-a438-59b5121044c4"
+}

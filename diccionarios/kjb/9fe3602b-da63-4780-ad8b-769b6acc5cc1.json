@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pixhtun",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pixtón, memela, tortilla gruesa",
+  "definitionDialect": "general",
+  "additional_text": "sInv Inpixhtun, xim (ixim Sol) Patej, ixim, loj Pistón",
+  "examples": [
+    {
+      "example_maya": "Intxutx asanej pixhtun chi slo",
+      "example_spa": "Mi mamá come sólo pixtones",
+      "dialect": null
+    }
+  ],
+  "uuid": "9fe3602b-da63-4780-ad8b-769b6acc5cc1"
+}

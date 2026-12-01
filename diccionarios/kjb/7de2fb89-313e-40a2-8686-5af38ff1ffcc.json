@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yiqalil",
+  "entryWordDialect": null,
+  "altEntryWord": "Yiqalil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Devoción, veneración, obediencia Embarazada",
+  "definitionDialect": "general",
+  "additional_text": "SSP ix SCL T Iq",
+  "examples": [
+    {
+      "example_maya": "Ebʼ unin yowalil ay yiqalil ebʼ ay mak ay yet",
+      "example_spa": "Los niños siempre le tienen obediencia a sus padres",
+      "dialect": null
+    }
+  ],
+  "uuid": "7de2fb89-313e-40a2-8686-5af38ff1ffcc"
+}

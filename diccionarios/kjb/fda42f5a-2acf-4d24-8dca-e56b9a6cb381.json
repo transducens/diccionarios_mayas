@@ -1,0 +1,19 @@
+{
+  "entryWord": "Saqmaqʼinaq",
+  "entryWordDialect": null,
+  "altEntryWord": "Saqmaqʼi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gris, desteñido",
+  "definitionDialect": "general",
+  "additional_text": "Adj l Adj Saq T Maqʼ",
+  "examples": [
+    {
+      "example_maya": "Ay jun inwex saqmaqʼinaq yili",
+      "example_spa": "Tengo un pantalón desteñido",
+      "dialect": null
+    }
+  ],
+  "uuid": "fda42f5a-2acf-4d24-8dca-e56b9a6cb381"
+}

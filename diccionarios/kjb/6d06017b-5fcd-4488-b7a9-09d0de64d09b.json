@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼeykʼulneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Chinbʼeykʼulneʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Bʼeykʼulnej",
+  "altEntryWordDialect2": "Eul",
+  "definition": "Meditetar",
+  "definitionDialect": "General",
+  "additional_text": "vt Var",
+  "examples": [
+    {
+      "example_maya": "Yet chontoj yintaq santo, tol chi kobʼeykʼulneʼ",
+      "example_spa": "Cuando nos vamos en una procesión debemos de meditar muy bien",
+      "dialect": null
+    }
+  ],
+  "uuid": "6d06017b-5fcd-4488-b7a9-09d0de64d09b"
+}

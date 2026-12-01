@@ -1,0 +1,19 @@
+{
+  "entryWord": "Wiswis",
+  "entryWordDialect": null,
+  "altEntryWord": "Lislis",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Tzʼikin",
+  "altEntryWordDialect2": null,
+  "definition": "Gavilancillo",
+  "definitionDialect": "",
+  "additional_text": "SNP Noʼ Sinón Lislis P Wis Tzʼikin, noʼ",
+  "examples": [
+    {
+      "example_maya": "Juplabʼi yekʼ kakʼon wiswis xol teʼ",
+      "example_spa": "Dos gavilancillos vuelan entre la montaña",
+      "dialect": null
+    }
+  ],
+  "uuid": "f6cce97c-6fb7-4c06-8f24-e33ee9e535f4"
+}

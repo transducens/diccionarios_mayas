@@ -1,0 +1,24 @@
+{
+  "entryWord": "Chukuki",
+  "entryWordDialect": null,
+  "altEntryWord": "Chukukial",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chi chukuki",
+  "altEntryWordDialect2": null,
+  "definition": "Ser delgado y alto persona o palos Estar bien batido o lodoso Agujereado",
+  "definitionDialect": "General",
+  "additional_text": "va T Chuk",
+  "examples": [
+    {
+      "example_maya": "Chukuki yekʼ jun naq winaq xol anima",
+      "example_spa": "Un hombre alto y delgado anda entre la gente",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chukuki yul ste no txitam yuj max yaqʼ nabʼ",
+      "example_spa": "El chiquero, está muy lodoso porque llovió",
+      "dialect": null
+    }
+  ],
+  "uuid": "8ce466bd-e08c-4545-ab6d-86d6c834df25"
+}

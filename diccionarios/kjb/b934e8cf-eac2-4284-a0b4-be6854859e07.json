@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼubʼojʼel anima",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Secuestro",
+  "definitionDialect": "General",
+  "additional_text": "sv Sinón elqʼoj anima P Kʼu Anima",
+  "examples": [
+    {
+      "example_maya": "Bʼay miman konobʼ xiwil kʼubʼojʼel anima chi uji",
+      "example_spa": "En la capital hay muchos secuestros",
+      "dialect": null
+    }
+  ],
+  "uuid": "b934e8cf-eac2-4284-a0b4-be6854859e07"
+}

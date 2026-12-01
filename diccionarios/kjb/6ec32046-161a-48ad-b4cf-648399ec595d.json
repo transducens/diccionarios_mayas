@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chayotaneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Chayobʼtanej",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mover un racimo o manojo colgado",
+  "definitionDialect": "Spanish",
+  "additional_text": "vT Chinchayotanewi, chayotanebʼil var",
+  "examples": [
+    {
+      "example_maya": "Manchaq ha chayotane ixim chan el ta sat ixim",
+      "example_spa": "No mueva mucho las mancuernas es que se le puede caer los granos",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "6ec32046-161a-48ad-b4cf-648399ec595d"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pojbʼen",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rastro, huella",
+  "definitionDialect": "general",
+  "additional_text": "sInv Inpojbʼen, txʼotxʼ vt Poj",
+  "examples": [
+    {
+      "example_maya": "Ay spojbʼen bʼe no kʼultaqil txitam xol teʼ",
+      "example_spa": "Los coches de monte dejan huellas en el bosque",
+      "dialect": null
+    }
+  ],
+  "uuid": "003476df-8db5-4020-b854-72025d65948d"
+}

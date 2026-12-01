@@ -1,0 +1,19 @@
+{
+  "entryWord": "Utej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer",
+  "definitionDialect": "general",
+  "additional_text": "vT Wutej, utbʼil vT Ut",
+  "examples": [
+    {
+      "example_maya": "¿Tzet chi wut chʼen tuminti?",
+      "example_spa": "¿Qué hago con este dinero?",
+      "dialect": null
+    }
+  ],
+  "uuid": "d6d41ca6-0870-477f-9146-460c9f610519"
+}

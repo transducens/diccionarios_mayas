@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ixim",
+  "entryWordDialect": null,
+  "altEntryWord": "Wixim",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Pat ixim",
+  "altEntryWordDialect2": "spat ixim Sol",
+  "definition": "Maíz Granero de maíz o troje",
+  "definitionDialect": "Sol.",
+  "additional_text": "SInv //Ixim// SDS s Ix Loj",
+  "examples": [
+    {
+      "example_maya": "Cham Lolen ay ixim chi txon cham",
+      "example_spa": "Lorenzo vende maíz",
+      "dialect": null
+    }
+  ],
+  "uuid": "5c2835b9-b9ea-48b4-a1e7-391b975e6bef"
+}

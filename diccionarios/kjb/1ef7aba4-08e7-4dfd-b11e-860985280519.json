@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yabʼani",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Enfermarse",
+  "definitionDialect": "es",
+  "additional_text": "vi Chinyabʼani, yabʼannaq //Yabʼan// A Ya",
+  "examples": [
+    {
+      "example_maya": "Max yabʼan ay naq unin yuj jiqʼ ojobʼ",
+      "example_spa": "El niño se enfermó de tos ferina",
+      "dialect": null
+    }
+  ],
+  "uuid": "1ef7aba4-08e7-4dfd-b11e-860985280519"
+}

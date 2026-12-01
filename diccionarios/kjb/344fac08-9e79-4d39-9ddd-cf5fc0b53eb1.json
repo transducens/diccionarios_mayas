@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼajbʼani",
+  "entryWordDialect": null,
+  "altEntryWord": "Chi kʼajbʼani",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "kʼajbʼinnaq",
+  "altEntryWordDialect2": null,
+  "definition": "Escurrir, destilar",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "vi vi //Kʼajbʼan//",
+  "examples": [
+    {
+      "example_maya": "Jun kamixhej chi kʼajbʼan yaltuʼ, wet",
+      "example_spa": "Esa camisa que destila es mía",
+      "dialect": null
+    }
+  ],
+  "uuid": "344fac08-9e79-4d39-9ddd-cf5fc0b53eb1"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "Yaxmaqʼinaq",
+  "entryWordDialect": null,
+  "altEntryWord": "Yaxporinaq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Verde pálido",
+  "definitionDialect": "Spanish",
+  "additional_text": "Adj Chi yaxporeloq as Yax",
+  "examples": [
+    {
+      "example_maya": "Yaxporinaq yili no txowej max saʼ ix Malin ayin",
+      "example_spa": "La chamarra que me regaló María, es de color verde pálido",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yaxmaqʼinaq yili txʼan spanaq Tumaxh",
+      "example_spa": "El morral de Tomás es de color verde pálido",
+      "dialect": null
+    }
+  ],
+  "uuid": "bc4e52d0-10bd-4ac8-a5db-48ea26beac0f"
+}

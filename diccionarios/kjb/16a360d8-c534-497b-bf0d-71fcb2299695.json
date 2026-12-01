@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txax",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Teʼej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Conacaste",
+  "definitionDialect": "",
+  "additional_text": "sInv Intxax, teʼ s",
+  "examples": [
+    {
+      "example_maya": "Xiwil te txax yul jabʼ intxʼotxʼ",
+      "example_spa": "En mi terrenito hay muchos conacastes",
+      "dialect": null
+    }
+  ],
+  "uuid": "16a360d8-c534-497b-bf0d-71fcb2299695"
+}

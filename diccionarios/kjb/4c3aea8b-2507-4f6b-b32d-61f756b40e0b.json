@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzakʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Saltamontes Tipaches, chapas (juego)",
+  "definitionDialect": "Español",
+  "additional_text": "sInv Intzakʼ, noʼ PTS Tzakʼ",
+  "examples": [
+    {
+      "example_maya": "Xiwil no tzakʼ bʼay sat akʼal",
+      "example_spa": "En el llano hay muchos saltamontes",
+      "dialect": null
+    }
+  ],
+  "uuid": "4c3aea8b-2507-4f6b-b32d-61f756b40e0b"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xi",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Arco para tocar violín",
+  "definitionDialect": "general",
+  "additional_text": "SInv Inxi, noʼ Sinón Sqʼabʼ yolína st Xi",
+  "examples": [
+    {
+      "example_maya": "Max kʼaytoq te xi yet te yolín",
+      "example_spa": "El arco del violín se perdió",
+      "dialect": null
+    }
+  ],
+  "uuid": "9d6e1842-a6d4-4afa-b052-b212e7c206af"
+}

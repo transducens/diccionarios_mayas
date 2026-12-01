@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ajtxaj",
+  "entryWordDialect": null,
+  "altEntryWord": "Wajtxaj",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cofrade, sacerdote maya",
+  "definitionDialect": "General",
+  "additional_text": "sInv cham s Aj s Txaj",
+  "examples": [
+    {
+      "example_maya": "Cham inmam max bʼet cham qʼanjabʼ yetoq cham ajtxaj",
+      "example_spa": "Mi papá fue a hablar con el señor cofrade",
+      "dialect": null
+    }
+  ],
+  "uuid": "c9063735-e6ab-4cc6-b2c9-f560d2d196fa"
+}

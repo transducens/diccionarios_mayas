@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzilil",
+  "entryWordDialect": null,
+  "altEntryWord": "Pajkantzilil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Arbusto que tiene la fruta roja oscura",
+  "definitionDialect": "Spanish",
+  "additional_text": "s TP Tzil",
+  "examples": [
+    {
+      "example_maya": "Mayal xiq naq unin te pajkantzilil",
+      "example_spa": "El niño cortó el arbusto de fruta roja oscura",
+      "dialect": null
+    }
+  ],
+  "uuid": "775944ee-298e-4ce5-b52e-4666d68bfeb9"
+}

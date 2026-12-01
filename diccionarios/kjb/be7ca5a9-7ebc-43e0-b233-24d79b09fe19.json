@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼaqtaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Flaco, delgado",
+  "definitionDialect": "",
+  "additional_text": "Adj Bʼaqtaqil //Bʼaqtaq// s Bʼaq",
+  "examples": [
+    {
+      "example_maya": "Jun txʼitiʼ bʼaqtaq, am yuj max pixayi",
+      "example_spa": "Este perro está flaco por estar amarrado",
+      "dialect": null
+    }
+  ],
+  "uuid": "be7ca5a9-7ebc-43e0-b233-24d79b09fe19"
+}

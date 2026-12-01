@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaqtelaq",
+  "entryWordDialect": null,
+  "altEntryWord": "Inkaqtelaq, an",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Frijol colorado, ejote",
+  "definitionDialect": "es",
+  "additional_text": "sInv A Kaq",
+  "examples": [
+    {
+      "example_maya": "Kʼun staj an kaqtelaq",
+      "example_spa": "El frijol colorado se cuece rápido",
+      "dialect": null
+    }
+  ],
+  "uuid": "50028a1a-dc16-46ed-b0f6-42c77e320533"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "Ton",
+  "entryWordDialect": null,
+  "altEntryWord": "toji",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "tayxin",
+  "altEntryWordDialect2": null,
+  "definition": "Vamos",
+  "definitionDialect": "Spanish",
+  "additional_text": "vi Coment Imperativo irregular del vi \"toji\" vi vi Var toji Sinón jilkobʼa Sinón kaywaltu Var tayxin",
+  "examples": [
+    {
+      "example_maya": "Cha Xhimon ton konobʼ yekal",
+      "example_spa": "Simón, vamos al pueblo mañana",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ton wetoq",
+      "example_spa": "Vamos conmigo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ton xin",
+      "example_spa": "Vamos pues",
+      "dialect": null
+    }
+  ],
+  "uuid": "f516b8d3-e3b8-4b7a-9522-75d01e0e72b9"
+}

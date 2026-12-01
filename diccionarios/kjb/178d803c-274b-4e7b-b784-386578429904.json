@@ -1,0 +1,24 @@
+{
+  "entryWord": "Tʼubʼan",
+  "entryWordDialect": null,
+  "altEntryWord": "chintʼubʼbʼaʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "Tʼubʼkixhtaq",
+  "altEntryWordDialect2": null,
+  "definition": "Colgado de un lazo: racimo de mazorcas En forma de volcanes, polvo o granos; en mancuernas: muchas mazorcas",
+  "definitionDialect": "",
+  "additional_text": "P Chintʼubʼbʼaj, chi tʼubʼayi, chi aj tʼubʼanoq PPL PT Tʼubʼ",
+  "examples": [
+    {
+      "example_maya": "Ay oxebʼ tʼubʼan inchayom lokan ajoq",
+      "example_spa": "Tengo colgado tres racimos grandes de mazorcas",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ay oxebʼ tʼubʼan inchan lokan ajoq",
+      "example_spa": "Tengo colgado tres racimos grandes de mazorcas",
+      "dialect": "Sol"
+    }
+  ],
+  "uuid": "178d803c-274b-4e7b-b784-386578429904"
+}

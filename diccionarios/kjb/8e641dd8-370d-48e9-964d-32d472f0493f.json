@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xachteʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Inxachteʼ, teʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Qʼoqochej",
+  "altEntryWordDialect2": null,
+  "definition": "Horqueta, de horqueta, horcón",
+  "definitionDialect": "general",
+  "additional_text": "sc Sinón pt Xach s Teʼ",
+  "examples": [
+    {
+      "example_maya": "Naq Nikol max yiteq naq jun xachteʼ",
+      "example_spa": "Nicolás trajo un palo con horqueta",
+      "dialect": null
+    }
+  ],
+  "uuid": "8e641dd8-370d-48e9-964d-32d472f0493f"
+}

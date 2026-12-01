@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tuuch, tuch",
+  "entryWordDialect": null,
+  "altEntryWord": "kuch",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Palabra que se usa para arrear o llamar cerdos",
+  "definitionDialect": "General",
+  "additional_text": "Afc Var kuch",
+  "examples": [
+    {
+      "example_maya": "Tuuch, tuuch xhi ix Elen bʼay stxitam",
+      "example_spa": "Elena arrea a su cerdo para sacarlo",
+      "dialect": null
+    }
+  ],
+  "uuid": "79fd47f6-fec8-4de4-be9a-d50f0c74a822"
+}

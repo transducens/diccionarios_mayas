@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzinlabʼi",
+  "entryWordDialect": null,
+  "altEntryWord": "Chi tzinlabʼi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sonar con machete o hacha al cortar palos",
+  "definitionDialect": "",
+  "additional_text": "vI //Tzinlabʼ// PT Tzin",
+  "examples": [
+    {
+      "example_maya": "Ebʼ naq xiqom siʼ, toxa kʼal chi tzinlabʼi smachit ebʼ",
+      "example_spa": "Los leñadores suenan sus machetes",
+      "dialect": null
+    }
+  ],
+  "uuid": "1f47ae3c-7f21-459a-a21f-2f826a1c5553"
+}

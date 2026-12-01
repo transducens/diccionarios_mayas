@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kumare",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Comadre",
+  "definitionDialect": "es",
+  "additional_text": "sInv Inkumare, ix, xal",
+  "examples": [
+    {
+      "example_maya": "Oq toq wil ix inkumare",
+      "example_spa": "Voy a visitar a mi comadre",
+      "dialect": null
+    }
+  ],
+  "uuid": "b58ef27b-7c83-4be6-8a8a-3924ff1e65e9"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mojbʼeʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Contraer matrimonio Casarse Unirse",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "vt Chinmojbʼeʼ Var Mojbʼej (Eul)",
+  "examples": [
+    {
+      "example_maya": "Ayinti payxa max inmojbʼeʼ inbʼa yetoq wistil",
+      "example_spa": "Ya hace tiempo que me casé con mi mujer",
+      "dialect": null
+    }
+  ],
+  "uuid": "647cee4e-93d7-4224-8dad-1053fd173dbf"
+}

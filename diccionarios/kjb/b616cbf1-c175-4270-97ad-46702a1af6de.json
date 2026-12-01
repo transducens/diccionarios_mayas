@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼubʼejʼeloq kʼubʼeʼeloq",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Esconder",
+  "definitionDialect": "General",
+  "additional_text": "vt Chinkʼubʼejʼeloq, kʼubʼebʼilʼeloq P Kʼu",
+  "examples": [
+    {
+      "example_maya": "Achtiʼ, ¿tzet yuj max ʼakʼubʼejʼel inwonittiʼ?",
+      "example_spa": "Usted, ¿porqué me escondió el sombrero?",
+      "dialect": null
+    }
+  ],
+  "uuid": "b616cbf1-c175-4270-97ad-46702a1af6de"
+}

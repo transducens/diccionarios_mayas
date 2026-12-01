@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xayan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hueco, hoyo o cueva",
+  "definitionDialect": "General",
+  "additional_text": "P Chinxaybʼaj (chinxaybʼaʼ Sol) p Xay",
+  "examples": [
+    {
+      "example_maya": "Xayan yili syolanil swayubʼ no txitx",
+      "example_spa": "La cueva del conejo es grande",
+      "dialect": null
+    }
+  ],
+  "uuid": "e1cc6e46-bffb-4bb7-83d8-5ff58ff609c1"
+}

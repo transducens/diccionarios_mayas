@@ -1,0 +1,24 @@
+{
+  "entryWord": "Jichan",
+  "entryWordDialect": null,
+  "altEntryWord": "jichbʼaʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Seguro, correcto, directo Fe Recto: camino, límite o surcos Confianza",
+  "definitionDialect": "",
+  "additional_text": "p Sjichanil, jichbʼaj chi jichayi sInv Jichkʼulal",
+  "examples": [
+    {
+      "example_maya": "Palas, jichanmi chachmulnaj wetoq yekal?",
+      "example_spa": "Francisco ¿está seguro de trabajar mañana conmigo?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jichan kʼal atoj yul jun bʼetiʼ",
+      "example_spa": "Váyase recto en este camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "2112ab36-aa39-4dc9-893b-75cd8cf9fb3f"
+}

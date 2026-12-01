@@ -1,0 +1,19 @@
+{
+  "entryWord": "Isim",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Yisim",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Carnosidad que tiene el pavo en la pechuga",
+  "definitionDialect": "S.S.P.",
+  "additional_text": "(Eul) s Is",
+  "examples": [
+    {
+      "example_maya": "No mimeq ajtzokʼ kawal mimeq chi yun yisim noʼ",
+      "example_spa": "Los pavos grandes tienen mucha carnosidad en la pechuga",
+      "dialect": null
+    }
+  ],
+  "uuid": "c59022ca-8eba-4f25-9ad7-2b0ec860c913"
+}

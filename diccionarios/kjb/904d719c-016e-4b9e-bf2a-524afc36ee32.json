@@ -1,0 +1,19 @@
+{
+  "entryWord": "Weqʼeqʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Grito de gente o animal",
+  "definitionDialect": "Español",
+  "additional_text": "VAfc Chi weqʼeqʼi",
+  "examples": [
+    {
+      "example_maya": "Weqʼeqʼi yel yaw anima xol teʼ",
+      "example_spa": "En la montaña hay muchos gritos de personas",
+      "dialect": null
+    }
+  ],
+  "uuid": "904d719c-016e-4b9e-bf2a-524afc36ee32"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Maqbʼejal",
+  "entryWordDialect": null,
+  "altEntryWord": "Maqbʼej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Terreno municipal que se puede apropiar",
+  "definitionDialect": "Español",
+  "additional_text": "SSP P Maq",
+  "examples": [
+    {
+      "example_maya": "Bʼay yichkan, ayto txʼotxʼ maqbʼejal txʼotxʼ",
+      "example_spa": "En Ixcán, todavía hay terreno municipal que se puede apropiar",
+      "dialect": null
+    }
+  ],
+  "uuid": "e0f12fef-d480-4462-b838-637a27273790"
+}

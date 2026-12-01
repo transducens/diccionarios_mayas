@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kokʼaxneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Kokʼaxnej",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Descuartizar palos, piedras, etc",
+  "definitionDialect": "",
+  "additional_text": "vt Chinkokʼaxneʼ",
+  "examples": [
+    {
+      "example_maya": "Kokʼaxne aj jun jiqan swale jan uninitiʼ",
+      "example_spa": "Despedazá este pedazo de caña a estos niños",
+      "dialect": null
+    }
+  ],
+  "uuid": "78c50a81-b3ba-4058-a6fb-c48150d6db48"
+}

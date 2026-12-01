@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼux",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Musgo",
+  "definitionDialect": "General",
+  "additional_text": "sinv Inqʼux, an s Qʼux Akʼun (akʼum Sol)",
+  "examples": [
+    {
+      "example_maya": "Xiwil an qʼux yin jun te kʼolol",
+      "example_spa": "El palo negro tiene mucho musgo",
+      "dialect": null
+    }
+  ],
+  "uuid": "dc8bdb9c-2b81-4573-b3ac-25993ea7fe27"
+}

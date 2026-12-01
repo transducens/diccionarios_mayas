@@ -1,0 +1,19 @@
+{
+  "entryWord": "May",
+  "entryWordDialect": null,
+  "altEntryWord": "smay",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Espantarse o asustarse de algo Peligro Peligroso, poderoso o valoroso",
+  "definitionDialect": "",
+  "additional_text": "SSP Inmay Ay smay, ay smayil s May",
+  "examples": [
+    {
+      "example_maya": "No oq ay xolaq teʼ, ay smay noʼ",
+      "example_spa": "El coyote es un animal salvaje y peligroso",
+      "dialect": null
+    }
+  ],
+  "uuid": "b20cff2b-6b8d-4176-9426-de3c43fe03ba"
+}

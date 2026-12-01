@@ -1,0 +1,19 @@
+{
+  "entryWord": "Antej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chi wantej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chinʼantewi",
+  "altEntryWordDialect2": null,
+  "definition": "Curar",
+  "definitionDialect": "general",
+  "additional_text": "vt antebʼil //Ante// s An",
+  "examples": [
+    {
+      "example_maya": "Txo Matal antej naq onetiʼ, ta kʼamaq oq kam naq",
+      "example_spa": "Magdalena, tiene que curar a su hijo, si no se va a morir",
+      "dialect": "Eul."
+    }
+  ],
+  "uuid": "7ccbee40-246c-4a19-afce-dbef7523fa46"
+}

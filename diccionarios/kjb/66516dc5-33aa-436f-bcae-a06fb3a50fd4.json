@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼosan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Animal o persona con los dientes salidos",
+  "definitionDialect": "Spanish",
+  "additional_text": "p Kʼosan aj ye p Kʼos",
+  "examples": [
+    {
+      "example_maya": "Kʼosan elteq ye jun txʼituʼ",
+      "example_spa": "Ese perro tiene los dientes salidos",
+      "dialect": null
+    }
+  ],
+  "uuid": "66516dc5-33aa-436f-bcae-a06fb3a50fd4"
+}

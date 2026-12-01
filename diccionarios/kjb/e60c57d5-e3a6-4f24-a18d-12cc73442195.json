@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pospoy",
+  "entryWordDialect": null,
+  "altEntryWord": "pospoyej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pulmón, bofe",
+  "definitionDialect": "",
+  "additional_text": "sInv Inpospoy Mimanilej",
+  "examples": [
+    {
+      "example_maya": "No txʼiʼ max chi aytoq no spospoy no kamnaq kalnel",
+      "example_spa": "El perro se comió el pulmón de la oveja muerta",
+      "dialect": null
+    }
+  ],
+  "uuid": "e60c57d5-e3a6-4f24-a18d-12cc73442195"
+}

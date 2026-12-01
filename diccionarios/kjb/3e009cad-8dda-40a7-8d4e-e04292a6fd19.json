@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kajlobʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hogar, habitación, vivienda",
+  "definitionDialect": "General",
+  "additional_text": "sInv Inkajlobʼal T Kaj",
+  "examples": [
+    {
+      "example_maya": "Majinxa apnoq bʼay inkajlobʼal",
+      "example_spa": "Ya no llegó a mi hogar",
+      "dialect": null
+    }
+  ],
+  "uuid": "3e009cad-8dda-40a7-8d4e-e04292a6fd19"
+}

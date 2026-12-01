@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ayach, ayachtiʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Usted",
+  "definitionDialect": "",
+  "additional_text": "Pron Coment Pron independiente 2da persona singular",
+  "examples": [
+    {
+      "example_maya": "Ayachti maj ach bʼet siʼ ewi?",
+      "example_spa": "Usted no fue a traer leña ayer?",
+      "dialect": null
+    }
+  ],
+  "uuid": "07ac5433-c221-4fb6-b87a-654707de4220"
+}

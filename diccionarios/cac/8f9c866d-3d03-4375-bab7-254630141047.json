@@ -1,0 +1,23 @@
+{
+  "entryWord": "Mantzak",
+  "definition": "Todavía no",
+  "additional_text": "Adv R Neg Man",
+  "examples": [
+    {
+      "example_maya": "Mantzak hin ʼat mulnjel kʼikʼan",
+      "example_spa": "Todavía no me voy a trabajar mañana",
+      "dialect": null
+    },
+    {
+      "example_maya": "Mantzak hinwaʼi",
+      "example_spa": "Todavía no he comido",
+      "dialect": null
+    }
+  ],
+  "uuid": "8f9c866d-3d03-4375-bab7-254630141047",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

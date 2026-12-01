@@ -1,0 +1,19 @@
+{
+  "entryWord": "Turtun ekʼoq",
+  "entryWordDialect": null,
+  "altEntryWord": "turxi ekʼoq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Caminar solo",
+  "definitionDialect": "General",
+  "additional_text": "VIDir Chinturtun ekʼoq //Turtun// Var",
+  "examples": [
+    {
+      "example_maya": "Naq unin chi turtun ekʼ xol nabʼ",
+      "example_spa": "El niño anda sólo debajo de la lluvia",
+      "dialect": null
+    }
+  ],
+  "uuid": "057fbb31-dc39-4151-9c11-e217fc4ca6c7"
+}

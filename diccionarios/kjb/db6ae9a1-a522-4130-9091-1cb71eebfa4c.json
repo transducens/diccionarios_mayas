@@ -1,0 +1,19 @@
+{
+  "entryWord": "Anlom",
+  "entryWordDialect": null,
+  "altEntryWord": "Wanlom",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "cham, xal",
+  "altEntryWordDialect2": null,
+  "definition": "Médico, doctor, curandero",
+  "definitionDialect": "general",
+  "additional_text": "sInv s An",
+  "examples": [
+    {
+      "example_maya": "Max jay cham anlom bʼay konobʼ ewi",
+      "example_spa": "El médico vino ayer al pueblo",
+      "dialect": null
+    }
+  ],
+  "uuid": "db6ae9a1-a522-4130-9091-1cb71eebfa4c"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Loqan yeji",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Loqan yayji",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Muy alto",
+  "definitionDialect": "Español",
+  "additional_text": "P Chi ay loqanoq Véase",
+  "examples": [
+    {
+      "example_maya": "Ebʼ naq winaq kan stel, toxa kʼal loqan yej chi yun chi ok ebʼ yet ichamil",
+      "example_spa": "Los hombres muy altos cuando se envejecen se ponen jorobados",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "a0fc9ff5-cc68-4d55-b573-ecf5b4ca7dc4"
+}

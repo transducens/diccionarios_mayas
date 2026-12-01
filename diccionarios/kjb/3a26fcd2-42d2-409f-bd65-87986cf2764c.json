@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kukuy",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Inkukuy",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "noʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Luciérnaga Cocuyo",
+  "definitionDialect": "general",
+  "additional_text": "sInv",
+  "examples": [
+    {
+      "example_maya": "Xiwil no kukuy yet aqʼwalil",
+      "example_spa": "Muchas luciérnagas en la noche",
+      "dialect": null
+    }
+  ],
+  "uuid": "3a26fcd2-42d2-409f-bd65-87986cf2764c"
+}

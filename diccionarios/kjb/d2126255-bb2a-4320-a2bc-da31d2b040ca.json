@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txak",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Juego de andar a gatas",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "SInv Intxak PT Txak",
+  "examples": [
+    {
+      "example_maya": "Ebʼ naq unin lanan yaqʼonebʼ naq txak",
+      "example_spa": "Los niños están jugando a gatas",
+      "dialect": null
+    }
+  ],
+  "uuid": "d2126255-bb2a-4320-a2bc-da31d2b040ca"
+}

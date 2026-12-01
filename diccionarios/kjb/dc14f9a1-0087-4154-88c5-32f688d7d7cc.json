@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yetoq",
+  "entryWordDialect": null,
+  "altEntryWord": "Wetoq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Con",
+  "definitionDialect": "General",
+  "additional_text": "sR s",
+  "examples": [
+    {
+      "example_maya": "Max toj naq unin yetoq intxutx konobʼ",
+      "example_spa": "El niño se fue con mi mamá al pueblo",
+      "dialect": null
+    }
+  ],
+  "uuid": "dc14f9a1-0087-4154-88c5-32f688d7d7cc"
+}

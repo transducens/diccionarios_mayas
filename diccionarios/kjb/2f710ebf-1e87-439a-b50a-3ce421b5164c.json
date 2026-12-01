@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tolobʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tamal muy aguanoso",
+  "definitionDialect": "Spanish",
+  "additional_text": "sInv Intolobʼ, ixim",
+  "examples": [
+    {
+      "example_maya": "Masanil ixim txʼix tolobʼ max yun ixim",
+      "example_spa": "Todos los tamales están aguanosos",
+      "dialect": null
+    }
+  ],
+  "uuid": "2f710ebf-1e87-439a-b50a-3ce421b5164c"
+}

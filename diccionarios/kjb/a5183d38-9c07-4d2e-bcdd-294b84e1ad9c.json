@@ -1,0 +1,19 @@
+{
+  "entryWord": "Manjom",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Comprador",
+  "definitionDialect": "",
+  "additional_text": "sAl Inmanjom, naq, ix vI //Manj// TS Man",
+  "examples": [
+    {
+      "example_maya": "Bʼay txombʼal xiwil manjom",
+      "example_spa": "En el mercado hay muchos compradores",
+      "dialect": null
+    }
+  ],
+  "uuid": "a5183d38-9c07-4d2e-bcdd-294b84e1ad9c"
+}

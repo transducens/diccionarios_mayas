@@ -1,0 +1,23 @@
+{
+  "entryWord": "Noʼ",
+  "definition": "Animal",
+  "additional_text": "CLS RS Nokʼ",
+  "examples": [
+    {
+      "example_maya": "Tzkʼux no chitm ʼixm bʼuch",
+      "example_spa": "El coche come nixtamal",
+      "dialect": null
+    },
+    {
+      "example_maya": "No tzʼiʼ tzbʼey noʼ",
+      "example_spa": "El perro camina",
+      "dialect": null
+    }
+  ],
+  "uuid": "629c0c9f-48db-410e-b25e-4031888623cc",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

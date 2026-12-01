@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼeqmutzʼinaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Café obscuro, pardo",
+  "definitionDialect": "general",
+  "additional_text": "Adj l //Qʼeqmutzi// TP Qʼe",
+  "examples": [
+    {
+      "example_maya": "Qʼeqmutzʼinaq yili an swex naq Mekel",
+      "example_spa": "El pantalón de Miguel es color café obscuro",
+      "dialect": null
+    }
+  ],
+  "uuid": "716d8654-3e96-468f-834a-b92b210cb96a"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼalbʼawaʼ",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Lugar donde hay hoyos profundos",
+  "definitionDialect": "general",
+  "additional_text": "snp Txʼotxʼ Sinón Kʼobʼ r Bʼal",
+  "examples": [
+    {
+      "example_maya": "Txʼotxʼ bʼay bʼariyas, bʼalbʼawaʼ kʼal el txʼotxʼ",
+      "example_spa": "En algunos lugares de Barillas hay muchos hoyos profundos",
+      "dialect": null
+    }
+  ],
+  "uuid": "3c45c923-7085-462b-81aa-68c9768eef82"
+}

@@ -1,0 +1,18 @@
+{
+  "entryWord": "Halach",
+  "definition": "Cómo está? Bien, y usted?",
+  "additional_text": "Pron Y usted? R Pron Hach",
+  "examples": [
+    {
+      "example_maya": "Wachʼm hakʼojol? Wachʼ; halach?",
+      "example_spa": "Cómo está? Bien, y usted?",
+      "dialect": null
+    }
+  ],
+  "uuid": "93b2f4c4-50cf-4bc3-b859-9355ab9f5584",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

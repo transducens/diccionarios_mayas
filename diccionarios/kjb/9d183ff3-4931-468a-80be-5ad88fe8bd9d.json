@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kachʼobʼtanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Kachʼotaneʼ",
+  "altEntryWordDialect": "sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Masticar",
+  "definitionDialect": "",
+  "additional_text": "vt Kachʼobʼtanebʼil //Kachʼobʼtane// T Kachʼ",
+  "examples": [
+    {
+      "example_maya": "No kalnel chi kachʼobʼtanej no yan",
+      "example_spa": "La oveja mastica su comida",
+      "dialect": null
+    }
+  ],
+  "uuid": "9d183ff3-4931-468a-80be-5ad88fe8bd9d"
+}

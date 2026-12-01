@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ajtiʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Wajtiʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Intermediario que traduce y tiene influencias ante autoridades",
+  "definitionDialect": "General",
+  "additional_text": "sInv naq, cham s Aj s Ti",
+  "examples": [
+    {
+      "example_maya": "Naq Maltin max toj naq Chinabʼjul yetoq cham ajtiʼ",
+      "example_spa": "Martín se fue a Huehuetenango con el señor intermediario",
+      "dialect": null
+    }
+  ],
+  "uuid": "9650f5b5-895f-456e-93f4-0887c3127b6b"
+}

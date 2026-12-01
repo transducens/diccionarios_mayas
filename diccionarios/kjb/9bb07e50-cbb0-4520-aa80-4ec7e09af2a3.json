@@ -1,0 +1,19 @@
+{
+  "entryWord": "Taran yayji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Tarkixhtaq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Alto y gordo, persona Gordos",
+  "definitionDialect": "",
+  "additional_text": "P chi tarayi, chi el taranog P PPL Tar",
+  "examples": [
+    {
+      "example_maya": "Naq Luin toxa kʼal taran yayji naq",
+      "example_spa": "Pedro ya está muy alto y gordo",
+      "dialect": null
+    }
+  ],
+  "uuid": "9bb07e50-cbb0-4520-aa80-4ec7e09af2a3"
+}

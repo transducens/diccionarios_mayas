@@ -1,0 +1,19 @@
+{
+  "entryWord": "Choyan",
+  "entryWordDialect": null,
+  "altEntryWord": "choybʼaj",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "choybʼaʼ",
+  "altEntryWordDialect2": "Sol",
+  "definition": "Flojo",
+  "definitionDialect": "General",
+  "additional_text": "P Schoyanil, chi choyayi, chi choyanbʼi, P Choy",
+  "examples": [
+    {
+      "example_maya": "Choyan max yun spixon naq te skoral kalnel",
+      "example_spa": "El amarró flojo el corral de las ovejas",
+      "dialect": null
+    }
+  ],
+  "uuid": "3f1800bd-c94a-4d44-8bae-eaa62b05e039"
+}

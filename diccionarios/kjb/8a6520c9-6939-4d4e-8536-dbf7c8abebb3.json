@@ -1,0 +1,19 @@
+{
+  "entryWord": "Choyloneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Aflojar",
+  "definitionDialect": "general",
+  "additional_text": "vt Chinchoyloneʼ",
+  "examples": [
+    {
+      "example_maya": "Naq Luin max choylone naq yoyal te naʼ",
+      "example_spa": "Pedro aflojó el horcón de la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "8a6520c9-6939-4d4e-8536-dbf7c8abebb3"
+}

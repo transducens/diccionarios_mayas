@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jotzotzi",
+  "entryWordDialect": null,
+  "altEntryWord": "Chi jotzotzi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ser muy pinto Ser suave y brillante como seda",
+  "definitionDialect": "general",
+  "additional_text": "vAfec",
+  "examples": [
+    {
+      "example_maya": "Toxa kʼal chi jostzotzi yul sat an skol ix Matal",
+      "example_spa": "El güipil de Magdalena es pinto y brillante",
+      "dialect": null
+    }
+  ],
+  "uuid": "83daa1db-2c81-4c46-8af4-5f8e18f55268"
+}

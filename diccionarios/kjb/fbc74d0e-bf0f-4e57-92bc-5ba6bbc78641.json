@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aaa",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Partícula que indica admiración",
+  "definitionDialect": "",
+  "additional_text": "Adm",
+  "examples": [
+    {
+      "example_maya": "Aaa, abʼtonwal yok xalin toq wal wojtaq",
+      "example_spa": "Ah! oí pues, encambio yo no sé nada",
+      "dialect": null
+    }
+  ],
+  "uuid": "fbc74d0e-bf0f-4e57-92bc-5ba6bbc78641"
+}

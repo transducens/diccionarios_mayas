@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xoqʼsat",
+  "entryWordDialect": null,
+  "altEntryWord": "Xop sat",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Puches: pluma que tiene la gallina en la cara",
+  "definitionDialect": "General",
+  "additional_text": "sCl Var P Xoqʼ",
+  "examples": [
+    {
+      "example_maya": "Max inman jun no inxoqʼsat kaxhlan",
+      "example_spa": "Yo compré una gallina que tiene plumas en los oídos",
+      "dialect": null
+    }
+  ],
+  "uuid": "ae0188b3-0f95-4dc9-9620-67657d7944a0"
+}

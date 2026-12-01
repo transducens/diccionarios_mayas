@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼatej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Llamar a las ovejas",
+  "definitionDialect": "",
+  "additional_text": "vt Batebʼil, chinbʼatewi Sinón Oqʼtej",
+  "examples": [
+    {
+      "example_maya": "Bʼatej no kalnel lanan kʼaytoq noʼ",
+      "example_spa": "Llamá a la oveja que se está perdiendo",
+      "dialect": null
+    }
+  ],
+  "uuid": "de81a7ec-518f-4ed7-9b42-36b4d8d4b7dd"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Majanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Majane",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Arrendar terreno Prestar Alquilar",
+  "definitionDialect": "",
+  "additional_text": "vt Chinmajanwi, majanebʼil Txo T Neg Maj",
+  "examples": [
+    {
+      "example_maya": "Xhuwin oq inmajanej oyebʼoq abʼaso",
+      "example_spa": "Juana, prestame cinco de tus vasos",
+      "dialect": null
+    }
+  ],
+  "uuid": "c5ad15eb-f421-4537-87a3-f0737977ccf0"
+}

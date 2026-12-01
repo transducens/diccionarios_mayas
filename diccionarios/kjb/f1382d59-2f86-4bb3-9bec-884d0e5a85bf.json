@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tolabʼi, tol abʼi",
+  "entryWordDialect": null,
+  "altEntryWord": "xhabʼi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "xhi abʼi",
+  "altEntryWordDialect2": null,
+  "definition": "Dicen, dice",
+  "definitionDialect": "Spanish",
+  "additional_text": "Sinón xhabʼi, xhi abʼi",
+  "examples": [
+    {
+      "example_maya": "Tolabʼ max kam cham Luin Xhi",
+      "example_spa": "Dicen que ya se murió don Pedro",
+      "dialect": null
+    }
+  ],
+  "uuid": "f1382d59-2f86-4bb3-9bec-884d0e5a85bf"
+}

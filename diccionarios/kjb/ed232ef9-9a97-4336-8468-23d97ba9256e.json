@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzeyej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Tzeyeʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Reírse de alguna persona",
+  "definitionDialect": "",
+  "additional_text": "VT Chintzeyej, tzeyebʼil, tzeyoj //Tzeye// s Tze",
+  "examples": [
+    {
+      "example_maya": "Malin, ¿mak chatzeyej?",
+      "example_spa": "María ¿de quién te estás riendo?",
+      "dialect": null
+    }
+  ],
+  "uuid": "ed232ef9-9a97-4336-8468-23d97ba9256e"
+}

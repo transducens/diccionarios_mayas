@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lipan",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "aman kʼuan",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rápido al caminar",
+  "definitionDialect": "general",
+  "additional_text": "Part Var PT Lip",
+  "examples": [
+    {
+      "example_maya": "Jun chejti kawal lipan bʼeyi",
+      "example_spa": "Esta bestia camina muy rápido",
+      "dialect": null
+    }
+  ],
+  "uuid": "3e3501f8-a0a2-4957-9765-105c98af14c4"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txel",
+  "entryWordDialect": null,
+  "altEntryWord": "¿Maqtxel?",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": "maktxel?",
+  "altEntryWordDialect2": null,
+  "definition": "¿Quién?",
+  "definitionDialect": "",
+  "additional_text": "Part PAI",
+  "examples": [
+    {
+      "example_maya": "¿Maktxel max kami?",
+      "example_spa": "¿Quién se murió?",
+      "dialect": null
+    }
+  ],
+  "uuid": "fb2d2342-54ce-4f5b-b46c-18bf5696f593"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Samil aqanej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Planta del pie, tarso",
+  "definitionDialect": "",
+  "additional_text": "sds Samil waqan s Sam s Aqan",
+  "examples": [
+    {
+      "example_maya": "Max yasji samil yaqan naq unin yuj jun teʼ",
+      "example_spa": "El niño se lastimó la planta del pie con un palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "cfcad33c-cb6f-4ebf-8942-d1fc9bbf83ec"
+}

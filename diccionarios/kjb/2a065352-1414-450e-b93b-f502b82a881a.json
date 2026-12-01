@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aejtaq",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Aʼejtaq",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Jugoso y desabrido Aguanoso",
+  "definitionDialect": "Spanish",
+  "additional_text": "Adj Var",
+  "examples": [
+    {
+      "example_maya": "Tal tol mimam ej chi aytoq xol ixim txʼix, aejtaq chi yuntoq ixim",
+      "example_spa": "Cuando se echa agua en los tamales salen aguados",
+      "dialect": null
+    }
+  ],
+  "uuid": "2a065352-1414-450e-b93b-f502b82a881a"
+}

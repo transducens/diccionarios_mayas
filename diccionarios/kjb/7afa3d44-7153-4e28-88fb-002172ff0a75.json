@@ -1,0 +1,29 @@
+{
+  "entryWord": "Xibʼkixtaq",
+  "entryWordDialect": null,
+  "altEntryWord": "Kawxibʼinaq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Apretadas muchas cosas dentro de algo Bien apretado Hinchada: parte del cuerpo Escondido en un rincón: persona o animal Entrar en un hoyito muy cerrado",
+  "definitionDialect": "general",
+  "additional_text": "ppl PDir Xibʼan PDir Xibʼ",
+  "examples": [
+    {
+      "example_maya": "Xibʼkixtaq row Xibʼan ajoq",
+      "example_spa": "Hinchada: parte del cuerpo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Xibʼan oktoq",
+      "example_spa": "Escondido en un rincón: persona o animal",
+      "dialect": "Sol."
+    },
+    {
+      "example_maya": "Chi toj xibʼnajoq",
+      "example_spa": "Entrar en un hoyito muy cerrado",
+      "dialect": "Eul."
+    }
+  ],
+  "uuid": "7afa3d44-7153-4e28-88fb-002172ff0a75"
+}

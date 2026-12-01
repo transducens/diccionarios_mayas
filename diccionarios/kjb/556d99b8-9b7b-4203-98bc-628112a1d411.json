@@ -1,0 +1,19 @@
+{
+  "entryWord": "Waxaq el",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ocho veces",
+  "definitionDialect": "Spanish",
+  "additional_text": "NúmDist N //Waxaq// s Wax",
+  "examples": [
+    {
+      "example_maya": "Waxaq el max waqʼ iqoj chʼen",
+      "example_spa": "Acarré piedras ocho veces",
+      "dialect": null
+    }
+  ],
+  "uuid": "556d99b8-9b7b-4203-98bc-628112a1d411"
+}

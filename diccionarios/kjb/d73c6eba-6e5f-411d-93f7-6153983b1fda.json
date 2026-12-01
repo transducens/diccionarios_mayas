@@ -1,0 +1,19 @@
+{
+  "entryWord": "Choyayi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Aflojarse",
+  "definitionDialect": "General",
+  "additional_text": "vi Chi choyayi vi //Choyay// P Choy",
+  "examples": [
+    {
+      "example_maya": "Max choyay sti skoral no kalnel bʼay max sjot no txʼi",
+      "example_spa": "La puerta del corral de las ovejas por donde escarbó el perro se aflojó",
+      "dialect": null
+    }
+  ],
+  "uuid": "d73c6eba-6e5f-411d-93f7-6153983b1fda"
+}

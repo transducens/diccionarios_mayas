@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ajan chʼibʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Akʼun",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "akʼum",
+  "altEntryWordDialect2": "Sol",
+  "definition": "Clase de pacaya",
+  "definitionDialect": "Spanish",
+  "additional_text": "SC Wajan chʼibʼ, an",
+  "examples": [
+    {
+      "example_maya": "Ajan chʼibʼ max kochi yet chuman",
+      "example_spa": "En el almuerzo comimos esta clase de pacaya",
+      "dialect": null
+    }
+  ],
+  "uuid": "020b58ee-82f9-4fea-92e1-e2e22255e37d"
+}

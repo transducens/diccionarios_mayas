@@ -1,0 +1,24 @@
+{
+  "entryWord": "Joqan",
+  "entryWordDialect": null,
+  "altEntryWord": "joqbʼaj",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "joqbʼaʼ",
+  "altEntryWordDialect2": "Sol",
+  "definition": "Largo: lazo o ropa Larga como ropa, neblina baja",
+  "definitionDialect": "general",
+  "additional_text": "P Sjoqanil, (Sol) chi joqayi, chi joqanbʼi PD Sinón jutxan (Eul) P Joq",
+  "examples": [
+    {
+      "example_maya": "Joqan yaqan an inwex max inmanaʼ",
+      "example_spa": "El pantalón que compré, me queda largo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Joqan ayoq",
+      "example_spa": "Larga como ropa, neblina baja",
+      "dialect": null
+    }
+  ],
+  "uuid": "6b42c92a-136e-4bd0-b41b-261602ce6a4f"
+}

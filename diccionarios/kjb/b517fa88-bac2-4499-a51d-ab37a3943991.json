@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼibʼsat",
+  "entryWordDialect": null,
+  "altEntryWord": "Intzʼibʼsat",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Tzʼibʼnal",
+  "altEntryWordDialect2": null,
+  "definition": "Maíz pinto",
+  "definitionDialect": "S.M.S.",
+  "additional_text": "SMS xim ixim Var STI Tzʼibʼ s Sat",
+  "examples": [
+    {
+      "example_maya": "Ay ixim tzʼibʼsat chi txonlay txombʼal",
+      "example_spa": "En el mercado venden maíz pinto",
+      "dialect": null
+    }
+  ],
+  "uuid": "b517fa88-bac2-4499-a51d-ab37a3943991"
+}

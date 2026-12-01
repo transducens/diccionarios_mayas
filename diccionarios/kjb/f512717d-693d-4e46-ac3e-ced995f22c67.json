@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼilistaneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cosquillar hacer cosquillas",
+  "definitionDialect": "General",
+  "additional_text": "vT Var Kʼilistenej (Eul)",
+  "examples": [
+    {
+      "example_maya": "Manchaq inakʼilistaneʼ, tol ijan chinkam yuj",
+      "example_spa": "No me haga cosquillas, siento que me muero",
+      "dialect": null
+    }
+  ],
+  "uuid": "f512717d-693d-4e46-ac3e-ced995f22c67"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Uqel",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "uqel",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Siete veces",
+  "definitionDialect": "General",
+  "additional_text": "NumDistr Var uqel (Sol) Num Uq (Eul)",
+  "examples": [
+    {
+      "example_maya": "Uqel max inbʼet siʼ",
+      "example_spa": "Fui a traer leña siete veces",
+      "dialect": null
+    }
+  ],
+  "uuid": "e37ae571-f0e3-479a-9bcd-a7107091d657"
+}

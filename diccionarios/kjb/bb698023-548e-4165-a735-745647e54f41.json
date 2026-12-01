@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kalil",
+  "entryWordDialect": null,
+  "altEntryWord": "skalil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Agua fría que se echa a líquidos calientes para enfriarlos Argamasa",
+  "definitionDialect": "General",
+  "additional_text": "ssp T Kal",
+  "examples": [
+    {
+      "example_maya": "Malin, iteq skalil jukʼaʼ",
+      "example_spa": "María, tráeme agua fría para la bebida",
+      "dialect": null
+    }
+  ],
+  "uuid": "bb698023-548e-4165-a735-745647e54f41"
+}

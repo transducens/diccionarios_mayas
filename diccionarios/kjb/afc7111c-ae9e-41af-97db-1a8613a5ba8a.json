@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tojlonej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chintojlonewi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "tojlonebʼil",
+  "altEntryWordDialect2": null,
+  "definition": "Enderezar una cosa Pagar",
+  "definitionDialect": "General",
+  "additional_text": "vt Chintojlonewi, tojlonebʼil t //Tojlone// si Toj",
+  "examples": [
+    {
+      "example_maya": "Ix Axhul max tojlonej ix an is",
+      "example_spa": "Angelina pagó las papas",
+      "dialect": null
+    }
+  ],
+  "uuid": "afc7111c-ae9e-41af-97db-1a8613a5ba8a"
+}

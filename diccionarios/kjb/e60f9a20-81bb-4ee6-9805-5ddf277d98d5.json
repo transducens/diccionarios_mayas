@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chʼuchoj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Avispa roja",
+  "definitionDialect": "General",
+  "additional_text": "sInv Inchʼuchoj, noʼ",
+  "examples": [
+    {
+      "example_maya": "Xolaq chʼim xiwil no chʼuchoj",
+      "example_spa": "En el pajonal hay muchas avispas rojas",
+      "dialect": "Eul."
+    }
+  ],
+  "uuid": "e60f9a20-81bb-4ee6-9805-5ddf277d98d5"
+}

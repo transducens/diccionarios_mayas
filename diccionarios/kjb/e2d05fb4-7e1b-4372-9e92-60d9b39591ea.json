@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼisisi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar bien contado",
+  "definitionDialect": "General",
+  "additional_text": "vAfec t Bʼis",
+  "examples": [
+    {
+      "example_maya": "Bʼisi max yun skan chʼen tumin ayin yuj ebʼ naq",
+      "example_spa": "Ellas me dejaron bien contado el dinero",
+      "dialect": null
+    }
+  ],
+  "uuid": "e2d05fb4-7e1b-4372-9e92-60d9b39591ea"
+}

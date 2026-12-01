@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼelbʼal, bʼelbʼalej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "iqbʼal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cacaste Carreta de mano Redes o costales",
+  "definitionDialect": "general",
+  "additional_text": "SInstr Inbʼelbʼal, txʼan, no var pa SI Bʼel",
+  "examples": [
+    {
+      "example_maya": "Mayal nikʼchaj txʼan inbʼelbʼal nal",
+      "example_spa": "Mi red para acarrear mazorcas se rompió",
+      "dialect": null
+    }
+  ],
+  "uuid": "ec7973c0-4d0e-486a-bed2-edb59b822e14"
+}

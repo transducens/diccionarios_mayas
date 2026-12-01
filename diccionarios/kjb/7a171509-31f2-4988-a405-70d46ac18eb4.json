@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzokʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Tzokʼbʼal chʼen",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Chʼen",
+  "altEntryWordDialect2": null,
+  "definition": "Hacha pequeña, hachuela",
+  "definitionDialect": "General",
+  "additional_text": "sInstrS PT s",
+  "examples": [
+    {
+      "example_maya": "Cham Palas, max sman cham jun stzokʼbʼal chʼen",
+      "example_spa": "El señor Francisco compró una hachuela para tallar piedra",
+      "dialect": null
+    }
+  ],
+  "uuid": "7a171509-31f2-4988-a405-70d46ac18eb4"
+}

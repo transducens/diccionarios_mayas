@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chikay",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Abuela (se dice como saludo de respeto) Esta palabra se usa también para invocar a algún personaje de la naturaleza, como la luna, a una imagen o nuestro primeros abuelos",
+  "definitionDialect": "",
+  "additional_text": "voc Coment",
+  "examples": [
+    {
+      "example_maya": "Kaywaltu xin chikay",
+      "example_spa": "Adiós abuelita",
+      "dialect": null
+    }
+  ],
+  "uuid": "273b2dff-d885-4f3f-8ad8-8b72cf3b6102"
+}

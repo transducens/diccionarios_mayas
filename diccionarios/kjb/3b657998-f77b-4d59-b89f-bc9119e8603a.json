@@ -1,0 +1,24 @@
+{
+  "entryWord": "Alji unin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Navidad, Nochebuena Día o momento del nacimiento de un niño",
+  "definitionDialect": "",
+  "additional_text": "A Al s Un",
+  "examples": [
+    {
+      "example_maya": "Yet chi alji unin masanil anima chi jatnej stxʼix",
+      "example_spa": "Para la navidad toda la gente hace tamales",
+      "dialect": "Eul"
+    },
+    {
+      "example_maya": "Yet chi alji unin masanil anima chi sjatne stxʼix",
+      "example_spa": "Para la navidad toda la gente hace tamales",
+      "dialect": "Sol"
+    }
+  ],
+  "uuid": "3b657998-f77b-4d59-b89f-bc9119e8603a"
+}

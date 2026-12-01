@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼibʼej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Tzʼibʼejteq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Escribir, apuntar Apuntar, escribir, dejar escrito algo Escribir algo a alguien",
+  "definitionDialect": "General",
+  "additional_text": "vt Chintzʼibʼej, tzʼibʼebʼil, tzʼibʼoj VTDir Tzʼibʼej kan ayoq VTDir //Tzʼibʼe// STI Tzʼibʼ",
+  "examples": [
+    {
+      "example_maya": "Oq intzʼibʼej jun wun",
+      "example_spa": "Escribiré una carta",
+      "dialect": null
+    }
+  ],
+  "uuid": "bf57e440-36c2-41cc-ae83-7a394330fb47"
+}

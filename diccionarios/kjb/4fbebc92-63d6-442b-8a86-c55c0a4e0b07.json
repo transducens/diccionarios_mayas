@@ -1,0 +1,19 @@
+{
+  "entryWord": "Cheqom anima",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Jefe, encargado",
+  "definitionDialect": "",
+  "additional_text": "sAgen Cham, naq, ix, xal",
+  "examples": [
+    {
+      "example_maya": "Cham Maltixh cheqom anima cham yin mulnajil bʼay ay qʼin",
+      "example_spa": "Don Baltazar es el encargado de controlar a la gente que trabaja en la fiesta",
+      "dialect": null
+    }
+  ],
+  "uuid": "4fbebc92-63d6-442b-8a86-c55c0a4e0b07"
+}

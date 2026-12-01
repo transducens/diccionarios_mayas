@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jetʼlabʼi toji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ir caminando con pasos largos",
+  "definitionDialect": "General",
+  "additional_text": "VID Chintoj jetʼlabʼoq //Jetʼlab// I Var",
+  "examples": [
+    {
+      "example_maya": "Naq Lukaxh toxa kʼal jetʼlabʼi stoj naq",
+      "example_spa": "Lucas camina con pasos largos",
+      "dialect": null
+    }
+  ],
+  "uuid": "fe832f6f-e714-412c-a900-7fb1e405eb96"
+}

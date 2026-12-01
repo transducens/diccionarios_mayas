@@ -1,0 +1,19 @@
+{
+  "entryWord": "Wotxotxi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar ampollado por trabajo o quemadura Guardar",
+  "definitionDialect": "general",
+  "additional_text": "vAfc Chi wotxotxi P Wotx",
+  "examples": [
+    {
+      "example_maya": "Toxa kʼal chi wotxotxi sqʼabʼ naq bʼay max tzʼatoq",
+      "example_spa": "La mano de él está muy ampollada por la quemadura",
+      "dialect": null
+    }
+  ],
+  "uuid": "cdcbfd73-e765-41d9-9ec5-7e3df328eb62"
+}

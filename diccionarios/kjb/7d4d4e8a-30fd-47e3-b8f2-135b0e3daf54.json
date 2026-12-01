@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kichichi",
+  "entryWordDialect": null,
+  "altEntryWord": "Chi kichichi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "kiwiwi",
+  "altEntryWordDialect2": null,
+  "definition": "Ser muy resbaloso Poner y quitar ropa rápidamente",
+  "definitionDialect": "Spanish",
+  "additional_text": "vAfec var Kich",
+  "examples": [
+    {
+      "example_maya": "Te qʼajaʼ Toxa kʼal chi kichichi sat te yuj tzʼotzʼew",
+      "example_spa": "El puente está muy resbaloso por el lodo",
+      "dialect": null
+    }
+  ],
+  "uuid": "7d4d4e8a-30fd-47e3-b8f2-135b0e3daf54"
+}

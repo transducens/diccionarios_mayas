@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mubʼne",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Mubʼnej",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sahumar",
+  "definitionDialect": "general",
+  "additional_text": "vt Chinmubʼnewi, mubʼnebʼil",
+  "examples": [
+    {
+      "example_maya": "Naq yalusel cham alkal txaj, chi smubʼne naq bʼay chi txjli cham",
+      "example_spa": "El mandadero del alcalde de cofradía está ahumado el lugar donde reza el alcalde",
+      "dialect": null
+    }
+  ],
+  "uuid": "a1bb2668-fedf-47e4-8e1f-1739225c7f65"
+}

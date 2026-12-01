@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jel-labʼi yaqan",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Llevar el paso los caballos al caminar",
+  "definitionDialect": "General",
+  "additional_text": "p vi //Jel-labʼ//",
+  "examples": [
+    {
+      "example_maya": "Toxa kʼal chi jel-labʼi yaqan no chej sbʼeyi",
+      "example_spa": "Los caballos llevan el paso al caminar",
+      "dialect": null
+    }
+  ],
+  "uuid": "326a0c60-1dec-4595-be0c-ecd563a18a88"
+}

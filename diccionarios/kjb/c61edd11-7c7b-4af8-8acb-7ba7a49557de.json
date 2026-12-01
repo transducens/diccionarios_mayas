@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xubʼlan",
+  "entryWordDialect": null,
+  "altEntryWord": "Xhutʼlan",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Silbar",
+  "definitionDialect": "general",
+  "additional_text": "vi Chinxubʼli Sinón Uxhlan (Eul) i //Xubʼl//",
+  "examples": [
+    {
+      "example_maya": "Lanan sxubʼli naq unin",
+      "example_spa": "El niño está silbando",
+      "dialect": null
+    }
+  ],
+  "uuid": "c61edd11-7c7b-4af8-8acb-7ba7a49557de"
+}

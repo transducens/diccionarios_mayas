@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ipnej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Ipneʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Meterse a la fuerza en un lugar Empujar con fuerza",
+  "definitionDialect": "General",
+  "additional_text": "vt Chi wipnej, ipnej oktoq abʼa t //Ipne// s Ip",
+  "examples": [
+    {
+      "example_maya": "Ipnej oktoq abʼa nan xol ebʼ animatuʼ",
+      "example_spa": "Metéte a la fuerza entre la gente",
+      "dialect": null
+    }
+  ],
+  "uuid": "4dc5fcc1-2de6-4c51-b365-b7a2c0f80d9d"
+}

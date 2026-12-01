@@ -1,0 +1,19 @@
+{
+  "entryWord": "Wechenaq",
+  "entryWordDialect": null,
+  "altEntryWord": "Saqwechenaq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Yaxwechenaq",
+  "altEntryWordDialect2": null,
+  "definition": "de color gris Gris pálido, canoso Gris",
+  "definitionDialect": "General",
+  "additional_text": "ppc ppc ppc",
+  "examples": [
+    {
+      "example_maya": "Ay jun inkalnel yaxwechinaq yili",
+      "example_spa": "Tengo una oveja de color gris",
+      "dialect": null
+    }
+  ],
+  "uuid": "7d80bea2-4452-4387-8008-be2cf8a56f98"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼitnej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Bʼitneʼ",
+  "altEntryWordDialect": "sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cantar mencionando a alguien",
+  "definitionDialect": "general",
+  "additional_text": "vt Chinbʼitnej vt //Bʼitne// s Bʼit",
+  "examples": [
+    {
+      "example_maya": "Ix unin chi bʼitnej ix smam yuj max toj cham konobʼ",
+      "example_spa": "La niña canta mencionando a su papá, porque se fue al pueblo",
+      "dialect": null
+    }
+  ],
+  "uuid": "116e4224-d10f-4ecc-b6a7-610bd7967b2d"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Enan yeji",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Enan yayji",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Persona mal vestida, espantapájaros",
+  "definitionDialect": "General",
+  "additional_text": "P Chi wenbʼaʼ, chi enayi, chi ok enanoq var P En",
+  "examples": [
+    {
+      "example_maya": "Ay chʼan jun ix unin enan yej yul bʼe may aqʼwalil",
+      "example_spa": "Anoche estaba parada una niña en el camino como un espantapájaros",
+      "dialect": null
+    }
+  ],
+  "uuid": "90fc29fc-fa13-4d11-8619-4e542e795cdc"
+}

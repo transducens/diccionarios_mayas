@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼewux",
+  "entryWordDialect": null,
+  "altEntryWord": "Inqʼewux",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "xim",
+  "altEntryWordDialect2": null,
+  "definition": "Tortilla gruesa, pixtón, mamela",
+  "definitionDialect": "",
+  "additional_text": "sInv var pixhton s Qʼewux Patej, ixim, loj",
+  "examples": [
+    {
+      "example_maya": "Ix unin chi yaktoq ix sqʼewux xol qʼaqʼ",
+      "example_spa": "La niña está haciendo tortillas gruesas entre el fuego",
+      "dialect": null
+    }
+  ],
+  "uuid": "842f5d35-c4c0-4c90-9ec9-4723259a7033"
+}

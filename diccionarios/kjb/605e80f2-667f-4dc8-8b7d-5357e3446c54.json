@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xokbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Lazo para lazar animales",
+  "definitionDialect": "",
+  "additional_text": "sInstr Inxokbʼal, Txʼan, noʼ PTS Xok",
+  "examples": [
+    {
+      "example_maya": "Naq Matin max yiteq naq jun inxokbʼal noʼ",
+      "example_spa": "Mateo me trajo un lazo para lazar",
+      "dialect": null
+    }
+  ],
+  "uuid": "605e80f2-667f-4dc8-8b7d-5357e3446c54"
+}

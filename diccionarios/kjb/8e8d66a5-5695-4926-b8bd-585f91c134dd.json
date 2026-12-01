@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yaxkawej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Agua de masa, refresco, pozol",
+  "definitionDialect": "Spanish",
+  "additional_text": "sms yaxkawej, ixim -xim as Yax a Kaw",
+  "examples": [
+    {
+      "example_maya": "Ix katal max yukʼ ix jabʼ ixim yaxkawej",
+      "example_spa": "Catarina tomó un poco de agua de masa",
+      "dialect": null
+    }
+  ],
+  "uuid": "8e8d66a5-5695-4926-b8bd-585f91c134dd"
+}

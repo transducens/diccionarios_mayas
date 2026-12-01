@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ispayi",
+  "entryWordDialect": null,
+  "altEntryWord": "Chi ispay",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Aburrirse",
+  "definitionDialect": "V.I.",
+  "additional_text": "VID Chi ispay ajoq Aburrirse s Is",
+  "examples": [
+    {
+      "example_maya": "Chi ispay jay chotan yul chʼen chʼen",
+      "example_spa": "Nos aburrimos de estar sentados en la camioneta",
+      "dialect": null
+    }
+  ],
+  "uuid": "538257f1-a6a6-4aa9-b9ab-b783b9edf70b"
+}

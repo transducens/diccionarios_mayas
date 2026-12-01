@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tasan elteq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Salida la lengua",
+  "definitionDialect": "",
+  "additional_text": "PDir Chintasbʼaj elteq (chintasbʼa elteq, Sol) PT Tas",
+  "examples": [
+    {
+      "example_maya": "Tasan elteq yaqʼ no txʼiʼ",
+      "example_spa": "El perro tiene la lengua salida",
+      "dialect": null
+    }
+  ],
+  "uuid": "81a2fce8-236c-4f48-ad56-b62dc8865af7"
+}

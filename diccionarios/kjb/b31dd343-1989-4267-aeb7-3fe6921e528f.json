@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chulubʼlaq",
+  "entryWordDialect": null,
+  "altEntryWord": "Txʼotxʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Lugar poblado de palo jiote",
+  "definitionDialect": "General",
+  "additional_text": "Topón T Chul",
+  "examples": [
+    {
+      "example_maya": "Ay jun intxʼotxʼ max inmanaʼ, chulubʼlaq kʼal eloq",
+      "example_spa": "Compré un terreno que está poblado de palo jiote",
+      "dialect": null
+    }
+  ],
+  "uuid": "b31dd343-1989-4267-aeb7-3fe6921e528f"
+}

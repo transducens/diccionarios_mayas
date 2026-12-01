@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pon",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Jocote",
+  "definitionDialect": "",
+  "additional_text": "sInv Inpon, teʼ s Pon Lo bʼejal sat teʼ",
+  "examples": [
+    {
+      "example_maya": "Xiwil te pon chi txonlay txonbʼal",
+      "example_spa": "En el mercado venden mucho jocote",
+      "dialect": null
+    }
+  ],
+  "uuid": "809e83fc-4349-4a3e-adf9-7a0a3fcb4d2b"
+}

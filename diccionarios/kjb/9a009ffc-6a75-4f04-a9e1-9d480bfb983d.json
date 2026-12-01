@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼayojbʼail",
+  "entryWordDialect": null,
+  "altEntryWord": "Inkʼayojbʼail",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pérdida de dinero o tiempo",
+  "definitionDialect": "Spanish",
+  "additional_text": "sInv VT Kʼay SR Bʼa",
+  "examples": [
+    {
+      "example_maya": "Kabʼxa kʼu chinbʼet kʼal konobʼ, kʼayojbʼail kʼal wet",
+      "example_spa": "Ya van dos días que voy al pueblo, sólo es pérdida de tiempo",
+      "dialect": null
+    }
+  ],
+  "uuid": "9a009ffc-6a75-4f04-a9e1-9d480bfb983d"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼatzʼojbʼail",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pérdida de tiempo",
+  "definitionDialect": "",
+  "additional_text": "sv s Bʼatzʼ",
+  "examples": [
+    {
+      "example_maya": "Max bʼet wil ix Malin kʼam ekʼ ix, bʼatzʼoj bʼail kʼal wet",
+      "example_spa": "María no está, es pérdida de tiempo ir a buscarla",
+      "dialect": null
+    }
+  ],
+  "uuid": "235d56c1-1739-4b37-a2f0-50f0443e1403"
+}

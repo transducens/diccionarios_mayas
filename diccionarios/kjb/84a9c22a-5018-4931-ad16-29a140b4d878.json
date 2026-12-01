@@ -1,0 +1,19 @@
+{
+  "entryWord": "Letzʼtoq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Brillar un espejo, hacer brillar un espejo, reflejo de espejo",
+  "definitionDialect": "general",
+  "additional_text": "VTDir Chinletzʼtoq VT Letzʼ",
+  "examples": [
+    {
+      "example_maya": "Naq unin chi letzʼtoq naq chʼen nen yin ix unin",
+      "example_spa": "El niño refleja a la niña con el espejo",
+      "dialect": null
+    }
+  ],
+  "uuid": "84a9c22a-5018-4931-ad16-29a140b4d878"
+}

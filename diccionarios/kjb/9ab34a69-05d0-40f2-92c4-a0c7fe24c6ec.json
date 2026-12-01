@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ajbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hechicero, brujo, zajorín",
+  "definitionDialect": "Spanish",
+  "additional_text": "SInv Cham, xal, naq, ix (xala, Sol) Aj, bʼal",
+  "examples": [
+    {
+      "example_maya": "Bay yul konobʼ ay jun cham ajbʼal",
+      "example_spa": "En el pueblo vive un hechicero",
+      "dialect": null
+    }
+  ],
+  "uuid": "9ab34a69-05d0-40f2-92c4-a0c7fe24c6ec"
+}

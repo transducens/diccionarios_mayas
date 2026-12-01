@@ -1,0 +1,19 @@
+{
+  "entryWord": "Witzʼokoq",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estrechar, juntarse personas",
+  "definitionDialect": "general",
+  "additional_text": "vt Witzʼbʼil okoq Sinón",
+  "examples": [
+    {
+      "example_maya": "Chi witzʼok bʼa ebʼ naq unin yin stxolil",
+      "example_spa": "Los niños se estrechan en la fila",
+      "dialect": null
+    }
+  ],
+  "uuid": "d41100ba-cbbc-4d0c-831c-66497c4a819e"
+}

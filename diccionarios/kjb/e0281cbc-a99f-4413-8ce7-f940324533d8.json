@@ -1,0 +1,19 @@
+{
+  "entryWord": "Abʼontomi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "A ver qué dice",
+  "definitionDialect": "",
+  "additional_text": "svc Wabʼontomi //Abʼon// T Abʼ P Tomi",
+  "examples": [
+    {
+      "example_maya": "Abʼontomi tzet xhi cham ilom mulnajil",
+      "example_spa": "A ver qué dice el caporal cuando mire el trabajo",
+      "dialect": null
+    }
+  ],
+  "uuid": "e0281cbc-a99f-4413-8ce7-f940324533d8"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txennej",
+  "entryWordDialect": null,
+  "altEntryWord": "Txenexto",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": "txenixto",
+  "altEntryWordDialect2": null,
+  "definition": "Poco Menos Pocas cosas en un lugar",
+  "definitionDialect": "",
+  "additional_text": "Part Txen nalaq Part Txen",
+  "examples": [
+    {
+      "example_maya": "Txennej anima max apni bʼay qʼin",
+      "example_spa": "A la fiesta llegó poca gente",
+      "dialect": null
+    }
+  ],
+  "uuid": "55e6c8be-6055-4c42-a556-03d8f80d6117"
+}

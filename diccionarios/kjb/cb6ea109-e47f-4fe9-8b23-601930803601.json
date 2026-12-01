@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aw",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Grito de persona",
+  "definitionDialect": "General",
+  "additional_text": "sInv Waw s Aw",
+  "examples": [
+    {
+      "example_maya": "Aqʼbʼalil ewi max wabʼ jun aw",
+      "example_spa": "Ayer en la noche oí un grito de persona",
+      "dialect": null
+    }
+  ],
+  "uuid": "cb6ea109-e47f-4fe9-8b23-601930803601"
+}

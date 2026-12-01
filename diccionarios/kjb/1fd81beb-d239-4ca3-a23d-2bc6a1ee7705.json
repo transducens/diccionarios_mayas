@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼul-labʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Movimiento de personas Murmurar",
+  "definitionDialect": "General",
+  "additional_text": "vi Chi bʼul-labʼi vi //Bʼul-labʼ// t Bʼul",
+  "examples": [
+    {
+      "example_maya": "Toxa kʼal chi bʼul-labʼi ebʼ naq mulnajwom bʼaytula",
+      "example_spa": "Los trabajadores se mueven mucho allá",
+      "dialect": null
+    }
+  ],
+  "uuid": "1fd81beb-d239-4ca3-a23d-2bc6a1ee7705"
+}

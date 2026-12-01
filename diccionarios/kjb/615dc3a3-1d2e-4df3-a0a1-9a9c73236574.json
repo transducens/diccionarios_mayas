@@ -1,0 +1,24 @@
+{
+  "entryWord": "Peqʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Peqʼ saqach",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Speqʼ chej",
+  "altEntryWordDialect2": null,
+  "definition": "Goloso Juguetón Callo en el hocico del caballo",
+  "definitionDialect": "Spanish",
+  "additional_text": "ssp Speqʼal, chi peqʼbʼi Adj SDS Adj Peqʼ",
+  "examples": [
+    {
+      "example_maya": "Naq unin yel wal peqʼ naq yin tzetaq chi loji",
+      "example_spa": "El niño es muy goloso en cosas comestibles",
+      "dialect": null
+    },
+    {
+      "example_maya": "Xiwil speqʼ no chej yul stiʼ",
+      "example_spa": "La bestia tiene muchos callos en el hocico",
+      "dialect": null
+    }
+  ],
+  "uuid": "615dc3a3-1d2e-4df3-a0a1-9a9c73236574"
+}

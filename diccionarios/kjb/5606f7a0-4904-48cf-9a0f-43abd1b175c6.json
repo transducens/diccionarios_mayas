@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼojtzʼobʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Tzʼojtzʼoj",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Arbolito con la flor acampanada de color rosado",
+  "definitionDialect": "General",
+  "additional_text": "sc Intzʼojtzʼobʼ, an teʼ Var",
+  "examples": [
+    {
+      "example_maya": "Te tzʼojtzʼobʼ ay stanil teʼ",
+      "example_spa": "El arbolito con flores acampanadas tiene polvo",
+      "dialect": null
+    }
+  ],
+  "uuid": "5606f7a0-4904-48cf-9a0f-43abd1b175c6"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaytu",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Respuestas al decir, buenos días o noches Así sea",
+  "definitionDialect": "General",
+  "additional_text": "voc",
+  "examples": [
+    {
+      "example_maya": "Txajin mamin xhi naq unin, kaytu mam xhi cham icham bʼay naq",
+      "example_spa": "Buenos días señor dice el niño, buenos días contestó el señor",
+      "dialect": null
+    }
+  ],
+  "uuid": "29c0425f-a5c8-436f-a0a6-9a5b1fe97bc4"
+}

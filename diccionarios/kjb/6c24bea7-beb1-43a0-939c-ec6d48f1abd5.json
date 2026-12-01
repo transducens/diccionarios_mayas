@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ayeji",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Era: Conjunción del verbo ser en 1o y 3a personas singular del tiempo pretérito imperfecto, que expresa presente en el pasado En donde las personas, animales y cosas están sujetas a cambios",
+  "definitionDialect": "",
+  "additional_text": "Adv",
+  "examples": [
+    {
+      "example_maya": "A yej jun bʼetiʼ, payxa yobʼtaq, nani watxʼxa",
+      "example_spa": "Antes este camino no era así, ahora ya está mejor",
+      "dialect": null
+    }
+  ],
+  "uuid": "6c24bea7-beb1-43a0-939c-ec6d48f1abd5"
+}

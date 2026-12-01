@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼeyjom",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Caminante",
+  "definitionDialect": "General",
+  "additional_text": "SAgen Inbʼeyjom, naq VI //Bʼey// t Bʼe",
+  "examples": [
+    {
+      "example_maya": "A wal yet kʼutiʼ, manxa bʼeyjomoq max ekʼel yul bʼe",
+      "example_spa": "Hoy pasaron muchos caminantes en el camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "b607e0f2-0f6b-4256-8ea6-1a99e2d0b143"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Choybʼaj",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Choybʼaʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Aflojar",
+  "definitionDialect": "General",
+  "additional_text": "VT Chinchoybʼaj T Choy",
+  "examples": [
+    {
+      "example_maya": "Choybʼaj kan stxʼan no chej yul steʼ",
+      "example_spa": "Aflojá el lazo de la bestia en su caballeriza",
+      "dialect": null
+    }
+  ],
+  "uuid": "db6a83a3-e259-4cd1-9fa7-702bc452d230"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chulbʼil sikʼ",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cigarro de papel amarillo o tusa",
+  "definitionDialect": "spa",
+  "additional_text": "SInv Cigarro de papel amarillo o tusa",
+  "examples": [
+    {
+      "example_maya": "Naq Matin chi tzʼubʼ naq an chulbʼil sikʼ",
+      "example_spa": "Mateo fuma cigarros de tusa",
+      "dialect": null
+    }
+  ],
+  "uuid": "9485b60c-7f54-4c37-a8ed-a7e206d3efb7"
+}

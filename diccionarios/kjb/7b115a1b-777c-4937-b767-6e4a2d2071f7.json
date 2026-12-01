@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lopilej",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Capixay",
+  "definitionDialect": "General",
+  "additional_text": "sos Inlopil, noʼ Pichilej",
+  "examples": [
+    {
+      "example_maya": "Ay jun wakʼ lopil max inmanaʼ",
+      "example_spa": "Compré un nuevo capixay",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "7b115a1b-777c-4937-b767-6e4a2d2071f7"
+}

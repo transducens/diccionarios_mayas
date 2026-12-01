@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼolobʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Incendio",
+  "definitionDialect": "general",
+  "additional_text": "SNP Qʼaqʼ, txʼotxʼ T Bʼol",
+  "examples": [
+    {
+      "example_maya": "Yet abʼilti, manxa bʼolobʼoq max el xolaqʼ teʼ",
+      "example_spa": "Este año hubo muchos incendios en los bosques",
+      "dialect": null
+    }
+  ],
+  "uuid": "a7f19777-a217-40b1-9a71-e42d6810d013"
+}

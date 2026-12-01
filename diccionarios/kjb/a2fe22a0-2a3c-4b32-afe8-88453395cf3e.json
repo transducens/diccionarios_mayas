@@ -1,0 +1,19 @@
+{
+  "entryWord": "Et",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Brujería, hechicería El niño se murió por la hechicería",
+  "definitionDialect": "Spanish",
+  "additional_text": "snp Sinón Bʼal s Et",
+  "examples": [
+    {
+      "example_maya": "Max kam naq unin yuj et",
+      "example_spa": "El niño se murió por la hechicería",
+      "dialect": null
+    }
+  ],
+  "uuid": "a2fe22a0-2a3c-4b32-afe8-88453395cf3e"
+}

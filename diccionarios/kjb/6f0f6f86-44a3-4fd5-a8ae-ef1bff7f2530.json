@@ -1,0 +1,28 @@
+{
+  "entryWord": "Chiʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Kaq chiʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Chi",
+  "altEntryWordDialect2": null,
+  "definition": [
+    {
+      "text": "Maguey",
+      "dialect": "Español"
+    },
+    {
+      "text": "Maguey rojo",
+      "dialect": "Español"
+    }
+  ],
+  "definitionDialect": "Español",
+  "additional_text": "sInv Inchiʼ, an sms (kaq chi, Sol) s Akʼun, akʼum (Sol)",
+  "examples": [
+    {
+      "example_maya": "Xiwil chiʼ bʼay stxʼotxʼ cham Antil",
+      "example_spa": "Hay mucho maguey en el terreno de don Andrés",
+      "dialect": null
+    }
+  ],
+  "uuid": "6f0f6f86-44a3-4fd5-a8ae-ef1bff7f2530"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzuʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Chintzuʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "tzubʼil",
+  "altEntryWordDialect2": null,
+  "definition": "Regañar Curar herida, golpe, picadura de culebra, etc (lo hace un curandero orando)",
+  "definitionDialect": "General",
+  "additional_text": "VT chintzuwi, tzuoj t Tzu",
+  "examples": [
+    {
+      "example_maya": "Cham Lolen, max tzuʼ cham skʼajol",
+      "example_spa": "El señor Lorenzo regañó a su hijo",
+      "dialect": null
+    }
+  ],
+  "uuid": "bbc0858c-d713-456a-997d-99a2e1d4ef62"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jeq yin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Echarle la culpa a alguien",
+  "definitionDialect": "",
+  "additional_text": "Part Chinjeq yin,",
+  "examples": [
+    {
+      "example_maya": "Manchaq achxiwi, jeq yin jun winaqtuʼ",
+      "example_spa": "Echale la culpa a ese hombre, no tengas miedo",
+      "dialect": null
+    }
+  ],
+  "uuid": "5d5816d8-ad3b-41ca-9d99-d1c6cfcd0acc"
+}

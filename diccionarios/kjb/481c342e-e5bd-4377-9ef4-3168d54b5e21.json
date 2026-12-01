@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chʼakaki",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ser lodoso, estar lodoso",
+  "definitionDialect": "",
+  "additional_text": "vAfec Chi chʼakaki P Chʼak",
+  "examples": [
+    {
+      "example_maya": "Toxa kʼal chi chʼakaki yul bʼe yuj nabʼ",
+      "example_spa": "El camino está lodoso por la lluvia",
+      "dialect": null
+    }
+  ],
+  "uuid": "481c342e-e5bd-4377-9ef4-3168d54b5e21"
+}

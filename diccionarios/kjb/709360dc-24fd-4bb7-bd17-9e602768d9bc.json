@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yaxtininaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Verde manchado o desteñido, Azul manchado o desteñido",
+  "definitionDialect": "Spanish",
+  "additional_text": "Adj Chi yaxtineloq l //Yaxtini// a Yax s Tin",
+  "examples": [
+    {
+      "example_maya": "Yaxtininaq yili an schan ix Malkal",
+      "example_spa": "El corte de Margarita es de color verde desteñido",
+      "dialect": null
+    }
+  ],
+  "uuid": "709360dc-24fd-4bb7-bd17-9e602768d9bc"
+}

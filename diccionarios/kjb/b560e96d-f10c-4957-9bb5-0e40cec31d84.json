@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼajuj",
+  "entryWordDialect": null,
+  "altEntryWord": "Intzʼajuj",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Tzʼikin",
+  "altEntryWordDialect2": null,
+  "definition": "Tipo de paloma silvestre (nocturna)",
+  "definitionDialect": "General",
+  "additional_text": "SInv Noʼ Tzʼajuj noʼ",
+  "examples": [
+    {
+      "example_maya": "Naq Mekel max jul naq jun no tzʼajuj xol mimeq teʼ",
+      "example_spa": "Miguel cazó una paloma silvestre de este tipo en la montaña",
+      "dialect": null
+    }
+  ],
+  "uuid": "b560e96d-f10c-4957-9bb5-0e40cec31d84"
+}

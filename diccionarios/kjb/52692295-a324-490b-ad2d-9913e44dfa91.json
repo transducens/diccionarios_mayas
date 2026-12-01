@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kantaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar acalambrado Enclenque",
+  "definitionDialect": "Spanish",
+  "additional_text": "Adj Kantaqil //Kantaq// s",
+  "examples": [
+    {
+      "example_maya": "Mainxa wal watxʼoq, kantaqxa inmimanil",
+      "example_spa": "Yo estoy acalambrado, ya no puedo trabajar mucho",
+      "dialect": null
+    }
+  ],
+  "uuid": "52692295-a324-490b-ad2d-9913e44dfa91"
+}

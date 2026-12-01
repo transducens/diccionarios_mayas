@@ -1,0 +1,19 @@
+{
+  "entryWord": "Takan yili",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Está triste, disgustado Nublado: cielo Agonizando",
+  "definitionDialect": "es",
+  "additional_text": "Adj PI Tak",
+  "examples": [
+    {
+      "example_maya": "Naq eqʼom, takan yili skʼul naq",
+      "example_spa": "El enfermo está agonizando",
+      "dialect": null
+    }
+  ],
+  "uuid": "64f0c2dd-d974-4ac5-817a-c5b7678b8f03"
+}

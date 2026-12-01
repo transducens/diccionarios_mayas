@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yax nam",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mariposa azul",
+  "definitionDialect": "Spanish",
+  "additional_text": "sms yax nam, noʼ as Ayax s Nam Kʼaj noʼ",
+  "examples": [
+    {
+      "example_maya": "Chi ekʼ no yax nam yin an itaj",
+      "example_spa": "En las hierbas vuela una mariposa azul",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "a1e41b83-9beb-4760-91e8-f1d530469095"
+}

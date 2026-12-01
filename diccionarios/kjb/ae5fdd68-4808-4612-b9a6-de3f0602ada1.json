@@ -1,0 +1,28 @@
+{
+  "entryWord": "Tenom chʼen",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": [
+    {
+      "text": "Herrero",
+      "dialect": "Español"
+    },
+    {
+      "text": "El que toca campana",
+      "dialect": "Eul."
+    }
+  ],
+  "definitionDialect": "Español",
+  "additional_text": "sag Naq Sinón chakʼom",
+  "examples": [
+    {
+      "example_maya": "Max inman jun inmachit bʼay cham tenom chʼen",
+      "example_spa": "Compré un machete con el herrero",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "ae5fdd68-4808-4612-b9a6-de3f0602ada1"
+}

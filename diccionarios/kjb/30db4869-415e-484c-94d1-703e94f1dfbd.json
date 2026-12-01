@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jitzʼobʼtanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rayar mucho",
+  "definitionDialect": "General",
+  "additional_text": "vt Chinjitzʼobʼtanej //Jitzʼobʼtane// T Jitzʼ",
+  "examples": [
+    {
+      "example_maya": "Naq unin chi jitzʼobʼtanej naq sat te chemteʼ",
+      "example_spa": "El niño raya la tabla",
+      "dialect": null
+    }
+  ],
+  "uuid": "30db4869-415e-484c-94d1-703e94f1dfbd"
+}

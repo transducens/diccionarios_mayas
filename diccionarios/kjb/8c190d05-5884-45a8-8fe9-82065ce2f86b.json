@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yinatil",
+  "entryWordDialect": null,
+  "altEntryWord": "Winatil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Raza, semilla de espermatozoides u óvulos",
+  "definitionDialect": "General",
+  "additional_text": "ssp //Inat// var Inat",
+  "examples": [
+    {
+      "example_maya": "Watxʼ yinatil no txitamtiʼ",
+      "example_spa": "La raza de estos cerdos es buena",
+      "dialect": null
+    }
+  ],
+  "uuid": "8c190d05-5884-45a8-8fe9-82065ce2f86b"
+}

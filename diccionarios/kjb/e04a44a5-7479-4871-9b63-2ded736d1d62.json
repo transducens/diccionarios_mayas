@@ -1,0 +1,19 @@
+{
+  "entryWord": "Cheqlej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Probar mandar",
+  "definitionDialect": "",
+  "additional_text": "vT Chincheqlej, cheqlebʼil vT //Cheqle// (Eul) T Cheq",
+  "examples": [
+    {
+      "example_maya": "Cheqlejto wal ebʼ, oq jilaʼ ta watxʼ ebʼ yin cheqbʼejal",
+      "example_spa": "Pruebe mandarlo para ver si son buenos mandaderos",
+      "dialect": null
+    }
+  ],
+  "uuid": "e04a44a5-7479-4871-9b63-2ded736d1d62"
+}

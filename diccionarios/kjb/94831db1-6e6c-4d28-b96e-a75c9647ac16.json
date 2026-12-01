@@ -1,0 +1,24 @@
+{
+  "entryWord": "Ipan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Indicador para los progresivos Comenzar a hacer algo Tener prisa",
+  "definitionDialect": "General",
+  "additional_text": "Part var lanan",
+  "examples": [
+    {
+      "example_maya": "Ipan wal inchaon el yich inlowi, max inbʼet titoq",
+      "example_spa": "Estaba comenzando de comer cuando me fueron a traer",
+      "dialect": "Sol."
+    },
+    {
+      "example_maya": "Ipan lowi",
+      "example_spa": "Está comiendo",
+      "dialect": null
+    }
+  ],
+  "uuid": "94831db1-6e6c-4d28-b96e-a75c9647ac16"
+}

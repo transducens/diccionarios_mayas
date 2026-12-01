@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chenen",
+  "entryWordDialect": null,
+  "altEntryWord": "Chenenlaq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cucuyús de tierra cálida Lugar donde hay mucho cucuyús",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "sInv Inchenen, an spl s Chenen",
+  "examples": [
+    {
+      "example_maya": "Xiwil an chenen chi txonlay txombʼal",
+      "example_spa": "En el mercado venden muchas hojas de cucuyús",
+      "dialect": null
+    }
+  ],
+  "uuid": "1d9036f5-d4cd-4dc8-adff-470db1c11f2d"
+}

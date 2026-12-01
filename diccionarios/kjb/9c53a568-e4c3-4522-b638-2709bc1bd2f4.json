@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txakʼakʼi",
+  "entryWordDialect": null,
+  "altEntryWord": "txukʼukʼi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ser calado, como sombrero, tela o malla",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "VAfc Chi txakʼakʼi sinón Txakʼ PT",
+  "examples": [
+    {
+      "example_maya": "Jun kamixhejti toxa kʼal txakʼakʼ yili yul sat",
+      "example_spa": "Esta camisa se ve muy calada",
+      "dialect": null
+    }
+  ],
+  "uuid": "9c53a568-e4c3-4522-b638-2709bc1bd2f4"
+}

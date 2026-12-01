@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mayal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ya, ya está",
+  "definitionDialect": "general",
+  "additional_text": "PartAfir",
+  "examples": [
+    {
+      "example_maya": "Mayal lajwi inmulnajil",
+      "example_spa": "Mi trabajo ya está terminado",
+      "dialect": null
+    }
+  ],
+  "uuid": "be3f5aa4-70c3-42b8-a363-a7ab6a598b3b"
+}

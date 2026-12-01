@@ -1,0 +1,19 @@
+{
+  "entryWord": "Icham anima",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Adulto, persona adulta",
+  "definitionDialect": "General",
+  "additional_text": "SCL Wicham anima, cham",
+  "examples": [
+    {
+      "example_maya": "Ebʼ icham anima ayxa snabʼal ebʼ",
+      "example_spa": "Los adultos ya razonan bien",
+      "dialect": null
+    }
+  ],
+  "uuid": "4e3982f5-8d86-4e73-8b22-a215f479812c"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼum",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cucaracha",
+  "definitionDialect": "General",
+  "additional_text": "sNP Noʼ s Tzʼum",
+  "examples": [
+    {
+      "example_maya": "Xiwil no tzʼum xol te waleʼ",
+      "example_spa": "Entre las cañas hay muchas cucarachas",
+      "dialect": null
+    }
+  ],
+  "uuid": "a33687d6-835f-4124-a501-02cc0bdb2da6"
+}

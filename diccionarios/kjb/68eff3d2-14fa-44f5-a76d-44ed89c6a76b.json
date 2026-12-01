@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ilal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mala suerte",
+  "definitionDialect": "",
+  "additional_text": "ssp Wilal t Il",
+  "examples": [
+    {
+      "example_maya": "Wilalmi xan chi kam kʼal el no inno jobʼbʼil",
+      "example_spa": "Tengo mala suerte por eso se me mueren mis animales",
+      "dialect": null
+    }
+  ],
+  "uuid": "68eff3d2-14fa-44f5-a76d-44ed89c6a76b"
+}

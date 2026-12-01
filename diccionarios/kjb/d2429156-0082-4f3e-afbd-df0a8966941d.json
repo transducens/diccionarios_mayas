@@ -1,0 +1,19 @@
+{
+  "entryWord": "Joslom kaxhlan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gallina ponedora",
+  "definitionDialect": "",
+  "additional_text": "sAgen Injoslom kaxhlan, noʼ vi //Josl// s Jos",
+  "examples": [
+    {
+      "example_maya": "Max kam no joslom kaxhlan yuj ilyaʼ",
+      "example_spa": "La gallina ponedora se murió por la enfermedad",
+      "dialect": null
+    }
+  ],
+  "uuid": "d2429156-0082-4f3e-afbd-df0a8966941d"
+}

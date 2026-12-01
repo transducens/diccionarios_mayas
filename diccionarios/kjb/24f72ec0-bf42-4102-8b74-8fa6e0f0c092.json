@@ -1,0 +1,19 @@
+{
+  "entryWord": "Choran yeji",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Choran yayji",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Alto y delgado (puede ser con sombrero algo arruinado)",
+  "definitionDialect": "general",
+  "additional_text": "p Var",
+  "examples": [
+    {
+      "example_maya": "Miman schoray stel naq txonom qʼapej",
+      "example_spa": "El vendedor de ropa es muy alto",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "24f72ec0-bf42-4102-8b74-8fa6e0f0c092"
+}

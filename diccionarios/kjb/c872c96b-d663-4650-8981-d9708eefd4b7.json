@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzajan",
+  "entryWordDialect": null,
+  "altEntryWord": "Tzaj",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Tza",
+  "altEntryWordDialect2": null,
+  "definition": "Defecar, hacer popó",
+  "definitionDialect": "Español",
+  "additional_text": "vi Chintzaji, aqʼ tzajoq vi //Tzaj// s",
+  "examples": [
+    {
+      "example_maya": "Cha Maltín, as tzajan",
+      "example_spa": "Martín, andá a defecar",
+      "dialect": null
+    }
+  ],
+  "uuid": "c872c96b-d663-4650-8981-d9708eefd4b7"
+}

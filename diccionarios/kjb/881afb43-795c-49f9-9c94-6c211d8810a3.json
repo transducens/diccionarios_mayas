@@ -1,0 +1,19 @@
+{
+  "entryWord": "Iqom bʼaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Esqueleto, la muerte (espanto)",
+  "definitionDialect": "",
+  "additional_text": "sAgen t Iq s Bʼaq Nawal",
+  "examples": [
+    {
+      "example_maya": "Max wil jun iqom bʼaq yul bʼe",
+      "example_spa": "Vi un espanto en el camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "881afb43-795c-49f9-9c94-6c211d8810a3"
+}

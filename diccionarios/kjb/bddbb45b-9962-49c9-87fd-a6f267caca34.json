@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pelaxh mansan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pera Manzana amarilla",
+  "definitionDialect": "Spanish",
+  "additional_text": "scl Inpelaxh mansan, teʼ lobʼejal teʼej Pera, manzana",
+  "examples": [
+    {
+      "example_maya": "Te pelaxh mansan chi txonlay te txonbʼal",
+      "example_spa": "La manzana amarilla se vende en el mercado",
+      "dialect": null
+    }
+  ],
+  "uuid": "bddbb45b-9962-49c9-87fd-a6f267caca34"
+}

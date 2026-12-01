@@ -1,0 +1,19 @@
+{
+  "entryWord": "Leloni",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tener náusea Moverse agua por aire",
+  "definitionDialect": "general",
+  "additional_text": "vi Chi leloni //Lelon// t Le",
+  "examples": [
+    {
+      "example_maya": "Txʼoqxa chi lelon inkʼul",
+      "example_spa": "Tengo mucha náusea",
+      "dialect": null
+    }
+  ],
+  "uuid": "c8e0ff9b-97bc-4a28-8b72-34b586390dd4"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kuch, kuch, kuch",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Palabra que se usa para llamar a los cerdos",
+  "definitionDialect": "general",
+  "additional_text": "voc",
+  "examples": [
+    {
+      "example_maya": "Kuch, kuch, kuch xhi ix unin, teqan tol max kʼaytoq no txitam",
+      "example_spa": "La niña está llamando al cerdo, tal vez se perdió",
+      "dialect": null
+    }
+  ],
+  "uuid": "148ca7fb-3f40-4677-8a36-29495970b3fb"
+}

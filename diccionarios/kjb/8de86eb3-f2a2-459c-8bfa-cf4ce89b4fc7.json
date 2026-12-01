@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼeal aʼej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Bʼeal ej",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Zanja que deja la lluvia",
+  "definitionDialect": "",
+  "additional_text": "scL Inbʼeal aʼej, inbʼetxʼ s Bʼe",
+  "examples": [
+    {
+      "example_maya": "Mayal ok nabʼ, toj injoy jun bʼeal aʼejtuʼ",
+      "example_spa": "El invierno ya llegó, voy arreglar esa zanjita",
+      "dialect": null
+    }
+  ],
+  "uuid": "8de86eb3-f2a2-459c-8bfa-cf4ce89b4fc7"
+}

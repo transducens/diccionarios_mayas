@@ -1,0 +1,19 @@
+{
+  "entryWord": "Etxʼobʼtanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pellizcar a cada rato",
+  "definitionDialect": "Español",
+  "additional_text": "vt Chi wetxʼobʼtanej //Etxʼotane// t Etxʼ",
+  "examples": [
+    {
+      "example_maya": "Naq unin chi yetxʼobʼtanej naq ix qʼopoj",
+      "example_spa": "El niño pellizca a la muchacha a cada rato",
+      "dialect": null
+    }
+  ],
+  "uuid": "60cd84cf-9634-4c3f-b08a-d1ee26702d7e"
+}

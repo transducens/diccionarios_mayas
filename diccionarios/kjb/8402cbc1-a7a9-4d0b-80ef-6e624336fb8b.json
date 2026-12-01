@@ -1,0 +1,19 @@
+{
+  "entryWord": "Eqʼom",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Enfermo, paciente La enferma la llevaron a curarse al pueblo",
+  "definitionDialect": "Spanish",
+  "additional_text": "sInv Weqʼom, naq, ix l Eqʼ",
+  "examples": [
+    {
+      "example_maya": "Max ilaytoq ix eqʼom, antelay bʼay konobʼ",
+      "example_spa": "La enferma la llevaron a curarse al pueblo",
+      "dialect": null
+    }
+  ],
+  "uuid": "8402cbc1-a7a9-4d0b-80ef-6e624336fb8b"
+}

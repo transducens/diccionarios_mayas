@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼalkʼatx",
+  "entryWordDialect": null,
+  "altEntryWord": "Inkʼalkʼatx",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chʼen, noʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Costilla",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "sInv Sinón motx (Eul) vt Kʼal",
+  "examples": [
+    {
+      "example_maya": "Yaʼ inkʼalkʼatx yuj jun kan",
+      "example_spa": "Me duele la costilla por el calambre",
+      "dialect": null
+    }
+  ],
+  "uuid": "e2742e23-b6f7-4592-a898-13c678bda51c"
+}

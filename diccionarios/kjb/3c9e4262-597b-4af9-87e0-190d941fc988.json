@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kachʼkoni",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Masticar a cada rato",
+  "definitionDialect": "",
+  "additional_text": "vi Chinkachʼkoni //Kachʼkon// T Kachʼ",
+  "examples": [
+    {
+      "example_maya": "No chej tokʼal chi kachʼkon yetoq yan",
+      "example_spa": "La bestia mastica a cada rato el zacate",
+      "dialect": null
+    }
+  ],
+  "uuid": "3c9e4262-597b-4af9-87e0-190d941fc988"
+}

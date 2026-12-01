@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chiqobʼtanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chinchiqobʼtanej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "//Chiqobʼtanej//",
+  "altEntryWordDialect2": null,
+  "definition": "Mover una cosa flexible varias veces",
+  "definitionDialect": "general",
+  "additional_text": "vt T P Chiq",
+  "examples": [
+    {
+      "example_maya": "Ix unin chi chiqobʼtanej ix sjolom no kamnaq akʼatx",
+      "example_spa": "La niña le mueve la cabeza al chompipe muerto",
+      "dialect": null
+    }
+  ],
+  "uuid": "63091e90-c495-409a-809f-9232d6f710ba"
+}

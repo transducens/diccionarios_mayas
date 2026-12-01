@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ajilkan",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Empeorarse una enfermedad, problema, lío o guerra",
+  "definitionDialect": "General",
+  "additional_text": "vi",
+  "examples": [
+    {
+      "example_maya": "Yilyaʼ naq wuxtaq ajilkan kʼal",
+      "example_spa": "La enfermedad de mi hermano se empeoró",
+      "dialect": null
+    }
+  ],
+  "uuid": "5c26ed4b-b49e-456c-b5fb-ee281cbcb8e8"
+}

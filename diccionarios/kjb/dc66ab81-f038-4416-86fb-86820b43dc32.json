@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txumbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Miche (semilla) que usan los adivinos",
+  "definitionDialect": "General",
+  "additional_text": "sInstr Intxumbʼal, teʼ TS Txum",
+  "examples": [
+    {
+      "example_maya": "Ay te txumbʼal chi txonlay bʼay txombʼal",
+      "example_spa": "En el mercado venden miches",
+      "dialect": null
+    }
+  ],
+  "uuid": "dc66ab81-f038-4416-86fb-86820b43dc32"
+}

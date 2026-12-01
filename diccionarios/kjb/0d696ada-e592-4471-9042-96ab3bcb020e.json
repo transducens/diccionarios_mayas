@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aqxam",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cómo estará",
+  "definitionDialect": "general",
+  "additional_text": "Part",
+  "examples": [
+    {
+      "example_maya": "¿Nani txenej anima bʼay qʼin, aqxam wal yekaltuʼ?",
+      "example_spa": "¿Cómo estará la fiesta mañana, si hoy hay poca gente?",
+      "dialect": null
+    }
+  ],
+  "uuid": "0d696ada-e592-4471-9042-96ab3bcb020e"
+}

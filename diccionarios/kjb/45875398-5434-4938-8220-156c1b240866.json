@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tibʼen",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "tibʼin",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Resto de comida en el plato, o como tortilla, elote empezado",
+  "definitionDialect": "Spanish",
+  "additional_text": "SInv Intibʼen Sinón bʼijbʼin Sinón kanbʼej Sinón kanbʼen (Eul) Sinón txemel Sinón xemelej (Eul) s Ti",
+  "examples": [
+    {
+      "example_maya": "Maxsotoq no mis ixim tibʼen pan",
+      "example_spa": "El gato se comió el resto de pan",
+      "dialect": null
+    }
+  ],
+  "uuid": "45875398-5434-4938-8220-156c1b240866"
+}

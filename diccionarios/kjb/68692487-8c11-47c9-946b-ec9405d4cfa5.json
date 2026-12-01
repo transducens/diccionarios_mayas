@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kan Jolom",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Dolor de cabeza con piquetes o calambres",
+  "definitionDialect": "Español",
+  "additional_text": "scl Inkan Jolom Kan Jolom Ilyaʼ",
+  "examples": [
+    {
+      "example_maya": "Yaʼay ix Wetbʼi yuj kan jolom",
+      "example_spa": "Mi esposa está enferma, tiene dolor de cabeza",
+      "dialect": null
+    }
+  ],
+  "uuid": "68692487-8c11-47c9-946b-ec9405d4cfa5"
+}

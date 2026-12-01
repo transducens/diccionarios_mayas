@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ajchemteʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Dueño de tablas",
+  "definitionDialect": "General",
+  "additional_text": "scl Wajchemteʼ, naq s Chem",
+  "examples": [
+    {
+      "example_maya": "Kʼam ekʼ cham ajchemteʼ bʼay na",
+      "example_spa": "El dueño de tablas no está en la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "b2856e4e-57e8-47ad-9c71-200c4773dff4"
+}

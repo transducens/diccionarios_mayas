@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chʼim aj",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Aj",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Akʼun",
+  "altEntryWordDialect2": null,
+  "definition": "Tipo de zacate",
+  "definitionDialect": "General",
+  "additional_text": "sc Inchʼim aj, teʼ an s Chʼim s",
+  "examples": [
+    {
+      "example_maya": "Lanan sloon no chej an chʼim aj",
+      "example_spa": "La bestia está comiendo zacate",
+      "dialect": null
+    }
+  ],
+  "uuid": "a05acde4-131e-4020-9f4b-aec03b087b24"
+}

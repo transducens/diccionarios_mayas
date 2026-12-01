@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aaj",
+  "entryWordDialect": null,
+  "altEntryWord": "tzʼ-aaj",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Negación de forma indirecta, o dando a entender duda",
+  "definitionDialect": "Spanish",
+  "additional_text": "Neg Sinón",
+  "examples": [
+    {
+      "example_maya": "Aaj, teqan maj inlowoq, tol ya inkʼul",
+      "example_spa": "Creo que no voy a comer,me duele el estómago",
+      "dialect": null
+    }
+  ],
+  "uuid": "efcafe8f-9702-4242-9d2a-cdfa4d321b0f"
+}

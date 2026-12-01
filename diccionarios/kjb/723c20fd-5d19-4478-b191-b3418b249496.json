@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaqʼeqʼ nabʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "kaqʼe nabʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Aire fuerte con lluvia",
+  "definitionDialect": "general",
+  "additional_text": "scl Oʼinal",
+  "examples": [
+    {
+      "example_maya": "Ewi, max yaqʼ jun kaqʼeʼ nabʼ",
+      "example_spa": "Ayer hubo mucha lluvia con viento",
+      "dialect": null
+    }
+  ],
+  "uuid": "723c20fd-5d19-4478-b191-b3418b249496"
+}

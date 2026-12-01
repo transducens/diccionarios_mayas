@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jechʼechʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tapizcar rápido y mal hecho (ladrón)",
+  "definitionDialect": "Spanish",
+  "additional_text": "VAfec Chi jechʼechʼi Jechʼ T",
+  "examples": [
+    {
+      "example_maya": "Jechʼechʼi max yun xolaq ixim awal yuj ebʼ naq elqʼom",
+      "example_spa": "Los ladrones tapizcaron casi toda la milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "a885ec65-8e89-410e-9b0d-87dca5182893"
+}

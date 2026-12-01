@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kabʼnal teʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Palo de lacandón",
+  "definitionDialect": "",
+  "additional_text": "sc Inkabʼnal teʼ, teʼ Teʼej",
+  "examples": [
+    {
+      "example_maya": "Max bʼet inxiq jun kabʼnal teʼ",
+      "example_spa": "Fui a cortar un palo de lacandón",
+      "dialect": null
+    }
+  ],
+  "uuid": "d3f5ef4f-ecd7-4960-b7fd-982b0d648cb2"
+}

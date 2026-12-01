@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ewantaqil",
+  "entryWordDialect": null,
+  "altEntryWord": "Wewantaq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cosa escondida",
+  "definitionDialect": "General",
+  "additional_text": "Adj secreto",
+  "examples": [
+    {
+      "example_maya": "Yin ewantaqil max inchaʼ intumin",
+      "example_spa": "Yo recibí el dinero en escondidas",
+      "dialect": null
+    }
+  ],
+  "uuid": "58d06566-e715-4508-a77a-c1da6cd9c28a"
+}

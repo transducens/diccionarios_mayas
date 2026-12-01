@@ -1,0 +1,19 @@
+{
+  "entryWord": "Waqebʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Seis",
+  "definitionDialect": "Español",
+  "additional_text": "NúmCar Coment Se usa sólo en cosas NúmOrd Swaq Sexto NúmDistr Waqel Seis veces NúmDistr Waqtaq De seis en seis NúmDistr Waqtaqtaq De seis en seis AdvT Waqji, waqʼji Hace seis días NúmCar Waqkʼal Ciento veinte NúmCar Waqlajonebʼ Diez y seis, sólo se aplica en persona",
+  "examples": [
+    {
+      "example_maya": "Ay waqebʼ inchemteʼ max inmanaʼ",
+      "example_spa": "Compré seis tablas",
+      "dialect": null
+    }
+  ],
+  "uuid": "9ef02925-9293-4ef4-916b-a985455e4e2f"
+}

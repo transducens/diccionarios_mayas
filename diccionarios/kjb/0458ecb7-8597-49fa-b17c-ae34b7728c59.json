@@ -1,0 +1,24 @@
+{
+  "entryWord": "Uqebʼ",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Siete (7) Uqel Siete veces Uqtaq (Eul) De siete en siete Uqubʼixi Hace siete días Uqkʼal Ciento cuarenta Uqlajonebʼ Diecisiete",
+  "definitionDialect": "",
+  "additional_text": "NúmCar NúmDistr NúmDistr AdvT NúmCar NúmCar Var",
+  "examples": [
+    {
+      "example_maya": "Ay uqebʼ topan witaj max inman konobʼ ewi",
+      "example_spa": "Ayer compré siete manojos de hierba",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ix yal Anixh, uqebʼ kʼotan keneya max sloaytoq ix",
+      "example_spa": "Anita se comió siete bananos",
+      "dialect": null
+    }
+  ],
+  "uuid": "0458ecb7-8597-49fa-b17c-ae34b7728c59"
+}

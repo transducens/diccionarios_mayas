@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼanxenen",
+  "entryWordDialect": null,
+  "altEntryWord": "Inqʼanxenen, noʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Abeja parda",
+  "definitionDialect": "general",
+  "additional_text": "sms AdjT Qʼan sp Xen Kʼajnoʼ",
+  "examples": [
+    {
+      "example_maya": "No qʼanxenen miman yalkabʼ chi yaqʼ noʼ",
+      "example_spa": "La abeja parda da mucha miel",
+      "dialect": null
+    }
+  ],
+  "uuid": "cd484820-a1ba-4bf3-86ea-6e790375428c"
+}

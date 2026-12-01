@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xheqeqi yekʼi",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Caminar una persona enferma o bolo",
+  "definitionDialect": "general",
+  "additional_text": "VAfc P Xheq",
+  "examples": [
+    {
+      "example_maya": "Xheqeqi yekʼ naq ukʼom an xol anima",
+      "example_spa": "El bolo anda entre la gente",
+      "dialect": null
+    }
+  ],
+  "uuid": "599e17f4-8930-45b5-90e4-4547d9e83bdb"
+}

@@ -1,0 +1,18 @@
+{
+  "entryWord": "Estranhjel",
+  "definition": "Hierba que se puede comer cocida",
+  "additional_text": "sInv Te ʼestranjel; westranhjel; yestranhjelebʼ RS ʼEstranhjel",
+  "examples": [
+    {
+      "example_maya": "Xintzʼanh te westranhjel",
+      "example_spa": "Cocí la hierba para comer",
+      "dialect": null
+    }
+  ],
+  "uuid": "ccdbd43a-6bb7-4cb8-bf40-b42a2328a036",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

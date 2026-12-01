@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mii mii mii",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Llamada para oveja pequeña Sonido de ovejitas",
+  "definitionDialect": "",
+  "additional_text": "Onomat",
+  "examples": [
+    {
+      "example_maya": "Ix ilom kalnel mii, mii, mii xhi ix bʼay no yune kalnel",
+      "example_spa": "La pastora llama a las ovejitas",
+      "dialect": null
+    }
+  ],
+  "uuid": "dbbc6990-5d06-4304-aa9e-4feea03f9907"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lasu",
+  "entryWordDialect": null,
+  "altEntryWord": "Inlasu, txʼan",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Lazo",
+  "definitionDialect": "General",
+  "additional_text": "SInv Txʼanej Lazo",
+  "examples": [
+    {
+      "example_maya": "Max kʼaytoq txʼan lasu",
+      "example_spa": "El lazo se perdió",
+      "dialect": null
+    }
+  ],
+  "uuid": "78a0df94-d8df-4414-9b6a-151e88a1876e"
+}

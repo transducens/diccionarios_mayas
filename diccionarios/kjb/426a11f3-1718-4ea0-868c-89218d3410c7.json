@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lebʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tener náusea",
+  "definitionDialect": "general",
+  "additional_text": "vi Chi lebʼi",
+  "examples": [
+    {
+      "example_maya": "Ix unin chi lebʼi skʼul ix yalaʼ",
+      "example_spa": "La niña dice que tiene náusea",
+      "dialect": null
+    }
+  ],
+  "uuid": "426a11f3-1718-4ea0-868c-89218d3410c7"
+}

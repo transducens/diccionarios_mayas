@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chʼech",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mecate (maguey)",
+  "definitionDialect": "general",
+  "additional_text": "sInv Inchʼech, an s Chʼech",
+  "examples": [
+    {
+      "example_maya": "aq kuxin max stxon naq kabʼ topan inchʼech",
+      "example_spa": "Marcos me vendió dos manojos de mecate",
+      "dialect": null
+    }
+  ],
+  "uuid": "7d1822cd-8dab-4b1e-9d35-7d349c056f9b"
+}

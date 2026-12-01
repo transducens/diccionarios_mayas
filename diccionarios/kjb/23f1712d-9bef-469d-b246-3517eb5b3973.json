@@ -1,0 +1,24 @@
+{
+  "entryWord": "Moj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Digno Placenta",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "sInv Inmoj, smoj s Moj",
+  "examples": [
+    {
+      "example_maya": "Man inmojoq chinʼok alkalil",
+      "example_spa": "Yo no soy digno para ser alcalde",
+      "dialect": null
+    },
+    {
+      "example_maya": "No txʼiʼ max chi aytoq no smoj no kalnel",
+      "example_spa": "El perro se comió la placenta de la oveja",
+      "dialect": null
+    }
+  ],
+  "uuid": "23f1712d-9bef-469d-b246-3517eb5b3973"
+}

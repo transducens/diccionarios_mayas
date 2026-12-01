@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼanan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Una copita o un sorbo de líquido",
+  "definitionDialect": "",
+  "additional_text": "MedL Jun tzʼanan Tzʼan",
+  "examples": [
+    {
+      "example_maya": "Saʼ chʼan junoq tzʼanan waʼ tol chi taq intiʼ",
+      "example_spa": "Regáleme una copita de agua, tengo mucha sed",
+      "dialect": null
+    }
+  ],
+  "uuid": "b339e230-d5a2-41d4-ad17-5ef1e9816afb"
+}

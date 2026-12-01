@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lajqʼanej",
+  "entryWordDialect": null,
+  "altEntryWord": "Inlajqʼanej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Llegar a un acuerdo, ponerse de acuerdo",
+  "definitionDialect": "General",
+  "additional_text": "sc Var lajtiʼ T Laj s Qʼanej",
+  "examples": [
+    {
+      "example_maya": "Max ok ebʼ yin lajqʼanej, yibʼan owal",
+      "example_spa": "Ellos ya se pusieron de acuerdo sobre el problema",
+      "dialect": null
+    }
+  ],
+  "uuid": "e6f44c04-21cc-4bc4-a401-cc0759cb9880"
+}

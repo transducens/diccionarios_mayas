@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pitxan yayji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "De cabeza Cuesta abajo o de cabeza",
+  "definitionDialect": "general",
+  "additional_text": "P Chinpitxbʼaj, chi pitxayi, chi ay pitxanoq, chinpitxambʼi PDir Pitxan ayoq P Pitx",
+  "examples": [
+    {
+      "example_maya": "Naq winaq max kam yul bʼe pitxan yayji naq",
+      "example_spa": "El hombre que se murió en el camino está de cabeza",
+      "dialect": null
+    }
+  ],
+  "uuid": "cca39536-e39e-466b-8e93-50e29fbdb4e2"
+}

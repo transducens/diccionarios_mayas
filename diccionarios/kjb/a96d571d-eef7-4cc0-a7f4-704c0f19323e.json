@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jachʼxi",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chi jachʼxi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer ruido al comer comida con piedrecitas o verduras",
+  "definitionDialect": "general",
+  "additional_text": "VI I //Jachʼx// T Jachʼ",
+  "examples": [
+    {
+      "example_maya": "Xiwilxa chi jachʼxi chʼen xol inlobʼej",
+      "example_spa": "Al mascar la comida oí el ruido de las piedrecitas",
+      "dialect": "Eul."
+    }
+  ],
+  "uuid": "a96d571d-eef7-4cc0-a7f4-704c0f19323e"
+}

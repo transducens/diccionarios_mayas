@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼibʼ chibʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mosquerito menudo, abadejo (pájaro del chibal)",
+  "definitionDialect": "General",
+  "additional_text": "scl Intzʼibʼ chibʼal, noʼ SAT Tzʼibʼ T Chi Noʼ",
+  "examples": [
+    {
+      "example_maya": "Xiwil no tzʼibʼ chibʼal chi ekʼ xol awal",
+      "example_spa": "Entre la milpa hay muchos mosqueritos",
+      "dialect": null
+    }
+  ],
+  "uuid": "efd68df8-3419-424b-a66e-30e2b85bf0aa"
+}

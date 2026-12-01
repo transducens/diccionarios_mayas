@@ -1,0 +1,19 @@
+{
+  "entryWord": "Maqʼbʼal kam noʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rastro, matadero",
+  "definitionDialect": "Español",
+  "additional_text": "SLoc Inmaqʼbʼal kam noʼ, txʼotxʼ Sinón potxʼbʼal noʼ VT",
+  "examples": [
+    {
+      "example_maya": "Bʼay maqʼbʼal kam noʼ, xiwil no ostok",
+      "example_spa": "En el rastro hay muchos zopilotes",
+      "dialect": null
+    }
+  ],
+  "uuid": "2af3852a-ed42-4f31-98e5-e54ca999c426"
+}

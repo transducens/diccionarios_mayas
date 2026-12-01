@@ -1,0 +1,19 @@
+{
+  "entryWord": "Petx",
+  "entryWordDialect": null,
+  "altEntryWord": "Inpetx, spetxal, an",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cáscara de chilacayote o ayote",
+  "definitionDialect": "general",
+  "additional_text": "sInv s Petx",
+  "examples": [
+    {
+      "example_maya": "Txʼoqxa skawil spetxal an kʼum",
+      "example_spa": "La cáscara del ayote es muy dura",
+      "dialect": null
+    }
+  ],
+  "uuid": "5f5e66b8-a591-4fc3-bbff-51112c9fe50d"
+}

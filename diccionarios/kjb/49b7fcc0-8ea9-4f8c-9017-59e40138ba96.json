@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼislom",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sastre, costurera o modista",
+  "definitionDialect": "General",
+  "additional_text": "sAg Intzʼislom, ix //Tzʼisl// sT Tzʼis",
+  "examples": [
+    {
+      "example_maya": "Kʼam ekʼ naq tzʼislom bʼay sna",
+      "example_spa": "El sastre no está en su casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "49b7fcc0-8ea9-4f8c-9017-59e40138ba96"
+}

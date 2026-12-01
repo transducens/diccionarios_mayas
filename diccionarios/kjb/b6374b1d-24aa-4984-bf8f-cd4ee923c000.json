@@ -1,0 +1,19 @@
+{
+  "entryWord": "Awenej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "awennebʼil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Resembrar",
+  "definitionDialect": "General",
+  "additional_text": "Chi wawennej, chinʼawenwi vt Awenne s Aw",
+  "examples": [
+    {
+      "example_maya": "Naq Lukaxh chi yawenej naq ixim awal max lo no kalnel",
+      "example_spa": "Lucas resiembra la milpa que se comió la oveja",
+      "dialect": null
+    }
+  ],
+  "uuid": "b6374b1d-24aa-4984-bf8f-cd4ee923c000"
+}

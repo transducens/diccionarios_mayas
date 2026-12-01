@@ -1,0 +1,24 @@
+{
+  "entryWord": "Bʼaqil jolomej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cráneo, calavera",
+  "definitionDialect": "general",
+  "additional_text": "sds Bʼaqil injolom s Bʼaq Mimanilej",
+  "examples": [
+    {
+      "example_maya": "Chi kʼotlabʼi ekʼ jun bʼaqil jolom txʼiʼ yul bʼe",
+      "example_spa": "Un cráneo de perro está tirado en el camino",
+      "dialect": "Eul."
+    },
+    {
+      "example_maya": "Chi kʼotlabʼi ekʼ jun sbʼaqil sjolom txʼiʼ yul bʼe",
+      "example_spa": "Un cráneo de perro está tirado en el camino",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "0c6904c2-3135-4656-bc6b-d8fbc35f017e"
+}

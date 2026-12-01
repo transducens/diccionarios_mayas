@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ibʼatx",
+  "entryWordDialect": null,
+  "altEntryWord": "Wibʼatx",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "no",
+  "altEntryWordDialect2": null,
+  "definition": "Armado Armadillo",
+  "definitionDialect": "General",
+  "additional_text": "SInv s Ibʼatx Noʼ",
+  "examples": [
+    {
+      "example_maya": "Oxkʼon ibʼatx max toj kan yul yolan",
+      "example_spa": "Tres armadillos se metieron en su cueva",
+      "dialect": null
+    }
+  ],
+  "uuid": "d8255bcf-1bd3-410d-8718-4dd7011c19d0"
+}

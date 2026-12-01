@@ -1,0 +1,19 @@
+{
+  "entryWord": "Cheme ayoq",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Aplastar",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "vtd Chincheme ayoq Var Chemtenej (Eul)",
+  "examples": [
+    {
+      "example_maya": "Max intoj cheman yibʼan jun qʼoxqʼomej",
+      "example_spa": "Aplaste un sombrero",
+      "dialect": null
+    }
+  ],
+  "uuid": "48bb854e-ba57-4cd9-a448-ae393203f90e"
+}

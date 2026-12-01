@@ -1,0 +1,24 @@
+{
+  "entryWord": "Bʼus",
+  "entryWordDialect": null,
+  "altEntryWord": "bʼusal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Jorobado Cargar a tuto",
+  "definitionDialect": "Español",
+  "additional_text": "SInv Inbʼus, P Bʼus",
+  "examples": [
+    {
+      "example_maya": "Max ajteq bʼulax inbʼus yuj ichamil",
+      "example_spa": "Me puse jorobado por ser viejo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Wuneʼ, ibʼus ach, lem",
+      "example_spa": "Hijito, te llevo a tuto",
+      "dialect": null
+    }
+  ],
+  "uuid": "7b108dc4-97e1-4a54-a536-4d7f7ccd4876"
+}

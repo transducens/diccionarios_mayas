@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kunajoq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Amontonar",
+  "definitionDialect": "es",
+  "additional_text": "vt Chinkunajoq, kunbʼil ajoq vt Kun",
+  "examples": [
+    {
+      "example_maya": "Naq unin chi kunaj naq chʼen chʼenej",
+      "example_spa": "El niño amontona las piedras",
+      "dialect": null
+    }
+  ],
+  "uuid": "10f5c165-6d33-468e-ac31-5569a05d89ab"
+}

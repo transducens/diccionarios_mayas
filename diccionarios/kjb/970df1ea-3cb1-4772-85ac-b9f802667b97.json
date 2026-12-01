@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jatax ajoq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Construir casas o edificios Arreglarse",
+  "definitionDialect": "Español",
+  "additional_text": "vid Chi jatax ajoq Sinón kawxi ajoq vi //Jatax// t Jat",
+  "examples": [
+    {
+      "example_maya": "Max jatax aj sna cham Mekel",
+      "example_spa": "La casa de don Miguel ya se construyó",
+      "dialect": null
+    }
+  ],
+  "uuid": "970df1ea-3cb1-4772-85ac-b9f802667b97"
+}

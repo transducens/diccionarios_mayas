@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼitil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sonido de una botella al quebrarse o semillas al reventar, etc",
+  "definitionDialect": "General",
+  "additional_text": "Onomat PT Tzʼit",
+  "examples": [
+    {
+      "example_maya": "Tzʼitil xhi wal yaykʼay jun lemita sat txʼotxʼ",
+      "example_spa": "El sonido de la botella se oyó al quebrarse",
+      "dialect": null
+    }
+  ],
+  "uuid": "7fe29b5b-db77-4931-b248-01f0c805cd60"
+}

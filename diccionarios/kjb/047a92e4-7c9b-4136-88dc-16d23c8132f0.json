@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mixnajan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Lavarse la cara por la mañana",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "vi Chinmixnaji, aqʼ mixnajoq i //Mixnaj// i Mix",
+  "examples": [
+    {
+      "example_maya": "Naq Maltixh chi mixnaj naq yet sqʼinibʼ",
+      "example_spa": "Baltazar se lava la cara muy temprano",
+      "dialect": null
+    }
+  ],
+  "uuid": "047a92e4-7c9b-4136-88dc-16d23c8132f0"
+}

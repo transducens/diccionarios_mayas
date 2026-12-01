@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xononi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer ruido los trompos o ronrones al zambar",
+  "definitionDialect": "General",
+  "additional_text": "vi Chinxononi P Xon",
+  "examples": [
+    {
+      "example_maya": "Xononi yel yaw no onon",
+      "example_spa": "El ronrón está haciendo ruido",
+      "dialect": null
+    }
+  ],
+  "uuid": "e28945e9-3851-413b-9675-5e2a7fb4b06e"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼoxoj son",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tocar marimba",
+  "definitionDialect": "general",
+  "additional_text": "sv v Kʼox",
+  "examples": [
+    {
+      "example_maya": "Ayinti chi sje wuj kʼoxoj son",
+      "example_spa": "Yo puedo tocar marimba",
+      "dialect": null
+    }
+  ],
+  "uuid": "dbe58264-46dc-4f62-9942-b7874cdd6aaa"
+}

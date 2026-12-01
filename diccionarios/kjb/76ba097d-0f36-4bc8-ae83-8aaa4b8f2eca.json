@@ -1,0 +1,24 @@
+{
+  "entryWord": "Tzʼibʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Intzʼibʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "stzʼibʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Escritura",
+  "definitionDialect": "general",
+  "additional_text": "sInv STI Tzʼibʼ",
+  "examples": [
+    {
+      "example_maya": "Yobʼ ili stzʼibʼ ix unintiʼ",
+      "example_spa": "La letra de esta niña no está bien",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tzʼibʼ yul qʼanej",
+      "example_spa": "Escritura de cualquier idioma",
+      "dialect": null
+    }
+  ],
+  "uuid": "76ba097d-0f36-4bc8-ae83-8aaa4b8f2eca"
+}

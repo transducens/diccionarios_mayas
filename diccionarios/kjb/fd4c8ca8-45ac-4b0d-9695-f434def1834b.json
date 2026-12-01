@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼoybʼa",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Calentar pañales sobre fuego Sahumar cosas sagradas o personas por enfermedad",
+  "definitionDialect": "general",
+  "additional_text": "vt var Bʼoybʼaj (Eul)",
+  "examples": [
+    {
+      "example_maya": "Kobʼoybʼa jabʼoq naq unintiʼ, yamta kaoq el jabʼoqjun stzʼonal naqʼtuʼ",
+      "example_spa": "Chillón que es este niño, hay que sahumarlo un poco",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "fd4c8ca8-45ac-4b0d-9695-f434def1834b"
+}

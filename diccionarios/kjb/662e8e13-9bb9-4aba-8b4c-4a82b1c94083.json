@@ -1,0 +1,24 @@
+{
+  "entryWord": "Uslukʼeji",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hace once días",
+  "definitionDialect": "general",
+  "additional_text": "AdvT SN Us Núm //Uslukʼ//",
+  "examples": [
+    {
+      "example_maya": "Uslukʼeji tax max inbʼet kan chinabʼjul",
+      "example_spa": "Hace once días que fui a Huehuetenango",
+      "dialect": "Eul."
+    },
+    {
+      "example_maya": "Uslukʼeji tax max onbʼet kan ekʼ txonoj txitam Xelajubʼ",
+      "example_spa": "Hace once días que fuimos a vender coches a Quetzaltenango",
+      "dialect": null
+    }
+  ],
+  "uuid": "662e8e13-9bb9-4aba-8b4c-4a82b1c94083"
+}

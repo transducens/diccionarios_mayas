@@ -1,0 +1,19 @@
+{
+  "entryWord": "Katzʼan yeji",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Curvo de en medio: un palo",
+  "definitionDialect": "general",
+  "additional_text": "P var Katzʼan yayji (Eul)",
+  "examples": [
+    {
+      "example_maya": "Te spatzabʼil spat no chej katzʼan yej teʼ",
+      "example_spa": "La viga de la caballeriza está curva",
+      "dialect": null
+    }
+  ],
+  "uuid": "7ad86a43-efab-4891-9e5f-3a046866d7f4"
+}

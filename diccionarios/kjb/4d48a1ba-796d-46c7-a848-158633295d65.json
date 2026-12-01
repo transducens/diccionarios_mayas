@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mojayan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Unirse Juntarse Casarse",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "vi Chinmojayi, mojaynaq, aqʼmojayoq vi //Mojay// s Moj",
+  "examples": [
+    {
+      "example_maya": "Ix Axhul mayal mojay ix yetoq naq Luin",
+      "example_spa": "Angelina ya se juntó con Pedro",
+      "dialect": null
+    }
+  ],
+  "uuid": "4d48a1ba-796d-46c7-a848-158633295d65"
+}

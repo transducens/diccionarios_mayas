@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tepajich",
+  "entryWordDialect": null,
+  "altEntryWord": "Intepajich",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "teʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Tomate de árbol, tomate extranjero, árbol de tomate",
+  "definitionDialect": "Español",
+  "additional_text": "scl Adj Paj s Ich Teʼej (teej Sol)",
+  "examples": [
+    {
+      "example_maya": "Ay te tepajich chi stxon ix Axhul",
+      "example_spa": "Angelina vende tomate de árbol",
+      "dialect": null
+    }
+  ],
+  "uuid": "ec4b0d87-8a3f-496d-99b3-c80240bd9914"
+}

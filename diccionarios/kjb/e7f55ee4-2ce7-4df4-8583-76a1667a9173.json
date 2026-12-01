@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼolol",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Palo negro",
+  "definitionDialect": "Spanish",
+  "additional_text": "sInv Inkʼolol, skʼololal, teʼ Arbol",
+  "examples": [
+    {
+      "example_maya": "Max qʼaq naq jun kʼolol",
+      "example_spa": "El botó un palo negro",
+      "dialect": null
+    }
+  ],
+  "uuid": "e7f55ee4-2ce7-4df4-8583-76a1667a9173"
+}

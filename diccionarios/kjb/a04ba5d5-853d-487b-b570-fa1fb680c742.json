@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chilabʼi",
+  "entryWordDialect": null,
+  "altEntryWord": "Chi chilabʼi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "nutzʼlabʼi",
+  "altEntryWordDialect2": null,
+  "definition": "Picazón, comezón",
+  "definitionDialect": "",
+  "additional_text": "vi vi //Chilabʼ// sinón T Chi",
+  "examples": [
+    {
+      "example_maya": "Txʼoqxa chi chilabʼi wichin yuj yabʼil",
+      "example_spa": "Cómo me pica la espalda por los granos",
+      "dialect": null
+    }
+  ],
+  "uuid": "a04ba5d5-853d-487b-b570-fa1fb680c742"
+}

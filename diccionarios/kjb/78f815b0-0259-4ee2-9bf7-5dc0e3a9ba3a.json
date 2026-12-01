@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzojtzilil",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Txojtzilil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Tzoj",
+  "altEntryWordDialect2": null,
+  "definition": "Eperanza (insecto) Ahuizote",
+  "definitionDialect": "General",
+  "additional_text": "s Noʼ Sinón PT",
+  "examples": [
+    {
+      "example_maya": "Ay jun tzojtzilil max oktoq yul na",
+      "example_spa": "La esperanza entró a la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "78f815b0-0259-4ee2-9bf7-5dc0e3a9ba3a"
+}

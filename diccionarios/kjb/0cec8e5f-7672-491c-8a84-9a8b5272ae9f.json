@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txoklabʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Caminar o andar personas o animales Trotar",
+  "definitionDialect": "general",
+  "additional_text": "vi Chi txoklabʼi (Eul) l //Txoklabʼ// Txok",
+  "examples": [
+    {
+      "example_maya": "Txoklabʼi stoj jun miman chej sat akʼal",
+      "example_spa": "Una bestia grande camina por el campo",
+      "dialect": null
+    }
+  ],
+  "uuid": "0cec8e5f-7672-491c-8a84-9a8b5272ae9f"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yuʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Yu noʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Collar de animal Carnosidad colgante en el pescuezo de los jolotes, ovejas, cerdos, etc",
+  "definitionDialect": "General",
+  "additional_text": "SSP Coment",
+  "examples": [
+    {
+      "example_maya": "Ay yu jun inkalnel",
+      "example_spa": "Mi oveja tiene un collar en el pescuezo",
+      "dialect": null
+    }
+  ],
+  "uuid": "f0dffe40-949e-495c-b2e2-3e57bd88e094"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jechʼel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ruido al arrancar mazorca o una rama",
+  "definitionDialect": "Spanish",
+  "additional_text": "Afec Jechʼ T",
+  "examples": [
+    {
+      "example_maya": "Jechʼel xhi naq unin xol awal yion el yajan",
+      "example_spa": "El niño hace ruido entre la milpa al arrancar su elote",
+      "dialect": null
+    }
+  ],
+  "uuid": "6e43f467-4804-4ee6-a02c-5369a995d590"
+}

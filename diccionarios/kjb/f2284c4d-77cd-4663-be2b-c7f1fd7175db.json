@@ -1,0 +1,24 @@
+{
+  "entryWord": "Yax",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cangrejo Verde, azul, morado",
+  "definitionDialect": "",
+  "additional_text": "Adj Inyax, syaxil, chi yaxbʼi, aqʼ yaxbʼoq, noʼ Sinón Qʼan petx s Yax",
+  "examples": [
+    {
+      "example_maya": "Ix Kantel max man ix okʼon syax bʼay txonbʼal",
+      "example_spa": "Candelaria compró cinco cangrejos en el mercado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yax yili an inkamixh",
+      "example_spa": "Mi camisa es de color verde",
+      "dialect": null
+    }
+  ],
+  "uuid": "f2284c4d-77cd-4663-be2b-c7f1fd7175db"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lotʼlabʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cortar con tijeras muchas personas al mismo tiempo Ruido de las personas cortando",
+  "definitionDialect": "General",
+  "additional_text": "vi Chi lotʼlabʼi vi //Lotʼlabʼ// vt Lotʼ",
+  "examples": [
+    {
+      "example_maya": "Toxa kʼal chi lotʼlabʼi ebʼ naq tzuqilwom kalnel",
+      "example_spa": "Los trasquiladores de ovejas hacen mucho ruido para cortar",
+      "dialect": null
+    }
+  ],
+  "uuid": "e3be1a0b-6180-4edc-879f-68fb1df2867a"
+}

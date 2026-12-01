@@ -1,0 +1,19 @@
+{
+  "entryWord": "Cheqwajwom",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Cheqwajom",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mandadero servidor de otra persona de mayor autoridad",
+  "definitionDialect": "",
+  "additional_text": "sInv Incheqwajwom, naq var",
+  "examples": [
+    {
+      "example_maya": "Ajun winaqtiʼ, cheqwajwom kʼal yej bʼay cham alkal jusgao",
+      "example_spa": "Este hombre siempre es un mandadero del señor alcalde",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "a66c9a1c-f527-4459-bca7-1da36ae70226"
+}

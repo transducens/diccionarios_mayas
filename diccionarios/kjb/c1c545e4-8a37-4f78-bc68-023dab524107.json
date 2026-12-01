@@ -1,0 +1,34 @@
+{
+  "entryWord": "Kawil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cerca Cercano Salud Saludar Está cerca Está muy cerca",
+  "definitionDialect": "general",
+  "additional_text": "Adv Skawilal, inkawil Adj //Kawil// Aqʼ kawil kʼul (aqʼ skawil skʼul, Sol) Adv Adv A Kaw",
+  "examples": [
+    {
+      "example_maya": "Skawilal konobʼ ay inna",
+      "example_spa": "Mi casa está cerca del pueblo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ayinti chingʼan inkawil bʼay cham komam",
+      "example_spa": "Yo le pido mi salud a nuestro señor",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kawil ay",
+      "example_spa": "Está cerca",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kawil chʼan",
+      "example_spa": "Está muy cerca",
+      "dialect": null
+    }
+  ],
+  "uuid": "c1c545e4-8a37-4f78-bc68-023dab524107"
+}

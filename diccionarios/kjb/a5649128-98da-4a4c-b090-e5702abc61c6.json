@@ -1,0 +1,19 @@
+{
+  "entryWord": "Saqmerinaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Desteñido: algo de color blanco y limpio",
+  "definitionDialect": "general",
+  "additional_text": "Adj Adj Saq P Mer",
+  "examples": [
+    {
+      "example_maya": "Saqmerinaq yili jun swex naq uninti",
+      "example_spa": "El pantalón de este niño está desteñido",
+      "dialect": null
+    }
+  ],
+  "uuid": "a5649128-98da-4a4c-b090-e5702abc61c6"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yich yakʼun",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Yich wakʼun",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Tel snuqʼ",
+  "altEntryWordDialect2": "Eul",
+  "definition": "Nuca",
+  "definitionDialect": "",
+  "additional_text": "scl Sinón Sinón Ich snuqʼ (Eul) s Ich A Akʼ",
+  "examples": [
+    {
+      "example_maya": "Ay jun yabʼil yin yich yakʼun naq unin",
+      "example_spa": "En la nuca del niño tiene un grano",
+      "dialect": null
+    }
+  ],
+  "uuid": "351b4c90-7be7-49d8-ab1b-3faadb2ec0bd"
+}

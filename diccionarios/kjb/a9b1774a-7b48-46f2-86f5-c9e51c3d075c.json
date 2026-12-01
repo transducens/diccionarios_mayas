@@ -1,0 +1,19 @@
+{
+  "entryWord": "Julum txay",
+  "entryWordDialect": null,
+  "altEntryWord": "julom txay",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Garza",
+  "definitionDialect": "general",
+  "additional_text": "SAgen Injulum txay, noʼ t Jul s Txay Tzʼikin, noʼ",
+  "examples": [
+    {
+      "example_maya": "Bʼay aʼ mimeq aʼej ay no julum txay",
+      "example_spa": "En los lagos hay garzas",
+      "dialect": null
+    }
+  ],
+  "uuid": "a9b1774a-7b48-46f2-86f5-c9e51c3d075c"
+}

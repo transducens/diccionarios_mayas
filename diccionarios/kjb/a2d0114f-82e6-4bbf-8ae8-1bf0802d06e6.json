@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼonoʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tocar a la puerta Ruido al golper madera Arquear",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt Chinkʼonoʼ, kʼonbʼil, chinkʼonwi, kʼonoj, kʼonwal v Kʼon",
+  "examples": [
+    {
+      "example_maya": "Ix ix, chi kʼon ix te ti na",
+      "example_spa": "La mujer toca a la puerta",
+      "dialect": null
+    }
+  ],
+  "uuid": "a2d0114f-82e6-4bbf-8ae8-1bf0802d06e6"
+}

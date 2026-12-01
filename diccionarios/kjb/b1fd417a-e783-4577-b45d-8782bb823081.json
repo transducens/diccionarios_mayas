@@ -1,0 +1,19 @@
+{
+  "entryWord": "Saqinnam",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "saqtzolol",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mariposa blanca",
+  "definitionDialect": "",
+  "additional_text": "SMS Insaqinnam, noʼ Var AT Sa ST Na Nam, tzolol Noʼ",
+  "examples": [
+    {
+      "example_maya": "Xiwil no saqinnam chi ekʼ yin an itaj",
+      "example_spa": "En la hortaliza hay muchas mariposas blancas",
+      "dialect": "sol."
+    }
+  ],
+  "uuid": "b1fd417a-e783-4577-b45d-8782bb823081"
+}

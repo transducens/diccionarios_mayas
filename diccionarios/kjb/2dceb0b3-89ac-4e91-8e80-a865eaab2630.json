@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pinul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Guapinol",
+  "definitionDialect": "general",
+  "additional_text": "sInv Inpinul, teʼ",
+  "examples": [
+    {
+      "example_maya": "Ay te pinul chi txonlay txombʼal",
+      "example_spa": "En el mercado venden guapinol",
+      "dialect": null
+    }
+  ],
+  "uuid": "2dceb0b3-89ac-4e91-8e80-a865eaab2630"
+}

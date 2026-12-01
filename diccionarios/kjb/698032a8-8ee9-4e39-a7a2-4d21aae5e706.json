@@ -1,0 +1,24 @@
+{
+  "entryWord": "Pojoʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Separar Partir, dividir Rajar Repartir Tajar Repartir, dividir Repartidos",
+  "definitionDialect": "general",
+  "additional_text": "vt Chinpojoʼ, chinpojwi, chinpojwaji, pojbʼil, pojoj, pojwal VTDir Pojeloq, pojiloq (pojbʼil eloq) ppl Pojbʼiltoq pt Poj",
+  "examples": [
+    {
+      "example_maya": "Ix unin max spojel ix no kalnel xol no chiwo",
+      "example_spa": "La niña separó las ovejas de los chivos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Poj kabʼ kositi inqʼan etoq",
+      "example_spa": "Por favor, rajá este poquito de leña",
+      "dialect": null
+    }
+  ],
+  "uuid": "698032a8-8ee9-4e39-a7a2-4d21aae5e706"
+}

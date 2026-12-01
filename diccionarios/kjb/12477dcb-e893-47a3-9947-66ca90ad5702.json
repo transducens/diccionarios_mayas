@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼulbʼej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Bulbʼeʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Dejar amontonado",
+  "definitionDialect": "General",
+  "additional_text": "p Chinbʼulbʼej vr //Bʼulbʼe// (Eul) Var bʼulbʼaj p Bʼul",
+  "examples": [
+    {
+      "example_maya": "Max bʼet inbʼulbʼej jun tzan qʼalem xol awal",
+      "example_spa": "Fui a amontonar la basura entre la milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "12477dcb-e893-47a3-9947-66ca90ad5702"
+}

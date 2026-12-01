@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jolom oy",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Solera",
+  "definitionDialect": "general",
+  "additional_text": "scl Injolom oy, teʼ",
+  "examples": [
+    {
+      "example_maya": "Kabʼ sjolom oy iqbʼil ok yuj naq Xhuxhep",
+      "example_spa": "José llevaba cargando dos soleras",
+      "dialect": null
+    }
+  ],
+  "uuid": "c6039088-0043-4c44-8071-dbc3f40a70c4"
+}

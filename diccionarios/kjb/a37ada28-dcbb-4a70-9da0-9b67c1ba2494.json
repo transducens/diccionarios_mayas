@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzakaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Tzakajteq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Tzak",
+  "altEntryWordDialect2": null,
+  "definition": "Sacar cosas de una olla, como tamales bien calientes Sacar algo caliente de una olla grande, como tamales, etc",
+  "definitionDialect": "Español",
+  "additional_text": "vt Chintzakaʼ, chintzakwi, tzakbʼil, tzakoj VTDir T",
+  "examples": [
+    {
+      "example_maya": "Katal, tzakajteq ixim txʼix yultxikombʼal",
+      "example_spa": "Catarina, sacá los tamales de la olla",
+      "dialect": null
+    }
+  ],
+  "uuid": "a37ada28-dcbb-4a70-9da0-9b67c1ba2494"
+}

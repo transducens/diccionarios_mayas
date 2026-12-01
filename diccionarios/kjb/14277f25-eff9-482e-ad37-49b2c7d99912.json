@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mejan ayoq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Desmayado o tirado al suelo",
+  "definitionDialect": "",
+  "additional_text": "PDir P Mej",
+  "examples": [
+    {
+      "example_maya": "Naq unin mejan ay naq yul sqʼabʼ stxutx",
+      "example_spa": "El niño está desmayado en los brazos de su madre",
+      "dialect": null
+    }
+  ],
+  "uuid": "14277f25-eff9-482e-ad37-49b2c7d99912"
+}

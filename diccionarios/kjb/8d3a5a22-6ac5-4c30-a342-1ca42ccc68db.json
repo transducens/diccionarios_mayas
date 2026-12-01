@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼaxep",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "El otro lado de una calle, un río una montaña",
+  "definitionDialect": "General",
+  "additional_text": "ssp Sqʼaxepal",
+  "examples": [
+    {
+      "example_maya": "Mitad A taʼ qʼaxeptuʼ kajan naq wuxhtaq",
+      "example_spa": "Mi hermano vive en aquel lado",
+      "dialect": null
+    }
+  ],
+  "uuid": "8d3a5a22-6ac5-4c30-a342-1ca42ccc68db"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xepin eʼ",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Xolco",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Tʼamix",
+  "altEntryWordDialect2": null,
+  "definition": "Martín está xolco",
+  "definitionDialect": "",
+  "additional_text": "scl Sinón PT Xep s E",
+  "examples": [
+    {
+      "example_maya": "Xepin eʼ naq Maltin",
+      "example_spa": "Martín está xolco",
+      "dialect": null
+    }
+  ],
+  "uuid": "c13970e7-d799-4ca0-986d-ab54cfbd6b6c"
+}

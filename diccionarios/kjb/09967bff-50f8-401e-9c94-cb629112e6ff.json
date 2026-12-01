@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼojxi",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "iqxi",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": "niqxi",
+  "altEntryWordDialect2": "Sol",
+  "definition": "Gruñir el marrano un poco lento",
+  "definitionDialect": "General",
+  "additional_text": "VI Chi qʼojxi l //Qʼojx// Sinón Sinón VIS Qʼoj",
+  "examples": [
+    {
+      "example_maya": "Chi qʼojxi no txitam yuj sik",
+      "example_spa": "El cerdo gruñe por el frío",
+      "dialect": null
+    }
+  ],
+  "uuid": "09967bff-50f8-401e-9c94-cb629112e6ff"
+}

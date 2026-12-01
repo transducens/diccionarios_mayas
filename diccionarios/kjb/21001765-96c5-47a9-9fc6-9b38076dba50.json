@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Yanebʼil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Privarse de, reservar algo de comida para alguien, guardar",
+  "definitionDialect": "v.t.",
+  "additional_text": "t Yane",
+  "examples": [
+    {
+      "example_maya": "Yanej kan jabʼoq achibʼej yet ayekal",
+      "example_spa": "Reserve un poco de carne para mañana",
+      "dialect": null
+    }
+  ],
+  "uuid": "21001765-96c5-47a9-9fc6-9b38076dba50"
+}

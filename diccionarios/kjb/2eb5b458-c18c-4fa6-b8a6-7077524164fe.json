@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼalem",
+  "entryWordDialect": null,
+  "altEntryWord": "Qʼa",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Qʼayilal",
+  "altEntryWordDialect2": null,
+  "definition": "Basura",
+  "definitionDialect": "General",
+  "additional_text": "sInv Inqʼalem, an, teʼ txʼotxʼ vi",
+  "examples": [
+    {
+      "example_maya": "Xiwil qʼalem yul na",
+      "example_spa": "En la casa hay mucha basura",
+      "dialect": null
+    }
+  ],
+  "uuid": "2eb5b458-c18c-4fa6-b8a6-7077524164fe"
+}

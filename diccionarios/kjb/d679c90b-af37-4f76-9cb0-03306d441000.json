@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kajyom",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Habitante",
+  "definitionDialect": "General",
+  "additional_text": "SAgen Inkajyom, naq, ix Wet kajyomal (Eul)",
+  "examples": [
+    {
+      "example_maya": "Bʼay jun txʼotxʼti txennej kajyom",
+      "example_spa": "En ese lugar hay pocos habitantes",
+      "dialect": null
+    }
+  ],
+  "uuid": "d679c90b-af37-4f76-9cb0-03306d441000"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Syail kʼulej",
+  "entryWordDialect": null,
+  "altEntryWord": "Syail inkʼul",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Dolor de estómago",
+  "definitionDialect": "general",
+  "additional_text": "SDS cham Ilyaʼ",
+  "examples": [
+    {
+      "example_maya": "Ay syail kʼul naq unin",
+      "example_spa": "El niño tiene dolor de estómago",
+      "dialect": null
+    }
+  ],
+  "uuid": "fb1e0825-8840-4e08-8aeb-0c6c576e8f5c"
+}

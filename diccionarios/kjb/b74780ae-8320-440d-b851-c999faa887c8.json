@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzeqbʼal taj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Palo donde se pone ocote para alumbrar (ocotero)",
+  "definitionDialect": "general",
+  "additional_text": "SInstrS Intzeqbʼal taj, teʼ",
+  "examples": [
+    {
+      "example_maya": "Max tzʼatoq te tzeqbʼal taj",
+      "example_spa": "El ocotero se quemó",
+      "dialect": null
+    }
+  ],
+  "uuid": "b74780ae-8320-440d-b851-c999faa887c8"
+}

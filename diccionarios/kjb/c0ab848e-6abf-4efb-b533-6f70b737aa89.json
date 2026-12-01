@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chukleʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Chuklebʼil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mover algo Probar batir",
+  "definitionDialect": "general",
+  "additional_text": "vt Var Chuklej (Eul)",
+  "examples": [
+    {
+      "example_maya": "Chukleto yul jun olantuʼ, yamita atu ayaktoq jun txʼowtuʼ",
+      "example_spa": "Moveʼ en ese hoyo, tal vez ahí está el ratón",
+      "dialect": null
+    }
+  ],
+  "uuid": "c0ab848e-6abf-4efb-b533-6f70b737aa89"
+}

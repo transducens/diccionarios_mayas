@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yolina",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Qʼabʼ yolin, qʼabʼ yolína",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Violín Arco para tocar violín",
+  "definitionDialect": "Español",
+  "additional_text": "sInv teʼ Inyolina, teʼ scl",
+  "examples": [
+    {
+      "example_maya": "Naq Palas max man naq jun syolin",
+      "example_spa": "Francisco compró un violín",
+      "dialect": null
+    }
+  ],
+  "uuid": "84d15449-4095-4c30-a0e5-2b20d4ed0942"
+}

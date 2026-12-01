@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jatxobʼtanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chinjatxobʼtanej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rascar rápidamente",
+  "definitionDialect": "general",
+  "additional_text": "VT T //Jatxobʼtaneʼ// P Jatx",
+  "examples": [
+    {
+      "example_maya": "Naq Luin chi jatxobʼtanej naq sqʼabʼ bʼay max schi no xen",
+      "example_spa": "Pedro se rasca la mano donde le picó el zancudo",
+      "dialect": null
+    }
+  ],
+  "uuid": "9afabef2-40c0-4e87-8af1-fba73f974475"
+}

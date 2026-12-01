@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chʼobʼtiʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Chʼobʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Tiʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Bostezo",
+  "definitionDialect": "General",
+  "additional_text": "sInv Inchʼobʼtiʼ s s",
+  "examples": [
+    {
+      "example_maya": "Txʼoqxa yaj schʼobʼti ix wanabʼ yuj wayan",
+      "example_spa": "Mi hermana está bostezando por el desvelo",
+      "dialect": null
+    }
+  ],
+  "uuid": "635ca940-61fe-46a6-951d-4b4ee69504f5"
+}

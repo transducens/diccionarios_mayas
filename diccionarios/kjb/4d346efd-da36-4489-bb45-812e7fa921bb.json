@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xemtoq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Quitar pedazos a la orilla de tortilla o pan",
+  "definitionDialect": "",
+  "additional_text": "vtd Chinxemwitoq PT Xem",
+  "examples": [
+    {
+      "example_maya": "Ix xhepel max xemtoq ix xim patej",
+      "example_spa": "Isabel le quitó un pedazo a la orilla de la tortilla",
+      "dialect": null
+    }
+  ],
+  "uuid": "4d346efd-da36-4489-bb45-812e7fa921bb"
+}

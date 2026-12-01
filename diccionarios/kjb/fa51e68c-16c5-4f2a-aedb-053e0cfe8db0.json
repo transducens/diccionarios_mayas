@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ajbʼabʼel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Primer día de la fiesta titular",
+  "definitionDialect": "Spanish",
+  "additional_text": "NumOrd Sl Aj",
+  "examples": [
+    {
+      "example_maya": "Ajbʼabʼel qʼin yet kʼutiʼ",
+      "example_spa": "Hoy es el primer día de la fiesta",
+      "dialect": null
+    }
+  ],
+  "uuid": "fa51e68c-16c5-4f2a-aedb-053e0cfe8db0"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xititi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar lleno (animal)",
+  "definitionDialect": "Español",
+  "additional_text": "vAfc Chi xititi PT Xit",
+  "examples": [
+    {
+      "example_maya": "Xititi max yun skʼul no yal mis",
+      "example_spa": "El gatito está muy lleno",
+      "dialect": null
+    }
+  ],
+  "uuid": "db7209c1-c9c1-4966-8812-12ce869a9284"
+}

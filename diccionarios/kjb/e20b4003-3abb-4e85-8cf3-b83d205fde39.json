@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kepan yeji",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Chinkepbʼaʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "kepan yayji",
+  "altEntryWordDialect2": "Eul",
+  "definition": "Redondo: grande como yerba que crece en el suelo o roncha por piquete de insecto",
+  "definitionDialect": "Spanish",
+  "additional_text": "P var Kep",
+  "examples": [
+    {
+      "example_maya": "Toxa kʼal kepan yej jun yaxqʼayil yin insat",
+      "example_spa": "Tengo una roncha grande en la cara",
+      "dialect": null
+    }
+  ],
+  "uuid": "e20b4003-3abb-4e85-8cf3-b83d205fde39"
+}

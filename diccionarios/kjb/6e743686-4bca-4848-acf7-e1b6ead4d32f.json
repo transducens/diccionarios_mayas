@@ -1,0 +1,19 @@
+{
+  "entryWord": "Poy, poyej",
+  "entryWordDialect": null,
+  "altEntryWord": "Inpoy, noʼ, txʼan",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mecapal",
+  "definitionDialect": "Spanish",
+  "additional_text": "SOS",
+  "examples": [
+    {
+      "example_maya": "Max tʼinchaj txʼan poyej yuj yalil iqatz",
+      "example_spa": "El mecapal se reventó por la carga",
+      "dialect": null
+    }
+  ],
+  "uuid": "6e743686-4bca-4848-acf7-e1b6ead4d32f"
+}

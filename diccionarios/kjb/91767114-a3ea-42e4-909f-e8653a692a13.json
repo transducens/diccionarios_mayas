@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kalinaq",
+  "entryWordDialect": null,
+  "altEntryWord": "Yaxkalinaq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cara demacrada",
+  "definitionDialect": "General",
+  "additional_text": "Adj Adj",
+  "examples": [
+    {
+      "example_maya": "Naq ukʼum an yaxkalinaq xakʼal yili sat",
+      "example_spa": "El bolo tiene la cara demacrada",
+      "dialect": null
+    }
+  ],
+  "uuid": "91767114-a3ea-42e4-909f-e8653a692a13"
+}

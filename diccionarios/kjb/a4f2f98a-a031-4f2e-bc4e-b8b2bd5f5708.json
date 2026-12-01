@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼexchaj yili",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cambiar de color",
+  "definitionDialect": "General",
+  "additional_text": "vic Chi kʼexchaj wili",
+  "examples": [
+    {
+      "example_maya": "Max kʼexchaj yili te inna, yuj max inbʼonoʼ",
+      "example_spa": "Yo pinté mi casa y cambio de color",
+      "dialect": null
+    }
+  ],
+  "uuid": "a4f2f98a-a031-4f2e-bc4e-b8b2bd5f5708"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chulubʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Inchulubʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "teʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Palojiote",
+  "definitionDialect": "General",
+  "additional_text": "SInv T Chul",
+  "examples": [
+    {
+      "example_maya": "Ay oxebʼ inchulubʼ txʼotxʼ intxʼotxʼ",
+      "example_spa": "Tengo tres palos jiotes en mi terreno",
+      "dialect": null
+    }
+  ],
+  "uuid": "ad8be532-79ec-415c-982d-2867c2e185d9"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chaich",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Schaichal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chi chaichbʼi",
+  "altEntryWordDialect2": null,
+  "definition": "Racimo pequeño",
+  "definitionDialect": "general",
+  "additional_text": "Adj //Chaich//",
+  "examples": [
+    {
+      "example_maya": "Hay jun yal chaich purtonixh max yiteq cham Xhuxhep",
+      "example_spa": "Don José trajo un racimo de plátanos",
+      "dialect": null
+    }
+  ],
+  "uuid": "37df1d3f-bb21-46a5-bd71-74516549f58d"
+}

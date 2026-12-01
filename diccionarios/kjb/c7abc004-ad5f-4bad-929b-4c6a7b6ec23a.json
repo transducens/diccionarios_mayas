@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txaklabʼi toji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gatear (niño)",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "VI Txaklabʼi intoji PT Txak",
+  "examples": [
+    {
+      "example_maya": "Naq nenes unin txaklabʼi stoj sat txʼotxʼ",
+      "example_spa": "El bebé está gateando en el suelo",
+      "dialect": null
+    }
+  ],
+  "uuid": "c7abc004-ad5f-4bad-929b-4c6a7b6ec23a"
+}

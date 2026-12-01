@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzimi",
+  "entryWordDialect": null,
+  "altEntryWord": "tzemi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Tzet-xami",
+  "altEntryWordDialect2": null,
+  "definition": "A saber",
+  "definitionDialect": "Spanish",
+  "additional_text": "PartD var tzixami Tzim",
+  "examples": [
+    {
+      "example_maya": "Tzimi, ma tol oq intoq ma kʼamaq",
+      "example_spa": "A saber si me voy todavía o ya no",
+      "dialect": null
+    }
+  ],
+  "uuid": "d118133e-68e6-4375-bbf8-e8eb50a67369"
+}

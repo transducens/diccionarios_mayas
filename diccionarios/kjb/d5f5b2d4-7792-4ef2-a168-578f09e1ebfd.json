@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼisil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Costura",
+  "definitionDialect": "General",
+  "additional_text": "s An, noʼ sT Tzʼis",
+  "examples": [
+    {
+      "example_maya": "Mayal nikʼchaj bʼay stzʼisil an wexej",
+      "example_spa": "La costura del pantalón se rompió",
+      "dialect": null
+    }
+  ],
+  "uuid": "d5f5b2d4-7792-4ef2-a168-578f09e1ebfd"
+}

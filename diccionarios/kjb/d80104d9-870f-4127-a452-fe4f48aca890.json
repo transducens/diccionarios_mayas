@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kawan",
+  "entryWordDialect": null,
+  "altEntryWord": "Skawanil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Dos personas Las dos, personas",
+  "definitionDialect": "general",
+  "additional_text": "ClasNum Ka",
+  "examples": [
+    {
+      "example_maya": "Kawan ebʼ ix max toj manjoq txombʼal",
+      "example_spa": "Las dos mujeres se fueron a comprar al mercado",
+      "dialect": null
+    }
+  ],
+  "uuid": "d80104d9-870f-4127-a452-fe4f48aca890"
+}

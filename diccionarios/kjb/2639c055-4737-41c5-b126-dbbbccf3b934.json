@@ -1,0 +1,24 @@
+{
+  "entryWord": "Kʼis",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Edentina del zorrillo Ahumada- comida o bebida",
+  "definitionDialect": "General",
+  "additional_text": "Adj Skʼisal, chi kʼisbʼi, aqʼ kʼisbʼoq Adj Kʼis",
+  "examples": [
+    {
+      "example_maya": "Wal skʼisal jun pay yina",
+      "example_spa": "Afuera hay mucha edentina de zorrillo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Mayal kʼisbʼi ixim ulul",
+      "example_spa": "El atol ya se ahumó",
+      "dialect": null
+    }
+  ],
+  "uuid": "2639c055-4737-41c5-b126-dbbbccf3b934"
+}

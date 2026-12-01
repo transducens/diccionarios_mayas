@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼutix",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "wotix",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Peludo, hombre de pelo largo",
+  "definitionDialect": "",
+  "additional_text": "Adj Chi qʼutixbʼi Sinón vt Qʼut",
+  "examples": [
+    {
+      "example_maya": "Ay jun naq qʼutix unin chi ekʼ xol anima",
+      "example_spa": "Un niño peludo anda entre la gente",
+      "dialect": null
+    }
+  ],
+  "uuid": "17bcbef6-5215-4b48-8c10-2d35192e1870"
+}

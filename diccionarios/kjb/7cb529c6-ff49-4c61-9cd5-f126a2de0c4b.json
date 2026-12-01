@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tojlobʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "Intojlobʼal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chʼen",
+  "altEntryWordDialect2": null,
+  "definition": "Impuesto, tributo",
+  "definitionDialect": "General",
+  "additional_text": "sc t //Tojlo// si Toj",
+  "examples": [
+    {
+      "example_maya": "Naq Antil max bʼet yaqʼ naq chʼen tojlobʼal bʼay alkal",
+      "example_spa": "Andrés fue a pagarle el impuesto al alcalde",
+      "dialect": null
+    }
+  ],
+  "uuid": "7cb529c6-ff49-4c61-9cd5-f126a2de0c4b"
+}

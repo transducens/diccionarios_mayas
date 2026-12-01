@@ -1,0 +1,19 @@
+{
+  "entryWord": "Wotzoʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Chinwotzoʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chinwotzwi",
+  "altEntryWordDialect2": null,
+  "definition": "Llevar por puños",
+  "definitionDialect": "general",
+  "additional_text": "vt wotzbʼil, wotzoj PT Wotz",
+  "examples": [
+    {
+      "example_maya": "Wotztoq kabʼ wotzan ubʼal yul an txʼuy",
+      "example_spa": "Llevate dos puños de frijol en la bolsa",
+      "dialect": null
+    }
+  ],
+  "uuid": "8ed88d3d-7e88-4961-a7bc-ad8d4e0ac0e4"
+}

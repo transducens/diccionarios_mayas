@@ -1,0 +1,19 @@
+{
+  "entryWord": "Utxum",
+  "entryWordDialect": null,
+  "altEntryWord": "Kʼix utxum",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tacuazín Puerco espín",
+  "definitionDialect": "general",
+  "additional_text": "sInv Wutxum, noʼ sms s Utx",
+  "examples": [
+    {
+      "example_maya": "Ay jun utxum lanan lowi mansan",
+      "example_spa": "El tacuazín está comiendo las mazorcas",
+      "dialect": null
+    }
+  ],
+  "uuid": "51c88286-1ee6-4e40-803d-72f5c6d3a93b"
+}

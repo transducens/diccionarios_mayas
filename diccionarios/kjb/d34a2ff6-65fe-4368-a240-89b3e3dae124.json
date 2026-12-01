@@ -1,0 +1,19 @@
+{
+  "entryWord": "Sabʼejal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Regalo",
+  "definitionDialect": "General",
+  "additional_text": "sInv Insabʼejal vt Sa",
+  "examples": [
+    {
+      "example_maya": "Ix Anixh, max bʼet yaqʼ ix sabʼejal bʼay ebʼ nupan",
+      "example_spa": "Ana fue a darles regalos a los del casamiento",
+      "dialect": null
+    }
+  ],
+  "uuid": "d34a2ff6-65fe-4368-a240-89b3e3dae124"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jaywan?",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "¿Cuántas?",
+  "definitionDialect": "general",
+  "additional_text": "Cuant (personas)",
+  "examples": [
+    {
+      "example_maya": "¿Jaywan anima lanan smulnaji?",
+      "example_spa": "¿Cuántas personas están trabajando?",
+      "dialect": null
+    }
+  ],
+  "uuid": "725c5b09-b595-4a86-ab49-154be3986487"
+}

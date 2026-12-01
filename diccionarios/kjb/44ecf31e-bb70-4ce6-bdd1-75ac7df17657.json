@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txajelwom",
+  "entryWordDialect": null,
+  "altEntryWord": "Intxajelwom",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "cham",
+  "altEntryWordDialect2": null,
+  "definition": "Rezal Rezador, orador Gente de la religión Maya",
+  "definitionDialect": "general",
+  "additional_text": "sAg s Txaj",
+  "examples": [
+    {
+      "example_maya": "Cham txajelwom chi txajli cham jun jun kʼu",
+      "example_spa": "El señor rezador reza cada día",
+      "dialect": null
+    }
+  ],
+  "uuid": "44ecf31e-bb70-4ce6-bdd1-75ac7df17657"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chʼentéja",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Lámina",
+  "definitionDialect": "General",
+  "additional_text": "sc Inchʼenteja, chʼen",
+  "examples": [
+    {
+      "example_maya": "Chʼenteja max ajtoq yibʼan sna cham Kuin",
+      "example_spa": "El techo de la casa de Pascual es de lámina",
+      "dialect": null
+    }
+  ],
+  "uuid": "ddd67907-0f57-421d-8500-1a16af3a643a"
+}

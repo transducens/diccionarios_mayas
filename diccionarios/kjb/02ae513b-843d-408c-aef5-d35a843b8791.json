@@ -1,0 +1,19 @@
+{
+  "entryWord": "Michʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Michʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Noʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Concha",
+  "definitionDialect": "",
+  "additional_text": "SInv Inmichʼ, noʼ S",
+  "examples": [
+    {
+      "example_maya": "Bʼay txombʼal chi txonlay no michʼ",
+      "example_spa": "En el mercado venden conchas",
+      "dialect": null
+    }
+  ],
+  "uuid": "02ae513b-843d-408c-aef5-d35a843b8791"
+}

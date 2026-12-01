@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kuyis",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cuyo, conejillo de indias",
+  "definitionDialect": "general",
+  "additional_text": "sInv Inkuyis, noʼ Sinón utuy s Kuyis Noʼ",
+  "examples": [
+    {
+      "example_maya": "No kuyis watxʼ chiji noʼ",
+      "example_spa": "La carne del conejillo es sabrosa",
+      "dialect": null
+    }
+  ],
+  "uuid": "3784bf41-1e10-4824-aa1c-75163e832e26"
+}

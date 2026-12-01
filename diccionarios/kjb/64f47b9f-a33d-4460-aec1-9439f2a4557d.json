@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mitxʼle sbʼa",
+  "entryWordDialect": null,
+  "altEntryWord": "Mitxʼlejbʼa",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Conectar, enlazar, unirse o enredarse entre sí Agarrar",
+  "definitionDialect": "",
+  "additional_text": "vRefl Chi smitxʼle sbʼa var (Eul)",
+  "examples": [
+    {
+      "example_maya": "Naq winaq mitxʼlenaq sbʼaʼ naq yetoq sqʼanabʼ ix",
+      "example_spa": "Los novios van agarrados de la mano",
+      "dialect": null
+    }
+  ],
+  "uuid": "64f47b9f-a33d-4460-aec1-9439f2a4557d"
+}

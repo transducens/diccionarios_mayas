@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xotxʼli",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pelearse muchos niños Llorar mucho un niño",
+  "definitionDialect": "general",
+  "additional_text": "vi Chi xotxʼli //Xotxʼl// s Xotxʼ",
+  "examples": [
+    {
+      "example_maya": "Tol chi xotxʼli jun naq unintiʼ",
+      "example_spa": "Este niño tiene algo, por eso llora mucho",
+      "dialect": null
+    }
+  ],
+  "uuid": "554d079b-8e01-4258-8687-0f0a419c2166"
+}

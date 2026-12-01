@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yaxqʼail",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Llaga, roncha grande e infecciosa",
+  "definitionDialect": "Spanish",
+  "additional_text": "sInv Cham a Yax l Qʼa Yabʼil",
+  "examples": [
+    {
+      "example_maya": "Max aj yaxqʼayil yin yaqan ix Malin",
+      "example_spa": "A María le salió una llaga en el pie",
+      "dialect": null
+    }
+  ],
+  "uuid": "d4221f2e-0068-4717-9cbf-2bbdda182bfe"
+}

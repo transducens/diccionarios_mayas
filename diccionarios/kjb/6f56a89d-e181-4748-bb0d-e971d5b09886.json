@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xep",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tamal hecho de frijol en granos tiernos",
+  "definitionDialect": "",
+  "additional_text": "sInv Inxep, xim (ixim Sol) PT Xep Txʼix, ixim, loj",
+  "examples": [
+    {
+      "example_maya": "Ix Katal max yajtoq ix ixim xep",
+      "example_spa": "Catarina hizo tamales con frijoles tiernos",
+      "dialect": null
+    }
+  ],
+  "uuid": "6f56a89d-e181-4748-bb0d-e971d5b09886"
+}

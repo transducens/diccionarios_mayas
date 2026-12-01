@@ -1,0 +1,19 @@
+{
+  "entryWord": "Iom qʼanej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mensajero",
+  "definitionDialect": "General",
+  "additional_text": "sAgen Wiom qʼanej, naq t I s Qʼan",
+  "examples": [
+    {
+      "example_maya": "A jun achʼejtiʼ, iom qʼanej",
+      "example_spa": "Este joven es mensajero",
+      "dialect": null
+    }
+  ],
+  "uuid": "380a5882-4cdf-41d5-b6be-67f261a0e584"
+}

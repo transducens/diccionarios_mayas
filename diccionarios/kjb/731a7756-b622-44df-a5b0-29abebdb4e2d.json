@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xhankrixtan",
+  "entryWordDialect": null,
+  "altEntryWord": "Cheqbʼej pale",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sacristán",
+  "definitionDialect": "",
+  "additional_text": "s Inxhankrixtan, cham Sinón",
+  "examples": [
+    {
+      "example_maya": "Cham xhankrixtan, max toj cham yetoq cham pale kuywal",
+      "example_spa": "El señor sacristán se fue con el sacerdote a predicar",
+      "dialect": null
+    }
+  ],
+  "uuid": "731a7756-b622-44df-a5b0-29abebdb4e2d"
+}

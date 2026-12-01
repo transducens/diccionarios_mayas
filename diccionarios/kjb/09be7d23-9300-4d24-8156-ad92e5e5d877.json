@@ -1,0 +1,19 @@
+{
+  "entryWord": "Sam",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Comal",
+  "definitionDialect": "",
+  "additional_text": "sInv Insam, txʼotxʼ, chʼen s Sam",
+  "examples": [
+    {
+      "example_maya": "Max poj txʼotxʼ sam yuj ix unin",
+      "example_spa": "La niña quebró el comal",
+      "dialect": null
+    }
+  ],
+  "uuid": "09be7d23-9300-4d24-8156-ad92e5e5d877"
+}

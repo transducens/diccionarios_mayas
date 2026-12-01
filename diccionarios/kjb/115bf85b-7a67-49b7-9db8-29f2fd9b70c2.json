@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kokʼbʼijneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Kokʼbʼijnej",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer pedazos, despedazar, repartir en pedazos",
+  "definitionDialect": "",
+  "additional_text": "vt",
+  "examples": [
+    {
+      "example_maya": "Kokʼbʼijnetoq ixim pan yin ebʼ naq unin",
+      "example_spa": "Repartí en pedazos el pan entre los niños",
+      "dialect": null
+    }
+  ],
+  "uuid": "115bf85b-7a67-49b7-9db8-29f2fd9b70c2"
+}

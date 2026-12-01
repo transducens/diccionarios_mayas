@@ -1,0 +1,19 @@
+{
+  "entryWord": "Potzi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Dormirse una parte del cuerpo",
+  "definitionDialect": "",
+  "additional_text": "VI Chinpotzi, potznaq VIS Potz",
+  "examples": [
+    {
+      "example_maya": "Mayal inpotzi kʼamxa chi sje inbʼeyi",
+      "example_spa": "Se me durmió el pie, ya no puedo caminar",
+      "dialect": null
+    }
+  ],
+  "uuid": "f7331829-586d-4569-ba9a-bf53b529c562"
+}

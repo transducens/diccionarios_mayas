@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tox",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Día del Calendario Maya",
+  "definitionDialect": "general",
+  "additional_text": "s Cham s Tox Kʼual txaj",
+  "examples": [
+    {
+      "example_maya": "Chintoj txajloq konobʼ yekal, tol tox cham",
+      "example_spa": "Mañana iré a rezar al pueblo, es día del calendario Maya",
+      "dialect": null
+    }
+  ],
+  "uuid": "8fedd23b-2b80-484a-bdbf-3fd6bfb2c321"
+}

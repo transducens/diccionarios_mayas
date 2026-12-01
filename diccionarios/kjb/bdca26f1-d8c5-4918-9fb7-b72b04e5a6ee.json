@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kis",
+  "entryWordDialect": null,
+  "altEntryWord": "Skis",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "noʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Aguijón Su aguijón",
+  "definitionDialect": "Spanish",
+  "additional_text": "ssp s Kisbʼal s Kis",
+  "examples": [
+    {
+      "example_maya": "No onon ay skis noʼ",
+      "example_spa": "El ronrón tiene un aguijón",
+      "dialect": null
+    }
+  ],
+  "uuid": "bdca26f1-d8c5-4918-9fb7-b72b04e5a6ee"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chʼabʼabʼi",
+  "entryWordDialect": null,
+  "altEntryWord": "Schʼabʼabʼial",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chʼabʼabʼi",
+  "altEntryWordDialect2": null,
+  "definition": "Llaga",
+  "definitionDialect": "General",
+  "additional_text": "VAfec s Chʼabʼ",
+  "examples": [
+    {
+      "example_maya": "Chʼabʼabʼi syas no chej yuj pojow",
+      "example_spa": "La llaga que tiene la bestia, está infectada",
+      "dialect": null
+    }
+  ],
+  "uuid": "6f18308e-f958-47fd-b76a-83ea936e42fd"
+}

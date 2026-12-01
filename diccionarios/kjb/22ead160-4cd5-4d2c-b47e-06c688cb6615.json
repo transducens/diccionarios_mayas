@@ -1,0 +1,24 @@
+{
+  "entryWord": "Pay",
+  "entryWordDialect": null,
+  "altEntryWord": "Ichʼpay",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Zorrillo, zorro Echar más leña al fuego Zorrillo blanco de montaña",
+  "definitionDialect": "",
+  "additional_text": "sInv Inpay, noʼ, chi ok pay sc s Pay Noʼ",
+  "examples": [
+    {
+      "example_maya": "Xiwilxa yel sjabʼil no pay",
+      "example_spa": "El zorrillo hiede mucho",
+      "dialect": null
+    },
+    {
+      "example_maya": "Lanan yok spay ixim bʼutx yuj ebʼ",
+      "example_spa": "Ellas están echándole suficiente al fuego para cocer nixtamal",
+      "dialect": null
+    }
+  ],
+  "uuid": "22ead160-4cd5-4d2c-b47e-06c688cb6615"
+}

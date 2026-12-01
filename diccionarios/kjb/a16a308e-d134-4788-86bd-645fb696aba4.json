@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chap",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Bʼutxteʼ",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Nance",
+  "definitionDialect": "Spanish",
+  "additional_text": "sInv Inchap, teʼ T Chap Sat teʼej, lobʼejal",
+  "examples": [
+    {
+      "example_maya": "Miman te chap max lo ix unin",
+      "example_spa": "La niña comió muchos nances",
+      "dialect": null
+    }
+  ],
+  "uuid": "a16a308e-d134-4788-86bd-645fb696aba4"
+}

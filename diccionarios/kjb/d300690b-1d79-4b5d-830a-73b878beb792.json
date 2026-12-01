@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kistirinaqʼuuu",
+  "entryWordDialect": null,
+  "altEntryWord": "Quiquiriquí",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Turungʼuuu",
+  "altEntryWordDialect2": "Sol",
+  "definition": "Canto del gallo",
+  "definitionDialect": "Spanish",
+  "additional_text": "Onomat Coment Var",
+  "examples": [
+    {
+      "example_maya": "Kistirinaqʼuuu, xhi jun kaxhlan xol awal",
+      "example_spa": "El gallo canta entre la milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "d300690b-1d79-4b5d-830a-73b878beb792"
+}

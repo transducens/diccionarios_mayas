@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chiwixht, chiwixht",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Llamado al perro",
+  "definitionDialect": "Español",
+  "additional_text": "Al",
+  "examples": [
+    {
+      "example_maya": "Chiwixht, chiwixht xhi ix unin bʼay no txʼiʼ",
+      "example_spa": "La niña llama al perro",
+      "dialect": null
+    }
+  ],
+  "uuid": "fba7562b-edb6-43c0-b01e-85edf4b68d1a"
+}

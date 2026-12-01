@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yotxʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Inyotxʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ruido que hace el estómago cuando uno tiene hambre",
+  "definitionDialect": "general",
+  "additional_text": "inv s Yotxʼ",
+  "examples": [
+    {
+      "example_maya": "Chi toj inyotxʼ yuj wajil",
+      "example_spa": "Me hace ruido el estómago por el hambre",
+      "dialect": null
+    }
+  ],
+  "uuid": "68e4c5a8-f54e-45b4-8fc5-cab8b62340bb"
+}

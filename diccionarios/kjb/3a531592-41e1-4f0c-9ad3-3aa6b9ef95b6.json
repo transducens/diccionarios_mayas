@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼesbʼil",
+  "entryWordDialect": null,
+  "altEntryWord": "bʼesoj",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Desocupar, guardar Limpiar hierbas",
+  "definitionDialect": "General",
+  "additional_text": "VTD Bʼesajoq (bʼesbʼil eloq) VTC Bʼeseloq t Bʼes",
+  "examples": [
+    {
+      "example_maya": "Nani oq abʼes yul te natiʼ, yekal tol ay koqʼin",
+      "example_spa": "Hoy va a desocupar la casa, porque mañana tenemos fiesta",
+      "dialect": "Sol."
+    },
+    {
+      "example_maya": "Lem txo wuneʼ, bʼesaj jabʼ jitajtiʼ",
+      "example_spa": "Hija, apúrate vas a limpiar esta hierba",
+      "dialect": "Eul."
+    }
+  ],
+  "uuid": "3a531592-41e1-4f0c-9ad3-3aa6b9ef95b6"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼuj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Nixtamal sin cal y muy cocido Atol de elote quebrantado",
+  "definitionDialect": "General",
+  "additional_text": "sInv Inbʼuj, xim Var pichiʼ var chilat s Bʼuj",
+  "examples": [
+    {
+      "example_maya": "Ixim bʼuj asan no txitam chi loon ixim",
+      "example_spa": "El nixtamal sin cal, sólo lo come el marrano",
+      "dialect": null
+    }
+  ],
+  "uuid": "1a6e1c8b-8738-4a64-b4f2-2410049b1957"
+}

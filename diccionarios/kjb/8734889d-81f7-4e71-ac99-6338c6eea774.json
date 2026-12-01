@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼultaq",
+  "entryWordDialect": null,
+  "altEntryWord": "Inkʼultaq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "kʼultaqil",
+  "altEntryWordDialect2": null,
+  "definition": "Tierra templada, aldea",
+  "definitionDialect": "general",
+  "additional_text": "sInv Kʼul",
+  "examples": [
+    {
+      "example_maya": "Maj inxa bʼet bʼay inkʼultaq",
+      "example_spa": "Ya no fui a mi aldea",
+      "dialect": "sol."
+    }
+  ],
+  "uuid": "8734889d-81f7-4e71-ac99-6338c6eea774"
+}

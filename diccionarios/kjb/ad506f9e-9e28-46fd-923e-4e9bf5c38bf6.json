@@ -1,0 +1,32 @@
+{
+  "entryWord": "Xayayi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": [
+    {
+      "text": "Acezar mucho haciendo ruido",
+      "dialect": "Eul."
+    },
+    {
+      "text": "Tener muchas cuevas o rocas",
+      "dialect": "Eul."
+    },
+    {
+      "text": "Hacer ruido la garganta como por catarro Ver ruinas, latas o pequeñas",
+      "dialect": "Sol."
+    }
+  ],
+  "definitionDialect": "General",
+  "additional_text": "vAte Chi xayayi p Xay",
+  "examples": [
+    {
+      "example_maya": "Chʼen mimeq chʼen toxa kʼal chi xayayi yul chʼen",
+      "example_spa": "La roca tiene muchas cuevas grandes",
+      "dialect": null
+    }
+  ],
+  "uuid": "ad506f9e-9e28-46fd-923e-4e9bf5c38bf6"
+}

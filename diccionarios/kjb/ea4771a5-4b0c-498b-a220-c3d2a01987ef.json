@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txikil",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Saber, a saber, no sé",
+  "definitionDialect": "general",
+  "additional_text": "PartDub",
+  "examples": [
+    {
+      "example_maya": "Txikil mak max jay bʼay na",
+      "example_spa": "A saber quién vino a la casa",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "ea4771a5-4b0c-498b-a220-c3d2a01987ef"
+}

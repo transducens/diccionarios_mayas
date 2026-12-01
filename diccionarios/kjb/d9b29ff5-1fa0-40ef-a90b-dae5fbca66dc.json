@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼatxlabʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Caminar despacio sin hacer ruido persona o animal",
+  "definitionDialect": "Spanish",
+  "additional_text": "vi Chi bʼatxlabʼi vi //Bʼatxlabʼ// t Batx",
+  "examples": [
+    {
+      "example_maya": "Bʼatxlabʼi stoj jun mis smitxʼon stxʼow",
+      "example_spa": "El gato camina despacio sin hacer ruido para cazar ratón",
+      "dialect": null
+    }
+  ],
+  "uuid": "d9b29ff5-1fa0-40ef-a90b-dae5fbca66dc"
+}

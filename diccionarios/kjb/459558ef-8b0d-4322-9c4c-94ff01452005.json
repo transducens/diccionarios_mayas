@@ -1,0 +1,28 @@
+{
+  "entryWord": "Saqach",
+  "entryWordDialect": null,
+  "altEntryWord": "Ewan saqach",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": [
+    {
+      "text": "Juego",
+      "dialect": ""
+    },
+    {
+      "text": "Juego de esconder",
+      "dialect": "Sol."
+    }
+  ],
+  "definitionDialect": "",
+  "additional_text": "sInv Insaqach Adj //Saq// sc t Sa",
+  "examples": [
+    {
+      "example_maya": "Saqach ebʼ naq unin kawal watxʼ yili",
+      "example_spa": "El juego de los niños es muy bonito",
+      "dialect": null
+    }
+  ],
+  "uuid": "459558ef-8b0d-4322-9c4c-94ff01452005"
+}

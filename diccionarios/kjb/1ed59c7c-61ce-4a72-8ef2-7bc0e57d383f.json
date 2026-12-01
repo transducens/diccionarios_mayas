@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼunan",
+  "entryWordDialect": null,
+  "altEntryWord": "Tzʼunkixhtaq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cimiento de construcción de una casa Sembradas: varias plantas",
+  "definitionDialect": "General",
+  "additional_text": "p Sembrado PPL PT Tzʼun",
+  "examples": [
+    {
+      "example_maya": "Ay te inmansan tzʼunanxa bʼaytuʼ",
+      "example_spa": "Allá tengo manzanas sembradas",
+      "dialect": null
+    }
+  ],
+  "uuid": "1ed59c7c-61ce-4a72-8ef2-7bc0e57d383f"
+}

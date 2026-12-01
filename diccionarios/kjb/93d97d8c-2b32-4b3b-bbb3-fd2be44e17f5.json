@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼeyjom anima",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Forastero, caminante",
+  "definitionDialect": "General",
+  "additional_text": "SAgen Inbʼeyjom anima, naq VI //Bʼey// t Bʼe s Anima",
+  "examples": [
+    {
+      "example_maya": "Ay jun bʼeyjom anima chi ekʼ bʼay konobʼ",
+      "example_spa": "En el pueblo andaba un forastero",
+      "dialect": null
+    }
+  ],
+  "uuid": "93d97d8c-2b32-4b3b-bbb3-fd2be44e17f5"
+}

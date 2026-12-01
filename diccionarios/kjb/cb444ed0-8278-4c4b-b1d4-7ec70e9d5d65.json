@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yaytiʼ",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Yaytuʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Trabajo",
+  "definitionDialect": "Español",
+  "additional_text": "AdvRum I Ay",
+  "examples": [
+    {
+      "example_maya": "Yay ti oq ontoq mulnajil yekal",
+      "example_spa": "Mañana vamos a trabajar aquí abajo",
+      "dialect": null
+    }
+  ],
+  "uuid": "cb444ed0-8278-4c4b-b1d4-7ec70e9d5d65"
+}

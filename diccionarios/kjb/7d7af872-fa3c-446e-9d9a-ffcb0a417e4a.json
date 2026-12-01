@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jemxikʼnej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chinjemxikʼnej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Jolomxikʼnej",
+  "altEntryWordDialect2": null,
+  "definition": "Cargar cosas con mecapal en los hombros",
+  "definitionDialect": "General",
+  "additional_text": "vtc Var Jewxikʼnej Var //Jemxikʼne// T Xikʼ s",
+  "examples": [
+    {
+      "example_maya": "Naq Luin tokʼal chi jemxikʼnej naq syiqatz",
+      "example_spa": "Pedro lleva la carga con el mecapal en los hombros",
+      "dialect": null
+    }
+  ],
+  "uuid": "7d7af872-fa3c-446e-9d9a-ffcb0a417e4a"
+}

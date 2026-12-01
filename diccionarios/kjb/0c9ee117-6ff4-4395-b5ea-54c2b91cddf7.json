@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jebʼel sbʼi",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Jebʼanil sbʼi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Apellido",
+  "definitionDialect": "general",
+  "additional_text": "sci Jebʼil inbʼi Var s Bʼi s",
+  "examples": [
+    {
+      "example_maya": "Welaxh yok jebʼil inbʼi",
+      "example_spa": "Velázquez es mi apellido",
+      "dialect": null
+    }
+  ],
+  "uuid": "0c9ee117-6ff4-4395-b5ea-54c2b91cddf7"
+}

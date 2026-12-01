@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chemoj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "El tejer",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "sv t Chem",
+  "examples": [
+    {
+      "example_maya": "Nani tol oq intoq chemoj qʼapej bʼay cham Tumaxh",
+      "example_spa": "Hoy me iré a tejer allá con don Tomás",
+      "dialect": null
+    }
+  ],
+  "uuid": "ffe0a697-5c3d-4db5-b928-0e2d6e767f94"
+}

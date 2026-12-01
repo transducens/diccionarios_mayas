@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yostok kaxhlan",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gallinero muy alto con escalera",
+  "definitionDialect": "Español",
+  "additional_text": "sps Wostok kaxhlan, teʼ Sinón spat kaxhlan (Sol)",
+  "examples": [
+    {
+      "example_maya": "Naq Tumaxh max sjatnej naq yostok skaxhlan naniʼ",
+      "example_spa": "Tomás hizo hoy su gallinero",
+      "dialect": null
+    }
+  ],
+  "uuid": "bd49331c-0be2-464a-ae5b-a64df503369c"
+}

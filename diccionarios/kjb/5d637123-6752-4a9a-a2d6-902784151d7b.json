@@ -1,0 +1,19 @@
+{
+  "entryWord": "Maqʼbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Clase de flor de muerto es comestible",
+  "definitionDialect": "Español",
+  "additional_text": "SInv Inmaqʼbʼal, an Vea maʼbʼal",
+  "examples": [
+    {
+      "example_maya": "No txitam chi lo no an maqʼbʼal",
+      "example_spa": "El cerdo come la flor de muerto",
+      "dialect": null
+    }
+  ],
+  "uuid": "5d637123-6752-4a9a-a2d6-902784151d7b"
+}

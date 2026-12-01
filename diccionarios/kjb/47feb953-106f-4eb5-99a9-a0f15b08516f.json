@@ -1,0 +1,19 @@
+{
+  "entryWord": "Teʼij",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gorgojo",
+  "definitionDialect": "Spanish",
+  "additional_text": "sc Noʼ s Te s Ij Kʼajnoʼ",
+  "examples": [
+    {
+      "example_maya": "Xiwil no teʼij xol an ubʼal",
+      "example_spa": "El frijol ya tiene muchos gorgojos",
+      "dialect": null
+    }
+  ],
+  "uuid": "47feb953-106f-4eb5-99a9-a0f15b08516f"
+}

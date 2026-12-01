@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chʼim akʼun",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Paja delgada, grama, césped",
+  "definitionDialect": "General",
+  "additional_text": "scl Inchʼim akʼun, an",
+  "examples": [
+    {
+      "example_maya": "Palas, as jo jabʼoq kochʼim akʼun slo kochej",
+      "example_spa": "Francisco, andá a cortar grama para la bestia",
+      "dialect": null
+    }
+  ],
+  "uuid": "382bd1e3-20ee-4ff7-93b5-5f73efd293f2"
+}

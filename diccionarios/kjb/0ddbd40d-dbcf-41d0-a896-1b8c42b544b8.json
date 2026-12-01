@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼunbʼejal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Semilla que sirve para sembrar",
+  "definitionDialect": "General",
+  "additional_text": "s Intzʼunbʼejal, an, xim, teʼ, noʼ PT Tzʼun",
+  "examples": [
+    {
+      "example_maya": "Te bʼaqʼ on, tzʼunbʼejal teʼ",
+      "example_spa": "Las pepitas de aguacate son para sembrar",
+      "dialect": null
+    }
+  ],
+  "uuid": "0ddbd40d-dbcf-41d0-a896-1b8c42b544b8"
+}

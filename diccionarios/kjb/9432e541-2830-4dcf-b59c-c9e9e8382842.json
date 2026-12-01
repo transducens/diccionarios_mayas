@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ajkʼayan",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "telkʼoji",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "aykʼayan",
+  "altEntryWordDialect2": null,
+  "definition": "Resbalarse",
+  "definitionDialect": "General",
+  "additional_text": "vi Chinʼajkʼayi, ajkʼaynaq vi Ajkʼay Sinón telkʼoji var aykʼayan vi Aj vi Kʼay Sol",
+  "examples": [
+    {
+      "example_maya": "Ix Malta max ajkʼay ix yul bʼe",
+      "example_spa": "(Eul) Marta se resbaló en el camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "9432e541-2830-4dcf-b59c-c9e9e8382842"
+}

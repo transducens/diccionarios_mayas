@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ajson",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Marimbero, marimbista",
+  "definitionDialect": "General",
+  "additional_text": "sinv Wajson, naq",
+  "examples": [
+    {
+      "example_maya": "Yekal tol chi toj wi ebʼ naq ajson bʼay konobʼ",
+      "example_spa": "Mañana iré a traer a los marimbistas del pueblo",
+      "dialect": null
+    }
+  ],
+  "uuid": "53eb0a67-8d97-4240-a1df-79c71272fb92"
+}

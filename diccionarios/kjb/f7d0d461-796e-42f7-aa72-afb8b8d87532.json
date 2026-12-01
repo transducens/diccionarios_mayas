@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chukbʼal, chukbʼalej",
+  "entryWordDialect": null,
+  "altEntryWord": "Inchukbʼal,",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "teʼ, chʼen",
+  "altEntryWordDialect2": null,
+  "definition": "Instrumento para puyar la tierra",
+  "definitionDialect": "general",
+  "additional_text": "SInstr T Chuk",
+  "examples": [
+    {
+      "example_maya": "Naq unin max sayteq naq jun te chukbʼal kon",
+      "example_spa": "El niño trajo un palo para puyar la cueva de la taltuza",
+      "dialect": null
+    }
+  ],
+  "uuid": "f7d0d461-796e-42f7-aa72-afb8b8d87532"
+}

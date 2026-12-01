@@ -1,0 +1,24 @@
+{
+  "entryWord": "Tiʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pájaro de tierra templada, de mal agüero Este, esta Llevate esta allá",
+  "definitionDialect": "",
+  "additional_text": "snp Noʼ s Tiʼ Tzʼikin, noʼ",
+  "examples": [
+    {
+      "example_maya": "Chi oqʼ jun no tiʼ xol teʼ",
+      "example_spa": "En el bosque canta un pájaro de mal agüero",
+      "dialect": null
+    },
+    {
+      "example_maya": "Itoq bʼaytuʼ",
+      "example_spa": "Llevate esta allá",
+      "dialect": null
+    }
+  ],
+  "uuid": "c7353f23-6055-45bf-8c95-fec5661b031f"
+}

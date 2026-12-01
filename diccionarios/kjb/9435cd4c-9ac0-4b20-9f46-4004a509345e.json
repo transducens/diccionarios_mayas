@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xetzoyol",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ichintal, chintal",
+  "definitionDialect": "general",
+  "additional_text": "sc Inxetzoyol, an s Xe s Tzoyol Akʼun, (akʼum Sol)",
+  "examples": [
+    {
+      "example_maya": "¿Jantaq stojol axetzoyol?",
+      "example_spa": "¿Cuánto vale tu ichintal?",
+      "dialect": null
+    }
+  ],
+  "uuid": "9435cd4c-9ac0-4b20-9f46-4004a509345e"
+}

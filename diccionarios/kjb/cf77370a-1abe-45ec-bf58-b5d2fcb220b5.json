@@ -1,0 +1,19 @@
+{
+  "entryWord": "Maqʼobʼtanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Maqʼobʼtaneʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "Chinmaqʼobʼtanej",
+  "altEntryWordDialect2": null,
+  "definition": "Aporrear, golpear varias veces",
+  "definitionDialect": "general",
+  "additional_text": "vt //Maqʼobʼtane// vt Maqʼ",
+  "examples": [
+    {
+      "example_maya": "Naq unin chi maqʼobʼtanej naq aʼ aʼej",
+      "example_spa": "El niño golpea mucho el agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "cf77370a-1abe-45ec-bf58-b5d2fcb220b5"
+}

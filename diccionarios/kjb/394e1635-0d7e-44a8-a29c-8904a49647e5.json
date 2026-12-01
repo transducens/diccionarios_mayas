@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼoxom son",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Marimbista",
+  "definitionDialect": "general",
+  "additional_text": "sAgen Inkʼoxom son, naq v Kʼox Son",
+  "examples": [
+    {
+      "example_maya": "Max inbʼet qʼanjabʼ yetoq ebʼ naq kʼoxom son",
+      "example_spa": "Yo fui a platicar con los marimbistas",
+      "dialect": null
+    }
+  ],
+  "uuid": "394e1635-0d7e-44a8-a29c-8904a49647e5"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzuquqi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cortar bien el pelo o lana",
+  "definitionDialect": "Español",
+  "additional_text": "vAfc Chi tzuququi PT Tzuq",
+  "examples": [
+    {
+      "example_maya": "Watxʼ max jun yel xil no kalnel tzuquqi max kani",
+      "example_spa": "Dejaron bien trasquiladas a las ovejas",
+      "dialect": null
+    }
+  ],
+  "uuid": "5c4ae02b-e71d-4416-afa3-3b060ce952ea"
+}

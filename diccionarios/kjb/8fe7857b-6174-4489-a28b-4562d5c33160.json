@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Bejuco silvestre verde",
+  "definitionDialect": "general",
+  "additional_text": "sinv Injul,an, teʼ s Jul Txʼanej",
+  "examples": [
+    {
+      "example_maya": "Xol teʼ, xiwil te jul",
+      "example_spa": "En el bosque hay muchos bejucos silvestres",
+      "dialect": null
+    }
+  ],
+  "uuid": "8fe7857b-6174-4489-a28b-4562d5c33160"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tubʼil",
+  "entryWordDialect": null,
+  "altEntryWord": "Stubʼilal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Stubʼil txamej",
+  "altEntryWordDialect2": null,
+  "definition": "Punta aguda Punta de la nariz",
+  "definitionDialect": "general",
+  "additional_text": "s SDS P Tubʼ",
+  "examples": [
+    {
+      "example_maya": "Max tzʼatoq stubʼil sne no mis",
+      "example_spa": "El gato se quemó la punta de la cola",
+      "dialect": null
+    }
+  ],
+  "uuid": "7d30823c-c950-4ae0-8450-aefda8e5e65a"
+}

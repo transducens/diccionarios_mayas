@@ -1,0 +1,29 @@
+{
+  "entryWord": "Txakan yayji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Txakan yeji",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Objetos con cuatro patas Jorobado Agachado",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "P Chintxakbʼaj, chi txakayi, chi ay txakanoq PDir p Txak",
+  "examples": [
+    {
+      "example_maya": "Jun mexhati txakan yayji stel",
+      "example_spa": "Esta mesa tiene patas largas",
+      "dialect": null
+    },
+    {
+      "example_maya": "Txakan ajteq yichin",
+      "example_spa": "Jorobado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Txakan ayoq",
+      "example_spa": "Agachado",
+      "dialect": null
+    }
+  ],
+  "uuid": "af7257c3-61d8-4aa6-9368-3b956ec37c6f"
+}

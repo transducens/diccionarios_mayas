@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼaqil jolom inxikʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Clavícula",
+  "definitionDialect": "general",
+  "additional_text": "scl Bʼaqil jolom s Bʼaq Mimanilej",
+  "examples": [
+    {
+      "example_maya": "Max qʼajtoq sbʼaqil sjolom inxikʼ",
+      "example_spa": "Se me quebró la clavícula",
+      "dialect": null
+    }
+  ],
+  "uuid": "1aa2c862-5c32-4df9-9284-17ad4525ceb2"
+}

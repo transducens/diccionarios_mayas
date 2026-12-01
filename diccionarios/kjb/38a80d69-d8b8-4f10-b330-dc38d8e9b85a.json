@@ -1,0 +1,19 @@
+{
+  "entryWord": "Abʼlebʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "Abʼle",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Probador",
+  "definitionDialect": "",
+  "additional_text": "sl Wabʼlebʼal, xim ixim, no te sTit Abʼ",
+  "examples": [
+    {
+      "example_maya": "Naq txonom on ay te abʼlebʼal yuj naq",
+      "example_spa": "El vendedor de aguacates tiene probador",
+      "dialect": null
+    }
+  ],
+  "uuid": "38a80d69-d8b8-4f10-b330-dc38d8e9b85a"
+}

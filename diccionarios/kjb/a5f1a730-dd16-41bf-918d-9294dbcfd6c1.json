@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tewan",
+  "entryWordDialect": null,
+  "altEntryWord": "Chintewi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "tewinaq",
+  "altEntryWordDialect2": null,
+  "definition": "Rogar Pedir",
+  "definitionDialect": "Español",
+  "additional_text": "vi t Tew",
+  "examples": [
+    {
+      "example_maya": "Jun jun kʼu chontewi bʼay komam yuj koqʼinal",
+      "example_spa": "A diario le rogamos a nuestro padre por nuestra vida",
+      "dialect": null
+    }
+  ],
+  "uuid": "a5f1a730-dd16-41bf-918d-9294dbcfd6c1"
+}

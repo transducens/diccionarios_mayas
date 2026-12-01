@@ -1,0 +1,19 @@
+{
+  "entryWord": "Awteʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Awtej",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Llamar, citar",
+  "definitionDialect": "",
+  "additional_text": "VT Chinʼawtewi Var",
+  "examples": [
+    {
+      "example_maya": "Awte cham mulnajom mayal ik chumam",
+      "example_spa": "Llame al trabajador para que venga a almorzar ya son las doce",
+      "dialect": null
+    }
+  ],
+  "uuid": "56fe2091-708a-4e28-87f4-7c0c890b3922"
+}

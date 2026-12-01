@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tʼebʼel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ruido al botar algo sólido",
+  "definitionDialect": "",
+  "additional_text": "Onomat PT Tʼebʼ",
+  "examples": [
+    {
+      "example_maya": "Max xiw naq unin yuj max el tʼebʼnaj xim kawej",
+      "example_spa": "El ruido que produjo la masa al caer, asustó al niño",
+      "dialect": null
+    }
+  ],
+  "uuid": "6468fbf1-8e8f-4785-b687-864944ca6b28"
+}

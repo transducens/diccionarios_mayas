@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pitich",
+  "entryWordDialect": null,
+  "altEntryWord": "bʼitich",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pilixte",
+  "definitionDialect": "general",
+  "additional_text": "Adj Spitichal sinón PS Pit",
+  "examples": [
+    {
+      "example_maya": "Miman ixim pitich nal max wajnaj yet abʼiltiʼ",
+      "example_spa": "Este año se cosechó mucha mazorca pilixte",
+      "dialect": null
+    }
+  ],
+  "uuid": "04bf5908-6d32-4a3b-bbfa-995fd722a3d1"
+}

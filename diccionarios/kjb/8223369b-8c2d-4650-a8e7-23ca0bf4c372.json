@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kuxin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Comadreja",
+  "definitionDialect": "general",
+  "additional_text": "sInv Inkuxin, noʼ Sinón tzʼibʼ sat Kux Noʼ",
+  "examples": [
+    {
+      "example_maya": "No kuxin chi chiwi txʼow noʼ",
+      "example_spa": "La comadreja se come al ratón",
+      "dialect": null
+    }
+  ],
+  "uuid": "8223369b-8c2d-4650-a8e7-23ca0bf4c372"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Waynebʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ranchito para dormir o para cuidar las ovejas o milpa",
+  "definitionDialect": "General",
+  "additional_text": "sinstr Inwaynebʼal, teʼ vt //Wayne// ls Way",
+  "examples": [
+    {
+      "example_maya": "Max tzʼatoq te waynebʼal yet xim awal",
+      "example_spa": "El ranchito para cuidar la milpa se quemó",
+      "dialect": null
+    }
+  ],
+  "uuid": "bb61a100-e95c-4765-b94d-9f4974c8817b"
+}

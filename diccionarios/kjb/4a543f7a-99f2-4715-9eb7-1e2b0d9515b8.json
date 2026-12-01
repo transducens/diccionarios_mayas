@@ -1,0 +1,19 @@
+{
+  "entryWord": "Waykan",
+  "entryWordDialect": null,
+  "altEntryWord": "Waykan tzeqeqi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estrella Lucero",
+  "definitionDialect": "General",
+  "additional_text": "snp Chʼen ls Way s Kan",
+  "examples": [
+    {
+      "example_maya": "Xiwil chʼen waykan sat kan",
+      "example_spa": "En el cielo hay muchas estrellas",
+      "dialect": null
+    }
+  ],
+  "uuid": "4a543f7a-99f2-4715-9eb7-1e2b0d9515b8"
+}

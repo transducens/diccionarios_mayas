@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼumlaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ayotal",
+  "definitionDialect": "",
+  "additional_text": "spl Inkʼumlaq, txʼotxʼ s Kʼum",
+  "examples": [
+    {
+      "example_maya": "Jabʼ intxʼotxʼ, kʼumlaq xakʼal el sat",
+      "example_spa": "En mi terrenito hay una plantación de ayotes",
+      "dialect": null
+    }
+  ],
+  "uuid": "c7e1681b-3cd5-414d-8689-07ff6628fc7d"
+}

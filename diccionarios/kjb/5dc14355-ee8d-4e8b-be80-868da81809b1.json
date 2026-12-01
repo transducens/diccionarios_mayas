@@ -1,0 +1,19 @@
+{
+  "entryWord": "Limeta",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Botella",
+  "definitionDialect": "",
+  "additional_text": "sInv Inliméta, chʼen var lemita Chʼenej Limeta",
+  "examples": [
+    {
+      "example_maya": "Ix Ros ay jun slimeta ix akʼ",
+      "example_spa": "Rosa tiene una botella nueva",
+      "dialect": null
+    }
+  ],
+  "uuid": "5dc14355-ee8d-4e8b-be80-868da81809b1"
+}

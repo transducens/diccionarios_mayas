@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzeqelin",
+  "entryWordDialect": null,
+  "altEntryWord": "Intzeqelin",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Chiquirín",
+  "definitionDialect": "",
+  "additional_text": "sInv noʼ TP Tzeq",
+  "examples": [
+    {
+      "example_maya": "Txʼoqxa chi el yaw noʼ tzeqelin xol teʼ",
+      "example_spa": "El chiquirín canta mucho en el bosque",
+      "dialect": null
+    }
+  ],
+  "uuid": "03eb9239-9d23-4211-9b92-1dbcc5212f6e"
+}

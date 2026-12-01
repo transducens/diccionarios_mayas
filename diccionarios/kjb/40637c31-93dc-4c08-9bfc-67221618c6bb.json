@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼon",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Clasificador numérico para animales",
+  "definitionDialect": "Spanish",
+  "additional_text": "cln Oxkʼon txʼiʼ s Kʼon",
+  "examples": [
+    {
+      "example_maya": "Ay okʼon inkalnel",
+      "example_spa": "Tengo cinco ovejas",
+      "dialect": null
+    }
+  ],
+  "uuid": "40637c31-93dc-4c08-9bfc-67221618c6bb"
+}

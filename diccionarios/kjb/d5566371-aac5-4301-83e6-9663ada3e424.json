@@ -1,0 +1,24 @@
+{
+  "entryWord": "Jitʼan okoq",
+  "entryWordDialect": null,
+  "altEntryWord": "Jitʼkixhtaq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "En fila, en surco Muchos en filas",
+  "definitionDialect": "general",
+  "additional_text": "PD (chinjitʼbʼa okoq Sol), chi jitʼayi, chi ok jitʼanoq PPl Sinón Txolan okoq Jitʼ P",
+  "examples": [
+    {
+      "example_maya": "Masanil ebʼ naq unin kuywom jitʼan ok ebʼ naq yin stxolil",
+      "example_spa": "Todos los alumnos están en fila",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chi toj jitʼnajoq",
+      "example_spa": "Se fueron caminando en fila",
+      "dialect": null
+    }
+  ],
+  "uuid": "d5566371-aac5-4301-83e6-9663ada3e424"
+}

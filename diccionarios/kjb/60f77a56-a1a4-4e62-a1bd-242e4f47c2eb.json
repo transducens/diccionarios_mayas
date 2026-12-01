@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lebʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Inlebʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mancha blanca en la cara",
+  "definitionDialect": "general",
+  "additional_text": "sInv s Lebʼ Ilyaʼ",
+  "examples": [
+    {
+      "example_maya": "Xiwil lebʼ yin sat ix unintiʼ",
+      "example_spa": "La niña tiene muchas manchas en la cara",
+      "dialect": null
+    }
+  ],
+  "uuid": "60f77a56-a1a4-4e62-a1bd-242e4f47c2eb"
+}

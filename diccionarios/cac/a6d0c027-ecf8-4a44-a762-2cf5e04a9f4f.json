@@ -1,0 +1,23 @@
+{
+  "entryWord": "Spatkil",
+  "definition": "Atrás",
+  "additional_text": "sr Nik spatkil; hinpatkil; spatklebʼ RSR Patik",
+  "examples": [
+    {
+      "example_maya": "Xʼaj linhn Xuwn ha hinpatkil",
+      "example_spa": "Juan se paró atrás de mí",
+      "dialect": null
+    },
+    {
+      "example_maya": "Te xila tzkan te ha spatkil te smak nha",
+      "example_spa": "La silla queda atrás de la puerta",
+      "dialect": null
+    }
+  ],
+  "uuid": "a6d0c027-ecf8-4a44-a762-2cf5e04a9f4f",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

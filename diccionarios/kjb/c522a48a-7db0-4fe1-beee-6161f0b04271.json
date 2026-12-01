@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jalaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Chinjalaʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "jalbʼil, chinjalwi, jaloj",
+  "altEntryWordDialect2": null,
+  "definition": "Tejer con agujas",
+  "definitionDialect": "general",
+  "additional_text": "VT T Jal",
+  "examples": [
+    {
+      "example_maya": "Tol max injal jun patiʼ",
+      "example_spa": "Yo tejí este morral",
+      "dialect": null
+    }
+  ],
+  "uuid": "c522a48a-7db0-4fe1-beee-6161f0b04271"
+}

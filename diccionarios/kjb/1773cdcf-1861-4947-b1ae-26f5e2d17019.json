@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼoqochej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Bordón, bastón",
+  "definitionDialect": "General",
+  "additional_text": "SQS Inqʼoqoch, teʼ VT Qʼoq Teʼej",
+  "examples": [
+    {
+      "example_maya": "Max kʼaytoq sqʼoqoch cham icham",
+      "example_spa": "Al anciano se le perdió su bastón",
+      "dialect": null
+    }
+  ],
+  "uuid": "1773cdcf-1861-4947-b1ae-26f5e2d17019"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼay xajaw",
+  "entryWordDialect": null,
+  "altEntryWord": "kam xajaw",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Eclipse de luna",
+  "definitionDialect": "Spanish",
+  "additional_text": "vi Chi kʼay xajaw var vi Kʼay s Xajaw",
+  "examples": [
+    {
+      "example_maya": "Ewi aqʼbʼalil max kʼay xajaw",
+      "example_spa": "Ayer en la noche hubo eclipse de luna",
+      "dialect": null
+    }
+  ],
+  "uuid": "14bc57d7-1193-4711-bba0-2931833ee5b3"
+}

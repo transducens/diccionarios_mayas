@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼanokoq",
+  "entryWordDialect": null,
+  "altEntryWord": "sbʼanok",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Untar, calumniar",
+  "definitionDialect": "general",
+  "additional_text": "vtd Chinbʼanokoq",
+  "examples": [
+    {
+      "example_maya": "Cham anlom chi sbʼanok cham ambʼal yin skʼul naq unin",
+      "example_spa": "El curandero le unta la pomada en el estómago al niño",
+      "dialect": null
+    }
+  ],
+  "uuid": "b690fe99-3fa8-4d86-bfbf-857615820747"
+}

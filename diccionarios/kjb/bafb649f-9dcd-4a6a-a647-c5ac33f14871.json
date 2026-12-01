@@ -1,0 +1,19 @@
+{
+  "entryWord": "Awjan",
+  "entryWordDialect": null,
+  "altEntryWord": "awjinaq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gritar o llamar a personas o animales",
+  "definitionDialect": "General",
+  "additional_text": "vi Chinʼawji, vi //Awj// s Aw",
+  "examples": [
+    {
+      "example_maya": "Awjan bʼay xal Malkal, mayal el no txitam xol ixim awal",
+      "example_spa": "Llame a la señora Margarita, el cerdo está entre la milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "bafb649f-9dcd-4a6a-a647-c5ac33f14871"
+}

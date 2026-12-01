@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txo",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tú Coment Este es un vocativo que se usa solamente para llamar a las mujeres",
+  "definitionDialect": "general",
+  "additional_text": "Voc",
+  "examples": [
+    {
+      "example_maya": "Txo, oqach toq wetoq yekal",
+      "example_spa": "Vos te irás conmigo mañana",
+      "dialect": null
+    }
+  ],
+  "uuid": "c2ccc380-8f26-4f84-94cd-ceda6344d552"
+}

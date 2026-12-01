@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼaqil eʼej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Quijada, mandíbula",
+  "definitionDialect": "general",
+  "additional_text": "sds Sbʼaqil we Sinón metxal tiʼ (Eul) s Bʼaq Mimanilej",
+  "examples": [
+    {
+      "example_maya": "Naq Xhuxhep ya yalan bʼaqil ye naq",
+      "example_spa": "A José le duele la mandíbula inferior",
+      "dialect": null
+    }
+  ],
+  "uuid": "3210ca0d-35e4-463e-9f9e-997528fff867"
+}

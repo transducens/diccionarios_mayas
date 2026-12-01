@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yowalil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Necesario, obligatorio",
+  "definitionDialect": "general",
+  "additional_text": "Adv Yow",
+  "examples": [
+    {
+      "example_maya": "Yowalil chontxajli yuj kokawil",
+      "example_spa": "Es necesario rezar por nuestra salud",
+      "dialect": null
+    }
+  ],
+  "uuid": "76934d69-c818-44f0-99ac-fab25aa5eaa3"
+}

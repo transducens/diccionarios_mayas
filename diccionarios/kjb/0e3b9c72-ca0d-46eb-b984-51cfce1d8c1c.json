@@ -1,0 +1,24 @@
+{
+  "entryWord": "Teʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Yulteʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Clasificadulteʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Cárcel, prisión Clasificador para árboles, madera, palos, algunas frutas, muebles y casas",
+  "definitionDialect": "Spanish",
+  "additional_text": "SNP",
+  "examples": [
+    {
+      "example_maya": "Max toj naq wuxhtaq yul teʼ",
+      "example_spa": "Metieron a mi hermano a la cárcel",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kʼam chi je koxiqon te yax teʼ",
+      "example_spa": "No podemos cortar el palo verde",
+      "dialect": null
+    }
+  ],
+  "uuid": "0e3b9c72-ca0d-46eb-b984-51cfce1d8c1c"
+}

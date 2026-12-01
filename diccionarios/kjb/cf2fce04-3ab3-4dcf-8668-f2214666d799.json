@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kuajteʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Inkuajteʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "noʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Tortolita",
+  "definitionDialect": "general",
+  "additional_text": "sInv Tzʼikin Noʼ",
+  "examples": [
+    {
+      "example_maya": "Watxʼ chʼan sbʼitni no kuajteʼ",
+      "example_spa": "La tortolita canta muy bonito",
+      "dialect": null
+    }
+  ],
+  "uuid": "cf2fce04-3ab3-4dcf-8668-f2214666d799"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jaqan",
+  "entryWordDialect": null,
+  "altEntryWord": "jaqbʼaj",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "jaqbʼaʼi",
+  "altEntryWordDialect2": "Sol",
+  "definition": "Abierto, destapado, denunciado ante la autoridad",
+  "definitionDialect": "Español",
+  "additional_text": "p chi jaqayi, chi jaqanbʼi //Jaqa// p Jaq",
+  "examples": [
+    {
+      "example_maya": "Te yal kaxha jaqan teʼ",
+      "example_spa": "El cofre está abierto",
+      "dialect": null
+    }
+  ],
+  "uuid": "2e2dbb6f-2d0d-49d0-8c0a-36233ae25304"
+}

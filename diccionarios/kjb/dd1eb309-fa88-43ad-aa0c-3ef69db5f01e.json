@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yaxturinaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Verde pálido, azul oscuro, como lago",
+  "definitionDialect": "Spanish",
+  "additional_text": "Adj //Yaxturi// a Yax p Tur",
+  "examples": [
+    {
+      "example_maya": "Yaxturinaq el an melyaxhej",
+      "example_spa": "Los calcetines que compré, son de color verde pálido",
+      "dialect": null
+    }
+  ],
+  "uuid": "dd1eb309-fa88-43ad-aa0c-3ef69db5f01e"
+}

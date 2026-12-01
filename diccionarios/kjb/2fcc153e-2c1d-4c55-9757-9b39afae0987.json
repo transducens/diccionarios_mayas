@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tza waleʼ",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Intza waleʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "teʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Bagazo de caña",
+  "definitionDialect": "Español",
+  "additional_text": "sc s Tza s Waleʼ",
+  "examples": [
+    {
+      "example_maya": "Bʼay chi taj panela xiwil tza waleʼ",
+      "example_spa": "En donde hacen panela hay muchos bagazos de caña",
+      "dialect": null
+    }
+  ],
+  "uuid": "2fcc153e-2c1d-4c55-9757-9b39afae0987"
+}

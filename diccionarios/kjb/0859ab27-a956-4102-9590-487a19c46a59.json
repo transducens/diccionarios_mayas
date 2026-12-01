@@ -1,0 +1,19 @@
+{
+  "entryWord": "Piqʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Paladar",
+  "definitionDialect": "general",
+  "additional_text": "SInv Inpiqʼ s Piqʼ Mimanilej",
+  "examples": [
+    {
+      "example_maya": "Max tzʼatoq yul inpiqʼ yuj skaqil ixim ulul",
+      "example_spa": "Yo me quemé el paladar porque estaba caliente el atol",
+      "dialect": null
+    }
+  ],
+  "uuid": "0859ab27-a956-4102-9590-487a19c46a59"
+}

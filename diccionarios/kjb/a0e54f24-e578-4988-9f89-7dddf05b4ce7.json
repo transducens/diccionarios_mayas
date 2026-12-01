@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aykʼexh",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Exclamación de arrepentimiento, de pena, de miedo",
+  "definitionDialect": "",
+  "additional_text": "Adm ¡Ay Dios! Coment",
+  "examples": [
+    {
+      "example_maya": "¡Aykʼexh! mayal wal ay kʼu, janikʼ oq onʼapnoq",
+      "example_spa": "¡Ay Dios! ya es tarde, a qué hora llegaremos",
+      "dialect": "Eul."
+    }
+  ],
+  "uuid": "a0e54f24-e578-4988-9f89-7dddf05b4ce7"
+}

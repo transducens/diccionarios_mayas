@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tejamaniya",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Tejamanil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tejamanil",
+  "definitionDialect": "",
+  "additional_text": "SInv Intejamaniya, teʼ Tejamanil",
+  "examples": [
+    {
+      "example_maya": "Tejamaniya ayajtoq yibʼan yatut naq Palas",
+      "example_spa": "El techo de la casa de Francisco es de tejamanil",
+      "dialect": null
+    }
+  ],
+  "uuid": "424d3a41-2157-4e54-bda4-ead657878bbb"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tʼokbʼal txʼotxʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Azadón",
+  "definitionDialect": "Español",
+  "additional_text": "sInv Intʼokbʼal txʼotxʼ, chʼen PT Tʼok",
+  "examples": [
+    {
+      "example_maya": "Max kʼaytoq chʼen tʼokbʼal txʼotxʼ",
+      "example_spa": "El azadón se perdió",
+      "dialect": null
+    }
+  ],
+  "uuid": "0d482752-7a90-4009-a45e-e5c483b206d2"
+}

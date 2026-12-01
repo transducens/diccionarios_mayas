@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼeqbʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Anochecer Anochecer",
+  "definitionDialect": "General",
+  "additional_text": "vi Chinqʼeqbʼi i //Qʼeqbʼ// Qʼeqbʼi ayoq TP Qʼe",
+  "examples": [
+    {
+      "example_maya": "Mayal qʼeqbʼi",
+      "example_spa": "¡Ya anocheció!",
+      "dialect": null
+    }
+  ],
+  "uuid": "d902684b-7d01-4157-8a09-78a578331f94"
+}

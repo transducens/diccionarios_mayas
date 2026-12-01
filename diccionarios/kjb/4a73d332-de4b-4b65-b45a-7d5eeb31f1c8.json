@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzekʼtoq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Llevar ramas secas",
+  "definitionDialect": "general",
+  "additional_text": "vTd Chintzekʼtoq, tzekʼojtoq Tzekʼ",
+  "examples": [
+    {
+      "example_maya": "Ix Xhepel max tzekʼtoq ix kabʼ skʼax bʼay na",
+      "example_spa": "Isabel se llevó las ramas secas para la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "4a73d332-de4b-4b65-b45a-7d5eeb31f1c8"
+}

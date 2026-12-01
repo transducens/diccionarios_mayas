@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tʼekan yayji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Tʼekan yeji",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "tʼakan yayji",
+  "altEntryWordDialect2": null,
+  "definition": "Grueso, objetos Grueso y mal hecho: ollas, cosas de barro",
+  "definitionDialect": "general",
+  "additional_text": "P Chintʼekbʼaj, chi tʼekʼayi, chi aj tʼekanoq Var PT Tʼek",
+  "examples": [
+    {
+      "example_maya": "Ix unin yobʼ max yut ix spat, tʼekan yayji max yut ix xim",
+      "example_spa": "La niña hizo muy gruesa la tortilla",
+      "dialect": null
+    }
+  ],
+  "uuid": "1b989090-75e8-45fb-982b-d14b2c73da65"
+}

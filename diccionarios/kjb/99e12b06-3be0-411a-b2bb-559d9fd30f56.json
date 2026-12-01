@@ -1,0 +1,19 @@
+{
+  "entryWord": "Setet",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rueda",
+  "definitionDialect": "esp",
+  "additional_text": "sInv Insetet, teʼ P Set",
+  "examples": [
+    {
+      "example_maya": "Max pojtoq jun te setet",
+      "example_spa": "La rueda de madera se quebró",
+      "dialect": null
+    }
+  ],
+  "uuid": "99e12b06-3be0-411a-b2bb-559d9fd30f56"
+}

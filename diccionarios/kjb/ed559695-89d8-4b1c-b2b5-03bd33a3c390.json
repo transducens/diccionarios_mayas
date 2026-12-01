@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzubʼ, tzubʼej",
+  "entryWordDialect": null,
+  "altEntryWord": "Intzubʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Saliva",
+  "definitionDialect": "general",
+  "additional_text": "SOS aʼ TS Tzubʼ",
+  "examples": [
+    {
+      "example_maya": "Tzʼoqxa chi el intzubʼ",
+      "example_spa": "Yo tengo mucha saliva",
+      "dialect": null
+    }
+  ],
+  "uuid": "ed559695-89d8-4b1c-b2b5-03bd33a3c390"
+}

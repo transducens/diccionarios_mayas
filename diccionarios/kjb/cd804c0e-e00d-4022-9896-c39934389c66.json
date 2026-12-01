@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jeteti",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar bien lleno por comer Cacarear para poner huevos",
+  "definitionDialect": "",
+  "additional_text": "VAtec Chi jeteti",
+  "examples": [
+    {
+      "example_maya": "Jeteti max yun skʼul no kaxhlan yuj ixim ixim",
+      "example_spa": "La gallina está muy llena, se comió todo el maíz",
+      "dialect": null
+    }
+  ],
+  "uuid": "cd804c0e-e00d-4022-9896-c39934389c66"
+}

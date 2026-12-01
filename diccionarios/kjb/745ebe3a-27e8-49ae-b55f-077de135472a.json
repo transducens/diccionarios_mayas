@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ilwan aqʼwal",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Velar a un enfermo o muerto, turnándose",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt Chinʼilwi aqʼwal, Ilwinaq aqʼwal t II s Aqʼ",
+  "examples": [
+    {
+      "example_maya": "Ilwan aqʼwal yetoq ebʼcham taynem eqʼom",
+      "example_spa": "Velá con los señores que cuidan el enfermo",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "745ebe3a-27e8-49ae-b55f-077de135472a"
+}

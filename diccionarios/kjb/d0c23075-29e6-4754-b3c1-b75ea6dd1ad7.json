@@ -1,0 +1,44 @@
+{
+  "entryWord": "Chopej",
+  "entryWordDialect": null,
+  "altEntryWord": "Bʼaqil chopej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Yolanil chopej",
+  "altEntryWordDialect2": null,
+  "definition": [
+    {
+      "text": "Nalga, trasero",
+      "dialect": "Español"
+    },
+    {
+      "text": "Parte sur del terreno",
+      "dialect": "Español"
+    },
+    {
+      "text": "Hueso de la nalga (ilíaco)",
+      "dialect": "Español"
+    },
+    {
+      "text": "Talón, calcañal",
+      "dialect": "Español"
+    },
+    {
+      "text": "Tirarse pedos",
+      "dialect": "Español"
+    },
+    {
+      "text": "Ano (directamente el ano y recto) Mimanilej",
+      "dialect": "Español"
+    }
+  ],
+  "definitionDialect": "Español",
+  "additional_text": "sqs Inchop Chop sds (sbʼaqil chopej, Sol) Chop aqanej, chop waqan, xhop aqanej (Sol) Chi oqʼ hop (chi oqʼ xhopʼ, Sol) sds (yolanil inchop)",
+  "examples": [
+    {
+      "example_maya": "Txʼoqxa syail inchop yuj jun chamtzʼus max aj yin",
+      "example_spa": "Me duele la nalga por un nacido que me creció",
+      "dialect": null
+    }
+  ],
+  "uuid": "d0c23075-29e6-4754-b3c1-b75ea6dd1ad7"
+}

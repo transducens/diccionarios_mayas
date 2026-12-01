@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ajteʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Wajteʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Clase de arbusto de tallo, recto, hojas delgadas y suaves",
+  "definitionDialect": "General",
+  "additional_text": "sInv teʼ",
+  "examples": [
+    {
+      "example_maya": "Cham Palas max xiq cham ajteʼ bʼay stiaʼ",
+      "example_spa": "Don Francisco cortó este arbusto de la orilla del río",
+      "dialect": null
+    }
+  ],
+  "uuid": "2db469df-1718-4ad3-ad74-16e9243f1936"
+}

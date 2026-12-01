@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼiantoq",
+  "entryWordDialect": null,
+  "altEntryWord": "chinbʼibʼajtoq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "bʼianoq",
+  "altEntryWordDialect2": "Sol",
+  "definition": "Estirado",
+  "definitionDialect": "Español",
+  "additional_text": "PD (chinbʼibʼatoq, Sol) t Bʼi",
+  "examples": [
+    {
+      "example_maya": "Ay jun labʼaj bʼiantoq yul bʼe, max inxiw yuj",
+      "example_spa": "Una culebra que estaba estirada en el camino, me asustó",
+      "dialect": null
+    }
+  ],
+  "uuid": "b0e5ee26-d03e-4c78-a0ac-e648ddf3a080"
+}

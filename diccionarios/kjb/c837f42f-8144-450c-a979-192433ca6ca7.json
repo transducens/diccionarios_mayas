@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼelwom",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cargador de bestias o cargador",
+  "definitionDialect": "Spanish",
+  "additional_text": "SAgen Inbʼelwom, naq var iqom T Bʼel",
+  "examples": [
+    {
+      "example_maya": "Aytog ebʼ naq inbʼelwom bʼay konobʼ",
+      "example_spa": "Mis cargadores se fueron al pueblo",
+      "dialect": null
+    }
+  ],
+  "uuid": "c837f42f-8144-450c-a979-192433ca6ca7"
+}

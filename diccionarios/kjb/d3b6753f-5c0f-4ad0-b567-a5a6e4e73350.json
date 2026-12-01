@@ -1,0 +1,19 @@
+{
+  "entryWord": "Cheqʼan",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pantano",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "Adj cheqʼanil Adj //Cheqʼan// A Cheqʼ",
+  "examples": [
+    {
+      "example_maya": "Txʼotxʼ cheqʼan, kʼam chi chibʼ junoq kʼex aw tzʼun sat txʼotxʼ",
+      "example_spa": "En terreno pantano, no crece ninguna clase de cultivo",
+      "dialect": null
+    }
+  ],
+  "uuid": "d3b6753f-5c0f-4ad0-b567-a5a6e4e73350"
+}

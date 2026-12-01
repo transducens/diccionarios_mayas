@@ -1,0 +1,24 @@
+{
+  "entryWord": "Bʼulan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Montón Volcancito Agruparse para un propósito",
+  "definitionDialect": "General",
+  "additional_text": "P Chinbʼulbʼaj, (chinbʼulbʼaʼ Sol) chi bʼulayi, chi ay bʼulanoq, jun bʼulan PD Bʼulan ajoq vic Okaneq bʼulnajoq p Bʼul",
+  "examples": [
+    {
+      "example_maya": "Bʼay sti bʼe ay jun bʼulan anima lanan sxewi",
+      "example_spa": "En la orilla del camino había un montón de gente descansando",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ay jun labʼaj max toj xoljun bʼulan chʼen",
+      "example_spa": "Una culebra se metió dentro de un montón de piedras",
+      "dialect": null
+    }
+  ],
+  "uuid": "903b93b5-2629-46cd-a4f6-0ccafd914695"
+}

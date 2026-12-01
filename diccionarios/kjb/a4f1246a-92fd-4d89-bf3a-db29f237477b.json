@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tanak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Jaboncillo (planta que sirve de jabón) Saquichan",
+  "definitionDialect": "",
+  "additional_text": "sinv Intanak; an si Tan Akʼun (akʼum Sol)",
+  "examples": [
+    {
+      "example_maya": "Xiwil an tanak xol ixim awal",
+      "example_spa": "Entre la milpa hay mucho saquichan",
+      "dialect": null
+    }
+  ],
+  "uuid": "a4f1246a-92fd-4d89-bf3a-db29f237477b"
+}

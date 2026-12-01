@@ -1,0 +1,19 @@
+{
+  "entryWord": "Uqtej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Corretear Correr Arrear Acosar Perseguir Obligar a que pague una deuda Obligar a que se quite de un lugar o que se levante Expulsar Correr de la casa mandar a una persona o a un perro a que persiga a un animal de monte",
+  "definitionDialect": "General",
+  "additional_text": "vt Chi wuqtej, uqtebʼil, chinʼuqtewi, uqtoj //Uqte// vtDir Uqtej ajoq (Eul) vtDir Uqtej eltoq vtDir Uqtejtoq",
+  "examples": [
+    {
+      "example_maya": "Uqtej naq, yamita chi michaj naq oj",
+      "example_spa": "Corré, tal vez lo alcancés todavía",
+      "dialect": null
+    }
+  ],
+  "uuid": "d8de48a1-f190-4e11-9673-86c77cf3d4c8"
+}

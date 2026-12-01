@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pukʼchʼen",
+  "entryWordDialect": null,
+  "altEntryWord": "Noʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Sanik, kʼaj noʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Hormiga loca o galga",
+  "definitionDialect": "Spanish",
+  "additional_text": "SNP Sinón sanik P Pukʼ S Chʼen",
+  "examples": [
+    {
+      "example_maya": "Max elteq nilnaj no pukʼ chʼen yul swayubʼ",
+      "example_spa": "Las hormigas locas se salieron de su nido",
+      "dialect": null
+    }
+  ],
+  "uuid": "a8dbad79-0ada-4fbd-9fda-92002ca942cd"
+}

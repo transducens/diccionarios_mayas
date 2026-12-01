@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼalonqʼinal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Noveno (gno), novena de muerto o fiesta",
+  "definitionDialect": "general",
+  "additional_text": "SNum Inbʼalonqʼinal NC //Bʼalon// s //Qʼinal// t Bʼal s Qʼin",
+  "examples": [
+    {
+      "example_maya": "Ewi max lajwi sbʼalonqʼinal, skam jun unin",
+      "example_spa": "Ayer terminó la novena del niño que falleció",
+      "dialect": null
+    }
+  ],
+  "uuid": "2efcf75f-5f7d-43d8-9ef1-cccf902f651e"
+}

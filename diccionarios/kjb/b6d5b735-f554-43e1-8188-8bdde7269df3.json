@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzan tzan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "(sonido de campana)",
+  "definitionDialect": "",
+  "additional_text": "Onomat Tan, tan i Tzan",
+  "examples": [
+    {
+      "example_maya": "Tzan, tzan xhi chʼen kampanu bʼay yatutioxh",
+      "example_spa": "En la iglesia está sonando la campana",
+      "dialect": null
+    }
+  ],
+  "uuid": "b6d5b735-f554-43e1-8188-8bdde7269df3"
+}

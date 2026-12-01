@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kalobʼtanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Enfriar con dos trastos o con agua otro líquido",
+  "definitionDialect": "General",
+  "additional_text": "vt Chinkalobʼtanej //Kalobʼtane// Kal",
+  "examples": [
+    {
+      "example_maya": "Ix jatnem loj chi kalobʼtanej ix te kapey yetoq kabʼ bʼaso",
+      "example_spa": "La cocinera enfría el café con dos tazas",
+      "dialect": null
+    }
+  ],
+  "uuid": "0d36f974-255f-4f3e-b0b2-06c2ee1b6c44"
+}

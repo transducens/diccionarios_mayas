@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jaqʼwal",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Copal para quemar",
+  "definitionDialect": "Español",
+  "additional_text": "sv Injaqʼwal Var Jaqʼbʼal (Eul)",
+  "examples": [
+    {
+      "example_maya": "Asanxanej ebʼ anima ayok yin stxaj chi qʼanon jaqʼwal",
+      "example_spa": "Ya sólo los cofrades usan copal",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "0a21944a-6706-433d-b386-98a9146ac406"
+}

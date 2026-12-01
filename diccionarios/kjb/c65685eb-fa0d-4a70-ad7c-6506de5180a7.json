@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kulich txitam",
+  "entryWordDialect": null,
+  "altEntryWord": "kʼix itaj",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Lechuguilla",
+  "definitionDialect": "es",
+  "additional_text": "scl Inkulich txitam, an var Itaj",
+  "examples": [
+    {
+      "example_maya": "Bʼay txombʼal xiwilxa kulich txitam chi txonlayi",
+      "example_spa": "En el mercado venden mucha lechuguilla",
+      "dialect": null
+    }
+  ],
+  "uuid": "c65685eb-fa0d-4a70-ad7c-6506de5180a7"
+}

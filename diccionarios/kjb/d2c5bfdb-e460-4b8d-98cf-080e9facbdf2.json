@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chiwchoni",
+  "entryWordDialect": null,
+  "altEntryWord": "Chi chiwchoni",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Piar",
+  "definitionDialect": "Español",
+  "additional_text": "VI VI //Chiwchon// sinón wixhwoni I Chiw",
+  "examples": [
+    {
+      "example_maya": "Txʼoqxa chi chiwchon no yal kaxhlan yuj sik",
+      "example_spa": "Los pollitos pían mucho por el frío",
+      "dialect": null
+    }
+  ],
+  "uuid": "d2c5bfdb-e460-4b8d-98cf-080e9facbdf2"
+}

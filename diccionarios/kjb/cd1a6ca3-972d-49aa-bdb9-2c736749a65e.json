@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tentoni",
+  "entryWordDialect": null,
+  "altEntryWord": "Chintentoni",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Desobedecer varias veces",
+  "definitionDialect": "Español",
+  "additional_text": "vi t //Tenton// t Ten",
+  "examples": [
+    {
+      "example_maya": "Naq Luin tokʼal chi tenton naq bʼay smam",
+      "example_spa": "Pedrito le desobedece mucho a su papá",
+      "dialect": null
+    }
+  ],
+  "uuid": "cd1a6ca3-972d-49aa-bdb9-2c736749a65e"
+}

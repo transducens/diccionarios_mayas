@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼitnan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cantar",
+  "definitionDialect": "general",
+  "additional_text": "vi Chinbʼitni vi //Bʼitn// s Bʼit",
+  "examples": [
+    {
+      "example_maya": "Achti bʼitnan jetoq naniʼ",
+      "example_spa": "Vos, cantá con nosotros ahora",
+      "dialect": null
+    }
+  ],
+  "uuid": "b6a4a30e-d561-4a96-9122-f6bce867ff82"
+}

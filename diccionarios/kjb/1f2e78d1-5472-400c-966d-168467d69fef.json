@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chʼelepbʼi",
+  "entryWordDialect": null,
+  "altEntryWord": "//Chʼelepbʼ//",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer astillas",
+  "definitionDialect": "general",
+  "additional_text": "vt Chi chʼelepbʼi vt S Chʼelep",
+  "examples": [
+    {
+      "example_maya": "Max chʼelepbʼi ay jun te taj juj yin sial",
+      "example_spa": "Hicimos astillas el pino",
+      "dialect": null
+    }
+  ],
+  "uuid": "1f2e78d1-5472-400c-966d-168467d69fef"
+}

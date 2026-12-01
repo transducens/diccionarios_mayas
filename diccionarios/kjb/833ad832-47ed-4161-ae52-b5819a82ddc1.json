@@ -1,0 +1,19 @@
+{
+  "entryWord": "Watan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Día del Calendario Maya Qʼanjobʼal (ora)",
+  "definitionDialect": "Español",
+  "additional_text": "S Cham",
+  "examples": [
+    {
+      "example_maya": "Kabʼej tolabʼ watan cham xhi",
+      "example_spa": "Dicen que pasado mañana será un día del calendario Maya",
+      "dialect": null
+    }
+  ],
+  "uuid": "833ad832-47ed-4161-ae52-b5819a82ddc1"
+}

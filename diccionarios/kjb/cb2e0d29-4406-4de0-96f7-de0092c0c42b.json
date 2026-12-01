@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txuqʼuqʼi yekʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Andar entre el río",
+  "definitionDialect": "Español",
+  "additional_text": "vAfec Chi ekʼ txuqʼuqʼoq Txuqʼ",
+  "examples": [
+    {
+      "example_maya": "Txuqʼuqʼi yekʼ jun unin yulaʼ sikʼoj xotx",
+      "example_spa": "El patojo está recogiendo jutes entre el río",
+      "dialect": null
+    }
+  ],
+  "uuid": "cb2e0d29-4406-4de0-96f7-de0092c0c42b"
+}

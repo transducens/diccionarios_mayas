@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼoch",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Escalera de mano",
+  "definitionDialect": "",
+  "additional_text": "sInv Inqʼoch, teʼ s Qʼoch",
+  "examples": [
+    {
+      "example_maya": "Max qʼaj te qʼoch",
+      "example_spa": "La escalera de mano se quebró",
+      "dialect": null
+    }
+  ],
+  "uuid": "5108b9b0-f882-4385-9e76-13df7af14916"
+}

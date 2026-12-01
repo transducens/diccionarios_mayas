@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kanal tzʼunun",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Baile del gorrioncillo",
+  "definitionDialect": "Español",
+  "additional_text": "sc Inkanal tzʼunun kan Tzʼun",
+  "examples": [
+    {
+      "example_maya": "Naq skʼajol wuxhtaq ayok naq xol kanal tzʼunun",
+      "example_spa": "Mi sobrino está en el baile del gorrioncillo",
+      "dialect": null
+    }
+  ],
+  "uuid": "9ffbece7-0826-4178-9d8e-1edaedf4a63e"
+}

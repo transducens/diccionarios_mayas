@@ -1,0 +1,19 @@
+{
+  "entryWord": "Awal",
+  "entryWordDialect": null,
+  "altEntryWord": "Awalwom",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Ixim",
+  "altEntryWordDialect2": null,
+  "definition": "Milpa, maíz (planta) Milpero (persona que siembra milpa) Limpia de la milpa Hoja de milpa",
+  "definitionDialect": "General",
+  "additional_text": "sInv Wawal, xim (ixim Sol) Como t Awa sAgen Awalwom sCL Aqʼin awal sCL Xaq awal sT Aw Ixim Loj",
+  "examples": [
+    {
+      "example_maya": "Yet abʼilti watxʼ max yun awal",
+      "example_spa": "En este año hubo buena milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "47d1f173-3c9e-4199-a09b-e286373c5366"
+}

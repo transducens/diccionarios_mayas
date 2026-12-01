@@ -1,0 +1,24 @@
+{
+  "entryWord": "Isqʼaqej",
+  "entryWordDialect": null,
+  "altEntryWord": "Wisqʼaq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "yisqʼaqil",
+  "altEntryWordDialect2": null,
+  "definition": "Garra, uña, casco, pezuña",
+  "definitionDialect": "S.Q.S.",
+  "additional_text": "chʼen, yisqʼaq, noʼ //Isqʼaq// Xachan isqʼaq Pezuña s Is s Qʼaq",
+  "examples": [
+    {
+      "example_maya": "Ix qʼopoj chi slotʼel ix yisqʼaq",
+      "example_spa": "La señorita se recorta las uñas",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ay jun isqʼaqej yet chej yul bʼe",
+      "example_spa": "En el camino hay un casco de caballo",
+      "dialect": null
+    }
+  ],
+  "uuid": "de24733e-e5d2-4e3f-92a8-04d6e3088194"
+}

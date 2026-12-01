@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tʼuntʼun",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Juego de brincar en un pie",
+  "definitionDialect": "Español",
+  "additional_text": "s Intʼuntʼun Sinón Koxket PT Tʼun",
+  "examples": [
+    {
+      "example_maya": "Ebʼ naq unin chi yaqʼ ebʼ naq saqach tʼuntʼun",
+      "example_spa": "Los niños juegan de brincar en un pie",
+      "dialect": null
+    }
+  ],
+  "uuid": "7f71169d-036e-4830-bbf7-d087c6082460"
+}

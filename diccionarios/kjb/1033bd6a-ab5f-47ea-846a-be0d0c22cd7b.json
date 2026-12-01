@@ -1,0 +1,19 @@
+{
+  "entryWord": "Julan yeji",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ovalado",
+  "definitionDialect": "general",
+  "additional_text": "P var Julan yayji (Eul)",
+  "examples": [
+    {
+      "example_maya": "No txay julan yej noʼ",
+      "example_spa": "Los pescados tienen forma ovalada",
+      "dialect": null
+    }
+  ],
+  "uuid": "1033bd6a-ab5f-47ea-846a-be0d0c22cd7b"
+}

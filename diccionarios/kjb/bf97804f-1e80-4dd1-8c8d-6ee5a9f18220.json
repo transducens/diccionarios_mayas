@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kutzichteʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Mimeq kutzich teʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Trozo Trozas",
+  "definitionDialect": "general",
+  "additional_text": "sc p Kutz",
+  "examples": [
+    {
+      "example_maya": "Oq toq wi jun inkutzichteʼ",
+      "example_spa": "Iré a traer un trozo",
+      "dialect": null
+    }
+  ],
+  "uuid": "bf97804f-1e80-4dd1-8c8d-6ee5a9f18220"
+}

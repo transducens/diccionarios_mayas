@@ -1,0 +1,19 @@
+{
+  "entryWord": "Topopi",
+  "entryWordDialect": null,
+  "altEntryWord": "sululi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar bien desarrollada: plantas, animales o niños",
+  "definitionDialect": "Spanish",
+  "additional_text": "vAlc Chi topopi Sinón sululi p Top",
+  "examples": [
+    {
+      "example_maya": "Wal ixim awal toxa kʼal topopi schʼibʼ ixim",
+      "example_spa": "La milpa está bien desarrollada",
+      "dialect": null
+    }
+  ],
+  "uuid": "a94aae93-8987-4a81-bfee-01016e396187"
+}

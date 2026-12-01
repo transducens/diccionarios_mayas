@@ -1,0 +1,19 @@
+{
+  "entryWord": "Texhelhixh",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Noʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tijereta de milpa (animal)",
+  "definitionDialect": "Spanish",
+  "additional_text": "SNP Kʼajnoʼ Tijereta (animal)",
+  "examples": [
+    {
+      "example_maya": "Ay no texhelhixh xol ixim nal",
+      "example_spa": "Entre las mazorcas hay muchas tijeretas",
+      "dialect": null
+    }
+  ],
+  "uuid": "976c5aa5-6cce-440c-8b10-801c8bc80630"
+}

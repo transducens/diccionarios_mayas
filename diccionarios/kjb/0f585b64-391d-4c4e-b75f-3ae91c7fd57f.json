@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzapan yayji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Tzapkixhtaq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cortas: patas de animales personas o cosas Muchos de patas cortas",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "p Chi tzapay PPL Tzap PPL",
+  "examples": [
+    {
+      "example_maya": "Jun txʼiti tokʼal chʼan tzapan yayji yaqan",
+      "example_spa": "Este perro tiene las patas muy cortas",
+      "dialect": "Eul."
+    }
+  ],
+  "uuid": "0f585b64-391d-4c4e-b75f-3ae91c7fd57f"
+}

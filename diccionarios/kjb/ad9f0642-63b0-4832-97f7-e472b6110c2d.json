@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kachʼkixtaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Masticado en pedazos",
+  "definitionDialect": "",
+  "additional_text": "adj Kachʼkixtaqil",
+  "examples": [
+    {
+      "example_maya": "Kachʼkixtaq max yuntoq ixim awal yuj no chej",
+      "example_spa": "La bestia masticó en pedazos la milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "ad9f0642-63b0-4832-97f7-e472b6110c2d"
+}

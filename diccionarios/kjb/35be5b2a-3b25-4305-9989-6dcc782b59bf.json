@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼanyax",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Amarillo y verde",
+  "definitionDialect": "general",
+  "additional_text": "Adj TAdj Qʼan s Yax",
+  "examples": [
+    {
+      "example_maya": "Max nikʼchaj an inqʼanyax melyaxh",
+      "example_spa": "Mi calcetín amarillo y verde se rompió",
+      "dialect": null
+    }
+  ],
+  "uuid": "35be5b2a-3b25-4305-9989-6dcc782b59bf"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Latzʼom chʼen",
+  "entryWordDialect": null,
+  "altEntryWord": "Inlatzʼom chʼen, naq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cimentador Cantero lateador de piedras Coment Albañil que hace muros de piedras",
+  "definitionDialect": "General",
+  "additional_text": "SAgen VT Latzʼ S Chʼen",
+  "examples": [
+    {
+      "example_maya": "Max jay ebʼ cham latzʼom chʼen bʼay chi aj na",
+      "example_spa": "Los albañiles que hacen muros de piedras en la construcción, ya llegaron",
+      "dialect": null
+    }
+  ],
+  "uuid": "573517a2-3c60-41a4-ac1a-b9c08335c00b"
+}

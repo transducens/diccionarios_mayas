@@ -1,0 +1,19 @@
+{
+  "entryWord": "Asukal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Azúcar Azúcar",
+  "definitionDialect": "Eul.",
+  "additional_text": "sInv Wasukal teʼ Teʼej (teej, Sol) Ukʼbʼejal",
+  "examples": [
+    {
+      "example_maya": "Yekal oq inman oyebʼoq echbʼal wasukal",
+      "example_spa": "Mañana compraré cinco libras de azúcar",
+      "dialect": null
+    }
+  ],
+  "uuid": "6d841a92-37f6-41b4-b092-545c185fa60c"
+}

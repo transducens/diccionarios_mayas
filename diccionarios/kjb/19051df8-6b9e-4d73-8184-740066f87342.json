@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kankantaq",
+  "entryWordDialect": null,
+  "altEntryWord": "kankan",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "De cuatro en cuatro",
+  "definitionDialect": "Español",
+  "additional_text": "NúmDist Sinón Núm Kan",
+  "examples": [
+    {
+      "example_maya": "Kankantaq chi yun waon aytoq te on yul intxʼuy",
+      "example_spa": "Yo echo los aguacates en mi bolsa de cuatro en cuatro",
+      "dialect": null
+    }
+  ],
+  "uuid": "19051df8-6b9e-4d73-8184-740066f87342"
+}

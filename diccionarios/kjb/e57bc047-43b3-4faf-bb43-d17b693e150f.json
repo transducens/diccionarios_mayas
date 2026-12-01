@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xhetʼetʼi kawxi",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Separados los dedos de los pies o patas",
+  "definitionDialect": "general",
+  "additional_text": "VAfc P Xhetʼ",
+  "examples": [
+    {
+      "example_maya": "Xhetʼetʼi kawxi yaqan no mamej kaxhlan",
+      "example_spa": "Los dedos de las patas del gallo están separados",
+      "dialect": null
+    }
+  ],
+  "uuid": "e57bc047-43b3-4faf-bb43-d17b693e150f"
+}

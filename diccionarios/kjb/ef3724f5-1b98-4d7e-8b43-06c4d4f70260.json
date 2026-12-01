@@ -1,0 +1,24 @@
+{
+  "entryWord": "Xian",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Peinado Delgado como una vara o un árbol Voz aguda",
+  "definitionDialect": "general",
+  "additional_text": "p Chi xiayi PTS Xi",
+  "examples": [
+    {
+      "example_maya": "Xian kan sjolom ix unin yuj snuej",
+      "example_spa": "La niña fue peinada por su hermana",
+      "dialect": null
+    },
+    {
+      "example_maya": "Xian nuqʼ",
+      "example_spa": "Voz aguda",
+      "dialect": null
+    }
+  ],
+  "uuid": "ef3724f5-1b98-4d7e-8b43-06c4d4f70260"
+}

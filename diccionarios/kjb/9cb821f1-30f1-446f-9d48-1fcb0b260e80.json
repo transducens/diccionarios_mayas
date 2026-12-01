@@ -1,0 +1,19 @@
+{
+  "entryWord": "Elqʼan",
+  "entryWordDialect": null,
+  "altEntryWord": "Welqʼan",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Robo",
+  "definitionDialect": "General",
+  "additional_text": "SInv s //Elqʼan// VI El",
+  "examples": [
+    {
+      "example_maya": "Xiwil elqʼan chi ok bʼay mimeq konobʼ",
+      "example_spa": "En las ciudades acontecen muchos robos",
+      "dialect": null
+    }
+  ],
+  "uuid": "9cb821f1-30f1-446f-9d48-1fcb0b260e80"
+}

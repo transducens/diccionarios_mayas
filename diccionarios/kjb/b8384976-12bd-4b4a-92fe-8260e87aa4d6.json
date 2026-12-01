@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼaytet",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "¿Cualquiera?",
+  "definitionDialect": "",
+  "additional_text": "Part",
+  "examples": [
+    {
+      "example_maya": "Sikʼ junoq akamixh bʼaytet kʼal junoq chochej",
+      "example_spa": "Escoja una camisa, cualquiera que le guste",
+      "dialect": null
+    }
+  ],
+  "uuid": "b8384976-12bd-4b4a-92fe-8260e87aa4d6"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Uqubʼix",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "De hoy en ocho días, Dentro de una semana",
+  "definitionDialect": "General",
+  "additional_text": "AdvT Num Uq",
+  "examples": [
+    {
+      "example_maya": "Yetto kʼal uqubʼix chintoj Xelajubʼ",
+      "example_spa": "Dentro de una semana me voy a Quetzaltenango",
+      "dialect": null
+    }
+  ],
+  "uuid": "0d94e510-075d-461b-970f-1994c4af594b"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jee",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "¡Así!",
+  "definitionDialect": "general",
+  "additional_text": "Adm Coment Partícula admirativa Je T",
+  "examples": [
+    {
+      "example_maya": "Jee, teqan tokʼal chalaʼ",
+      "example_spa": "¡Así!, tal vez no es cierto lo que dice",
+      "dialect": null
+    }
+  ],
+  "uuid": "5e095afa-3598-4b48-ba55-341d3c6b9750"
+}

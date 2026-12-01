@@ -1,0 +1,29 @@
+{
+  "entryWord": "Jasan yayji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Jasan yeji",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "Jasbʼaj",
+  "altEntryWordDialect2": "jasbʼaʼ, Sol",
+  "definition": "Recto Delgada y recta una persona o árbol",
+  "definitionDialect": "Español",
+  "additional_text": "p scl scl p Jas",
+  "examples": [
+    {
+      "example_maya": "Wal jun tetiʼ toxa kʼal jasan yayji",
+      "example_spa": "Este árbol está recto",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jasan achʼej",
+      "example_spa": "Joven de 13 a 17 años",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jasan qʼopoj",
+      "example_spa": "Joven mujer de 13 a 17 años",
+      "dialect": null
+    }
+  ],
+  "uuid": "3782f2d8-f3d1-46ff-908f-687be8009b79"
+}

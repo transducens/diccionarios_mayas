@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tipan",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Manojo",
+  "definitionDialect": "",
+  "additional_text": "Med Oxtipan Var topan",
+  "examples": [
+    {
+      "example_maya": "Ay jun tipan witaj max salayi",
+      "example_spa": "Me regalaron un manojo de hierbas",
+      "dialect": null
+    }
+  ],
+  "uuid": "972dd0d0-d440-4dd0-b20e-0df47ac3049a"
+}

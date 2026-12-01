@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aqʼan ayoq",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Desnivelado; terreno",
+  "definitionDialect": "general",
+  "additional_text": "PD Sinón potzʼan ayoq Sinón otzʼan ayoq t Aqʼ",
+  "examples": [
+    {
+      "example_maya": "Atu kajan cham Lolen bʼay aqʼan ay jun txʼotxʼtuʼ",
+      "example_spa": "Don Lorenzo vive en ese terreno desnivelado",
+      "dialect": null
+    }
+  ],
+  "uuid": "945a0b35-2e2f-44c3-886c-55508a92135e"
+}

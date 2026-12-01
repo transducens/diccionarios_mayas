@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaxhail kamnaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Féretro, ataúd",
+  "definitionDialect": "Spanish",
+  "additional_text": "SDS Inkaxhail kamnaq, teʼ",
+  "examples": [
+    {
+      "example_maya": "Manxa watxʼiloq yili jun kaxhail kamnaqtiʼ",
+      "example_spa": "Este ataúd está muy bonito",
+      "dialect": null
+    }
+  ],
+  "uuid": "8dbb4de6-5b18-4220-aa2a-e50b65c2a16f"
+}

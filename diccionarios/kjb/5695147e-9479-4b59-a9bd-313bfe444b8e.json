@@ -1,0 +1,19 @@
+{
+  "entryWord": "Juchantoq",
+  "entryWordDialect": null,
+  "altEntryWord": "Chinjuchbʼajtoq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chinjuchbʼatoq",
+  "altEntryWordDialect2": "Sol",
+  "definition": "Metido como un palo entre monte, tierra, etc",
+  "definitionDialect": "General",
+  "additional_text": "PD chi toj juchanoq Juch P",
+  "examples": [
+    {
+      "example_maya": "Juchantoq jun te xol tzʼotzʼew",
+      "example_spa": "El palo está metido entre el lodasal",
+      "dialect": null
+    }
+  ],
+  "uuid": "5695147e-9479-4b59-a9bd-313bfe444b8e"
+}

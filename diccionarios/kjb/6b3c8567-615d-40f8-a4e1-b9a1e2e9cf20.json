@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼuxbʼanchʼel",
+  "entryWordDialect": null,
+  "altEntryWord": "kʼuxbʼalchʼen",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Inkʼuxbʼanchʼel",
+  "altEntryWordDialect2": null,
+  "definition": "Arbol de cerezo silvestre",
+  "definitionDialect": "",
+  "additional_text": "sc teʼ Arbol",
+  "examples": [
+    {
+      "example_maya": "Sat te kʼuxbʼanchʼel kʼaʼ loji",
+      "example_spa": "La fruta del cerezo silvestre es amarga",
+      "dialect": null
+    }
+  ],
+  "uuid": "6b3c8567-615d-40f8-a4e1-b9a1e2e9cf20"
+}

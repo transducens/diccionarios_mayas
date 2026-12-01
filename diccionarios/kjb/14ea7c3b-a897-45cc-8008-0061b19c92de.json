@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kakaw",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cacao, árbol o semillas Bebida especial hecha de cacao",
+  "definitionDialect": "General",
+  "additional_text": "sInv Inkakaw, skakawil, teʼ",
+  "examples": [
+    {
+      "example_maya": "Ayinti chi wukʼ kakaw",
+      "example_spa": "Yo tomo cacao",
+      "dialect": null
+    }
+  ],
+  "uuid": "14ea7c3b-a897-45cc-8008-0061b19c92de"
+}

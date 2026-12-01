@@ -1,0 +1,19 @@
+{
+  "entryWord": "Koxan",
+  "entryWordDialect": null,
+  "altEntryWord": "Skoxanil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chi koxayi",
+  "altEntryWordDialect2": null,
+  "definition": "Torcido arqueado",
+  "definitionDialect": "general",
+  "additional_text": "P chi koxambʼi Sinón kotxan P Kox",
+  "examples": [
+    {
+      "example_maya": "Koxan jun tetiʼ",
+      "example_spa": "Este árbol está torcido",
+      "dialect": null
+    }
+  ],
+  "uuid": "0a1b174c-004c-4ffd-b150-f41fa5abba6d"
+}

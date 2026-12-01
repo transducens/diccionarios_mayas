@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chakʼom chʼen",
+  "entryWordDialect": null,
+  "altEntryWord": "kawxom chʼen",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Herrero",
+  "definitionDialect": "Español",
+  "additional_text": "sAgen Inchakʼom chʼen, naq Var Chakʼ s Chʼen",
+  "examples": [
+    {
+      "example_maya": "Tolabʼ max kam jun naq chakʼom chʼen konobʼ ewi xhi",
+      "example_spa": "Dice que ayer se murió un herrero en el pueblo",
+      "dialect": null
+    }
+  ],
+  "uuid": "bb82d509-2e91-46e9-8d70-9543f4bca840"
+}

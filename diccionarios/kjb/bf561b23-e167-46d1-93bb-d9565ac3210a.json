@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lobʼej",
+  "entryWordDialect": null,
+  "altEntryWord": "Inlobʼej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Comida Dar comida, alimentar",
+  "definitionDialect": "general",
+  "additional_text": "SInv Aqʼ lobʼej, aqʼ slobʼej Var loj VT Lo",
+  "examples": [
+    {
+      "example_maya": "Ebʼwuninal, kʼam slobʼej ebʼ",
+      "example_spa": "Mis hijos no tienen comida",
+      "dialect": null
+    }
+  ],
+  "uuid": "bf561b23-e167-46d1-93bb-d9565ac3210a"
+}

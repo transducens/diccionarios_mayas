@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txʼijlabʼi",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Txʼij",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer nudo al caer o golpear cosa dura",
+  "definitionDialect": "General",
+  "additional_text": "vi Chi txʼijlabʼi",
+  "examples": [
+    {
+      "example_maya": "Txʼijlabʼi xakʼal bʼil yay kʼay saqbʼat yibʼan te na",
+      "example_spa": "El granizo hizo mucho ruido al caer sobre el techo de la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "f0f220f4-39a0-4d37-bf5a-23e1cead15af"
+}

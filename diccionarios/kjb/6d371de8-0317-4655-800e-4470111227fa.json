@@ -1,0 +1,24 @@
+{
+  "entryWord": "Choylonej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Choyloneʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Aflojar",
+  "definitionDialect": "general",
+  "additional_text": "vt Chinchoylonej, choylonebʼil vt //Choylone// (Eul) Choy vi //Choyx// p Choy",
+  "examples": [
+    {
+      "example_maya": "Choylonej kan sqʼabʼ chʼen jutxʼbʼal bʼutx",
+      "example_spa": "Aflojá la cigüeña del molino de nixtamal",
+      "dialect": null
+    },
+    {
+      "example_maya": "jun schʼenal chʼen jutxʼbʼal kawej",
+      "example_spa": "La pieza del molino de nixtamal está floja",
+      "dialect": null
+    }
+  ],
+  "uuid": "6d371de8-0317-4655-800e-4470111227fa"
+}

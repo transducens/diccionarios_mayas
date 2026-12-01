@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzawlabʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer ruido hojas secas, al caminar",
+  "definitionDialect": "Español",
+  "additional_text": "vi Chi tzawlabʼi Coment Tzaw",
+  "examples": [
+    {
+      "example_maya": "Chi tzawlabʼi te taqin xaq te yet chonʼek xol",
+      "example_spa": "Las hojas secas que están en el bosque hacen ruido al caminar sobre ellas",
+      "dialect": null
+    }
+  ],
+  "uuid": "e14b86b5-66bc-4c1c-840c-b0a8072a9fe2"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Akʼalwom",
+  "entryWordDialect": null,
+  "altEntryWord": "Walkʼalwom",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Ix",
+  "altEntryWordDialect2": null,
+  "definition": "Mujer parturienta",
+  "definitionDialect": "",
+  "additional_text": "sAgen var Akʼilwom (Eul) Akʼ",
+  "examples": [
+    {
+      "example_maya": "Ix akʼalwom lanan yachni ix yul ika",
+      "example_spa": "La mujer parturienta está bañándose en el temascal",
+      "dialect": null
+    }
+  ],
+  "uuid": "0832f160-27e5-47ad-9441-552ae63b6481"
+}

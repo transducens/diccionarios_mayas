@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xum",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hongo grande",
+  "definitionDialect": "General",
+  "additional_text": "sInv Inxum, an, noʼ s Xum",
+  "examples": [
+    {
+      "example_maya": "Ay an xum chi txonlay txombʼal",
+      "example_spa": "En el mercado venden hongos grandes",
+      "dialect": null
+    }
+  ],
+  "uuid": "200adf24-3771-4cfe-a0a9-392aaf7d2243"
+}

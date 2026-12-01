@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lekbʼa okoq",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Poner de pie, parar algo",
+  "definitionDialect": "general",
+  "additional_text": "VTDir Chinlekbʼaj okoq Lekbʼajto ok p Lek",
+  "examples": [
+    {
+      "example_maya": "Lekbʼajto ok naq unintu nani",
+      "example_spa": "Pruebe poner de pie al nene",
+      "dialect": null
+    }
+  ],
+  "uuid": "89a6186b-2ce3-4652-ab42-7e0c81895ca6"
+}

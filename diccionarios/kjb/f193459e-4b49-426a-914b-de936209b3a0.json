@@ -1,0 +1,19 @@
+{
+  "entryWord": "Puxubʼtanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rebotar una bola, pelota, golpear cosa inflada",
+  "definitionDialect": "General",
+  "additional_text": "vt Chinpuxubʼtanej",
+  "examples": [
+    {
+      "example_maya": "Ebʼ unin chi puxubʼtanej ebʼ no saqchobʼal",
+      "example_spa": "Los niños rebotan la pelota",
+      "dialect": null
+    }
+  ],
+  "uuid": "f193459e-4b49-426a-914b-de936209b3a0"
+}

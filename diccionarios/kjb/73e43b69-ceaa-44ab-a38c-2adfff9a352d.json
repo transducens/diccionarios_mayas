@@ -1,0 +1,19 @@
+{
+  "entryWord": "Iqoj aʼej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Iqoj ej",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Acarrear agua, ir a traer agua",
+  "definitionDialect": "",
+  "additional_text": "sv t //Iq//",
+  "examples": [
+    {
+      "example_maya": "Toneq iqoj aʼej bʼay ukʼbʼalaʼ",
+      "example_spa": "Vamos a traer agua al manantial",
+      "dialect": null
+    }
+  ],
+  "uuid": "73e43b69-ceaa-44ab-a38c-2adfff9a352d"
+}

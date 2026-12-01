@@ -1,0 +1,19 @@
+{
+  "entryWord": "Maqtxel",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "¿Quién es?",
+  "definitionDialect": "Español",
+  "additional_text": "Interr Var maktxel",
+  "examples": [
+    {
+      "example_maya": "¿Maqtxel naq max apni bʼay na?",
+      "example_spa": "¿Quién es el que llegó a casa?",
+      "dialect": null
+    }
+  ],
+  "uuid": "15bda796-b18b-42f3-8544-caa4ddb28001"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Janal yayi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ruido al caer cosa dura como tabla o piedra",
+  "definitionDialect": "general",
+  "additional_text": "Afec P Jan",
+  "examples": [
+    {
+      "example_maya": "Janal sbʼil yaykʼay te chemteʼ sat txʼotxʼ",
+      "example_spa": "Se oyó el ruido de la tabla al caer",
+      "dialect": null
+    }
+  ],
+  "uuid": "809bb006-c836-417d-a162-4237e6b8d733"
+}

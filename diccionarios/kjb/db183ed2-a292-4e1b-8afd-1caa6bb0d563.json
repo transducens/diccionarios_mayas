@@ -1,0 +1,19 @@
+{
+  "entryWord": "Emachʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Wemachʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Chiste, broma",
+  "definitionDialect": "General",
+  "additional_text": "SInv Var ejmachʼ",
+  "examples": [
+    {
+      "example_maya": "Wal jan emachʼ qʼanej txʼoqxa chontzewi yuj",
+      "example_spa": "Las bromas nos hacen reír mucho",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "db183ed2-a292-4e1b-8afd-1caa6bb0d563"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txawawi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar seca una cosa por el fuego o por el sol",
+  "definitionDialect": "",
+  "additional_text": "vAfc Chi txawawi PT Txaw",
+  "examples": [
+    {
+      "example_maya": "An chʼim chi txawawi an taqtoq yuj qʼaʼ",
+      "example_spa": "El pajón está muy seco por el sol",
+      "dialect": null
+    }
+  ],
+  "uuid": "25e96d2f-8517-4065-a3e5-a5ef71c5663c"
+}

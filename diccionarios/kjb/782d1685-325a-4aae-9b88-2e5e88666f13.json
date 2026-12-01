@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼilkʼulal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pena, preocupación",
+  "definitionDialect": "",
+  "additional_text": "sc Inbʼilkʼulal t Bʼil Sinón yailal",
+  "examples": [
+    {
+      "example_maya": "Ay yaʼay naq inkʼajol",
+      "example_spa": "Tengo pena porque mi hijo está enfermo",
+      "dialect": null
+    }
+  ],
+  "uuid": "782d1685-325a-4aae-9b88-2e5e88666f13"
+}

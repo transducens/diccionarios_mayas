@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chukteʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Chuktebʼil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Apretar algo que está en un agujero Buscar algo entre la tierra batir",
+  "definitionDialect": "General",
+  "additional_text": "vt Var Chuktej (Eul)",
+  "examples": [
+    {
+      "example_maya": "Txo Malin chukte ixim ukʼejaʼ tzijbʼita ixim",
+      "example_spa": "María batí el atol, se puede ahumar",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "d6d5e361-e575-45b3-9ea2-eb9cf4af6009"
+}

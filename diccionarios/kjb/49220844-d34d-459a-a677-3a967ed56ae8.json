@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kanjebʼen",
+  "entryWordDialect": null,
+  "altEntryWord": "kanbʼen",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Resto de comida, fruta o bebida",
+  "definitionDialect": "Español",
+  "additional_text": "sInv Inkanjebʼen, an ixim, noʼ teʼ Var s Kan",
+  "examples": [
+    {
+      "example_maya": "Iteq ixim inkanjebʼen pan",
+      "example_spa": "Traeme el resto de pan",
+      "dialect": null
+    }
+  ],
+  "uuid": "49220844-d34d-459a-a677-3a967ed56ae8"
+}

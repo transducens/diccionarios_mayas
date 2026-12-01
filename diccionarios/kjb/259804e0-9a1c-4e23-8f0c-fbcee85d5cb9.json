@@ -1,0 +1,29 @@
+{
+  "entryWord": "Sik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Frío",
+  "definitionDialect": "esp",
+  "additional_text": "Adj Sikal, chi sikbʼi eloq, aqʼ sikbʼoq, sikbʼanej (sikbʼaneʼ, Sol) Adj Sik",
+  "examples": [
+    {
+      "example_maya": "Yet kʼuti xiwil sik",
+      "example_spa": "Hoy día hace mucho frío",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ay sik",
+      "example_spa": "Hay frío",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chi tit sik yin",
+      "example_spa": "Hace frío, hay frío",
+      "dialect": null
+    }
+  ],
+  "uuid": "259804e0-9a1c-4e23-8f0c-fbcee85d5cb9"
+}

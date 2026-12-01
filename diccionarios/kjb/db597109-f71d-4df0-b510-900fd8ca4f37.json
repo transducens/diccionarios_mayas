@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ajawteʼ",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "xajawteʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Matasano",
+  "definitionDialect": "Spanish",
+  "additional_text": "SInv Wajawteʼ, te Var s Aj s Te",
+  "examples": [
+    {
+      "example_maya": "Te ajawteʼ xiwil watxʼil loji teʼ",
+      "example_spa": "El matasano es muy sabroso",
+      "dialect": null
+    }
+  ],
+  "uuid": "db597109-f71d-4df0-b510-900fd8ca4f37"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chotlojqabʼi",
+  "entryWordDialect": null,
+  "altEntryWord": "chotlojnaq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sentarse inconscientemente",
+  "definitionDialect": "General",
+  "additional_text": "vi Chi chotloji, vi //Chotloj// P Chot",
+  "examples": [
+    {
+      "example_maya": "Mayal chotloj naq yal unin",
+      "example_spa": "El pequeñito ya se sentó",
+      "dialect": null
+    }
+  ],
+  "uuid": "1c6dc7c2-8948-4e25-871b-afd953786fad"
+}

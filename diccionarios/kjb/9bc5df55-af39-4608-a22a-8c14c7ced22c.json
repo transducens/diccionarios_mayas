@@ -1,0 +1,24 @@
+{
+  "entryWord": "Pichan",
+  "entryWordDialect": null,
+  "altEntryWord": "Oxpichan,",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cosa envuelta con varias envolturas",
+  "definitionDialect": "general",
+  "additional_text": "MedL PT Pich",
+  "examples": [
+    {
+      "example_maya": "Kanpichan wal yayji jun oyom chi bʼejtiʼ",
+      "example_spa": "Este tamal de carne tiene cuatro hojas de envoltura",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pichan aj ixim patej yul an pichil loj",
+      "example_spa": "Las tortillas están envueltas con la servilleta",
+      "dialect": null
+    }
+  ],
+  "uuid": "9bc5df55-af39-4608-a22a-8c14c7ced22c"
+}

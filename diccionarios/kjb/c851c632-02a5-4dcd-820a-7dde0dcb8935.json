@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chaan",
+  "entryWordDialect": null,
+  "altEntryWord": "Jun chaan",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chayan",
+  "altEntryWordDialect2": "Sol",
+  "definition": "Racimo",
+  "definitionDialect": "general",
+  "additional_text": "MedL var Coment P Cha",
+  "examples": [
+    {
+      "example_maya": "Txʼoqxa yaj chaan an keneya yul sna cham Palas",
+      "example_spa": "Hay muchos racimos de guineo en la casa de don Francisco",
+      "dialect": null
+    }
+  ],
+  "uuid": "c851c632-02a5-4dcd-820a-7dde0dcb8935"
+}

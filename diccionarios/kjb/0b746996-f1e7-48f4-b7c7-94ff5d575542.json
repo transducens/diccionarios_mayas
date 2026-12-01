@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼintej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Callar o consolar",
+  "definitionDialect": "General",
+  "additional_text": "vT Chintzʼintej, chintzʼintewi, tzʼintoj //Tzʼinte// PT Tzʼin",
+  "examples": [
+    {
+      "example_maya": "Ix ix kʼam chi tzʼintej ix naq unin chi oqʼi",
+      "example_spa": "La mujer no consuela al niño que está llorando",
+      "dialect": null
+    }
+  ],
+  "uuid": "0b746996-f1e7-48f4-b7c7-94ff5d575542"
+}

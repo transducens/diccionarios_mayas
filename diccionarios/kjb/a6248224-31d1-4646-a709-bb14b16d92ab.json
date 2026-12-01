@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kolchaji",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Desocuparse: personas, lugares",
+  "definitionDialect": "general",
+  "additional_text": "VI Chinkolchaji //Kolchaj// P Kol",
+  "examples": [
+    {
+      "example_maya": "Mayal inkolchaji, ton",
+      "example_spa": "Ya estoy desocupado, vamos",
+      "dialect": null
+    }
+  ],
+  "uuid": "a6248224-31d1-4646-a709-bb14b16d92ab"
+}

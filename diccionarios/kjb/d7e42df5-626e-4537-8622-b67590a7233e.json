@@ -1,0 +1,19 @@
+{
+  "entryWord": "Alwajom",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pregonero, anunciador, mensajero",
+  "definitionDialect": "",
+  "additional_text": "SAgen Walwajom, naq A Al",
+  "examples": [
+    {
+      "example_maya": "Xhi ham alwajom tol ay ajbʼalbʼa naniʼ",
+      "example_spa": "El mensajero dijo que hoy habrá reunión",
+      "dialect": null
+    }
+  ],
+  "uuid": "d7e42df5-626e-4537-8622-b67590a7233e"
+}

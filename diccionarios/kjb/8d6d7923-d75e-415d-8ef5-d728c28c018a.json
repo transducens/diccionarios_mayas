@@ -1,0 +1,24 @@
+{
+  "entryWord": "Wayan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Dormir Sueño Tener sueño Despertarse No duerme bien, medio dormido Dormilón Despertarse, despertar Alojarse, posar: acampar Quedarse bien dormido",
+  "definitionDialect": "General",
+  "additional_text": "visInv Chinwayi, waynaq, aqʼ wayoq, inwayan Ay swayan Iel awayan SCL Ikis wayan SAS Aqʼom wayan (Eul) Tenel awayan Say way abʼa VID Wayan eloq IS Way",
+  "examples": [
+    {
+      "example_maya": "Lanan sway naq unin",
+      "example_spa": "El niño está durmiendo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ix Ewul ay swayan ix",
+      "example_spa": "Eulalia tiene sueño",
+      "dialect": null
+    }
+  ],
+  "uuid": "8d6d7923-d75e-415d-8ef5-d728c28c018a"
+}

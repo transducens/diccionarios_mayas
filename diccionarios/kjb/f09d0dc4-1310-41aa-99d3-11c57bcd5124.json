@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ubʼan",
+  "entryWordDialect": null,
+  "altEntryWord": "abʼan",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Suave como cosa podrida",
+  "definitionDialect": "general",
+  "additional_text": "Adj Var PT Ubʼ",
+  "examples": [
+    {
+      "example_maya": "Ubʼan xa yich te oy sqʼatoq",
+      "example_spa": "La parte del horcón que está enterrada, está podrida",
+      "dialect": null
+    }
+  ],
+  "uuid": "f09d0dc4-1310-41aa-99d3-11c57bcd5124"
+}

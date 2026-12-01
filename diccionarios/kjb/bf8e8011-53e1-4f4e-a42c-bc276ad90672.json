@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼit qʼaqʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "tzʼit qʼaʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Chispa",
+  "definitionDialect": "General",
+  "additional_text": "sc PT Tzʼit s Qʼaqʼ",
+  "examples": [
+    {
+      "example_maya": "Max tzʼatoq inwex yuj jun tzʼit qʼaqʼ",
+      "example_spa": "Mi pantalón se quemó con una chispa",
+      "dialect": null
+    }
+  ],
+  "uuid": "bf8e8011-53e1-4f4e-a42c-bc276ad90672"
+}

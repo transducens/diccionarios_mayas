@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaqbʼaneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Calentar",
+  "definitionDialect": "",
+  "additional_text": "vt",
+  "examples": [
+    {
+      "example_maya": "Kaqbʼane jabʼoq inmixin inqʼanaʼ",
+      "example_spa": "Por favor calentame un poco de agua para la cara",
+      "dialect": null
+    }
+  ],
+  "uuid": "6972cb5f-beda-4edd-8407-c6ba761d7d30"
+}

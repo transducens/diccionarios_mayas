@@ -1,0 +1,36 @@
+{
+  "entryWord": "Asun",
+  "entryWordDialect": null,
+  "altEntryWord": "asum",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": [
+    {
+      "text": "Nube",
+      "dialect": "general"
+    },
+    {
+      "text": "Neblina con llovizna",
+      "dialect": "Sol."
+    },
+    {
+      "text": "Niebla",
+      "dialect": "Sol."
+    },
+    {
+      "text": "Neblina",
+      "dialect": "Sol."
+    }
+  ],
+  "definitionDialect": "general",
+  "additional_text": "SNP Aqʼbʼal asun, aqʼwal asum (Sol) SCL Qʼeq asun, qʼeq asum (Sol) SMS Taqin asun, taqin asum (Sol) SMS",
+  "examples": [
+    {
+      "example_maya": "Yobʼ yili yet kʼutiʼ, ayok asun sat kan",
+      "example_spa": "Hoy no es buen día, está nublado",
+      "dialect": null
+    }
+  ],
+  "uuid": "e1eabd23-8740-4e7c-b9a5-f4859b963e47"
+}

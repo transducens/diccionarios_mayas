@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kajojal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Vivir el yerno con sus suegros",
+  "definitionDialect": "General",
+  "additional_text": "ssp Inkajojal Coment Costumbre (vivir el yerno con sus suegros por compromiso de matrimonio)",
+  "examples": [
+    {
+      "example_maya": "Naq inkʼajol max toj naq kajojal yintaq sniʼ",
+      "example_spa": "Mi hijo se fue a vivir con sus suegros",
+      "dialect": null
+    }
+  ],
+  "uuid": "445875fb-f923-4b21-8f23-56ccf05ffc70"
+}

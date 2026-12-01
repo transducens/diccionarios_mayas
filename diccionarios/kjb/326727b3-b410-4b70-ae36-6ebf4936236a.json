@@ -1,0 +1,24 @@
+{
+  "entryWord": "Pax",
+  "entryWordDialect": null,
+  "altEntryWord": "Kʼapaxoq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Tzʼikin, noʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Pavo de monte En cambio Pero También",
+  "definitionDialect": "",
+  "additional_text": "sInv Inpax, noʼ PT svi Pax",
+  "examples": [
+    {
+      "example_maya": "Max wil kakʼon no pax xol teʼ",
+      "example_spa": "Yo vi dos pavos de monte en el bosque",
+      "dialect": null
+    },
+    {
+      "example_maya": "Max saʼ ebʼ jun akamixh, apax ayin, kʼamaq",
+      "example_spa": "Te regalaron una camisa, en cambio a mí, no",
+      "dialect": null
+    }
+  ],
+  "uuid": "326727b3-b410-4b70-ae36-6ebf4936236a"
+}

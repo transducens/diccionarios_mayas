@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼakom loj",
+  "entryWordDialect": null,
+  "altEntryWord": "Saqbʼakom",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Sikbʼakom",
+  "altEntryWordDialect2": "Eul",
+  "definition": "Mezclador Persona que fríe comida con aceite Helada",
+  "definitionDialect": "general",
+  "additional_text": "sAgen Inbʼakom loj, ix snp t Bʼak",
+  "examples": [
+    {
+      "example_maya": "Max tzʼatoq xal bʼakom chichalon",
+      "example_spa": "La señora que frió los chicharrones se quemó",
+      "dialect": null
+    }
+  ],
+  "uuid": "60093c84-489e-424a-9818-c9030f361498"
+}

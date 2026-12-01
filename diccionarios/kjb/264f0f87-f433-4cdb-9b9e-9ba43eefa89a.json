@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼosbʼaʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Desocupar una casa o una caja",
+  "definitionDialect": "general",
+  "additional_text": "vt Chinbʼosbʼaʼ, chinbʼoswi, Bʼosbʼil T Bʼos",
+  "examples": [
+    {
+      "example_maya": "Yekal tol chi kobʼosbʼaʼ te na",
+      "example_spa": "Mañana desocuparemos la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "264f0f87-f433-4cdb-9b9e-9ba43eefa89a"
+}

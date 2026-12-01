@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼulutaneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Bʼulubʼtanej",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mover lo amontonado",
+  "definitionDialect": "",
+  "additional_text": "VT Bʼulutanebʼil Var P Bʼul",
+  "examples": [
+    {
+      "example_maya": "Ix unin lanan sbʼuluntanen ix an ubʼal",
+      "example_spa": "La niña está moviendo mucho el montón de frijol",
+      "dialect": "Sol"
+    }
+  ],
+  "uuid": "1537824c-feab-4cd6-b0f0-305ee6fee185"
+}

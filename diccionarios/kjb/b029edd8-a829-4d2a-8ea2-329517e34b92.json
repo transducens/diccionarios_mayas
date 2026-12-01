@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xibʼaytoq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Meter una cosa a la fuerza en un costal, etc",
+  "definitionDialect": "general",
+  "additional_text": "vtdir Chinxibʼaytoq PT Xibʼ",
+  "examples": [
+    {
+      "example_maya": "Xibʼaytoq apichil yul koxhtal",
+      "example_spa": "Meté tu ropa en el costal",
+      "dialect": null
+    }
+  ],
+  "uuid": "b029edd8-a829-4d2a-8ea2-329517e34b92"
+}

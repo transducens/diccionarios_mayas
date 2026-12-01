@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txakwi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gatear",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "VI Chintxakwi, txakwin, aqʼ txakwoq VI //Txakw// PT Txak",
+  "examples": [
+    {
+      "example_maya": "Jun ix unin chi txakwi yul bʼe, tol chi saqchi",
+      "example_spa": "La niña está jugando de gatear en el camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "e595cff1-87bb-4053-a3f1-365c4e1dcf94"
+}

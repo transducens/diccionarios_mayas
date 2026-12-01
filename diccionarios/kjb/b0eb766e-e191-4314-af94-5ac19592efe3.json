@@ -1,0 +1,19 @@
+{
+  "entryWord": "Watxʼ alnej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Watxʼ alne",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "Watxʼ alnebʼil, chinwatxʼ alnewi",
+  "altEntryWordDialect2": null,
+  "definition": "Explicar bien nuevamente",
+  "definitionDialect": "Spanish",
+  "additional_text": "VTC Adj Watxʼ T Al",
+  "examples": [
+    {
+      "example_maya": "Max inwatxʼ alnej jun qʼanejti bʼay ebʼ",
+      "example_spa": "Yo les expliqué está palabra nuevamente",
+      "dialect": null
+    }
+  ],
+  "uuid": "b0eb766e-e191-4314-af94-5ac19592efe3"
+}

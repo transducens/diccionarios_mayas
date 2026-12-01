@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txilin txilin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Guarda barranco",
+  "definitionDialect": "general",
+  "additional_text": "SNP Noʼ P Txil",
+  "examples": [
+    {
+      "example_maya": "Txilin, txilin xhi no txilin xol mimeq teʼ",
+      "example_spa": "Un guardabarranco canta muy bonito en la montaña",
+      "dialect": null
+    }
+  ],
+  "uuid": "5f11bcf8-0b94-4362-9e56-a888a17fa5ef"
+}

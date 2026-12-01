@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pechʼ",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "tzʼum",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cucaracha",
+  "definitionDialect": "",
+  "additional_text": "SInv Inpechʼ, noʼ Sinón s Pechʼ Kʼaj noʼ",
+  "examples": [
+    {
+      "example_maya": "Xiwil no pechʼ yul na",
+      "example_spa": "En la casa hay muchas cucarachas",
+      "dialect": null
+    }
+  ],
+  "uuid": "a684e127-dfdb-4c21-ace0-e9571f08c2b6"
+}

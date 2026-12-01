@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzan",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "(Sonido de campana)",
+  "definitionDialect": "Sol.",
+  "additional_text": "Afec Tan, tan,",
+  "examples": [
+    {
+      "example_maya": "Tzan, tzan xhi chʼen kampanu yet Chuman",
+      "example_spa": "Tan, tan, suena la campana cuando son las doce",
+      "dialect": null
+    }
+  ],
+  "uuid": "e652dd16-ebac-447a-9c20-784a0fb6e0a4"
+}

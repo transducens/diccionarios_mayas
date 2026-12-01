@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼoj",
+  "entryWordDialect": null,
+  "altEntryWord": "teʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Máscara Baile de enmascarados",
+  "definitionDialect": "general",
+  "additional_text": "SInv Inkʼoj, teʼ SCL Kanal kʼoj SCL Sinón kanal weselem s Kʼoj",
+  "examples": [
+    {
+      "example_maya": "Max poj te inkʼoj",
+      "example_spa": "Mi máscara se quebró",
+      "dialect": null
+    }
+  ],
+  "uuid": "10bccb28-8b6e-481b-a796-ebe472a0aaeb"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzaqʼlabʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Aplaudir",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "vi Chi tzaqʼlabʼi Tzaqʼ",
+  "examples": [
+    {
+      "example_maya": "Txʼoqxa stzaqʼlabʼi anima yetoq sqʼabʼ bʼay chi ok saqach",
+      "example_spa": "La gente está aplaudiendo en el campo de juego",
+      "dialect": null
+    }
+  ],
+  "uuid": "99ae36c5-b958-4a0d-92a8-c1571c36b746"
+}

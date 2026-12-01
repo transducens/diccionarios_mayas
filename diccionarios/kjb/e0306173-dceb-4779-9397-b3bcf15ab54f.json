@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼax",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Calcita (tipo de piedra)",
+  "definitionDialect": "",
+  "additional_text": "sInv Inbʼax, sbʼaxil, chʼen s Bʼax Chʼenej",
+  "examples": [
+    {
+      "example_maya": "Ix Mikin chsay ix sbʼax yet sxij",
+      "example_spa": "Micaela busca calcitas para el barro de sus ollas",
+      "dialect": null
+    }
+  ],
+  "uuid": "e0306173-dceb-4779-9397-b3bcf15ab54f"
+}

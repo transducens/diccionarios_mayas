@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kajlubʼ pale",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "yatut pale",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Convento",
+  "definitionDialect": "General",
+  "additional_text": "sc Skajlubʼ pale Sinón yatut pale T Kaj Padre",
+  "examples": [
+    {
+      "example_maya": "Akʼ jun kajlubʼ pale",
+      "example_spa": "El convento es nuevo",
+      "dialect": null
+    }
+  ],
+  "uuid": "97370d03-6ed3-47c0-9463-ada26f4e1022"
+}

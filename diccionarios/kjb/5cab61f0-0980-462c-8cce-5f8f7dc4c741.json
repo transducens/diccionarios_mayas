@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mulaqʼ",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "muluqʼ",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tepocate",
+  "definitionDialect": "general",
+  "additional_text": "snp Noʼ s Aqʼ s Mul Noʼ",
+  "examples": [
+    {
+      "example_maya": "Xiwil no mulaqʼ yul aʼ aʼej chi bʼeyi",
+      "example_spa": "En el río hay muchos tepocates",
+      "dialect": null
+    }
+  ],
+  "uuid": "5cab61f0-0980-462c-8cce-5f8f7dc4c741"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txʼumi",
+  "entryWordDialect": null,
+  "altEntryWord": "Chi txʼumi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Txʼum",
+  "altEntryWordDialect2": null,
+  "definition": "Doler muy agudo el estómago",
+  "definitionDialect": "general",
+  "additional_text": "vi",
+  "examples": [
+    {
+      "example_maya": "Xiwilxa chi txʼumi inkʼul yuj te mansan max inloʼ",
+      "example_spa": "Me duele mucho el estómago por la manzana que comí",
+      "dialect": null
+    }
+  ],
+  "uuid": "250f0c54-6b83-47c5-889c-e0ca518aaeff"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jotzʼotzʼi",
+  "entryWordDialect": null,
+  "altEntryWord": "Sjotzʼotzʼial",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chi jotzʼotzʼi",
+  "altEntryWordDialect2": null,
+  "definition": "Rayado, manchado",
+  "definitionDialect": "general",
+  "additional_text": "vAfec t Jotzʼ",
+  "examples": [
+    {
+      "example_maya": "Jotzʼotzʼi xakʼal yulaq xaq jun txʼan untiʼ",
+      "example_spa": "Las hojas de este cuaderno están todas rayadas",
+      "dialect": null
+    }
+  ],
+  "uuid": "d5d01e65-2035-4655-a240-0fe7e0b834d6"
+}

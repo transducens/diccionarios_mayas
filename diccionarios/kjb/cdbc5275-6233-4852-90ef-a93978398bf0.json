@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼiyoj",
+  "entryWordDialect": null,
+  "altEntryWord": "bʼioj",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pozol de maíz",
+  "definitionDialect": "general",
+  "additional_text": "SInv Inbʼiyoj, sbʼiyojal, xim T Bʼi",
+  "examples": [
+    {
+      "example_maya": "Ix Malin chi yaqʼ sbʼiyoj no yal kaxhlan",
+      "example_spa": "María le pone un poco de pozol de maíz a los pollitos",
+      "dialect": null
+    }
+  ],
+  "uuid": "cdbc5275-6233-4852-90ef-a93978398bf0"
+}

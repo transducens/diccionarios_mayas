@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kiswaji",
+  "entryWordDialect": null,
+  "altEntryWord": "Chi kiswaji",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Kiswaj",
+  "altEntryWordDialect2": null,
+  "definition": "Picar una avispa o ronrón con su aguijón",
+  "definitionDialect": "Spanish",
+  "additional_text": "vI //Kiswaj// T Kis",
+  "examples": [
+    {
+      "example_maya": "No kabʼ chi kiswaj no yetoq skis",
+      "example_spa": "La abeja pica con su aguijón",
+      "dialect": null
+    }
+  ],
+  "uuid": "5a94b406-822a-4124-8a6d-9287002a81e2"
+}

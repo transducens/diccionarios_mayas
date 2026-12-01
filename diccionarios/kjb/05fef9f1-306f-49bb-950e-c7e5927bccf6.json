@@ -1,0 +1,19 @@
+{
+  "entryWord": "Payteʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Teʼej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "teej",
+  "altEntryWordDialect2": "Sol",
+  "definition": "huele de noche (se usa en temascal para echarse vapor)",
+  "definitionDialect": "",
+  "additional_text": "sInv Inpayteʼ, teʼ s Pay s Teʼ",
+  "examples": [
+    {
+      "example_maya": "As iʼ te qʼabʼ payteʼ kojubʼaloq yul ika",
+      "example_spa": "Andá a traer ramas de huele de noche para ventilarnos en el temascal",
+      "dialect": null
+    }
+  ],
+  "uuid": "05fef9f1-306f-49bb-950e-c7e5927bccf6"
+}

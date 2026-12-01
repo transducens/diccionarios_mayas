@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kepepi",
+  "entryWordDialect": null,
+  "altEntryWord": "Chi kepepi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Brotar, empezar a salir las verduras o milpa",
+  "definitionDialect": "Spanish",
+  "additional_text": "vAfec Kep",
+  "examples": [
+    {
+      "example_maya": "Toxa, kʼal kepepi yajol witaj max intzʼunuʼ",
+      "example_spa": "Las verduras que sembré están saliendo bien",
+      "dialect": null
+    }
+  ],
+  "uuid": "1878928e-3c38-4642-b4b2-c24d6021eae9"
+}

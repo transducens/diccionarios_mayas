@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txuljan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Orinar",
+  "definitionDialect": "General",
+  "additional_text": "vi Chintxulji, txuljinaq, aqʼ txuljoq //Txulj// TS Txul",
+  "examples": [
+    {
+      "example_maya": "Naq unin mayal txulji naq",
+      "example_spa": "El bebé ya se orinó",
+      "dialect": null
+    }
+  ],
+  "uuid": "9159d245-5ca2-4351-b148-ac6cb48afba7"
+}

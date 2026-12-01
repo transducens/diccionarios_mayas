@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chipaʼqinaq",
+  "entryWordDialect": null,
+  "altEntryWord": "Schipaqʼinaqil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chipaqʼiloq",
+  "altEntryWordDialect2": null,
+  "definition": "Desabrido",
+  "definitionDialect": "general",
+  "additional_text": "Adj //Chipaʼqʼi// A Chi",
+  "examples": [
+    {
+      "example_maya": "Kʼawal chipaqʼinaq sloji jun an kʼumtiʼ",
+      "example_spa": "Este ayote está muy desabrido",
+      "dialect": null
+    }
+  ],
+  "uuid": "95b21ef6-72ff-4654-a356-32d0b0f95ecb"
+}

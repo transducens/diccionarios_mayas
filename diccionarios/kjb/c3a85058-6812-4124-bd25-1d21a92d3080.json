@@ -1,0 +1,19 @@
+{
+  "entryWord": "Janan yeji",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Janan yayji",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ancho: tabla",
+  "definitionDialect": "general",
+  "additional_text": "p Chi janayi, chi jananoq Var p Jan",
+  "examples": [
+    {
+      "example_maya": "Te chi txonlayi, toxa kʼal janan yej sat teʼ",
+      "example_spa": "Las tablas que venden, son muy anchas",
+      "dialect": null
+    }
+  ],
+  "uuid": "c3a85058-6812-4124-bd25-1d21a92d3080"
+}

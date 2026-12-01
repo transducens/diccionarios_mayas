@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jatnom loj",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sirvienta, cocinera, cocinero",
+  "definitionDialect": "Español",
+  "additional_text": "sAgen Injatnom loj, ix //Jatno// sinón watxʼnem loj",
+  "examples": [
+    {
+      "example_maya": "¿Jaywan ebʼ ix jatnom loj max jayi?",
+      "example_spa": "¿Cuántas cocineras vinieron?",
+      "dialect": null
+    }
+  ],
+  "uuid": "df89e100-28e7-407f-9d2d-a4f353b73a6a"
+}

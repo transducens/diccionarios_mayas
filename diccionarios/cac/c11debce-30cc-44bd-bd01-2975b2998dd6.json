@@ -1,0 +1,33 @@
+{
+  "entryWord": "Ekʼbʼal",
+  "definition": "Más; excede; comparativo",
+  "additional_text": "Part R Part ʼEkʼ",
+  "examples": [
+    {
+      "example_maya": "Ha jun hunhtik ʼékʼbʼal ha junxcha",
+      "example_spa": "Este libro es más grande que el otro",
+      "dialect": null
+    },
+    {
+      "example_maya": "ʼEkʼbʼal ha tzʼejm ha yojl ha junxtik",
+      "example_spa": "En este jarro cabe más agua que en el otro",
+      "dialect": null
+    },
+    {
+      "example_maya": "ʼEkʼbʼal wik ʼayach",
+      "example_spa": "Tengo más que usted",
+      "dialect": null
+    },
+    {
+      "example_maya": "ʼEkʼbal ʼixm ʼa ʼixm trigo",
+      "example_spa": "Hay más maíz que trigo",
+      "dialect": null
+    }
+  ],
+  "uuid": "c11debce-30cc-44bd-bd01-2975b2998dd6",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

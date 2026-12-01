@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chotnebʼil ayoq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Fue sentado",
+  "definitionDialect": "General",
+  "additional_text": "PP vt //Chotne// P Chot",
+  "examples": [
+    {
+      "example_maya": "Chotnebʼil ay naq ukʼom an yibʼan jun te xhila",
+      "example_spa": "Sentaron al bolo en la silla",
+      "dialect": null
+    }
+  ],
+  "uuid": "8cbd0d7b-9040-4709-8212-2398235a4810"
+}

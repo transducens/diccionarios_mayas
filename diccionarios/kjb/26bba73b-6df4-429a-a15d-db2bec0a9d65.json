@@ -1,0 +1,24 @@
+{
+  "entryWord": "Txuyuyi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar muy hinchada y delicada una ampolla",
+  "definitionDialect": "general",
+  "additional_text": "vAfec Chi txuyuyi Txuy p Txuy",
+  "examples": [
+    {
+      "example_maya": "Toxa kʼal chi txuyuyi yalan skʼul jun chej yuj jun yabʼil",
+      "example_spa": "La panza de la bestia está muy hinchada por el grano",
+      "dialect": null
+    },
+    {
+      "example_maya": "Toxa kʼal chi txuyuyi aʼ yul inqʼabʼ",
+      "example_spa": "La ampolla de mi mano está muy suave",
+      "dialect": null
+    }
+  ],
+  "uuid": "26bba73b-6df4-429a-a15d-db2bec0a9d65"
+}

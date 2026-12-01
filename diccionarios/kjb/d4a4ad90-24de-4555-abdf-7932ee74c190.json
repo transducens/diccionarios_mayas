@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼubʼej kʼubʼeʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Guardar",
+  "definitionDialect": "General",
+  "additional_text": "vt Chinkʼubʼej P Kʼu",
+  "examples": [
+    {
+      "example_maya": "Kʼubʼej atuq tumin",
+      "example_spa": "Guardá tu dinero",
+      "dialect": null
+    }
+  ],
+  "uuid": "d4a4ad90-24de-4555-abdf-7932ee74c190"
+}

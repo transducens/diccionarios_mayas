@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chan",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "chayom",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mancuerna de mazorcas",
+  "definitionDialect": "Español",
+  "additional_text": "sInv Inchan, ixim Var (Eul) s Cha",
+  "examples": [
+    {
+      "example_maya": "Ay kabʼ inchan manxa swatxʼiloq yili",
+      "example_spa": "Tengo una galana mancuerna de mazorcas",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "a2b8c7a0-e356-4d52-ae29-846482ab74a1"
+}

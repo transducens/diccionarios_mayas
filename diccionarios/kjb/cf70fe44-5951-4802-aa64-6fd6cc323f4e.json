@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼesayi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Desocupar",
+  "definitionDialect": "General",
+  "additional_text": "VI Chi bʼesayi VI //Bʼesay// t Bʼes",
+  "examples": [
+    {
+      "example_maya": "Max bʼesay kan yul te na, yuj nupejbʼail yekal",
+      "example_spa": "La casa se desocupó por el casamiento de mañana",
+      "dialect": null
+    }
+  ],
+  "uuid": "cf70fe44-5951-4802-aa64-6fd6cc323f4e"
+}

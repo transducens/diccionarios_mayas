@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼitan yayji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Tzʼitan yeji",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pelado: un cerro Gordo y macizo",
+  "definitionDialect": "General",
+  "additional_text": "P# Chintzʼitbʼaj, chi tzʼitayi, chi ay tzʼitanoq PT Tzʼit",
+  "examples": [
+    {
+      "example_maya": "No txitam toxa kʼal tzʼitan yayji no yuj bʼaqʼechal",
+      "example_spa": "El cerdo está muy gordo y macizo",
+      "dialect": null
+    }
+  ],
+  "uuid": "49fa2ee0-d1ab-4f7e-a3ca-56aa26eb181e"
+}

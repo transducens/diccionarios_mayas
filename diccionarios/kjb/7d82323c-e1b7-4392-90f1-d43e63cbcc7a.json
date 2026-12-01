@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzipich",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Stzipichal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rajada la piel del talón a causa del frío",
+  "definitionDialect": "",
+  "additional_text": "Adj Sinón Pojil s Tzip",
+  "examples": [
+    {
+      "example_maya": "Xiwil stzipichal chop yaqan naq unin",
+      "example_spa": "El niño tiene el talón rajado",
+      "dialect": null
+    }
+  ],
+  "uuid": "7d82323c-e1b7-4392-90f1-d43e63cbcc7a"
+}

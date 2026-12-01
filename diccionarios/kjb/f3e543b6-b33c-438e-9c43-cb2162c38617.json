@@ -1,0 +1,24 @@
+{
+  "entryWord": "Bʼoltzitnej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Bʼoltzitneʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Chamuscar Chamuscar carne, elote, tortilla, algunas, verduras o frutas",
+  "definitionDialect": "general",
+  "additional_text": "vt Chinbʼoltzitnej Bʼoltzitnebʼil vt //Bʼoltzitne// T Bʼol T Tzit Var",
+  "examples": [
+    {
+      "example_maya": "Bʼoltzitnej ixim ajan xol qʼaqʼ",
+      "example_spa": "Hay que chamuscar los elotes entre el fuego",
+      "dialect": "Eul."
+    },
+    {
+      "example_maya": "Boltzitne jabʼ kochibʼej ti txo unin",
+      "example_spa": "Chamusque este poco de carne niña",
+      "dialect": null
+    }
+  ],
+  "uuid": "f3e543b6-b33c-438e-9c43-cb2162c38617"
+}

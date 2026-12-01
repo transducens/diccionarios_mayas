@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lebʼebʼi toji",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Extenderse una gota de gas en ropa o papel",
+  "definitionDialect": "general",
+  "additional_text": "vAt p Lebʼ",
+  "examples": [
+    {
+      "example_maya": "Jun tʼujan gas max ok yin inwex, lebʼebʼi stoji",
+      "example_spa": "La gota de gas que cayó en mi pantalón, sé va extendiendo",
+      "dialect": null
+    }
+  ],
+  "uuid": "402bfb44-fcd7-4b4a-b561-795b2cb29910"
+}

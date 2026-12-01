@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kumbʼaj ajoq",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Kumbʼa ajoq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Chinkunbʼaj ajoq",
+  "altEntryWordDialect2": null,
+  "definition": "Amontonar",
+  "definitionDialect": "Spanish",
+  "additional_text": "VTDir PT Kun",
+  "examples": [
+    {
+      "example_maya": "Max inkunbʼaj te jatxʼwen",
+      "example_spa": "Amontoné el rastrojo de milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "08f65ad3-f4fb-4366-8ad1-ce1dfcbc9144"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "Xul",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pájaro, correcaminos Hongo de San Juan, hongo pequeño amarillo",
+  "definitionDialect": "General",
+  "additional_text": "sInv Inxul, noʼ, na ST Xul",
+  "examples": [
+    {
+      "example_maya": "Chi oqʼ jun no xul xol teʼ",
+      "example_spa": "El pájaro correcaminos canta en el bosque",
+      "dialect": null
+    },
+    {
+      "example_maya": "Mimantaq an xul max inchiʼ",
+      "example_spa": "Comí bastantes hongos pequeños de color amarillo",
+      "dialect": null
+    }
+  ],
+  "uuid": "134a28b5-2e07-4e78-a8b6-a4b5a62d9a63"
+}

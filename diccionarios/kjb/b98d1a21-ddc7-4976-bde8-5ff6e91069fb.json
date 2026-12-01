@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lupan yayji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Lupan yeji",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "tzʼapan yeji",
+  "altEntryWordDialect2": "Sol",
+  "definition": "Aguda: punta, puntiagudo",
+  "definitionDialect": "Español",
+  "additional_text": "P Chinlupbʼaj, chi lupayi, chi aj lupanoq Sinón PT Lup",
+  "examples": [
+    {
+      "example_maya": "Lupan yayji max yun chʼon jun awbʼal",
+      "example_spa": "La macana está muy puntiaguda",
+      "dialect": "Eul."
+    }
+  ],
+  "uuid": "b98d1a21-ddc7-4976-bde8-5ff6e91069fb"
+}

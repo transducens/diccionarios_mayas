@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jelaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Perchar leña en forma de cuadro Entretejer",
+  "definitionDialect": "Spanish",
+  "additional_text": "VT Chinjelaʼ, jelbʼil, jeloj VT //Jel// T Jel (Sol)",
+  "examples": [
+    {
+      "example_maya": "Naq unin lanan sjelon naq te siʼ",
+      "example_spa": "El niño está perchando la leña",
+      "dialect": null
+    }
+  ],
+  "uuid": "3e67f0b8-891f-4b6b-bb92-8a3f14fc19a2"
+}

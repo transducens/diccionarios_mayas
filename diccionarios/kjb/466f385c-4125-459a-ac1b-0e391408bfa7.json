@@ -1,0 +1,24 @@
+{
+  "entryWord": "Satej",
+  "entryWordDialect": null,
+  "altEntryWord": "Kabʼ oxebʼ asat",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ojo Rostro",
+  "definitionDialect": "",
+  "additional_text": "SOS Insat Traidor; hipócrita SCl",
+  "examples": [
+    {
+      "example_maya": "Ya yul insat yuj wayan",
+      "example_spa": "Me arden los ojos por el sueño",
+      "dialect": null
+    },
+    {
+      "example_maya": "Max yasji sat naq unin yuj jun teʼ",
+      "example_spa": "El niño se lastimó la cara con un palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "466f385c-4125-459a-ac1b-0e391408bfa7"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼisxan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Recontar",
+  "definitionDialect": "general",
+  "additional_text": "vi Chinbʼisxi vi //Bʼisx// t Bʼis",
+  "examples": [
+    {
+      "example_maya": "Ix intxutx tokʼal chi bʼisxi ix yetoq spojil stumin max chaʼ bʼay txombʼal",
+      "example_spa": "Mi mamá recuenta el vuelto que le dieron en el mercado",
+      "dialect": null
+    }
+  ],
+  "uuid": "dc299764-d3b4-425e-863b-699f9f858296"
+}

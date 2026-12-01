@@ -1,0 +1,19 @@
+{
+  "entryWord": "Uman",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Un trago de cualquier líquido",
+  "definitionDialect": "general",
+  "additional_text": "MedLig Jun uman Sinón Bʼuqʼan PT Um",
+  "examples": [
+    {
+      "example_maya": "Saʼ chʼan junoq uman ambʼal ayin",
+      "example_spa": "Regalame un trago de medicina",
+      "dialect": null
+    }
+  ],
+  "uuid": "afca8692-5fc3-4e04-9a12-cc1cf1d6cede"
+}

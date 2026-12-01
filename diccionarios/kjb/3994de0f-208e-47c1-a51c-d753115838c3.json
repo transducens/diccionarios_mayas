@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lixhton, lixtonej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Inlixhton, an",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Listón Pichilej Listón",
+  "definitionDialect": "general",
+  "additional_text": "SInv",
+  "examples": [
+    {
+      "example_maya": "Yekal chinman junoq slixhton ix unin",
+      "example_spa": "Mañana compraré un listón para la niña",
+      "dialect": null
+    }
+  ],
+  "uuid": "3994de0f-208e-47c1-a51c-d753115838c3"
+}

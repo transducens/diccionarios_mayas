@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chultaq",
+  "entryWordDialect": null,
+  "altEntryWord": "chulkixhtaq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Arrugado Arrugado por vejez",
+  "definitionDialect": "spa",
+  "additional_text": "Adj Schultaqil, chi chultaqbʼi Sinón Wajkixhtaq (Eul)",
+  "examples": [
+    {
+      "example_maya": "Chultaq xakʼal txʼan un yuj ichamil",
+      "example_spa": "El papel está arrugado por doblarlo",
+      "dialect": null
+    }
+  ],
+  "uuid": "aed92ce4-4cdd-4482-aef0-70f7789f3bb1"
+}

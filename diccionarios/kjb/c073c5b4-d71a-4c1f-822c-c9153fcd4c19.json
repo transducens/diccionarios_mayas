@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txanxi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sonar un instrumento",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "VI Chi txanxi PT Txan",
+  "examples": [
+    {
+      "example_maya": "Chi txanxi chʼen kampanu, teqan tol ay txaj",
+      "example_spa": "La campana está sonando, talvez hay rezo",
+      "dialect": null
+    }
+  ],
+  "uuid": "c073c5b4-d71a-4c1f-822c-c9153fcd4c19"
+}

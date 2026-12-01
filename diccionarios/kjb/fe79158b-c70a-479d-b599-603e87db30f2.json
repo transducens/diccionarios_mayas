@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yotzʼlabʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Amasar en bolas muchas mujeres",
+  "definitionDialect": "general",
+  "additional_text": "VI Chi yotzʼlabʼi //Yotzʼlabʼ// T Yotzʼ",
+  "examples": [
+    {
+      "example_maya": "Bʼay chi kawxi ixim pan xiwil ebʼ ix chi yotzʼlabʼi yetoq ixim",
+      "example_spa": "En la panadería hay muchas mujeres que amasan la harina para el pan",
+      "dialect": null
+    }
+  ],
+  "uuid": "fe79158b-c70a-479d-b599-603e87db30f2"
+}

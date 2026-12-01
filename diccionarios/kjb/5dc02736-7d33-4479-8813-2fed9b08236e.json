@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yul nuqʼej",
+  "entryWordDialect": null,
+  "altEntryWord": "Yul innuqʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Faringe",
+  "definitionDialect": "es",
+  "additional_text": "scl l Ul s Nuqʼ",
+  "examples": [
+    {
+      "example_maya": "Ya yul innuqʼ yuj qʼaqach nuqʼ",
+      "example_spa": "Me duele la faringe por la tos",
+      "dialect": null
+    }
+  ],
+  "uuid": "5dc02736-7d33-4479-8813-2fed9b08236e"
+}

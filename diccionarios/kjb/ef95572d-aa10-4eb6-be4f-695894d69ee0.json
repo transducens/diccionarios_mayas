@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jitztoq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Correr hacia allá, Alejarse hacia allá",
+  "definitionDialect": "General",
+  "additional_text": "vtd Chinjitztoq Jitz T",
+  "examples": [
+    {
+      "example_maya": "Cha jitztoq abʼa jabʼoqxaʼbaytuʼ",
+      "example_spa": "Vos patojo, correte un poco hacia allá",
+      "dialect": null
+    }
+  ],
+  "uuid": "ef95572d-aa10-4eb6-be4f-695894d69ee0"
+}

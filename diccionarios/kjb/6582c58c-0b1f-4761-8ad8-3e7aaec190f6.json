@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chotlonej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chotloneʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "chotlonebʼil",
+  "altEntryWordDialect2": null,
+  "definition": "Sentar",
+  "definitionDialect": "General",
+  "additional_text": "VT Chinchotlonej, vt //Chotloneʼ// (Sol) P Chot",
+  "examples": [
+    {
+      "example_maya": "Chotlonej ay naq unin yibʼan schem",
+      "example_spa": "Sentá al niño en la silla",
+      "dialect": null
+    }
+  ],
+  "uuid": "6582c58c-0b1f-4761-8ad8-3e7aaec190f6"
+}

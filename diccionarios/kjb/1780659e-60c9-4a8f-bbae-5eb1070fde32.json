@@ -1,0 +1,19 @@
+{
+  "entryWord": "Teqan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tal vez",
+  "definitionDialect": "Español",
+  "additional_text": "Part PT Teq",
+  "examples": [
+    {
+      "example_maya": "Teqan kʼam chintoj konobʼ yekal",
+      "example_spa": "Tal vez no vaya al pueblo mañana",
+      "dialect": null
+    }
+  ],
+  "uuid": "1780659e-60c9-4a8f-bbae-5eb1070fde32"
+}

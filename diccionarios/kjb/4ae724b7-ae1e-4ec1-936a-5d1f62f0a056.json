@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pukʼan",
+  "entryWordDialect": null,
+  "altEntryWord": "Jun pukʼan",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "iqatzil",
+  "altEntryWordDialect2": null,
+  "definition": "Bulto redondo, como red",
+  "definitionDialect": "Spanish",
+  "additional_text": "Med Var",
+  "examples": [
+    {
+      "example_maya": "Ay jun pukʼan yiqatz naq Matin max kan bʼay sti bʼe",
+      "example_spa": "Mateo dejó un bulto en la orilla del camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "4ae724b7-ae1e-4ec1-936a-5d1f62f0a056"
+}

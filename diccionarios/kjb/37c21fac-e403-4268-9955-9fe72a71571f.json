@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aqʼbʼen",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Waqʼbʼen",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Terreno que fue cultivado por alguien",
+  "definitionDialect": "general",
+  "additional_text": "SInv Txʼotxʼ Aqʼ",
+  "examples": [
+    {
+      "example_maya": "Jun eltzabʼti, waqʼbʼen tax payxa",
+      "example_spa": "Yo cultivaba antes este guatal",
+      "dialect": "Eul."
+    }
+  ],
+  "uuid": "37c21fac-e403-4268-9955-9fe72a71571f"
+}

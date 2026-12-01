@@ -1,0 +1,19 @@
+{
+  "entryWord": "Laptzej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Laptzeʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "Chinlaptzej, laptzebʼil, chinlaptzewi",
+  "altEntryWordDialect2": null,
+  "definition": "Poner un trapo con agua caliente a una herida o irritación para secarla",
+  "definitionDialect": "General",
+  "additional_text": "VT //Laptze// T Lap",
+  "examples": [
+    {
+      "example_maya": "Laptzej jun inyax qʼayilti yetoq qʼapej",
+      "example_spa": "Poné un trapo en esta llaga",
+      "dialect": null
+    }
+  ],
+  "uuid": "7f870b86-a6ee-426f-baab-82f964d45683"
+}

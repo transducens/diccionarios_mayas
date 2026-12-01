@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jukutaneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rascar a cada rato el cuerpo por alergia",
+  "definitionDialect": "general",
+  "additional_text": "vt Chinjukutaneʼ",
+  "examples": [
+    {
+      "example_maya": "Chi jukutane naq unin schibʼejal yuj jan nax yabʼil",
+      "example_spa": "El niño se rasca el cuerpo por la alergia",
+      "dialect": null
+    }
+  ],
+  "uuid": "1ccb854c-c5ef-44df-a6cf-6feb92c34d70"
+}

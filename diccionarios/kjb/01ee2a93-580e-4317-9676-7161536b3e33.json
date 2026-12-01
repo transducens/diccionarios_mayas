@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yaman okteq",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chinyambʼaj okteq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chi okteq yamanoq",
+  "altEntryWordDialect2": null,
+  "definition": "Cruzadas o estiradas piernas",
+  "definitionDialect": "p.d.",
+  "additional_text": "p Yaman",
+  "examples": [
+    {
+      "example_maya": "Yaman okteq yaqan naq unin chotan ayoq",
+      "example_spa": "El niño que está sentado, tiene cruzadas las piernas",
+      "dialect": null
+    }
+  ],
+  "uuid": "01ee2a93-580e-4317-9676-7161536b3e33"
+}

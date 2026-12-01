@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txajebʼal aʼej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Aʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Agua bendita",
+  "definitionDialect": "general",
+  "additional_text": "sInstrS",
+  "examples": [
+    {
+      "example_maya": "Cham pale max yaqʼ cham txajebʼal aʼej bʼay ebʼ unin",
+      "example_spa": "El sacerdote les dio agua bendita a los niños",
+      "dialect": null
+    }
+  ],
+  "uuid": "381cf0cd-e2f6-4888-825e-e311a9775670"
+}

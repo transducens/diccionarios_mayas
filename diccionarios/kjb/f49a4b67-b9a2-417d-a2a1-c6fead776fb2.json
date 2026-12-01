@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chilili",
+  "entryWordDialect": null,
+  "altEntryWord": "Chi chilili",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Desgranable seco y suave Lugar resbaloso y seco por piedrecitas",
+  "definitionDialect": "Eul.",
+  "additional_text": "vAtec T Chil",
+  "examples": [
+    {
+      "example_maya": "Chilili yel ixim nal yuj tol taqin ixim",
+      "example_spa": "La mazorca es desgranable porque está seco",
+      "dialect": null
+    }
+  ],
+  "uuid": "f49a4b67-b9a2-417d-a2a1-c6fead776fb2"
+}

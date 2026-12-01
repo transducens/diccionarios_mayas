@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼononi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Bien arqueado",
+  "definitionDialect": "Spanish",
+  "additional_text": "val Skʼononial, kʼononi toji",
+  "examples": [
+    {
+      "example_maya": "Kʼononi max yun kawxi sjolom jun txʼattiʼ",
+      "example_spa": "La cabecera de esta cama la hicieron bien arqueada",
+      "dialect": null
+    }
+  ],
+  "uuid": "736740e9-77c5-499f-bcdc-159916d54a35"
+}

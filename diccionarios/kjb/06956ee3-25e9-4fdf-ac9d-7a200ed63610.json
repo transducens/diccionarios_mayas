@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼaq",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gusano de olote",
+  "definitionDialect": "Español",
+  "additional_text": "sInv Inbʼaq, noʼ s Bʼaqʼ",
+  "examples": [
+    {
+      "example_maya": "Ay jun no bʼaq ayoktoq yul te bʼaqal",
+      "example_spa": "El gusano está metido en el olote",
+      "dialect": null
+    }
+  ],
+  "uuid": "06956ee3-25e9-4fdf-ac9d-7a200ed63610"
+}

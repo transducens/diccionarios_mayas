@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼolan yayji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Kʼolan yeji",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Redondo Se va rodando",
+  "definitionDialect": "Spanish",
+  "additional_text": "P Skʼolanil,X kʼolbʼaj, (kʼolbʼaʼ Sol) chi kʼolayi Chi toj kʼol-labʼoq",
+  "examples": [
+    {
+      "example_maya": "Ix intxutx oq man ix jun xapon kʼolan yayji",
+      "example_spa": "Mi mamá comprará un jabón redondo",
+      "dialect": null
+    }
+  ],
+  "uuid": "9c99b83f-618d-4fc9-afb4-b29ad8838808"
+}

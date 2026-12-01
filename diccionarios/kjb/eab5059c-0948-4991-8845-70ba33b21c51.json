@@ -1,0 +1,19 @@
+{
+  "entryWord": "Katxonnej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Katxonneʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Revender",
+  "definitionDialect": "general",
+  "additional_text": "VT Chinkatxonnej, katxonnebʼil, chinkatxonwi //Katxonne// Núm Ka s Txon",
+  "examples": [
+    {
+      "example_maya": "Kabʼ istiʼ, oq inkatxonnej",
+      "example_spa": "Estas papas las voy a revender",
+      "dialect": null
+    }
+  ],
+  "uuid": "eab5059c-0948-4991-8845-70ba33b21c51"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xhiwit, xhiwit",
+  "entryWordDialect": "sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Llamada al perro cuando está cerca (la i no se pronuncia claramente)",
+  "definitionDialect": "es",
+  "additional_text": "Afec",
+  "examples": [
+    {
+      "example_maya": "Xhiwit, xhiwit xhi ix Xhuwin yawten no txʼiʼ",
+      "example_spa": "Juana llama al perro",
+      "dialect": null
+    }
+  ],
+  "uuid": "55cdc7bf-7f39-455d-b817-7559c8ed35b0"
+}

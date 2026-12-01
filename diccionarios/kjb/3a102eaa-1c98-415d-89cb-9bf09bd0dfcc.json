@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jonxi",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer ruido sordo como palo podrido o hueco",
+  "definitionDialect": "",
+  "additional_text": "VI Chi jonxi //Jonx// l Jon P",
+  "examples": [
+    {
+      "example_maya": "Jun kʼisis chi xiq naq Mekel, olan yul, chi jonxi",
+      "example_spa": "El ciprés que está cortando Miguel, tiene hoyos, suena mucho",
+      "dialect": null
+    }
+  ],
+  "uuid": "3a102eaa-1c98-415d-89cb-9bf09bd0dfcc"
+}

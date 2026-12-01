@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xiqaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cortar con machete, Machetear",
+  "definitionDialect": "",
+  "additional_text": "vT Chinxqaʼ, chinxqiwi, xiqbʼil, xiqoj T Xiq",
+  "examples": [
+    {
+      "example_maya": "Chi xiq naq Matin te si yetoq machit",
+      "example_spa": "Mateo corta la leña con machete",
+      "dialect": null
+    }
+  ],
+  "uuid": "c2ca70ef-c8d3-4288-b7f4-017a4166c9f9"
+}

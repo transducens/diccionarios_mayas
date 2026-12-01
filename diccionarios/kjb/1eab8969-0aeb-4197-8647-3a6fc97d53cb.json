@@ -1,0 +1,29 @@
+{
+  "entryWord": "Aqʼin",
+  "entryWordDialect": null,
+  "altEntryWord": "Waqʼin",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Molendero Limpia de monte entre las plantaciones Corte del monte entre las plantaciones",
+  "definitionDialect": "general",
+  "additional_text": "SInv teʼ, an Coment Lugar donde se pone la piedra de moler Aqʼinne s Aqʼ Yet na",
+  "examples": [
+    {
+      "example_maya": "Ix yalibʼ ix Xhuwin max man ix jun yaqʼin",
+      "example_spa": "La nuera de Juana compró un molendero",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yekal chinmulnaji, mayal aj kan an aqʼin xol ixim awal",
+      "example_spa": "Mañana cortaré el monte que hay entre la milpa",
+      "dialect": "Eul."
+    },
+    {
+      "example_maya": "Yekal chinmulnaji, mayal aj kan txʼotxʼ aqʼin xol ixim awal",
+      "example_spa": "Mañana cortaré el monte que hay entre la milpa",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "1eab8969-0aeb-4197-8647-3a6fc97d53cb"
+}

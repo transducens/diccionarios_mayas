@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chinkamnejbʼa",
+  "entryWordDialect": null,
+  "altEntryWord": "chinkamne sbʼa",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pegarse a sí mismo para después culpar a otro y quejarse ante autoridad Berrinchar",
+  "definitionDialect": "general",
+  "additional_text": "VRefl Chi chinkamnejbʼa Pron Chin 1 Kam",
+  "examples": [
+    {
+      "example_maya": "Txʼoqxa chi chinkamnejbʼa jun unintiʼ yuj kʼam ekʼ txutx Txʼoqxa chi schinkamne sbʼa jun unintiʼ yuj kʼam ekʼ stxutx",
+      "example_spa": "Este niño está berrinchoso porque no está su mamá",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "6b0ee2aa-ee43-47dd-9b19-3a184de9ffb6"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kokʼ alnej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Explicar el significado de una palabra",
+  "definitionDialect": "",
+  "additional_text": "vtc Chinkokʼ alnej A Kokʼ T Bʼij",
+  "examples": [
+    {
+      "example_maya": "Kokʼ alnej jun qʼanejtuʼ, kʼam chi nachaj el wuj",
+      "example_spa": "Explicame bien esa palabra, no la entiendo",
+      "dialect": null
+    }
+  ],
+  "uuid": "e21d0ec6-edfe-4a6b-9de2-e89473892e8d"
+}

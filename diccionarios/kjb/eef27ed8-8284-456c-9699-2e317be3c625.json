@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼabʼel",
+  "entryWordDialect": null,
+  "altEntryWord": "Bʼabʼelal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Primero Primera vez",
+  "definitionDialect": "",
+  "additional_text": "NumOrd Sbʼabʼelal",
+  "examples": [
+    {
+      "example_maya": "Bʼabʼel max inʼapni esataq",
+      "example_spa": "Yo llegué primero que ustedes",
+      "dialect": null
+    }
+  ],
+  "uuid": "eef27ed8-8284-456c-9699-2e317be3c625"
+}

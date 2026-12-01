@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txikombʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Olla para cocer tamales",
+  "definitionDialect": "general",
+  "additional_text": "SInstr Intxikombʼal; txʼotxʼ T Txik",
+  "examples": [
+    {
+      "example_maya": "Ix Anixh max sman ix jun stxikombʼal",
+      "example_spa": "Ana Compró una olla para cocer tamales",
+      "dialect": null
+    }
+  ],
+  "uuid": "e9ff83c8-f8f7-4907-8330-300a41800bd8"
+}

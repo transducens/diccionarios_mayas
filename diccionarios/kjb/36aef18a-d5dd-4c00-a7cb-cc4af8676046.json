@@ -1,0 +1,24 @@
+{
+  "entryWord": "Jiran yayji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Jirkixhtaq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Saqjirinaq",
+  "altEntryWordDialect2": null,
+  "definition": "Alta: persona Altas: personas Pálida: tela o persona",
+  "definitionDialect": "general",
+  "additional_text": "P Chi jirayi, chi aj jiranoq PPl PD Adj Jir P",
+  "examples": [
+    {
+      "example_maya": "Wal jun ixti toxa kʼal jiran yayji tel",
+      "example_spa": "Esta mujer es alta",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chi ay jiranajoq",
+      "example_spa": "Caer de alto una piedra o palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "36aef18a-d5dd-4c00-a7cb-cc4af8676046"
+}

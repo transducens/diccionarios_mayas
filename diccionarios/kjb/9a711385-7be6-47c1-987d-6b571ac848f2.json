@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jachʼtoq",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chinjachʼtoq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Comer comida u otra cosa que contiene arena o piedrecitas",
+  "definitionDialect": "general",
+  "additional_text": "VTD T Jachʼ",
+  "examples": [
+    {
+      "example_maya": "Max kʼal injachʼtoq chʼen chʼen xol an itaj",
+      "example_spa": "Por descuido me comí unas piedrecitas entre las verduras",
+      "dialect": "Eul."
+    }
+  ],
+  "uuid": "9a711385-7be6-47c1-987d-6b571ac848f2"
+}

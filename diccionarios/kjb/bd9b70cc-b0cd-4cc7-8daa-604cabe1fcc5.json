@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mixhpilixh",
+  "entryWordDialect": null,
+  "altEntryWord": "mixhpirixh",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tercer día de la fiesta Vísperas",
+  "definitionDialect": "",
+  "additional_text": "snp",
+  "examples": [
+    {
+      "example_maya": "Mixhpirixh qʼin yet kokonobʼ yekal",
+      "example_spa": "Mañana es la víspera de la fiesta de nuestro pueblo",
+      "dialect": null
+    }
+  ],
+  "uuid": "bd9b70cc-b0cd-4cc7-8daa-604cabe1fcc5"
+}

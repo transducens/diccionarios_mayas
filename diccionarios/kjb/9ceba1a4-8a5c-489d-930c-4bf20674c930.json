@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chʼokil",
+  "entryWordDialect": null,
+  "altEntryWord": "Mam chʼokil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Tzʼikin, noʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Zanate Clarinero Clarinero",
+  "definitionDialect": "",
+  "additional_text": "SInv Inchʼokil, noʼ SCL",
+  "examples": [
+    {
+      "example_maya": "No chʼokil chi sloqtoq no ixim ajan",
+      "example_spa": "El zanate está picoteando el elote",
+      "dialect": null
+    }
+  ],
+  "uuid": "9ceba1a4-8a5c-489d-930c-4bf20674c930"
+}

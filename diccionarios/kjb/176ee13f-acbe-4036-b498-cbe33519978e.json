@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jom txʼotxʼ",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "pulan sekʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Apaste",
+  "definitionDialect": "",
+  "additional_text": "scl Injom txʼotxʼ, txʼotxʼ Var",
+  "examples": [
+    {
+      "example_maya": "Max jatnej xal wetbʼi kabʼ kojom txʼotxʼ",
+      "example_spa": "Mi esposa hizo los apastes para nosotros",
+      "dialect": null
+    }
+  ],
+  "uuid": "176ee13f-acbe-4036-b498-cbe33519978e"
+}

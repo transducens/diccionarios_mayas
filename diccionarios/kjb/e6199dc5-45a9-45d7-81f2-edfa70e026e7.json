@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼibʼkoj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tigre",
+  "definitionDialect": "General",
+  "additional_text": "sms Intzʼibʼkoj, noʼ SAT Tzʼibʼ ST Koj",
+  "examples": [
+    {
+      "example_maya": "Max jilon jun no tzʼibʼkoj xol teʼ",
+      "example_spa": "Vimos un tigre en la montaña",
+      "dialect": null
+    }
+  ],
+  "uuid": "e6199dc5-45a9-45d7-81f2-edfa70e026e7"
+}

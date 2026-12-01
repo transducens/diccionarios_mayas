@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tʼujtʼon yayi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar goteando Caer gota por gota",
+  "definitionDialect": "",
+  "additional_text": "viDir PT Tʼuj",
+  "examples": [
+    {
+      "example_maya": "An chʼakan kamixhej chi ay tʼujtʼon yal an",
+      "example_spa": "La camisa mojada, está goteando mucho",
+      "dialect": null
+    }
+  ],
+  "uuid": "a59f4a54-004b-4ab5-9ac4-7a1a3b587008"
+}

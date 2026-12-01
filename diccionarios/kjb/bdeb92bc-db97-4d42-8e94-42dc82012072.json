@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼutom",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Apagador (persona)",
+  "definitionDialect": "general",
+  "additional_text": "sAgen Inbʼutom, naq t Bʼut",
+  "examples": [
+    {
+      "example_maya": "Manxa bʼutom bʼolobʼ max ekʼaj txololoq yibʼan sna naq wuxhtaq",
+      "example_spa": "Varios apagadores de incendio pasaron por la casa de mi hermano",
+      "dialect": null
+    }
+  ],
+  "uuid": "bdeb92bc-db97-4d42-8e94-42dc82012072"
+}

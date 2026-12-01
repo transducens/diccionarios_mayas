@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kajobʼal",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Kajlobʼal",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hogar",
+  "definitionDialect": "General",
+  "additional_text": "sInv Inkajobʼal var Kajlobʼal (Sol)",
+  "examples": [
+    {
+      "example_maya": "Aton te nati inbʼabʼel kajobʼal",
+      "example_spa": "Esta casa fue mi primer hogar en que viví",
+      "dialect": null
+    }
+  ],
+  "uuid": "4a8fedd5-9a3b-43a6-8f91-cb56b5eb43de"
+}

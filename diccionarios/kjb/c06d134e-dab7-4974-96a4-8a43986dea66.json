@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mejantoq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Desmayado y tirado al suelo o en cama animal o niño",
+  "definitionDialect": "",
+  "additional_text": "PDir (chinmejbʼatoq Sol) P Mej",
+  "examples": [
+    {
+      "example_maya": "Mejantoq ix unin sat txʼat",
+      "example_spa": "La niña está desmayada tirada sobre la cama",
+      "dialect": null
+    }
+  ],
+  "uuid": "c06d134e-dab7-4974-96a4-8a43986dea66"
+}

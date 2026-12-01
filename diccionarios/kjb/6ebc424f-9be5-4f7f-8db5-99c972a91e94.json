@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xux",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Avispa negra",
+  "definitionDialect": "general",
+  "additional_text": "S Noʼ Var Xenen (Sol) Var Sitat (Sol) s Xux",
+  "examples": [
+    {
+      "example_maya": "Max inskis no xux xol waleʼ",
+      "example_spa": "Me picó una avispa negra entre el cañal",
+      "dialect": null
+    }
+  ],
+  "uuid": "6ebc424f-9be5-4f7f-8db5-99c972a91e94"
+}

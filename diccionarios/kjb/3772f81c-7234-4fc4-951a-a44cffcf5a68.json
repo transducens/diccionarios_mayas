@@ -1,0 +1,19 @@
+{
+  "entryWord": "Wilux",
+  "entryWordDialect": null,
+  "altEntryWord": "Tzʼikin",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Silbato de barro en forma de pajarito",
+  "definitionDialect": "",
+  "additional_text": "SInv Inwilux, txʼotxʼ s Wil Tzʼikin, noʼ",
+  "examples": [
+    {
+      "example_maya": "Max poj txʼotxʼ swilux naq unin",
+      "example_spa": "El silbato del niño se quebró",
+      "dialect": null
+    }
+  ],
+  "uuid": "3772f81c-7234-4fc4-951a-a44cffcf5a68"
+}

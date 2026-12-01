@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼalan",
+  "entryWordDialect": null,
+  "altEntryWord": "Junkʼalan",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tercio de",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "Med vt Kʼal",
+  "examples": [
+    {
+      "example_maya": "Mayal bʼet wi jun kʼalan insiʼ",
+      "example_spa": "Ya fui a traer un tercio de leña",
+      "dialect": null
+    }
+  ],
+  "uuid": "0a110b67-b1ce-4cae-9a3b-e3df5fe381cc"
+}

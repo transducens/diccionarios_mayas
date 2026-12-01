@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzuy",
+  "entryWordDialect": null,
+  "altEntryWord": "Intzuy",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Planta de tierra caliente de hoja redonda y blanca, comestible",
+  "definitionDialect": "General",
+  "additional_text": "SInv An Tzuy",
+  "examples": [
+    {
+      "example_maya": "Ay an tzuy chi txonlay txombaʼl",
+      "example_spa": "En el mercado venden de esta clase de hierba",
+      "dialect": null
+    }
+  ],
+  "uuid": "31574dac-481e-4d33-92cd-df794cd4f72f"
+}

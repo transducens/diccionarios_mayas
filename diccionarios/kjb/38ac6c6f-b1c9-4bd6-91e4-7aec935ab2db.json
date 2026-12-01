@@ -1,0 +1,19 @@
+{
+  "entryWord": "Sulan yayji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chi sulayi, chi ay sulanoq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Grueso y rollizo: árbol",
+  "definitionDialect": "P.",
+  "additional_text": "vT Sul",
+  "examples": [
+    {
+      "example_maya": "Te jiʼ toxa kʼal sulan yayji yin teʼ",
+      "example_spa": "El encino es muy grande y grueso",
+      "dialect": null
+    }
+  ],
+  "uuid": "38ac6c6f-b1c9-4bd6-91e4-7aec935ab2db"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼusan yeji",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gordo y bajo persona Jorobado",
+  "definitionDialect": "Español",
+  "additional_text": "P",
+  "examples": [
+    {
+      "example_maya": "Cham jutxʼom kawej toxa kʼal bʼusan ajteq yichin",
+      "example_spa": "El señor molinero es jorobado",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "e6c2084a-686d-4f7d-929d-5f3d7fa1be62"
+}

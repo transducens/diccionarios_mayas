@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txʼolan",
+  "entryWordDialect": null,
+  "altEntryWord": "Txʼol",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Mi",
+  "altEntryWordDialect2": null,
+  "definition": "Tomar un tiempo breve",
+  "definitionDialect": "General",
+  "additional_text": "Part",
+  "examples": [
+    {
+      "example_maya": "Txʼolanmi junoq bʼeq atoj low wetoq bʼay na",
+      "example_spa": "Tomá un tiempo breve para ir a comer a mi casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "e0a1c5e7-2c04-46c2-8103-b22fcca4481b"
+}

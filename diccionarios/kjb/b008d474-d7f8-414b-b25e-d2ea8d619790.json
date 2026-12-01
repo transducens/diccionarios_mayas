@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jolom kutxubʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Costalera",
+  "definitionDialect": "general",
+  "additional_text": "scl Injolom kutxubʼ, teʼ",
+  "examples": [
+    {
+      "example_maya": "Naq Pilin max stxon naq oyebʼ injolom kutxubʼ",
+      "example_spa": "Felipe me vendió cinco costaleras",
+      "dialect": null
+    }
+  ],
+  "uuid": "b008d474-d7f8-414b-b25e-d2ea8d619790"
+}

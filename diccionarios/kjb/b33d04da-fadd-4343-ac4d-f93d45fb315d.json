@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼibʼbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Objeto para escribir lápiz, lapicero, pluma",
+  "definitionDialect": "General",
+  "additional_text": "sInstr Intzʼibʼbʼal, chʼen, teʼ STI Tzʼibʼ",
+  "examples": [
+    {
+      "example_maya": "Watxʼ yili jun tzʼibʼbʼaltiʼ",
+      "example_spa": "La pluma es muy bonita",
+      "dialect": null
+    }
+  ],
+  "uuid": "b33d04da-fadd-4343-ac4d-f93d45fb315d"
+}

@@ -1,0 +1,23 @@
+{
+  "entryWord": "Hato",
+  "definition": "Hasta: distancia y tiempo especialmente",
+  "additional_text": "Prep R Prep Haʼ",
+  "examples": [
+    {
+      "example_maya": "Hat ha yolaʼ hinʼat yaʼkni",
+      "example_spa": "Me encaminó hasta el río",
+      "dialect": null
+    },
+    {
+      "example_maya": "Hat ha junx ʼuj",
+      "example_spa": "Hasta el otro mes",
+      "dialect": null
+    }
+  ],
+  "uuid": "8e8a236f-4f3c-4d2b-979c-1fef2ca538ba",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

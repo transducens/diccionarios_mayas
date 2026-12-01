@@ -1,0 +1,19 @@
+{
+  "entryWord": "Joan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Una cortada con hoz",
+  "definitionDialect": "General",
+  "additional_text": "MedL Jun joan Jo T",
+  "examples": [
+    {
+      "example_maya": "Yaʼay naq wuxhtaq, kabʼ oxebʼ chʼan joan chi yaqʼ naq, chi ok lekan naq",
+      "example_spa": "Mi hermano está muy enfermo, sólo una cuantas cortadas da con la hoz y descansa",
+      "dialect": null
+    }
+  ],
+  "uuid": "3e379aa5-2f21-4a1f-802f-6fbc5709c8a2"
+}

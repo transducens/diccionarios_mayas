@@ -1,0 +1,19 @@
+{
+  "entryWord": "Elom ej",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Yelomal ej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Arroyo formado en tiempo de lluvia",
+  "definitionDialect": "General",
+  "additional_text": "SNP",
+  "examples": [
+    {
+      "example_maya": "Txʼoqxa aʼ elom ej yuj mimeq yax nabʼ",
+      "example_spa": "Aquí hay muchos arroyos formados por las grandes lluvias",
+      "dialect": null
+    }
+  ],
+  "uuid": "ac043676-df48-43dd-9cb9-21c096b96525"
+}

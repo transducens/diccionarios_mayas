@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tosanto",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Día de todos los Santos Todos santos",
+  "definitionDialect": "general",
+  "additional_text": "",
+  "examples": [
+    {
+      "example_maya": "Yet tosanto chi ok son",
+      "example_spa": "En el Día de los Santos tocan marimba",
+      "dialect": null
+    }
+  ],
+  "uuid": "451dd79c-26e9-4046-a889-a296eec369d9"
+}

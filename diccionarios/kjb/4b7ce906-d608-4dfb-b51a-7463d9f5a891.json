@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzalali yekʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Andar una pareja",
+  "definitionDialect": "",
+  "additional_text": "vAfec Chi ekʼ tzalaloq Tzal Ekʼ",
+  "examples": [
+    {
+      "example_maya": "Chi tzalali ekʼ naq Matin yetoq yistil xol anima",
+      "example_spa": "Mateo anda con su esposa entre la gente",
+      "dialect": "Eul."
+    }
+  ],
+  "uuid": "4b7ce906-d608-4dfb-b51a-7463d9f5a891"
+}

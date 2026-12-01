@@ -1,0 +1,19 @@
+{
+  "entryWord": "Joltot",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pájaro carpintero",
+  "definitionDialect": "",
+  "additional_text": "sInv Injoltot, noʼ Tzʼikin, noʼ",
+  "examples": [
+    {
+      "example_maya": "Ay jun no joltoto max wil xol teʼ",
+      "example_spa": "Yo vi un pájaro carpintero en la montaña",
+      "dialect": null
+    }
+  ],
+  "uuid": "02b83d27-5088-4b1a-adbc-c66ffc244f3c"
+}

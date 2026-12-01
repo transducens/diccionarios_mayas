@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼaykaʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Agua caliente hirviendo",
+  "definitionDialect": "General",
+  "additional_text": "SInv Intzʼaykaʼ, Aʼ Véase tzʼekaʼ (Eul) Tzʼek Ej",
+  "examples": [
+    {
+      "example_maya": "Chikay sa chʼan jabʼoq intzʼayʼka",
+      "example_spa": "Señora regáleme un poco de agua caliente",
+      "dialect": null
+    }
+  ],
+  "uuid": "e0bcf325-ee43-4133-b563-1711cd5c9832"
+}

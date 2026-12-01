@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jatnem na, jatnom na",
+  "entryWordDialect": null,
+  "altEntryWord": "Injatnom na",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "naq",
+  "altEntryWordDialect2": null,
+  "definition": "Albañil",
+  "definitionDialect": "Español",
+  "additional_text": "sAgen vt //Jantne// Sinón watxʼnom na (Eul) Sinón kawxem na (Sol)",
+  "examples": [
+    {
+      "example_maya": "Nani, kanxa stolol ebʼ jatnem na",
+      "example_spa": "Los albañiles ahora cobran caro",
+      "dialect": null
+    }
+  ],
+  "uuid": "a58896c3-fe49-4f4c-be25-c46838c1560e"
+}

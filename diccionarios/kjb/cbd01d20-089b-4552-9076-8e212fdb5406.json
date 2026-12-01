@@ -1,0 +1,19 @@
+{
+  "entryWord": "Wuqʼul",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ruido al recalcarse",
+  "definitionDialect": "general",
+  "additional_text": "Af t Wuqʼ",
+  "examples": [
+    {
+      "example_maya": "Wuqʼul xhi wal waqan yet max qʼaji",
+      "example_spa": "Mi pie hizo mucho ruido al recalcarse",
+      "dialect": null
+    }
+  ],
+  "uuid": "cbd01d20-089b-4552-9076-8e212fdb5406"
+}

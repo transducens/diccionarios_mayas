@@ -1,0 +1,19 @@
+{
+  "entryWord": "Penekej",
+  "entryWordDialect": null,
+  "altEntryWord": "Jolom penekej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Sat penekej",
+  "altEntryWordDialect2": null,
+  "definition": "Rodilla Rótula Canilla, espinilla, tibia",
+  "definitionDialect": "Spanish",
+  "additional_text": "sqs Inpenek SDS (jolom inpenek) SDS (sat inpenek) s Penek",
+  "examples": [
+    {
+      "example_maya": "Max yasji spenek cham Lolen",
+      "example_spa": "Don Lorenzo se lastimó su rodilla",
+      "dialect": null
+    }
+  ],
+  "uuid": "4ff952b5-0dbe-4e6e-a953-a7c2d8409fbe"
+}

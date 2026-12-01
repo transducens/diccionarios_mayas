@@ -1,0 +1,19 @@
+{
+  "entryWord": "Siqxi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sonarse muchas veces la nariz",
+  "definitionDialect": "",
+  "additional_text": "VI Chinsiqxi VI //Siqx// VTI Siq",
+  "examples": [
+    {
+      "example_maya": "Chi siqxi naq Antun yetoq stxam, yet yaʼay naq",
+      "example_spa": "Antonio se sonaba mucho la nariz, cuando estaba enfermo",
+      "dialect": null
+    }
+  ],
+  "uuid": "d380edc9-a7b1-49c3-a5fe-1a298df6aa7a"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Utuy",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cuyo Conejillo de indias Cobayo",
+  "definitionDialect": "general",
+  "additional_text": "sInv Wutuy, noʼ Sinón kuyis T Ut",
+  "examples": [
+    {
+      "example_maya": "Ay okʼon yutuy cham Palas",
+      "example_spa": "Don Francisco tiene cinco cuyos",
+      "dialect": null
+    }
+  ],
+  "uuid": "8054fb31-efc9-4069-b782-61cc954a1d64"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼonan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Brochazo",
+  "definitionDialect": "general",
+  "additional_text": "Med Jun bʼonan T Bʼon",
+  "examples": [
+    {
+      "example_maya": "Mayal wal yak naq unin jun bʼonan yanil te xhila",
+      "example_spa": "El niño ya echó un brochazo de pintura en la silla",
+      "dialect": null
+    }
+  ],
+  "uuid": "b84a5f0b-63f6-4ba5-b316-70e7586c5076"
+}

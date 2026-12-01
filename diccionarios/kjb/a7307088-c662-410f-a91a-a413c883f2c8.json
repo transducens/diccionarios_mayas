@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼojinaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rojo fuerte y brillante",
+  "definitionDialect": "General",
+  "additional_text": "ParticPC Kaqtzʼojinaq",
+  "examples": [
+    {
+      "example_maya": "Kaqtzʼojinaq yili sxil no qʼuqʼ",
+      "example_spa": "El quetzal tiene plumas rojas y brillantes",
+      "dialect": null
+    }
+  ],
+  "uuid": "a7307088-c662-410f-a91a-a413c883f2c8"
+}

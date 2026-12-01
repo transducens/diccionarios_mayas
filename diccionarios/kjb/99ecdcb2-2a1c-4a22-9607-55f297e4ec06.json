@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txay",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Txitam txay",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pescado Pescado (un tipo)",
+  "definitionDialect": "",
+  "additional_text": "sInv Intxay, noʼ scl st Txay",
+  "examples": [
+    {
+      "example_maya": "Xiwil txay chi txonlay txombʼal",
+      "example_spa": "En el mercado venden muchos pescados",
+      "dialect": null
+    }
+  ],
+  "uuid": "99ecdcb2-2a1c-4a22-9607-55f297e4ec06"
+}

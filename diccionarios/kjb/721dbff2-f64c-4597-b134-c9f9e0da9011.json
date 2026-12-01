@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jachʼachʼi",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chi jachʼachʼi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer ruido piedrecita o cosa dura entre la comida o al moler algo",
+  "definitionDialect": "general",
+  "additional_text": "VAfec T Jachʼ",
+  "examples": [
+    {
+      "example_maya": "Jachʼachʼi xakʼal bʼil chʼen chʼen xol xim kawej sat kaʼ",
+      "example_spa": "Las piedrecitas hacen mucho ruido al molerse con la masa",
+      "dialect": "Eul."
+    }
+  ],
+  "uuid": "721dbff2-f64c-4597-b134-c9f9e0da9011"
+}

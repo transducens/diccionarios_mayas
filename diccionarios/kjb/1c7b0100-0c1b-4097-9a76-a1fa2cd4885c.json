@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼelkixtaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar en orden los palos o tablas en el suelo",
+  "definitionDialect": "Spanish",
+  "additional_text": "Adj //Bʼelkixh// T Bʼel",
+  "examples": [
+    {
+      "example_maya": "Yobʼ kawxi sat jun qʼajatiʼ, bʼelkixtaq",
+      "example_spa": "Los palos que están sobre el puente, están en orden",
+      "dialect": null
+    }
+  ],
+  "uuid": "1c7b0100-0c1b-4097-9a76-a1fa2cd4885c"
+}

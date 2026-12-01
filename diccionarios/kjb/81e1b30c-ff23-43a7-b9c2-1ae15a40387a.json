@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txukʼukʼi",
+  "entryWordDialect": null,
+  "altEntryWord": "txakʼakʼi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ser o estar agujereado",
+  "definitionDialect": "General",
+  "additional_text": "vAfc Chi txukʼukʼi var PT Txukʼ",
+  "examples": [
+    {
+      "example_maya": "Jun an chanejti txukʼukʼixa yul sat an",
+      "example_spa": "Este corte ya está agujereado",
+      "dialect": null
+    }
+  ],
+  "uuid": "81e1b30c-ff23-43a7-b9c2-1ae15a40387a"
+}

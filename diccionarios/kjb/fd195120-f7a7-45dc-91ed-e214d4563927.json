@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzajbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "txuljobʼal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Tza",
+  "altEntryWordDialect2": null,
+  "definition": "Servicio sanitario Inodoro Excusado",
+  "definitionDialect": "Español",
+  "additional_text": "sloc Intzajbʼal, txʼotxʼ vi //Tzaj// sinón s",
+  "examples": [
+    {
+      "example_maya": "Jun tzajbʼal najat ayil yin na",
+      "example_spa": "El servicio sanitario está lejos de la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "fd195120-f7a7-45dc-91ed-e214d4563927"
+}

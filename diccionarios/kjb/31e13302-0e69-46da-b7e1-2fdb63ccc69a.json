@@ -1,0 +1,19 @@
+{
+  "entryWord": "Konobʼlaq anima",
+  "entryWordDialect": null,
+  "altEntryWord": "Inkonobʼlaq anima",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Txʼoq konobʼal anima",
+  "altEntryWordDialect2": null,
+  "definition": "Forastero, extranjero Extranjero, viajero",
+  "definitionDialect": "general",
+  "additional_text": "sCL naq, ix Konobʼ",
+  "examples": [
+    {
+      "example_maya": "Ay jun konobʼlaq anima max wil yul bʼe",
+      "example_spa": "Miré en el camino a un extranjero",
+      "dialect": null
+    }
+  ],
+  "uuid": "31e13302-0e69-46da-b7e1-2fdb63ccc69a"
+}

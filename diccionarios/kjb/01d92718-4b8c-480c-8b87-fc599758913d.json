@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼibʼnal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mazorca pinta (negro y blanco)",
+  "definitionDialect": "General",
+  "additional_text": "sms Intzʼibʼnal, xim, ixim sat SAT Tzʼibʼ SP Nal var Tzʼibʼ",
+  "examples": [
+    {
+      "example_maya": "Naq Rap, tzʼibʼnal chi yaw naq",
+      "example_spa": "Rafael siembra mazorcas pintas",
+      "dialect": null
+    }
+  ],
+  "uuid": "01d92718-4b8c-480c-8b87-fc599758913d"
+}

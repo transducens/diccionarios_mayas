@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼajil",
+  "entryWordDialect": null,
+  "altEntryWord": "Jeqom qʼajil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Mitxʼbʼal qʼajil",
+  "altEntryWordDialect2": null,
+  "definition": "Quebradura, fractura Curahuesos, osteólogo Tablilla, yeso para fractura",
+  "definitionDialect": "General",
+  "additional_text": "sInv Inqʼajil sAgen sis vi Qʼaj",
+  "examples": [
+    {
+      "example_maya": "Cham inxajan chi uj yuj cham jeqoj qʼajil",
+      "example_spa": "Mi padrino es osteólogo",
+      "dialect": null
+    }
+  ],
+  "uuid": "0948b8fd-ebac-4a5d-ac56-f48ab19c2312"
+}

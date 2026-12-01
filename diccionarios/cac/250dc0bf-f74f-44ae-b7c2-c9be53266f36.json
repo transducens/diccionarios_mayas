@@ -1,0 +1,23 @@
+{
+  "entryWord": "Hin=",
+  "definition": "Mi",
+  "additional_text": "Pro",
+  "examples": [
+    {
+      "example_maya": "Kʼikʼ no hinchej",
+      "example_spa": "Mi caballo es negro",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaw tzmulnj win hinmam",
+      "example_spa": "Mi papá trabaja mucho",
+      "dialect": null
+    }
+  ],
+  "uuid": "250dc0bf-f74f-44ae-b7c2-c9be53266f36",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

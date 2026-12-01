@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yatzʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Agarrado",
+  "definitionDialect": "",
+  "additional_text": "Chinyatzʼbʼaʼ, (Sol) yatzʼanoq T Yatzʼ",
+  "examples": [
+    {
+      "example_maya": "max ok yatzʼan naq unin snuqʼ no txʼiʼ",
+      "example_spa": "El niño le agarró el pescuezo del perro",
+      "dialect": null
+    }
+  ],
+  "uuid": "03322fbf-66a9-44ae-b8be-43ad88d077f1"
+}

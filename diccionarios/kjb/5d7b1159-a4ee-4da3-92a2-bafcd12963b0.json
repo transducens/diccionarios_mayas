@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼatxlej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Bʼatxleʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pulsar",
+  "definitionDialect": "Spanish",
+  "additional_text": "sv Chinbʼatxlej t Bʼatx",
+  "examples": [
+    {
+      "example_maya": "Naq Xhunik chi bʼatxlej naq kabʼ iqatzu, mak tet junoq al",
+      "example_spa": "Juan, pulsá las cargas para ver cual pesa más",
+      "dialect": null
+    }
+  ],
+  "uuid": "5d7b1159-a4ee-4da3-92a2-bafcd12963b0"
+}

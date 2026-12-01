@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jirxi",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Jirxi ekʼoq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Latir el corazón Saltar: las venas Andar paseando",
+  "definitionDialect": "general",
+  "additional_text": "VI Chi jirxi VID //Jirx// I Jir P",
+  "examples": [
+    {
+      "example_maya": "Chi jirxi intxʼanil yuj ilyaʼ",
+      "example_spa": "Me saltan las venas por la enfermedad",
+      "dialect": null
+    }
+  ],
+  "uuid": "6a327619-b715-49af-8a2d-5cf30b433747"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Maai",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ser muy suave, como pelusa o algodón",
+  "definitionDialect": "Español",
+  "additional_text": "VAf Chi maai P Ma",
+  "examples": [
+    {
+      "example_maya": "Sxil no mis toxa kʼal chʼan chi maai",
+      "example_spa": "El gato tiene el pelo muy suave",
+      "dialect": "Eul."
+    }
+  ],
+  "uuid": "14b26847-1da3-4ed1-820d-bb9b3e75cd19"
+}

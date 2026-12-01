@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yaykʼu",
+  "entryWordDialect": null,
+  "altEntryWord": "Yet yaykʼualil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tarde",
+  "definitionDialect": "Español",
+  "additional_text": "AdvT En la tarde I Ay",
+  "examples": [
+    {
+      "example_maya": "Yaykʼu yekal chi kowajkobʼa",
+      "example_spa": "Nos reuniremos mañana en la tarde",
+      "dialect": null
+    }
+  ],
+  "uuid": "53d5f4f4-404f-4cb6-9685-9767a5ef59f9"
+}

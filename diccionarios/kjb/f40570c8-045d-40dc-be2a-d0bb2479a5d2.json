@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tay",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ya Adiós Adiós pues Aquí estoy",
+  "definitionDialect": "Spanish",
+  "additional_text": "Part Part Tayxin Part Tayin Part Tay",
+  "examples": [
+    {
+      "example_maya": "Tay kʼamxa cha lo te mansan, oq yetnej teʼ",
+      "example_spa": "Ya no comas la manzana porque te va a hacer mal",
+      "dialect": null
+    }
+  ],
+  "uuid": "f40570c8-045d-40dc-be2a-d0bb2479a5d2"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kit, kit",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Palabra que se usa para llamar a los pollitos",
+  "definitionDialect": "General",
+  "additional_text": "Afec (Llamado de pollitos)",
+  "examples": [
+    {
+      "example_maya": "Kit, kit, xhi ix unin bʼay no yune kaxhlan",
+      "example_spa": "La niña llama a los pollitos",
+      "dialect": null
+    }
+  ],
+  "uuid": "6e1693fc-133c-4c74-bad0-4c0e0acd6b17"
+}

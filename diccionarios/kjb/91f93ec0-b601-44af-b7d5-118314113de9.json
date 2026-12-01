@@ -1,0 +1,19 @@
+{
+  "entryWord": "Teyej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chinteyej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chintewi",
+  "altEntryWordDialect2": null,
+  "definition": "Rogar, suplicar Regatear, tratar Molestar como entre niños",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt teyebʼil, teyej, teyoj T //Teye// t Tey",
+  "examples": [
+    {
+      "example_maya": "Teyej ok naq Luin tol chi tit naq mulnajil bʼay na yekal",
+      "example_spa": "Rogale a Pedro para que venga mañana a trabajar a la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "91f93ec0-b601-44af-b7d5-118314113de9"
+}

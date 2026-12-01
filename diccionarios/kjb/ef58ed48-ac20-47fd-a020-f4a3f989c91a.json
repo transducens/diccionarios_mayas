@@ -1,0 +1,19 @@
+{
+  "entryWord": "Labʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Culebra",
+  "definitionDialect": "general",
+  "additional_text": "sAs Slabʼajil, noʼ s Labʼ Noʼ",
+  "examples": [
+    {
+      "example_maya": "Max wil jun labʼaj xol chʼen",
+      "example_spa": "Vi una culebra entre las piedras",
+      "dialect": null
+    }
+  ],
+  "uuid": "ef58ed48-ac20-47fd-a020-f4a3f989c91a"
+}

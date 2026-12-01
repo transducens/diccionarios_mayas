@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kunan yayji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Kunan yeji",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "Kumbʼaj, kunbʼaj, chi kunbʼaj kunanoq",
+  "altEntryWordDialect2": null,
+  "definition": "Montón, bulto grande",
+  "definitionDialect": "Spanish",
+  "additional_text": "P pc Kunan ajoq Amontonado var bʼulan P Kun",
+  "examples": [
+    {
+      "example_maya": "Toxa kʼal kunan yayji jun bʼulan qʼalem bʼaytuʼ",
+      "example_spa": "Allí hay un gran montón de basura",
+      "dialect": null
+    }
+  ],
+  "uuid": "ddc8fec3-74ab-48c0-88d7-9fcb780b9bec"
+}

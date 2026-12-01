@@ -1,0 +1,24 @@
+{
+  "entryWord": "Tzʼin",
+  "entryWordDialect": null,
+  "altEntryWord": "Intzʼin",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "an",
+  "altEntryWordDialect2": null,
+  "definition": "Yuca Cállese",
+  "definitionDialect": "S.Inv. V.T.",
+  "additional_text": "SInv VT s TIS Tzʼin",
+  "examples": [
+    {
+      "example_maya": "Txʼoqxa swatxʼil sloji an tzʼin",
+      "example_spa": "La yuca es muy rica",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tzʼin kexchi cha unin",
+      "example_spa": "Niños, cállense",
+      "dialect": null
+    }
+  ],
+  "uuid": "5c519d81-52cc-412b-9f4b-5e85f0689ea7"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yasji",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Herirse, lastimarse",
+  "definitionDialect": "",
+  "additional_text": "vi Chinyasji, yasjinaq, aqʼ yasjoq s //Yasj//",
+  "examples": [
+    {
+      "example_maya": "Max yasji naq unin yuj chʼen machitej",
+      "example_spa": "El niño se lastimó con el machete",
+      "dialect": null
+    }
+  ],
+  "uuid": "5f72b1d8-7e04-4d25-ad65-12269bc41403"
+}

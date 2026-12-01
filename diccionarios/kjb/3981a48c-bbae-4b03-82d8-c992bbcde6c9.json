@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txumtej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Txumteʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Preguntarle al adivino por algo Adivinar",
+  "definitionDialect": "General",
+  "additional_text": "vT Txumtebʼil //Txumte// TS Txum",
+  "examples": [
+    {
+      "example_maya": "Max bʼet intxumtej akawil bʼay cham ajtxum",
+      "example_spa": "Yo fui a preguntarle al adivino por tu salud",
+      "dialect": null
+    }
+  ],
+  "uuid": "3981a48c-bbae-4b03-82d8-c992bbcde6c9"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ajʼet",
+  "entryWordDialect": null,
+  "altEntryWord": "Naq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Dueño Heredero",
+  "definitionDialect": "",
+  "additional_text": "scl s Aj s Et",
+  "examples": [
+    {
+      "example_maya": "Bʼay jun txʼotxʼti kʼamxa ekʼ cham ajʼet",
+      "example_spa": "Este terreno ya no tiene dueño",
+      "dialect": null
+    }
+  ],
+  "uuid": "5902df23-f3d5-4d6c-a0db-96613adbe8d9"
+}

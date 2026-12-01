@@ -1,0 +1,19 @@
+{
+  "entryWord": "Akʼbʼane",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Chi wakʼbʼaneʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Akʼbʼanej",
+  "altEntryWordDialect2": "Eul",
+  "definition": "Renovar, hacer de nuevo",
+  "definitionDialect": "",
+  "additional_text": "VT Var //Akʼbʼene// Akʼ",
+  "examples": [
+    {
+      "example_maya": "Lanan yakʼbʼanen ebʼ yatutioxh",
+      "example_spa": "Se está renovando la iglesia",
+      "dialect": null
+    }
+  ],
+  "uuid": "a1d30bd8-8350-4fb5-8ea5-e672f1b4cc6c"
+}

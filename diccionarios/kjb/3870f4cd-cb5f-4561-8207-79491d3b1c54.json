@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼeqloji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Despegarse, divorciarse",
+  "definitionDialect": "General",
+  "additional_text": "VI Chi bʼeqloji VI //Beqloj// sinón pojchaji t Bʼeq",
+  "examples": [
+    {
+      "example_maya": "Max bʼeqlejbʼa kʼabʼ chemteʼ yuj qʼaʼ",
+      "example_spa": "Las dos tablas se despegaron por el calor",
+      "dialect": null
+    }
+  ],
+  "uuid": "3870f4cd-cb5f-4561-8207-79491d3b1c54"
+}

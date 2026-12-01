@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼum",
+  "entryWordDialect": null,
+  "altEntryWord": "Inkʼum",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "skʼumal, an",
+  "altEntryWordDialect2": null,
+  "definition": "Ayote",
+  "definitionDialect": "general",
+  "additional_text": "sInv s Kʼum",
+  "examples": [
+    {
+      "example_maya": "An kʼum txʼoqxa watxʼil sloji an",
+      "example_spa": "El ayote es muy sabroso",
+      "dialect": null
+    }
+  ],
+  "uuid": "b59b6de8-09f0-46e9-a538-78ee55895e3a"
+}

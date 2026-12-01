@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kotxoʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Chinkotxoʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "kotxbʼil",
+  "altEntryWordDialect2": null,
+  "definition": "Arquear, torcer",
+  "definitionDialect": "general",
+  "additional_text": "vt Sinón koxoʼ P Kotx",
+  "examples": [
+    {
+      "example_maya": "Jun kʼax chʼenti oq inkotxoʼ",
+      "example_spa": "Voy a torcer este alambre",
+      "dialect": null
+    }
+  ],
+  "uuid": "c98a3ddb-8e86-4c17-9b4f-fa2de059db88"
+}

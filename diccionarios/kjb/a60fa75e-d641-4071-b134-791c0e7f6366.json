@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tochtaq",
+  "entryWordDialect": null,
+  "altEntryWord": "Chi tochtaqbʼi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "stochtaqil",
+  "altEntryWordDialect2": null,
+  "definition": "Mal hecho: cualquier cosa",
+  "definitionDialect": "General",
+  "additional_text": "Adj P Toch",
+  "examples": [
+    {
+      "example_maya": "Yobʼ yili jun pati, tochtaq",
+      "example_spa": "Este morral está mal hecho",
+      "dialect": null
+    }
+  ],
+  "uuid": "a60fa75e-d641-4071-b134-791c0e7f6366"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ewi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ayer",
+  "definitionDialect": "General",
+  "additional_text": "AdvT",
+  "examples": [
+    {
+      "example_maya": "Ewi max inbʼet iloj kalnel",
+      "example_spa": "Ayer fui a pastorear ovejas",
+      "dialect": null
+    }
+  ],
+  "uuid": "6b84afcb-bc6e-481b-8923-4f921eb14892"
+}

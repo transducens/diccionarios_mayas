@@ -1,0 +1,19 @@
+{
+  "entryWord": "Saqtzolinaq",
+  "entryWordDialect": null,
+  "altEntryWord": "Saq tzoli",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "saq olinaq",
+  "altEntryWordDialect2": "Eul",
+  "definition": "Canche, rubio",
+  "definitionDialect": "",
+  "additional_text": "ParticPC Saqtzolinaqil, chi saqtzoliloq l Var Adj Saq",
+  "examples": [
+    {
+      "example_maya": "Jun yune ix Matal saqtzolinaq yili",
+      "example_spa": "El hijo de Magdalena es muy canche",
+      "dialect": null
+    }
+  ],
+  "uuid": "00e860f7-a40d-4008-87f7-93aaa0c386db"
+}

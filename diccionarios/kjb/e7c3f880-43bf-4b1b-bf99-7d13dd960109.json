@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼalan yeyi",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Bʼalan yayji",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gordo como una persona Grueso como un trozo",
+  "definitionDialect": "Español",
+  "additional_text": "p Var",
+  "examples": [
+    {
+      "example_maya": "No qʼeqin wakax, toxa kʼal bʼalan yej noʼ",
+      "example_spa": "El toro negro es muy gordo",
+      "dialect": null
+    }
+  ],
+  "uuid": "e7c3f880-43bf-4b1b-bf99-7d13dd960109"
+}

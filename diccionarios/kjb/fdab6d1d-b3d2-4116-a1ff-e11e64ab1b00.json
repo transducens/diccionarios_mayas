@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jun",
+  "entryWordDialect": null,
+  "altEntryWord": "Jun skawinaq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Jun skanwinaq",
+  "altEntryWordDialect2": null,
+  "definition": "Uno, una Veinte y uno Sesenta y uno",
+  "definitionDialect": "general",
+  "additional_text": "NumCard NumCard NumCard",
+  "examples": [
+    {
+      "example_maya": "Max inman jun inkamixh",
+      "example_spa": "Compré una camisa",
+      "dialect": null
+    }
+  ],
+  "uuid": "fdab6d1d-b3d2-4116-a1ff-e11e64ab1b00"
+}

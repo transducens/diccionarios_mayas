@@ -1,0 +1,19 @@
+{
+  "entryWord": "Utzʼan aytoq",
+  "entryWordDialect": null,
+  "altEntryWord": "Otzʼan aytoq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hundido hacia abajo",
+  "definitionDialect": "general",
+  "additional_text": "PDir var PT Utzʼ",
+  "examples": [
+    {
+      "example_maya": "Utzʼan aytoq yichin jun chejtiʼ",
+      "example_spa": "La espalda de esta bestia está hundida hacia abajo",
+      "dialect": null
+    }
+  ],
+  "uuid": "3fa4bc84-6de1-4aef-b8ce-30a700d301e4"
+}

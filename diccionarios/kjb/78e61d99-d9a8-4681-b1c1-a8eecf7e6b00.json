@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼayi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Acostumbrarse, hallarse en un lugar",
+  "definitionDialect": "General",
+  "additional_text": "vi Chinqʼayi, qʼaynaq, aqʼ qʼayoq vi Qʼay",
+  "examples": [
+    {
+      "example_maya": "No txʼiʼ, mayal qʼay no bʼay ix innuej",
+      "example_spa": "El perro ya se acostumbró a estar con mi hermana",
+      "dialect": null
+    }
+  ],
+  "uuid": "78e61d99-d9a8-4681-b1c1-a8eecf7e6b00"
+}

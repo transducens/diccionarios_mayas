@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ubʼelwom",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cazador con cerbatana, cerbatanero",
+  "definitionDialect": "general",
+  "additional_text": "sAg Wubʼelwom, naq //Ubʼe// PT Ubʼ",
+  "examples": [
+    {
+      "example_maya": "Xiwil ebʼ naq ubʼelwom chi ekʼ xolteʼ",
+      "example_spa": "En el bosque andan muchos cazadores con cerbatana",
+      "dialect": null
+    }
+  ],
+  "uuid": "267545d0-a4e0-4776-9d30-12e3f7f1a753"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Puxan yeji",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gordo y bajo: persona y animal",
+  "definitionDialect": "",
+  "additional_text": "P Chi puxay eloq, chi ay puxanoq",
+  "examples": [
+    {
+      "example_maya": "Ayekʼ no puxan yej kalnel yul koral",
+      "example_spa": "La oveja gorda y baja está en el corral",
+      "dialect": null
+    }
+  ],
+  "uuid": "258f819c-b566-4702-bbd8-2a5c367f1f04"
+}

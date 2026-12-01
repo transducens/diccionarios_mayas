@@ -1,0 +1,24 @@
+{
+  "entryWord": "Yaqan kʼu",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Noʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Lechuza, avispa, rayo de sol",
+  "definitionDialect": "s.cl.",
+  "additional_text": "Sinón Kuqubʼ s Aqan s Kʼu Tzʼikin, noʼ",
+  "examples": [
+    {
+      "example_maya": "Xiwil no yaqan kʼu max yil ebʼ xol teʼ",
+      "example_spa": "Ellos vieron varias lechuzas en el bosque",
+      "dialect": null
+    },
+    {
+      "example_maya": "Mayal jay yaqan kʼu",
+      "example_spa": "Los rayos del sol ya están alumbrando",
+      "dialect": null
+    }
+  ],
+  "uuid": "25c98652-b3b6-4096-97ea-4e5d803fa20d"
+}

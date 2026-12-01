@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼanbʼejal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Uso, ganado o bestia para algo Uso, herramienta, ropa, zapatos etc",
+  "definitionDialect": "",
+  "additional_text": "sInv Inqʼanbʼejal vTAdj Qʼan",
+  "examples": [
+    {
+      "example_maya": "Max kʼaytoq chʼen inqʼanbʼejal machit",
+      "example_spa": "Mi machete de uso se perdió",
+      "dialect": null
+    }
+  ],
+  "uuid": "b481acef-6367-4419-8337-8a104ec3cb21"
+}

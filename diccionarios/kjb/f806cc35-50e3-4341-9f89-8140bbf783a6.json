@@ -1,0 +1,24 @@
+{
+  "entryWord": "Payxa",
+  "entryWordDialect": null,
+  "altEntryWord": "Payxataxi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "payxataxa",
+  "altEntryWordDialect2": "Sol",
+  "definition": "Antes Antiquísimo, vieja: cosa Mayor de edad Mucho antes",
+  "definitionDialect": "",
+  "additional_text": "AdvT Sinón yalan",
+  "examples": [
+    {
+      "example_maya": "Payxa ay intumin yibʼan naniʼ",
+      "example_spa": "Antes tenía más dinero que ahora",
+      "dialect": null
+    },
+    {
+      "example_maya": "Payxa qʼinal",
+      "example_spa": "Mayor de edad",
+      "dialect": null
+    }
+  ],
+  "uuid": "f806cc35-50e3-4341-9f89-8140bbf783a6"
+}

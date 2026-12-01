@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xitik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pequeño, animales",
+  "definitionDialect": "Español",
+  "additional_text": "s PT Xit",
+  "examples": [
+    {
+      "example_maya": "¿Tzet max on no yal xitik kalnel?",
+      "example_spa": "¿Qué le pasó a la oveja pequeña?",
+      "dialect": null
+    }
+  ],
+  "uuid": "1be45ef9-7d69-492d-91e4-298697d0c766"
+}

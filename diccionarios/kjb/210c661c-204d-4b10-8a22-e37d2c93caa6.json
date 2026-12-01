@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼinibʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "sqʼinibʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Temprano Madrugada",
+  "definitionDialect": "",
+  "additional_text": "Adv Adv",
+  "examples": [
+    {
+      "example_maya": "Ix Anixh chi pet toj ix konobʼ junjun sqʼinibʼ",
+      "example_spa": "Ana se va al pueblo todas las mañanas",
+      "dialect": null
+    }
+  ],
+  "uuid": "210c661c-204d-4b10-8a22-e37d2c93caa6"
+}

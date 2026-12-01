@@ -1,0 +1,19 @@
+{
+  "entryWord": "Elqʼom",
+  "entryWordDialect": null,
+  "altEntryWord": "Naq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "ix",
+  "altEntryWordDialect2": null,
+  "definition": "Ladrón, ratero",
+  "definitionDialect": "General",
+  "additional_text": "SAgen",
+  "examples": [
+    {
+      "example_maya": "Bʼay mimeq konobʼ xiwil elqʼom",
+      "example_spa": "En las ciudades grandes hay muchos ladrones",
+      "dialect": null
+    }
+  ],
+  "uuid": "e122dc58-27f9-4ed6-9d24-8dcca7467288"
+}

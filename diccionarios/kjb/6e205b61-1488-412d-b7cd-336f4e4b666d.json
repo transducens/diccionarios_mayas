@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kachʼxi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Masticar algo por mucho tiempo",
+  "definitionDialect": "",
+  "additional_text": "vi Chinkʼachʼxi vi //Kachʼx// T Kachʼ",
+  "examples": [
+    {
+      "example_maya": "Tokʼal chinkachʼxi yetoq jun un",
+      "example_spa": "Yo mastico el papel por mucho tiempo",
+      "dialect": null
+    }
+  ],
+  "uuid": "6e205b61-1488-412d-b7cd-336f4e4b666d"
+}

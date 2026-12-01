@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yax nal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Elote sazón",
+  "definitionDialect": "Spanish",
+  "additional_text": "sms Inyax nal, ixim ixim",
+  "examples": [
+    {
+      "example_maya": "Chi woche chinkʼux junoq inyax nal",
+      "example_spa": "Yo quiero comer un elote sazón",
+      "dialect": null
+    }
+  ],
+  "uuid": "7e544fbc-12ff-4c57-bb6f-ccbcfd1c4948"
+}

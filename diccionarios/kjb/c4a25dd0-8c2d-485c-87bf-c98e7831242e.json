@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzuquʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Trasquilar ovejas",
+  "definitionDialect": "Español",
+  "additional_text": "vt Chintzuquʼ, chintzuqwi, tzuqbʼil, tzuqoj",
+  "examples": [
+    {
+      "example_maya": "Naq Xhimon max tzuq naq no kalnel",
+      "example_spa": "Simón trasquiló a la oveja",
+      "dialect": null
+    }
+  ],
+  "uuid": "c4a25dd0-8c2d-485c-87bf-c98e7831242e"
+}

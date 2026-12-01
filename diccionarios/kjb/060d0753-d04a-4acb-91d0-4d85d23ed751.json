@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ekʼujul",
+  "entryWordDialect": null,
+  "altEntryWord": "ekʼjul",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Diarrea",
+  "definitionDialect": "",
+  "additional_text": "snp Xim s //Ekʼujul// l Ekʼ",
+  "examples": [
+    {
+      "example_maya": "Max tit jun ekʼujul yin naq unin ewi",
+      "example_spa": "Al niño le dio diarrea ayer",
+      "dialect": null
+    }
+  ],
+  "uuid": "060d0753-d04a-4acb-91d0-4d85d23ed751"
+}

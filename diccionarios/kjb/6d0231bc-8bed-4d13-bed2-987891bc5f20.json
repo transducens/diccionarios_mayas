@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aqʼinneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Limpiar",
+  "definitionDialect": "general",
+  "additional_text": "VT Chinʼaqʼinnewi Var Aqʼinnej (Eul)",
+  "examples": [
+    {
+      "example_maya": "Cha Xhunik, yamita ay akolil chi aqʼinne oyebʼ txʼanil wawal",
+      "example_spa": "Juan, por casualidad tiene tiempo de limpiarme cinco cuerdas de milpa",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "6d0231bc-8bed-4d13-bed2-987891bc5f20"
+}

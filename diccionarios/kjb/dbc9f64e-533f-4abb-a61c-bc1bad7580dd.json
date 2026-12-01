@@ -1,0 +1,19 @@
+{
+  "entryWord": "Juyutaneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Juyubʼtanej",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Batir varias veces una bebida",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "VT Chinjuyutaneʼ //Juyutane// Var:",
+  "examples": [
+    {
+      "example_maya": "Yet kʼam chi kʼisbʼi ixim ukʼija, chi juyutanejom ixim",
+      "example_spa": "Para que no se ahume la bebida, hay que batirla varias veces",
+      "dialect": null
+    }
+  ],
+  "uuid": "dbc9f64e-533f-4abb-a61c-bc1bad7580dd"
+}

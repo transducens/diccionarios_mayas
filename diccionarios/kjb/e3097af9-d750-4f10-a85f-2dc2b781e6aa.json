@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tʼuqan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Salto Brinco",
+  "definitionDialect": "Español",
+  "additional_text": "sv Oxtʼuqan vic Chinʼaj tʼuqnaqoq Saltar, brincar T Tʼuq",
+  "examples": [
+    {
+      "example_maya": "Naq unin ox tʼuqan max yaqʼ naq yibʼan jun olan",
+      "example_spa": "El niño dio tres saltos sobre un hoyo",
+      "dialect": null
+    }
+  ],
+  "uuid": "e3097af9-d750-4f10-a85f-2dc2b781e6aa"
+}

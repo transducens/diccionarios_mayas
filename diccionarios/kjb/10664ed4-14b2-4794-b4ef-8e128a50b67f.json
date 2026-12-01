@@ -1,0 +1,19 @@
+{
+  "entryWord": "Isaqʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Wisaqʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "an",
+  "altEntryWordDialect2": null,
+  "definition": "Bejuco",
+  "definitionDialect": "S.Inv.",
+  "additional_text": "Var aqʼ (Sol) s Isaqʼ",
+  "examples": [
+    {
+      "example_maya": "Xiwil an isaqʼ xolaq mimeq telaq",
+      "example_spa": "En la montaña hay muchos bejucos",
+      "dialect": null
+    }
+  ],
+  "uuid": "10664ed4-14b2-4794-b4ef-8e128a50b67f"
+}

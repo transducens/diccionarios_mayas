@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chʼelep",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chʼelepbʼitoq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "bʼelech",
+  "altEntryWordDialect2": null,
+  "definition": "Astilla de madera Hacerse pedazos en astillas",
+  "definitionDialect": "Eul.",
+  "additional_text": "sInv Inchʼelep, teʼ ssp Schʼelepal vid Var s Chʼelep",
+  "examples": [
+    {
+      "example_maya": "Miman chʼelep max ilayteq",
+      "example_spa": "Trajeron bastantes astillas",
+      "dialect": null
+    }
+  ],
+  "uuid": "f775ba93-08d5-4299-943f-cb7d1ef86fe7"
+}

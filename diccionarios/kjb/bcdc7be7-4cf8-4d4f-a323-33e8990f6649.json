@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzoyol",
+  "entryWordDialect": null,
+  "altEntryWord": "Intzoyol",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Güisquil",
+  "altEntryWordDialect2": null,
+  "definition": "Vulva de la mujer (vulgar) Güisquil de ratón espinoso, la raíz es jabonosa",
+  "definitionDialect": "general",
+  "additional_text": "SInv an SCl Tzoyol txʼow SDS Xe tzoyol Ichintal, chintal",
+  "examples": [
+    {
+      "example_maya": "Max tzʼatoq an tzoyol yuj chew",
+      "example_spa": "El güisquilar se quemó por la helada",
+      "dialect": null
+    }
+  ],
+  "uuid": "bcdc7be7-4cf8-4d4f-a323-33e8990f6649"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzununi yekʼi",
+  "entryWordDialect": null,
+  "altEntryWord": "tzaqagi yekʼi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Seguir, ir atrás, perseguir Seguir a una persona",
+  "definitionDialect": "Español",
+  "additional_text": "vAfc Chintzununi ekʼoq Var PT Tzun",
+  "examples": [
+    {
+      "example_maya": "Naq unin tokʼal chi tzununi ekʼ naq yintaq yanabʼ",
+      "example_spa": "El niño sigue a su hermana",
+      "dialect": null
+    }
+  ],
+  "uuid": "f0c58ffb-a41a-46cd-8977-b1cadab4a1da"
+}

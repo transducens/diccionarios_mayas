@@ -1,0 +1,19 @@
+{
+  "entryWord": "Choychoni",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Moverse cosa floja como un horcón, Temblar por frío Andar un bolo",
+  "definitionDialect": "general",
+  "additional_text": "vi Chi choychoni i //Choychon// Chi choychon ekʼoq p Choy",
+  "examples": [
+    {
+      "example_maya": "Mayal kʼunbʼi wasaron, toxa kʼal chi choychoni yuj max elteq stxʼap",
+      "example_spa": "El cabo de mi azadón se mueve porque no tiene cuña",
+      "dialect": null
+    }
+  ],
+  "uuid": "579d68e4-5a81-40b9-ab96-be3975bfa990"
+}

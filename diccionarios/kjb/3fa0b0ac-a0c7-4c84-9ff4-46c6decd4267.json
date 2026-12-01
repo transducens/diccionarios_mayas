@@ -1,0 +1,19 @@
+{
+  "entryWord": "Awjubʼej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tráquea Garganta",
+  "definitionDialect": "General",
+  "additional_text": "sInv Wawjubʼ vi //Awj// s Aw Mimanilej",
+  "examples": [
+    {
+      "example_maya": "Txʼoqxa yail wawjubʼ, yuj ojobʼ",
+      "example_spa": "Me duele la garganta por el catarro",
+      "dialect": null
+    }
+  ],
+  "uuid": "3fa0b0ac-a0c7-4c84-9ff4-46c6decd4267"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼaaa, bʼaaa",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Imitación onomatopéyica para llamar a la oveja Balar",
+  "definitionDialect": "",
+  "additional_text": "Onomat",
+  "examples": [
+    {
+      "example_maya": "Bʼaaa, bʼaaa, xhi jun kalnel teqan tol mayal kʼaytoq",
+      "example_spa": "Bala la oveja, tal vez se perdió",
+      "dialect": null
+    }
+  ],
+  "uuid": "ba31b610-a97c-4b82-9312-c13bdec58bd4"
+}

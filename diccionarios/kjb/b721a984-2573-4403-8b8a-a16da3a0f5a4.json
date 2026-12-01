@@ -1,0 +1,19 @@
+{
+  "entryWord": "Sip",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Garrapata",
+  "definitionDialect": "esp",
+  "additional_text": "snp Sipal, noʼ s Sip Kʼajnoʼ",
+  "examples": [
+    {
+      "example_maya": "Xiwil no sip yin no txitam",
+      "example_spa": "El puerco tiene muchas garrapatas",
+      "dialect": null
+    }
+  ],
+  "uuid": "b721a984-2573-4403-8b8a-a16da3a0f5a4"
+}

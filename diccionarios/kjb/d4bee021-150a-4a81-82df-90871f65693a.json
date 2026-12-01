@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yaxlainaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Amoratado por golpe",
+  "definitionDialect": "Spanish",
+  "additional_text": "Adj Chi yaxlai //Yaxlai// a Yax",
+  "examples": [
+    {
+      "example_maya": "Yaxlainaq yichin naq unin bʼay max maqʼlayi",
+      "example_spa": "El niño tiene la espalda amoratada porque le pegaron",
+      "dialect": null
+    }
+  ],
+  "uuid": "d4bee021-150a-4a81-82df-90871f65693a"
+}

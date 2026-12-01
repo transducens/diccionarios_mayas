@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼisobʼtanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Tzʼisotaneʼ",
+  "altEntryWordDialect": "sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Coser varias veces una tela",
+  "definitionDialect": "General",
+  "additional_text": "vT Chintzʼisobʼtanej //Tzʼisobʼtane// sT Tzʼis",
+  "examples": [
+    {
+      "example_maya": "Ix ix tokʼal chitzʼisobʼtanej an qʼapej",
+      "example_spa": "La mujer está cosiendo muchas veces la tela",
+      "dialect": null
+    }
+  ],
+  "uuid": "048170de-2e52-4bf9-b3c5-53418afd8a6d"
+}

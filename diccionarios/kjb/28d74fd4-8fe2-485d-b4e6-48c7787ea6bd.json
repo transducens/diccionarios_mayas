@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzaqʼtzoni",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Palmear, la espalda al saludar Aplaudir",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "vi Chi tzaqʼtzoni Tzaqʼ",
+  "examples": [
+    {
+      "example_maya": "Jun winaq chi tzaqʼtzon ok yin yichin jun unin",
+      "example_spa": "Un hombre está palmeandole la espalda al niño",
+      "dialect": null
+    }
+  ],
+  "uuid": "28d74fd4-8fe2-485d-b4e6-48c7787ea6bd"
+}

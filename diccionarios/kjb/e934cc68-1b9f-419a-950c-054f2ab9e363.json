@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼalotaneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Bʼalobʼtanej",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mover varias veces un trozo",
+  "definitionDialect": "general",
+  "additional_text": "vt Chinbʼalotanewi var",
+  "examples": [
+    {
+      "example_maya": "Yet chi kobʼallaytoq junoq kucham, tol chi kobʼalotaneʼ",
+      "example_spa": "Cuando empujamos algún trozo tenemos que moverlo varias veces",
+      "dialect": null
+    }
+  ],
+  "uuid": "e934cc68-1b9f-419a-950c-054f2ab9e363"
+}

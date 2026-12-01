@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txokʼtxon toji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Caminar las aves de corral, pájaros o caballos a trote",
+  "definitionDialect": "general",
+  "additional_text": "vi l //Txokʼtxon// l Txokʼ",
+  "examples": [
+    {
+      "example_maya": "Jun tzʼikin txokʼtxon toj kan xol teʼ",
+      "example_spa": "El pájaro se fue caminando entre el bosque",
+      "dialect": null
+    }
+  ],
+  "uuid": "09d36099-9be8-4c3a-8d8e-e5e69f38d51a"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yilal",
+  "entryWordDialect": null,
+  "altEntryWord": "Nalal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mal destino, mala suerte",
+  "definitionDialect": "General",
+  "additional_text": "sp t Il",
+  "examples": [
+    {
+      "example_maya": "Ix Axhual max qʼaj ix, yilalmi ix",
+      "example_spa": "Angelina se quebró, será por mala suerte",
+      "dialect": null
+    }
+  ],
+  "uuid": "9fa9dd07-1c88-44ac-a9a0-d2a16445df41"
+}

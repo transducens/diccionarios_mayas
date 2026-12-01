@@ -1,0 +1,19 @@
+{
+  "entryWord": "Juchubʼtanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chinjuchubʼtanej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mover un palo u otra cosa enmedio de otros continuamente",
+  "definitionDialect": "General",
+  "additional_text": "VT //Juchubʼtane// T Juch P",
+  "examples": [
+    {
+      "example_maya": "Naq Antun chi juchubʼtanej naq jun te xol qʼalem",
+      "example_spa": "Antonio mueve el palo entre la basura continuamente",
+      "dialect": null
+    }
+  ],
+  "uuid": "965848d3-fe9b-4382-bd30-9465f860cb30"
+}

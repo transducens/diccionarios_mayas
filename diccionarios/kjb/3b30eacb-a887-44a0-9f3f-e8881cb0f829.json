@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼutx ulul",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Inbʼutx ulul",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "xim",
+  "altEntryWordDialect2": null,
+  "definition": "Atol blanco o de ceniza Atol especial de nixtamal que se toma en la siembra del maíz",
+  "definitionDialect": "general",
+  "additional_text": "sc Coment s Bʼutx l Ulul Ukʼejaʼ, ixim, loj",
+  "examples": [
+    {
+      "example_maya": "Ix Xhuwin lanan sjatnen ix ixim bʼutx ulul",
+      "example_spa": "Juana está haciendo atol de ceniza",
+      "dialect": null
+    }
+  ],
+  "uuid": "3b30eacb-a887-44a0-9f3f-e8881cb0f829"
+}

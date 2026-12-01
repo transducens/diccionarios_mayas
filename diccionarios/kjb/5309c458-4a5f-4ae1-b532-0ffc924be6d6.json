@@ -1,0 +1,19 @@
+{
+  "entryWord": "Koxket",
+  "entryWordDialect": null,
+  "altEntryWord": "Cojo",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Renco",
+  "altEntryWordDialect2": null,
+  "definition": "Mi oveja está renca no puede caminar",
+  "definitionDialect": "general",
+  "additional_text": "Adj Sinón Koxkin (Eul) P Kox",
+  "examples": [
+    {
+      "example_maya": "Jun inkalnelti, kʼam chi je sbʼeyi, tol koxket",
+      "example_spa": "Mi oveja está renca no puede caminar",
+      "dialect": null
+    }
+  ],
+  "uuid": "5309c458-4a5f-4ae1-b532-0ffc924be6d6"
+}

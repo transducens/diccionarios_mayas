@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txajbʼen",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mal, influencia sufrida a causa de costumbres o brujería, hechizo, maleficio",
+  "definitionDialect": "general",
+  "additional_text": "sNP Txaj",
+  "examples": [
+    {
+      "example_maya": "Ijan max inkam yuj stxajbʼen cham Matin",
+      "example_spa": "Me escapé de morir por la mala costumbre de don Mateo",
+      "dialect": null
+    }
+  ],
+  "uuid": "c18355f1-8565-4739-9934-f54fd9c938de"
+}

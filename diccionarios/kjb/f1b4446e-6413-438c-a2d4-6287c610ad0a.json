@@ -1,0 +1,19 @@
+{
+  "entryWord": "Wichilal",
+  "entryWordDialect": null,
+  "altEntryWord": "swichal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "swichilal",
+  "altEntryWordDialect2": null,
+  "definition": "Retoño de chilacayote o ayote",
+  "definitionDialect": "general",
+  "additional_text": "SSP An, teʼ Var Wol",
+  "examples": [
+    {
+      "example_maya": "Max tzʼatoq swichilal an qʼoqʼ yuj chew",
+      "example_spa": "El retoño del chilacayote se quemó por la helada",
+      "dialect": null
+    }
+  ],
+  "uuid": "f1b4446e-6413-438c-a2d4-6287c610ad0a"
+}

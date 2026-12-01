@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼonik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Llorón, chillón",
+  "definitionDialect": "General",
+  "additional_text": "Adj Naq, ix s PT Tzʼon",
+  "examples": [
+    {
+      "example_maya": "Max kan naq tzʼonik bʼay na",
+      "example_spa": "El niño llorón se quedó en la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "6d011e04-5da7-4222-b919-f0a0e1aa1b47"
+}

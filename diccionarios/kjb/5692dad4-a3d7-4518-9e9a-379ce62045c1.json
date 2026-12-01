@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kisaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Chi kisaʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "kisbʼil",
+  "altEntryWordDialect2": null,
+  "definition": "Picar una avispa o un ronrón con su aguijón",
+  "definitionDialect": "Spanish",
+  "additional_text": "vT chi kiswi, chi kiswaji, kisoj T Kis",
+  "examples": [
+    {
+      "example_maya": "Jun aqan mayal inskisaʼ",
+      "example_spa": "Me picó una avispa",
+      "dialect": null
+    }
+  ],
+  "uuid": "5692dad4-a3d7-4518-9e9a-379ce62045c1"
+}

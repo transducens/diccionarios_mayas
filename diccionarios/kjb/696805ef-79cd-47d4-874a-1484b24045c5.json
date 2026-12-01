@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tziktzil pa",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pájaro muy pequeñito, anda en grupo",
+  "definitionDialect": "Spanish",
+  "additional_text": "scl Intziktzil pa, noʼ s Pa PT Tzik",
+  "examples": [
+    {
+      "example_maya": "Chi ekʼ jun tziktzil pa yin sqʼabʼ teʼ",
+      "example_spa": "El pajarito pequeño anda volando en la rama de un árbol",
+      "dialect": null
+    }
+  ],
+  "uuid": "696805ef-79cd-47d4-874a-1484b24045c5"
+}

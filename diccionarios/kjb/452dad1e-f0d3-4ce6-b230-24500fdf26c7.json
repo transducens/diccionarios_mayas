@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼononi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar bien pintado",
+  "definitionDialect": "general",
+  "additional_text": "vAfec T Bʼon",
+  "examples": [
+    {
+      "example_maya": "Jun nati watxʼ yili, bʼononi max yun skani",
+      "example_spa": "Esta casa está bonita, está bien pintada",
+      "dialect": null
+    }
+  ],
+  "uuid": "452dad1e-f0d3-4ce6-b230-24500fdf26c7"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txayan",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Txaykixtaq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "tzʼitan",
+  "altEntryWordDialect2": null,
+  "definition": "Lugar sin monte pero con árboles Lugar rocoso sin árboles ni monte",
+  "definitionDialect": "",
+  "additional_text": "p Stxayanil PPL Sinón Sinón mayan PTS Txay",
+  "examples": [
+    {
+      "example_maya": "Yet kʼatxanil kawal txayan yichlaq teʼ",
+      "example_spa": "En verano no hay montes entre los árboles",
+      "dialect": null
+    }
+  ],
+  "uuid": "77c3b2bf-8842-4a16-926d-b09ca4c60199"
+}

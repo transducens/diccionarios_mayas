@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼupuʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer punta a un lápiz o trozo de madera",
+  "definitionDialect": "general",
+  "additional_text": "vt Chintzʼupuʼ, tzʼupbʼil PTS Tzʼup",
+  "examples": [
+    {
+      "example_maya": "Naq Matin max tzʼup sye te ste no chej",
+      "example_spa": "Mateo le hizo punta a la estaca de la bestia",
+      "dialect": null
+    }
+  ],
+  "uuid": "ec7e9faf-8d8c-43c5-a221-bc4d0de257df"
+}

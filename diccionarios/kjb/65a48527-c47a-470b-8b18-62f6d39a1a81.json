@@ -1,0 +1,19 @@
+{
+  "entryWord": "Choyobʼtanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Choyotaneʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "okobʼtanej",
+  "altEntryWordDialect2": null,
+  "definition": "Mover varias veces algo para que se afloje",
+  "definitionDialect": "general",
+  "additional_text": "vt Chinchoyobʼtanej, choyobʼtanebʼil vt //Choyobʼtane// (Eul) Sinón t Choy",
+  "examples": [
+    {
+      "example_maya": "Choyobʼtanej kʼal jun tzan te oytu",
+      "example_spa": "Aflojá esos horcones",
+      "dialect": null
+    }
+  ],
+  "uuid": "65a48527-c47a-470b-8b18-62f6d39a1a81"
+}

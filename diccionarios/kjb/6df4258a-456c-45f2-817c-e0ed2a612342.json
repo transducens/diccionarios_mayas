@@ -1,0 +1,19 @@
+{
+  "entryWord": "Somchaji",
+  "entryWordDialect": null,
+  "altEntryWord": "Chinsomchaji",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "somchajnaq",
+  "altEntryWordDialect2": null,
+  "definition": "Equivocarse, confundirse Distraerse perdiendo la atención en algo",
+  "definitionDialect": "General",
+  "additional_text": "vTP aqʼ somchajoq //Somchaj// s Somchajnaqil Confusión, equivocación vTP So",
+  "examples": [
+    {
+      "example_maya": "Naq unin max somchaj naq sbʼison no kalnel",
+      "example_spa": "El niño se confundió al contar las ovejas",
+      "dialect": null
+    }
+  ],
+  "uuid": "6df4258a-456c-45f2-817c-e0ed2a612342"
+}

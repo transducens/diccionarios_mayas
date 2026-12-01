@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼisleʼ",
+  "entryWordDialect": "sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Probar contar",
+  "definitionDialect": "general",
+  "additional_text": "vt Var Bʼislej (Eul)",
+  "examples": [
+    {
+      "example_maya": "Bʼisleto atumintu ta tol tzʼaqan",
+      "example_spa": "Pruebe contar su dinero, si está cabal",
+      "dialect": null
+    }
+  ],
+  "uuid": "14b4279d-2934-43ea-a6f3-77ed4c0f5360"
+}

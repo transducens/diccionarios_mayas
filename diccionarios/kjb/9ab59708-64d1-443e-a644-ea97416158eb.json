@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chulom sikʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "chulwom sikʼ",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cigarrera, persona",
+  "definitionDialect": "spa",
+  "additional_text": "SAgen Inchulom sikʼ, ix T Chul S Sikʼ",
+  "examples": [
+    {
+      "example_maya": "Xiwil ebʼ ix chulom sikʼ bʼay konobʼ",
+      "example_spa": "En el pueblo hay muchas personas que hacen cigarros",
+      "dialect": null
+    }
+  ],
+  "uuid": "9ab59708-64d1-443e-a644-ea97416158eb"
+}

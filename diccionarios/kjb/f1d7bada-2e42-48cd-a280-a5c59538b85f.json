@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼajol, kʼajolej",
+  "entryWordDialect": null,
+  "altEntryWord": "Inkʼajol, naq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Kabʼ kʼajol, kabʼ kʼajolej",
+  "altEntryWordDialect2": null,
+  "definition": "Hijo Entenado, hijastro Nieto",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "sInv Coment Palabra usada sólo por el padre o papá s scl Skʼajol kʼajolej s Kʼajol",
+  "examples": [
+    {
+      "example_maya": "Max elaj naq skʼajol cham Antil",
+      "example_spa": "El hijo de don Andrés se huyó",
+      "dialect": null
+    }
+  ],
+  "uuid": "f1d7bada-2e42-48cd-a280-a5c59538b85f"
+}

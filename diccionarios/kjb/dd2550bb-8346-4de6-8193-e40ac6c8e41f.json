@@ -1,0 +1,19 @@
+{
+  "entryWord": "Maqʼaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "maqʼ aej",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "Maqʼkamoq",
+  "altEntryWordDialect2": null,
+  "definition": "Pegar, golpear Aporrear Nadar Matar Rajar, pegar, quebrar Azotar Dar una bofetada",
+  "definitionDialect": "Español",
+  "additional_text": "VT Chinmaqʼaʼ, chinmaqʼwi, chinmaqʼwaji, maqʼbʼil, maqʼoj, maqʼwal VT Maqʼ VTC VTC Maqʼpojoq VTC Maqʼtajoq VTDir Maqʼtoq sat VT Maqʼ",
+  "examples": [
+    {
+      "example_maya": "Naq Kuxin max smaqʼ naq no txʼiʼ",
+      "example_spa": "Marcos le pegó al perro",
+      "dialect": null
+    }
+  ],
+  "uuid": "dd2550bb-8346-4de6-8193-e40ac6c8e41f"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txaylan",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pescar",
+  "definitionDialect": "",
+  "additional_text": "vi Chintxayli, aqʼ txayloq sPT Txay",
+  "examples": [
+    {
+      "example_maya": "Bʼay sti aʼ mimeq aʼej xiwil anima chi txayli",
+      "example_spa": "En las orillas de los lagos hay muchos pescadores pescando",
+      "dialect": null
+    }
+  ],
+  "uuid": "a53fecff-d3c6-498e-810e-11b9f8a2ca2d"
+}

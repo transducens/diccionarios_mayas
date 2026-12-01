@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼutobʼtanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Bʼutotaneʼ",
+  "altEntryWordDialect": "sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Apagar y encender varias veces fuego o luz",
+  "definitionDialect": "general",
+  "additional_text": "vt Chinbʼutobʼtanej vt //Bʼutobʼtane// (Eul) Bʼut",
+  "examples": [
+    {
+      "example_maya": "Naq Xhunik chi bʼutubʼtanej naq stzeqtebʼal",
+      "example_spa": "Juan deja de apagar y encender su luz",
+      "dialect": null
+    }
+  ],
+  "uuid": "45b839d6-5014-46dc-92e4-82bbe5462fd9"
+}

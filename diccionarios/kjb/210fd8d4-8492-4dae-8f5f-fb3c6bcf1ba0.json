@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzanxi",
+  "entryWordDialect": null,
+  "altEntryWord": "Tzan",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer sonido la campana, sonar la campana",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "vi Chi tzanxi //Tzanx// Part",
+  "examples": [
+    {
+      "example_maya": "Txʼoqxa chi tzanxi chʼen kampanu bʼay yatutioxh",
+      "example_spa": "Está sonando la campana de la iglesia",
+      "dialect": null
+    }
+  ],
+  "uuid": "210fd8d4-8492-4dae-8f5f-fb3c6bcf1ba0"
+}

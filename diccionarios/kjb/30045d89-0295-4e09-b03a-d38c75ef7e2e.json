@@ -1,0 +1,19 @@
+{
+  "entryWord": "Laan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Remojado, estar dentro del agua",
+  "definitionDialect": "general",
+  "additional_text": "PDir Laan aytoq PTS La",
+  "examples": [
+    {
+      "example_maya": "Laan an pichilej xol aʼej",
+      "example_spa": "La ropa está remojada",
+      "dialect": "ej, Sol."
+    }
+  ],
+  "uuid": "30045d89-0295-4e09-b03a-d38c75ef7e2e"
+}

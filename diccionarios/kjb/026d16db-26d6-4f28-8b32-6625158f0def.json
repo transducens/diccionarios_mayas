@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chumuk",
+  "entryWordDialect": null,
+  "altEntryWord": "Inchumuk",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Coronilla",
+  "definitionDialect": "General",
+  "additional_text": "SInv s Chumuk",
+  "examples": [
+    {
+      "example_maya": "Cham winaq, kʼamxa xil cham yul schumuk",
+      "example_spa": "El señor ya está calvo de la coronilla",
+      "dialect": null
+    }
+  ],
+  "uuid": "026d16db-26d6-4f28-8b32-6625158f0def"
+}

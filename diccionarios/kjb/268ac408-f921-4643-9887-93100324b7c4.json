@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jukuʼ",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "jukbʼil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "jukoj",
+  "altEntryWordDialect2": null,
+  "definition": "Rascar (la espalda)",
+  "definitionDialect": "general",
+  "additional_text": "vt Chinjukuʼ, chinjukwi, var txalaʼ T Juk",
+  "examples": [
+    {
+      "example_maya": "Ix unin chi juk ix yichin smam",
+      "example_spa": "La niña le rasca la espalda a su papá",
+      "dialect": null
+    }
+  ],
+  "uuid": "268ac408-f921-4643-9887-93100324b7c4"
+}

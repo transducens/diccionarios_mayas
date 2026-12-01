@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kanwinaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ochenta",
+  "definitionDialect": "Spanish",
+  "additional_text": "NúmCard Lit cuatro hombres Núm Kan s Winaq",
+  "examples": [
+    {
+      "example_maya": "Ay kanwinaq inkaxhlan",
+      "example_spa": "Tengo ochenta gallinas",
+      "dialect": null
+    }
+  ],
+  "uuid": "2c48d5b7-58db-43dc-938d-a6d2a30300f7"
+}

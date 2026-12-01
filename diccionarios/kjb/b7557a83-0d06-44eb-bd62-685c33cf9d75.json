@@ -1,0 +1,19 @@
+{
+  "entryWord": "Koral kalnel",
+  "entryWordDialect": null,
+  "altEntryWord": "Koral kaxhlan",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Corral de ovejas Corral de gallinas",
+  "definitionDialect": "general",
+  "additional_text": "sCL sCL",
+  "examples": [
+    {
+      "example_maya": "Oq inkʼex te koral kalnel naniʼ",
+      "example_spa": "Hoy voy a cambiar el corral de las ovejas",
+      "dialect": null
+    }
+  ],
+  "uuid": "b7557a83-0d06-44eb-bd62-685c33cf9d75"
+}

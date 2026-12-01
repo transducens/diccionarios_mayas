@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jukan yin",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Agarrar una cosa sin permiso",
+  "definitionDialect": "general",
+  "additional_text": "vi Chi ok jukan yin //Jukan// l Juk T",
+  "examples": [
+    {
+      "example_maya": "Ix Palik max ok jukan ix yin ixim ajan, maj sqʼan ix xim",
+      "example_spa": "Francisca agarró los elotes sin permiso",
+      "dialect": null
+    }
+  ],
+  "uuid": "b8f57f04-a6b6-45f7-9e64-4bb5040ad8b7"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼalwaji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Revolcarse animales",
+  "definitionDialect": "general",
+  "additional_text": "vi Chi bʼalwaji //Bʼalwaj// p Bʼal",
+  "examples": [
+    {
+      "example_maya": "Chi bʼalwaj no txʼiʼ yibʼan ixim awal",
+      "example_spa": "Los perros se revuelcan sobre la milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "3188be6e-1a60-42d2-bb46-095b45b87f0f"
+}

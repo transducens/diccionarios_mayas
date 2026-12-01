@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mitxʼwal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Reclutar gente para el servicio militar",
+  "definitionDialect": "",
+  "additional_text": "snp t Mitxʼ",
+  "examples": [
+    {
+      "example_maya": "Ewi max aj mitxʼwal bʼay konobʼ",
+      "example_spa": "Ayer reclutaron gente en el pueblo",
+      "dialect": null
+    }
+  ],
+  "uuid": "0e2be241-4440-452c-ad97-41de832c99fb"
+}

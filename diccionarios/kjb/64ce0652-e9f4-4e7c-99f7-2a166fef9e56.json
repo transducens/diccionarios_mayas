@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chʼuchʼoj",
+  "entryWordDialect": null,
+  "altEntryWord": "Schʼuchʼojal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Chʼuchʼuj",
+  "altEntryWordDialect2": null,
+  "definition": "Flor de milpa Su flor de la milpa",
+  "definitionDialect": "General",
+  "additional_text": "sInv Inchʼuchʼoj, xim ssp var",
+  "examples": [
+    {
+      "example_maya": "Ixim yawal inman ayxa schʼuchʼojal ixim",
+      "example_spa": "La milpa de mi papá ya tiene flor",
+      "dialect": null
+    }
+  ],
+  "uuid": "64ce0652-e9f4-4e7c-99f7-2a166fef9e56"
+}

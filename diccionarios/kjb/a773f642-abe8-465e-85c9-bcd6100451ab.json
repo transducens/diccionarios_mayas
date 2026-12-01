@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼapaʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Kʼapbʼil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Kʼapokoq",
+  "altEntryWordDialect2": null,
+  "definition": "Cerrar candado Cerrar candado",
+  "definitionDialect": "General",
+  "additional_text": "vt vtDir vt Kʼap",
+  "examples": [
+    {
+      "example_maya": "Naq unin majxa skʼapok naq chʼen lawe",
+      "example_spa": "El niño ya no cerró el candado",
+      "dialect": null
+    }
+  ],
+  "uuid": "a773f642-abe8-465e-85c9-bcd6100451ab"
+}

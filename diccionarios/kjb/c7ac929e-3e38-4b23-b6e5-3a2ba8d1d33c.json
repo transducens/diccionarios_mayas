@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jechʼobʼtanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mover una rama u otra cosa para que caiga",
+  "definitionDialect": "Spanish",
+  "additional_text": "VT Chinjechʼobʼtanej //jechʼobʼtanej// T Jechʼ T",
+  "examples": [
+    {
+      "example_maya": "Naq Xhunik chi jechʼobʼtanej naq te qʼabʼ mansan",
+      "example_spa": "Juanito mueve la rama del manzanal",
+      "dialect": null
+    }
+  ],
+  "uuid": "c7ac929e-3e38-4b23-b6e5-3a2ba8d1d33c"
+}

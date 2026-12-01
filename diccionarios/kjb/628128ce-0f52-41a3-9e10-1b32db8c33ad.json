@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txʼajobʼtanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Txʼaj",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Lavar varias veces la ropa",
+  "definitionDialect": "General",
+  "additional_text": "vt Chintxʼajobʼtanej",
+  "examples": [
+    {
+      "example_maya": "Max kam wal intxʼajobʼtanen jun qʼapejtiʼ, palta maj el Tzʼilal",
+      "example_spa": "Lavé varias veces esta tela pero no se le quitó la suciedad",
+      "dialect": "Eul."
+    }
+  ],
+  "uuid": "628128ce-0f52-41a3-9e10-1b32db8c33ad"
+}

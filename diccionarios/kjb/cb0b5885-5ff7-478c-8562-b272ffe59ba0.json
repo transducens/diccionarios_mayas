@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ijan okoq",
+  "entryWordDialect": null,
+  "altEntryWord": "Ijbʼaj okoq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "ʼijbʼa okoq",
+  "altEntryWordDialect2": "Sol",
+  "definition": "Estar recostado en algo",
+  "definitionDialect": "",
+  "additional_text": "PDir chi ok ijanog s //Ij// s Ij",
+  "examples": [
+    {
+      "example_maya": "Ijan ok jun txim ixim nal yin txʼotxʼ xan",
+      "example_spa": "Una red de mazorcas está recostada contra la pared",
+      "dialect": null
+    }
+  ],
+  "uuid": "cb0b5885-5ff7-478c-8562-b272ffe59ba0"
+}

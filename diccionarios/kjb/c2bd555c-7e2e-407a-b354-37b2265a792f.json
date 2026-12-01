@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jototi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar bien escarbado, escarbar bien",
+  "definitionDialect": "",
+  "additional_text": "vAfec Chi jototi Jot T",
+  "examples": [
+    {
+      "example_maya": "Jototi max yun ixim awal max jaw ewi yuj no wax",
+      "example_spa": "El gato de monte escarbó la milpa que sembramos ayer",
+      "dialect": null
+    }
+  ],
+  "uuid": "c2bd555c-7e2e-407a-b354-37b2265a792f"
+}

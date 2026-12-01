@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txuytxoni",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Moverse líquido de una ampolla",
+  "definitionDialect": "general",
+  "additional_text": "vi Chi txuytxoni Txuy",
+  "examples": [
+    {
+      "example_maya": "Toxa kʼal chi txuytxon spojowal jun syabʼil naq unin",
+      "example_spa": "A la ampolla que tiene el niño se le mueve la materia",
+      "dialect": null
+    }
+  ],
+  "uuid": "723a74cf-e71f-4633-9901-5f5a922c9c6f"
+}

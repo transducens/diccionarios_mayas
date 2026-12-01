@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼaqich",
+  "entryWordDialect": null,
+  "altEntryWord": "bʼaqix",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": "chbʼaqichbʼi",
+  "altEntryWordDialect2": null,
+  "definition": "Flaco",
+  "definitionDialect": "general",
+  "additional_text": "Adj Sbʼaqichal s Bʼaq",
+  "examples": [
+    {
+      "example_maya": "Jun uninti bʼaqix chʼan teqan tol tzʼontaq",
+      "example_spa": "Este niño está muy flaco, tal vez esté enfermo",
+      "dialect": "Eul."
+    }
+  ],
+  "uuid": "cd3f75f5-17f7-4fe8-b1b8-a875bf3b2a1d"
+}

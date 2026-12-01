@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼotxbʼanej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "kʼotxbʼaneʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Corto, acortar",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt Chinkʼotxbʼanej, kʼotxbʼanebʼil, chinkʼotxbʼanewi",
+  "examples": [
+    {
+      "example_maya": "Oq inkʼotxbʼanej sqʼabʼ jun inkamixhti",
+      "example_spa": "Cortaré las mangas de mi camisa",
+      "dialect": null
+    }
+  ],
+  "uuid": "1da4c93d-2cbc-42c4-84f7-1d1122388e59"
+}

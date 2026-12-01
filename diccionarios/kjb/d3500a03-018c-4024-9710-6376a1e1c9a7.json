@@ -1,0 +1,19 @@
+{
+  "entryWord": "Syail eʼej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "syail eej",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "Syail weʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Dolor de muela",
+  "definitionDialect": "general",
+  "additional_text": "SDS Adj Ya s Eʼ Syail jolomej SDS",
+  "examples": [
+    {
+      "example_maya": "Wal syail we",
+      "example_spa": "Me duele mucho la muela",
+      "dialect": null
+    }
+  ],
+  "uuid": "d3500a03-018c-4024-9710-6376a1e1c9a7"
+}

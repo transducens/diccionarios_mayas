@@ -1,0 +1,19 @@
+{
+  "entryWord": "Isis",
+  "entryWordDialect": null,
+  "altEntryWord": "Wisis",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "ixim",
+  "altEntryWordDialect2": null,
+  "definition": "Tortilla de elote, tamal de elote",
+  "definitionDialect": "S.Inv.",
+  "additional_text": "s Is",
+  "examples": [
+    {
+      "example_maya": "Watxʼ sloji ixim isis pat chi stxon ix Ewul",
+      "example_spa": "Las tortillas de elote que vende Eulalia son ricas",
+      "dialect": null
+    }
+  ],
+  "uuid": "86bf7708-bc98-4d63-83f2-8f7054478c8b"
+}

@@ -1,0 +1,28 @@
+{
+  "entryWord": "Kojni",
+  "definition": "Solamente; nada más; único",
+  "additional_text": "Adj R Adj Koj",
+  "examples": [
+    {
+      "example_maya": "Kojnin ʼunnabʼilin",
+      "example_spa": "Soy el único hijo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kojn papl ʼánhtum ʼa chonhbʼtik",
+      "example_spa": "Pablo es el único médico en el pueblo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kojntik jebʼoʼ",
+      "example_spa": "Sólo esto harán",
+      "dialect": null
+    }
+  ],
+  "uuid": "cb84975a-a4d0-44d3-bd45-736a74a38150",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

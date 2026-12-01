@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mayul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Alguacil Mayor",
+  "definitionDialect": "",
+  "additional_text": "sInv Inmayul, naq",
+  "examples": [
+    {
+      "example_maya": "Bʼay konobʼ ay lajonwan ebʼ naq mayul",
+      "example_spa": "En el pueblo hay diez mayores",
+      "dialect": null
+    }
+  ],
+  "uuid": "3670d513-52f4-414f-b3f4-4d843cbc47fb"
+}

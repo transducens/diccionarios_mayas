@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼubʼom yal xumak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gorrión corinto",
+  "definitionDialect": "General",
+  "additional_text": "sc Intzʼubʼom yal xumak, noʼ PT Tzʼubʼ s Al s Xumak",
+  "examples": [
+    {
+      "example_maya": "Xiwil no tzʼubʼom yal xumak chi ekʼ xol awal",
+      "example_spa": "Entre la milpa hay muchos gorriones corintos",
+      "dialect": null
+    }
+  ],
+  "uuid": "1138f7da-3c04-42a2-83ef-1b313078abbb"
+}

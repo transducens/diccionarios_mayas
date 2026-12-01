@@ -1,0 +1,23 @@
+{
+  "entryWord": "Stitak",
+  "definition": "Orilla; en la orilla; a lo largo; alrededor",
+  "additional_text": "sr Hintitak; stitkebʼ RS Tiʼ",
+  "examples": [
+    {
+      "example_maya": "ʼAy te teʼ ha stitk káyu",
+      "example_spa": "Hay árboles a lo largo de la calle",
+      "dialect": null
+    },
+    {
+      "example_maya": "Smakebʼ stitk sluʼum",
+      "example_spa": "Pusieron un cerco alrededor de su terreno",
+      "dialect": null
+    }
+  ],
+  "uuid": "c4ff9ebc-4f37-4253-9669-6627c82ea621",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

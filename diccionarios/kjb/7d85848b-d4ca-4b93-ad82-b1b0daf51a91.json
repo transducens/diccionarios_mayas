@@ -1,0 +1,24 @@
+{
+  "entryWord": "El",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Vez, veces Cada vez",
+  "definitionDialect": "",
+  "additional_text": "Part El",
+  "examples": [
+    {
+      "example_maya": "Xiwil el max inbʼet pinka",
+      "example_spa": "Muchas veces fui a la costa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Junjun kʼal el",
+      "example_spa": "Cada vez",
+      "dialect": null
+    }
+  ],
+  "uuid": "7d85848b-d4ca-4b93-ad82-b1b0daf51a91"
+}

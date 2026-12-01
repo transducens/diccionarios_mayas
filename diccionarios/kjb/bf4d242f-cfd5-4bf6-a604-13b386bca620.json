@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txumlan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Adivinar",
+  "definitionDialect": "General",
+  "additional_text": "vi Chintxumli, txumlinaq, aqʼ txumloq TS Txum",
+  "examples": [
+    {
+      "example_maya": "Chontoj txumloq bʼay ebʼ cham ajtxum",
+      "example_spa": "Vamos a hacer preguntas a los adivinos",
+      "dialect": null
+    }
+  ],
+  "uuid": "bf4d242f-cfd5-4bf6-a604-13b386bca620"
+}

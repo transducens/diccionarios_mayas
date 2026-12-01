@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lajonkʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "lajonwinaq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Doscientos",
+  "definitionDialect": "general",
+  "additional_text": "NumCard Num //Lajon// Var T Laj Num Kʼal",
+  "examples": [
+    {
+      "example_maya": "Max inman lajonkʼal topan inchʼim",
+      "example_spa": "Compré doscientos manojos de paja",
+      "dialect": null
+    }
+  ],
+  "uuid": "f4771b76-3f86-4cda-850d-338206d56333"
+}

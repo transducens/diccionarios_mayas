@@ -1,0 +1,19 @@
+{
+  "entryWord": "Wakʼaʼ",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sembrar maíz y frijol con macana, hacer corral o estaca",
+  "definitionDialect": "es",
+  "additional_text": "VT Chinwakʼaʼ, chinwakʼwi, wakʼbʼil, wakʼoj VTDir Wakʼokoq (Eul) Clavar, ensartar puyar con algo Sembrar (maíz y frijol) PT Wakʼ",
+  "examples": [
+    {
+      "example_maya": "Watxʼ max wut inwakʼon sti te koral",
+      "example_spa": "Sembré bien los palos de la puerta del corral",
+      "dialect": null
+    }
+  ],
+  "uuid": "3207fa13-b242-45d4-bf4d-a6104e2d23ca"
+}

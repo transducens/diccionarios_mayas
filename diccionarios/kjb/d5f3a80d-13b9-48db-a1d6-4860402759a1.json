@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kol",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Piso, nivel (de un edificio) Cuarto (habitación)",
+  "definitionDialect": "general",
+  "additional_text": "Part Junkol, teʼ, txʼotxʼ SP Kol",
+  "examples": [
+    {
+      "example_maya": "Kakol oq wut jun innatiʼ",
+      "example_spa": "Haré mi casa de dos cuartos",
+      "dialect": null
+    }
+  ],
+  "uuid": "d5f3a80d-13b9-48db-a1d6-4860402759a1"
+}

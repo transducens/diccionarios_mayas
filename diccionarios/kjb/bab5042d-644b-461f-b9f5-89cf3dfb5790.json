@@ -1,0 +1,19 @@
+{
+  "entryWord": "Atoni",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "",
+  "definitionDialect": "general",
+  "additional_text": "Part Ese es, así es, es",
+  "examples": [
+    {
+      "example_maya": "Naq winaq max ulekʼ ewi, aton naq wuxhtaqtuʼ",
+      "example_spa": "El hombre que vino ayer, es mi hermano",
+      "dialect": null
+    }
+  ],
+  "uuid": "bab5042d-644b-461f-b9f5-89cf3dfb5790"
+}

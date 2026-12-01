@@ -1,0 +1,19 @@
+{
+  "entryWord": "kuyo",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cuyo, conejillo",
+  "definitionDialect": "general",
+  "additional_text": "SInv Inkuyo, noʼ Sinón utuy (Eul) Var kuyis (Eul) Noʼ",
+  "examples": [
+    {
+      "example_maya": "Ayinti ay okʼon inkuyo bʼay inna",
+      "example_spa": "Yo tengo cinco cuyos en la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "267c47da-34ee-45bb-98f9-e1943fa7b57a"
+}

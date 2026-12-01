@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txulnajoq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Salir una persona o animal a prisa",
+  "definitionDialect": "General",
+  "additional_text": "vi Chi toj txulnajoq //Txulnaj// P Txul",
+  "examples": [
+    {
+      "example_maya": "Max toj txulnaj jun txitx xol chʼim",
+      "example_spa": "El conejo se fue rápido entre el pajonal",
+      "dialect": null
+    }
+  ],
+  "uuid": "db3d22ad-e6b7-4f69-903a-d08e4cdec4b2"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lokan yayji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Lokan yeji",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Encorvado: pico de aves, garabato o trompa de elefante",
+  "definitionDialect": "Eul.",
+  "additional_text": "P Chinlokbʼaj, chi lokayi, chi aj lokanoq var xokan yayji (Eul) PT Lok",
+  "examples": [
+    {
+      "example_maya": "Sti no chʼel lokan yayji",
+      "example_spa": "El periquito tiene el pico encorvado",
+      "dialect": null
+    }
+  ],
+  "uuid": "4a5feef0-886b-4472-8b29-349e560760e5"
+}

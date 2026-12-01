@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yaxkʼayinaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Precipitado, arrebatado, sonámbulo",
+  "definitionDialect": "Spanish",
+  "additional_text": "Adj Chinyaxkʼayi as Yax pt Kʼay",
+  "examples": [
+    {
+      "example_maya": "Yaxkʼayinaq sqʼanjabʼ naq Xhunik",
+      "example_spa": "Juan habla muy precipitado",
+      "dialect": null
+    }
+  ],
+  "uuid": "ba9f902f-9b90-4059-92d0-0d8cbef94869"
+}

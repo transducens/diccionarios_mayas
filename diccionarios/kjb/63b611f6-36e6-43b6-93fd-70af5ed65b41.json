@@ -1,0 +1,19 @@
+{
+  "entryWord": "Maqʼom noʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Inmaqʼom noʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "naq",
+  "altEntryWordDialect2": null,
+  "definition": "Matador Carnicero",
+  "definitionDialect": "general",
+  "additional_text": "sAgen Sinón potxʼom noʼ vt Maqʼ s Noʼ",
+  "examples": [
+    {
+      "example_maya": "Ay owan ebʼ naq maqʼom no ay yul konobʼ",
+      "example_spa": "En el pueblo hay cinco carniceros",
+      "dialect": null
+    }
+  ],
+  "uuid": "63b611f6-36e6-43b6-93fd-70af5ed65b41"
+}

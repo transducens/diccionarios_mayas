@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼoxkʼoni",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ruido al golpear varias veces un objeto",
+  "definitionDialect": "general",
+  "additional_text": "VI Chi kʼoxkʼoni vt Kʼox",
+  "examples": [
+    {
+      "example_maya": "As ilaʼ mak chi kʼoxkʼon bʼay sti na",
+      "example_spa": "Andá a ver quién está golpeando la puerta",
+      "dialect": null
+    }
+  ],
+  "uuid": "f813209f-1a68-4bd4-b60c-90e573e1bae8"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "Maqbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mojón Garita",
+  "definitionDialect": "",
+  "additional_text": "sInv Inmaqbʼal, chʼen, txʼotxʼ, teʼ, an sLoc vT Maq",
+  "examples": [
+    {
+      "example_maya": "Sti konobʼ max kawxi jun maqbʼal bʼe",
+      "example_spa": "Hicieron una garita en la entrada del pueblo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maqbʼal noʼ",
+      "example_spa": "Potrero",
+      "dialect": null
+    }
+  ],
+  "uuid": "63df8ba9-f117-4928-939f-7f8a03bd9471"
+}

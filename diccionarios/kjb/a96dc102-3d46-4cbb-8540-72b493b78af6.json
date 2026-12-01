@@ -1,0 +1,19 @@
+{
+  "entryWord": "Man",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Compra",
+  "definitionDialect": "",
+  "additional_text": "sInv Inman s Man",
+  "examples": [
+    {
+      "example_maya": "Sman ix Malin max manaʼ, watxʼ kʼal eloqʼ",
+      "example_spa": "La compra que hizo María, está buena",
+      "dialect": null
+    }
+  ],
+  "uuid": "a96dc102-3d46-4cbb-8540-72b493b78af6"
+}

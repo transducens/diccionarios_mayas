@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jewan yeji",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Jew",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ancha, muy abierta: la boca de una olla o morral",
+  "definitionDialect": "Sol.",
+  "additional_text": "P Chinjewbʼaʼ P",
+  "examples": [
+    {
+      "example_maya": "Yul xhon inqʼoxqʼom, toxa kʼal jewan yeji (sol)",
+      "example_spa": "La copa de mi sombrero es muy ancha",
+      "dialect": "Sol."
+    }
+  ],
+  "uuid": "27f6b152-fe3d-4278-89f3-2065f7a6f32b"
+}

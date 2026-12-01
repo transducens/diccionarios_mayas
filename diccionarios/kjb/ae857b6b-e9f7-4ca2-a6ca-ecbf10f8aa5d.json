@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xeteti",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Seteti",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ser redondo algo plano",
+  "definitionDialect": "",
+  "additional_text": "vAlc Chi xeteti Sinón PT Xet",
+  "examples": [
+    {
+      "example_maya": "Xeteti skawxi jun xetettiʼ",
+      "example_spa": "Esta rueda está bien redonda",
+      "dialect": null
+    }
+  ],
+  "uuid": "ae857b6b-e9f7-4ca2-a6ca-ecbf10f8aa5d"
+}

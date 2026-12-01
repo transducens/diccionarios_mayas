@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ubʼalej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Riñón",
+  "definitionDialect": "general",
+  "additional_text": "sqs Wubʼal, noʼ st Ubʼ",
+  "examples": [
+    {
+      "example_maya": "Watxʼ schiji no ubʼalej yet kalnel",
+      "example_spa": "Los riñones de carnero son muy ricos",
+      "dialect": null
+    }
+  ],
+  "uuid": "772b0fd4-bab1-449b-9874-f2a6b5cc1ff3"
+}

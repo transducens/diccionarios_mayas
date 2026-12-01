@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yich kan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Oriente Lit En el asiento del cielo",
+  "definitionDialect": "",
+  "additional_text": "sc Sinón Yeltu\" (Sol) Sinón Yelti (Eul) s Ich s Kan",
+  "examples": [
+    {
+      "example_maya": "Chi ajol kʼu bʼay yich kan",
+      "example_spa": "El sol sale por el oriente",
+      "dialect": null
+    }
+  ],
+  "uuid": "fd5eac72-bcd1-48b0-a15b-2395aea4b2fe"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jipipi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Amarrar bien, dejar bien amarrado animal, corral o cualquier cosa Amarrar ligero",
+  "definitionDialect": "General",
+  "additional_text": "vAtec Jip p",
+  "examples": [
+    {
+      "example_maya": "Naq Luin jipipi xakʼal yaqʼon naq yin te koral tol oq jay nabʼ",
+      "example_spa": "Pedro amarra rápido el corral, porque ya va a llover",
+      "dialect": null
+    }
+  ],
+  "uuid": "1eb5a437-8bf2-4aa5-9d5c-518280c45138"
+}

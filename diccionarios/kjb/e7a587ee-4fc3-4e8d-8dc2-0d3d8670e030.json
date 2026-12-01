@@ -1,0 +1,19 @@
+{
+  "entryWord": "Junabʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Dentro de un año",
+  "definitionDialect": "general",
+  "additional_text": "AdvT Jun NC",
+  "examples": [
+    {
+      "example_maya": "Junabʼto chi slaj ix wanabʼ skuyoj",
+      "example_spa": "Dentro de un año termina mi hermana sus estudios",
+      "dialect": null
+    }
+  ],
+  "uuid": "e7a587ee-4fc3-4e8d-8dc2-0d3d8670e030"
+}

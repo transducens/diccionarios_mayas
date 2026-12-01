@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kamlej eloq",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Resucitar Desmayarse",
+  "definitionDialect": "spa",
+  "additional_text": "vid Chinkamlej (eloq) l Kam",
+  "examples": [
+    {
+      "example_maya": "Jun wuninti max kamlej el yuj ilyaʼ",
+      "example_spa": "Mi hijo se desmayó un rato por la enfermedad",
+      "dialect": null
+    }
+  ],
+  "uuid": "8a393847-0778-4d98-9f78-b3f7cad6ae57"
+}

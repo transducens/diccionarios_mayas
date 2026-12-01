@@ -1,0 +1,24 @@
+{
+  "entryWord": "Yal",
+  "entryWordDialect": null,
+  "altEntryWord": "Txʼan yal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Najabʼ yal",
+  "altEntryWordDialect2": null,
+  "definition": "Trampa Sudor Trampa de lazo Trampa que consiste en un trozo sostenido por dos horcones",
+  "definitionDialect": "",
+  "additional_text": "sInv Inyal, teʼ, chʼen, wal, aʼ SMS S Yal",
+  "examples": [
+    {
+      "example_maya": "Max inman chʼen yal txombʼal",
+      "example_spa": "Compré la trampa en el mercado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Naq unin chi el yal naq yuj qʼaʼ",
+      "example_spa": "El niño suda por el calor",
+      "dialect": null
+    }
+  ],
+  "uuid": "c36302da-a82d-4caf-9def-da4abb61242e"
+}

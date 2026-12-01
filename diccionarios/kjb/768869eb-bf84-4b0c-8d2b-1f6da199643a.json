@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzululi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ruido al freír comida con manteca",
+  "definitionDialect": "Español",
+  "additional_text": "vAfc Chi tzululi PT Tzul",
+  "examples": [
+    {
+      "example_maya": "To chi tzululi no jos yul xaltin",
+      "example_spa": "El huevo hace mucho ruido en la sartén al freírlo",
+      "dialect": null
+    }
+  ],
+  "uuid": "768869eb-bf84-4b0c-8d2b-1f6da199643a"
+}

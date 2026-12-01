@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼox",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Especie planta de moshón",
+  "definitionDialect": "general",
+  "additional_text": "SInv Inkʼox, skʼoxal, an",
+  "examples": [
+    {
+      "example_maya": "Ay an kʼox chi stxon ix Axhul bʼay txombʼal",
+      "example_spa": "Angelina vende una especie de planta de moshón en el mercado",
+      "dialect": null
+    }
+  ],
+  "uuid": "5d97d507-aed3-4adf-bbcf-8fbe5678f4f7"
+}

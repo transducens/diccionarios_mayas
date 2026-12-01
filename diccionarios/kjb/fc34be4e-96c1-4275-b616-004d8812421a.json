@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼaqʼ qʼaqʼej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Fuego",
+  "definitionDialect": "General",
+  "additional_text": "sos Inqʼaqʼ Yet tzaqʼaqʼ var qʼaʼ s Qʼaqʼ",
+  "examples": [
+    {
+      "example_maya": "Max tan inqʼaqʼ",
+      "example_spa": "Se me apagó el fuego",
+      "dialect": null
+    }
+  ],
+  "uuid": "fc34be4e-96c1-4275-b616-004d8812421a"
+}

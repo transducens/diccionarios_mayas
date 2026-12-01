@@ -1,0 +1,19 @@
+{
+  "entryWord": "Wikʼikʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Caminar una persona con frío o enferma",
+  "definitionDialect": "",
+  "additional_text": "VAtc Wikʼikʼi toji P Wikʼ",
+  "examples": [
+    {
+      "example_maya": "Ix unin chi wikʼikʼi ekʼ ix yuj sik",
+      "example_spa": "La niña camina despacio por el frío",
+      "dialect": null
+    }
+  ],
+  "uuid": "f21ca63b-828a-477b-a1bd-9023c75ee1c5"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Loqan yayji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Loqan yeji",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Anciano Caldo: moco de chompipe",
+  "definitionDialect": "General",
+  "additional_text": "P Chi ay loqanoq var txʼanan yayji tel p Loq",
+  "examples": [
+    {
+      "example_maya": "Toxa kʼal loqan yayji stxam jun akʼatx",
+      "example_spa": "El chompipe tiene el moco muy caldo",
+      "dialect": null
+    }
+  ],
+  "uuid": "3bd5464d-0c65-4ceb-9c22-2250088f6e5b"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kurusneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Kurusnebʼil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Crucificar Hacer cruz",
+  "definitionDialect": "Spanish",
+  "additional_text": "VT var Kurusnej (Eul)",
+  "examples": [
+    {
+      "example_maya": "Naq unin chi skurusne naq sqʼabʼ",
+      "example_spa": "El niño cruza los brazos",
+      "dialect": null
+    }
+  ],
+  "uuid": "348565b0-77eb-49e3-bf89-59a6d00a3e29"
+}

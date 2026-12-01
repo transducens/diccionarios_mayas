@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼojobʼ",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Instrumento que se utiliza para recibir agua, como caña",
+  "definitionDialect": "general",
+  "additional_text": "SInv Inbʼojobʼ, teʼ",
+  "examples": [
+    {
+      "example_maya": "Jun aj yet bʼojobʼti yobʼxa",
+      "example_spa": "Esta caña de bambú para recibir agua, ya no sirve",
+      "dialect": null
+    }
+  ],
+  "uuid": "146eb625-e699-4a00-bb66-97883d461a27"
+}

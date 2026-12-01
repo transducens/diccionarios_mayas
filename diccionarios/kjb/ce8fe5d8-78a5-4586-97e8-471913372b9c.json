@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xol",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Entre, dentro de",
+  "definitionDialect": "",
+  "additional_text": "sRel Koxol",
+  "examples": [
+    {
+      "example_maya": "Xol ixim awal xiwil an ubʼal",
+      "example_spa": "Entre la milpa hay mucho frijol",
+      "dialect": null
+    }
+  ],
+  "uuid": "ce8fe5d8-78a5-4586-97e8-471913372b9c"
+}

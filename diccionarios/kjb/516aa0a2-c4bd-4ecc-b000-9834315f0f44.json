@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ilwan aqʼbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Velar a un enfermo",
+  "definitionDialect": "Spanish",
+  "additional_text": "sv Chinʼilwi aqʼbʼal, ilwinaq aqʼbʼal vt //Ilwa//",
+  "examples": [
+    {
+      "example_maya": "Ebʼ anima chi ilwi aqʼbʼal ebʼ bʼay cham eqʼom",
+      "example_spa": "Las personas velan al enfermo",
+      "dialect": null
+    }
+  ],
+  "uuid": "516aa0a2-c4bd-4ecc-b000-9834315f0f44"
+}

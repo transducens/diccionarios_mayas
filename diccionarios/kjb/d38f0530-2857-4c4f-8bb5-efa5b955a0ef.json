@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼitneʼ",
+  "entryWordDialect": "sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cantar",
+  "definitionDialect": "",
+  "additional_text": "vt Chinbʼitnewi //Bʼitn/ s Bʼit",
+  "examples": [
+    {
+      "example_maya": "Max bʼet inbʼitne jun inbʼit bʼay yatut ix inqʼanabʼ ix",
+      "example_spa": "Fui a cantar una canción a la casa de mi novia",
+      "dialect": null
+    }
+  ],
+  "uuid": "d38f0530-2857-4c4f-8bb5-efa5b955a0ef"
+}

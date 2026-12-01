@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yotxʼil",
+  "entryWordDialect": null,
+  "altEntryWord": "Syotxʼil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Parte delgada o cortada de un árbol",
+  "definitionDialect": "general",
+  "additional_text": "ssp p Yotxʼ",
+  "examples": [
+    {
+      "example_maya": "Bʼay syotxʼil te te max qʼaji",
+      "example_spa": "La parte delgada del palo se quebró",
+      "dialect": null
+    }
+  ],
+  "uuid": "661f8291-1359-495b-882a-882b37c03732"
+}

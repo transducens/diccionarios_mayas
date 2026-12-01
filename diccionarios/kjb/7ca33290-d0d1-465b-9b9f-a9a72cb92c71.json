@@ -1,0 +1,19 @@
+{
+  "entryWord": "Koral",
+  "entryWordDialect": null,
+  "altEntryWord": "Inkoral",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "skoralil, teʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Corral",
+  "definitionDialect": "general",
+  "additional_text": "sInv sinón pajteʼ",
+  "examples": [
+    {
+      "example_maya": "Yekal chi toj insay kabʼoq inkoral",
+      "example_spa": "Mañana iré a buscar palos para los corrales",
+      "dialect": null
+    }
+  ],
+  "uuid": "7ca33290-d0d1-465b-9b9f-a9a72cb92c71"
+}

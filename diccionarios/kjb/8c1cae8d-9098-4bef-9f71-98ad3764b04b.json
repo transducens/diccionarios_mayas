@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ach",
+  "entryWordDialect": null,
+  "altEntryWord": "ayach",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Usted, tú",
+  "definitionDialect": "",
+  "additional_text": "Pron var",
+  "examples": [
+    {
+      "example_maya": "Ach max amaqʼ kam no yalkaxhlantiʼ?",
+      "example_spa": "¿Usted mató al pollito?",
+      "dialect": null
+    }
+  ],
+  "uuid": "8c1cae8d-9098-4bef-9f71-98ad3764b04b"
+}

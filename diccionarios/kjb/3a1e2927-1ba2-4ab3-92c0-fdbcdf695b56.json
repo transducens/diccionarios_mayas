@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yaxtoninaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Verde oscuro, azul oscuro",
+  "definitionDialect": "Spanish",
+  "additional_text": "Adj Chi yaxtoneloq l //Yaxtoni// a Yax p Ton",
+  "examples": [
+    {
+      "example_maya": "Yaxtoninaq yilitoq aʼ najabʼ",
+      "example_spa": "El lago se ve azul obscuro",
+      "dialect": null
+    }
+  ],
+  "uuid": "3a1e2927-1ba2-4ab3-92c0-fdbcdf695b56"
+}

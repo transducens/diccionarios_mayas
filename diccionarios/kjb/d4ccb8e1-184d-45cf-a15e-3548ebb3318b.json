@@ -1,0 +1,19 @@
+{
+  "entryWord": "Potz",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Parálisis",
+  "definitionDialect": "",
+  "additional_text": "SInv Inpotz S Potz Ilyaʼ",
+  "examples": [
+    {
+      "example_maya": "Cham Tumaxh yaʼay cham yuj potz",
+      "example_spa": "Don Tomás está enfermo de parálisis",
+      "dialect": null
+    }
+  ],
+  "uuid": "d4ccb8e1-184d-45cf-a15e-3548ebb3318b"
+}

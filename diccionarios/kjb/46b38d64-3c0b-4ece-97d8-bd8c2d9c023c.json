@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼotbʼaj ayoq",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "kʼotbʼa ayoq",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Poner un objeto a la vista de alguien Acostar",
+  "definitionDialect": "Spanish",
+  "additional_text": "viDir Chinkʼotbʼaj ayoq p Kʼot",
+  "examples": [
+    {
+      "example_maya": "As kʼotbʼaj ay ix unin sat txʼat",
+      "example_spa": "Vaya a acostar a la niña a la cama",
+      "dialect": null
+    }
+  ],
+  "uuid": "46b38d64-3c0b-4ece-97d8-bd8c2d9c023c"
+}

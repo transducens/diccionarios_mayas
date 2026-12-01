@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼaj akʼatx",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sopa de pinol en chompipe",
+  "definitionDialect": "general",
+  "additional_text": "scl Inkʼaj akʼatx, ixim s Kʼaj s Akʼatx",
+  "examples": [
+    {
+      "example_maya": "Kʼaj akʼatx max inchi bʼay ix inkumare",
+      "example_spa": "En la casa de mi comadre, comí sopa de pinol en chompipe",
+      "dialect": null
+    }
+  ],
+  "uuid": "94a46488-a0cb-4dc5-a837-b2a744adf853"
+}

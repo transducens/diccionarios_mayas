@@ -1,0 +1,24 @@
+{
+  "entryWord": "Bʼutx",
+  "entryWordDialect": null,
+  "altEntryWord": "bʼutxej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Capote Nixtamal",
+  "definitionDialect": "general",
+  "additional_text": "sos Inbʼutx, teʼ, an, chʼim (ixim)",
+  "examples": [
+    {
+      "example_maya": "Te na txʼoqxa swajon sbʼa no txʼow yul xbʼutxal teʼ",
+      "example_spa": "Los ratones se juntan mucho en el capote de la casa de pajón",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ix unin mayal yaqʼ tajel ixim bʼutx",
+      "example_spa": "La niña coció el nixtamal",
+      "dialect": null
+    }
+  ],
+  "uuid": "72d3373e-bf3f-46b3-ab4a-8f6c46ac75b5"
+}

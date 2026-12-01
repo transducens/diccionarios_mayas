@@ -1,0 +1,19 @@
+{
+  "entryWord": "Maqbʼej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Propiedad: terreno",
+  "definitionDialect": "Español",
+  "additional_text": "SInv Inmaqbʼej, txʼotxʼ P Maq",
+  "examples": [
+    {
+      "example_maya": "Ata bʼaytu chi apni inmaqbʼej",
+      "example_spa": "Mi propiedad llega hasta allá",
+      "dialect": null
+    }
+  ],
+  "uuid": "ebb5a298-9b00-45f7-b7db-5137ea04e91c"
+}

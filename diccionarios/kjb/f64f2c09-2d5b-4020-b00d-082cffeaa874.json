@@ -1,0 +1,19 @@
+{
+  "entryWord": "Majannawom",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Huésped Inquilino",
+  "definitionDialect": "",
+  "additional_text": "sAgen Inmajannawom, naq Neg Maj",
+  "examples": [
+    {
+      "example_maya": "Max jay jun naq majannawom bʼay kona",
+      "example_spa": "Un inquilino llegó a nuestra casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "f64f2c09-2d5b-4020-b00d-082cffeaa874"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jabʼayoq",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pegar algo en el suelo con un palo o vara Trillar con varas",
+  "definitionDialect": "General",
+  "additional_text": "VTD Jabʼbʼil ayoq, jabʼoj",
+  "examples": [
+    {
+      "example_maya": "Yibʼan jun pay chi jabʼay cham winaq jun teʼ",
+      "example_spa": "El señor le pegó al zorro con una vara",
+      "dialect": null
+    }
+  ],
+  "uuid": "37f192be-7e0a-46a0-8c61-d25839a5f5f2"
+}

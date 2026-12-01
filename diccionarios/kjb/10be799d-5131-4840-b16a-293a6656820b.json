@@ -1,0 +1,24 @@
+{
+  "entryWord": "Janikʼ?",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "¿A qué hora? ¿Qué tal?",
+  "definitionDialect": "general",
+  "additional_text": "Part",
+  "examples": [
+    {
+      "example_maya": "Janikʼ, ¿mayalmi achlowi?",
+      "example_spa": "¿Ya comiste?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Janikʼ chʼan",
+      "example_spa": "Un poco de",
+      "dialect": null
+    }
+  ],
+  "uuid": "10be799d-5131-4840-b16a-293a6656820b"
+}

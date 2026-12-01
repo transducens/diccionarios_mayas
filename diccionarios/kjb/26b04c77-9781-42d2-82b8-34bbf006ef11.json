@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼanqʼeq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pinto entre amarillo y negro",
+  "definitionDialect": "general",
+  "additional_text": "Adj Coment Este color es parecido al café Adj Qʼan Qʼeq",
+  "examples": [
+    {
+      "example_maya": "No wakax qʼanqʼeq yili, yet naq Xhunik no",
+      "example_spa": "La vaca de color amarillo y negro es de Juan",
+      "dialect": null
+    }
+  ],
+  "uuid": "26b04c77-9781-42d2-82b8-34bbf006ef11"
+}

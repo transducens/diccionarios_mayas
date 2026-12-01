@@ -1,0 +1,19 @@
+{
+  "entryWord": "Matxtenej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Matxteneʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "max teneʼ",
+  "altEntryWordDialect2": "Sol",
+  "definition": "Tocar cosas con los ojos cerrados Caminar a tientas",
+  "definitionDialect": "general",
+  "additional_text": "VT Chinmatxtenej, matxtenebʼil //Matxtene// Var T Matx",
+  "examples": [
+    {
+      "example_maya": "Ix unin mutzʼan sat ix kax chi matxtenej ix sxiabʼ",
+      "example_spa": "La niña está buscando su peine con los ojos cerrados",
+      "dialect": null
+    }
+  ],
+  "uuid": "30c34cda-114b-4a8c-bd34-e03ea070c2be"
+}

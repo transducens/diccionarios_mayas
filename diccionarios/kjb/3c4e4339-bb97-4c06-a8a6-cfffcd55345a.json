@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼachachi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar o hacer bien un lazo a mano",
+  "definitionDialect": "general",
+  "additional_text": "vAfc Chi bʼachachi t Bʼach",
+  "examples": [
+    {
+      "example_maya": "Bʼachachi skawxi txʼan txʼan chi stxon cham Luin",
+      "example_spa": "El lazo que vende don Pedro está bien hecho",
+      "dialect": null
+    }
+  ],
+  "uuid": "3c4e4339-bb97-4c06-a8a6-cfffcd55345a"
+}

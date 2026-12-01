@@ -1,0 +1,23 @@
+{
+  "entryWord": "Tas jak",
+  "definition": "Algo; alguna cosa Esta forma de decir ʼalgoʼ solamente aparece en preguntas En afirmaciones se usa jabʼ o jun tas",
+  "additional_text": "ADV R Interr Tas",
+  "examples": [
+    {
+      "example_maya": "Tas jak hetʼ ʼayin?",
+      "example_spa": "Me trajiste algo?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Hihiʼ, wetʼjabʼ",
+      "example_spa": "Sí, te traje algo",
+      "dialect": null
+    }
+  ],
+  "uuid": "634fab46-784d-4e5f-bc30-bf50f07dbe4c",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

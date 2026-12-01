@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼuxbʼal chʼen",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Inkʼuxbʼal chʼen",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "teʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Arbol parecido al cerezo",
+  "definitionDialect": "",
+  "additional_text": "sc Var Kʼuxbʼan chʼel (Eul)",
+  "examples": [
+    {
+      "example_maya": "Teʼ kʼuxbʼal chʼen yobʼ chi slo no kalnel teʼ, chi kam no yuj teʼ",
+      "example_spa": "Esta clase de palo no es bueno que coman las ovejas, es veneno",
+      "dialect": null
+    }
+  ],
+  "uuid": "8c31c7cb-3008-4d61-af82-90db1aec79b6"
+}

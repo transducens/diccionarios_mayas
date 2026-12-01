@@ -1,0 +1,28 @@
+{
+  "entryWord": "Ijan",
+  "definition": "Casi",
+  "additional_text": "ADV RAdj ʼIjam",
+  "examples": [
+    {
+      "example_maya": "ʼIjn lajnebʼ",
+      "example_spa": "Casi son iguales",
+      "dialect": null
+    },
+    {
+      "example_maya": "Lajnebʼ? ʼijan",
+      "example_spa": "Son iguales? Casi",
+      "dialect": null
+    },
+    {
+      "example_maya": "ʼIjn xkʼoch hebʼ ʼa chonhabʼ",
+      "example_spa": "Casi llegaron al pueblo",
+      "dialect": null
+    }
+  ],
+  "uuid": "c712bfec-9dec-4d4a-82e2-8c6e7663e3ce",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼakʼulal",
+  "entryWordDialect": null,
+  "altEntryWord": "Intzʼakʼulal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Olvido, olvidadizo, envidia",
+  "definitionDialect": "General",
+  "additional_text": "SC t Tzʼa s Kʼul",
+  "examples": [
+    {
+      "example_maya": "Ayintiʼ, wal intzʼakʼulal, kʼam chi nachaj wuj",
+      "example_spa": "Yo soy olvidadizo, no me recuerdo de las cosas",
+      "dialect": null
+    }
+  ],
+  "uuid": "ade6353c-142c-443b-b6fc-52d440a0574f"
+}

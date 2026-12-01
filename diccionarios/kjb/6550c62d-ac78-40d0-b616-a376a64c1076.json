@@ -1,0 +1,19 @@
+{
+  "entryWord": "Awbʼal itaj",
+  "entryWordDialect": null,
+  "altEntryWord": "txʼotxʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Huerto",
+  "definitionDialect": "General",
+  "additional_text": "sInstr Wawbʼal itaj, s Aw s Itaj",
+  "examples": [
+    {
+      "example_maya": "Bʼay jun intxʼotx, ay jabʼ awbʼal itaj",
+      "example_spa": "En mi terreno, hay una huerta",
+      "dialect": null
+    }
+  ],
+  "uuid": "6550c62d-ac78-40d0-b616-a376a64c1076"
+}

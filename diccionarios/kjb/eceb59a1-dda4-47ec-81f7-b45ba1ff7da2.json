@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yabʼilal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cumpleaños, edad, anual, una vez al año",
+  "definitionDialect": "",
+  "additional_text": "ssp Wabʼilal scl Miman yabʼilal Anciano, mayor de edad, avanzada scl Tzʼaqan yabʼilal Mayor de edad (de 18 años) s Abʼil Txenixtoq yabʼilal Menor de edad",
+  "examples": [
+    {
+      "example_maya": "Yet kʼuti max ajol yabʼilal yalji naq unin",
+      "example_spa": "Hoy es el cumpleaños del nene",
+      "dialect": null
+    }
+  ],
+  "uuid": "eceb59a1-dda4-47ec-81f7-b45ba1ff7da2"
+}

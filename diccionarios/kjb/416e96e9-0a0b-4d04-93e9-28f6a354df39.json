@@ -1,0 +1,19 @@
+{
+  "entryWord": "Wilwil",
+  "entryWordDialect": null,
+  "altEntryWord": "Tzʼikin",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pájaro del chival, grande y de color café",
+  "definitionDialect": "",
+  "additional_text": "SPartvo Noʼ s Wil Tzʼikin, noʼ",
+  "examples": [
+    {
+      "example_maya": "Max ekʼel jun wilwil kayti yet ewi",
+      "example_spa": "Ayer pasó por aquí un pájaro de chival",
+      "dialect": null
+    }
+  ],
+  "uuid": "416e96e9-0a0b-4d04-93e9-28f6a354df39"
+}

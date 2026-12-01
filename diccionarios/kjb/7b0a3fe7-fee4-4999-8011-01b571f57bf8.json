@@ -1,0 +1,19 @@
+{
+  "entryWord": "Somchajnaq",
+  "entryWordDialect": null,
+  "altEntryWord": "Somchajnaqil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Equivocado, confundido",
+  "definitionDialect": "General",
+  "additional_text": "Adj Sinón kʼaynaqtoq vTP So",
+  "examples": [
+    {
+      "example_maya": "Jun winaqti somchinaq snabʼal",
+      "example_spa": "Este hombre no tiene razón, está confundido",
+      "dialect": null
+    }
+  ],
+  "uuid": "7b0a3fe7-fee4-4999-8011-01b571f57bf8"
+}

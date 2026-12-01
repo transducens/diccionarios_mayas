@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txekʼteʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Palo con horquetas para colgar algo",
+  "definitionDialect": "",
+  "additional_text": "sc Intxekʼteʼ, teʼ PT Txekʼ",
+  "examples": [
+    {
+      "example_maya": "Oq toj wiʼ junoq intxekʼteʼ bʼay xol teʼ",
+      "example_spa": "Me iré a traer un palo con horquetas al bosque",
+      "dialect": null
+    }
+  ],
+  "uuid": "30123024-f9d0-4e75-bfca-3a9f8e6bf92a"
+}

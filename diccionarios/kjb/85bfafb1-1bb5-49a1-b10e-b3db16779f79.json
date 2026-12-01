@@ -1,0 +1,19 @@
+{
+  "entryWord": "Matxqabʼne",
+  "entryWordDialect": null,
+  "altEntryWord": "Matxqabʼnej",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tocar cosas con el tacto como a obscuras",
+  "definitionDialect": "General",
+  "additional_text": "vt Chinmatxqabʼnewi",
+  "examples": [
+    {
+      "example_maya": "Ebʼ anima kʼaynaq el sat, tol chi smatxqʼabʼne ebʼ sbʼeyi",
+      "example_spa": "Los ciegos al caminar, sólo tocan con el tacto de los dedos",
+      "dialect": null
+    }
+  ],
+  "uuid": "85bfafb1-1bb5-49a1-b10e-b3db16779f79"
+}

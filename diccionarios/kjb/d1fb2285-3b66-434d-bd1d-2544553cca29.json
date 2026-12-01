@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ajaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Yax ajaʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mosca Tábano",
+  "definitionDialect": "Spanish",
+  "additional_text": "SNP No SMS Sl Aj Teʼej",
+  "examples": [
+    {
+      "example_maya": "Lotzan ok no ajaʼ yin ixim patej",
+      "example_spa": "Las moscas están paradas en las tortillas",
+      "dialect": null
+    }
+  ],
+  "uuid": "d1fb2285-3b66-434d-bd1d-2544553cca29"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tabʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Intabʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "noʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Pavo de monte",
+  "definitionDialect": "general",
+  "additional_text": "SInv s Tabʼ Tzʼikin, noʼ",
+  "examples": [
+    {
+      "example_maya": "Ay jun tabʼ max wil xol teʼ",
+      "example_spa": "Vi un pavo de monte en el bosque",
+      "dialect": null
+    }
+  ],
+  "uuid": "31904295-6f14-4b5d-ae91-d4b24cf724cd"
+}

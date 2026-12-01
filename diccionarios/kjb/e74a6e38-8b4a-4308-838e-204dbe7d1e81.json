@@ -1,0 +1,24 @@
+{
+  "entryWord": "Kurus",
+  "entryWordDialect": null,
+  "altEntryWord": "Inkrus, chʼen teʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cruz",
+  "definitionDialect": "Spanish",
+  "additional_text": "SInv Cruz",
+  "examples": [
+    {
+      "example_maya": "Max tzʼatoq te inkurus",
+      "example_spa": "Mi cruz se quemó",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chi aj yin kurus",
+      "example_spa": "Crucificar",
+      "dialect": null
+    }
+  ],
+  "uuid": "e74a6e38-8b4a-4308-838e-204dbe7d1e81"
+}

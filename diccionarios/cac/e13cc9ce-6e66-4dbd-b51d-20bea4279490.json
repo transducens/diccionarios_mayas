@@ -1,0 +1,23 @@
+{
+  "entryWord": "Ha",
+  "definition": "A; en; de",
+  "additional_text": "Prep var ʼA R Prep Ha",
+  "examples": [
+    {
+      "example_maya": "Ha junjn ʼip tzyaʼn nhabʼ",
+      "example_spa": "Llovió a ratos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Wakwnhonh ha kimasnil",
+      "example_spa": "En total somos seis",
+      "dialect": null
+    }
+  ],
+  "uuid": "e13cc9ce-6e66-4dbd-b51d-20bea4279490",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

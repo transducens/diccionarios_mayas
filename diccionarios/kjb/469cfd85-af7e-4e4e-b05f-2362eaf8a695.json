@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mayan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Lugar donde hay buena vista Despejado",
+  "definitionDialect": "general",
+  "additional_text": "p Smayanil p May",
+  "examples": [
+    {
+      "example_maya": "Bʼay jun tzalantu mayan jilon konobʼ",
+      "example_spa": "En esa loma hay buena vista para ver el pueblo (mirador)",
+      "dialect": null
+    }
+  ],
+  "uuid": "469cfd85-af7e-4e4e-b05f-2362eaf8a695"
+}

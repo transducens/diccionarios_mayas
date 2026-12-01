@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chʼuchuj",
+  "entryWordDialect": null,
+  "altEntryWord": "Schʼuchujal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Flor de milpa",
+  "definitionDialect": "General",
+  "additional_text": "sInv Inchʼuchuj, ixim s",
+  "examples": [
+    {
+      "example_maya": "Lanan wal spoj schʼuchujal ixim wawal",
+      "example_spa": "Mi milpa está floreciendo",
+      "dialect": null
+    }
+  ],
+  "uuid": "7c8e4ebf-22e1-4565-9981-a66a2e0c94d4"
+}

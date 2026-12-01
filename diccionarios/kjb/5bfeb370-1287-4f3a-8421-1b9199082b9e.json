@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tikoros",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tordo",
+  "definitionDialect": "Spanish",
+  "additional_text": "sInv Intikoros, noʼ Tzʼikin, noʼ",
+  "examples": [
+    {
+      "example_maya": "Max mitxʼ naq jun tikoros xol awal",
+      "example_spa": "El agarró un tordo en la milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "5bfeb370-1287-4f3a-8421-1b9199082b9e"
+}

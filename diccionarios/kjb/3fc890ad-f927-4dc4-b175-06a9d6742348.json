@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yabʼil chikʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Disentería",
+  "definitionDialect": "",
+  "additional_text": "scl Inyabʼil chikʼ, cham A Ya Chikʼ Ilya yabʼil",
+  "examples": [
+    {
+      "example_maya": "Yainʼay yuj yabʼil chikʼ",
+      "example_spa": "Estoy enfermo de disentería",
+      "dialect": null
+    }
+  ],
+  "uuid": "3fc890ad-f927-4dc4-b175-06a9d6742348"
+}

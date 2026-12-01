@@ -1,0 +1,19 @@
+{
+  "entryWord": "Katx",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tábano",
+  "definitionDialect": "general",
+  "additional_text": "SNP Noʼ Sinón yax ajaʼ",
+  "examples": [
+    {
+      "example_maya": "Max chilay no inchej yuj no katx",
+      "example_spa": "El tábano le picó a mi bestia",
+      "dialect": null
+    }
+  ],
+  "uuid": "276897c9-6006-434e-9b92-8d2cd149b491"
+}

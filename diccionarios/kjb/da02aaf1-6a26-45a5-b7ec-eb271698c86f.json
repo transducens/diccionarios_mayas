@@ -1,0 +1,19 @@
+{
+  "entryWord": "Elqʼom yabʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pulmonía Hechizo",
+  "definitionDialect": "General",
+  "additional_text": "sc //Elqʼ// Ya Ilyaʼ",
+  "examples": [
+    {
+      "example_maya": "Elqʼom yabʼil chi on ix Ewul, xhi",
+      "example_spa": "Dicen que Eulalia padece de hechizo",
+      "dialect": null
+    }
+  ],
+  "uuid": "da02aaf1-6a26-45a5-b7ec-eb271698c86f"
+}

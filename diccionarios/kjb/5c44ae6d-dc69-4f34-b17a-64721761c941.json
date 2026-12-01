@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yalantoq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Antes",
+  "definitionDialect": "General",
+  "additional_text": "AdvT T Al",
+  "examples": [
+    {
+      "example_maya": "Yalantoq puch mebʼixh on",
+      "example_spa": "Antes éramos muy pobres",
+      "dialect": null
+    }
+  ],
+  "uuid": "5c44ae6d-dc69-4f34-b17a-64721761c941"
+}

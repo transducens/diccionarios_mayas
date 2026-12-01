@@ -1,0 +1,19 @@
+{
+  "entryWord": "Waxaqtaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "De ocho en ocho",
+  "definitionDialect": "Spanish",
+  "additional_text": "NúmDist NS Wax",
+  "examples": [
+    {
+      "example_maya": "Ebʼ naq unin waxaqtaq wan chiyun saqchi ebʼ",
+      "example_spa": "Los niños juegan de ocho en ocho",
+      "dialect": null
+    }
+  ],
+  "uuid": "ad1ff2c6-12df-4cf9-ab28-f50f6d44732e"
+}

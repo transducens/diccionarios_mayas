@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jan",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Es una partícula que se usa en San Pedro Soloma para indicar pluralidad",
+  "definitionDialect": "general",
+  "additional_text": "Cuant",
+  "examples": [
+    {
+      "example_maya": "Jan ebʼ ix qʼopoj lanan stxʼajwi ebʼ ix",
+      "example_spa": "Las señoritas están lavando",
+      "dialect": null
+    }
+  ],
+  "uuid": "7bb33aef-56b8-4730-906f-940cac030170"
+}

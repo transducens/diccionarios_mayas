@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jek, jekej",
+  "entryWordDialect": null,
+  "altEntryWord": "majan",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Deuda",
+  "definitionDialect": "Spanish",
+  "additional_text": "SQS Injek, chʼen Sinón S Jek",
+  "examples": [
+    {
+      "example_maya": "Yekal chi toj waqʼ kan jabʼ injek bʼay naq Matin",
+      "example_spa": "Mañana le voy a cancelar mi deuda a Mateo",
+      "dialect": null
+    }
+  ],
+  "uuid": "9f32a3d6-533c-400b-be70-017fde3bfaa6"
+}

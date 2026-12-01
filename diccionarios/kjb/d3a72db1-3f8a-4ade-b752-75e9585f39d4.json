@@ -1,0 +1,19 @@
+{
+  "entryWord": "Atutnej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Habitar, vivir en una casa",
+  "definitionDialect": "general",
+  "additional_text": "VT Chi watutnej Atut",
+  "examples": [
+    {
+      "example_maya": "Kʼamxa chi watutnej inna yuj inmulnajil",
+      "example_spa": "Ya no vivo en mi casa por mi trabajo",
+      "dialect": "Eul."
+    }
+  ],
+  "uuid": "d3a72db1-3f8a-4ade-b752-75e9585f39d4"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼuqʼuqʼi",
+  "entryWordDialect": null,
+  "altEntryWord": "bʼuqʼuqʼi yaqʼoni",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Bʼuqʼ",
+  "altEntryWordDialect2": null,
+  "definition": "Comer rápido",
+  "definitionDialect": "Español",
+  "additional_text": "VAfec T",
+  "examples": [
+    {
+      "example_maya": "Cha Xhunik, bʼuqʼuqʼi kʼal aqʼoni tay chachtoj wayoq",
+      "example_spa": "Juanito, coma rápido y se va a dormir",
+      "dialect": null
+    }
+  ],
+  "uuid": "c019a8b1-3e0a-4348-94db-0a2d724396e7"
+}

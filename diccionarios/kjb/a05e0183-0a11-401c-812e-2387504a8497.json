@@ -1,0 +1,19 @@
+{
+  "entryWord": "Achneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Achnej",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Bañar",
+  "definitionDialect": "general",
+  "additional_text": "vt var",
+  "examples": [
+    {
+      "example_maya": "Yekal, oq achne naq unin",
+      "example_spa": "Mañana se bañará el nene",
+      "dialect": null
+    }
+  ],
+  "uuid": "a05e0183-0a11-401c-812e-2387504a8497"
+}

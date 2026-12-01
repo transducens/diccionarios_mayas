@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaltenej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Kalteneʼ",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Enfriar",
+  "definitionDialect": "General",
+  "additional_text": "vt Chinkaltenej, chinkaltenewi var kaltenej sikbʼoq T Kal",
+  "examples": [
+    {
+      "example_maya": "Oq inkaltenej wukʼatiʼ, kawal kaq",
+      "example_spa": "Yo voy a enfriar mi bebida, está muy caliente",
+      "dialect": null
+    }
+  ],
+  "uuid": "19553b29-385e-4ca8-80ed-0217125004f4"
+}

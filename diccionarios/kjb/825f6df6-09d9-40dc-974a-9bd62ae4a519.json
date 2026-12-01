@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xibʼlabʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ver mover algo, como los animales",
+  "definitionDialect": "general",
+  "additional_text": "vi Chi xibʼlibʼi //Xibʼlabʼ// PT Xibʼ",
+  "examples": [
+    {
+      "example_maya": "Chi xibʼlabʼi no yal kaxhlan yul swayubʼ",
+      "example_spa": "Los pollitos se mueven en su nido",
+      "dialect": null
+    }
+  ],
+  "uuid": "825f6df6-09d9-40dc-974a-9bd62ae4a519"
+}

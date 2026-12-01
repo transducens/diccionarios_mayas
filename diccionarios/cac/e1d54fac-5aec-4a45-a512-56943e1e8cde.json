@@ -1,0 +1,23 @@
+{
+  "entryWord": "Toxo",
+  "definition": "Ya; próximo; cerca: tiempo La -o- se pierde cuando está seguido por otro morfema en la misma frase",
+  "additional_text": "Adv R Adv Tox",
+  "examples": [
+    {
+      "example_maya": "Tox ojjawk nhabʼl kʼinal",
+      "example_spa": "Está próximo el invierno",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tox ʼix bʼo te wex",
+      "example_spa": "Ya está hecho el pantalón",
+      "dialect": null
+    }
+  ],
+  "uuid": "e1d54fac-5aec-4a45-a512-56943e1e8cde",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

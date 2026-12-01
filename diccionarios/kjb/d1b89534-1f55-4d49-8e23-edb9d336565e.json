@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼijbʼin",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pedazo de alimentos que pertenece a alguien",
+  "definitionDialect": "",
+  "additional_text": "SInv Inbʼijbʼin, xim vt //Bʼij// Sinón tibʼin  Var kambʼej Var kanbʼen (Eul) Var txemel var xemel (Eul) T Bʼij",
+  "examples": [
+    {
+      "example_maya": "Kʼubʼaj jabʼxa bʼijbʼin pat naq unintiʼ",
+      "example_spa": "Guarda este pedazo de tortilla del niño",
+      "dialect": null
+    }
+  ],
+  "uuid": "d1b89534-1f55-4d49-8e23-edb9d336565e"
+}

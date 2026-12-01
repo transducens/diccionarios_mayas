@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ikʼtiʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cuento, historia, plática",
+  "definitionDialect": "",
+  "additional_text": "sinv Wikʼtiʼ",
+  "examples": [
+    {
+      "example_maya": "Cham smam icham Lolen xiwil ikʼti yojtaq cham",
+      "example_spa": "El abuelo de Lorenzo sabe buenas historias",
+      "dialect": null
+    }
+  ],
+  "uuid": "e35b421e-3497-4722-832c-dd1f136edc31"
+}

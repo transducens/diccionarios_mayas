@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yutzxi",
+  "entryWordDialect": null,
+  "altEntryWord": "Chinyutzxi",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Moverse como la cadera al caminar",
+  "definitionDialect": "General",
+  "additional_text": "VI P Yutz",
+  "examples": [
+    {
+      "example_maya": "Chi yutzxi sbʼey ix qʼopoj",
+      "example_spa": "La señorita mueve la cadera al caminar",
+      "dialect": null
+    }
+  ],
+  "uuid": "ce97d45e-2264-4cfd-abfb-1045958e22bc"
+}

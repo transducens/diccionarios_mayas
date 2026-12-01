@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aqan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Panal",
+  "definitionDialect": "general",
+  "additional_text": "sInv Waqan, no Kʼaj noʼ s Aqan",
+  "examples": [
+    {
+      "example_maya": "Max ilchaj jun aqan wuj xol eltzabʼ",
+      "example_spa": "Encontré un panal en el bosquecillo",
+      "dialect": null
+    }
+  ],
+  "uuid": "1dd9935e-724a-498c-b113-6a5ba05d4c3a"
+}

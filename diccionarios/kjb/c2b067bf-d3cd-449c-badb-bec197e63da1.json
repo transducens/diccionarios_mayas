@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txuqʼuʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Meter la mano en la comida Robar o agarrar comida sin permiso",
+  "definitionDialect": "Español",
+  "additional_text": "vt Chintxuqʼuʼ, chintxuqʼwi, txuqʼbʼil, txuqʼoj PT Txuqʼ",
+  "examples": [
+    {
+      "example_maya": "Ix unin max txuqʼ ix kolobʼej",
+      "example_spa": "La niña metió la mano en nuestra comida",
+      "dialect": null
+    }
+  ],
+  "uuid": "c2b067bf-d3cd-449c-badb-bec197e63da1"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Isli",
+  "entryWordDialect": null,
+  "altEntryWord": "chinʼisli",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sisear Coment Emitir el sonido de la ese para interpretar música o en desaprobación de algo",
+  "definitionDialect": "V.I.",
+  "additional_text": "//Isl// s Is",
+  "examples": [
+    {
+      "example_maya": "Ix qʼopoj chi isli ix yintaq no kalnel",
+      "example_spa": "La muchacha sisea al pastorear a las ovejas",
+      "dialect": null
+    }
+  ],
+  "uuid": "fbc969a4-0487-4d96-8a1a-587d1032d7be"
+}

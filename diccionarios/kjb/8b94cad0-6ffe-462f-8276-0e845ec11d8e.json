@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kawbʼeneʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Amarrar bien",
+  "definitionDialect": "general",
+  "additional_text": "VT Chinkawbʼeneʼ Var Kawbʼaneʼ (Sol) Var Kawbʼenej (Eul)",
+  "examples": [
+    {
+      "example_maya": "Kawebʼene chʼen makina inqʼana",
+      "example_spa": "Por favor apretd la máquina",
+      "dialect": null
+    }
+  ],
+  "uuid": "8b94cad0-6ffe-462f-8276-0e845ec11d8e"
+}

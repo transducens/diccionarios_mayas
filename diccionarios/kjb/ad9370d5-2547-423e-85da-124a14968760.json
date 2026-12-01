@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼabʼjwan",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Bʼabʼjan",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Adelantarse",
+  "definitionDialect": "general",
+  "additional_text": "vt Chinbʼabʼjwi",
+  "examples": [
+    {
+      "example_maya": "Bʼabʼjwan chikay oqxa ach mitxʼchaj wuj",
+      "example_spa": "Adelántese señora la alcanzo",
+      "dialect": null
+    }
+  ],
+  "uuid": "ad9370d5-2547-423e-85da-124a14968760"
+}

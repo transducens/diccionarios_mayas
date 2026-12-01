@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xhitʼxan",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Silbar",
+  "definitionDialect": "es",
+  "additional_text": "vi Chinxhitʼxi Xhitʼ",
+  "examples": [
+    {
+      "example_maya": "Naq Mekel chi xhitʼxi naq stoj yulaq bʼe",
+      "example_spa": "Miguel silba mucho en el camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "793db80d-c339-48f0-9696-697620fe6551"
+}

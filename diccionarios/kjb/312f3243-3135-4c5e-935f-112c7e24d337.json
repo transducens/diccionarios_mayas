@@ -1,0 +1,19 @@
+{
+  "entryWord": "Wiwoni",
+  "entryWordDialect": null,
+  "altEntryWord": "Wiwon",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Moverse una planta a causa del aire",
+  "definitionDialect": "",
+  "additional_text": "vi Chi wiwoni P Wi",
+  "examples": [
+    {
+      "example_maya": "Toxa kʼal chi wiwon ixim unin awal yuj kaqʼeʼ",
+      "example_spa": "La planta de milpa se mueve por el aire",
+      "dialect": null
+    }
+  ],
+  "uuid": "312f3243-3135-4c5e-935f-112c7e24d337"
+}

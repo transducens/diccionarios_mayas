@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ubʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Tzʼikin",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Codorniz",
+  "definitionDialect": "general",
+  "additional_text": "sInv Wubʼ, noʼ st Ubʼ noʼ",
+  "examples": [
+    {
+      "example_maya": "Ay no ubʼ xol an chʼim",
+      "example_spa": "En el pajonal hay codornices",
+      "dialect": null
+    }
+  ],
+  "uuid": "61b4638e-6b77-4372-a6c1-2a381db49a52"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yin",
+  "entryWordDialect": null,
+  "altEntryWord": "Win",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Miman yin",
+  "altEntryWordDialect2": null,
+  "definition": "Superficie, afuera Se usa para indicar el objeto indirecto Grueso Delgado como un palo",
+  "definitionDialect": "General",
+  "additional_text": "sr Coment AdjC AdjC Yalixh yin",
+  "examples": [
+    {
+      "example_maya": "Tzʼiltaqxa yin te inna",
+      "example_spa": "La superficie de mi casa ya está manchada",
+      "dialect": null
+    }
+  ],
+  "uuid": "818ee29d-56c4-4040-ab65-686c43dffcba"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chioxh",
+  "entryWordDialect": null,
+  "altEntryWord": "choxh",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": "Inchioxh",
+  "altEntryWordDialect2": null,
+  "definition": "Gemelos",
+  "definitionDialect": "Sol.",
+  "additional_text": "SInv tioxh Var",
+  "examples": [
+    {
+      "example_maya": "Ix Xhuwin chioxh yune ix",
+      "example_spa": "Juana tiene hijos gemelos",
+      "dialect": null
+    }
+  ],
+  "uuid": "257c85fc-2b4a-4112-a652-230e331cc071"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lajonebʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Diez Décimo",
+  "definitionDialect": "general",
+  "additional_text": "NumCard Num //Lajon// NumOrd Slajon T Laj",
+  "examples": [
+    {
+      "example_maya": "Lajonebʼ yiximal koqʼabʼ",
+      "example_spa": "Tenemos diez dedos",
+      "dialect": null
+    }
+  ],
+  "uuid": "ffcdcb5a-41ad-4a46-83f5-4445d62d969c"
+}

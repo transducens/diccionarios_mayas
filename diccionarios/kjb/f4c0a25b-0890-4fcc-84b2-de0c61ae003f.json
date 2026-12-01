@@ -1,0 +1,24 @@
+{
+  "entryWord": "Chakan",
+  "entryWordDialect": null,
+  "altEntryWord": "chakanil",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": "chinchakanbʼiʼeloq",
+  "altEntryWordDialect2": null,
+  "definition": "Sordo Instrumento no sonoro Sordo Ensordecerse, ponerse sordo",
+  "definitionDialect": "general",
+  "additional_text": "Adj (xhakanil, chakanbʼiʼeloq) Adj //Chakan// T Cha",
+  "examples": [
+    {
+      "example_maya": "Nabʼa wal chakan yul snuqʼ jun te sontiʼ",
+      "example_spa": "El sonido de esta marimba está muy sordo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chi ok chakanil",
+      "example_spa": "Ensordecerse, ponerse sordo",
+      "dialect": null
+    }
+  ],
+  "uuid": "f4c0a25b-0890-4fcc-84b2-de0c61ae003f"
+}

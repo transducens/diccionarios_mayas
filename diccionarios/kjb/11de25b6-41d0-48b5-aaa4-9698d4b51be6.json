@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼisxi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Coser muchas veces una tela",
+  "definitionDialect": "General",
+  "additional_text": "vi Chintzʼisxi",
+  "examples": [
+    {
+      "example_maya": "Ix yal unin tokʼal chi tzʼisxi yetoq skamixh",
+      "example_spa": "La niña está cosiendo varias veces su blusa",
+      "dialect": null
+    }
+  ],
+  "uuid": "11de25b6-41d0-48b5-aaa4-9698d4b51be6"
+}

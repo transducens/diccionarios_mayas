@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yukaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Interés por préstamo de dinero",
+  "definitionDialect": "",
+  "additional_text": "ssp Chʼen s Uka",
+  "examples": [
+    {
+      "example_maya": "Cham Kuin miman yukaʼ stumin cham chi sqʼanaʼ",
+      "example_spa": "Don Pascual pide mucho interés por un préstamo de dinero",
+      "dialect": null
+    }
+  ],
+  "uuid": "d792e581-a747-4ced-8270-7bd2a8982a7d"
+}

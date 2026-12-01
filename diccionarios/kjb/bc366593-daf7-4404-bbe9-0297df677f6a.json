@@ -1,0 +1,19 @@
+{
+  "entryWord": "Wakxi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mover de arriba para abajo o hacia los lados, continuamente",
+  "definitionDialect": "",
+  "additional_text": "VI Chi wakxi",
+  "examples": [
+    {
+      "example_maya": "Jun ukʼum an chi wakxi sjolom sbʼeyi",
+      "example_spa": "El bolo mueve",
+      "dialect": null
+    }
+  ],
+  "uuid": "bc366593-daf7-4404-bbe9-0297df677f6a"
+}

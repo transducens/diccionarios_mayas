@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txolil",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cola Fila Lista Surco Guía o",
+  "definitionDialect": "general",
+  "additional_text": "SSP Intxolil SAgS Iom txolil",
+  "examples": [
+    {
+      "example_maya": "Kabʼ txolil naq Kuin ibʼil",
+      "example_spa": "Pascual lleva dos surcos trabajados",
+      "dialect": null
+    }
+  ],
+  "uuid": "34f3aada-eab2-4559-8213-db9e81863c71"
+}

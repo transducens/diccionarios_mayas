@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sonido de la campana",
+  "definitionDialect": "Q'anjob'al",
+  "additional_text": "Onomat PT Txan",
+  "examples": [
+    {
+      "example_maya": "Txan, xhi chʼen kampanu, tomi ay mak max kami",
+      "example_spa": "La campana suena porque alguien se murió",
+      "dialect": null
+    }
+  ],
+  "uuid": "44c28d00-533d-477e-9f9b-8121fa2c0189"
+}

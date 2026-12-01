@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ketzʼan yeji",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Chinketzʼbʼaʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "ketzʼan yayji",
+  "altEntryWordDialect2": "Eul",
+  "definition": "Renco, cojo Doblʼada: pierna",
+  "definitionDialect": "Spanish",
+  "additional_text": "P var Ketzʼ",
+  "examples": [
+    {
+      "example_maya": "Ay jun cham winaq max wil konobʼ yet ewi ketzʼan yej cham",
+      "example_spa": "Ayer en el pueblo vi a un señor renco",
+      "dialect": null
+    }
+  ],
+  "uuid": "398daec5-c36a-4872-a94d-fe86351903a6"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txilil",
+  "entryWordDialect": "Eul",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Flor de muerto",
+  "definitionDialect": "general",
+  "additional_text": "SInv Intxilil, an P Txil",
+  "examples": [
+    {
+      "example_maya": "Xol ixim awal txʼoqxa an txilil",
+      "example_spa": "Entre la milpa hay mucha flor de muerto",
+      "dialect": null
+    }
+  ],
+  "uuid": "f0754eca-d844-415e-980e-d826fe853bac"
+}

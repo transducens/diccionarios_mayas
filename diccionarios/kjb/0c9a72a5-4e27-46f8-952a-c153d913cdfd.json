@@ -1,0 +1,19 @@
+{
+  "entryWord": "Achnibʼal,",
+  "entryWordDialect": null,
+  "altEntryWord": "Wachnibʼal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Poza, baño",
+  "definitionDialect": "general",
+  "additional_text": "sInv t Ach",
+  "examples": [
+    {
+      "example_maya": "Naq mekel lanan yachni naq bʼay achnibʼal",
+      "example_spa": "Miguel está bañándose en la poza",
+      "dialect": null
+    }
+  ],
+  "uuid": "0c9a72a5-4e27-46f8-952a-c153d913cdfd"
+}

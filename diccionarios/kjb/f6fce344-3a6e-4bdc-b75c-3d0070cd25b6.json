@@ -1,0 +1,29 @@
+{
+  "entryWord": "Jiqan yayji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Jiqkixhtaq",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": "Jiqan ayoq",
+  "altEntryWordDialect2": null,
+  "definition": "Alta y delgada: persona Largo y flexible Largos y flexibles, altas: personas Tirado: algo largo y flexible Colorado, como ejote",
+  "definitionDialect": "general",
+  "additional_text": "P PPl PD Kaqjiqinaq Adj",
+  "examples": [
+    {
+      "example_maya": "Naq skʼajol cham Xhapin toxa kʼal jiqan yayji stel naq",
+      "example_spa": "El hijo de don Sebastián es muy alto y delgado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chi ok jiqnajoq",
+      "example_spa": "Pegar con lazo o vara",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chi el jiqanoq",
+      "example_spa": "Se murió una persona",
+      "dialect": null
+    }
+  ],
+  "uuid": "f6fce344-3a6e-4bdc-b75c-3d0070cd25b6"
+}

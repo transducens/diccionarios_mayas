@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼeytzeʼ",
+  "entryWordDialect": "Sol",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ayudar a caminar a niños o enfermos Visitar casas terrenos o siembra",
+  "definitionDialect": "Español",
+  "additional_text": "vt Chinbʼeytzeʼ Var Bʼeytzej (Eul)",
+  "examples": [
+    {
+      "example_maya": "Kabʼej chintoj bʼeytozoj awal",
+      "example_spa": "Pasado mañana voy a visitar la milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "bfa3c8d0-8c01-4325-9ad8-09d9817b5202"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qʼoj, qʼoj",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "oj oj",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "iq, iq",
+  "altEntryWordDialect2": "Eul",
+  "definition": "Grito del cerdo",
+  "definitionDialect": "General",
+  "additional_text": "Onomat Sinón Sinón Sinón niq, niq (Sol)",
+  "examples": [
+    {
+      "example_maya": "Qʼoj qʼoj qʼoj xhi no txitam yul koral",
+      "example_spa": "El cerdo gruñe en el corral",
+      "dialect": null
+    }
+  ],
+  "uuid": "ea82ede9-4176-4448-8245-b691226a177e"
+}

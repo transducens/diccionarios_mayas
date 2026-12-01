@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kami",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Morir",
+  "definitionDialect": "General",
+  "additional_text": "vi Chinkami, kamnaq, aqʼ kamoq",
+  "examples": [
+    {
+      "example_maya": "Mayal kam jun txʼiʼ yul bʼe",
+      "example_spa": "El perro se murió en el",
+      "dialect": null
+    }
+  ],
+  "uuid": "758c9db1-59c8-49a9-a594-cb84153a0f12"
+}

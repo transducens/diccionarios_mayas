@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼupbʼal teʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Inkʼupbʼal teʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "chʼen",
+  "altEntryWordDialect2": null,
+  "definition": "Sierra",
+  "definitionDialect": "",
+  "additional_text": "sInv",
+  "examples": [
+    {
+      "example_maya": "Max qʼaj chʼen inkʼupbʼal teʼ",
+      "example_spa": "Mi sierra se quebró",
+      "dialect": null
+    }
+  ],
+  "uuid": "d4e02b09-7117-4c89-a2d6-4d0c6e275b67"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lajon yoxkʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cincuenta",
+  "definitionDialect": "General",
+  "additional_text": "NumCard Núm //Lajon// T Laj Núm Ox Núm Kʼal",
+  "examples": [
+    {
+      "example_maya": "Ay lajon yoxkʼal skalnel naq Chus",
+      "example_spa": "Jesús tiene cincuenta ovejas",
+      "dialect": null
+    }
+  ],
+  "uuid": "9db66243-52bd-4dcb-a362-7b5a6271d2a1"
+}

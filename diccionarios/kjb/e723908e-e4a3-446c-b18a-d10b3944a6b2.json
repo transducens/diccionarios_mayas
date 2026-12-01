@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼital",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Melodía",
+  "definitionDialect": "general",
+  "additional_text": "ssp Sbʼital Sinón nuqʼej s Bʼit",
+  "examples": [
+    {
+      "example_maya": "Ebʼ naq ajson txʼoqxa swatxʼil yaon ok ebʼ naq sbʼital kanal chej",
+      "example_spa": "Los marimbistas tocan bonita la melodía del baile venado",
+      "dialect": null
+    }
+  ],
+  "uuid": "e723908e-e4a3-446c-b18a-d10b3944a6b2"
+}

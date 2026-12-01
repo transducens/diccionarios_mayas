@@ -1,0 +1,19 @@
+{
+  "entryWord": "Iloj aqʼwal",
+  "entryWordDialect": "Sol",
+  "altEntryWord": "Iloj aqbal",
+  "altEntryWordDialect": "Eul",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Velorio",
+  "definitionDialect": "",
+  "additional_text": "sv Velorio var",
+  "examples": [
+    {
+      "example_maya": "Yekal, oq intoq iloj aqʼwal bʼay cham max, kam yet bʼaloneji",
+      "example_spa": "Mañana me voy a los nueve días del señor que se murió",
+      "dialect": null
+    }
+  ],
+  "uuid": "a6898842-1c4d-4abf-8ad8-5964ee21cd38"
+}

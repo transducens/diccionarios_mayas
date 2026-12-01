@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yaqan chej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Noʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hierba (tipo de araña)",
+  "definitionDialect": "s.cl.",
+  "additional_text": "s Aqan s Chej Kʼajnoʼ",
+  "examples": [
+    {
+      "example_maya": "Atu ay jun no yaqan chej yalan jun chʼen chʼen",
+      "example_spa": "La hierba está debajo de una piedra",
+      "dialect": null
+    }
+  ],
+  "uuid": "52040c6c-f70c-467f-a340-0507d6b949fb"
+}

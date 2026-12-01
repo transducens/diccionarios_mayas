@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaqzikinaq",
+  "entryWordDialect": null,
+  "altEntryWord": "Chi kaqzikiloq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rojas: muchas flores",
+  "definitionDialect": "es",
+  "additional_text": "Adj //Kaqziki// Kaq Tzik",
+  "examples": [
+    {
+      "example_maya": "Kaqzikinaq xakʼal el xumakil an ubʼal",
+      "example_spa": "Las flores del frijolar son rojas",
+      "dialect": null
+    }
+  ],
+  "uuid": "64eec3ef-3ad9-487c-9fe1-bfb7d6564b5b"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yul xhila",
+  "entryWordDialect": null,
+  "altEntryWord": "Cham",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Principal adivinador, ayudante del cofrade",
+  "definitionDialect": "General",
+  "additional_text": "scl l Ul",
+  "examples": [
+    {
+      "example_maya": "Tolto chi qʼanjabʼ cham yul xhila",
+      "example_spa": "El principal ayudante del cofrade está hablando",
+      "dialect": null
+    }
+  ],
+  "uuid": "93fa93c6-d83e-46df-abcc-eb19cd0fc7e3"
+}

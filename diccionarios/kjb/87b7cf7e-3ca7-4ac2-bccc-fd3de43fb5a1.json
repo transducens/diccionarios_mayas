@@ -1,0 +1,19 @@
+{
+  "entryWord": "Sakʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "Qʼansakʼal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Avispa amarilla",
+  "definitionDialect": "",
+  "additional_text": "snp sms",
+  "examples": [
+    {
+      "example_maya": "Ay no qʼansakʼal xola, te waleʼ",
+      "example_spa": "Entre la caña hay muchas avispas amarillas",
+      "dialect": null
+    }
+  ],
+  "uuid": "87b7cf7e-3ca7-4ac2-bccc-fd3de43fb5a1"
+}

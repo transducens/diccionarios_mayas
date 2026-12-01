@@ -1,0 +1,19 @@
+{
+  "entryWord": "Taqʼtoni",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Contestarle mal a alguien",
+  "definitionDialect": "",
+  "additional_text": "vi Chintaqʼtoni, taqʼtonnaq i //Taqʼton// TI Taqʼ",
+  "examples": [
+    {
+      "example_maya": "Jun yune ix Katal tokʼal chi taqʼtoni",
+      "example_spa": "El hijo de Catarina le contesta mal a ella",
+      "dialect": null
+    }
+  ],
+  "uuid": "43a740bf-8cde-456c-bc87-68b6c49ff972"
+}

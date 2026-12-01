@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yuninal txikinej",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "yuninal yul txikinej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "Yuninal intxikin",
+  "altEntryWordDialect2": null,
+  "definition": "Tímpano",
+  "definitionDialect": "General",
+  "additional_text": "sds s Un t Txik",
+  "examples": [
+    {
+      "example_maya": "Max tʼinchaj yuninal yul stxikin naq unin",
+      "example_spa": "El tímpano del niño se rompió",
+      "dialect": null
+    }
+  ],
+  "uuid": "3562fc2e-6ef8-4fbc-8cd6-ecdf930bdb87"
+}

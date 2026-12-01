@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yekalen",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Inyekalen",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "an",
+  "altEntryWordDialect2": null,
+  "definition": "Cebollín, cimarrón",
+  "definitionDialect": "Español",
+  "additional_text": "SInv",
+  "examples": [
+    {
+      "example_maya": "Max kʼal inchitoq jun an yekalen",
+      "example_spa": "Yo comí un cebollín cimarrón",
+      "dialect": null
+    }
+  ],
+  "uuid": "7f9c341f-407e-49d6-b53d-2651861c1b76"
+}

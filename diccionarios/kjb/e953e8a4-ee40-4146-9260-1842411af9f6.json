@@ -1,0 +1,19 @@
+{
+  "entryWord": "Luan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Planta - una sola plantilla, una rama de árbol",
+  "definitionDialect": "general",
+  "additional_text": "p Jun luan Sinón liman t Lu",
+  "examples": [
+    {
+      "example_maya": "Max intxʼin jun luan qʼabʼ kʼisis",
+      "example_spa": "Yo corté una ramita de ciprés",
+      "dialect": null
+    }
+  ],
+  "uuid": "e953e8a4-ee40-4146-9260-1842411af9f6"
+}

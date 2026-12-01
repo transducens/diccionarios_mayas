@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼewexlaq",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Anonal (plantación)",
+  "definitionDialect": "General",
+  "additional_text": "sPL Inkʼewexlaq, txʼotxʼ",
+  "examples": [
+    {
+      "example_maya": "Jun intxʼotxʼ ay snan kʼewexlaq",
+      "example_spa": "La mitad de mi terreno es anonal",
+      "dialect": null
+    }
+  ],
+  "uuid": "aeb199c0-f443-475c-9031-6a417fc26af1"
+}

@@ -1,0 +1,28 @@
+{
+  "entryWord": "Awoj",
+  "entryWordDialect": null,
+  "altEntryWord": "xim",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "an",
+  "altEntryWordDialect2": null,
+  "definition": [
+    {
+      "text": "Siembra, sembrar",
+      "dialect": "General"
+    },
+    {
+      "text": "Rastrojo",
+      "dialect": "Sol"
+    }
+  ],
+  "definitionDialect": "General",
+  "additional_text": "sInvsv Wawoj, (ixim Sol) Sqʼayilal awoj s Aw",
+  "examples": [
+    {
+      "example_maya": "Yet abʼiltiʼ, masanil awoj max tzʼatoq yuj chʼen chew",
+      "example_spa": "Este año toda siembra se quemó por la helada",
+      "dialect": null
+    }
+  ],
+  "uuid": "a0265956-31fe-4017-936b-a5c369afa561"
+}

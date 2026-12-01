@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xiqʼlabʼi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Atragantarse muchas personas y animales",
+  "definitionDialect": "general",
+  "additional_text": "Chinxiqʼlabʼi PT Xiqʼ",
+  "examples": [
+    {
+      "example_maya": "Chi xiqʼlabʼi no yal kaxhlan sturontoq yixim",
+      "example_spa": "Los pollitos se atragantan al comer el maíz",
+      "dialect": null
+    }
+  ],
+  "uuid": "0a326446-1629-46cb-a14d-61953976d260"
+}

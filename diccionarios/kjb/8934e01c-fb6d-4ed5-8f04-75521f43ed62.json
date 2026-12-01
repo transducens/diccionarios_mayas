@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼilnej",
+  "entryWordDialect": "EUL",
+  "altEntryWord": "Chintzʼilnej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "tzʼilnebʼil",
+  "altEntryWordDialect2": null,
+  "definition": "Ensuciar, Manchar",
+  "definitionDialect": "V.T.Dir.",
+  "additional_text": "VTDir T //Tzʼilne// AI Tzʼil",
+  "examples": [
+    {
+      "example_maya": "Max tzʼilnejtoq no txitam an qʼapej",
+      "example_spa": "El cerdo ensució la ropa",
+      "dialect": null
+    }
+  ],
+  "uuid": "8934e01c-fb6d-4ed5-8f04-75521f43ed62"
+}

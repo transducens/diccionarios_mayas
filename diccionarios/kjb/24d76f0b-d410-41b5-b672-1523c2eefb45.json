@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jekaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Fiar, dar fiado",
+  "definitionDialect": "Spanish",
+  "additional_text": "VT Chinjekaʼ, jekbʼil, chinjekwi, jekoj T Jek",
+  "examples": [
+    {
+      "example_maya": "Maj aqʼlay an kolej kojekaʼ",
+      "example_spa": "No nos dieron fiado el güipil",
+      "dialect": null
+    }
+  ],
+  "uuid": "24d76f0b-d410-41b5-b672-1523c2eefb45"
+}

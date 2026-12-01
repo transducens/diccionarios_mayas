@@ -1,0 +1,23 @@
+{
+  "entryWord": "Che",
+  "definition": "Vos: trato entre hombres, tú: hombres",
+  "additional_text": "voc vNun R Pron Che",
+  "examples": [
+    {
+      "example_maya": "Lem hatik, che",
+      "example_spa": "Vení acá vos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tas tzana, che?",
+      "example_spa": "¿Qué estás pensando vos?",
+      "dialect": null
+    }
+  ],
+  "uuid": "a12d2d3d-23d4-4a80-b39a-137ffd93fc3f",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null
+}

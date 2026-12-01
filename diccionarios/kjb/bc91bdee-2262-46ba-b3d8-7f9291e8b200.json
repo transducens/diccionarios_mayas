@@ -1,0 +1,19 @@
+{
+  "entryWord": "Wiran yayji",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Wiran yeji",
+  "altEntryWordDialect": "Sol",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Delgado: niño o niña",
+  "definitionDialect": "",
+  "additional_text": "P PPC",
+  "examples": [
+    {
+      "example_maya": "Wiran yayji jun unin, maj chʼibʼoq",
+      "example_spa": "El niño creció muy delgado",
+      "dialect": null
+    }
+  ],
+  "uuid": "bc91bdee-2262-46ba-b3d8-7f9291e8b200"
+}

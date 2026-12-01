@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lajtiʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Inlajtiʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Llegar a un acuerdo, ponerse de acuerdo",
+  "definitionDialect": "General",
+  "additional_text": "sc",
+  "examples": [
+    {
+      "example_maya": "Max jaqʼ on jun lajti yetoq naq wuxhtaq, oq komanon jun chej",
+      "example_spa": "LLegamos a un acuerdo",
+      "dialect": null
+    }
+  ],
+  "uuid": "78a4bf3b-85d2-4b6d-a725-af66803e7ba6"
+}

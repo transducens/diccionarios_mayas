@@ -1,0 +1,19 @@
+{
+  "entryWord": "Awom",
+  "entryWordDialect": null,
+  "altEntryWord": "naq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "rawalwom",
+  "altEntryWordDialect2": null,
+  "definition": "Sembrador",
+  "definitionDialect": "General",
+  "additional_text": "sAgen Wawom, Var rawalwom s Aw",
+  "examples": [
+    {
+      "example_maya": "Oq jay cham awom itaj yekal, xhi",
+      "example_spa": "El sembrador de verduras dice que vendrá mañana",
+      "dialect": null
+    }
+  ],
+  "uuid": "967e19ab-59ac-4165-a844-8088cf1828da"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼam",
+  "entryWordDialect": null,
+  "altEntryWord": "Intzʼam",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Espaldera",
+  "definitionDialect": "General",
+  "additional_text": "SInv Noʼ, an, teʼ Tzʼam",
+  "examples": [
+    {
+      "example_maya": "Jun wiqatstiʼ chinsnelaʼ, yuj tol kʼam intzʼam",
+      "example_spa": "Esta carga me molesta por no tener puesta la espaldera",
+      "dialect": null
+    }
+  ],
+  "uuid": "714f0514-16f7-4f14-909d-3d3ff5780dcb"
+}

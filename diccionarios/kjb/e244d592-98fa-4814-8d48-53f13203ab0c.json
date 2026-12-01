@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼeynejteq",
+  "entryWordDialect": "Eul",
+  "altEntryWord": "Chinbʼeynejteq",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "etbʼenejteq",
+  "altEntryWordDialect2": null,
+  "definition": "Acompañar Encaminar",
+  "definitionDialect": "General",
+  "additional_text": "vt vt //Bʼeynej// (Eul) Sinón t Bʼe",
+  "examples": [
+    {
+      "example_maya": "¿Mak txekel max et bʼeynejteq?",
+      "example_spa": "¿A quién acompañaste en el camino?",
+      "dialect": null
+    }
+  ],
+  "uuid": "e244d592-98fa-4814-8d48-53f13203ab0c"
+}
