@@ -235,4 +235,21 @@ button:hover {
     button {
         width: 100%;
     }
+    .result-card-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-bottom: 5px;
+    }
+    .example-match-badge {
+        font-size: 0.78rem;
+        font-weight: 600;
+        background-color: #e0f2fe;
+        color: #0369a1;
+        border: 1px solid #bae6fd;
+        padding: 3px 8px;
+        border-radius: 999px;
+    }
 }
