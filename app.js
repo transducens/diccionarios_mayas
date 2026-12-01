@@ -20,12 +20,17 @@ directionSelect.addEventListener('change', () => {
         : 'Escriba una palabra en lengua maya (ej. Tata\'aj)...';
 });
 
+/**
+ * Normalizes Mayan and Spanish text for lookup:
+ * - Converts straight/curly apostrophes to U+02BC (ʼ MODIFIER LETTER APOSTROPHE)
+ * - Strips diacritical accents and parenthetical notes
+ */
 function normalizeText(text) {
     if (!text) return '';
     return text
         .toLowerCase()
         .trim()
-        .replace(/[ʼ’‘`´]/g, "'")
+        .replace(/['’‘`´]/g, '\u02bc') // Convert apostrophe variants to U+02BC (ʼ)
         .normalize('NFD')
         .replace(/[\u0300-\u036f]/g, '')
         .replace(/\s*\(.*?\)\s*/g, '');
