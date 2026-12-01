@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,61 +7,66 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="dictionary-container">
-    <!-- Foundation Branding Header -->
-<header class="foundation-header">
-    <!-- Left Logo and Foundation Name -->
-    <div class="logo-branding">
-        <!-- Replace 'logo.png' with your first logo path -->
-        <img src="logo_plfm.jpg" alt="Logo de la Fundación" class="foundation-logo">
-        <span class="foundation-name">Proyecto Lingüístico Francisco Marroquín</span>
-    </div>
-
-    <!-- Center Text -->
-    <div class="header-text">
-<!--        <h1 id="dictionaryTitle">Diccionarios bilingües</h1>-->
-        <p id="dictionaryAuthor" class="author-credits"></p>
-    </div>
-
-    <!-- Right Logo -->
-    <div class="logo-branding-right">
-        <!-- Replace 'logo2.png' with your second logo path -->
-        <img src="logos-ua-vertical-color.png" alt="Logo de la UA" class="ua-logo">
-    </div>
-</header>
-
-    <hr class="divider">
 
     <div class="dictionary-container">
-        <h1 id="dictionaryTitle">Diccionario bilingüe</h1>
-	<h2 id="prototype-warning">Advertencia: este sitio web es tan solo un prototipo.</h1>
-        <p id="dictionaryAuthor" class="author-credits"></p>
+        <!-- Institutional Header -->
+        <header class="foundation-header">
+            <div class="logo-branding">
+                <img src="logo_plfm.jpg" alt="Logo del Proyecto Lingüístico Francisco Marroquín" class="foundation-logo">
+                <span class="foundation-name">Proyecto Lingüístico Francisco Marroquín</span>
+            </div>
 
-        <label for="languageSelect">Elija un diccionario:</label>
-        <select id="languageSelect">
-            <option value="cak">Kaqchikel ➔ Español</option>
-            <option value="quc">Kʼicheʼ ➔ Español</option>
-            <option value="kek">Qʼeqchiʼ ➔ Español</option>
-            <option value="mam">Mam ➔ Español</option>
-            <option value="kjb">Qʼanjobʼal ➔ Español</option>
-            <option value="cac">Chuj ➔ Español</option>
-        </select>
+            <div class="logo-branding-right">
+                <img src="logos-ua-vertical-color.png" alt="Logo de la Universidad de Alicante" class="ua-logo">
+            </div>
+        </header>
 
-        <div class="search-box">
-            <input type="text" id="wordInput" placeholder="Type a word (e.g., Tata'aj)...">
-            <button id="searchBtn">Search</button>
-        </div>
+        <hr class="divider">
 
-        <div id="resultBox" class="result-box hidden">
-            <h2 id="resultWord">Word</h2>
-            <p id="resultDefinition"></p>
-            <p id="additionalText" class="notes"></p>
+        <main class="dictionary-main">
+            <div class="title-block">
+                <h1 id="dictionaryTitle">Diccionario bilingüe</h1>
+                <p id="dictionaryAuthor" class="author-credits"></p>
+                <p id="prototype-warning" class="prototype-banner" role="note">
+                    Advertencia: este sitio web es tan solo un prototipo.
+                </p>
+            </div>
 
-            <h3>Examples:</h3>
-            <ul id="examplesList"></ul>
-        </div>
+            <!-- Dictionary Selector -->
+            <div class="control-group">
+                <label for="languageSelect">Elija un diccionario:</label>
+                <select id="languageSelect">
+                    <option value="cak">Kaqchikel ➔ Español</option>
+                    <option value="quc">Kʼicheʼ ➔ Español</option>
+                    <option value="kek">Qʼeqchiʼ ➔ Español</option>
+                    <option value="mam">Mam ➔ Español</option>
+                    <option value="kjb">Qʼanjobʼal ➔ Español</option>
+                    <option value="cac">Chuj ➔ Español</option>
+                </select>
+            </div>
 
-        <p id="errorMessage" class="error hidden"></p>
+            <!-- Search Controls -->
+            <div class="search-box" role="search">
+                <label for="wordInput" class="visually-hidden">Buscar palabra</label>
+                <input
+                    type="search"
+                    id="wordInput"
+                    placeholder="Escriba una palabra (ej. Tata'aj)..."
+                    autocomplete="off"
+                    autocapitalize="none"
+                    autocorrect="off"
+                    spellcheck="false"
+                    enterkeyhint="search"
+                >
+                <button type="button" id="searchBtn">Buscar</button>
+            </div>
+
+            <!-- Dynamic Results -->
+            <section id="resultBox" class="result-box hidden" aria-live="polite"></section>
+
+            <!-- Error / Empty State -->
+            <p id="errorMessage" class="error hidden" role="alert"></p>
+        </main>
     </div>
 
     <script src="app.js"></script>
