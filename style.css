@@ -131,13 +131,12 @@ button:hover {
 }
 
 /* Results Display Box */
+/* Contenedor de Resultados (Múltiples Tarjetas) */
 .result-box {
-    background-color: #f8fafc;
-    border-left: 5px solid #3b82f6;
-    padding: 20px;
-    border-radius: 0 8px 8px 0;
-    margin-top: 20px;
-    animation: fadeIn 0.3s ease-in-out;
+    margin-top: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px; /* Increased from 18px/20px for clearer separation between entries */
 }
 
 #resultWord {
