@@ -1,0 +1,24 @@
+{
+  "entryWord": "kʼasil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "daño, maldad",
+  "definitionDialect": "Spanish",
+  "additional_text": "n3d (1991282-84) rz KʼAS (1) cfr kʼas (1b)",
+  "examples": [
+    {
+      "example_maya": "Chen kʼas-il sut-n-aj-ij aʼ sen=kech tʼan-il-ej",
+      "example_spa": "Pura porquería se volvió la plática",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼnäk-l-aj-een, im-pakʼ-t-ej ʼaasta(j) kaʼ man-ij u-kas-il inw-ool",
+      "example_spa": "y me senté a esperar hasta que se pase lo malo de mi cuerpo",
+      "dialect": null
+    }
+  ],
+  "uuid": "71058856-bc44-4399-88ba-c4cc058c9d3b"
+}

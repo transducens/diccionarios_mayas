@@ -1,0 +1,19 @@
+{
+  "entryWord": "tätzʼik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "enderezarse",
+  "definitionDialect": "es",
+  "additional_text": "vr",
+  "examples": [
+    {
+      "example_maya": "T-u-tätzʼ-aj u-bʼaj i kim-ij",
+      "example_spa": "Se estiró y se murió",
+      "dialect": null
+    }
+  ],
+  "uuid": "3fbf4d94-6f52-4bc7-82d8-e416cf99fac8"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "okolbʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "robado",
+  "definitionDialect": "es",
+  "additional_text": "part1 (19932/2316) (19932/2317) ok-ol-bʼ-il > okobʼil (op) rz OK (3)",
+  "examples": [
+    {
+      "example_maya": "Aʼ kʼekʼen-ej ok-ol-bʼil ich u-tal waʼyeʼ",
+      "example_spa": "El coche, vino aquí robado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Αʼ wakax-ej bʼi-sä-bʼ-ij ok-ol-bʼil",
+      "example_spa": "El ganado lo llevaron robado",
+      "dialect": null
+    }
+  ],
+  "uuid": "c72b8b77-af1e-4cbd-b3e5-cbed61c85ebb"
+}

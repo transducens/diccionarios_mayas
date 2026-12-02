@@ -1,0 +1,24 @@
+{
+  "entryWord": "mix -iʼij",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ni, no",
+  "definitionDialect": "Spanish",
+  "additional_text": "neg enf -iʼij indica el alcance de la negación",
+  "examples": [
+    {
+      "example_maya": "Mix in-ten-iʼij",
+      "example_spa": "Ni yo tampoco",
+      "dialect": null
+    },
+    {
+      "example_maya": "Mix aʼ winik jeʼ-loʼ xan-iʼij",
+      "example_spa": "Ni es ese hombre también",
+      "dialect": null
+    }
+  ],
+  "uuid": "9a252e64-60ee-4221-86bb-01b1a88bccf8"
+}

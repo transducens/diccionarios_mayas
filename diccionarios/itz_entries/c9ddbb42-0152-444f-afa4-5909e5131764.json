@@ -1,0 +1,54 @@
+{
+  "entryWord": "aalbʼäl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "decirlo",
+  "definitionDialect": "",
+  "additional_text": "pas1 (1992184-85) rz AʼL (1) cfr aʼlik, bʼin (1a), kiij (1a)",
+  "examples": [
+    {
+      "example_maya": "Laʼaytiʼ k-uy-aal-bʼ-äl jach maʼloʼ",
+      "example_spa": "Dicen que él es muy bueno",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaʼax k-uy-aal-bʼ-äl?",
+      "example_spa": "¿Qué están diciendo?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tzʼoʼk-ij uy-aal-bʼ-äl",
+      "example_spa": "Terminaron de decirlo, dar la orden",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼl-ej bʼix uy-aal-bʼ-äl",
+      "example_spa": "Dile cómo se dice",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aal-bʼ-ij ke pat-al",
+      "example_spa": "Se dijo que se puede",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-uy-aal-bʼ-äl jach maʼloʼ",
+      "example_spa": "Dicen que es muy bueno",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-uy-aal-bʼ-äl ke kim-ij aj-Jwan",
+      "example_spa": "Dicen que Juan murió",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aal-bʼ-ij tiʼij-ej ke kaʼ u-jokʼ-es jaʼ",
+      "example_spa": "Le dijeron que saque agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "c9ddbb42-0152-444f-afa4-5909e5131764"
+}

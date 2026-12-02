@@ -1,0 +1,24 @@
+{
+  "entryWord": "uk-taan (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "en frente, de frente",
+  "definitionDialect": "Español",
+  "additional_text": "cptadv, cptadj (P & n1) Generalmente oclusivo glotal firme rz TAAN (3) cfr äk-taan, ajʼuk-taan, ixʼuk-taan",
+  "examples": [
+    {
+      "example_maya": "waʼ-l-aj-ij waʼyeʼ uk=taan t-inw-otoch-ej",
+      "example_spa": "se paró aquí en frente de mi casa (1991342)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tʼan-aj-ij uk=taan t-inw-et-el",
+      "example_spa": "Habló de frente conmigo",
+      "dialect": null
+    }
+  ],
+  "uuid": "2d0cf490-e7ad-4a6e-ab22-ea37940aa8c9"
+}

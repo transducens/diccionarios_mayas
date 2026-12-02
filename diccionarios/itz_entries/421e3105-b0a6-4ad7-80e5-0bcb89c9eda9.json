@@ -1,0 +1,24 @@
+{
+  "entryWord": "janäl-bʼäkʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "comer carne",
+  "definitionDialect": "",
+  "additional_text": "cptvact (vact & n1) (197912/826h) rcs JAN (2), ΒʼÄKʼ (1) cfr janal (2b); ajjanäl-bäkʼ",
+  "examples": [
+    {
+      "example_maya": "Tan-in-jan-ä(l)=bäkʼ",
+      "example_spa": "Estoy comiendo carne",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jan-ä(l)=bäk-n-aj-een",
+      "example_spa": "Comí carne, he sido comelón de carne",
+      "dialect": null
+    }
+  ],
+  "uuid": "421e3105-b0a6-4ad7-80e5-0bcb89c9eda9"
+}

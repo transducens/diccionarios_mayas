@@ -1,0 +1,24 @@
+{
+  "entryWord": "julbʼeʼen (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "resiembra, reparación de techo de guano",
+  "definitionDialect": "general",
+  "additional_text": "nva5",
+  "examples": [
+    {
+      "example_maya": "Aʼ jul-bʼeʼen-ej maʼ jokʼ-ij",
+      "example_spa": "La resiembra no salió",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kol-ej u-kaʼt-ij jul-bʼeʼen",
+      "example_spa": "Mi milpa quiere, necesita resiembra (19932/516)",
+      "dialect": null
+    }
+  ],
+  "uuid": "f97601f4-eee4-45e0-9d62-76c1359ed675"
+}

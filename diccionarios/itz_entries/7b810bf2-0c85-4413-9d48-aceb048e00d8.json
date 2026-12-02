@@ -1,0 +1,19 @@
+{
+  "entryWord": "chʼin-chʼinik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tirarlo mucho",
+  "definitionDialect": "",
+  "additional_text": "vtr (redup) cfr chʼinik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-chʼin=chʼin-ik",
+      "example_spa": "Lo tira mucho (19932/849)",
+      "dialect": null
+    }
+  ],
+  "uuid": "7b810bf2-0c85-4413-9d48-aceb048e00d8"
+}

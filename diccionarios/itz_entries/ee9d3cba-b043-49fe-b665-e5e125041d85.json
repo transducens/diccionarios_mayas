@@ -1,0 +1,19 @@
+{
+  "entryWord": "manäl ukʼabʼ tuyich",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pasar la mano en la cara",
+  "definitionDialect": "Spanish",
+  "additional_text": "frvi (vi nlb prep-3A-n1) rcs KʼABʼ (2), ICH (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-man u-kʼabʼ t-uy-ich",
+      "example_spa": "Está pasando la mano en su cara",
+      "dialect": null
+    }
+  ],
+  "uuid": "ee9d3cba-b043-49fe-b665-e5e125041d85"
+}

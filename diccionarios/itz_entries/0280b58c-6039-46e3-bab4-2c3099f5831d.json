@@ -1,0 +1,19 @@
+{
+  "entryWord": "jäkä-jaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "inhalar agua",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptap (vact & n1) rz JAʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Jäkäʼ=ja-n-aj-ij aʼ winik-ej",
+      "example_spa": "El hombre inhaló agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "0280b58c-6039-46e3-bab4-2c3099f5831d"
+}

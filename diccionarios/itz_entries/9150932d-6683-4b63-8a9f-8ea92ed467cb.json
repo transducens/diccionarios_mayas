@@ -1,0 +1,29 @@
+{
+  "entryWord": "maarsoj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "marzo",
+  "definitionDialect": "",
+  "additional_text": "(1a) np (1991919) (19912044-45) (199122201-02)",
+  "examples": [
+    {
+      "example_maya": "t-u-mes-i(l) maarsoj",
+      "example_spa": "en el mes de marzo",
+      "dialect": null
+    },
+    {
+      "example_maya": "ya, k-u-kʼoch-ol u-mes-il maarsoj-ej, yaa, aʼ meyaj-ej ya tan-u-tikin-tal",
+      "example_spa": "ya llega el mes de marzo, ya el trabajo, está secando",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan u-mukʼ=yaj-t- ik u-bʼaj ich kʼaax, `aasta(j) u-kʼoch-ol treeyntay=ʼuuno(j), de maarsoj",
+      "example_spa": "Se tiene que aguantar en la montaña hasta que llega el treinta y uno de marzo",
+      "dialect": null
+    }
+  ],
+  "uuid": "9150932d-6683-4b63-8a9f-8ea92ed467cb"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "kresiyeentej (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cresciente",
+  "definitionDialect": "Spanish",
+  "additional_text": "nla cfr kwarto-kresiyeentej, muchil kresiyeentej",
+  "examples": [
+    {
+      "example_maya": "u-kresieentej ix-uj",
+      "example_spa": "luna cresciente",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-bʼet-ik kresiyeentej aʼja-ej",
+      "example_spa": "Está haciendo creciente el agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "9f812b1a-eac1-4041-ab29-e76d1b7d7ab8"
+}

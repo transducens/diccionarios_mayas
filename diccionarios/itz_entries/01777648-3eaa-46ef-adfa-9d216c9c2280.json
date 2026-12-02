@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼaʼax-yoʼlal",
+  "entryWordDialect": "General",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "¿por qué?, ¿para qué?",
+  "definitionDialect": "General",
+  "additional_text": "cpt inter (interpro & prep) (19932/244) rz OKʼ (1) cfr yoʼlal (b) sin baʼax-tiʼaʼal",
+  "examples": [
+    {
+      "example_maya": "Bʼaʼax=y-oʼ-l-al t-a-täkaʼ-t-a(j) tʼäm-bʼil-en?",
+      "example_spa": "¿Para qué me mandaste a llamar?",
+      "dialect": null
+    }
+  ],
+  "uuid": "01777648-3eaa-46ef-adfa-9d216c9c2280"
+}

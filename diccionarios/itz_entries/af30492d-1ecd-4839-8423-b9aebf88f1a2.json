@@ -1,0 +1,29 @@
+{
+  "entryWord": "siʼintik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "leñarlo",
+  "definitionDialect": "",
+  "additional_text": "vt2 (1991823-24) (197912/41e) (19803/119a), ʼpas2, ʼvr rz Slʼ (1)",
+  "examples": [
+    {
+      "example_maya": "teʼ k-u-chʼiʼ-ik-ooʼ wal u-cheʼ-il t(iʼij)-u-siʼ-in-t-ooʼ",
+      "example_spa": "creo que allí cogen la madera para leñarlo",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kaʼaj in-siʼ-in-t-ej",
+      "example_spa": "Voy a leñarlo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼin-ooʼ u-siʼ-in-t-ooʼ aʼ cheʼ jeʼ-lo",
+      "example_spa": "Fueron a hacer leña al palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "af30492d-1ecd-4839-8423-b9aebf88f1a2"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "-äʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estatus transitivo dependiente",
+  "definitionDialect": "",
+  "additional_text": "ETD (19927/2261) (19927/2627) (19927/2716) -Vʼ suf; -äʼ > ääʼ (op)",
+  "examples": [
+    {
+      "example_maya": "Chʼäk-äʼ ten jum=pʼe cheʼ wol-is",
+      "example_spa": "Córtame un palo rollizo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ cheʼ jeʼ-laʼ maʼ tan-ki-bʼel ki-kʼäx-äʼ t-u-men jach k-u-pitzʼ-kʼ-aJ-al",
+      "example_spa": "Este palo no lo vamos a amarrar porque se soba mucho",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kaʼa(j) in-pʼät-äʼ kaʼ tzʼuk-uk y-okʼ u-jokʼ-ol u-nekʼ",
+      "example_spa": "Voy a dejarlo para que se pudra para que salga la semilla",
+      "dialect": null
+    }
+  ],
+  "uuid": "fb945146-6932-476a-a5b8-ef5a25a904ec"
+}

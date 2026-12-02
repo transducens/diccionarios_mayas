@@ -1,0 +1,19 @@
+{
+  "entryWord": "lobʼik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "dañarlo",
+  "definitionDialect": "",
+  "additional_text": "vtr var loʼik cfr lobʼsik",
+  "examples": [
+    {
+      "example_maya": "Aj-waay-ej, tan-u-lobʼ-ik ix-chʼup-ej men maʼ t-u-kʼäm-aj",
+      "example_spa": "El brujo está dañando a la mujer porque ella no lo quiso",
+      "dialect": null
+    }
+  ],
+  "uuid": "5e721a02-676d-49da-bda2-f3557d4630b2"
+}

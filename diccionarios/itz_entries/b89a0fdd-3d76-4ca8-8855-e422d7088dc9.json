@@ -1,0 +1,24 @@
+{
+  "entryWord": "tin-",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aspecto durativo (primera persona)",
+  "definitionDialect": "",
+  "additional_text": "1SGA/DUR (19932/988b) (19932/989)",
+  "examples": [
+    {
+      "example_maya": "T-in-xok",
+      "example_spa": "Estoy leyendo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ t-in-xok",
+      "example_spa": "No leo, no estoy leyendo",
+      "dialect": null
+    }
+  ],
+  "uuid": "b89a0fdd-3d76-4ca8-8855-e422d7088dc9"
+}

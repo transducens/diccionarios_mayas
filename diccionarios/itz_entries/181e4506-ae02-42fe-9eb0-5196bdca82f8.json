@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼakʼas-tʼantik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mal hablarlo, ofenderlo",
+  "definitionDialect": "es",
+  "additional_text": "cptvt (adv & vt) rcs KʼAS (1), TÄN (1) cfr kʼakʼas-tänik, kakas-täntik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-ka-kas-tan-t-ik",
+      "example_spa": "Él está hablando mal de él",
+      "dialect": null
+    }
+  ],
+  "uuid": "181e4506-ae02-42fe-9eb0-5196bdca82f8"
+}

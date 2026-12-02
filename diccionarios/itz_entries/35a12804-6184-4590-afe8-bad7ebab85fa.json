@@ -1,0 +1,19 @@
+{
+  "entryWord": "Achʼäl",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aplastarse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vi, vir rz ÄCHʼ (1), ACHʼ (1) cfr achʼkʼajal sin yachʼäl",
+  "examples": [
+    {
+      "example_maya": "Achʼ-ij in-jaʼas-ej",
+      "example_spa": "Se destripó mi plátano",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "35a12804-6184-4590-afe8-bad7ebab85fa"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "jelpajal (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cambio",
+  "definitionDialect": "",
+  "additional_text": "pas2 nv rz JEL (1) sin kaambioj (1a)",
+  "examples": [
+    {
+      "example_maya": "Sam-al u-jel-p-aj-al aʼ luunaj",
+      "example_spa": "Mañana hay cambio de luna",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-jel-p-aj-al aʼ luunaj jach yutzil",
+      "example_spa": "El cambio de la luna es muy bonito",
+      "dialect": null
+    }
+  ],
+  "uuid": "853010ea-43c3-47e0-90dc-6d3f4ed62bab"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "okʼol-chibʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aullar y ladrar",
+  "definitionDialect": "es",
+  "additional_text": "cptvact (vact & vact) rcs OKʼ (2), CHIʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-uy-okʼol=chi-bʼal in-pekʼ",
+      "example_spa": "Está aullando y ladrando mi perro",
+      "dialect": null
+    }
+  ],
+  "uuid": "d2c25a02-62b5-4a02-9480-3b15585122ec"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "oomtesik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hervir cosa ya hecha Hay que hervir la comida antes de comerlo (cada vez)",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt1b ʼpas2 cfr oomtik",
+  "examples": [
+    {
+      "example_maya": "K-u-chäk-ik-ooʼ, k-uy-oom-t-es-ik-ooʼ-ej",
+      "example_spa": "Lo cocinan, lo hierven (199123266 67)",
+      "dialect": null
+    }
+  ],
+  "uuid": "98a0fadd-7fcb-4bc2-a388-f9a5ad111832"
+}

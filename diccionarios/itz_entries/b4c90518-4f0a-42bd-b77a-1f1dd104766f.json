@@ -1,0 +1,39 @@
+{
+  "entryWord": "nakʼäl (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "subir",
+  "definitionDialect": "Español",
+  "additional_text": "vir",
+  "examples": [
+    {
+      "example_maya": "In-kaʼaj ti nakʼ-äl y-okʼ tzimin",
+      "example_spa": "Voy a montar a caballo",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼ nakʼ-äk-en t-aʼ noj naj",
+      "example_spa": "que yo suba a la gran casa (199192)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼ nakʼ-ooʼ t-u-niʼ jum=pʼe cheʼ",
+      "example_spa": "Entonces treparon a la punta de un árbol (19911375)",
+      "dialect": null
+    },
+    {
+      "example_maya": "nak-een inw-il-aʼ uy-otoch aj-Paabʼloj Ribʼeeraj",
+      "example_spa": "subí a ver la casa de Pablo Rivera (199182-3)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼ nakʼ-oʼon t-aʼ yax kol-ooʼ",
+      "example_spa": "Entonces subimos a las primeras milpas (1991115)",
+      "dialect": null
+    }
+  ],
+  "uuid": "b4c90518-4f0a-42bd-b77a-1f1dd104766f"
+}

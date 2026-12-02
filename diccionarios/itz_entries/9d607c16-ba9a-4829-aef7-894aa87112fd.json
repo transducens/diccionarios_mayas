@@ -1,0 +1,19 @@
+{
+  "entryWord": "men-jol",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "agujerear, hacer hoyo",
+  "definitionDialect": "general",
+  "additional_text": "cptvact (vact & n1) rcs MEEN (1), JOL (2) cfr meen (1b)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-men=jol",
+      "example_spa": "Está haciendo hoyos",
+      "dialect": null
+    }
+  ],
+  "uuid": "9d607c16-ba9a-4829-aef7-894aa87112fd"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "tzʼätzʼälnak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "temblando, vibrando",
+  "definitionDialect": "Spanish",
+  "additional_text": "part4 rz TZʼÄL (1)",
+  "examples": [
+    {
+      "example_maya": "Tzʼä-tzʼäl-nak u-jum",
+      "example_spa": "Vibra su sonido",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tzʼä-tzʼäl-nak uy-ich",
+      "example_spa": "Temblando está su ojo",
+      "dialect": null
+    }
+  ],
+  "uuid": "d415ff2c-4c4d-4cf6-96be-307df74914c9"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "jepik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "apretarse, fajarse",
+  "definitionDialect": "es",
+  "additional_text": "vr",
+  "examples": [
+    {
+      "example_maya": "T-u-jepʼ-aj u-baj aʼ moʼok-ej",
+      "example_spa": "El nudo se apretó",
+      "dialect": null
+    }
+  ],
+  "uuid": "64ed4cc9-8d51-4ecf-ab2c-bbbb5e875ef2"
+}

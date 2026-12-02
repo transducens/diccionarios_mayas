@@ -1,0 +1,19 @@
+{
+  "entryWord": "tojil ajxäman",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "dirección del norte",
+  "definitionDialect": "",
+  "additional_text": "frnposd (n3d of nadj) rz TOJ (3) var tojil xäman",
+  "examples": [
+    {
+      "example_maya": "Tuʼux yan u-toj-il aj-xäm-an?",
+      "example_spa": "¿Dónde está la dirección del norte?",
+      "dialect": null
+    }
+  ],
+  "uuid": "b2a444d6-3aa7-4e54-9a75-5f4d27381741"
+}

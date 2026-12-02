@@ -1,0 +1,29 @@
+{
+  "entryWord": "San ʼAndʼres",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "San Andrés",
+  "definitionDialect": "",
+  "additional_text": "(1a) topo Municipio Vea mapa",
+  "examples": [
+    {
+      "example_maya": "aʼ-kaʼ kʼoch-ij t-a kaj-ooʼ, San Josej, i San ʼAndʼres",
+      "example_spa": "cuando llegó a los pueblos de San José y San Andrés",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-täkaʼ-t-aj (ti) San ʼAndʼres",
+      "example_spa": "Lo mandé a San Andrés",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-täkaʼ-t-aj jum=pʼe juʼum t-in-bʼet-aj San Andres",
+      "example_spa": "Mandé una carta que hice en San Andrés",
+      "dialect": null
+    }
+  ],
+  "uuid": "4fc102cc-03f3-4a61-925b-e57d543a7701"
+}

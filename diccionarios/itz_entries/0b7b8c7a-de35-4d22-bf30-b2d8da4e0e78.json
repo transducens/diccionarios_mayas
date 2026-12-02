@@ -1,0 +1,34 @@
+{
+  "entryWord": "taan (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estar",
+  "definitionDialect": "es",
+  "additional_text": "adv",
+  "examples": [
+    {
+      "example_maya": "Taan jaʼ",
+      "example_spa": "Está lloviendo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼa-jeʼ-laʼ taan aʼ jaʼ-ej",
+      "example_spa": "Ahora que está lloviendo (199124220)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ taan aʼ yax=kʼin-ej jach, k-u-tikin-tal",
+      "example_spa": "Cuando hace verano mucho se seca (199124224-25)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Taan u-kin-s-aj-il",
+      "example_spa": "Están",
+      "dialect": null
+    }
+  ],
+  "uuid": "0b7b8c7a-de35-4d22-bf30-b2d8da4e0e78"
+}

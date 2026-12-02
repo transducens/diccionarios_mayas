@@ -1,0 +1,19 @@
+{
+  "entryWord": "kaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "piedra de moler",
+  "definitionDialect": "Esp",
+  "additional_text": "(1a) nla cfr kʼabʼkaʼ, käʼ kaʼ",
+  "examples": [
+    {
+      "example_maya": "u-kʼabʼin-kaʼ",
+      "example_spa": "el brazo de mi piedra",
+      "dialect": null
+    }
+  ],
+  "uuid": "c6b9fcf7-3e8d-4db1-a624-4f812cc4c257"
+}

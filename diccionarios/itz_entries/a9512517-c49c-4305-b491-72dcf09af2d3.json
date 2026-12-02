@@ -1,0 +1,24 @@
+{
+  "entryWord": "ʼal-kʼinal (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "día festivo, día religioso",
+  "definitionDialect": "Español",
+  "additional_text": "cptadj4 (adj & n1) rcs ʼAL (4), KʼIN (1) cfr ajʼal-kʼinal",
+  "examples": [
+    {
+      "example_maya": "aj-ʼal=kʼin-al kʼin",
+      "example_spa": "día religiosa",
+      "dialect": null
+    },
+    {
+      "example_maya": "aʼ kʼin aj-ʼal=kʼinal-ej",
+      "example_spa": "el día religiosa",
+      "dialect": null
+    }
+  ],
+  "uuid": "a9512517-c49c-4305-b491-72dcf09af2d3"
+}

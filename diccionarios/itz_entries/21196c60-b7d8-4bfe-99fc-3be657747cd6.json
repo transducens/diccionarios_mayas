@@ -1,0 +1,44 @@
+{
+  "entryWord": "waʼtal (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pararse",
+  "definitionDialect": "",
+  "additional_text": "vp rz WAʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Waʼ-l-aj-ij aʼ jaʼ-ej",
+      "example_spa": "Se paró la lluvia",
+      "dialect": null
+    },
+    {
+      "example_maya": "Laʼaytiʼ t-u-kʼäm-aj waʼ-tal ti bʼej",
+      "example_spa": "El se quiso parar en el camino",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼ waʼ-l-aj-een",
+      "example_spa": "Entonces me paré (1991250)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Mix tzʼeek t-in-tuk-l-aj ke u-chun aʼ cheʼ-ej pat-al-u-waʼ-tal t-u-kaʼyeʼ",
+      "example_spa": "Ni un poco pensé que el tronco del palo podía pararse otra vez (19911070-71)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Uch-ak maʼ u-waʼ-tal aʼ yax=kʼin ti u-mes-il ʼagoostoj",
+      "example_spa": "Tal vez no pare el verano en el mes de agosto (199124138)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Todos kaʼ waʼ-l-ak-ooʼ ti jan-al-ej jeʼ-u-jan-t-ik-ooʼ-ej",
+      "example_spa": "Todos que se paran a comer, lo comen (199124320-21)",
+      "dialect": null
+    }
+  ],
+  "uuid": "21196c60-b7d8-4bfe-99fc-3be657747cd6"
+}

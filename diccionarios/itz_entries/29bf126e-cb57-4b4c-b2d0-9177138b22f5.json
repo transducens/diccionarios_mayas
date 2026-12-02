@@ -1,0 +1,24 @@
+{
+  "entryWord": "xaachtik",
+  "entryWordDialect": null,
+  "altEntryWord": "xachtik",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "separarlo, alejarlo (ej, puntadas de costura)",
+  "definitionDialect": "es",
+  "additional_text": "vt Vocal puede acortarse en formas con la base transitiva cfr xaachkuntik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-xaach-t-ik u-chuy ix-chʼup-ej",
+      "example_spa": "La mujer está separando sus puntadas de costura",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-xaach-t-ik aʼ paal-ooʼ",
+      "example_spa": "Está separando los niños",
+      "dialect": null
+    }
+  ],
+  "uuid": "29bf126e-cb57-4b4c-b2d0-9177138b22f5"
+}

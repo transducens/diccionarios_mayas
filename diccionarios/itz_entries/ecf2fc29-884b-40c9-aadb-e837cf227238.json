@@ -1,0 +1,24 @@
+{
+  "entryWord": "naʼax-",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "doña",
+  "definitionDialect": "Spanish",
+  "additional_text": "HON (19926/1010b) (19926/10106) naʼ=ʼix- > naʼax- Siempre aparece con nombre rcs ΝΑ΄ (1), ΙΧ- (1)",
+  "examples": [
+    {
+      "example_maya": "Tuʼux k-u-bʼel naʼax-Mariiyaj?",
+      "example_spa": "¿A dónde va doña María?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tuʼux k-u-bʼel aʼ naʼax-Mariiyaj-ej?",
+      "example_spa": "¿A dónde va doña María?",
+      "dialect": null
+    }
+  ],
+  "uuid": "ecf2fc29-884b-40c9-aadb-e837cf227238"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "jipik",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "apretarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr sin jepik",
+  "examples": [
+    {
+      "example_maya": "Yan a-jip-ik maloʼ u-kuch aʼ tzimin-ej",
+      "example_spa": "Tienes que apretar bien la carga de la bestia",
+      "dialect": null
+    }
+  ],
+  "uuid": "51dd53b1-0130-450f-8774-482fc35a3b95"
+}

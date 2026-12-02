@@ -1,0 +1,24 @@
+{
+  "entryWord": "saʼal (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "defender, salvar, ayudar",
+  "definitionDialect": "",
+  "additional_text": "vactl cfr ajsaʼal, ixsaʼal",
+  "examples": [
+    {
+      "example_maya": "Bʼin-een ti saʼal",
+      "example_spa": "Fuí a salvar",
+      "dialect": null
+    },
+    {
+      "example_maya": "Saʼal-n-aj-een",
+      "example_spa": "Salvé",
+      "dialect": null
+    }
+  ],
+  "uuid": "2f63677e-505d-46e4-868f-224f53b384fd"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼäjaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "clavado, sembrado",
+  "definitionDialect": "es",
+  "additional_text": "part1",
+  "examples": [
+    {
+      "example_maya": "toj bʼäj-aʼan",
+      "example_spa": "está bien sembrado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ cheʼ-ej bʼäj-aʼan ti luʼum",
+      "example_spa": "El palo está sembrado en la tierra (19927/166)",
+      "dialect": null
+    }
+  ],
+  "uuid": "342f16e8-93d8-4573-97c6-b648b6a5ea0b"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "siitʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "brincarlo",
+  "definitionDialect": "Español",
+  "additional_text": "vt sins tiimtik, tiipʼtik",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej tan-u-siitʼ-t-ik aʼ kan-ej",
+      "example_spa": "El hombre está brincando la culebra",
+      "dialect": null
+    }
+  ],
+  "uuid": "96cb38a7-d9c9-48c7-a6f6-f5ccb680b6f7"
+}

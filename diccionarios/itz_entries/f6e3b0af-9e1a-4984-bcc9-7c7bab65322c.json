@@ -1,0 +1,19 @@
+{
+  "entryWord": "kabʼaltal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "bajarse",
+  "definitionDialect": "general",
+  "additional_text": "vinco rz KABʼ (2)",
+  "examples": [
+    {
+      "example_maya": "Ya tun-kabʼ-al-tal kin",
+      "example_spa": "Ya el sol está bajándose (después de las 2:00)",
+      "dialect": null
+    }
+  ],
+  "uuid": "f6e3b0af-9e1a-4984-bcc9-7c7bab65322c"
+}

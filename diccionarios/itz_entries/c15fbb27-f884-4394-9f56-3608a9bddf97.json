@@ -1,0 +1,24 @@
+{
+  "entryWord": "loʼ (2)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "daño",
+  "definitionDialect": "Spanish",
+  "additional_text": "nva4 rz LOBʼ (1) cfr lobʼ (1b); ajmen-loʼ, bʼetik loʼ",
+  "examples": [
+    {
+      "example_maya": "Jach yaabʼ loʼ t-u-bʼet-aj aj-kʼaʼam=jaʼ",
+      "example_spa": "Mucho daño hizo la tormenta",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Uch-ij loʼ t-aj-Josej",
+      "example_spa": "Sucedió daño a José",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "c15fbb27-f884-4394-9f56-3608a9bddf97"
+}

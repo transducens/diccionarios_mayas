@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼutzʼtal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ahumarse",
+  "definitionDialect": "es",
+  "additional_text": "vinco cfr bʼutzʼajaʼan",
+  "examples": [
+    {
+      "example_maya": "Lukʼes a-nokʼ natzʼ t-aʼ kʼaakʼ-ej t-u-men tan-u-bʼutzʼ-tal",
+      "example_spa": "Quita tu ropa cerca del fuego porque se está ahumando",
+      "dialect": null
+    }
+  ],
+  "uuid": "06c00812-d697-47c2-8d56-8c20434d34bd"
+}

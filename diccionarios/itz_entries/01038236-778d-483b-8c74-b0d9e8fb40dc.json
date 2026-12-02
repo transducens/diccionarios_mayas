@@ -1,0 +1,19 @@
+{
+  "entryWord": "täskuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estibarlo, alinearlo, estibarlo en linea",
+  "definitionDialect": "es",
+  "additional_text": "caus2 cfr täsik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-täs-kun-t-ik toj aʼ tun-ich-ej",
+      "example_spa": "Está estibando la piedra en línea",
+      "dialect": null
+    }
+  ],
+  "uuid": "01038236-778d-483b-8c74-b0d9e8fb40dc"
+}

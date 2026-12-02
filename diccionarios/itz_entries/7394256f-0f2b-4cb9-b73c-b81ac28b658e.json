@@ -1,0 +1,24 @@
+{
+  "entryWord": "las-nweebʼej",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "a las nueve",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptadv (prt & num)",
+  "examples": [
+    {
+      "example_maya": "Aʼ paadʼre(j) k-u-tal las=ʼoocho(j) las=nweebʼe(j) u-bʼet-ej u-miisa(j) ʼaanimas kii(j) aʼ mak-ooʼ",
+      "example_spa": "El padre viene a las ocho o a las nueve a hacer la misa de ánimas, decían la gente (199123338-40)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼay-ʼooraj yan las=nweebʼej",
+      "example_spa": "Ahorita son las nueve (19932/2231)",
+      "dialect": null
+    }
+  ],
+  "uuid": "7394256f-0f2b-4cb9-b73c-b81ac28b658e"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "laaltal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "calarse",
+  "definitionDialect": "es",
+  "additional_text": "vinco",
+  "examples": [
+    {
+      "example_maya": "Tan-u-laal-tal aʼ ʼixiʼim-ej, aʼ kʼuʼum-ej",
+      "example_spa": "Está calándose el maíz, el nixtamal",
+      "dialect": null
+    }
+  ],
+  "uuid": "c77801e9-d890-4159-9311-bab70f618eb7"
+}

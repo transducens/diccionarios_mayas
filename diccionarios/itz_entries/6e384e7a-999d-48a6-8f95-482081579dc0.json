@@ -1,0 +1,24 @@
+{
+  "entryWord": "litz (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pescar (con anzuelo pequeño)",
+  "definitionDialect": "",
+  "additional_text": "ap (1992114-17) (1992131-33) cfr ajlitz, ixlitz, liitz",
+  "examples": [
+    {
+      "example_maya": "bʼin-i(j) ti litz t-u-chiʼ aʼ jaʼ yan t-aʼ paarkej-ej",
+      "example_spa": "fue a pescar a la orilla de la aguada del parque",
+      "dialect": null
+    },
+    {
+      "example_maya": "t-u-käx-än-t-aj u-xotʼ-ol cheʼ, kaʼ näk-l-aj-ij, kaʼ kap-ij ti litz",
+      "example_spa": "buscó un pedacito de palo, y se sentó, y empezó a pescar",
+      "dialect": null
+    }
+  ],
+  "uuid": "6e384e7a-999d-48a6-8f95-482081579dc0"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "chaʼantik",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mirarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt (19912356-58) (199123216-18) (199123221-24)",
+  "examples": [
+    {
+      "example_maya": "Yan xan noj-och koʼlel-ooʼ, y-ojel u-chaʼan-t-(ej) u-yan-tal mejen paal",
+      "example_spa": "Hay también señoras grandes que saben ver el nacimiento de niños chicos",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Peero(j), komo aʼ mak t-u-chaʼan-t-aj-ej, t-(u)y-il-aj-ej k-u-kʼaj-s-ik",
+      "example_spa": "Pero, como la gente que lo miraron, que lo vieron, lo recuerdan",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Uch-ij-ej pwes tun-chaʼan-t-ik mak, kaadʼa(j) ʼaanyo(j), kaadʼa(j) ʼaanyo(j), kaadʼa(j) ʼaanyo(j)",
+      "example_spa": "Antes, pues, lo ve uno cada año, cada año, cada año",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "c8d5d28d-689c-4506-b1a9-bf4d7ab5707a"
+}

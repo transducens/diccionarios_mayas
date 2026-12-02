@@ -1,0 +1,19 @@
+{
+  "entryWord": "yuulkintik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "alisarlo, lustrarlo, lijarlo, hacerlo resbaloso",
+  "definitionDialect": "general",
+  "additional_text": "caus2 cfr yuluttik, yuulbʼajkuntik, yuultik",
+  "examples": [
+    {
+      "example_maya": "Tan-in-yuul-kin-t-ik in-meesaj",
+      "example_spa": "Estoy alisando mi mesa",
+      "dialect": null
+    }
+  ],
+  "uuid": "d3f23723-734d-41a9-835e-f1f4a23e38e4"
+}

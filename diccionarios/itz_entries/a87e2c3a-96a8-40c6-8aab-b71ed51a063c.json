@@ -1,0 +1,34 @@
+{
+  "entryWord": "aʼloj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ése, ésa, eso, aquél, aquélla, aquello, demostrativo distal",
+  "definitionDialect": "general",
+  "additional_text": "pro Variante común de aʼloʼ sin sufijos rcs Aʼ (1), -LOʼ (1) cfr aʼjeʼloʼ, aʼloʼ",
+  "examples": [
+    {
+      "example_maya": "Bʼaʼax k-u-tʼutʼ-l-ik aʼ-loj?",
+      "example_spa": "¿Qué está siguiendo (a) ése?",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-ten-ej maʼ in-kʼaʼ=ool aʼ kaj aʼ-loj",
+      "example_spa": "Yo no conozco el pueblo aquél (19806/517a)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ-loj t-u-kin-s-aj inw-ix-kax",
+      "example_spa": "Aquél mató mi gallina (19806/1330)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ-loj aʼ k-u-kin-s-ik aʼ bʼalum-ej",
+      "example_spa": "Es aquél, él que mata al tigre (19806/1333)",
+      "dialect": null
+    }
+  ],
+  "uuid": "a87e2c3a-96a8-40c6-8aab-b71ed51a063c"
+}

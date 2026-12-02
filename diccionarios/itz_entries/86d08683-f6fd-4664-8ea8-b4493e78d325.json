@@ -1,0 +1,19 @@
+{
+  "entryWord": "chʼaʼ-bʼoktik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ventearlo, agarrar el olor, sentir el olor",
+  "definitionDialect": "es",
+  "additional_text": "cptvt (ap & n1) rcs CHAʼ (1), BOK (1) sin uʼyik ubʼok",
+  "examples": [
+    {
+      "example_maya": "Tan-u-chʼaʼ=bʼok-t-ik aʼ pekʼ-ej",
+      "example_spa": "Está venteándolo el perro",
+      "dialect": null
+    }
+  ],
+  "uuid": "86d08683-f6fd-4664-8ea8-b4493e78d325"
+}

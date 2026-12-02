@@ -1,0 +1,19 @@
+{
+  "entryWord": "‘ox-loot",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tres pares",
+  "definitionDialect": "",
+  "additional_text": "cptnum (num & cln) rz LOT (1) cfr -loot (1c)",
+  "examples": [
+    {
+      "example_maya": "ox=lo(0)t uy-ich aʼ cheʼ-ej",
+      "example_spa": "tres pares de frutas del palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "1e8326ee-8581-40a9-9cc8-a69df9bda070"
+}

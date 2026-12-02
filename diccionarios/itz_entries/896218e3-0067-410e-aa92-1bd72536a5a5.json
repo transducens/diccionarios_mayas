@@ -1,0 +1,19 @@
+{
+  "entryWord": "oox (2b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "vaporar",
+  "definitionDialect": "general",
+  "additional_text": "vact No se usa nag",
+  "examples": [
+    {
+      "example_maya": "Tan-uy-oox aʼ bʼej-ej et-el u-chokoj-il aʼ kʼin-ej",
+      "example_spa": "Está saliendo vapor al camino con el calor del sol",
+      "dialect": null
+    }
+  ],
+  "uuid": "896218e3-0067-410e-aa92-1bd72536a5a5"
+}

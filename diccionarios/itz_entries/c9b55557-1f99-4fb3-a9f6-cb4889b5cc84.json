@@ -1,0 +1,29 @@
+{
+  "entryWord": "saʼaltik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "defenderlo, librarlo, salvarlo",
+  "definitionDialect": "",
+  "additional_text": "vt (19923116-17)",
+  "examples": [
+    {
+      "example_maya": "Tan-in-saʼal-t-ik im-paal",
+      "example_spa": "Estoy defendiendo mi niño",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼin-oʼon ki-saʼal-t-ej aj-Jwan",
+      "example_spa": "Fuimos a salvar a Juan",
+      "dialect": null
+    },
+    {
+      "example_maya": "maʼ pat-aj-ij u-saʼal-t-ik-ooʼ yan-aj-ij u-tzʼam-äl aʼ tzimin-ej,",
+      "example_spa": "no podieron salvarlo, tuvo que hundirse el caballo",
+      "dialect": null
+    }
+  ],
+  "uuid": "c9b55557-1f99-4fb3-a9f6-cb4889b5cc84"
+}

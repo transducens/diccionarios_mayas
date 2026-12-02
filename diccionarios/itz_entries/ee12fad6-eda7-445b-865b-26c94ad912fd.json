@@ -1,0 +1,29 @@
+{
+  "entryWord": "yokʼol-kaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mundo, en el mundo",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptnla (nr & n1) (1991239-11) rcs OKʼ (1), KABʼ (2) cfr kaʼ (4); yokʼol (a), yokʼol-kabʼ",
+  "examples": [
+    {
+      "example_maya": "Aʼ y-okʼ-ol=kaʼ-ej jach noj-och",
+      "example_spa": "El mundo es muy grande",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach yaabʼ kʼoj-aʼan-il tan-u-tal-el y-okʼ-ol=kaʼ",
+      "example_spa": "Mucha enfermedad está viniendo en el mundo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tal(-ij) u-sut-in-t-oʼon y-okʼ-ol=kaʼ waʼyeʼ San Josej",
+      "example_spa": "Vino a visitarnos del mundo aquí en San José",
+      "dialect": null
+    }
+  ],
+  "uuid": "ee12fad6-eda7-445b-865b-26c94ad912fd"
+}

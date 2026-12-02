@@ -1,0 +1,19 @@
+{
+  "entryWord": "puustik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sacudirlo",
+  "definitionDialect": "",
+  "additional_text": "vt Vocal puede acortarse en formas con la base transitiva var pustik sin muustik",
+  "examples": [
+    {
+      "example_maya": "Ix-chʼup-ej tan-u-puus-t-ik u-päkʼ-il uy-otoch",
+      "example_spa": "La mujer está sacudiendo las paredes de su casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "8bc2a293-7f2a-43ea-bd70-3baea20454c5"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "kaaspaj (1a)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "caspa",
+  "definitionDialect": "Español",
+  "additional_text": "nla",
+  "examples": [
+    {
+      "example_maya": "yan kaaspaj t-in-pol",
+      "example_spa": "tengo caspa en mi cabeza",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "f6f2ec98-8458-46b9-85fd-65f4a214d2a2"
+}

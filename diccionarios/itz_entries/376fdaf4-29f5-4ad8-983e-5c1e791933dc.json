@@ -1,0 +1,29 @@
+{
+  "entryWord": "takʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "madurar",
+  "definitionDialect": "Español",
+  "additional_text": "vact (19805/273b) ʼvt",
+  "examples": [
+    {
+      "example_maya": "Tan-u-takʼ aʼ jaʼas-ej",
+      "example_spa": "El platano está madurando",
+      "dialect": null
+    },
+    {
+      "example_maya": "Laj takʼ-n-aj-ij",
+      "example_spa": "Todos maduraron",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ jun=kuul jeʼ-laʼ in-kaʼaj in-jan-t-ej kaʼ takʼ-n-ak",
+      "example_spa": "Este uno, voy a comer cuando esté maduro",
+      "dialect": null
+    }
+  ],
+  "uuid": "376fdaf4-29f5-4ad8-983e-5c1e791933dc"
+}

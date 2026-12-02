@@ -1,0 +1,19 @@
+{
+  "entryWord": "paay-chiʼaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rezado",
+  "definitionDialect": "",
+  "additional_text": "part1 rcs PAAY (4), CHIʼ (1)",
+  "examples": [
+    {
+      "example_maya": "u-nobʼeenaj aʼ saantoj-ej, ya paay=chiʼ-aʼan",
+      "example_spa": "la novena del santo ya está rezado",
+      "dialect": null
+    }
+  ],
+  "uuid": "966b8662-d649-4bdf-bf86-f1b23b5d0c99"
+}

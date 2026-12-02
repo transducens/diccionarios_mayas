@@ -1,0 +1,19 @@
+{
+  "entryWord": "pechtal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "acostarse, botarse",
+  "definitionDialect": "",
+  "additional_text": "vp (19927/2312) rz PECH (3)",
+  "examples": [
+    {
+      "example_maya": "Aʼ kʼoj-aʼan-ej tan-u-pech- tal Ya maʼ u-kʼaʼt-ij likʼ-il",
+      "example_spa": "El enfermo sólo acostado, botado quiere estar, ya no quiere levantarse",
+      "dialect": null
+    }
+  ],
+  "uuid": "f7a7a1ba-e425-4b02-8f46-75b338222ed5"
+}

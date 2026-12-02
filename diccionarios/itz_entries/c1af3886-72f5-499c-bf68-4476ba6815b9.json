@@ -1,0 +1,19 @@
+{
+  "entryWord": "wetzʼbʼaj (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pringar, salpicar (líquido)",
+  "definitionDialect": "es",
+  "additional_text": "vaf Las pringas que salen del chorro a los lados cfr wetzʼel",
+  "examples": [
+    {
+      "example_maya": "Tan-u-wetzʼ-bʼaj uy-ok aʼ jaʼ-ej",
+      "example_spa": "Está pringando el chorro de agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "c1af3886-72f5-499c-bf68-4476ba6815b9"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "wälik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tenderlo, colgarlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr (199113104) rz WÄL (1) cfr wälkuntik, wälkʼesik",
+  "examples": [
+    {
+      "example_maya": "Tan-in-wäl-ik in-nokʼ y-okʼ u-tikin-tal",
+      "example_spa": "Estoy tendiendo mi ropa para que se seque",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼ t-u-wäl-aj aʼ kʼew-el t-u-pach-ej",
+      "example_spa": "y tendió la piel en su espalda",
+      "dialect": null
+    }
+  ],
+  "uuid": "a06da3fa-b809-438b-82d3-b2841b8bae4d"
+}

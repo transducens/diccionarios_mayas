@@ -1,0 +1,24 @@
+{
+  "entryWord": "chomol",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "racimo",
+  "definitionDialect": "Spanish",
+  "additional_text": "n5c",
+  "examples": [
+    {
+      "example_maya": "jum=pʼe chom-ol",
+      "example_spa": "un racimo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chʼij-ij noj-och u-chom-ol(-il) in-jaʼas",
+      "example_spa": "Creció grande el racimo de mi platano",
+      "dialect": null
+    }
+  ],
+  "uuid": "b0595f96-8be1-4cbe-b410-04b36a6f9b53"
+}

@@ -1,0 +1,39 @@
+{
+  "entryWord": "tukul (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pensar",
+  "definitionDialect": "",
+  "additional_text": "vact rz TUK (1) cfr ajtukul, ixtukul, tukulnajaʼan",
+  "examples": [
+    {
+      "example_maya": "Tech-ej, jach kʼas a-tuk-ul",
+      "example_spa": "Tú, muy mal piensas",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach k-u-tuk-ul",
+      "example_spa": "Mucho piensa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ mak-ej k-u-kʼas=tuk-ul t-u-men k-u-tuk-l-ik ke jach uy-ojel i jach noj-och",
+      "example_spa": "La persona piensa mal porque piensa que sabe todo y que es muy grande",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-tzʼaj u-bʼaj ti tuk-ul",
+      "example_spa": "Se puso a pensar (197911/211)",
+      "dialect": null
+    },
+    {
+      "example_maya": "tuk-ul-n-aj-een",
+      "example_spa": "pensé",
+      "dialect": null
+    }
+  ],
+  "uuid": "dc6e6082-9a54-4b4d-8e8a-bf5b44681eed"
+}

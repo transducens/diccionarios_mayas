@@ -1,0 +1,24 @@
+{
+  "entryWord": "ket-tʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hablar juntos",
+  "definitionDialect": "",
+  "additional_text": "cptap (adj & ap) Sólo en plural rz ΤʼÄN (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-kʼet=tʼan-ooʼ t-im-pach",
+      "example_spa": "Están hablando juntos a mis espaldas (de mi)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ket=tʼan-n-aj-ooʼ",
+      "example_spa": "Hablaron juntos",
+      "dialect": null
+    }
+  ],
+  "uuid": "a7cc1df2-78ca-4f3a-907f-13093cfffb98"
+}

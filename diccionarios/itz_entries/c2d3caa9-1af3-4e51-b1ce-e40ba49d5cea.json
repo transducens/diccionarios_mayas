@@ -1,0 +1,24 @@
+{
+  "entryWord": "natzʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cerca, en la cercanía",
+  "definitionDialect": "es",
+  "additional_text": "adj4a, adv",
+  "examples": [
+    {
+      "example_maya": "Waʼyeʼ natzʼ-il yan jum=pʼe kaj-tal-il jach yutzil",
+      "example_spa": "Aquí en la cercanía hay una vivienda muy bonita",
+      "dialect": "itza"
+    },
+    {
+      "example_maya": "natzʼ-il bʼin-ej tun-man jun=tu noj-och bʼalum",
+      "example_spa": "dicen que cerca estába andando un gran tigre (19911236-37)",
+      "dialect": "itza"
+    }
+  ],
+  "uuid": "c2d3caa9-1af3-4e51-b1ce-e40ba49d5cea"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼoʼostik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cortarse el pelo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vr (19807/91a)",
+  "examples": [
+    {
+      "example_maya": "T-u-kʼoʼos-t-aj u-bʼaj",
+      "example_spa": "Cortó su pelo él mismo",
+      "dialect": null
+    }
+  ],
+  "uuid": "4bd462a4-1e41-4252-a8e0-b261b0286013"
+}

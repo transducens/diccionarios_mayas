@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼiʼchichkuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "perforarlo, hacerle muchos hoyos",
+  "definitionDialect": "Español",
+  "additional_text": "caus2 ʼpas2, ʼvr sin potik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-bʼiʼchich-kun-t-ik aʼ luch-ej",
+      "example_spa": "Está perforando la jícara",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-chʼänay-ej tan-u-laj=biʼchich-kun-t-ik in-nokʼ-ej",
+      "example_spa": "El grillo me está agujereando toda mi ropa",
+      "dialect": null
+    }
+  ],
+  "uuid": "8e6645c9-6bbb-400e-96b8-a2d60dd9869a"
+}

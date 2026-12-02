@@ -1,0 +1,29 @@
+{
+  "entryWord": "laʼaylik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "todavía",
+  "definitionDialect": "",
+  "additional_text": "(1a) adv (197910/428b) laʼaylik > laylik (op) vars laylik, layliʼ, laʼayliʼ",
+  "examples": [
+    {
+      "example_maya": "Laʼaylik k-u-käx-t-ik lox",
+      "example_spa": "Siempre está peleando",
+      "dialect": null
+    },
+    {
+      "example_maya": "Laʼaylik jatzʼ=kaʼ",
+      "example_spa": "Todavía es temprano",
+      "dialect": null
+    },
+    {
+      "example_maya": "Laʼaylik tan-u-jan-al t-inw-otoch",
+      "example_spa": "Todavía está comiendo en mi casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "2337fc80-92c4-424a-a9f5-867edf994c26"
+}

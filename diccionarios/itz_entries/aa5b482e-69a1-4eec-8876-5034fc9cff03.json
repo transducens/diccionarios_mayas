@@ -1,0 +1,19 @@
+{
+  "entryWord": "chinik",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "agacharlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr (19926/1713) rz CHIN (3) cfr chinkʼesik sins lochik, tzinik",
+  "examples": [
+    {
+      "example_maya": "Yan a-chin-ik y-okʼ u-pat-al inw-en-s-ik uy-ich",
+      "example_spa": "Tienes que agacharlo para que yo pueda bajar su fruta",
+      "dialect": null
+    }
+  ],
+  "uuid": "aa5b482e-69a1-4eec-8876-5034fc9cff03"
+}

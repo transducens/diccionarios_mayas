@@ -1,0 +1,19 @@
+{
+  "entryWord": "lejel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "lazarse",
+  "definitionDialect": "es",
+  "additional_text": "vi cfr lejkʼaJal",
+  "examples": [
+    {
+      "example_maya": "Aʼ keej-ej aʼ-kaʼ man-äk waʼyeʼ, yan u-lej-el",
+      "example_spa": "El venado cuando pase aquí tiene que lazarse",
+      "dialect": null
+    }
+  ],
+  "uuid": "bb3b3460-c985-45af-92f1-fbe88c1eecf7"
+}

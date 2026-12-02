@@ -1,0 +1,19 @@
+{
+  "entryWord": "xiʼil-keʼel",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": "xiʼ-keʼel (b)",
+  "altEntryWordDialect": "Itzaʼ",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tener escalofríos, sentir escalofríos",
+  "definitionDialect": "Spanish",
+  "additional_text": "cpt vaf (Af & A/N) (b) (1991263-64) xiʼil-keʼel > xiʼkeʼel (op) Corto cfr xiʼil-keʼeltal, xiʼxiʼil-keʼel (b)",
+  "examples": [
+    {
+      "example_maya": "Chen aʼ-kaʼ t-inw-uʼy-aj-ej, xiʼil=keʼel-n-aj-een",
+      "example_spa": "Sólo cuando lo oí, yo sentí escalofrío",
+      "dialect": "Itza'/Spanish"
+    }
+  ],
+  "uuid": "be523558-840a-489f-b00d-1b5356d2e267"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "pimkuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "engrosarlo",
+  "definitionDialect": "general",
+  "additional_text": "caus2 rz PIM (1)",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej tan-u-pim-kun-t-ik u-taan u-xanaʼ",
+      "example_spa": "El hombre está engrosando la suela de su zapato",
+      "dialect": null
+    }
+  ],
+  "uuid": "0dd20bfb-e9e7-4baf-b88b-a57ad6753f33"
+}

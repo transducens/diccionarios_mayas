@@ -1,0 +1,24 @@
+{
+  "entryWord": "chʼoop (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ciego",
+  "definitionDialect": "",
+  "additional_text": "radj cfr ajchʼoop, chʼochʼoop, chʼoop (1b), ixchʼoop; chʼoop-chʼoop sin satal uyich",
+  "examples": [
+    {
+      "example_maya": "chʼoop jun=kuul uy-ich",
+      "example_spa": "es tuerto de un ojo",
+      "dialect": null
+    },
+    {
+      "example_maya": "chʼoop u-kaʼ=kuul-il uy-ich",
+      "example_spa": "está ciego de los dos ojos",
+      "dialect": null
+    }
+  ],
+  "uuid": "6c592cd6-b3bd-4abe-ab56-572f53ae1ffa"
+}

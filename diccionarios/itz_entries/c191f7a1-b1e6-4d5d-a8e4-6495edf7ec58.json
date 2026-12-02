@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼaläl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "desaparecer",
+  "definitionDialect": "",
+  "additional_text": "vi rz BʼÄL",
+  "examples": [
+    {
+      "example_maya": "Tan-in-bʼal-äl",
+      "example_spa": "Estoy desapareciendo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼal-ij",
+      "example_spa": "Desapareció",
+      "dialect": null
+    }
+  ],
+  "uuid": "c191f7a1-b1e6-4d5d-a8e4-6495edf7ec58"
+}

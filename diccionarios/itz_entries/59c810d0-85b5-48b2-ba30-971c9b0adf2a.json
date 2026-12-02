@@ -1,0 +1,19 @@
+{
+  "entryWord": "ojelpaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "saberse",
+  "definitionDialect": "",
+  "additional_text": "pas1",
+  "examples": [
+    {
+      "example_maya": "Yan uy-ojel-p-aJ-al max t-u-kin-s-aj aʼ winik-ej",
+      "example_spa": "Tiene que saberse quien mató al hombre",
+      "dialect": null
+    }
+  ],
+  "uuid": "59c810d0-85b5-48b2-ba30-971c9b0adf2a"
+}

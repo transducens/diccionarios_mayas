@@ -1,0 +1,19 @@
+{
+  "entryWord": "tiim (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "brincar",
+  "definitionDialect": "Spanish",
+  "additional_text": "vact cfr ajtiim, ixtiim",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tiim aj-saakʼ-ej",
+      "example_spa": "Está brincando el saltamonte",
+      "dialect": null
+    }
+  ],
+  "uuid": "6ef75c2c-0bef-4cba-818f-3d72dca2290d"
+}

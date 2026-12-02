@@ -1,0 +1,29 @@
+{
+  "entryWord": "aʼkaʼ -ej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cuando, en cuanto, tan pronto como",
+  "definitionDialect": "general",
+  "additional_text": "adv (19932/216) Partículas enmarcadas rcs A΄ (1), ΚΑ΄ (3) cfr aʼ (1a), kaʼ (3a), -ej (2a), -eʼ (1); aʼkaʼ-tiʼ -ej, kʼaʼ-ti -ej",
+  "examples": [
+    {
+      "example_maya": "Aʼ-kaʼ wen-ij-ej, in-ten-ej meyaj-n-aj-een",
+      "example_spa": "Cuando, mientras el estaba durmiendo, yo trabajé",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ-kaʼ kʼoch-ok aj-Josej-ej, k-im-bʼel",
+      "example_spa": "Tan pronto como, en cuanto llegue don José, me voy",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ-kaʼ chun=kʼin-ak-ej, k-a-bʼi-s-ik aʼ tzimin-ej",
+      "example_spa": "Cuando amanezca, te llevas la bestia",
+      "dialect": null
+    }
+  ],
+  "uuid": "4e11faf7-9db8-4527-87c9-3f0e9aec2d0a"
+}

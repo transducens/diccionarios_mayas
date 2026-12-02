@@ -1,0 +1,29 @@
+{
+  "entryWord": "kälaʼan (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "borracho, bolo",
+  "definitionDialect": "",
+  "additional_text": "part1 Forma irregular de part1 con la vocal reducida rz KAL (2)",
+  "examples": [
+    {
+      "example_maya": "I jach käl-aʼan-en",
+      "example_spa": "Y yo estaba muy bolo (199139)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼn-aʼan ix-chʼup-ej bay käl-aan-ej, t-u-men uch-ij tun muk-aʼan ich aʼmuk-nal-ej",
+      "example_spa": "Cansada la mujer, como que estaba bola, porque hace mucho tiempo que estaba enterrada dentro de la tumba (199117116-18)",
+      "dialect": null
+    },
+    {
+      "example_maya": "käl-aan, k-uy-ubʼ-ik u-baj, kaʼ chi-l-aj-ij",
+      "example_spa": "bola se siente, y se acostó (199117124-25)",
+      "dialect": null
+    }
+  ],
+  "uuid": "e5b13fe1-2a52-4ee7-94c6-5acb4a03f9c0"
+}

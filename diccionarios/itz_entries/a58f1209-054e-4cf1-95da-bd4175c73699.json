@@ -1,0 +1,34 @@
+{
+  "entryWord": "tujajil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "de veras, seguramente",
+  "definitionDialect": "",
+  "additional_text": "adv, nr (prep-3A-n3d) rcs TIʼ (2), JAJ (1) cfr jajil (a)",
+  "examples": [
+    {
+      "example_maya": "t-u-men uy-ojel ke laʼaytiʼ u-siʼp-il t-u-jaj-il aʼ tuny-aal-bʼ-ä(l) tiʼij-ej",
+      "example_spa": "porque sabe que es su delito de veras lo que estaba diciéndole a él (199115114-16)",
+      "dialect": null
+    },
+    {
+      "example_maya": "y-okʼ aw-il-ik ke ten-ej t-u-jaj-il jach in-kʼaʼt-eech",
+      "example_spa": "para que veas que yo de veras te quiero mucho (19911713-14)",
+      "dialect": null
+    },
+    {
+      "example_maya": "t-u-jaj-il teʼ jäw-aʼan aʼ kim-en-ej, ich uy-otoch aʼ rey-ej",
+      "example_spa": "es cierto allí estaba acostada la muerta dentro de la casa del rey (199117200-01)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pwes tan-in-tzik-bʼa(l)-t-ik, y-okʼ-ol uy-uʼy-ik aʼ mak-ooʼ-ej laʼ kʼin (t-)inw-il-aj-ej, jach t-u-jaj-il",
+      "example_spa": "Pues, lo estoy contando para que oiga la gente el tiempo que vi, muy de veras (199123143-46)",
+      "dialect": null
+    }
+  ],
+  "uuid": "a58f1209-054e-4cf1-95da-bd4175c73699"
+}

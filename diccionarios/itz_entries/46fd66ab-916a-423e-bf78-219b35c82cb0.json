@@ -1,0 +1,24 @@
+{
+  "entryWord": "joʼol naj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "techo (lit, cabeza de casa)",
+  "definitionDialect": "es",
+  "additional_text": "frnposd (n1b of n1) (19926/1136) (19932/2107) cfr joʼol-naj; likʼsik ujoʼol naj sin pol naj",
+  "examples": [
+    {
+      "example_maya": "Aʼ ik-ej tan-u-jom-ik u-joʼol aʼ naj-ej",
+      "example_spa": "El viento está deshondando el techo de la casa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-chaj=jaʼt-u-joʼol aʼ naj-ej",
+      "example_spa": "Está cayendo gotas de agua del techo de la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "46fd66ab-916a-423e-bf78-219b35c82cb0"
+}

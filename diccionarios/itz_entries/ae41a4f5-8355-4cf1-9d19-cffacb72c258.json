@@ -1,0 +1,29 @@
+{
+  "entryWord": "kadal (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": "kaJal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pueblo, pueblo donde nació, tierra, origen",
+  "definitionDialect": "es",
+  "additional_text": "n6b? (1991410-11) (1991207-11) kaJ-al > kaal rz KAJ (1) cfr kaal (1); et-kaJal et-kaJalil, tan-xeel ukaJal",
+  "examples": [
+    {
+      "example_maya": "Aʼ kaJ-al tuʼux yan aʼ tzimin-ooʼ-ej, jach naach",
+      "example_spa": "El pueblo donde están las bestias está muy lejos",
+      "dialect": "itz"
+    },
+    {
+      "example_maya": "li, komo ya tan-u-bʼel-ooʼbʼa-je-laʼt-u-kaJ-al-oo-ej",
+      "example_spa": "Y, como ya se están yendo ahora a sus pueblos",
+      "dialect": "itz"
+    },
+    {
+      "example_maya": "Jun=tu noj-och winik u-kaJ-al, Estaadʼos Uniidʼos, i u-kʼaʼt-ij uy-ojel-t-ej, bix u-meyaj-bʼ-äl kol, waʼyeʼti Peten-ej",
+      "example_spa": "Un señor, su pueblo es Estados Unidos y él quiere saber como se trabaja la milpa aquí en el Petén",
+      "dialect": "itz"
+    }
+  ],
+  "uuid": "ae41a4f5-8355-4cf1-9d19-cffacb72c258"
+}

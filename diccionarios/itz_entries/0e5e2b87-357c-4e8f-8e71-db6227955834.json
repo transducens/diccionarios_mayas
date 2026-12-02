@@ -1,0 +1,19 @@
+{
+  "entryWord": "pankʼadal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "derrumbarse, desplomarse, deshondarse",
+  "definitionDialect": "es",
+  "additional_text": "vi (celer)",
+  "examples": [
+    {
+      "example_maya": "Pa(a)n-kʼ-aj-ij aʼ jol-ej",
+      "example_spa": "Se deshondó, se",
+      "dialect": null
+    }
+  ],
+  "uuid": "0e5e2b87-357c-4e8f-8e71-db6227955834"
+}

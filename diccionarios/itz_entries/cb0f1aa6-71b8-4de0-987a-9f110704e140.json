@@ -1,0 +1,19 @@
+{
+  "entryWord": "säʼsäʼätzʼik ukʼabʼ",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estirar y encoger el brazo",
+  "definitionDialect": "Spanish",
+  "additional_text": "frvt (vtr[redup] n1b) (19932/916) rz SÄTZʼ (1), KʼABʼ (2) cfr sätzʼik ukʼabʼ",
+  "examples": [
+    {
+      "example_maya": "K-u-säʼ-säʼätzʼ-ik u-kʼabʼ aʼ winik-ej tuʼux k-u xotʼ-ik aʼ cheʼ et-el aʼ siyeeraj-ej",
+      "example_spa": "El hombre estira y encoge el brazo donde corta el palo con la sierra",
+      "dialect": null
+    }
+  ],
+  "uuid": "cb0f1aa6-71b8-4de0-987a-9f110704e140"
+}

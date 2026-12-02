@@ -1,0 +1,19 @@
+{
+  "entryWord": "chujil pax",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cajón de marimba que da eco a sonido",
+  "definitionDialect": "Spanish",
+  "additional_text": "frnposd (n3a of nva4) rcs CHUJ (1), PÄX (1)",
+  "examples": [
+    {
+      "example_maya": "u-chuj-il in-pax",
+      "example_spa": "los cajones de mi marimba Anteriormente se hacían los cajones de tecomate",
+      "dialect": null
+    }
+  ],
+  "uuid": "3eef8b64-df1d-4f3a-89a2-a3b86d3d43c1"
+}

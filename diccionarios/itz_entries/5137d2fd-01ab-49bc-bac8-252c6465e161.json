@@ -1,0 +1,19 @@
+{
+  "entryWord": "chaʼ (1a)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "chicle",
+  "definitionDialect": "Spanish",
+  "additional_text": "nla (199122357-60) sin chiiklej (1a)",
+  "examples": [
+    {
+      "example_maya": "Bʼay-loʼ u-meyaj-il aʼ chiiklej-ej li k-uy-aal-bʼ-äl xan tiʼij, chaʼ, u-meyaj-il chaʼ",
+      "example_spa": "Así es el trabajo del chicle Y le dicen también el chaʼ, trabajo de cha",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "5137d2fd-01ab-49bc-bac8-252c6465e161"
+}

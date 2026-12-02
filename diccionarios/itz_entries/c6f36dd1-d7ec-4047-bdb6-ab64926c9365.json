@@ -1,0 +1,19 @@
+{
+  "entryWord": "segiir",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "seguir, continuar",
+  "definitionDialect": "Spanish",
+  "additional_text": "(1b) vact",
+  "examples": [
+    {
+      "example_maya": "Ya maʼ segiir-n-aj-ij in-meyaj",
+      "example_spa": "Ya no siguió mi trabajo (199110117)",
+      "dialect": null
+    }
+  ],
+  "uuid": "c6f36dd1-d7ec-4047-bdb6-ab64926c9365"
+}

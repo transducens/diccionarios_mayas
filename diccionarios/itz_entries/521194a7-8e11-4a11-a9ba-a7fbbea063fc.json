@@ -1,0 +1,19 @@
+{
+  "entryWord": "natzäl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pegarse a",
+  "definitionDialect": "es",
+  "additional_text": "vi ʼvi(celer) rz NÄTZ (1)",
+  "examples": [
+    {
+      "example_maya": "Tzʼaj-eʼex aʼ chem Yan u-natz-äl t-u-näkʼ aʼ witz-ej",
+      "example_spa": "Pongan la canoa Tiene que pegarse a la falda del cerro (para poner su carga)",
+      "dialect": "itza"
+    }
+  ],
+  "uuid": "521194a7-8e11-4a11-a9ba-a7fbbea063fc"
+}

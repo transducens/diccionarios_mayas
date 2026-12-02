@@ -1,0 +1,19 @@
+{
+  "entryWord": "ʼichʼiʼkuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "darle asco",
+  "definitionDialect": "Spanish",
+  "additional_text": "caus2",
+  "examples": [
+    {
+      "example_maya": "Aʼ bʼäkʼ-ej tan-u-ʼichʼiʼ- kun-t-ik-en",
+      "example_spa": "La carne me está dando asco",
+      "dialect": null
+    }
+  ],
+  "uuid": "795549b9-e195-4dbb-a073-b1872a371041"
+}

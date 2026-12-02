@@ -1,0 +1,24 @@
+{
+  "entryWord": "waaytal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "volverse brujo",
+  "definitionDialect": "es",
+  "additional_text": "vinco cfr ajwaay, ajwaaytal",
+  "examples": [
+    {
+      "example_maya": "Tan-u-waay-tal aʼ winik-ej",
+      "example_spa": "Está volviéndose brujo el hombre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Waay-aj-ij",
+      "example_spa": "Se convirtió en brujo",
+      "dialect": null
+    }
+  ],
+  "uuid": "555f907a-b653-4dec-b3df-03fe4c1491e2"
+}

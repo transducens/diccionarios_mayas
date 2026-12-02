@@ -1,0 +1,24 @@
+{
+  "entryWord": "pʼak (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tomate Mata cultivada y silvestre",
+  "definitionDialect": "Spanish",
+  "additional_text": "nla Solanaceae Lycopersicon spp, Physalis spp lcs, npf (19927/1626) (19932/326) cfr chuchuʼ-pʼak, ixchuchuʼ-pʼak, ixchujil-pʼak, ixmansaanaj pʼak, ixmejen pʼak, ixnukuch pʼak, ixpäpäj-pʼak, mansaanaj pʼak, mejen pʼak, nukuch pʼak, päpäj-pʼak, pʼakil kʼaax, tʼok-pak, ux-pʼak, yachʼ-pʼak, yächʼ-pʼak",
+  "examples": [
+    {
+      "example_maya": "Yachʼ-al aʼ pʼak-ej",
+      "example_spa": "Está destripado, reventado el tomate",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-teek u-pʼak-ooʼ aj-Josej-ej, laj kim-ij",
+      "example_spa": "Las matas de tomate de José se murieron",
+      "dialect": null
+    }
+  ],
+  "uuid": "85639d74-ace6-4e43-bf25-193b270f76fd"
+}

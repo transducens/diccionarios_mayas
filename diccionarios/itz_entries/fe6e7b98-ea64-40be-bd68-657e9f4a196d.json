@@ -1,0 +1,24 @@
+{
+  "entryWord": "wäläkʼtaʼkuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ponerlo al revés",
+  "definitionDialect": "es",
+  "additional_text": "caus2",
+  "examples": [
+    {
+      "example_maya": "Tan-in-wäläkʼtaʼ-kun-t-ik",
+      "example_spa": "Estoy poniéndolo al revés",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kaʼaj in-wäläkʼtaʼ-kun-t-ej in-nokʼ y-okʼ maʼ in-waay-bʼ-äl",
+      "example_spa": "Voy a ponerme al revés mi ropa para que no me brujeén",
+      "dialect": null
+    }
+  ],
+  "uuid": "fe6e7b98-ea64-40be-bd68-657e9f4a196d"
+}

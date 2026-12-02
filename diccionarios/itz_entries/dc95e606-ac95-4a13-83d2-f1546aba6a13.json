@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼotkʼotak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "golpeándose",
+  "definitionDialect": "Spanish",
+  "additional_text": "adj3 rz BʼOT (1)",
+  "examples": [
+    {
+      "example_maya": "Lukʼ-es aʼ cheʼ natzʼ t-aʼ päkʼ-ej t-u-men jach bʼot-kʼ-otak",
+      "example_spa": "Quita el palo de la pared porque a cada rato se está golpeando",
+      "dialect": null
+    }
+  ],
+  "uuid": "dc95e606-ac95-4a13-83d2-f1546aba6a13"
+}

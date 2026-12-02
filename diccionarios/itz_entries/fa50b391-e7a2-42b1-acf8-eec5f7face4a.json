@@ -1,0 +1,19 @@
+{
+  "entryWord": "säk-cheʼejtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sonreírse de",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptvt (adj & vt) rz CHEʼEJ (1)",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej tan-u-säk=cheʼej-t-ik u-paal",
+      "example_spa": "El hombre está sonriéndose de su hijo",
+      "dialect": null
+    }
+  ],
+  "uuid": "fa50b391-e7a2-42b1-acf8-eec5f7face4a"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "cheʼcheʼep (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mal cortado, mal chapeado, disparejo",
+  "definitionDialect": "Spanish",
+  "additional_text": "adj (redup) rz CHEʼEP (1) cfr cheʼep (1c)",
+  "examples": [
+    {
+      "example_maya": "Cheʼ-cheʼep u-pol aʼ winik-ej",
+      "example_spa": "Está mal cortado el pelo del hombre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Cheʼ-cheʼep u-kʼoʼos-aʼan-il aʼ winik-ej",
+      "example_spa": "El corte de pelo del hombre está malo",
+      "dialect": null
+    }
+  ],
+  "uuid": "50845dac-a057-4862-ae2f-9e20c9d6c710"
+}

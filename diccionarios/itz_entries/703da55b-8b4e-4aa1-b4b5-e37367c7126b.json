@@ -1,0 +1,39 @@
+{
+  "entryWord": "chak (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tal vez",
+  "definitionDialect": "",
+  "additional_text": "adv (19912475) (19799/112b) (197911/1412) (19807/735) cfr miiyaj (1a), uchak sin wal (1a)",
+  "examples": [
+    {
+      "example_maya": "chak maʼ u-bʼet-ik noj ikʼ",
+      "example_spa": "tal vez no haga viento fuerte",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chak sam-al u-tal",
+      "example_spa": "Tal vez mañana viene",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chak (k-)u-tal kaʼ-kaʼat",
+      "example_spa": "Tal vez viene mas tarde",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chak (k-)aw-il-ik bʼaʼal=cheʼ a-tzʼon-oʼ ich aʼ kol-ooʼ-ej",
+      "example_spa": "Tal vez encuentres al animal para que tires dentro de las milpas",
+      "dialect": null
+    },
+    {
+      "example_maya": "Em-en cham-bʼel chak lubʼ-uk-ech",
+      "example_spa": "Baja despacio, por que puedes caerte",
+      "dialect": null
+    }
+  ],
+  "uuid": "703da55b-8b4e-4aa1-b4b5-e37367c7126b"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "pulik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "botarse",
+  "definitionDialect": "",
+  "additional_text": "vr (19911371) (19932/43)",
+  "examples": [
+    {
+      "example_maya": "i tak-u-pul-ik u-bʼaj y-okʼ aʼ winik-ooʼ-ej",
+      "example_spa": "y quería brincar sobre los hombres",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ-kaʼ t-u-pul-aj u-bʼaj ti jaʼ-ej, jum-n-aj-ij «poxoon» tuʼux lubʼij",
+      "example_spa": "Cuando se tiró al agua hizo un gran ruido donde cayó",
+      "dialect": null
+    }
+  ],
+  "uuid": "b4a3e987-061a-4fe5-a06e-3511daa19276"
+}

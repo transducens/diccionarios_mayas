@@ -1,0 +1,29 @@
+{
+  "entryWord": "ajtzʼon",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tirador, cazador",
+  "definitionDialect": "es",
+  "additional_text": "nag cfr ajtzʼoon, tzʼon (1a)",
+  "examples": [
+    {
+      "example_maya": "li aj-tzʼon-ej kaʼ waʼ-l-aj-ij uy- il-aʼ aʼ tuʼux bʼin(-ij) aʼ bʼaʼal=cheʼ-ej",
+      "example_spa": "Y el tirador entonces se paró a ver a dónde se fue el animal (19911539- 41)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kon ke tech aj-tzʼon-ech-ej",
+      "example_spa": "Con que tú eres el tirador (19911597)",
+      "dialect": null
+    },
+    {
+      "example_maya": "aj-tzʼon-ej kaʼ t-u-mutzʼ-aj uy-ich",
+      "example_spa": "el tirador, entonces cerró sus ojos (199115137-138)",
+      "dialect": null
+    }
+  ],
+  "uuid": "85956771-f94a-42dc-b1bd-7f4b11dd5ed2"
+}

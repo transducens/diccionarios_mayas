@@ -1,0 +1,24 @@
+{
+  "entryWord": "niktal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "amontonarse",
+  "definitionDialect": "",
+  "additional_text": "vp rz NIK (1) cfr nikaʼan (b)",
+  "examples": [
+    {
+      "example_maya": "Nik-l-aj-ij aʼ näl-ej",
+      "example_spa": "Se amontonó las mazorcas",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ kaʼ pʼuy-bʼ-i(j) tulakal aʼ cheʼ-ej, jok-i(j) tzʼa(a)p=en=tzʼaap u-nik-tal",
+      "example_spa": "Cuando terminaron de picotear, cortar toda la madera, salieron varias estivas amontonadas (19932/1577)",
+      "dialect": null
+    }
+  ],
+  "uuid": "1bed46bd-69b4-413a-8599-af6cdd470434"
+}

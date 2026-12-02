@@ -1,0 +1,19 @@
+{
+  "entryWord": "jom-kaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "limpio, amplio",
+  "definitionDialect": "es",
+  "additional_text": "cptadj (T & n1) rcs JOM (2), -KABʼ (2) var jon-kaʼ cfr kaʼ (4); jon-kail sin jäwän-kaʼ",
+  "examples": [
+    {
+      "example_maya": "Aʼ chäkan-ej jach jom=kaʼ",
+      "example_spa": "La sabana es muy grande, limpia",
+      "dialect": null
+    }
+  ],
+  "uuid": "fc00e25c-c7c8-417a-8840-cbe6724cc27c"
+}

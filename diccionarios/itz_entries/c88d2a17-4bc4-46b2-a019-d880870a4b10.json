@@ -1,0 +1,24 @@
+{
+  "entryWord": "kuʼ (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "nido",
+  "definitionDialect": "",
+  "additional_text": "nla (197912/1221)",
+  "examples": [
+    {
+      "example_maya": "kuʼ chiichʼ",
+      "example_spa": "nido de pájaro",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-aʼ cheʼ-eʼ yan u-kʼuʼ",
+      "example_spa": "En el árbol tiene su nido",
+      "dialect": null
+    }
+  ],
+  "uuid": "c88d2a17-4bc4-46b2-a019-d880870a4b10"
+}

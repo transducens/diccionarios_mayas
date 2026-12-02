@@ -1,0 +1,24 @@
+{
+  "entryWord": "maʼloʼtal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mejorarse, ponerse bueno",
+  "definitionDialect": "es",
+  "additional_text": "vinco (19912423) (199124123) cfr maʼloʼajaʼan, maʼloʼaʼan",
+  "examples": [
+    {
+      "example_maya": "Uchak u-maʼloʼ-tal",
+      "example_spa": "Tal vez se compone",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ jach maʼloʼ-ak",
+      "example_spa": "No ha quedado bueno",
+      "dialect": null
+    }
+  ],
+  "uuid": "9b3bc495-414a-42f4-8977-cd7d2313466a"
+}

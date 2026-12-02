@@ -1,0 +1,19 @@
+{
+  "entryWord": "tokil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "en la quitada de",
+  "definitionDialect": "es",
+  "additional_text": "ger",
+  "examples": [
+    {
+      "example_maya": "Tan u-tok-il aʼ kʼekʼen-ej",
+      "example_spa": "Están en la quitada del cerdo",
+      "dialect": null
+    }
+  ],
+  "uuid": "59640cd3-fedb-480b-9215-70e11296819c"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼipik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "torcerlo (hilo de algodón)",
+  "definitionDialect": "general",
+  "additional_text": "vtr sin pitzʼik",
+  "examples": [
+    {
+      "example_maya": "Ix-chʼup-ej jach y-ojel u-tzʼip-iʼ aʼ kʼuch-ej",
+      "example_spa": "La mujer sabe bien torcer el hilo",
+      "dialect": null
+    }
+  ],
+  "uuid": "608269e6-d8e7-4407-86e4-add6fc4425b1"
+}

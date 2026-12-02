@@ -1,0 +1,19 @@
+{
+  "entryWord": "pʼuttal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "achibolarse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vp (19932/1481) cfr pʼutbʼaj, pʼutul",
+  "examples": [
+    {
+      "example_maya": "Tan-u-put-tal aʼ luʼum-ej",
+      "example_spa": "Está levantando la tierra",
+      "dialect": null
+    }
+  ],
+  "uuid": "a6805ed4-40c7-4b19-8c49-962d2d0ec284"
+}

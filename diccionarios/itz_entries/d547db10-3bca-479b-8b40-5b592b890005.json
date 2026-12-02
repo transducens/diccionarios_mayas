@@ -1,0 +1,19 @@
+{
+  "entryWord": "jolbʼajkuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ponerlo resbaloso",
+  "definitionDialect": "es",
+  "additional_text": "caus2 ʼpas2 rz JOL (1)",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej t-u-jol-bʼaj-kun-t-aj aʼ bʼej-ej",
+      "example_spa": "El hombre puso resbaloso el camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "d547db10-3bca-479b-8b40-5b592b890005"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "bʼisäbʼäl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "llevarlo",
+  "definitionDialect": "",
+  "additional_text": "pas1 rz BʼIN (2)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-bʼi-sä-bʼ-äl ich(-il) naj",
+      "example_spa": "Lo están llevando dentro de la casa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tulakal aʼ winik-00ʼ jeʼ-laʼ, k-u-bʼel-ooʼ ti meyaj-ej k-u-bʼi-sä-bʼ-äl-ooʼ men u-tzʼul- il",
+      "example_spa": "Todos estos hombres que van a trabajar, son llevados por el patrón (19912220-22)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan=wa(j)-aw-il- ik kaʼ bʼi-sä-bʼ-ij?",
+      "example_spa": "¿Estabas mirándolo acaso cuando lo llevaron? (19932/2133)",
+      "dialect": null
+    }
+  ],
+  "uuid": "37e27de4-37cc-4633-aa15-d32d32a75611"
+}

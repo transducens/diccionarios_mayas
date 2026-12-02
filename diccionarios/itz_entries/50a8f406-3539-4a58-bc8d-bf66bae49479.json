@@ -1,0 +1,24 @@
+{
+  "entryWord": "yaʼlaʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "resto de",
+  "definitionDialect": "general",
+  "additional_text": "n3a",
+  "examples": [
+    {
+      "example_maya": "U-yaʼlaʼ-il aʼ jan-al-ej päj-aj-ij",
+      "example_spa": "El resto de la comida se agrió",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ ti-ki-ʼoom-t-es-aj",
+      "example_spa": "No la hervimos",
+      "dialect": null
+    }
+  ],
+  "uuid": "50a8f406-3539-4a58-bc8d-bf66bae49479"
+}

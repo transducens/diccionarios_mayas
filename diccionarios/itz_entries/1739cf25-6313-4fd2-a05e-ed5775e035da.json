@@ -1,0 +1,24 @@
+{
+  "entryWord": "kuchbil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cargado",
+  "definitionDialect": "Spanish",
+  "additional_text": "part2 (199122255-58) (19932/1862) rz KUCH (1)",
+  "examples": [
+    {
+      "example_maya": "Kuch-bil aʼ kʼoj-aʼan-ej ʼaasta(j) u-kʼoch-ol tuʼux, ya pat-al uy-ok-ol ich kaarroj wa(j) pat-al uy-ok-ol ich abʼyon",
+      "example_spa": "Cargado el enfermo hasta llegar donde ya puede entrar en carro, o puede entrar en avión",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kuch-bil t-in-ta-s-aj",
+      "example_spa": "Cargado lo traje",
+      "dialect": null
+    }
+  ],
+  "uuid": "1739cf25-6313-4fd2-a05e-ed5775e035da"
+}

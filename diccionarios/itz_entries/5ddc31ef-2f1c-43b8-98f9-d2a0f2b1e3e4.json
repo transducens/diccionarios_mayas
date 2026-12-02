@@ -1,0 +1,24 @@
+{
+  "entryWord": "jolol (1)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ahoyarse, hacerse hoyo",
+  "definitionDialect": "es",
+  "additional_text": "vi rz JOL (2) cfr jolkaJal",
+  "examples": [
+    {
+      "example_maya": "Jol-ij in-nokʼ-ej",
+      "example_spa": "Se hizo hoyo en mi ropa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-jol-ol in-xanaʼ",
+      "example_spa": "Se está haciendo hoyo mi zapato",
+      "dialect": null
+    }
+  ],
+  "uuid": "5ddc31ef-2f1c-43b8-98f9-d2a0f2b1e3e4"
+}

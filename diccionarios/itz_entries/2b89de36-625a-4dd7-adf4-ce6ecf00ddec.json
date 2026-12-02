@@ -1,0 +1,19 @@
+{
+  "entryWord": "-e",
+  "entryWordDialect": null,
+  "altEntryWord": "(1)",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tópico",
+  "definitionDialect": "general",
+  "additional_text": "TOP eʼ > ej > e (op) rz Eʼ (1) cfr -eʼ (1a), -ej (2a)",
+  "examples": [
+    {
+      "example_maya": "U-mak aʼ bʼoteeyaj-e u-xetʼ-el bʼäkäl",
+      "example_spa": "La tapa de la botella es un pedazo de olote (19927/ 2347)",
+      "dialect": null
+    }
+  ],
+  "uuid": "2b89de36-625a-4dd7-adf4-ce6ecf00ddec"
+}

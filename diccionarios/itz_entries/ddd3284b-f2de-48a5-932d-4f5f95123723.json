@@ -1,0 +1,34 @@
+{
+  "entryWord": "pʼäxik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "deberlo, fiarlo",
+  "definitionDialect": "",
+  "additional_text": "vtr",
+  "examples": [
+    {
+      "example_maya": "Tan-ki-pʼäx-ik aʼ naj-ej",
+      "example_spa": "Estamos debiendo la casa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ pat-al ki-pʼat-äl tan-ki-pʼäx-ik",
+      "example_spa": "No podemos quedar debiéndolo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-im-pʼäx-ik aj-Jwan",
+      "example_spa": "Estoy debiéndole a Juan",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-im-pʼäx-ik ta=kʼin t-aj-Jwan",
+      "example_spa": "Estoy debiendo dinero a Juan",
+      "dialect": null
+    }
+  ],
+  "uuid": "ddd3284b-f2de-48a5-932d-4f5f95123723"
+}

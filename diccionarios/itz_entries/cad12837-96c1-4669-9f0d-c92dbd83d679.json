@@ -1,0 +1,29 @@
+{
+  "entryWord": "lechaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "colgado",
+  "definitionDialect": "es",
+  "additional_text": "part1 (19927/2239) (19927/2243) (19927/2281)",
+  "examples": [
+    {
+      "example_maya": "Aʼ retraatoj-ej lech-aʼan näkʼ aʼ päkʼ-ej",
+      "example_spa": "El retrato está colgado en la pared",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ koton-ej lech-aʼan t-aʼ jokʼ-o(l)=cheʼ-ej",
+      "example_spa": "La camisa está colgada en el gancho",
+      "dialect": null
+    },
+    {
+      "example_maya": "Uy-it aʼ bʼaʼay-ej takʼ-al ti luʼum, u-taabʼ-ej lech-aʼan",
+      "example_spa": "El matate tiene el fondo pegado al suelo y el cordón está colgado",
+      "dialect": null
+    }
+  ],
+  "uuid": "cad12837-96c1-4669-9f0d-c92dbd83d679"
+}

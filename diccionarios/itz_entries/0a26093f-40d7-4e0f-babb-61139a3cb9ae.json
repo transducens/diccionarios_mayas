@@ -1,0 +1,19 @@
+{
+  "entryWord": "ʼabʼiyonil",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "avión de",
+  "definitionDialect": "Spanish",
+  "additional_text": "n3a",
+  "examples": [
+    {
+      "example_maya": "tuʼux yan u-ʼabʼiyon-il Dʼeeltaj",
+      "example_spa": "donde está el avión de Delta (1992275)",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "0a26093f-40d7-4e0f-babb-61139a3cb9ae"
+}

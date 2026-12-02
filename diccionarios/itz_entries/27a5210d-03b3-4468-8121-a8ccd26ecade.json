@@ -1,0 +1,24 @@
+{
+  "entryWord": "säkʼäʼ (1a)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "caña de maíz, mata de maíz",
+  "definitionDialect": "Spanish",
+  "additional_text": "nla (19932/162) (19932/254)",
+  "examples": [
+    {
+      "example_maya": "in-säkʼäʼ",
+      "example_spa": "mi planta de maíz",
+      "dialect": null
+    },
+    {
+      "example_maya": "jun=pʼe säkʼäʼ",
+      "example_spa": "una caña de maíz",
+      "dialect": null
+    }
+  ],
+  "uuid": "27a5210d-03b3-4468-8121-a8ccd26ecade"
+}

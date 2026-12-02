@@ -1,0 +1,19 @@
+{
+  "entryWord": "xiʼxiʼilbʼaj",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "escalofrío",
+  "definitionDialect": "Spanish",
+  "additional_text": "nvaf (b) rz XIʼIL (1) cfr xiʼxiʼil-keʼel (b)",
+  "examples": [
+    {
+      "example_maya": "u-xiʼ-xiʼil-bʼaj im-pach",
+      "example_spa": "el escalofrío de mi espalda",
+      "dialect": "Itza'/Spanish"
+    }
+  ],
+  "uuid": "49d8c134-3764-42b0-a336-ab213cbc1605"
+}

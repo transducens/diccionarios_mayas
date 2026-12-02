@@ -1,0 +1,19 @@
+{
+  "entryWord": "sipʼalil",
+  "entryWordDialect": "itza",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hinchazón, inflamación",
+  "definitionDialect": "es",
+  "additional_text": "n3b/3d cfr sipʼil (b)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-noj-och-tal u-sipʼ-al-il inw-ok-ej",
+      "example_spa": "Está creciendo la inflamación de mi pie",
+      "dialect": null
+    }
+  ],
+  "uuid": "4df02285-e097-4870-9362-e0aece0f9111"
+}

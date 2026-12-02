@@ -1,0 +1,24 @@
+{
+  "entryWord": "yaachʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "amasarlo, mezclarlo",
+  "definitionDialect": "",
+  "additional_text": "vt Vocal puede acortarse en formas con la base transitiva rz YAACHʼ (2) var yachʼtik",
+  "examples": [
+    {
+      "example_maya": "Yachʼ-t-ej a-säkan-ej",
+      "example_spa": "¡Amasá la masa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-yachʼ-t-ik säkan ich jaʼ tiʼij säkän=saʼ",
+      "example_spa": "Está deshaciendo masa adentro del agua para atole",
+      "dialect": null
+    }
+  ],
+  "uuid": "abbfecd5-e1ff-426c-8b3f-0f1af0520bc9"
+}

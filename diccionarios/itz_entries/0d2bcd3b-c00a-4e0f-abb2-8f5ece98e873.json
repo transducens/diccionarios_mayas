@@ -1,0 +1,19 @@
+{
+  "entryWord": "cheechtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hacerle bulla",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt Vocal larga en todas las formas",
+  "examples": [
+    {
+      "example_maya": "Tan-u-cheech-t-ik uy-itzʼin y-okʼ maʼ uy-okʼ-ol",
+      "example_spa": "Está haciéndole bulla a su hermanito para que no llore",
+      "dialect": null
+    }
+  ],
+  "uuid": "0d2bcd3b-c00a-4e0f-abb2-8f5ece98e873"
+}

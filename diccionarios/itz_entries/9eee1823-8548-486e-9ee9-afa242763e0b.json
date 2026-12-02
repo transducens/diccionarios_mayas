@@ -1,0 +1,29 @@
+{
+  "entryWord": "tzelek (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "de lado",
+  "definitionDialect": "es",
+  "additional_text": "adj1b (19912448-49) (19927/1633j) cfr tzetzelek; tzelek-tzelek",
+  "examples": [
+    {
+      "example_maya": "Jach tzel-ek aʼ luʼum-ej",
+      "example_spa": "Está muy de lado el terreno",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ jach kaʼnal, moʼnok, tzel-ek",
+      "example_spa": "No es muy alto, es pequeño, de lado",
+      "dialect": null
+    },
+    {
+      "example_maya": "chil-aʼan tzel-ek",
+      "example_spa": "acostado de lado",
+      "dialect": null
+    }
+  ],
+  "uuid": "9eee1823-8548-486e-9ee9-afa242763e0b"
+}

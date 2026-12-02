@@ -1,0 +1,19 @@
+{
+  "entryWord": "kiimpesik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "descomponerlo, zafarlo, quebrarlo (hueso)",
+  "definitionDialect": "",
+  "additional_text": "caus1 Sólo de huesos",
+  "examples": [
+    {
+      "example_maya": "T-u-kiim-p-es(-aj) in-kabʼ",
+      "example_spa": "Descompuso mi mano",
+      "dialect": null
+    }
+  ],
+  "uuid": "aa5c9926-10b6-488c-ba01-64360c79cab7"
+}

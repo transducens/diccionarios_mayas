@@ -1,0 +1,29 @@
+{
+  "entryWord": "al ta-kʼin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ganancia",
+  "definitionDialect": "",
+  "additional_text": "frnposd (n1b of cptn) rcs AL (5), TAʼ (2)",
+  "examples": [
+    {
+      "example_maya": "t-u-jokʼ-s-aj uy-al u-ta=kʼin",
+      "example_spa": "Sacó la ganancia de su dinero",
+      "dialect": null
+    },
+    {
+      "example_maya": "uy-al in-takʼin",
+      "example_spa": "mi ganancia",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach yaabʼ uyal ta=kʼin",
+      "example_spa": "Hay mucha ganancia",
+      "dialect": null
+    }
+  ],
+  "uuid": "621f48b0-448a-4320-b5cd-31c7e7f62f79"
+}

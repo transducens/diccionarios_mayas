@@ -1,0 +1,29 @@
+{
+  "entryWord": "naraanjoj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "naranjo, color naranjo",
+  "definitionDialect": "Español",
+  "additional_text": "A, N (Esp naranjo) No usan formas reduplicadas adj",
+  "examples": [
+    {
+      "example_maya": "aʼ juʼum naraanjoj-ej",
+      "example_spa": "el papel naranjo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-naraanjoj juʼum-ej kʼabʼeet ten",
+      "example_spa": "El papel naranjo, lo necesito",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kʼabʼeet ten aj-naraanjoj juʼum",
+      "example_spa": "Necesito papel color naranjo",
+      "dialect": null
+    }
+  ],
+  "uuid": "c2d4c7c1-c7d8-4bde-a6a0-7049323e552c"
+}

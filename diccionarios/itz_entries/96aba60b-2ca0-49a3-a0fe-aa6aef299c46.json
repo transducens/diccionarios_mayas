@@ -1,0 +1,24 @@
+{
+  "entryWord": "suʼsuʼutik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "dar vueltas",
+  "definitionDialect": "",
+  "additional_text": "vr (redup) rz SUT (2) cfr sutik ubʼaj",
+  "examples": [
+    {
+      "example_maya": "Aʼ tzimin-ej tan-u-suʼ-suʼut-ik u-bʼaj et-el u-chok-oj-il aʼ kʼin-ej",
+      "example_spa": "El caballo está dando vueltas por el calor del sol (19932/842)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼel u-kaʼa(j) u-suʼ-suʼut-uʼ u-bʼaj",
+      "example_spa": "Va a dar vueltas (yendo y regresando) (19932/844)",
+      "dialect": null
+    }
+  ],
+  "uuid": "96aba60b-2ca0-49a3-a0fe-aa6aef299c46"
+}

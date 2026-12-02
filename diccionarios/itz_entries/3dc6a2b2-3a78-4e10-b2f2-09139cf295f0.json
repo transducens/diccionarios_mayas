@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼis",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "picado",
+  "definitionDialect": "",
+  "additional_text": "(1a) radj cfr bʼibʼis, bʼisil; bʼis-bʼis",
+  "examples": [
+    {
+      "example_maya": "Jach bʼis in-kum-ej",
+      "example_spa": "Muy picado está mi olla",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tal-es ten aj-bʼis kum-ej",
+      "example_spa": "Tráeme la olla que tiene agujeros",
+      "dialect": null
+    }
+  ],
+  "uuid": "3dc6a2b2-3a78-4e10-b2f2-09139cf295f0"
+}

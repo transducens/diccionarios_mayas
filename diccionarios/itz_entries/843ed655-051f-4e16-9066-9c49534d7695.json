@@ -1,0 +1,34 @@
+{
+  "entryWord": "-loot (c)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "par, par pegado (ej, de frutas, animales)",
+  "definitionDialect": "",
+  "additional_text": "cln rz LOT (1) cfr lot (1c), ʼox-loot",
+  "examples": [
+    {
+      "example_maya": "T-in-män-aj jun=loot pʼak",
+      "example_spa": "Compré un par de tomates",
+      "dialect": null
+    },
+    {
+      "example_maya": "jun=loot xanaʼ",
+      "example_spa": "un par de zapatos",
+      "dialect": null
+    },
+    {
+      "example_maya": "jun=lo(o)t ʼoop",
+      "example_spa": "un par de anonas (19933/413)",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-ta-s-aj jun=loot cheʼ",
+      "example_spa": "Trajo un par de palos (19932/286)",
+      "dialect": null
+    }
+  ],
+  "uuid": "843ed655-051f-4e16-9066-9c49534d7695"
+}

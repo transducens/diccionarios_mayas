@@ -1,0 +1,24 @@
+{
+  "entryWord": "muustik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sacudirlo",
+  "definitionDialect": "",
+  "additional_text": "vt Vocal puede acortarse en formas con la base transitiva var mustik sin puustik",
+  "examples": [
+    {
+      "example_maya": "Pʼät-äʼ aʼ paal-ej Tak u-mu(u)s-t-ik aʼ kʼan=cheʼ-ej",
+      "example_spa": "Deja el niño Quiere sacudir el asiento",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-muus-t-aj u-nokʼ et-el u-sepiiyoj",
+      "example_spa": "Sacudió su ropa con su cepillo",
+      "dialect": null
+    }
+  ],
+  "uuid": "736a1e15-0bb9-4fda-a91b-05b780dfe0c3"
+}

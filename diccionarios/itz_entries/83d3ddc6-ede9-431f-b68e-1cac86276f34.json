@@ -1,0 +1,19 @@
+{
+  "entryWord": "noykintik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "dejarlo fino (ej, tierra)",
+  "definitionDialect": "Español",
+  "additional_text": "caus2",
+  "examples": [
+    {
+      "example_maya": "Tan-u-noy-kin-t-ik aʼ luʼum-ej",
+      "example_spa": "Está dejando la tierra fina",
+      "dialect": null
+    }
+  ],
+  "uuid": "83d3ddc6-ede9-431f-b68e-1cac86276f34"
+}

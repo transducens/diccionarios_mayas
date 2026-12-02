@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼaʼ-teʼ (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "remo, canalete",
+  "definitionDialect": "es",
+  "additional_text": "cptnval (X & N) rcs BʼAʼ- (1), -TEʼ (1)",
+  "examples": [
+    {
+      "example_maya": "bʼaʼ=teʼ u-tiʼ-aʼal chem",
+      "example_spa": "remo de la canoa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Im-bʼaʼ=teʼ t-u-kaʼan-s-aj-en",
+      "example_spa": "Mi remo me cansó",
+      "dialect": null
+    }
+  ],
+  "uuid": "4e3d94ba-b666-4fc8-a085-edb13e7ecc13"
+}

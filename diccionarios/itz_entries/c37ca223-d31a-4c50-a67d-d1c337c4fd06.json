@@ -1,0 +1,29 @@
+{
+  "entryWord": "et",
+  "entryWordDialect": "1a",
+  "altEntryWord": "ET",
+  "altEntryWordDialect": "1",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "con",
+  "definitionDialect": "",
+  "additional_text": "Pt con cfr ete ff, tawetel, tikiwetel, tinwetel, tuyetel, yetel; ajʼet-käj-tal, bʼaʼax etel, bʼaʼax yetel, bʼutʼbʼil lukʼ etel suʼuk, choʼik etel nokʼ, chʼejtik etel ukoj, et-chʼibʼal, etel akʼäʼ ff, ixʼet-käjtal, jantik maʼ etel waj, jatzʼ etel unej, kabʼejij etel akʼäʼ, ket etel, ket tuyetel, kum etel umachil, maax etel, tul etel graanoj, yan etel, yan yetel prep (1991161) (19911654-55) (19911874-76) cfr etel, yetel; et-käjtal ff",
+  "examples": [
+    {
+      "example_maya": "T-u-tzik-bʼal-t-aj ten jun=tuul inw-et-meyaj",
+      "example_spa": "Me contó uno de mis compañeros de trabajo",
+      "dialect": null
+    },
+    {
+      "example_maya": "kil-u-tal aʼ winik, tun-man u-käx-än-t-ej et u-tzʼon-ej",
+      "example_spa": "cuando viene el hombre que lo anda buscando con su escopeta",
+      "dialect": null
+    },
+    {
+      "example_maya": "i aʼ kʼuch jeʼ-loʼ, k-u-sut ʼalaambʼrej-il et u-kʼiʼix-el",
+      "example_spa": "y el hilo ese, se convierte en alambre con sus espinas",
+      "dialect": null
+    }
+  ],
+  "uuid": "c37ca223-d31a-4c50-a67d-d1c337c4fd06"
+}

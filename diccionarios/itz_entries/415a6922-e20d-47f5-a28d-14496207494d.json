@@ -1,0 +1,49 @@
+{
+  "entryWord": "kaʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ir, irse",
+  "definitionDialect": "es",
+  "additional_text": "(1a) vi, aux cfr bʼaʼax ukʼaʼaj (a), bʼaʼax ukʼaʼaj (b), bʼel ukaʼaj (a), bʼel ukaʼaj (b), bʼel-ʼukaʼaj (a), bʼel-ukaʼaj (b), maʼan bʼaʼax ukʼaʼaj",
+  "examples": [
+    {
+      "example_maya": "Keʼel-en i bel=ʼin-kaʼaj ti chok-o(j)-tal",
+      "example_spa": "Tengo frío y me voy a calentar",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-tech bʼel=ʼa-kaʼaj a-jel=bʼet-ej",
+      "example_spa": "Y tú lo vas hacer de nuevo",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-kaʼaj ti kim-il, jach tubʼ-al u-koj-aʼan-il",
+      "example_spa": "Va a morir, está muy grave su enfermedad",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaʼax u-kaʼaj t-a-jun-al yan-ech?",
+      "example_spa": "¿Por qué estás así solo?",
+      "dialect": null
+    },
+    {
+      "example_maya": "bʼel in-kaaj inw-il-aʼ wa pat-al in-jokʼ-s-ik",
+      "example_spa": "me voy a ver si es possible que yo lo saque (1991113-14)",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-kaʼaj ti tʼan, aj-Fernaandʼoj Tesukun",
+      "example_spa": "Fernando Tesucún va a hablar (199221)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ti kaj-ej bʼel in-kaʼaj",
+      "example_spa": "Al pueblo me voy (197910/171)",
+      "dialect": null
+    }
+  ],
+  "uuid": "415a6922-e20d-47f5-a28d-14496207494d"
+}

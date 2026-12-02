@@ -1,0 +1,24 @@
+{
+  "entryWord": "jomik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ahoyarlo, hacerle hoyo grande",
+  "definitionDialect": "es",
+  "additional_text": "vtr rz JOM (2) cfr jomkʼesik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-jom-ik u-kum-ej",
+      "example_spa": "Está haciéndole hoyo a su olla",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼwinik-ej t-u-jom-aj u-päkʼ-il uy-otoch",
+      "example_spa": "El hombre tiró la pared de su casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "78e4300b-2e7f-4cb5-835b-c7405894421e"
+}

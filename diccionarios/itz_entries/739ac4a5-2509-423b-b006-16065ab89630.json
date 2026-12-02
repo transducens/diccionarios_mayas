@@ -1,0 +1,19 @@
+{
+  "entryWord": "yan dʼiiyes jaabʼ uchuk",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hace diez años que sucedió",
+  "definitionDialect": "es",
+  "additional_text": "frvi (fradv[exist num n1] vi) rcs YAAN (1), UCH (2)",
+  "examples": [
+    {
+      "example_maya": "Yan dʼies jaabʼ uch-uk aʼ kim-il-ooʼ-ej",
+      "example_spa": "Hace diez años que sucedió la muerte",
+      "dialect": null
+    }
+  ],
+  "uuid": "739ac4a5-2509-423b-b006-16065ab89630"
+}

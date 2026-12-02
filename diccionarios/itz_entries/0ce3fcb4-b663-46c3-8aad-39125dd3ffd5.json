@@ -1,0 +1,19 @@
+{
+  "entryWord": "tʼaʼjam (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "callo",
+  "definitionDialect": "Spanish",
+  "additional_text": "nla",
+  "examples": [
+    {
+      "example_maya": "Noj-och u-tʼaʼjam inw-ok t-u-jokʼ-s-aj in-xanaʼ-ej",
+      "example_spa": "Grande es el cayo de mi pie que me sacó el zapato",
+      "dialect": null
+    }
+  ],
+  "uuid": "0ce3fcb4-b663-46c3-8aad-39125dd3ffd5"
+}

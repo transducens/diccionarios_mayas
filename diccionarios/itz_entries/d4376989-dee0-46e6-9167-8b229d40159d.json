@@ -1,0 +1,34 @@
+{
+  "entryWord": "tiʼ (2a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "en, a, para, de",
+  "definitionDialect": "",
+  "additional_text": "prep (19932/ 1741) (19932/1746) tiʼ > ti (op) Contracciones con pronombres del Juego A, con el determinativo aʼ, con aj- y con ix- vars t- (2), ti (2) cfr atiʼaʼal, atiʼaʼaleʼex, intiʼal, intiʼaʼal, kitiʼaʼal, kitiʼaʼaleʼex, t- (2), tajunal, tawetel, taʼ (1), ti (2), tikiwetel, tinjunal, tinwetel, tiʼaʼal, tubʼalaʼaʼn, tubʼaakʼ, tuchawakil, tuchiʼ, tujajil ff, tukuuch, tukuuchil, tulaakʼ, tumen, tuniʼ, tupach, tuseebʼal, tutojil, tutzeel, tutzʼok, tuyetel ff, utiʼaʼal, utiʼaʼalooʼ; aʼkʼaʼ-tiʼ -ej, bʼaʼax-tiʼaʼal, dʼeesdʼej bʼajeʼlaʼ tuchumuk mes, kaʼ-tiʼ -ej, kiʼ tuyich, tukaʼ-pach ff, tulaakʼ kaj, tulaakʼ pak, tʼan kʼas tupach, yaj tuyool",
+  "examples": [
+    {
+      "example_maya": "tiʼ bej",
+      "example_spa": "en el camino",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-im-män-aj xanaʼ tiʼ tech",
+      "example_spa": "Compré zapatos para ti",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tiʼ tech t-in-täkaʼ-t-aj aʼ juʼum-ej",
+      "example_spa": "A tí te mandé la carta",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tal-een ti Peten",
+      "example_spa": "Vine de Flores",
+      "dialect": null
+    }
+  ],
+  "uuid": "d4376989-dee0-46e6-9167-8b229d40159d"
+}

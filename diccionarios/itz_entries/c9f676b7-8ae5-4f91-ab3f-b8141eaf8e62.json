@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼutzʼul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ahumarse",
+  "definitionDialect": "es",
+  "additional_text": "vir",
+  "examples": [
+    {
+      "example_maya": "Tan-u-bʼutzʼ-ul in-waj-ej",
+      "example_spa": "Mi tortilla está ahumándose, quemándose",
+      "dialect": null
+    }
+  ],
+  "uuid": "c9f676b7-8ae5-4f91-ab3f-b8141eaf8e62"
+}

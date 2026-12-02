@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼuxik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "morderlo, masticarlo (sin comerlo)",
+  "definitionDialect": "",
+  "additional_text": "vtr sin chiïk (2)",
+  "examples": [
+    {
+      "example_maya": "Aʼ paal-ej tan-u-laj=kʼux-ik u-niʼ aʼ jaʼas-ej",
+      "example_spa": "El niño está mordiendo toda la punta del plátano",
+      "dialect": null
+    }
+  ],
+  "uuid": "acbb94a2-f37a-4258-9ced-d137a49f339b"
+}

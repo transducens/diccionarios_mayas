@@ -1,0 +1,34 @@
+{
+  "entryWord": "siybʼil (b)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "regalado",
+  "definitionDialect": "Spanish",
+  "additional_text": "part2 (1991419) (197912/172a) siybʼil > sibʼil (obl) var sibʼil (b) cfr siyik, siʼbʼil (b)",
+  "examples": [
+    {
+      "example_maya": "aʼ si(y)-bʼil-ej",
+      "example_spa": "lo que está regalado",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-tzʼa(j) ten si(y)-bʼil",
+      "example_spa": "Me dió gratis",
+      "dialect": null
+    },
+    {
+      "example_maya": "Si(y)-bʼil t-u-bʼet-aj ten",
+      "example_spa": "Regalado me lo hizo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Si(y)-bʼil ten men aʼ winik-ej",
+      "example_spa": "Regalado me lo dio el hombre",
+      "dialect": null
+    }
+  ],
+  "uuid": "c6cea732-aa05-4e5f-bb9a-50bf70e82110"
+}

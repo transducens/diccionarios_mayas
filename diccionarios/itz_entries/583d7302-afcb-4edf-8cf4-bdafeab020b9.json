@@ -1,0 +1,29 @@
+{
+  "entryWord": "mooldʼej (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "molde",
+  "definitionDialect": "",
+  "additional_text": "nla (199122299-302) (199122307-09) (199122310-13)",
+  "examples": [
+    {
+      "example_maya": "Yan mooldʼej, tuʼux k-uy-utz-kin-t-ik-ooʼ (ya) k-u-jokʼ-ol-ej, markeetaj",
+      "example_spa": "Hay moldes donde componen, ya cuando sale, es marqueta",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yaʼ kil u-siis-tal-ej k-u-chʼiʼ-ik-ooʼ aʼ mooldʼej-ej, k-u-men-t-ik-ooʼ markeetaj",
+      "example_spa": "Ya cuando se enfría, agarran el molde, hacen marquetas",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-bʼon-ik-ooʼ yaabʼ, jabʼon ich aʼ mooldʼej-ej y-okʼ maʼ u-takʼ-äl t-u-men täʼ-täkʼ-ki(j)",
+      "example_spa": "Echan mucho jabón en el molde para que no se pegue, porque es muy pegajoso",
+      "dialect": null
+    }
+  ],
+  "uuid": "583d7302-afcb-4edf-8cf4-bdafeab020b9"
+}

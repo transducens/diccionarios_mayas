@@ -1,0 +1,34 @@
+{
+  "entryWord": "sut (2a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "regresar, volver",
+  "definitionDialect": "es",
+  "additional_text": "ap cfr ajsut (2), ixsut (2), suut; ajsut-ʼikʼ, ixsut-kʼin, kaʼ-sut, sut puutzʼil, sut-kʼin, sut-ʼikʼ",
+  "examples": [
+    {
+      "example_maya": "Ya maʼ ti kaʼ-sut-n-aj-ij uy-il-aʼ-ooʼ",
+      "example_spa": "Ya no volvieron a verla (1991354)",
+      "dialect": null
+    },
+    {
+      "example_maya": "t-u-men jach k-u-sut puuroj lukʼ-il",
+      "example_spa": "porque se vuelve puro lodo",
+      "dialect": null
+    },
+    {
+      "example_maya": "I kaʼ sut-n-aj-ij, ya ti bʼaʼal=cheʼ-i(l) xan",
+      "example_spa": "Y se volvió ya un animal también (199113108)",
+      "dialect": null
+    },
+    {
+      "example_maya": "ya kim-en i maʼ pat-aj-ij, u-sut, t-uy-ool",
+      "example_spa": "ya estaba muerto y no pudo volver en si (1992178-79)",
+      "dialect": null
+    }
+  ],
+  "uuid": "1f602b13-614c-405a-a0bf-8936b0d2791b"
+}

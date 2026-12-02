@@ -1,0 +1,19 @@
+{
+  "entryWord": "saak (1b)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "reflejar, dar reflejo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vact saak > sak (op) cfr ajsaak, ixsaak",
+  "examples": [
+    {
+      "example_maya": "Tan-u-saak aʼ jaʼ-ej",
+      "example_spa": "Está reflejando, dando reflejo el agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "283a97b9-3043-4152-8501-fbcc68c18004"
+}

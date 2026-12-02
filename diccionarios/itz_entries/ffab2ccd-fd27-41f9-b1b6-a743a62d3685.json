@@ -1,0 +1,29 @@
+{
+  "entryWord": "ʼak-tun",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "caverna, cueva",
+  "definitionDialect": "",
+  "additional_text": "cptnla (N & N) rcs ʼAAK (1)?, TUN (3)",
+  "examples": [
+    {
+      "example_maya": "i t-u-chun aʼ witz-ej, yan jun=pʼeel noj ʼak=tun, bʼay u-jol jun=kuul naj-ej",
+      "example_spa": "Y en el tronco del cerro había una gran cueva, como la puerta de una casa (19911555-57)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ ʼak=tun jeʼ-laʼ-ej waʼyeʼ ok(-ij) aʼ bʼaʼal=cheʼ-ej",
+      "example_spa": "La cueva esta, aquí entró el animal (19911563-64)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ ʼak=tun-ej sas-il u-jol, chik-aʼan kooch ich-il",
+      "example_spa": "La cueva, está clara su entrada, se ve ancho por dentro (19911566-68)",
+      "dialect": null
+    }
+  ],
+  "uuid": "ffab2ccd-fd27-41f9-b1b6-a743a62d3685"
+}

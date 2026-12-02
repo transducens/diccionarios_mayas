@@ -1,0 +1,44 @@
+{
+  "entryWord": "chumuk (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "en el centro de, entre medio",
+  "definitionDialect": "es",
+  "additional_text": "prep, nr rz CHUʼM (1) cfr chumuk kʼin ff",
+  "examples": [
+    {
+      "example_maya": "chum-uk kaj",
+      "example_spa": "en el centro del pueblo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chum-uk yan",
+      "example_spa": "Está entre medio",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chum-uk aʼ tun-ich-ooʼ yan-ej",
+      "example_spa": "Está en medio de las piedras",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pʼis-iʼ ten aʼ cheʼ-ej i xotʼ-oʼ ten chum-uk",
+      "example_spa": "Mídeme el palo y cortámelo en medio",
+      "dialect": null
+    },
+    {
+      "example_maya": "Koʼox ki-xotʼ-oʼ chum-uk aʼ sum-ej",
+      "example_spa": "Vamos a cortar el lazo en el centro",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-chʼäk-aj chum-uk uy-al in-kʼabʼ",
+      "example_spa": "Corté mi dedo por mitad",
+      "dialect": null
+    }
+  ],
+  "uuid": "92009773-8daf-4fe7-a985-0cb75fce2447"
+}

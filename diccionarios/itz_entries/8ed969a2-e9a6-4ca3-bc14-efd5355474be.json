@@ -1,0 +1,19 @@
+{
+  "entryWord": "nätzik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pegarlo",
+  "definitionDialect": "general",
+  "additional_text": "vtr",
+  "examples": [
+    {
+      "example_maya": "Maʼ a-nätz-ik aʼ sum t-aʼ cheʼ-ej t-u-men pat-al in-xotʼ-ik",
+      "example_spa": "No pegues el lazo al palo porque lo puedo cortar",
+      "dialect": null
+    }
+  ],
+  "uuid": "8ed969a2-e9a6-4ca3-bc14-efd5355474be"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "jäl (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "enfriada",
+  "definitionDialect": "Spanish",
+  "additional_text": "nval",
+  "examples": [
+    {
+      "example_maya": "u-jäl aʼ jaʼ-ej",
+      "example_spa": "la enfriada del agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "81f411d5-a6bb-4056-86e8-b3536eae39ff"
+}

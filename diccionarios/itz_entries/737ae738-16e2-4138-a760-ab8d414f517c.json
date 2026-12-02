@@ -1,0 +1,24 @@
+{
+  "entryWord": "käxäntik",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": "käxtik",
+  "altEntryWordDialect": "Itzaʼ",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "buscarlo, encontrarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt",
+  "examples": [
+    {
+      "example_maya": "bʼel in-kaʼaj in-käx-än-t-ej u-laakʼ inw-etʼok",
+      "example_spa": "me voy a buscar otro compañero (1991119)",
+      "dialect": null
+    },
+    {
+      "example_maya": "t-u-käx-än-t-aj u-xotʼ-ol cheʼ",
+      "example_spa": "buscó un pedacito de palo (1992131)",
+      "dialect": null
+    }
+  ],
+  "uuid": "737ae738-16e2-4138-a760-ab8d414f517c"
+}

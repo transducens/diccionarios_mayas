@@ -1,0 +1,39 @@
+{
+  "entryWord": "ʼox-pʼeel kʼin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tres días, hace tres días, pasado mañana",
+  "definitionDialect": "",
+  "additional_text": "frn, fradv (num & cln n1) cfr ich ʼox-pʼeel kʼin, yan ʼox-pʼeel kʼin",
+  "examples": [
+    {
+      "example_maya": "ʼOx=pʼe kʼin yan-ak u-paal ix-Mariiya(j)",
+      "example_spa": "Hace tres días que tuvo su hijo doña María",
+      "dialect": null
+    },
+    {
+      "example_maya": "(Yan) ʼox=pʼe kʼin xik-en ti kaj",
+      "example_spa": "Hace tres días que fui al pueblo",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-kʼoch-ol ʼox=pʼe kʼin-ej k-in-jokʼol ti xiʼm-al",
+      "example_spa": "Cada tres días, salgo a pasear",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ich ʼox=pʼe kʼin im-bʼel",
+      "example_spa": "Dentro de tres días me voy",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-ʼox=pʼe kʼin-ej",
+      "example_spa": "Entre tres días, en el tercer día (199110121)",
+      "dialect": null
+    }
+  ],
+  "uuid": "d1647693-f788-4481-b342-c1acce79ec58"
+}

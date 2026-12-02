@@ -1,0 +1,34 @@
+{
+  "entryWord": "nokʼ (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ropa, trapo, vestido, traje, tela",
+  "definitionDialect": "es",
+  "additional_text": "nla (199113132) (19912231-37) (199122165-67) cfr ajchuy-nokʼ, ajkʼakʼ-nokʼ, ajkʼaakʼ-nokʼ, ajtatzʼ-nokʼ, ajtätzʼ-nokʼ, choʼik etel nokʼ, chʼot-nokʼ, ixchuy-nokʼ, ixtatzʼ-nokʼ, ixtätzʼ-nokʼ, jaʼ-nokʼ, jäy-nokʼ, jupik unokʼ, kuuchil unokʼ, kʼakʼ-nokʼ, kʼaakʼ-nokʼ, kʼubʼ-nokʼ, lukʼsik unokʼ, pak-nokʼ, päk-nokʼ, pʼoʼ-nokʼ, tatzʼ-nok, tätzʼ-nok, tzʼik unokʼ, wäl-nokʼ",
+  "examples": [
+    {
+      "example_maya": "bʼel=ʼin-kaʼa(j) in-jel-eʼ in-nokʼ",
+      "example_spa": "me voy a cambiar de ropa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼ t-u-kuch-aj aʼ uʼ-nokʼ",
+      "example_spa": "Entonces cargó su maleta",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-bʼi-s-äbʼ-äl tuulakal aʼ bʼaʼax kʼabʼeet-ooʼ tiʼij-ej, nokʼ, xanaʼ, jan-al, tzʼak, tuulakal aʼ bʼaʼax kʼabʼeet tiʼij mak ich kʼaax-ej",
+      "example_spa": "Llevan todas las cosas que ellos necesitan, ropa, zapatos, comida, medicina, todas las cosas que necesita la gente en la montaña",
+      "dialect": null
+    },
+    {
+      "example_maya": "Laʼaytiʼ k-u-(bʼe)l u-chäk-äʼ, tulakal u-jan-al aʼ winik-ooʼ-ej, (u-)pʼoʼ-oʼ u-nokʼ",
+      "example_spa": "Ella va a cocinar toda la comida de los hombres, a lavar su ropa",
+      "dialect": null
+    }
+  ],
+  "uuid": "898c928e-f38e-407f-8b00-2b47d320e1d8"
+}

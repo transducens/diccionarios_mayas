@@ -1,0 +1,29 @@
+{
+  "entryWord": "kuxaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "vivo",
+  "definitionDialect": "es",
+  "additional_text": "part1",
+  "examples": [
+    {
+      "example_maya": "Laʼayliʼ kux-aʼan toj",
+      "example_spa": "Todavía está vivo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼtun-kʼaJ-al tech ke(j), kux-aʼan-ech-ej tzik-bal-n-aj-oʼon",
+      "example_spa": "No te aquerdas que cuando estabas viva placticamos (19911796-98)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Sas-aj-ij kux-aʼan in-wakax-ej",
+      "example_spa": "Amaneció viva mi vaca (19807/25)",
+      "dialect": null
+    }
+  ],
+  "uuid": "26066211-6170-4c14-8ba7-f0059a661313"
+}

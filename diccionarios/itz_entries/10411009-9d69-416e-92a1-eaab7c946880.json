@@ -1,0 +1,29 @@
+{
+  "entryWord": "-ul (1)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estatus intransitivo incompletivo",
+  "definitionDialect": "Español",
+  "additional_text": "Ell -Vl suf",
+  "examples": [
+    {
+      "example_maya": "Maʼ tan-u-lubʼ-ul Ya lech-kʼ-aj-ij",
+      "example_spa": "Ya no cae Se trabó (19927/2635)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Αʼ paal-ej tan-u-jupʼ-ul",
+      "example_spa": "Se está punzando el niño (19927/ 2645)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-tutzʼ-ul aʼ chem-ej",
+      "example_spa": "La canoa está saliéndose (de la playa) (19927/275)",
+      "dialect": null
+    }
+  ],
+  "uuid": "10411009-9d69-416e-92a1-eaab7c946880"
+}

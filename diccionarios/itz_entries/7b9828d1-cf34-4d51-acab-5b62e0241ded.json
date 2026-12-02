@@ -1,0 +1,19 @@
+{
+  "entryWord": "ʼiindʼiyoj (1a)",
+  "entryWordDialect": "itza",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "indígena, indio",
+  "definitionDialect": "es",
+  "additional_text": "nla",
+  "examples": [
+    {
+      "example_maya": "Laʼaytiʼ ʼiindʼiyoj-ooʼ",
+      "example_spa": "Ellos son indígenas",
+      "dialect": "itza"
+    }
+  ],
+  "uuid": "7b9828d1-cf34-4d51-acab-5b62e0241ded"
+}

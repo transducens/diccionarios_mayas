@@ -1,0 +1,19 @@
+{
+  "entryWord": "mumuulnak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "amontonado",
+  "definitionDialect": "general",
+  "additional_text": "part4 mumuulnak > mumulnak (op) rz MUUL (1)",
+  "examples": [
+    {
+      "example_maya": "Mu-mu(u)l-nak aʼ sinik-ej",
+      "example_spa": "Están amontonándose las hormigas",
+      "dialect": null
+    }
+  ],
+  "uuid": "027e7051-4b4e-4eed-a134-f033afeb5f58"
+}

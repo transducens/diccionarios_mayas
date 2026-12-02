@@ -1,0 +1,29 @@
+{
+  "entryWord": "koʼten",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ven!",
+  "definitionDialect": "",
+  "additional_text": "vi (imp) (1992267-68) Irregular cfr tal (1a) sin koʼon",
+  "examples": [
+    {
+      "example_maya": "Kot-en wayej t-u-seeb-al!",
+      "example_spa": "¡Ven acá pronto!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Koʼon!",
+      "example_spa": "¡Ven!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Koʼt-en waʼyej!",
+      "example_spa": "¡Ven aquí!",
+      "dialect": null
+    }
+  ],
+  "uuid": "5eb3a433-48b2-4d77-a3ba-b5444f324989"
+}

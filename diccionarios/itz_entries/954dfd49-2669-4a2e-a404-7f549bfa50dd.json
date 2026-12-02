@@ -1,0 +1,24 @@
+{
+  "entryWord": "ajchuluʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "agua de lluvia",
+  "definitionDialect": "Spanish",
+  "additional_text": "nadj2dii rz CHUL (1)",
+  "examples": [
+    {
+      "example_maya": "In-kʼaʼt-ij aj-chul-uʼ-ej",
+      "example_spa": "Quiero el agua de lluvia",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kʼaʼt-ij aʼ jaʼ aj-chul-uʼ-ej",
+      "example_spa": "Quiero el agua de lluvia",
+      "dialect": null
+    }
+  ],
+  "uuid": "954dfd49-2669-4a2e-a404-7f549bfa50dd"
+}

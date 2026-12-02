@@ -1,0 +1,19 @@
+{
+  "entryWord": "mansaanaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "manzana (16 cuerdas)",
+  "definitionDialect": "general",
+  "additional_text": "(1a) nla (19912025-28)",
+  "examples": [
+    {
+      "example_maya": "Aʼ tuʼux k-u-chik-p-aJ-al aʼ luʼum maʼloʼ-ej k-u-pʼis-ik mak bʼoon, mansaanaj u-kʼaʼt-ij mak u-bʼet-ej",
+      "example_spa": "Donde aparezca la tierra buena, mide uno cuantas manzanas quiere uno hacer 1 cuerda = 25 varas quadradas",
+      "dialect": null
+    }
+  ],
+  "uuid": "036e8bbb-06bf-47af-939e-76d573eb8a85"
+}

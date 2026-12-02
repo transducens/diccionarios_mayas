@@ -1,0 +1,24 @@
+{
+  "entryWord": "ʼoʼopʼkij",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tostado, seco",
+  "definitionDialect": "Spanish",
+  "additional_text": "adj2 Puede tener sentido de alta intensidad rz ʼOPʼ (1) cfr ʼopʼ (1a)",
+  "examples": [
+    {
+      "example_maya": "Maʼ a-chich=mäch-ik t-u-men ʼoʼ-opʼ-kij-ooʼ",
+      "example_spa": "No lo agarrés duro porque están bien tostados",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kʼaʼt-ij, ʼoʼ-opʼ-kij in-waj-ej",
+      "example_spa": "Quiero bien tostada mi tortilla",
+      "dialect": null
+    }
+  ],
+  "uuid": "1f65e056-464d-486a-a5df-f4054105c096"
+}

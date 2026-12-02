@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼiltik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pelarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt rz TZʼIIL (1) cfr tzʼiiltik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tzʼil-t-ik u-jool aʼ winik-ej",
+      "example_spa": "Está sacando su mecapal el hombre (19932/1134)",
+      "dialect": null
+    }
+  ],
+  "uuid": "7153b2a7-5f8d-4b8e-aed2-f2d4c4c25823"
+}

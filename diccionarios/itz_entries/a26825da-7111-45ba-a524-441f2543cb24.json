@@ -1,0 +1,19 @@
+{
+  "entryWord": "juʼumil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "papelería, documentos, libro de actas",
+  "definitionDialect": "general",
+  "additional_text": "n3a, n3c, n3d (1991947) 0",
+  "examples": [
+    {
+      "example_maya": "t-u-men bel u-kaʼaj ti tziibʼ-(b)-il, u-juʼum-il",
+      "example_spa": "porque van a escribir en el libro (de actas)",
+      "dialect": null
+    }
+  ],
+  "uuid": "a26825da-7111-45ba-a524-441f2543cb24"
+}

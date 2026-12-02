@@ -1,0 +1,19 @@
+{
+  "entryWord": "kettal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aplanarse, emparejarse",
+  "definitionDialect": "",
+  "additional_text": "vinco",
+  "examples": [
+    {
+      "example_maya": "Tan-u-ket-tal",
+      "example_spa": "Está emparejándose",
+      "dialect": null
+    }
+  ],
+  "uuid": "5e97f60e-003d-428f-a188-a051d39b68b6"
+}

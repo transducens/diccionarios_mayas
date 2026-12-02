@@ -1,0 +1,24 @@
+{
+  "entryWord": "kikiʼ-tʼäntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "consolarlo, hablarle con palabras amorosas, hablarle con cariño",
+  "definitionDialect": "",
+  "additional_text": "cptvt (adv[redup] & ap) rcs KIʼ (1), TʼÄN (1) cfr kikiʼ-tänik",
+  "examples": [
+    {
+      "example_maya": "Ki-kiʼ=tän-t-ej!",
+      "example_spa": "¡Consolalo!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Xen a-kiʼ-kiʼ=tʼän-t-ej!",
+      "example_spa": "¡Vete a consolarlo!",
+      "dialect": null
+    }
+  ],
+  "uuid": "c30579ce-fc4f-414d-8532-255863cc288f"
+}

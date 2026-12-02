@@ -1,0 +1,49 @@
+{
+  "entryWord": "kiʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "bueno, sabroso",
+  "definitionDialect": "",
+  "additional_text": "(1a) radj cfr kikiʼ, kikiʼ (a); baʼax maʼ kiʼ, kiʼ-kiʼ (b), kiʼ-ich ff, maʼ-kiʼ, maʼ-kiil",
+  "examples": [
+    {
+      "example_maya": "Jach kiʼ t-uy-ich",
+      "example_spa": "Le gusta, es bueno para su vista",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach kiʼ t-u-chiʼ",
+      "example_spa": "Muy sabroso a la boca",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach maʼkiʼ inw-ool",
+      "example_spa": "Estoy muy triste",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kiʼ uy-ool",
+      "example_spa": "Está de acuerdo, contento",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-uy-al-ik ke(j) maʼ kiʼ t-uy-ich aʼ baʼax k-u-men-b-el tiïj-ej",
+      "example_spa": "Está diciendo que no le gusta las cosas que le están haciendo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼkiʼkʼaʼas=chiʼ",
+      "example_spa": "No es buena fruta",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach maʼkiʼ",
+      "example_spa": "No sirve, malvado",
+      "dialect": null
+    }
+  ],
+  "uuid": "17fd5a0d-ccb9-40e2-bcfa-c45b4be3a7e2"
+}

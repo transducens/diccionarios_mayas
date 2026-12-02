@@ -1,0 +1,24 @@
+{
+  "entryWord": "koseechaj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cosecha, tiempo de cosecha",
+  "definitionDialect": "",
+  "additional_text": "nla cfr kosechaar (1a)",
+  "examples": [
+    {
+      "example_maya": "Kʼoch-ij u-kin-il koseechaj",
+      "example_spa": "Llegó el tiempo de la cosecha",
+      "dialect": null
+    },
+    {
+      "example_maya": "Man-ij aʼ koseechaj-ej",
+      "example_spa": "Pasó la cosecha",
+      "dialect": null
+    }
+  ],
+  "uuid": "393ff892-9127-4a05-a6ef-23ba27560ab9"
+}

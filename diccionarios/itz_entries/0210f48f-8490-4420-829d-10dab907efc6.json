@@ -1,0 +1,24 @@
+{
+  "entryWord": "jokbil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "arrancado",
+  "definitionDialect": "",
+  "additional_text": "part2",
+  "examples": [
+    {
+      "example_maya": "Aʼ cheʼ-ej lubij jok-bil",
+      "example_spa": "El palo cayó arrancado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ cheʼ jok-bil-ej maloʼ tiij siʼ",
+      "example_spa": "El palo arrancado es bueno para leña",
+      "dialect": null
+    }
+  ],
+  "uuid": "0210f48f-8490-4420-829d-10dab907efc6"
+}

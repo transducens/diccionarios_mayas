@@ -1,0 +1,29 @@
+{
+  "entryWord": "maak (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "persona",
+  "definitionDialect": "",
+  "additional_text": "nla maak > mak (op) var mak (2) cfr ajjanäl-mak, ajkinsäj-mak, ajʼichkil-mak (a), ajʼichkil-mak (a), chʼeʼemil maak, ichkil-maak, ixnokʼol mak, ixnokʼolil mak, kinsäj-mak, mix-maak, muknal maak, nukuch-makooʼ sin kristiyaanoj (1a)",
+  "examples": [
+    {
+      "example_maya": "Tulakal ma(a)k käj-aʼan y-okʼ-ol=kaʼ-ej, tulakal-ooʼ yan-ooʼ tiʼij u-mukʼ-il y-okʼ-ol tulakal bʼaʼal=cheʼ yan y-okʼ-ol=kaʼ(-ej)",
+      "example_spa": "Toda la gente que vive sobre la tierra, todos tienen su poder, fuerza sobre todos los animales que existen en el mundo",
+      "dialect": null
+    },
+    {
+      "example_maya": "k-u-ta-s-ik ma(a)k aʼ bʼaʼal=cheʼ-e(j) porke(j), k-uy-il-ik ma(a)k",
+      "example_spa": "trae uno el animal porque uno lo ve (19911669-70)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ tuʼux k-u-chik-p-aJ-al aʼ luʼum maʼloʼ-ej k-u-pʼis-ik ma(a)k bʼoon mansaana(j) u-kʼaʼt-ij ma(a)k u-bʼet-ej",
+      "example_spa": "Donde aparezca la tierra buena, mide uno cuantas manzanas quiere uno hacer (19912025-28)",
+      "dialect": null
+    }
+  ],
+  "uuid": "87077e31-19f0-4f2d-be78-ac887839c7d2"
+}

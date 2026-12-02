@@ -1,0 +1,19 @@
+{
+  "entryWord": "tul etel graanoj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "granoso, lleno de granos",
+  "definitionDialect": "general",
+  "additional_text": "fradj (adj prep n1) rz ET (1)",
+  "examples": [
+    {
+      "example_maya": "Uy-ich aʼ winik-ej tul et-el graanoj",
+      "example_spa": "La cara del hombre está llena de granos",
+      "dialect": null
+    }
+  ],
+  "uuid": "960d5846-a5e0-4b1c-9c61-b80e77acf161"
+}

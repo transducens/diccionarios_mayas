@@ -1,0 +1,39 @@
+{
+  "entryWord": "chukik",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "alcanzarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr No indica capturar rz CHUK (1)",
+  "examples": [
+    {
+      "example_maya": "In-kaʼa(j) in-chuk-uʼ",
+      "example_spa": "Voy a alcanzarlo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tuʼux t-a-chuk-aj?",
+      "example_spa": "¿Adónde lo alcanzaste?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Max t-u-chuk-aj?",
+      "example_spa": "¿Quién lo alcanzó?",
+      "dialect": null
+    },
+    {
+      "example_maya": "tun-tal u-chuk-uʼ",
+      "example_spa": "venía a alcanzarlo (199113141)",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-chuk-aj i t-in-pʼät-aj pach-il",
+      "example_spa": "Lo alcancé y lo dejé atrás (19926/116)",
+      "dialect": null
+    }
+  ],
+  "uuid": "e51af556-0a2a-4b81-84d4-8e25230fb3f0"
+}

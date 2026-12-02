@@ -1,0 +1,24 @@
+{
+  "entryWord": "pʼulsik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sahumarlo, causar que salga en forma de tubo (ej, humo)",
+  "definitionDialect": "general",
+  "additional_text": "caus1 cfr pʼuultik",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej tan-u-pʼul-s-ik bʼutzʼ t-u-jobʼon aʼ cheʼ tuʼux ok-ij aʼ kan-ej",
+      "example_spa": "El hombre está sahumando el hoyo del palo donde entró la culebra",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-pʼul-s-ik u-jobʼon aʼ cheʼ-ej",
+      "example_spa": "Está sahumando el hoyo del palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "d4e9d64e-0a71-4179-a5ec-e81561bc81d1"
+}

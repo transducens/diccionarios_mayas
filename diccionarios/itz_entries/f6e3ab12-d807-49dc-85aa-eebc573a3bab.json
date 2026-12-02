@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼapal uyok",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "huella, estar estampado el pie",
+  "definitionDialect": "general",
+  "additional_text": "frest (part3 n1b) rcs TZʼÄP (1), OK (4)",
+  "examples": [
+    {
+      "example_maya": "Waʼyeʼ tzʼap-al uy-ok tuʼux man-ij",
+      "example_spa": "Aquí está la huella (su rastro hundido) donde se fue",
+      "dialect": null
+    }
+  ],
+  "uuid": "f6e3ab12-d807-49dc-85aa-eebc573a3bab"
+}

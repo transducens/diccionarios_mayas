@@ -1,0 +1,19 @@
+{
+  "entryWord": "tamkuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ahondarlo",
+  "definitionDialect": "Español",
+  "additional_text": "caus2 rz TAM (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tam-kun-t-ik u-poosoj",
+      "example_spa": "Está ahondándo su pozo",
+      "dialect": null
+    }
+  ],
+  "uuid": "ca79ab2a-6665-4375-a988-45c8da5ce67f"
+}

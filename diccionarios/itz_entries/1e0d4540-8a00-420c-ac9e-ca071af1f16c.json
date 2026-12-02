@@ -1,0 +1,19 @@
+{
+  "entryWord": "pʼupʼuy-chʼäktik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "picotearlo, cortarlo en pedacitos (con machete, eg, carne)",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptvt (ap[redup] & T) rcs PʼUY (1), CHʼÄK (1) cfr chʼäkik; pʼuy-pʼuy-chʼäktik",
+  "examples": [
+    {
+      "example_maya": "Pʼuy pʼuy=chʼäk-t-ej!",
+      "example_spa": "¡Picotearlo!",
+      "dialect": null
+    }
+  ],
+  "uuid": "1e0d4540-8a00-420c-ac9e-ca071af1f16c"
+}

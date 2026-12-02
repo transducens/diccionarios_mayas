@@ -1,0 +1,19 @@
+{
+  "entryWord": "jun-tiich",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "un hilo grueso, un cadejo de fibras, una pieza grande de carne",
+  "definitionDialect": "es",
+  "additional_text": "cptnum (num & cln) (19932/332) sin jun-taach",
+  "examples": [
+    {
+      "example_maya": "Aʼ pek-ej t-u-bi-s-aj jun=tiich bäkʼ",
+      "example_spa": "El perro llevó una pieza de carne",
+      "dialect": null
+    }
+  ],
+  "uuid": "d1572b3e-dd6e-4450-9afa-350b087e9a3c"
+}

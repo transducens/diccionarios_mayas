@@ -1,0 +1,19 @@
+{
+  "entryWord": "ʼoʼox-tuul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "de tres en tres (seres vivos)",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptnum (num[redup] & cln) rcs ʼOX- (1), -TUUL (2)",
+  "examples": [
+    {
+      "example_maya": "Oʼ-ʼox=tuul u-bʼel-00ʼ",
+      "example_spa": "De tres en tres van (19932/ 250)",
+      "dialect": null
+    }
+  ],
+  "uuid": "163b84dd-44c2-4460-9635-cc9615f45425"
+}

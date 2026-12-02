@@ -1,0 +1,19 @@
+{
+  "entryWord": "yan umukʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tener fuerza",
+  "definitionDialect": "es",
+  "additional_text": "frest (exist nlb) rcs YAAN (1), MUKʼ (1) sin mukʼaʼan",
+  "examples": [
+    {
+      "example_maya": "Yan u-mukʼ aʼ winik-ej",
+      "example_spa": "El hombre tiene fuerza",
+      "dialect": null
+    }
+  ],
+  "uuid": "9d21e403-b9bb-4ef5-b99f-8fc1485b3ef7"
+}

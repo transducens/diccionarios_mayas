@@ -1,0 +1,24 @@
+{
+  "entryWord": "sij (2a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "si",
+  "definitionDialect": "",
+  "additional_text": "conditional prz sij > si (op) var si (2) sin waj (2a)",
+  "examples": [
+    {
+      "example_maya": "Si(j) tech-ej kim-en-ech, waʼye muk-aʼan ki-bʼaj",
+      "example_spa": "Si tú estás muerta aquí estamos sepultados (19911794-95)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Komoj no a-tiʼ-aʼal si(j), jun=tuul winik t(-u)y-aʼ(l-aj) ten-ej ke a-tiʼ-aʼal?",
+      "example_spa": "¿Cómo nó es tuyo si un hombre me dijo que es tuyo? How isnʼt it yours if a man told me that it is yours? (199124265-67)",
+      "dialect": null
+    }
+  ],
+  "uuid": "817edce9-bdbd-407f-92b9-00fab0dc41c0"
+}

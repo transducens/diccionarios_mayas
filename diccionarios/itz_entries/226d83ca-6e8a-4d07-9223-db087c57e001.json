@@ -1,0 +1,24 @@
+{
+  "entryWord": "päj-keebʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "con eructo agrio",
+  "definitionDialect": "",
+  "additional_text": "cptadj (adj & nva)",
+  "examples": [
+    {
+      "example_maya": "päj=keebʼ-en",
+      "example_spa": "eructo agrio",
+      "dialect": null
+    },
+    {
+      "example_maya": "aʼ winik päj=keebʼ-ej",
+      "example_spa": "el hombre tiene agrio el estómago",
+      "dialect": null
+    }
+  ],
+  "uuid": "226d83ca-6e8a-4d07-9223-db087c57e001"
+}

@@ -1,0 +1,34 @@
+{
+  "entryWord": "paarkej (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "parque",
+  "definitionDialect": "Español",
+  "additional_text": "nla",
+  "examples": [
+    {
+      "example_maya": "y-okʼ u-kʼoch-ol, ti ojel-bʼ-el bʼi ki-käj-tal tulakal aj-meyaj-ooʼ, yan-oʼon t-aʼ paarkej Tikal-ej",
+      "example_spa": "para que se llegue a saber como vivimos, todos los trabajadores que estamos en el parque de Tikal (199214-7)",
+      "dialect": null
+    },
+    {
+      "example_maya": "t-u-chiʼ aʼ jaʼ yan t-aʼ paarkej-ej",
+      "example_spa": "a la orilla del agua que hay en el parque (1992116-17)",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-noj-och-il aʼ paarkej-ej",
+      "example_spa": "el jefe del parque (19921180)",
+      "dialect": null
+    },
+    {
+      "example_maya": "i k-u-toJ-ol-bʼ-ol kaʼ jokʼ-ok t-aʼ paarkej-ej",
+      "example_spa": "y lo corretean que salga del parque (19921212-13)",
+      "dialect": null
+    }
+  ],
+  "uuid": "57b5b5b5-d3cf-4afb-922a-6792fbbc96c7"
+}

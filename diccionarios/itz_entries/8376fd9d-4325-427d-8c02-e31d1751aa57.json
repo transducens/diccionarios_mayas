@@ -1,0 +1,29 @@
+{
+  "entryWord": "bʼoʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pagarlo",
+  "definitionDialect": "",
+  "additional_text": "vt rz BʼOʼOL (1) cfr bʼoʼol (1a) ff, dʼyos-bʼoʼtik (tiʼij), dʼyos-bʼoʼtikil",
+  "examples": [
+    {
+      "example_maya": "In-ten t-in-tzʼa(j) tech in-bʼaʼax-tak, in-tech-ej maʼ t-a-bʼoʼt-aj ten",
+      "example_spa": "Yo te di mis cosas, tú (en cambio) no me lo pagaste",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-im-bʼoʼ-t-aj tzʼeek-iʼij",
+      "example_spa": "Pagué una parte, un poco",
+      "dialect": null
+    },
+    {
+      "example_maya": "li, kadʼa mes, yan u-bʼo-t-ik aʼ chikleeroj-ej u-meyaj ix-chʼup-ej",
+      "example_spa": "Y cada mes, tiene que pagar el chiclero el trabajo de la mujer (199122170-71)",
+      "dialect": null
+    }
+  ],
+  "uuid": "8376fd9d-4325-427d-8c02-e31d1751aa57"
+}

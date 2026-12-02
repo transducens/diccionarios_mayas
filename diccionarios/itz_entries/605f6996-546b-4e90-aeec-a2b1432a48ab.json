@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼoox",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "niño (con cariño, lit, negro)",
+  "definitionDialect": "",
+  "additional_text": "(2) nlc Sólo en discurso directo rz BʼOX (1) cfr bʼox (1b)",
+  "examples": [
+    {
+      "example_maya": "Teʼyoos bʼoox",
+      "example_spa": "Buenas tardes niño (19932/245)",
+      "dialect": null
+    }
+  ],
+  "uuid": "605f6996-546b-4e90-aeec-a2b1432a48ab"
+}

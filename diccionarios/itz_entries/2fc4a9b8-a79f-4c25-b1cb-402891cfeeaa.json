@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼeʼejtal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ponerse molestoso",
+  "definitionDialect": "Spanish",
+  "additional_text": "vinco",
+  "examples": [
+    {
+      "example_maya": "A paal-ej jach k-u-tzʼeʼej-tal kil uy-il-ik u-naʼ",
+      "example_spa": "El niño se pone muy molestoso cuando mira a su mamá",
+      "dialect": null
+    }
+  ],
+  "uuid": "2fc4a9b8-a79f-4c25-b1cb-402891cfeeaa"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "sasilkuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "iluminarlo, aclararlo",
+  "definitionDialect": "",
+  "additional_text": "caus2 rz SAS- (1) cfr saskuntik",
+  "examples": [
+    {
+      "example_maya": "Aʼ kʼin-ej tan-u-sas-il-kun-t-ik tulakal aʼ luʼum-ej",
+      "example_spa": "El sol está aclarando toda la tierra",
+      "dialect": null
+    }
+  ],
+  "uuid": "a0341b08-1300-41c2-a7f8-4e80f9e97974"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "priyoostej (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "prioste",
+  "definitionDialect": "Spanish",
+  "additional_text": "nla (199123154-56)",
+  "examples": [
+    {
+      "example_maya": "U-jach bʼin t-u-tan-l-aj kʼu=naj U-kʼabʼaʼ-ooʼ-ej, priyoostej-00ʼ",
+      "example_spa": "Dicen que a muchos atendio la iglesia Se llaman priostes",
+      "dialect": null
+    },
+    {
+      "example_maya": "Laʼaytiʼ u-priyoostej kʼu=naj",
+      "example_spa": "El es prioste de la iglesia",
+      "dialect": null
+    }
+  ],
+  "uuid": "8b85adeb-99cd-4c65-a324-21d5102e738f"
+}

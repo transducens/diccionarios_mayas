@@ -1,0 +1,29 @@
+{
+  "entryWord": "al",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "parir",
+  "definitionDialect": "",
+  "additional_text": "vact (5b) cfr ajʼal, alinaʼan ff, ixʼal (a), ixʼal (b) sin yantal (a)",
+  "examples": [
+    {
+      "example_maya": "Tan-uy-al ix-chʼup-ej",
+      "example_spa": "La mujer está pariendo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-inw-al",
+      "example_spa": "Estoy pariendo, soy parendera",
+      "dialect": null
+    },
+    {
+      "example_maya": "Al-n-aj-ij ixchʼup-ej",
+      "example_spa": "Parió la mujer",
+      "dialect": null
+    }
+  ],
+  "uuid": "ecb46570-b8e1-4707-a59a-46f366dd4803"
+}

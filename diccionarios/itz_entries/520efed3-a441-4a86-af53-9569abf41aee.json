@@ -1,0 +1,24 @@
+{
+  "entryWord": "janmaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "lo ha comido",
+  "definitionDialect": "es",
+  "additional_text": "vprf (ap) (19932/2456) (19932/282) rz JAN (2) cfr janalmaj",
+  "examples": [
+    {
+      "example_maya": "Bʼaay-loʼ ki-jan-m-aj",
+      "example_spa": "Así lo hemos comido",
+      "dialect": null
+    },
+    {
+      "example_maya": "Mix jum=pak in-jan-m-aj",
+      "example_spa": "Ni una vez lo he comido",
+      "dialect": null
+    }
+  ],
+  "uuid": "520efed3-a441-4a86-af53-9569abf41aee"
+}

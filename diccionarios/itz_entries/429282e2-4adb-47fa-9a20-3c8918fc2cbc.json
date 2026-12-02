@@ -1,0 +1,24 @@
+{
+  "entryWord": "loloch",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "algo sinuoso, algo torcido",
+  "definitionDialect": "",
+  "additional_text": "adj (redup) rz LOCH (1) cfr loch (1a), loʼloʼoch",
+  "examples": [
+    {
+      "example_maya": "Jach lo-loch u-bʼel aʼ bʼej-ej",
+      "example_spa": "Muy torcido va el camino",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ bʼej-ej lo loch",
+      "example_spa": "El camino es medio torcido",
+      "dialect": null
+    }
+  ],
+  "uuid": "429282e2-4adb-47fa-9a20-3c8918fc2cbc"
+}

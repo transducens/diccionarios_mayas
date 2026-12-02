@@ -1,0 +1,24 @@
+{
+  "entryWord": "ajtʼel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "gallo",
+  "definitionDialect": "general",
+  "additional_text": "n2cia Gallus gallus atr (19807/524) (19932/297) rz TʼEL (1) cfr ajkʼay- tʼel, näl ajtʼel",
+  "examples": [
+    {
+      "example_maya": "Tal-es ten aj-tʼel-ej!",
+      "example_spa": "¡Traeme el gallo!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-kʼay aj-tʼel",
+      "example_spa": "Está cantando el gallo",
+      "dialect": null
+    }
+  ],
+  "uuid": "a1d9977d-3341-4e86-aefc-dcfcbd2e9c12"
+}

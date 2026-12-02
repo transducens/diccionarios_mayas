@@ -1,0 +1,34 @@
+{
+  "entryWord": "jun-tuul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "un (ser vivo)",
+  "definitionDialect": "es",
+  "additional_text": "cptnum (num & cln) (19932/370) (19932/1768) (19932/1763) rz -TUUL (2)",
+  "examples": [
+    {
+      "example_maya": "Kim-ij jun=tuul inw-ix-kax",
+      "example_spa": "Murió una de mis gallinas",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-ten jun=tuul mak-en kiʼ t-inw-ich in-jokʼol ti xiʼmal",
+      "example_spa": "Yo soy un hombre, una persona que me gusta salir a pasear",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-yaam uy-al inw-ok, yan jun=tu(u)l aj-kaakʼ=pech",
+      "example_spa": "En la abra de los dedos de mi pie, hay una garapata quemadora",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-inw-alam yan jun=tu(u)l kan",
+      "example_spa": "Bajo de mí hay una culebra",
+      "dialect": null
+    }
+  ],
+  "uuid": "c33d9f26-c45a-4712-a05e-6cc1d5c8b44e"
+}

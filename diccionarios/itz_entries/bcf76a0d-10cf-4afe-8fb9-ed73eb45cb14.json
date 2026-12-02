@@ -1,0 +1,19 @@
+{
+  "entryWord": "maxiʼij",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "¿quién es?",
+  "definitionDialect": "",
+  "additional_text": "inter enf (19932/244,45) rz MAAX (1) cfr maaxiʼij (a)",
+  "examples": [
+    {
+      "example_maya": "A: Teʼyoos noolaj B: Max-ech-iʼij?",
+      "example_spa": "A: Buenas tardes abuela B: ¿Quién eres tú? (la señora no le reconoce)",
+      "dialect": null
+    }
+  ],
+  "uuid": "bcf76a0d-10cf-4afe-8fb9-ed73eb45cb14"
+}

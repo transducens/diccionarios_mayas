@@ -1,0 +1,24 @@
+{
+  "entryWord": "julik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "meterlo, ensartarlo, enhilarlo, flecharlo",
+  "definitionDialect": "general",
+  "additional_text": "vtr ʼvi, ʼvr cfr jujulik upuutzʼ",
+  "examples": [
+    {
+      "example_maya": "Jul-uʼ aʼ kaap-ej!",
+      "example_spa": "¡Enhila las bolitas!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jul-uʼ aʼ kʼuch t-aʼ-kʼaap-ej!",
+      "example_spa": "¡Mete el hilo en las bolitas!",
+      "dialect": null
+    }
+  ],
+  "uuid": "11523865-6629-4b70-9c50-84206d19c167"
+}

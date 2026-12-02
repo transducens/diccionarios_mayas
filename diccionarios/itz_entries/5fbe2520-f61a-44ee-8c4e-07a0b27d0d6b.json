@@ -1,0 +1,19 @@
+{
+  "entryWord": "ʼiskiyeerdʼaj",
+  "entryWordDialect": "1b",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mano izquierda",
+  "definitionDialect": "general",
+  "additional_text": "nla",
+  "examples": [
+    {
+      "example_maya": "Bʼin-ij y-okʼ u-ʼiskiyeerdʼaj (/t-u-ʼiskiyeerdʼaj)",
+      "example_spa": "Fue sobre su izquierda",
+      "dialect": null
+    }
+  ],
+  "uuid": "5fbe2520-f61a-44ee-8c4e-07a0b27d0d6b"
+}

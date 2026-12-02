@@ -1,0 +1,19 @@
+{
+  "entryWord": "xiixtik",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": "xixtik",
+  "altEntryWordDialect": "Itzaʼ",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "escogerlo uno por uno, registrarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt Vocal puede acortarse en formas con la base transitiva",
+  "examples": [
+    {
+      "example_maya": "Ix-chʼup-ej tan-u-xiix-t-ik bʼuʼul kʼit-al y-okʼ aʼ luʼum-ej",
+      "example_spa": "La mujer está escogiendo frijol regado sobre la tierra",
+      "dialect": "Itza'/Spanish"
+    }
+  ],
+  "uuid": "38d18fa1-7c0c-48ec-bbb7-c1770895cc99"
+}

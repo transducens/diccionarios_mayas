@@ -1,0 +1,49 @@
+{
+  "entryWord": "chen",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sólo",
+  "definitionDialect": "",
+  "additional_text": "(2) adv (197911/612) (19807/1936) (19932/1626) cheen > chen (op) rz CHEEN (1) cfr cheen (1a)",
+  "examples": [
+    {
+      "example_maya": "Chen in-ten maʼ t-a-tzʼäk-aj-een",
+      "example_spa": "Sólo a mí no me curaste",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-ten chen tal-een, i t-a-tus-in-t-aj-een",
+      "example_spa": "Yo sólo vine y (veo que) me engañaste",
+      "dialect": null
+    },
+    {
+      "example_maya": "Mix=maak t-uy-il-aj chen ki-tuk-l-ik ke bʼaay-loʼ uch-ij-ej",
+      "example_spa": "Nadie lo vio, sólo pensamos que así sucedió",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chen aʼ-loʼ",
+      "example_spa": "Sólo eso (nada más)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Joʼl-ej-i chen tiʼij in-män-ik(-al) tal-een",
+      "example_spa": "Ayer, vine sólo para comprarlo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik k-u-kin-s-ik aʼ bʼalum-ej chen maʼ tun-sol-t-ik u-kʼew-el-al",
+      "example_spa": "El hombre que mata al tigre, sólo no le saca la piel",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-chen=bʼel",
+      "example_spa": "Sólo να",
+      "dialect": null
+    }
+  ],
+  "uuid": "f8500508-e719-4920-aff5-8680a1653fd7"
+}

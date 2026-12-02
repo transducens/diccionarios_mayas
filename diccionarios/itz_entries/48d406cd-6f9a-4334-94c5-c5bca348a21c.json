@@ -1,0 +1,24 @@
+{
+  "entryWord": "lukʼsäbʼäl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "quitarlo",
+  "definitionDialect": "es",
+  "additional_text": "pas1 rz LUKʼ (3)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-lukʼ-sä-bʼ-äl tiʼij",
+      "example_spa": "Se lo están quitando a él",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kʼaʼt-ij kaʼ lukʼ-s-äbʼ-äk u-kʼukʼum-il aj-kax jeʼ-laʼ",
+      "example_spa": "Quiero que desplumen esta gallina",
+      "dialect": null
+    }
+  ],
+  "uuid": "48d406cd-6f9a-4334-94c5-c5bca348a21c"
+}

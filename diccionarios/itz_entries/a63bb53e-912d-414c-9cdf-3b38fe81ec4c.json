@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼik ʼoʼtzilil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "dar lástima, dar pobreza",
+  "definitionDialect": "Spanish",
+  "additional_text": "frvt (vtr n3d) rcs TZʼAJ (1), ʼOʼTZIL (1) cfr tzʼik (2)",
+  "examples": [
+    {
+      "example_maya": "In-tech-ej k-a-tzʼik oʼtzil-il Maʼan a-nokʼ, maʼan a-naʼ, maʼan a-jan-al",
+      "example_spa": "Tú, das lástima No tienes ropa, ni tienes mamá, nì comida",
+      "dialect": null
+    }
+  ],
+  "uuid": "a63bb53e-912d-414c-9cdf-3b38fe81ec4c"
+}

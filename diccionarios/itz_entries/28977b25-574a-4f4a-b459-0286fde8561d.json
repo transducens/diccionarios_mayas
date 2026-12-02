@@ -1,0 +1,19 @@
+{
+  "entryWord": "tuuntik",
+  "entryWordDialect": null,
+  "altEntryWord": "tuntik",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "probarlo, saborearlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtla ʼvr Vocal puede acortarse en formas con la base transitiva var tuntik",
+  "examples": [
+    {
+      "example_maya": "A-kʼaʼt-ij a-tu(u)n-t-ej in-jan-al-ej?",
+      "example_spa": "¿Quieres probar mi comida?",
+      "dialect": null
+    }
+  ],
+  "uuid": "28977b25-574a-4f4a-b459-0286fde8561d"
+}

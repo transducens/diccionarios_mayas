@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼäkʼbʼäl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "enrollarlo, enredarlo",
+  "definitionDialect": "es",
+  "additional_text": "pas1",
+  "examples": [
+    {
+      "example_maya": "Tan-u-bʼäkʼ-bʼ-äl aʼ sum-ej",
+      "example_spa": "Están enrollando el lazo",
+      "dialect": null
+    }
+  ],
+  "uuid": "93aa648b-138d-48a3-a8b2-9f34958fdbc8"
+}

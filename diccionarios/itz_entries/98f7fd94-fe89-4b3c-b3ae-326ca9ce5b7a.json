@@ -1,0 +1,19 @@
+{
+  "entryWord": "nuutʼkintik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estrecharse",
+  "definitionDialect": "general",
+  "additional_text": "vr",
+  "examples": [
+    {
+      "example_maya": "Aj-Juan-ej tan-u-nuutʼ-(kin-)t-ik u-bʼaj Maʼ u-kʼaʼt-ij chi-bʼal",
+      "example_spa": "Juan está estrechándose No quiere morder (no quiere dar nada de mordida)",
+      "dialect": null
+    }
+  ],
+  "uuid": "98f7fd94-fe89-4b3c-b3ae-326ca9ce5b7a"
+}

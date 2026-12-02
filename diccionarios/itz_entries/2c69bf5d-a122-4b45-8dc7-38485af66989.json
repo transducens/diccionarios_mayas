@@ -1,0 +1,24 @@
+{
+  "entryWord": "ajjanäl-bʼäkʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "comelón de carne, carnívoro",
+  "definitionDialect": "",
+  "additional_text": "cptnag (nag & n4) (197912/823d) rz JAN (2), BʼÄKʼ (1) cfr ajjanal, janal (2b); janäl-bʼäkʼ",
+  "examples": [
+    {
+      "example_maya": "Aʼ bʼaʼal=cheʼ aj-jan-ä(l)=bʼäkʼ",
+      "example_spa": "El animal es carnívoro",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-jan-ä(l)=bʼäkʼ-en",
+      "example_spa": "Soy comelón de carne",
+      "dialect": null
+    }
+  ],
+  "uuid": "2c69bf5d-a122-4b45-8dc7-38485af66989"
+}

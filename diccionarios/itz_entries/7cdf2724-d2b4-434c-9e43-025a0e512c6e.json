@@ -1,0 +1,19 @@
+{
+  "entryWord": "nikik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "botarlo, regarlo (en cantidad)",
+  "definitionDialect": "",
+  "additional_text": "vtr cfr nikkʼesik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-nik-ik uy-ich aʼ ʼabʼäl-ej",
+      "example_spa": "El jocote está botando su fruta",
+      "dialect": null
+    }
+  ],
+  "uuid": "7cdf2724-d2b4-434c-9e43-025a0e512c6e"
+}

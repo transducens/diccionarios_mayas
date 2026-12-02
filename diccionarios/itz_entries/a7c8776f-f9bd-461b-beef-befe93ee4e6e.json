@@ -1,0 +1,19 @@
+{
+  "entryWord": "pitik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "soltarse",
+  "definitionDialect": "general",
+  "additional_text": "vr (19926/1116) rz PIT (1)",
+  "examples": [
+    {
+      "example_maya": "Aʼ tzimin-ej tan-u-pit-ik u-bʼaj",
+      "example_spa": "El caballo se está soltando solo",
+      "dialect": null
+    }
+  ],
+  "uuid": "a7c8776f-f9bd-461b-beef-befe93ee4e6e"
+}

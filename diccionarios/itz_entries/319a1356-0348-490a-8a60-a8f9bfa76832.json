@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼosol",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pegarse en líquido",
+  "definitionDialect": "Spanish",
+  "additional_text": "vi cfr bʼoskʼaJal",
+  "examples": [
+    {
+      "example_maya": "Tan-u-bʼos-ol in-nokʼ ti jaʼ",
+      "example_spa": "Mi ropa está pegándose al agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "319a1356-0348-490a-8a60-a8f9bfa76832"
+}

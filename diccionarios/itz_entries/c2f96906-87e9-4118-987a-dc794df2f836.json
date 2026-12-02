@@ -1,0 +1,34 @@
+{
+  "entryWord": "ootik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "quererlo, pensarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt ool-t-ik > ootik (obl) Sólo tiene forma transitiva rz OOL (1)",
+  "examples": [
+    {
+      "example_maya": "Wa Dʼiyoos k-uy-00(L)-t-ik-ej",
+      "example_spa": "Si Dios lo quiera (19912474)",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-inw-00(L)-t-aj im-bʼe-t-ik",
+      "example_spa": "Quisé hacerlo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ti-kiw-00(L)-t-aj ki-ta-s-ik pero maʼ pat-aj-ij",
+      "example_spa": "Pensamos en traerlo pero no fue posible (19807/81)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Miiyaj u-kaʼaj uy-oo(L)-t-ej",
+      "example_spa": "Tal vez va a quererlo",
+      "dialect": null
+    }
+  ],
+  "uuid": "c2f96906-87e9-4118-987a-dc794df2f836"
+}

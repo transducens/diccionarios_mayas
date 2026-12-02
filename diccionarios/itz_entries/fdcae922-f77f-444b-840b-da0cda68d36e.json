@@ -1,0 +1,24 @@
+{
+  "entryWord": "seʼen",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "toser",
+  "definitionDialect": "",
+  "additional_text": "(1b) vact cfr ajseʼen, ixseʼen, seʼenbʼaj",
+  "examples": [
+    {
+      "example_maya": "Sen=seʼen-n-aj-ij",
+      "example_spa": "Tosió mucho",
+      "dialect": null
+    },
+    {
+      "example_maya": "Uch-ij=kaJ-ak tan-in-seʼen",
+      "example_spa": "Hace tiempo que estoy tosiendo",
+      "dialect": null
+    }
+  ],
+  "uuid": "fdcae922-f77f-444b-840b-da0cda68d36e"
+}

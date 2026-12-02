@@ -1,0 +1,19 @@
+{
+  "entryWord": "chäkbʼäl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cocerlo",
+  "definitionDialect": "es",
+  "additional_text": "pas1 (19912090-91) rz CHAK (2)",
+  "examples": [
+    {
+      "example_maya": "K-u-chäk-bʼ-äl ii, k-u-jan-t-ik mak",
+      "example_spa": "Se cocina y lo come uno",
+      "dialect": null
+    }
+  ],
+  "uuid": "eb849c79-acb8-4b1a-9670-7b4207e6362b"
+}

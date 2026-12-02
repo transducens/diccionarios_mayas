@@ -1,0 +1,19 @@
+{
+  "entryWord": "kaʼ-ʼaʼlik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "repetirlo",
+  "definitionDialect": "",
+  "additional_text": "cptvt (REPET & vtr) rcs KAʼ- (2), AL (1)",
+  "examples": [
+    {
+      "example_maya": "T-u-kaʼ=ʼal-aj",
+      "example_spa": "Lo repitió",
+      "dialect": null
+    }
+  ],
+  "uuid": "d50656d9-0964-4642-b1a0-cb6f5b5b3626"
+}

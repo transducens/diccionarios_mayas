@@ -1,0 +1,19 @@
+{
+  "entryWord": "tʼäkik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "reventarse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vr",
+  "examples": [
+    {
+      "example_maya": "A sum-ej t-u-tʼäk-aj ubʼaj",
+      "example_spa": "El lazo se reventó",
+      "dialect": null
+    }
+  ],
+  "uuid": "1e8f4222-2441-407c-b8a5-735c99383574"
+}

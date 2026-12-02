@@ -1,0 +1,24 @@
+{
+  "entryWord": "xakʼ-pul (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mezclado, revuelto",
+  "definitionDialect": "",
+  "additional_text": "cptadj (N & T) xakʼ=pul > xakʼpuul (op) rz XAAKʼ (1) cfr ajxakʼ-pul-luʼum (a)",
+  "examples": [
+    {
+      "example_maya": "in-kʼaʼt-ij kuch-ij in-jokʼ-es tzʼeek taʼan Maʼ pat-al in-jokʼ-s-ik, ya xakʼ=pul et-el aʼ luʼum-ej",
+      "example_spa": "Yo quería sacar un poco de cal No pude, ya estaba revuelto con la tierra",
+      "dialect": null
+    },
+    {
+      "example_maya": "jan-al xakʼ=pul",
+      "example_spa": "comida revuelta, chirmol",
+      "dialect": null
+    }
+  ],
+  "uuid": "19252bb2-5cb3-40da-b05f-052bca5b4596"
+}

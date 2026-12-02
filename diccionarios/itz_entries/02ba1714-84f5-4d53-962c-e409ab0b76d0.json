@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼik umukʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "dar fuerza",
+  "definitionDialect": "Spanish",
+  "additional_text": "frvt (vtr n1b) rcs TZʼAJ (1), MUKʼ (1) cfr tzʼik (2)",
+  "examples": [
+    {
+      "example_maya": "Aʼ tzʼak t-uy-ukʼ-aj-ej tan-u-tzʼik u-mukʼ",
+      "example_spa": "La medicina que tomó le está dando fuerza",
+      "dialect": null
+    }
+  ],
+  "uuid": "02ba1714-84f5-4d53-962c-e409ab0b76d0"
+}

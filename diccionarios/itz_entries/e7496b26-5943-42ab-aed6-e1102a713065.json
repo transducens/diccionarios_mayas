@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzay",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "seguir, perseguir",
+  "definitionDialect": "es",
+  "additional_text": "ap Forma única rz TZÄY (1) cfr ajtzay, ixtzay; tzay-lox ff",
+  "examples": [
+    {
+      "example_maya": "Tan-in-tzay t-u-pach",
+      "example_spa": "Estoy persiguiendo",
+      "dialect": null
+    }
+  ],
+  "uuid": "e7496b26-5943-42ab-aed6-e1102a713065"
+}

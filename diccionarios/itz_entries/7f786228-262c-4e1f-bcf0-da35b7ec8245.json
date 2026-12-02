@@ -1,0 +1,24 @@
+{
+  "entryWord": "pʼälik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pelarlo (granos), desgranarlo (granos de vaina), abrirle la cáscara (mazorca)",
+  "definitionDialect": "Español",
+  "additional_text": "vtr sin pʼiipʼtik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-pʼäl-ik bʼuʼul",
+      "example_spa": "Está pelando frijol",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-pʼäl-aj ix-kux-u(l)-näl",
+      "example_spa": "Abrió el elote (para ver si estaba bueno)",
+      "dialect": null
+    }
+  ],
+  "uuid": "7f786228-262c-4e1f-bcf0-da35b7ec8245"
+}

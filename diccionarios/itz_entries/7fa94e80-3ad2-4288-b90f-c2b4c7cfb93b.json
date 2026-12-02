@@ -1,0 +1,19 @@
+{
+  "entryWord": "al uyok",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "dedos del pie",
+  "definitionDialect": "",
+  "additional_text": "frnposd (n1b of n1b) rcs AL (5), OK (4) cfr al ok",
+  "examples": [
+    {
+      "example_maya": "k-u-man-s-ik t-u-pol tak t-u-niʼ uy-al uy-ok",
+      "example_spa": "lo pasa en la cabeza hasta la punta de los dedos del pie (19911773)",
+      "dialect": null
+    }
+  ],
+  "uuid": "7fa94e80-3ad2-4288-b90f-c2b4c7cfb93b"
+}

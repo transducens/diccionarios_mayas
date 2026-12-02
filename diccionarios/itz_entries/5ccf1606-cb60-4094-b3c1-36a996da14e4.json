@@ -1,0 +1,29 @@
+{
+  "entryWord": "tusbʼil-cheʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "palos estibados, tapesco, cama",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptn2dii (part2 & n1) (199120121-23) rcs TUS (3), CHEʼ (1) cfr ajtusbʼil-cheʼ, tus-cheʼ",
+  "examples": [
+    {
+      "example_maya": "U-kuuch inw-en-el-ej tus-bʼi(l)=cheʼ",
+      "example_spa": "El lugar donde duermo es de palos estibados",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ makan-ej, tus-bʼi(l)=cheʼ tuʼux k-u-bʼel u-likʼ-es mak aʼ ixiʼim-ej",
+      "example_spa": "La troja, tapesco donde uno va a guardar el maíz",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ tus-bʼil=cheʼ-ej tul et-el ixiʼim",
+      "example_spa": "El tapesco está lleno de maíz",
+      "dialect": null
+    }
+  ],
+  "uuid": "5ccf1606-cb60-4094-b3c1-36a996da14e4"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "kaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cielo",
+  "definitionDialect": "es",
+  "additional_text": "(3a) nla cfr ajkän-kän kaʼan, ajnojol-kaʼan, ajnojol-kaʼan-ʼikʼ, ajtaʼ-kaʼan, ajxämän-kaʼan, ajxämän-kaʼan-ikʼ, ajyaʼax kaʼan, bʼutʼ-kaʼan, kaʼan-cheʼ ff, kän-kän kaʼan, nojol-kaʼan, nojol-kaʼan-ikʼ, sasilil kaʼan, taʼ-kaʼan, xämän-kaʼan, yaʼax kaʼan",
+  "examples": [
+    {
+      "example_maya": "Diyos ti kaʼan yan",
+      "example_spa": "Dios está en el cielo",
+      "dialect": null
+    },
+    {
+      "example_maya": "chum-uk kaʼan yan aʼkin-ej",
+      "example_spa": "a medio cielo está el sol (19927/1310c)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ kaʼan-ej yaʼax-ʼel-eʼen",
+      "example_spa": "El cielo está bien azul (19927/263)",
+      "dialect": null
+    }
+  ],
+  "uuid": "66394836-2d85-4938-81f0-54268a447f7a"
+}

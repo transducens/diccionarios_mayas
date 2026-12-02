@@ -1,0 +1,19 @@
+{
+  "entryWord": "-aʼ (2b)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estatus transitivo imperativo",
+  "definitionDialect": "Spanish",
+  "additional_text": "ETIMP (19932/4114) -aʼ > -aaʼ (op) Sufijo ETIMP irregular con il (4), ʼverʼ",
+  "examples": [
+    {
+      "example_maya": "Il-aʼ in-maskabʼ tuʼum-bʼen-ej",
+      "example_spa": "Mira mi machete nuevo",
+      "dialect": null
+    }
+  ],
+  "uuid": "5004e75d-958c-41f8-983e-32dfee039637"
+}

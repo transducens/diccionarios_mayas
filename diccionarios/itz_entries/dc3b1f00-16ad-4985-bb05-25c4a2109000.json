@@ -1,0 +1,24 @@
+{
+  "entryWord": "pʼikik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "despicarlo, bajarlo",
+  "definitionDialect": "",
+  "additional_text": "vtr cfr pʼikkʼesik",
+  "examples": [
+    {
+      "example_maya": "Aʼ paal-ej tan-u-pʼik-ik aʼ bʼuʼul-ej",
+      "example_spa": "El niño está despicando los frijoles",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pʼik-iʼ u-kʼabʼ aʼ cheʼ-ej et-el a-maskabʼ",
+      "example_spa": "Despica la rama del palo con tu machete",
+      "dialect": null
+    }
+  ],
+  "uuid": "dc3b1f00-16ad-4985-bb05-25c4a2109000"
+}

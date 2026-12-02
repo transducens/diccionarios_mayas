@@ -1,0 +1,19 @@
+{
+  "entryWord": "ket-ʼalkaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "correr juntos, correr iguales",
+  "definitionDialect": "",
+  "additional_text": "cptvact (adv & vact) Sólo en plural",
+  "examples": [
+    {
+      "example_maya": "Tan-ki-ket=alkaʼ",
+      "example_spa": "Estamos corriendo, competiendo juntos (19926/114)",
+      "dialect": null
+    }
+  ],
+  "uuid": "4a1c44df-94a1-4909-9f75-8ba6dcd7943b"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "kaʼnal-bʼakel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "alto de estatura",
+  "definitionDialect": "es",
+  "additional_text": "cptadj (adj & n4) rcs KAAN (3), BAK (1)",
+  "examples": [
+    {
+      "example_maya": "Noj-och aj-säk kaʼn-al-bak-el winik",
+      "example_spa": "Es grande el hombre blanco alto (19932/1810)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-kan-al=bak-el winik",
+      "example_spa": "Es un hombre alto (19932/280)",
+      "dialect": null
+    }
+  ],
+  "uuid": "adfc3d30-4af8-464b-bad0-eb8928136a33"
+}

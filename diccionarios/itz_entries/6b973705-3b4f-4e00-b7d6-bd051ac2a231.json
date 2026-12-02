@@ -1,0 +1,19 @@
+{
+  "entryWord": "mochik ukʼäʼ",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "empuñarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "frvt (vtr n1b) rz KʼÄʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-im-moch-ik in-kʼäʼ",
+      "example_spa": "Estoy empuñando mi mano",
+      "dialect": null
+    }
+  ],
+  "uuid": "6b973705-3b4f-4e00-b7d6-bd051ac2a231"
+}

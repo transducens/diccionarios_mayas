@@ -1,0 +1,24 @@
+{
+  "entryWord": "juntesik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "unirse, reunirse, juntarse",
+  "definitionDialect": "es",
+  "additional_text": "vr (19926/ 1614) (19926/1616) rz JUN (1)",
+  "examples": [
+    {
+      "example_maya": "Kaʼu-jun-t-es u-baj aʼtzimin-oo-ej",
+      "example_spa": "Que se junten todas las bestias",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-jun-t-es-ik u-baj-ooʼ aʼ mak-ooʼ-ej",
+      "example_spa": "Están juntándose las gentes",
+      "dialect": null
+    }
+  ],
+  "uuid": "172ac83c-7c99-48b5-b5c7-a985051f77b5"
+}

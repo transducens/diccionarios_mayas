@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼiyoosferaj Itzaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Biósfera Itzaj",
+  "definitionDialect": "Español",
+  "additional_text": "np (19933/108)",
+  "examples": [
+    {
+      "example_maya": "Yan ox=tuul u-yum-il kʼaax tiʼij aʼ bʼiyoosferaj ʼItzaj",
+      "example_spa": "Hay tres dueños del bosque de la Biósfera ʼItzaj",
+      "dialect": null
+    }
+  ],
+  "uuid": "06510f0a-f7c2-42af-b677-34d7fafcea8b"
+}

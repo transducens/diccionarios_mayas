@@ -1,0 +1,29 @@
+{
+  "entryWord": "tiʼ (2b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "a",
+  "definitionDialect": "",
+  "additional_text": "SUB (1991111) (1991116) (199161) Con verbos subordinados intransitivos",
+  "examples": [
+    {
+      "example_maya": "Laʼaytiʼ k-u-bʼel ti tal u-bʼen-es",
+      "example_spa": "Él va a venir a llevarlo",
+      "dialect": null
+    },
+    {
+      "example_maya": "ii yan im-bʼi-s-ik ti tzʼäk-bʼ-äl",
+      "example_spa": "y tengo que llevarlo a curación",
+      "dialect": null
+    },
+    {
+      "example_maya": "Samal-ej maʼ tan-ki-bʼel ti meyaj",
+      "example_spa": "Mañana no vamos a trabajar",
+      "dialect": null
+    }
+  ],
+  "uuid": "afd91771-682e-483f-982d-c7e9b24ef28c"
+}

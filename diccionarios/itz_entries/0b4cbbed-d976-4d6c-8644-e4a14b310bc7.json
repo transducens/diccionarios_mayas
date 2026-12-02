@@ -1,0 +1,39 @@
+{
+  "entryWord": "tʼan (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "voz, idioma, habla, palabra, hablar, pensamiento, plática",
+  "definitionDialect": "Spanish",
+  "additional_text": "nva4 rz TʼÄN (1) cfr ajmansäj-tʼan, ajpaj-tʼan, ajtotot-tʼan, bʼaxäl-tʼan (a), bʼaxäl-tʼan (b), bʼaʼax utʼan tiʼij, chakach-tʼan (a), chʼin-chʼin-tʼan (a), chʼin-chʼin-tʼan (b), ixmansäj-tʼan, ixpaj-tʼan, paj-tʼan, paj-tʼantik, päy-tʼan, tot utʼan, tzʼoʼoksik utʼan, ubʼik utʼan, uʼyik utʼan sin tzikbʼal (a)",
+  "examples": [
+    {
+      "example_maya": "Jach kʼaʼam a-tʼan",
+      "example_spa": "Tu voz es muy recia",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach cham=bʼel a-tʼan",
+      "example_spa": "Tu voz, tu habla, es muy despacio",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaʼax a-tʼan tiʼij?",
+      "example_spa": "¿Qué te importa?",
+      "dialect": null
+    },
+    {
+      "example_maya": "A-tʼan-ej jach maʼloʼ",
+      "example_spa": "Tus palabras son muy buenas",
+      "dialect": null
+    },
+    {
+      "example_maya": "t-in-tʼan-ej wa bʼalum",
+      "example_spa": "pensé que era tigre (19911149)",
+      "dialect": null
+    }
+  ],
+  "uuid": "0b4cbbed-d976-4d6c-8644-e4a14b310bc7"
+}

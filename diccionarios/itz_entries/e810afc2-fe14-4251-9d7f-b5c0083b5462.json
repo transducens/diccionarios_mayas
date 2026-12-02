@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzäk (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pelusa",
+  "definitionDialect": "",
+  "additional_text": "nlb En frnposd o palabra compuesta cfr tzäk näl",
+  "examples": [
+    {
+      "example_maya": "Man-es ten u-tzäk aʼ näl-ej",
+      "example_spa": "Pásame la pelusa del maíz",
+      "dialect": null
+    }
+  ],
+  "uuid": "e810afc2-fe14-4251-9d7f-b5c0083b5462"
+}

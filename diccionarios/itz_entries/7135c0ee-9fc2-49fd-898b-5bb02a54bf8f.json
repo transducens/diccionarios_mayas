@@ -1,0 +1,29 @@
+{
+  "entryWord": "kʼewelal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "piel de, cuero de",
+  "definitionDialect": "general",
+  "additional_text": "n6a (19911396) (19807/1936) (19932/163) cfr kʼewelil",
+  "examples": [
+    {
+      "example_maya": "Ki-bʼi-s-ik u-kʼewel-al",
+      "example_spa": "Nos llevamos su cuero",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik k-u-kin-s-ik aʼ bʼalum-ej chen maʼ tun-so(o)l-t-ik u-kʼewel-al",
+      "example_spa": "El hombre mata al tigre sólo que no le saca su piel",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-kʼewel-al bʼalum",
+      "example_spa": "cuero de tigre (puede ser parte de animal o aparte)",
+      "dialect": null
+    }
+  ],
+  "uuid": "7135c0ee-9fc2-49fd-898b-5bb02a54bf8f"
+}

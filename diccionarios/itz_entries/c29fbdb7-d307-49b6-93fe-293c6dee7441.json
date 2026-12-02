@@ -1,0 +1,19 @@
+{
+  "entryWord": "mokik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "enrollarlo (hilo), anudarlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr",
+  "examples": [
+    {
+      "example_maya": "Aʼ paal-ej tan-u-laj=mok-ik u-taabʼ aʼ jookʼ-ej",
+      "example_spa": "El niño está anudando, enredando todo el cordel del anzuelo",
+      "dialect": null
+    }
+  ],
+  "uuid": "c29fbdb7-d307-49b6-93fe-293c6dee7441"
+}

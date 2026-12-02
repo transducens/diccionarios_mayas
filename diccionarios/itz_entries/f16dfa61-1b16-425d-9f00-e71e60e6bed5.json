@@ -1,0 +1,24 @@
+{
+  "entryWord": "ixiʼim (la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "maíz",
+  "definitionDialect": "Spanish",
+  "additional_text": "nla Poaceae Zea mays npf (19912021) (19933/230) Mata cultivada cfr ajbox ìxiim, ajjuch-ixiim, ajkon-ixiım, ajkän ixiım, ajsäk ixiim, ajʼekʼ-juʼ ixiʼim, bʼox ixiʼim, buy-ixiʼim, ek-ixiım, ixkabal näl, ixkuxul-ixiïm, ixkän ixiïm, ixsäk-tux ixiim, ixʼekʼ-ju, juch-ixiim, juchʼ-ʼixiʼimnajaʼan, koj pekʼ, kon-ixiim, kon-ixiimnajaʼan, kuxul-ixiʼim, kʼän ixiʼim, leʼ ixiìm, näl ajtel, nik-ixiìm, päx-ixiım, säk ixiim, tasäj-ixiım, tzäk ixiìm",
+  "examples": [
+    {
+      "example_maya": "tuʼux pat-al-u-tzik yaabʼ ixiim",
+      "example_spa": "donde puede dar bastante maíz",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼwinik aʼmax (tiij) t-im-män-aj ixiim-ej, kim-ij",
+      "example_spa": "El hombre a quien compré maíz murió",
+      "dialect": null
+    }
+  ],
+  "uuid": "f16dfa61-1b16-425d-9f00-e71e60e6bed5"
+}

@@ -1,0 +1,39 @@
+{
+  "entryWord": "jakäl uyool",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "espantarse, sorprenderse, asustarse",
+  "definitionDialect": "",
+  "additional_text": "frvi (vir & nlb) (1992167-68) rz OOL (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-jak-äl uy-ool aʼ tzimin-ej",
+      "example_spa": "La bestia se está espantando",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-jak-äl inw-ool tuʼux k-inw-il-ik bʼoon meyaj t-u-bʼet-aj aj-Josej t-u-jun-al",
+      "example_spa": "Me sorprendo de ver cuánto trabajo hizo José, él sólo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jak-ij uy-ool",
+      "example_spa": "Se sorprendió, se espantó",
+      "dialect": null
+    },
+    {
+      "example_maya": "Laʼaytiʼk-u-jak-äl uy-ool et-e(l) mix=bʼaʼal",
+      "example_spa": "El se asusta por nada",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼt-u-wakʼ-s-(aj-00), u-tzʼon-ooʼ-ej, y-okʼ u-jak-äl uy-ool aʼ ʼayim-ej",
+      "example_spa": "y dispararon sus armas para espantar el lagarto",
+      "dialect": null
+    }
+  ],
+  "uuid": "7cb4b79b-a230-4c7c-af4c-90367badb81e"
+}

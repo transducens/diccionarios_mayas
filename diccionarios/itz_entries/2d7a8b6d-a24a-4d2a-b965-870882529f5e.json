@@ -1,0 +1,19 @@
+{
+  "entryWord": "ʼayropweertoj (1a)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aeropuerto",
+  "definitionDialect": "Spanish",
+  "additional_text": "nla (199224-5)",
+  "examples": [
+    {
+      "example_maya": "kaʼ tal-een tak ti ayropweertoj",
+      "example_spa": "cuando vine, hasta el aeropuerto",
+      "dialect": null
+    }
+  ],
+  "uuid": "2d7a8b6d-a24a-4d2a-b965-870882529f5e"
+}

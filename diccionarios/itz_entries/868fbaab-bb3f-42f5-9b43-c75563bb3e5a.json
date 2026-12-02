@@ -1,0 +1,19 @@
+{
+  "entryWord": "chʼejik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "picarse",
+  "definitionDialect": "",
+  "additional_text": "vr",
+  "examples": [
+    {
+      "example_maya": "Uy-ich aʼ cheʼ-ej t-u-chʼej-aj u- bʼaj et-el aʼ bʼutzʼ lubʼ-ij-ej",
+      "example_spa": "La fruta del palo se picó toda con la argenia que cayó",
+      "dialect": null
+    }
+  ],
+  "uuid": "868fbaab-bb3f-42f5-9b43-c75563bb3e5a"
+}

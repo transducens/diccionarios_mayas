@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼolkʼaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "caerse golpeando",
+  "definitionDialect": "",
+  "additional_text": "vi (celer) cfr kʼolol",
+  "examples": [
+    {
+      "example_maya": "Kʼol-kʼ-aj-ij aʼ tun-ich-ej",
+      "example_spa": "Rodó golpeando la piedra",
+      "dialect": null
+    }
+  ],
+  "uuid": "cb511559-e7b3-43c1-bd83-c5840d9c97dd"
+}

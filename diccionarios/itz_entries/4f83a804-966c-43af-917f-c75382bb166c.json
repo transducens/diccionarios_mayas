@@ -1,0 +1,19 @@
+{
+  "entryWord": "muuchʼtik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "amontonarse, hacerse un montón",
+  "definitionDialect": "es",
+  "additional_text": "vr",
+  "examples": [
+    {
+      "example_maya": "Tan-u-muuchʼ-t-ik u-bʼaj xan",
+      "example_spa": "El también está haciéndose montón, agregándose al grupo",
+      "dialect": null
+    }
+  ],
+  "uuid": "4f83a804-966c-43af-917f-c75382bb166c"
+}

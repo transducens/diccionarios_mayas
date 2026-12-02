@@ -1,0 +1,39 @@
+{
+  "entryWord": "peeksik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "moverlo, menearlo, moverlo de un lado a otro",
+  "definitionDialect": "",
+  "additional_text": "vtlc Vocal generalmente se acorta en formas con la base transitiva rz PEEK (1) var peksik",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej tulakal pat-al u-pe(e)k-s-ik Jach yan u-mukʼ",
+      "example_spa": "El hombre puede mover todo Tiene mucha fuerza",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik-ej tulakal pat-al u-bʼet-ik Chen k-u-pek-s-ik u-chiʼ i tulakal k-u-men-bʼ-el",
+      "example_spa": "El hombre puede hacer todo Sólo mueve su boca y todo se hace",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pek-es!",
+      "example_spa": "¡Móvelo!",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-pe(e)k-s-ik-ooʼ et u-macheetej t-u-chun aʼ cheʼ-ej",
+      "example_spa": "Lo mueven con sus machetes al tronco del palo (199123247)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tun-pe(e)k-s-ik aʼ kampaanaaj, tulakal aʼ ʼakʼabʼ-ej",
+      "example_spa": "Tocan la campana toda la noche (199123326-27)",
+      "dialect": null
+    }
+  ],
+  "uuid": "28e2677f-96f6-46df-82fe-b301e73d6be3"
+}

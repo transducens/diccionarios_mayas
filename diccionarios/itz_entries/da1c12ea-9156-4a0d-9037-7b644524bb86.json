@@ -1,0 +1,24 @@
+{
+  "entryWord": "manal (2b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "comprar",
+  "definitionDialect": "Español",
+  "additional_text": "vact (197910/297) (197911/72) rz MÄN (1) cfr ajmanal, ixmanal, män- (1a)",
+  "examples": [
+    {
+      "example_maya": "In-kaʼaj ti man-al y-okʼ in-ta-s-ik bʼäkʼ",
+      "example_spa": "Voy a comprar para que traiga carne",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ti Peten-e bʼin-een joʼl-ej-i ti man-al",
+      "example_spa": "A Flores, fui ayer a comprar",
+      "dialect": null
+    }
+  ],
+  "uuid": "da1c12ea-9156-4a0d-9037-7b644524bb86"
+}

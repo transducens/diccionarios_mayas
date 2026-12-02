@@ -1,0 +1,29 @@
+{
+  "entryWord": "-xeetʼ (c)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tramo, pedazo",
+  "definitionDialect": "Spanish",
+  "additional_text": "cln xeetʼ > xetʼ (op) rz XETʼ (1)",
+  "examples": [
+    {
+      "example_maya": "jun=xeetʼ nokʼ",
+      "example_spa": "un pedazo de ropa, tela",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼ=xeetʼ sum",
+      "example_spa": "dos pedazos de lazo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan ten jun=xeetʼ luʼum tuʼux k-in-meyaj",
+      "example_spa": "Tengo un pedazo de tierra donde trabajo",
+      "dialect": null
+    }
+  ],
+  "uuid": "15e1dd8a-1979-40e5-b9b3-c0cd8d08aa8c"
+}

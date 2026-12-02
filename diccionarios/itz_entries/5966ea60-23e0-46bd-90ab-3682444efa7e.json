@@ -1,0 +1,24 @@
+{
+  "entryWord": "yeenaj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "luna llena",
+  "definitionDialect": "",
+  "additional_text": "adj, nla cfr bʼe tik yeenaj, luunaj-yeenaj",
+  "examples": [
+    {
+      "example_maya": "Ix-ʼuj tan-u-bʼet-ik yeenaj",
+      "example_spa": "La luna está haciendo llena",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ yeenaj-ej joʼm-ij u-bʼe-t-ik",
+      "example_spa": "La llena, ya lo hizo",
+      "dialect": null
+    }
+  ],
+  "uuid": "5966ea60-23e0-46bd-90ab-3682444efa7e"
+}

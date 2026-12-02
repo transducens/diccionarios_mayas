@@ -1,0 +1,19 @@
+{
+  "entryWord": "noj-tat",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "anciano, señor, papaito (con cariño)",
+  "definitionDialect": "es",
+  "additional_text": "cptn2dii (adj & n1) cfr ajnoj-tat, ixnoj-tat",
+  "examples": [
+    {
+      "example_maya": "Aʼ noj=tat-ej kʼoj-aʼan",
+      "example_spa": "El anciano está enfermo",
+      "dialect": null
+    }
+  ],
+  "uuid": "b583163b-5aa0-469e-8b19-e6e88083fe4b"
+}

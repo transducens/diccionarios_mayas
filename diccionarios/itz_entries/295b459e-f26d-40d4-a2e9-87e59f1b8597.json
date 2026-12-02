@@ -1,0 +1,19 @@
+{
+  "entryWord": "sum-taabʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mecapal de henequén",
+  "definitionDialect": "",
+  "additional_text": "cptnla (n1 & n1) rz TAABʼ (1)",
+  "examples": [
+    {
+      "example_maya": "T-in-män-aj kij tiʼij im-bʼet-ik-al in-sum=taabʼ",
+      "example_spa": "Compré henequén para que yo haga mi mecapal",
+      "dialect": null
+    }
+  ],
+  "uuid": "295b459e-f26d-40d4-a2e9-87e59f1b8597"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Naraanjoj (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Naranjo, Petén",
+  "definitionDialect": "Español",
+  "additional_text": "np",
+  "examples": [
+    {
+      "example_maya": "Jach yaabʼ mak bʼin(-ij) Naraanjo(j)",
+      "example_spa": "Mucha gente fueron al Naranjo (199124480)",
+      "dialect": null
+    }
+  ],
+  "uuid": "6af05e6a-5f16-4690-9fed-a37fe6550698"
+}

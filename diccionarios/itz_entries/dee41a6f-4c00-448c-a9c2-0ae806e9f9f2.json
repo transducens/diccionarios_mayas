@@ -1,0 +1,19 @@
+{
+  "entryWord": "chächäktal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ponerse algo rojo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vinco (19927/2621) rz CHAK (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-chä-chäk-tal aʼ topʼ-ej",
+      "example_spa": "Está poniéndose roja la flor",
+      "dialect": null
+    }
+  ],
+  "uuid": "dee41a6f-4c00-448c-a9c2-0ae806e9f9f2"
+}

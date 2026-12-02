@@ -1,0 +1,19 @@
+{
+  "entryWord": "dʼesayuunojtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "desayunarlo",
+  "definitionDialect": "Esp",
+  "additional_text": "vt cfr dʼesayunaartik",
+  "examples": [
+    {
+      "example_maya": "Tan-in-dʼesayuunoj-t-ik bʼäkʼ",
+      "example_spa": "Estoy desayunando carne",
+      "dialect": null
+    }
+  ],
+  "uuid": "b8005f9b-b876-4910-a7c3-4b0e6c13c6ce"
+}

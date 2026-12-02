@@ -1,0 +1,24 @@
+{
+  "entryWord": "Tikʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tikal",
+  "definitionDialect": "",
+  "additional_text": "topo (19922186-187) (19932/ 1834) tiʼ (ʼa)kʼal > Tikʼal var Tikal cfr ʼakʼal, kʼal (2b)",
+  "examples": [
+    {
+      "example_maya": "in-ten-ej u-meyaj-il-en Paarke Nasional Tikʼal",
+      "example_spa": "yo soy trabajador del parque nacional Tikal",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tal-een Tikʼal",
+      "example_spa": "Vine de Tikal",
+      "dialect": null
+    }
+  ],
+  "uuid": "8146d5f2-6776-45fe-98de-ade65d5fc78e"
+}

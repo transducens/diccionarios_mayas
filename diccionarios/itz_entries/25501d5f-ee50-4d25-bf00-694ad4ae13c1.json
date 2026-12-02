@@ -1,0 +1,19 @@
+{
+  "entryWord": "chejik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cargarse (racimo, montón de fruta)",
+  "definitionDialect": "",
+  "additional_text": "vtr ʼpas1 cfr chejkʼesik",
+  "examples": [
+    {
+      "example_maya": "Aʼ cheʼ-ej tan-u-chej-ik uy-ich",
+      "example_spa": "El palo se está cargando de fruta",
+      "dialect": null
+    }
+  ],
+  "uuid": "25501d5f-ee50-4d25-bf00-694ad4ae13c1"
+}

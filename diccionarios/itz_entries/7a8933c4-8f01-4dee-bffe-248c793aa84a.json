@@ -1,0 +1,24 @@
+{
+  "entryWord": "-il",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estatus intransitivo incompletivo",
+  "definitionDialect": "",
+  "additional_text": "(3a) Ell -VI sufijo -Vl suf cfr -il (3b)",
+  "examples": [
+    {
+      "example_maya": "Aʼ kʼoj-aʼan-ej tan-u-pech-tal, ya maʼ u-kʼaʼt-ij likʼ-il",
+      "example_spa": "El enfermo sólo acostado, botado quiere estar, ya no quiere levantarse (19927/2312)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ tzimin k-a-bʼi-s-ik-ej ya bʼel u-kaʼa(j) ti kim-il",
+      "example_spa": "La bestia que llevas ya va morir (19932/254)",
+      "dialect": null
+    }
+  ],
+  "uuid": "7a8933c4-8f01-4dee-bffe-248c793aa84a"
+}

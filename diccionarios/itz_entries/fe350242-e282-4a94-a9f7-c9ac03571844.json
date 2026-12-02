@@ -1,0 +1,19 @@
+{
+  "entryWord": "pixik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cubrirlo, taparlo, cobijarlo",
+  "definitionDialect": "",
+  "additional_text": "vtr (19927/2278) rz PIX (1)",
+  "examples": [
+    {
+      "example_maya": "Aʼ lak-ej nok-aʼan tan-u-pix-ik aʼ jeʼ-ej",
+      "example_spa": "El cajete está embrocado cubriendo el huevo",
+      "dialect": null
+    }
+  ],
+  "uuid": "fe350242-e282-4a94-a9f7-c9ac03571844"
+}

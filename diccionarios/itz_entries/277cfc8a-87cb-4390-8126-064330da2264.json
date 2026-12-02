@@ -1,0 +1,29 @@
+{
+  "entryWord": "yäjtal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sazonarse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vinco (19912078-79) (19912094-96) (19912097-98)",
+  "examples": [
+    {
+      "example_maya": "Ya yäj, k-u-yäj-tal",
+      "example_spa": "Ya sazón, se sazona",
+      "dialect": null
+    },
+    {
+      "example_maya": "I bʼaay-loj, k-u-pakʼ-t-ik mak, u-yäj-tal aʼ näl-ej",
+      "example_spa": "Y así, espera uno que sazone la mazorca",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ-kaʼ yäj-ak aʼ näl-ej, k-u-kap-äl mak ti watzʼ",
+      "example_spa": "Cuando se sazone el maíz, comienza uno a doblar",
+      "dialect": null
+    }
+  ],
+  "uuid": "277cfc8a-87cb-4390-8126-064330da2264"
+}

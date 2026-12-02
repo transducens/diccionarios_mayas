@@ -1,0 +1,24 @@
+{
+  "entryWord": "kʼaʼap (1c)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "apretado, ajustado",
+  "definitionDialect": "Spanish",
+  "additional_text": "radj cfr kakaap; kʼaʼap-kʼaʼap",
+  "examples": [
+    {
+      "example_maya": "Uy-ok aʼkʼan=cheʼ-ej kʼaʼap",
+      "example_spa": "La pata del asiento está ajustado",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "U-yaam u-xaʼay jach kʼaʼap",
+      "example_spa": "La abra de la horqueta (del palo) está muy estrecho (19932/1767)",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "f95be057-f9fe-413a-bdb0-ad35e096d851"
+}

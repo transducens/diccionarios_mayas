@@ -1,0 +1,24 @@
+{
+  "entryWord": "tzʼaapal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "montón de",
+  "definitionDialect": "Spanish",
+  "additional_text": "n6a (19932/47) rz TZʼÄP (1)",
+  "examples": [
+    {
+      "example_maya": "Yaabʼ u-tzʼaap-al aʼ cheʼ-ej",
+      "example_spa": "Hay muchos montones de madera",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-tzʼaap-al aʼ cheʼ-ej, bʼi-s-äbʼ-ij",
+      "example_spa": "La estiba de palos se la llevaron",
+      "dialect": null
+    }
+  ],
+  "uuid": "43cba4e8-113e-4cdc-88d6-248049b2d9b3"
+}

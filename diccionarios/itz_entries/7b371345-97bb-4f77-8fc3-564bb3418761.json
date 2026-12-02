@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼexik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "intercambiarlo",
+  "definitionDialect": "general",
+  "additional_text": "vtr",
+  "examples": [
+    {
+      "example_maya": "Tan-u-kʼex-ik aʼ bʼuʼul et-el ixiʼim",
+      "example_spa": "Está intercambiando frijol por maíz",
+      "dialect": null
+    }
+  ],
+  "uuid": "7b371345-97bb-4f77-8fc3-564bb3418761"
+}

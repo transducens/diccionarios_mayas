@@ -1,0 +1,24 @@
+{
+  "entryWord": "manij kʼin",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hace poco tiempo, hace varias días",
+  "definitionDialect": "Spanish",
+  "additional_text": "frvi, fradv (vi n1) rz MAN (3) cfr manäl (a)",
+  "examples": [
+    {
+      "example_maya": "Man-ij kʼin xik-en",
+      "example_spa": "Hace poco tiempo, pasaron varios días que fui",
+      "dialect": null
+    },
+    {
+      "example_maya": "Man-ij kʼin i maʼ tak-ech",
+      "example_spa": "Pasaron días y no has venido",
+      "dialect": null
+    }
+  ],
+  "uuid": "4302b1a2-29bc-447c-b545-c3036318c33a"
+}

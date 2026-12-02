@@ -1,0 +1,19 @@
+{
+  "entryWord": "tiʼij kän-pʼeel kʼin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "para cuatro días",
+  "definitionDialect": "Spanish",
+  "additional_text": "fradv (prep frn[num & cln n1]) rz KÄN (1)",
+  "examples": [
+    {
+      "example_maya": "Mään-t-ej ten a-tzʼon tiʼij kän=pʼeel kʼin",
+      "example_spa": "Préstame tu escopeta para cuatro días",
+      "dialect": null
+    }
+  ],
+  "uuid": "2d1c6ab8-9365-4119-ba48-e493eebfebaf"
+}

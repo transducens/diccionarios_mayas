@@ -1,0 +1,24 @@
+{
+  "entryWord": "chokwil ij keʼelil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "malaria, paludismo",
+  "definitionDialect": "es",
+  "additional_text": "nphr (avn5 conj n3d) (199116139-140) rts CHOK (2), IJ (2), KEʼEL (1) syn paludʼiismoj (la)",
+  "examples": [
+    {
+      "example_maya": "Yan ten chok-w-il, i keʼel-il",
+      "example_spa": "Tengo paludismo",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼ ti(i), kap-ij ti chok-w-il, i keʼel-il",
+      "example_spa": "entonces empezó a tener calenturas y fríos",
+      "dialect": null
+    }
+  ],
+  "uuid": "e75a0b08-294f-42f7-a201-cca6940251e3"
+}

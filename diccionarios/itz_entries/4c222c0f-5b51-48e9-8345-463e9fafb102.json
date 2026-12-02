@@ -1,0 +1,19 @@
+{
+  "entryWord": "it pʼook",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "copa o fondo de sombrero",
+  "definitionDialect": "general",
+  "additional_text": "frnposd (n1b of n1)",
+  "examples": [
+    {
+      "example_maya": "Uy-it aʼ pʼook-ej tan-u-jol-ol",
+      "example_spa": "La copa del sombrero se está rompiendo",
+      "dialect": null
+    }
+  ],
+  "uuid": "4c222c0f-5b51-48e9-8345-463e9fafb102"
+}

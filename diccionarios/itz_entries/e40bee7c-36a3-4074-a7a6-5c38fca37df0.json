@@ -1,0 +1,29 @@
+{
+  "entryWord": "jeleʼej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aspecto asegurativo, sí, desde luego, por supuesto",
+  "definitionDialect": "Spanish",
+  "additional_text": "ASEG (199124142) (199124367) (19805/2633c) -ej (2a) puede aparecer al fin de la frase: jeʼ-leʼ  -ej rcs JEʼ (1), -LEʼ (1) cfr jeʼ- (1b)",
+  "examples": [
+    {
+      "example_maya": "Jeʼ-lej!",
+      "example_spa": "¡Sí! ¡si!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Wa(j) maʼ, jeʼ-leʼ in-kin-s-ik kʼeken-ej",
+      "example_spa": "Si no, mato coches",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jeʼ-leʼ u-wen-el-ej",
+      "example_spa": "Si va a dormir",
+      "dialect": null
+    }
+  ],
+  "uuid": "e40bee7c-36a3-4074-a7a6-5c38fca37df0"
+}

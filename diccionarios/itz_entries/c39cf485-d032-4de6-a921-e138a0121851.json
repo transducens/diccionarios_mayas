@@ -1,0 +1,19 @@
+{
+  "entryWord": "kon-ixiimnajaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ha sido vendedor de maíz",
+  "definitionDialect": "es",
+  "additional_text": "partlb rcs KON (2), IXIIM (1) cfr kon (2a); kon-ixiım",
+  "examples": [
+    {
+      "example_maya": "Kon=ixiim-n-aj-aʼan-en",
+      "example_spa": "He sido vendedor de maíz",
+      "dialect": "(1980.7/ 24.53b)"
+    }
+  ],
+  "uuid": "c39cf485-d032-4de6-a921-e138a0121851"
+}

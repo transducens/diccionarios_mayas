@@ -1,0 +1,29 @@
+{
+  "entryWord": "bʼaayloʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "así",
+  "definitionDialect": "",
+  "additional_text": "(a) adv rz -LOʼ (1) vars bʼayloʼ, bʼaayloj",
+  "examples": [
+    {
+      "example_maya": "Jach bʼaay-loʼ in-kʼaʼt-ij-ej",
+      "example_spa": "Así mero lo quiero",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ bʼaay-loʼ ich uy-aʼl-ik",
+      "example_spa": "No es así como lo dijo",
+      "dialect": null
+    },
+    {
+      "example_maya": "I bʼaay-loʼ t-u-bʼet-aj-ej",
+      "example_spa": "Y así lo hizo (19911779)",
+      "dialect": null
+    }
+  ],
+  "uuid": "5c77800f-4e00-4efb-8623-237e173c1b83"
+}

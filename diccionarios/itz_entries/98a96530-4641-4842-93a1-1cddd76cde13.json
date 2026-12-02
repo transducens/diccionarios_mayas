@@ -1,0 +1,39 @@
+{
+  "entryWord": "-muuchʼ (1c)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "montón, grupo, junta, reunion",
+  "definitionDialect": "es",
+  "additional_text": "cln cfr jun-muuchʼ ʼekʼ(00ʼ), jun-muuchʼ ʼekʼooʼ letzʼkʼetakooʼ, -muchʼ-kʼabʼ, -muchʼ-kʼääʼ (b), muchʼ-kʼäʼ (b) sin -muul (1b)",
+  "examples": [
+    {
+      "example_maya": "jun=muuchʼ ixiʼim, kaʼ=muuchʼ",
+      "example_spa": "un montón de maíz, dos montones",
+      "dialect": null
+    },
+    {
+      "example_maya": "jun=muuchʼ luʼum",
+      "example_spa": "un montón de tierra",
+      "dialect": null
+    },
+    {
+      "example_maya": "jum=muuchʼ winik-00ʼ",
+      "example_spa": "un grupo de hombres",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼ=muuchʼ winik ʼItzaj-ooʼ",
+      "example_spa": "dos grupos de hombres Itzajes",
+      "dialect": null
+    },
+    {
+      "example_maya": "jun=muuchʼ-iliʼ",
+      "example_spa": "solo un montón",
+      "dialect": null
+    }
+  ],
+  "uuid": "98a96530-4641-4842-93a1-1cddd76cde13"
+}

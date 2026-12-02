@@ -1,0 +1,29 @@
+{
+  "entryWord": "lochkʼotak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "jorobado, torcido, doblado",
+  "definitionDialect": "",
+  "additional_text": "adj3 sin lolochkij",
+  "examples": [
+    {
+      "example_maya": "Loch-kʼ-otak u-xiʼm-al aʼ winik-ej",
+      "example_spa": "Jorobado camina el hombre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ cheʼ-ej maʼ kiʼ jach loch-kʼ-otak",
+      "example_spa": "El palo no es bueno, está muy torcido",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach loch-kʼ-otak u-bʼel aʼ bʼej-ej",
+      "example_spa": "Muy torcido va el camino (tiene mucha curva)",
+      "dialect": null
+    }
+  ],
+  "uuid": "8d85a5d9-2498-4d85-a0b0-a5f83c907af2"
+}

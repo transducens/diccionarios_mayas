@@ -1,0 +1,24 @@
+{
+  "entryWord": "kiʼ-ichbʼeʼen",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "simpático, amable, apreciado",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptadj4c (adj & nla) rz ICH (1)",
+  "examples": [
+    {
+      "example_maya": "Ix-chup-ej kiʼ=ich-bʼeʼen",
+      "example_spa": "La muchacha simpatiza, es simpática, amable, apreciada (19932/517)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach kiʼ=ʼich-bʼeʼen i jach yakun-bʼeʼen",
+      "example_spa": "Es muy amable y muy considerado",
+      "dialect": null
+    }
+  ],
+  "uuid": "eb9bfc83-c719-44d3-afc1-843aa5063d8e"
+}

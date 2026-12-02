@@ -1,0 +1,19 @@
+{
+  "entryWord": "säp (1a)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "simple, sin sabor",
+  "definitionDialect": "Spanish",
+  "additional_text": "radj cfr säsäp; säp-säp",
+  "examples": [
+    {
+      "example_maya": "Aʼ jan-al ki-jan-t-ik-ej jach säp Maʼan mix u-taabʼ-il",
+      "example_spa": "La comida que comemos es muy simple No tiene ni sal",
+      "dialect": null
+    }
+  ],
+  "uuid": "7038e855-c3c3-4ee1-8473-85cea548e715"
+}

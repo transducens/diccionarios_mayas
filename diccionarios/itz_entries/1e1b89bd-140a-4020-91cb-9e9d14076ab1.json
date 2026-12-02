@@ -1,0 +1,24 @@
+{
+  "entryWord": "ʼox-pʼeel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tres (inanimado)",
+  "definitionDialect": "",
+  "additional_text": "cptnum (num & cln) var ʼox-pʼe",
+  "examples": [
+    {
+      "example_maya": "Yan a-xiʼma(l)-t-ik ʼox=pʼee(l) kilometro(j)",
+      "example_spa": "Tienes que caminar tres kilómetros (19927/138)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ ox=pʼeel jeʼ-laʼ chich-tak",
+      "example_spa": "Los tres están duros todavía (19932/183)",
+      "dialect": null
+    }
+  ],
+  "uuid": "1e1b89bd-140a-4020-91cb-9e9d14076ab1"
+}

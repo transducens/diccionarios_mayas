@@ -1,0 +1,29 @@
+{
+  "entryWord": "bʼotik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tocarlo, golpearlo, golpear dos cosas (con un sonido)",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr rz BʼOT (1) cfr bʼotkʼesik",
+  "examples": [
+    {
+      "example_maya": "Tan-im-bʼot-ik aʼ cheʼ-ej t-u-men kiʼ t-inw-ich u-jum",
+      "example_spa": "Estoy golpeando el palo (los palos) porque me gusta el sonido",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ paal-ej tan-u-bʼot-ik u-pol ti luʼum",
+      "example_spa": "El niño está golpeando su cabeza en el suelo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Lukʼ-es aʼ pootej t-aʼ paal-ej Tan-u-bʼot-ik t-aʼ tun-ich-ej",
+      "example_spa": "Quítale el pocillo al niño Está golpeándolo en la piedra",
+      "dialect": null
+    }
+  ],
+  "uuid": "f37c9661-bdcb-46e2-9b67-022ad33eba0c"
+}

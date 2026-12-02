@@ -1,0 +1,19 @@
+{
+  "entryWord": "xan-xan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "muy tarde",
+  "definitionDialect": "",
+  "additional_text": "cptadv (redup) rz XAN (2) cfr xan (2a)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-xan=xan=tal",
+      "example_spa": "Está viniendo muy tarde, muy atrasado",
+      "dialect": null
+    }
+  ],
+  "uuid": "8bbc48c9-4b60-4a48-bde7-30a9a9bafaa9"
+}

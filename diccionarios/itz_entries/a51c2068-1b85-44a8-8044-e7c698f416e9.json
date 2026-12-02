@@ -1,0 +1,24 @@
+{
+  "entryWord": "tatak-kʼäʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "buscar a tientas",
+  "definitionDialect": "",
+  "additional_text": "cptap (ap[redup] & n1) ta-tak=kʼäʼ > tatakkʼääʼ (op, esp / __#) rcs TÄK (1), KʼÄʼ (1) cfr tak (3), tak-kʼäʼ sin tatal-kʼä",
+  "examples": [
+    {
+      "example_maya": "Tan-u-ta-tak-kʼääʼ",
+      "example_spa": "Está buscando a tientas",
+      "dialect": null
+    },
+    {
+      "example_maya": "ta-tak=k äʼ-n-aj-ij",
+      "example_spa": "buscó a tientas",
+      "dialect": null
+    }
+  ],
+  "uuid": "a51c2068-1b85-44a8-8044-e7c698f416e9"
+}

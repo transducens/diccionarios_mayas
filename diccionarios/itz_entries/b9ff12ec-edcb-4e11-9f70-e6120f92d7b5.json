@@ -1,0 +1,24 @@
+{
+  "entryWord": "wex (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pantalón, calzones, calzoncillo",
+  "definitionDialect": "",
+  "additional_text": "nla (19932/1637) cfr muchiilajil wex, tzuk-wex?",
+  "examples": [
+    {
+      "example_maya": "Maʼloʼ nokʼ tiʼi(j) wex",
+      "example_spa": "Es buena tela para pantalón",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-in-kiʼ=bel i in-wex-ej laj wachʼ-al u-chuy-al pach-il",
+      "example_spa": "Iba muy bonito y mi pantalón, toda la costura está descocida por detrás",
+      "dialect": null
+    }
+  ],
+  "uuid": "b9ff12ec-edcb-4e11-9f70-e6120f92d7b5"
+}

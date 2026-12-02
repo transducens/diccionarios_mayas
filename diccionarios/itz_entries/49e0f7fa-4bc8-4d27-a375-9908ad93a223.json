@@ -1,0 +1,19 @@
+{
+  "entryWord": "lemkʼesik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "reflejarlo",
+  "definitionDialect": "es",
+  "additional_text": "caus1 (celer) ʼvi(celer) cfr lemkuntik",
+  "examples": [
+    {
+      "example_maya": "Aʼ paal-ej tan-u-lem-kʼ-es-ik uy-ich t-u-sa(a)k aʼ jaʼ-ej",
+      "example_spa": "El niño está reflejando su cara con el brillo del agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "49e0f7fa-4bc8-4d27-a375-9908ad93a223"
+}

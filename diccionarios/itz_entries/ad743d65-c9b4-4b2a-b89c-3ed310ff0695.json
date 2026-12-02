@@ -1,0 +1,19 @@
+{
+  "entryWord": "lukʼik",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tragarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr rz LUKʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-lukʼ-ik jan-al maʼ kʼux-aʼan",
+      "example_spa": "Está tragando comida sin masticar (no masticado)",
+      "dialect": null
+    }
+  ],
+  "uuid": "ad743d65-c9b4-4b2a-b89c-3ed310ff0695"
+}

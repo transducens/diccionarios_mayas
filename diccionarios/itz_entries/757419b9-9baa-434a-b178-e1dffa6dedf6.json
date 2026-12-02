@@ -1,0 +1,24 @@
+{
+  "entryWord": "letʼ-leetʼnak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "piqueado, piqueándose",
+  "definitionDialect": "Spanish",
+  "additional_text": "part4 rz LEETʼ (1) cfr leʼleetʼnak",
+  "examples": [
+    {
+      "example_maya": "Letʼ-leetʼ-n-ak aʼ juʼum-ej",
+      "example_spa": "Está piqueado el papel",
+      "dialect": null
+    },
+    {
+      "example_maya": "Letʼ-leetʼ-nak u-pach aʼ cheʼ-ej",
+      "example_spa": "La cáscara del palo está piqueándose",
+      "dialect": null
+    }
+  ],
+  "uuid": "757419b9-9baa-434a-b178-e1dffa6dedf6"
+}

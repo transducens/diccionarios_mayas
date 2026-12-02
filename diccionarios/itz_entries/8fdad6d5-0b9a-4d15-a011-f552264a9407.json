@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼiitzʼ (la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "relleno",
+  "definitionDialect": "general",
+  "additional_text": "nval",
+  "examples": [
+    {
+      "example_maya": "Aʼ-laʼ u-tzʼiitzʼ aʼ bʼuj-al-il-ej",
+      "example_spa": "Este es el relleno de la rajadura",
+      "dialect": null
+    }
+  ],
+  "uuid": "8fdad6d5-0b9a-4d15-a011-f552264a9407"
+}

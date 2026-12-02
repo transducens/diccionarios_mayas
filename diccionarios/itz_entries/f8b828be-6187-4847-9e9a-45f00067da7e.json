@@ -1,0 +1,19 @@
+{
+  "entryWord": "säktal",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "blanquearse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vinco rz SÄK (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-säk-tal u-tzoʼotz-el u-pol",
+      "example_spa": "Se está blanqueando su pelo",
+      "dialect": null
+    }
+  ],
+  "uuid": "f8b828be-6187-4847-9e9a-45f00067da7e"
+}

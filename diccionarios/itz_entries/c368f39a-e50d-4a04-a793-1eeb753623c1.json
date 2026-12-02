@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼuutʼbʼul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rellenarlo",
+  "definitionDialect": "Español",
+  "additional_text": "pas1",
+  "examples": [
+    {
+      "example_maya": "Tan-u-bʼuutʼ-bʼ-ul u-chiʼ aʼ jaʼ-ej",
+      "example_spa": "Están rellenando la orilla del lago",
+      "dialect": null
+    }
+  ],
+  "uuid": "c368f39a-e50d-4a04-a793-1eeb753623c1"
+}

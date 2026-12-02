@@ -1,0 +1,24 @@
+{
+  "entryWord": "lichkʼaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "salirse, sacarse (de golpe)",
+  "definitionDialect": "",
+  "additional_text": "vi (celer) cfr lichil",
+  "examples": [
+    {
+      "example_maya": "Tan-u-lich-kʼ-aJ-al aʼ kʼiʼix-ej",
+      "example_spa": "Está saliéndose la espina",
+      "dialect": null
+    },
+    {
+      "example_maya": "Lich-kʼ-aj-ij u-joʼol aʼ klaabʼoj-ej",
+      "example_spa": "Salió la cabeza del clavo",
+      "dialect": null
+    }
+  ],
+  "uuid": "11b41200-6c5d-4615-81ba-26c0cbceb532"
+}

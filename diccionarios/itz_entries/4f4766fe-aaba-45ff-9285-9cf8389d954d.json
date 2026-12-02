@@ -1,0 +1,24 @@
+{
+  "entryWord": "ʼeneeroj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "enero",
+  "definitionDialect": "",
+  "additional_text": "(1a) np (19912041) (19922114-17)",
+  "examples": [
+    {
+      "example_maya": "K-u-man u-mes-i(l), tulakal u-mes-il ʼeneero(j)",
+      "example_spa": "Pasa el mes, todo el mes de enero",
+      "dialect": null
+    },
+    {
+      "example_maya": "t-u-men ti ki-kaJ-al, Gwatemaalaj-ej San Bʼenito(j) k-u-bʼet-ik keʼel chen t-u-mes-il dʼisiyeembʼre(j), nobʼiyeembʼre(j), i ʼeneeroj",
+      "example_spa": "por que en nuestra tierra, Guatemala, en San Benito, hace frío solo en los meses de diciembre, noviembre y enero",
+      "dialect": null
+    }
+  ],
+  "uuid": "4f4766fe-aaba-45ff-9285-9cf8389d954d"
+}

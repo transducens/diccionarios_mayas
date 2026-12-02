@@ -1,0 +1,24 @@
+{
+  "entryWord": "neʼestik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "desbastarlo (palo con navaja)",
+  "definitionDialect": "general",
+  "additional_text": "vt ʼvr cfr neestik",
+  "examples": [
+    {
+      "example_maya": "U-mak in-galon- ej maʼ kij",
+      "example_spa": "La tapa de mi galón no sirve",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan-in neʼes-t-ik y-okʼ u-jepʼ-tal",
+      "example_spa": "Tengo que desbastarlo para que entre apretado",
+      "dialect": null
+    }
+  ],
+  "uuid": "b2de8f81-d99a-41fa-a2ee-1c577d29c27f"
+}

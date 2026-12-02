@@ -1,0 +1,39 @@
+{
+  "entryWord": "kʼaʼam (1a)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "recio, sonoro, fuerte",
+  "definitionDialect": "Spanish",
+  "additional_text": "radj cfr kʼakʼaʼam; ajkaʼam-jaʼ, ajkaʼam-ikʼ, kʼaʼam-kʼaʼam",
+  "examples": [
+    {
+      "example_maya": "Jach kʼaʼam a-tan",
+      "example_spa": "Hablas muy recio",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Jach kʼaʼam aʼ ik-ej",
+      "example_spa": "El viento está muy fuerte",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "kʼaʼam jaʼ",
+      "example_spa": "agua recio (19932/481)",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Aʼakan-ej, jach kʼaʼam",
+      "example_spa": "El bramido es muy fuerte (19932/811)",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "U-baj aʼ winik-ej jach kʼaʼam u-jum",
+      "example_spa": "El golpe donde clava el hombre, muy fuerte es su sonido (19932/1534b)",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "adb1d89b-a7e6-47be-8619-0f35006829d8"
+}

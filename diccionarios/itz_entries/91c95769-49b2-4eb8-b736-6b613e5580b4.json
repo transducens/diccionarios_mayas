@@ -1,0 +1,19 @@
+{
+  "entryWord": "pʼäpʼlik uchiʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "saborear, mover los labios (como hablando), insultar en secreto",
+  "definitionDialect": "Español",
+  "additional_text": "frvt (vt3 n1b) rz CHIʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Kil uy-il-ik-en aʼ winik-ej, k-u-pʼäpʼ-l-ik u-chiʼ",
+      "example_spa": "Cuando me mira el hombre, mueve sus labios (como hablando)",
+      "dialect": null
+    }
+  ],
+  "uuid": "91c95769-49b2-4eb8-b736-6b613e5580b4"
+}

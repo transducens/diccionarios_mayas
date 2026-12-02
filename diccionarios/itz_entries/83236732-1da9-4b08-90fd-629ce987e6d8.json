@@ -1,0 +1,29 @@
+{
+  "entryWord": "muuchʼaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "amontonado",
+  "definitionDialect": "es",
+  "additional_text": "part1",
+  "examples": [
+    {
+      "example_maya": "Aʼ luch-ej y-okʼ aʼ näl mu(u)chʼ-aʼan-ej, teʼ yan-iʼij",
+      "example_spa": "La jícara, sobre el maíz amontonado, allí está (19927/1617)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chen t-u-pʼät-aj-ooʼ mu(u)chʼ-aʼan",
+      "example_spa": "Sólo lo dejaron amontonado (19927/1622)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ kakawaatej-ej mu(u)chʼ-aʼan t-u-taan in-kʼabʼ",
+      "example_spa": "Los cacahuates están amontonados en la planta de mi mano (19927/1629)",
+      "dialect": null
+    }
+  ],
+  "uuid": "83236732-1da9-4b08-90fd-629ce987e6d8"
+}

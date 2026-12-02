@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼutzʼtal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ponerse descriado, descriarse",
+  "definitionDialect": "general",
+  "additional_text": "vinco",
+  "examples": [
+    {
+      "example_maya": "Aʼ jaʼas-ej maʼ u-kaʼaj ti takʼ Tan-u-laj=tzʼutzʼ-tal",
+      "example_spa": "El plátano no va a madurar Se está descriando",
+      "dialect": null
+    }
+  ],
+  "uuid": "9ed872dc-63b9-438d-9bf8-4864486527bb"
+}

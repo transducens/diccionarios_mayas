@@ -1,0 +1,39 @@
+{
+  "entryWord": "kiij (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "dijo, quotativo",
+  "definitionDialect": "Spanish",
+  "additional_text": "CUOT kiij > kii > ki (op) cfr aalbäl, bin (1a)",
+  "examples": [
+    {
+      "example_maya": "Max kiij?",
+      "example_spa": "¿Quién lo dijo?",
+      "dialect": null
+    },
+    {
+      "example_maya": "kiij-ooʼ",
+      "example_spa": "dijeron",
+      "dialect": null
+    },
+    {
+      "example_maya": "“Aʼkin kaʼa-tzʼon-oʼjun=tu keej-ej\" ki(ij) ten \"maʼa-bʼel a-jan-t-ej uy-ok”",
+      "example_spa": "“El día que tires un venado, me dijo, \"no vayas a comer las patas\" (19911623-24)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaasi(j) k-u-sas-tal aʼ mak-ooʼ tun-man-(0)oʼt-aʼ prosesiyoon t-u-pach aʼ aanimas kii(j) aʼ mak-ooʼtiij-e(j)",
+      "example_spa": "Casi amanecen las gentes andando en la procesión atrás de las \"ánimas,” dicen la gente a ellos (199123199-202)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ paadrej k-u-tal las=ʼoocho(j) las=nweebʼe(j) u-bet-ej u-miisa(j) ʼaanimas kii(j) aʼmak-ooʼ",
+      "example_spa": "El padre viene a las ocho o a las nueve hacer la misa de \"ánimas,” decían las gentes (199123338-340)",
+      "dialect": null
+    }
+  ],
+  "uuid": "f378ff49-eeae-4dc1-a7bf-f657e13e04d0"
+}

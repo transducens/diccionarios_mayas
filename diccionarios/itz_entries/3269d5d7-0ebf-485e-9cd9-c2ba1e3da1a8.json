@@ -1,0 +1,29 @@
+{
+  "entryWord": "bʼajeʼlaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ahora, hoy",
+  "definitionDialect": "general",
+  "additional_text": "adv (19799/2839) rcs BʼA- (2), JEʼ- (1), -LAʼ (1) var bʼajeʼlaj cfr dʼeesdʼej bʼajeʼlaʼ ff, tak bʼajeʼlaʼ",
+  "examples": [
+    {
+      "example_maya": "A: Aʼ kʼin t-inw-il-aj-ech-ej, maʼ tal-eech waʼyej? B: Maʼ, Bʼa-jeʼ-laʼ tal-een-ej",
+      "example_spa": "A: ¿El día que te vi, no veniste aquí? B: No, (sólo) hasta ahora vine",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼa-jeʼ-laʼ u-tal (/u-tak) uy-etʼok",
+      "example_spa": "Ahora viene su amigo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Wa k-u-tal-el bʼa-jeʼ-laʼ-ej k-im-bʼel",
+      "example_spa": "Si viene hoy, me voy",
+      "dialect": null
+    }
+  ],
+  "uuid": "3269d5d7-0ebf-485e-9cd9-c2ba1e3da1a8"
+}

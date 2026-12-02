@@ -1,0 +1,24 @@
+{
+  "entryWord": "kʼuukintik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "retoñarlo",
+  "definitionDialect": "",
+  "additional_text": "vt2 ʼpas2 Forma poca usada",
+  "examples": [
+    {
+      "example_maya": "Aʼ paal-ej tan-u-kʼuukʼ-in-t-ik-en",
+      "example_spa": "El niño es mi retoño",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-chun aʼ cheʼ-ej tan-u-kʼuukʼ-in-t-ik aj-mu-mum leʼ",
+      "example_spa": "El tronco está retoñando sólo hojas tiernas",
+      "dialect": null
+    }
+  ],
+  "uuid": "c0e0f682-2a6a-4a67-9515-d42174ad2f90"
+}

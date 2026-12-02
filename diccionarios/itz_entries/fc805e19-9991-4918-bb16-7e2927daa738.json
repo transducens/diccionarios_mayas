@@ -1,0 +1,29 @@
+{
+  "entryWord": "läʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "viejo",
+  "definitionDialect": "es",
+  "additional_text": "adj (199124435) (19932/2175) (19932/2174) Sólo aparece antes del sustantivo rz LABʼ (1) cfr lälä, läʼ-läʼ, labʼ (1a)",
+  "examples": [
+    {
+      "example_maya": "Tulakal ix-läʼ naj-ooʼ-ej ya laj lubʼ-ooʼ",
+      "example_spa": "Todas las casas viejas, ya todas cayeron",
+      "dialect": null
+    },
+    {
+      "example_maya": "in-läʼ xanaʼ",
+      "example_spa": "mis zapatos viejos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tzʼoʼk-ij ʼox=pʼe kʼin lukʼ-uk-en t-aj-läʼ naj-ej",
+      "example_spa": "Hace tres días que me quité de la casa vieja",
+      "dialect": null
+    }
+  ],
+  "uuid": "fc805e19-9991-4918-bb16-7e2927daa738"
+}

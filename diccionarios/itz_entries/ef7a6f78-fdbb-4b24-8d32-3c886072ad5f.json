@@ -1,0 +1,39 @@
+{
+  "entryWord": "tzʼeek",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "un poco, un momento, un rato, escaso",
+  "definitionDialect": "Spanish",
+  "additional_text": "(1a) cuanto, pro cfr tzʼetzʼektak ff, laakʼ tzʼeek",
+  "examples": [
+    {
+      "example_maya": "Pakʼ-t-een tzʼeek! Maʼ tan-im-bʼel ti xan-tal",
+      "example_spa": "¡Espérame un momento! No voy a tardar",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pʼät-äʼ ten tzʼeek-iʼij (/tzʼeek aʼ bʼaʼax-iʼij)!",
+      "example_spa": "¡Déjame un poco de eso!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chen tzʼeek pʼat-ij",
+      "example_spa": "Sólo un poco quedó",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kʼaʼt-ij tzʼeek ixiʼim im-bʼen-es t-im meyaj",
+      "example_spa": "Quiero un poco de maíz para llevar a mi trabajo",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kʼaʼt-ij tzʼeek jan-al",
+      "example_spa": "Quiero un poco de comida",
+      "dialect": null
+    }
+  ],
+  "uuid": "ef7a6f78-fdbb-4b24-8d32-3c886072ad5f"
+}

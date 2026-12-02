@@ -1,0 +1,19 @@
+{
+  "entryWord": "say (3a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sollejo (de tortilla)",
+  "definitionDialect": "",
+  "additional_text": "nlb cfr sayil",
+  "examples": [
+    {
+      "example_maya": "u-say aʼ waj-ej",
+      "example_spa": "el sollejo de la tortilla Se levanta con aire cuando la tortilla está bien cocida",
+      "dialect": null
+    }
+  ],
+  "uuid": "26a0546c-e174-442b-94dc-97315a11fcac"
+}

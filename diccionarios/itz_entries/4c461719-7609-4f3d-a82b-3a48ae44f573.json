@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼuʼumsik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "espesarlo",
+  "definitionDialect": "",
+  "additional_text": "caus1 rz TZʼUʼM (1) cfr tzʼuʼmesik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tzʼuʼum-s-ik aʼ säkan-ej",
+      "example_spa": "Está espesando la masa",
+      "dialect": null
+    }
+  ],
+  "uuid": "4c461719-7609-4f3d-a82b-3a48ae44f573"
+}

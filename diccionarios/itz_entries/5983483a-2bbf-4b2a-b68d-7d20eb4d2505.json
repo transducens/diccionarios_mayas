@@ -1,0 +1,19 @@
+{
+  "entryWord": "il-bʼajtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cuidarlo, controlarlo",
+  "definitionDialect": "es",
+  "additional_text": "cptvt (T & REFL)",
+  "examples": [
+    {
+      "example_maya": "Tan-uy-il=bʼaj-t-ik u-kʼekʼen-ooʼ",
+      "example_spa": "Está cuidando los coches",
+      "dialect": "itza'"
+    }
+  ],
+  "uuid": "5983483a-2bbf-4b2a-b68d-7d20eb4d2505"
+}

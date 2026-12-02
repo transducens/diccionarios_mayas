@@ -1,0 +1,19 @@
+{
+  "entryWord": "saak luunaj",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "claridad de la luna, luz de la luna, resplandor de luna",
+  "definitionDialect": "Spanish",
+  "additional_text": "frnposd (nval of n1) rz SAAK (1) sin saak ixʼuj",
+  "examples": [
+    {
+      "example_maya": "Sas-il u-sa(a)k luunaj",
+      "example_spa": "La luz de la luna está clara",
+      "dialect": null
+    }
+  ],
+  "uuid": "53fe9e15-ac5a-4853-860f-56947977a63d"
+}

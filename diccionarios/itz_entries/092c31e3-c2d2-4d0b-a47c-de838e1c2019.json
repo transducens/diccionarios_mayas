@@ -1,0 +1,19 @@
+{
+  "entryWord": "ʼajonjolij (1a)",
+  "entryWordDialect": "itza",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ajonjolí",
+  "definitionDialect": "es",
+  "additional_text": "nla",
+  "examples": [
+    {
+      "example_maya": "aʼ ʼajonjolij-ej",
+      "example_spa": "el ajonjolí",
+      "dialect": "itza"
+    }
+  ],
+  "uuid": "092c31e3-c2d2-4d0b-a47c-de838e1c2019"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼächik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rayar (fósforo)",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr ʼvr cfr kʼachkʼesik, sin jächik, kirichtik, tʼächik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-käch-ik kaakʼ",
+      "example_spa": "Está prendiendo fósforo",
+      "dialect": null
+    }
+  ],
+  "uuid": "fb29ef71-ee2b-4b6c-b3ff-76e8a11c2b0b"
+}

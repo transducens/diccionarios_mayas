@@ -1,0 +1,19 @@
+{
+  "entryWord": "pakʼäl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pegarse Forma intransitiva refiere a contagio de enfermedades",
+  "definitionDialect": "es",
+  "additional_text": "vi ʼvi(celer) rz PÄKʼ (2)",
+  "examples": [
+    {
+      "example_maya": "Aʼ weʼech yan t-ix-Mariiyaj, tan-u-pakʼ-äl t-aj-Josej",
+      "example_spa": "La sarna que tiene María ya se le esta pegando a José",
+      "dialect": null
+    }
+  ],
+  "uuid": "f6e2b83a-5ff4-4ca7-8275-8886bad33636"
+}

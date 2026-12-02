@@ -1,0 +1,19 @@
+{
+  "entryWord": "jaʼaxtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "restregarlo (con cosa fina) Usan hoja de ciricote, como lija",
+  "definitionDialect": "",
+  "additional_text": "vt sin juʼuxtik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-jaʼax-t-ik u-kum",
+      "example_spa": "Está restregando su olla",
+      "dialect": null
+    }
+  ],
+  "uuid": "b6b48f95-45b3-4da5-97ad-1a3c70f470e1"
+}

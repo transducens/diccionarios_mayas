@@ -1,0 +1,44 @@
+{
+  "entryWord": "bʼaʼax",
+  "entryWordDialect": null,
+  "altEntryWord": "(1a)",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cosa, asunto",
+  "definitionDialect": "",
+  "additional_text": "nlc, rel pro (1991270) (19911526-29) (199124424) (197912/54) cfr bʼaʼaxtak, jeʼbʼaʼaxakej; jantik bʼaʼax chich, jantik bʼaʼax poʼpotzʼkij, maʼan bʼaʼax ukaʼaj, uchul bʼaʼax kʼas tiʼij, wa-bʼaʼax, yan yaabʼ bʼaʼaxtak tiʼij, yan yaabʼ ubʼaʼaxtak, yaabʼ bʼaʼaxtak tech ff, yaabʼ tech bʼaʼaxtak ff",
+  "examples": [
+    {
+      "example_maya": "Aʼ bʼaʼax yan ich aʼ kum-ej",
+      "example_spa": "La cosa que está adentro la olla",
+      "dialect": null
+    },
+    {
+      "example_maya": "bʼaʼax t-u-laakʼ mak",
+      "example_spa": "cosa de otra gente",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ-laʼ-ej maʼ maʼloʼ bʼaʼax-iʼij",
+      "example_spa": "Esto no es cosa buena",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ bʼaʼax t-u-bʼet-aj aʼ keej-ej kaʼ tal-ij, tun-siitʼ, y-okʼ aʼ winik-ej",
+      "example_spa": "Lo que hizo el venado fue venir brincando sobre el hombre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Et-e(l) jaʼ-ej yan tulakal bʼaʼax",
+      "example_spa": "Con agua hay todas las cosas With water there is everything",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik aʼ bʼaʼax t-u-jan-t-aj-ej t-u-kin-s-aj",
+      "example_spa": "El hombre, la cosa que comió lo mató",
+      "dialect": null
+    }
+  ],
+  "uuid": "93690a1a-1fe5-4bd5-b90e-5b6627eb2bf9"
+}

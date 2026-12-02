@@ -1,0 +1,19 @@
+{
+  "entryWord": "choch (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tripa, intestino",
+  "definitionDialect": "es",
+  "additional_text": "n4 cfr chochel",
+  "examples": [
+    {
+      "example_maya": "Aʼ kʼekʼen-ej maʼ polok, chen choch",
+      "example_spa": "El cerdo no está gordo es pura tripa",
+      "dialect": null
+    }
+  ],
+  "uuid": "c70372cb-d8ce-40ad-85f2-3ce3b0656009"
+}

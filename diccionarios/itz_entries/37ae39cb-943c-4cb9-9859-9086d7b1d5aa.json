@@ -1,0 +1,29 @@
+{
+  "entryWord": "kʼän (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "amarillo",
+  "definitionDialect": "es",
+  "additional_text": "radj (1992295-97) kän > käm / __C[bilabial] (op) vars kʼan- (2), käm (2) cfr käkän, känkunaʼan ff, käntal; ajkän ʼabʼäl ff, ajkʼan-chan, ixkän ixiim, ixkän-ix ff, käm-bul, kän-bʼooʼ ff, kän-kän ff, kʼän-teʼ ff, kʼan-chan",
+  "examples": [
+    {
+      "example_maya": "topʼkän",
+      "example_spa": "flor amarillo",
+      "dialect": null
+    },
+    {
+      "example_maya": "aj-kän topʼ",
+      "example_spa": "la flor amarilla",
+      "dialect": null
+    },
+    {
+      "example_maya": "aʼ nuk-uch muyal-ej yan säk-iij yan kän-iij",
+      "example_spa": "las nubes grandes, hay blancas, hay amarillas",
+      "dialect": null
+    }
+  ],
+  "uuid": "37ae39cb-943c-4cb9-9859-9086d7b1d5aa"
+}

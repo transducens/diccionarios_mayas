@@ -1,0 +1,19 @@
+{
+  "entryWord": "mimiiskij",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "barrido, limpio",
+  "definitionDialect": "Spanish",
+  "additional_text": "adj2 part4 mi-miis-kij > mimiskij (op) rz MIIS (1) var mimiskij",
+  "examples": [
+    {
+      "example_maya": "Mi-mi(i)s-kij y-al-am aʼ cheʼ-ej",
+      "example_spa": "Está bien barrido abajo del palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "095316a7-892e-412c-a0b0-7373072d8253"
+}

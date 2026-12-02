@@ -1,0 +1,19 @@
+{
+  "entryWord": "chokwiltik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "enfiebrarlo, causarle calentura",
+  "definitionDialect": "es",
+  "additional_text": "tv rt CHOK (2)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-chok-w-il-t-ik aʼ lubʼ-ul t-u-bʼi-s-aj-ej",
+      "example_spa": "Tiene calentura por la caída que llevó",
+      "dialect": null
+    }
+  ],
+  "uuid": "8d705d0e-5b3f-4c65-a483-a9e1d52d8346"
+}

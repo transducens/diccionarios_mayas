@@ -1,0 +1,19 @@
+{
+  "entryWord": "kus (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "blancuzco",
+  "definitionDialect": "es",
+  "additional_text": "radj cfr kukus; kus-kus",
+  "examples": [
+    {
+      "example_maya": "Kus uy-ich aʼ pek-ej et-el u-chämach-il",
+      "example_spa": "Blancuzca está la cara del perro de viejo que está",
+      "dialect": null
+    }
+  ],
+  "uuid": "9e55413e-eab2-4d5b-9541-3e8324b34ad0"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "tʼan kʼas tupach",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hablar mal de él, hablar mal a sus espaldas",
+  "definitionDialect": "Spanish",
+  "additional_text": "frvi (ap adv nr) rcs TʼÄN (1), TI (2) PACH (1) cfr kʼakaʼs-tʼänaʼan ff",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tʼan kʼas t-u-pach",
+      "example_spa": "Está hablando mal a sus espalda",
+      "dialect": null
+    }
+  ],
+  "uuid": "507e584a-556a-4353-9a12-2ee59b738030"
+}

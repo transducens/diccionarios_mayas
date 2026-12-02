@@ -1,0 +1,19 @@
+{
+  "entryWord": "chʼachʼ-kaʼtal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "agujerearse, clarearse",
+  "definitionDialect": "",
+  "additional_text": "vinco rcs CHʼAACHʼ (1), KABʼ (2) cfr kaʼ (4)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-chʼachʼ=kaʼ-tal u-joʼol aʼ naj-ej",
+      "example_spa": "Se está agujereando el caballete de la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "cf2a2e81-2000-4041-a5c1-fb03a780760b"
+}

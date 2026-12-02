@@ -1,0 +1,19 @@
+{
+  "entryWord": "marchaar (1b)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "marchar (en servicio militar)",
+  "definitionDialect": "Spanish",
+  "additional_text": "vact cfr ajmarchaar, ixmarchaar",
+  "examples": [
+    {
+      "example_maya": "K-u-bʼel ti marchaar",
+      "example_spa": "Va a marchar",
+      "dialect": null
+    }
+  ],
+  "uuid": "883f652c-4e2d-4a41-88ec-0c1bd26a64e9"
+}

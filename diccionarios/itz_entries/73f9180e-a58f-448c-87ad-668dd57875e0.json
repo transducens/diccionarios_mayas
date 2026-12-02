@@ -1,0 +1,29 @@
+{
+  "entryWord": "-al",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estatus incompletivo intransitivo",
+  "definitionDialect": "",
+  "additional_text": "Ell (1) -Vl suf Aparece con formas del celeritivo y pasivo sin agente (pas2)",
+  "examples": [
+    {
+      "example_maya": "Aʼ bʼaat sat-al-ej ich-il in-toʼon yan u-chik-p-aJ-al",
+      "example_spa": "La hacha perdida entre nosotros tiene que aparecer (19927/2223)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach k-u-kʼuy-k-aJ-al",
+      "example_spa": "Mucho se tuerce (19927/2626)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Αʼ ixiʼim-ej tan-u-pʼos-kʼ-a(J)-al",
+      "example_spa": "El maíz se está hinchando (19927/286)",
+      "dialect": null
+    }
+  ],
+  "uuid": "73f9180e-a58f-448c-87ad-668dd57875e0"
+}

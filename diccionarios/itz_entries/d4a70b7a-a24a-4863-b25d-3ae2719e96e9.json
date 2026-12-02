@@ -1,0 +1,24 @@
+{
+  "entryWord": "ʼokom (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "horcón Horcones son de 5 metros por 5 pulgadas de ancho o más",
+  "definitionDialect": "es",
+  "additional_text": "nla (19926/1127) cfr cheʼil ʼokom, mukʼ-cheʼ",
+  "examples": [
+    {
+      "example_maya": "Toj waʼan aʼ ʼok-om-ej",
+      "example_spa": "El horcón está bien parado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ okom-ej tan-u-jekʼ-kʼ-aJ-al",
+      "example_spa": "El horcón está partiéndose, rajándose",
+      "dialect": null
+    }
+  ],
+  "uuid": "d4a70b7a-a24a-4863-b25d-3ae2719e96e9"
+}

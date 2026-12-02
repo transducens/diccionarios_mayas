@@ -1,0 +1,24 @@
+{
+  "entryWord": "tʼaʼaj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "trabajador, arrecho",
+  "definitionDialect": "Spanish",
+  "additional_text": "radj ʼadj(redup) cfr tʼaʼaj-tʼaʼaj",
+  "examples": [
+    {
+      "example_maya": "Mak jach kiʼ t-uy-ich u-meyaj, jach tʼaʼaj",
+      "example_spa": "Es una persona que mucho le gusta trabajar, es muy trabajador",
+      "dialect": null
+    },
+    {
+      "example_maya": "Laʼaytiʼ aʼ winik jeʼ-loʼ-ej in-kʼaʼool (ke) jach tʼaʼaj",
+      "example_spa": "Él es el hombre ese que conozco, es muy trabajador (19806/1628)",
+      "dialect": null
+    }
+  ],
+  "uuid": "250a580e-0a54-41fe-9b39-101f70d32fe6"
+}

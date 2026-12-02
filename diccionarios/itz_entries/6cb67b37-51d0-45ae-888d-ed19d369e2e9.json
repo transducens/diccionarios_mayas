@@ -1,0 +1,34 @@
+{
+  "entryWord": "-laj (1)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "deíctico proximal, cerca",
+  "definitionDialect": "general",
+  "additional_text": "PROX rz LAʼ (1) cfr -laʼ (1a)",
+  "examples": [
+    {
+      "example_maya": "Meyaj-n-aj-een tulakal aʼ kʼin jeʼ-laj",
+      "example_spa": "Trabajé todo este día",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kuch-ij k-im-bʼet-ik aʼ meyaj jeʼ-loʼ Bʼa-laj maʼ",
+      "example_spa": "Antes hice ese trabajo Ahora no",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kʼat-eech kuch-ij, bʼa-laj maʼ pat-al",
+      "example_spa": "Te quería antes, ahora ya no puedo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ ixiʼim jeʼ-laj tan-u-xoj-tal, u-kʼaʼt-i(j) kon bʼ-il",
+      "example_spa": "Este maíz se está picando, se necesita venderlo",
+      "dialect": null
+    }
+  ],
+  "uuid": "6cb67b37-51d0-45ae-888d-ed19d369e2e9"
+}

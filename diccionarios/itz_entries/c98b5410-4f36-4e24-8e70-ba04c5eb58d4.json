@@ -1,0 +1,19 @@
+{
+  "entryWord": "nakʼäl (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "subida",
+  "definitionDialect": "Español",
+  "additional_text": "nvi",
+  "examples": [
+    {
+      "example_maya": "Aʼ nakʼ-äl t-aʼ witz jeʼ-laʼ maʼ pat-al",
+      "example_spa": "La subida de este cerro no es posible",
+      "dialect": null
+    }
+  ],
+  "uuid": "c98b5410-4f36-4e24-8e70-ba04c5eb58d4"
+}

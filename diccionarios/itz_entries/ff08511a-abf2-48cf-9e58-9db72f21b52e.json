@@ -1,0 +1,19 @@
+{
+  "entryWord": "pʼosik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "inflarse, esponjarse",
+  "definitionDialect": "",
+  "additional_text": "vr",
+  "examples": [
+    {
+      "example_maya": "Aʼ luʼum-ej tan-u-pʼos-ik u-bʼaj tuʼux lubʼ-ij aʼ jaʼ-ej",
+      "example_spa": "La tierra se está inflando donde le cayó el agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "ff08511a-abf2-48cf-9e58-9db72f21b52e"
+}

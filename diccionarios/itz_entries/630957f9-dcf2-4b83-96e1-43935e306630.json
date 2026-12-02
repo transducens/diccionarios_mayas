@@ -1,0 +1,19 @@
+{
+  "entryWord": "jechik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "acalambrarlo",
+  "definitionDialect": "es",
+  "additional_text": "vt cfr jechbʼajkuntik, jechkʼesik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-jech-ik uy-ok",
+      "example_spa": "Está acalambrando su pie",
+      "dialect": null
+    }
+  ],
+  "uuid": "630957f9-dcf2-4b83-96e1-43935e306630"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "käxänbʼäl",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": "käxbʼäl",
+  "altEntryWordDialect": "Itzaʼ",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "buscarlo, encontrarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "pas1 käx-än-bʼ-äl > käxämbäl (op)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-käx-äm-bʼ-äl wa yan u-siʼp-il",
+      "example_spa": "Le están buscando si tiene delito, culpa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Käx(-äm)-bʼ-ij",
+      "example_spa": "Fue buscado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chen u-chʼalaʼat-il käx-äm-b-ij",
+      "example_spa": "Sólo sus partes de su esqueleto fue encontrado (19932/162)",
+      "dialect": null
+    }
+  ],
+  "uuid": "7ad20cf8-ff70-4e4e-b426-119a5aab8065"
+}

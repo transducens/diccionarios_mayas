@@ -1,0 +1,29 @@
+{
+  "entryWord": "chuʼumsik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "fundarlo, comenzarlo",
+  "definitionDialect": "general",
+  "additional_text": "caus1 chuʼm > chuʼum / __C rz CHUʼM (1) cfr chunik",
+  "examples": [
+    {
+      "example_maya": "Tan-in-chuʼum-s-ik inw-otoch",
+      "example_spa": "Estoy comenzando mi casa",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kaʼa(j) in-chuʼm-es",
+      "example_spa": "Voy a comenzarlo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Koʼox ki-chuʼm-es aʼ yax naj-ej Waʼye yan u-sut jum=pʼe noj kaj",
+      "example_spa": "Vamos a comenzar la primera casa, aquí tiene que volverse una ciudad",
+      "dialect": null
+    }
+  ],
+  "uuid": "0d8d412f-aaa2-479b-9a36-e8c7f3ef77b6"
+}

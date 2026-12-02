@@ -1,0 +1,24 @@
+{
+  "entryWord": "pix (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tapa, vaina",
+  "definitionDialect": "",
+  "additional_text": "nva4",
+  "examples": [
+    {
+      "example_maya": "Tan-u-likʼ-s-ik u-pix",
+      "example_spa": "Está destapándolo",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-pix in-maskabʼ",
+      "example_spa": "la vaina de mi machete",
+      "dialect": null
+    }
+  ],
+  "uuid": "3e69fdba-6224-4b6a-aac8-0a4522439b3a"
+}

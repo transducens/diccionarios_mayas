@@ -1,0 +1,29 @@
+{
+  "entryWord": "käs nojoch",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mediano",
+  "definitionDialect": "",
+  "additional_text": "fradj (cuant adj) rz NOJ (1)",
+  "examples": [
+    {
+      "example_maya": "Tza(j) ten aʼ käs noj-och-ej",
+      "example_spa": "Dame el mediano",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ chem je-laj jach noj-och Maʼtan-im-bi-s-ik In-kaa(j) im-bʼen-es aʼkäs noj-och-ej",
+      "example_spa": "Esta canoa es muy grande No lo llevo Voy a llevar el mediano",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼchem käs noj-och-ej, tzam-ij y-alam jaʼ",
+      "example_spa": "La canoa mediana, se hundió bajo el agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "5305f156-4133-48dc-ac28-7dd95ecb4733"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "ixtamaal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tamal Se hace de masa colada",
+  "definitionDialect": "Spanish",
+  "additional_text": "n2bii (19804/623) rz TAMAAL (1) cfr bʼooyoj (la), tamaal (1a)",
+  "examples": [
+    {
+      "example_maya": "Ix-tamaal-ej jach kiʼ",
+      "example_spa": "El tamal es sabroso",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-ta-s-aj jun=tuul kekʼen ti u-bet-ik-(al) ix-tamaal inw-ätan",
+      "example_spa": "Trajé un coche para que haga tamal mi mujer",
+      "dialect": null
+    }
+  ],
+  "uuid": "40c0a34b-0bbb-4e0d-824b-dfc0d61acef9"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "chenkʼetak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "renco, renqueando, cojo, chenco",
+  "definitionDialect": "",
+  "additional_text": "adj3, adv rz CHEN (1) cfr chenkʼetak",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej k-u-xi mal chen-k-etak",
+      "example_spa": "El hombre anda renqueando",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik-ej chen-k-etak u-xiʼm-al",
+      "example_spa": "El hombre anda chenqueando",
+      "dialect": null
+    }
+  ],
+  "uuid": "a8aac386-4d08-4683-b10f-3683d326cc90"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "kajsik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "comenzarlo, principiarlo",
+  "definitionDialect": "es",
+  "additional_text": "caus1 (19933/ 26b) kaj-s-ik > kasik (op) rz KAJ (2)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-kaj-s-ik u-meyaj-il uy-otoch",
+      "example_spa": "Está comenzando el trabajo de su casa",
+      "dialect": "itz"
+    },
+    {
+      "example_maya": "Maʼ u-kaj-es u-meyaj",
+      "example_spa": "No ha comenzado su trabajo",
+      "dialect": "itz"
+    }
+  ],
+  "uuid": "4290d9a0-cd44-4ee5-b75c-3be1c3ee90bd"
+}

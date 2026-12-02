@@ -1,0 +1,24 @@
+{
+  "entryWord": "okʼoltik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "llorarlo",
+  "definitionDialect": "es",
+  "additional_text": "vt ʼpas2 rz OKʼ (2) var okʼtik cfr okʼlik",
+  "examples": [
+    {
+      "example_maya": "Ix-chʼup-ej sat-ij u-pekʼ i tan-uy-okʼ-ol-t-ik",
+      "example_spa": "La mujer se le perdió su perro y lo está llorando",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaʼax k-aw-okʼ (ol)-t-ik?",
+      "example_spa": "¿Qué estás llorando?",
+      "dialect": null
+    }
+  ],
+  "uuid": "1c45a744-788d-4575-98de-967c54f005b0"
+}

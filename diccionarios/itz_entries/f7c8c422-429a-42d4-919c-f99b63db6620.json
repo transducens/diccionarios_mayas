@@ -1,0 +1,29 @@
+{
+  "entryWord": "aʼjeʼloʼ",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ése, ésa, eso, aquél, aquélla, aquello, demostrativo distal",
+  "definitionDialect": "Spanish",
+  "additional_text": "pro (19806/1354) (19806/1516) (19806/1524) rcs Aʼ (1), JEʼ- (1), -LOʼ (1) var aʼjeʼloj cfr aʼloʼ, aʼloj, jeʼloʼ",
+  "examples": [
+    {
+      "example_maya": "L(aʼ)aytiʼ aʼ-jeʼ-loʼ aʼ k-u-ʼok-ol ich kaj-ej",
+      "example_spa": "El, es aquél, él que roba entre el pueblo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ aʼ-loʼ-ej, l(aʼ)aytiʼ aʼ-jeʼ-loʼ-ej",
+      "example_spa": "No es ése, es aquél",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik-ej aʼ bʼalum aʼ-(jeʼ-)loʼ(-ej) t-u-kin-s-aj",
+      "example_spa": "El hombre mató el tigre aquél",
+      "dialect": null
+    }
+  ],
+  "uuid": "f7c8c422-429a-42d4-919c-f99b63db6620"
+}

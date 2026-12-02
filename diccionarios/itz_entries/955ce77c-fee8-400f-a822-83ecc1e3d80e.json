@@ -1,0 +1,24 @@
+{
+  "entryWord": "kostal (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "costal",
+  "definitionDialect": "",
+  "additional_text": "nla (199124159) (19927/283) Un costal grande lleva 40 manos de maíz en mazorca (200 mazorcas) Un costal pequeño lleva 15 ó 20 manos de maíz",
+  "examples": [
+    {
+      "example_maya": "Miiya(j) jaliʼ ʼoocho(j) kostal näl t-in-jokʼ-s-aj-iij",
+      "example_spa": "Creo que sólo ocho costales de mazorca saqué allí",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ kostal-ej maʼ kiʼ t-u-men paʼ-kʼ-aj-aʼan u-chiʼ",
+      "example_spa": "El costal no sirve porque está desgajada la orilla",
+      "dialect": null
+    }
+  ],
+  "uuid": "955ce77c-fee8-400f-a822-83ecc1e3d80e"
+}

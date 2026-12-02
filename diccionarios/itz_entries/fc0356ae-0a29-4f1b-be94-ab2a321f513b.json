@@ -1,0 +1,19 @@
+{
+  "entryWord": "suustik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "desbastarlo, cepillarlo",
+  "definitionDialect": "",
+  "additional_text": "vt ʼvr Vocal puede acortarse en formas con la base transitiva var sustik",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej tan-u-su(u)s-t-ik uy-ok u-bʼaat",
+      "example_spa": "El hombre está cepillando el cabo de su hacha",
+      "dialect": null
+    }
+  ],
+  "uuid": "fc0356ae-0a29-4f1b-be94-ab2a321f513b"
+}

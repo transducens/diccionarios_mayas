@@ -1,0 +1,24 @@
+{
+  "entryWord": "jay-kintik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "asolearlo",
+  "definitionDialect": "",
+  "additional_text": "cptvt (vt n1) (19912399-101) (19927/2724) rcs JÄY (1), KIN (1) cfr jay (b)",
+  "examples": [
+    {
+      "example_maya": "K-u-sankochaar-t-ik-ooʼ, k-u-jochʼ-t-ik-ooʼk-u-jay=kin-t-ik-ooʼ",
+      "example_spa": "Los sancochan, los raspan, los asolean",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-in-jay=kin-t-ik ik",
+      "example_spa": "Estoy asoleando chiles",
+      "dialect": null
+    }
+  ],
+  "uuid": "0cd7c724-c417-4fe4-9489-27045c59b11b"
+}

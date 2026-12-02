@@ -1,0 +1,19 @@
+{
+  "entryWord": "tʼon-tʼon kʼojaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "enfermizo",
+  "definitionDialect": "es",
+  "additional_text": "fradj (cptadj? part1) Tʼon-tʼon sólo aparece en esta frase rcs TʼON (2), KʼOJ (2)",
+  "examples": [
+    {
+      "example_maya": "Aj-Juan-ej jach tʼon-tʼon kʼojaʼan",
+      "example_spa": "Juan está muy enfermizo",
+      "dialect": null
+    }
+  ],
+  "uuid": "c3164d1f-96f6-400b-a6d5-c69b5175a977"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "lejkʼetak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "lazando a cada rato",
+  "definitionDialect": "es",
+  "additional_text": "adj3",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej laj ʼooraj lej-kʼ-etak et aʼ wakax-ej",
+      "example_spa": "El hombre a cada momento está lazando ganado",
+      "dialect": null
+    }
+  ],
+  "uuid": "70bde83f-a88e-4417-9e22-ffe2c88b0d60"
+}

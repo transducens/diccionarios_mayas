@@ -1,0 +1,34 @@
+{
+  "entryWord": "satal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "perdido",
+  "definitionDialect": "",
+  "additional_text": "part3 (199115186-88) (19921192-93) (197912/126) rz SÄT (1) cfr ajsatal-naʼat, ixsatal-naʼat",
+  "examples": [
+    {
+      "example_maya": "Sat-al ten jun=tuul tzimin",
+      "example_spa": "Tengo perdida una bestia",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼix maʼ kiw-okʼ-ol si tech-ej, sat-al-ech",
+      "example_spa": "Cómo no vamos a llorar, si tú estás perdido",
+      "dialect": null
+    },
+    {
+      "example_maya": "tulakal aʼ bʼaʼax t-aʼ winik, sat-al-ej",
+      "example_spa": "todas las cosas del hombre perdido",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-inw-il-aj in-tzimin-ej aʼ sat-al-ej",
+      "example_spa": "Vi mi caballo, el perdido",
+      "dialect": null
+    }
+  ],
+  "uuid": "ae3d2c04-b148-4a92-a88a-c7a4dec3dbd8"
+}

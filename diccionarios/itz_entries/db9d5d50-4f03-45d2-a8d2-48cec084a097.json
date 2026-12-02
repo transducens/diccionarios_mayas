@@ -1,0 +1,24 @@
+{
+  "entryWord": "lukʼaʼan (2)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "quitado, ha sido quitado",
+  "definitionDialect": "Spanish",
+  "additional_text": "part1 rz LUKʼ (3)",
+  "examples": [
+    {
+      "example_maya": "Lukʼ-aʼan u-nokʼ",
+      "example_spa": "Está desnudo (lit, su ropa está quitada)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Lukʼ-aʼan aʼ naj t-aʼ winik-ej",
+      "example_spa": "Está quitada la casa del hombre",
+      "dialect": null
+    }
+  ],
+  "uuid": "db9d5d50-4f03-45d2-a8d2-48cec084a097"
+}

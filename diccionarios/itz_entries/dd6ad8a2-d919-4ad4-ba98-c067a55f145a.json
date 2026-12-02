@@ -1,0 +1,24 @@
+{
+  "entryWord": "puchʼul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "golpearse, magullarse",
+  "definitionDialect": "",
+  "additional_text": "vi (19927/2838) ʼvi(celer)",
+  "examples": [
+    {
+      "example_maya": "Puchʼ-ij im-pol",
+      "example_spa": "Se golpeó mi cabeza",
+      "dialect": null
+    },
+    {
+      "example_maya": "Saak-en kaʼ puchʼ-uk",
+      "example_spa": "Tengo miedo que se golpee",
+      "dialect": null
+    }
+  ],
+  "uuid": "dd6ad8a2-d919-4ad4-ba98-c067a55f145a"
+}

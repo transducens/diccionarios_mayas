@@ -1,0 +1,24 @@
+{
+  "entryWord": "tʼächik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "prenderlo (fósforo), quebrarle (braza)",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr sin jächik, kʼächik, kʼirichtik",
+  "examples": [
+    {
+      "example_maya": "Tʼäch-äʼ aʼ chuuk-ej",
+      "example_spa": "Quebra la braza",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-tʼäch-aj foosforoj",
+      "example_spa": "Prendió un fósforo",
+      "dialect": null
+    }
+  ],
+  "uuid": "29077c66-f893-459e-ae1d-7ffb49c1e092"
+}

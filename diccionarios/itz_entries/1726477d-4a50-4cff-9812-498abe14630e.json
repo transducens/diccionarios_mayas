@@ -1,0 +1,19 @@
+{
+  "entryWord": "wäkik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "inflarlo",
+  "definitionDialect": "",
+  "additional_text": "vtr",
+  "examples": [
+    {
+      "example_maya": "U-motz aʼ cheʼ-ej tan-u-wäk-ik aʼ luʼum-ej",
+      "example_spa": "La raíz del palo está inflando, levantando la tierra",
+      "dialect": null
+    }
+  ],
+  "uuid": "1726477d-4a50-4cff-9812-498abe14630e"
+}

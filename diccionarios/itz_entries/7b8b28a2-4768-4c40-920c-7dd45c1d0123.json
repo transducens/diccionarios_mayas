@@ -1,0 +1,29 @@
+{
+  "entryWord": "-eʼen",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "adjetivo",
+  "definitionDialect": "general",
+  "additional_text": "ADJ (adj4c) (19927/261) (19927/262) (19927/263) Aparece en la derivación de participios de color",
+  "examples": [
+    {
+      "example_maya": "Maʼ tan-in-käx-t-ik in-xanaʼ t-u-men jach ekʼ=jochʼ-eʼen",
+      "example_spa": "No encuentro mis zapatos porque está muy oscuro",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik-ej chäk=moch-eʼen wabʼin tuʼux tal-ij ich aʼ kʼin-ej",
+      "example_spa": "El hombre está bien colorado donde vino dentro, bajo el sol",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ kaʼan-ej yaʼax=ʼel-eʼen",
+      "example_spa": "El cielo está bien azul",
+      "dialect": null
+    }
+  ],
+  "uuid": "7b8b28a2-4768-4c40-920c-7dd45c1d0123"
+}

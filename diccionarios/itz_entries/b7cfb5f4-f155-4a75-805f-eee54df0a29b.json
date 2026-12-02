@@ -1,0 +1,24 @@
+{
+  "entryWord": "pak (2a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "vez",
+  "definitionDialect": "es",
+  "additional_text": "nla cfr laakʼ pak, tulaakʼ pak, yan pak, yaabʼ pak",
+  "examples": [
+    {
+      "example_maya": "aʼ pak kaʼ tal-ij aʼ winik-ej",
+      "example_spa": "la vez que vino el hombre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kʼoch-ij u-pak",
+      "example_spa": "Llegó su vez",
+      "dialect": null
+    }
+  ],
+  "uuid": "b7cfb5f4-f155-4a75-805f-eee54df0a29b"
+}

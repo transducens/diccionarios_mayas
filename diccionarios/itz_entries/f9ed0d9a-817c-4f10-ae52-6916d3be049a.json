@@ -1,0 +1,34 @@
+{
+  "entryWord": "taabʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sal de",
+  "definitionDialect": "es",
+  "additional_text": "n3a rz TAABʼ (2) cfr taabʼ (2a)",
+  "examples": [
+    {
+      "example_maya": "u-taabʼ-il kʼaʼ=naabʼ",
+      "example_spa": "sal de mar",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-taabʼ-il kʼaax",
+      "example_spa": "sal de monte",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-taabʼ-il kon-ol",
+      "example_spa": "sal de tienda",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-taabʼ-il jan-al",
+      "example_spa": "sal de comida",
+      "dialect": null
+    }
+  ],
+  "uuid": "f9ed0d9a-817c-4f10-ae52-6916d3be049a"
+}

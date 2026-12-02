@@ -1,0 +1,19 @@
+{
+  "entryWord": "nokik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "embrocarlo, botarlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr cfr nokkʼesik",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej tan-u-nok-ik uy-otoch",
+      "example_spa": "El hombre está embrocando su casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "3705dcd8-490c-4c1c-bfdb-b06b3f8b9ea5"
+}

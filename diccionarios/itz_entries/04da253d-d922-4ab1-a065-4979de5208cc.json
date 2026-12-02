@@ -1,0 +1,29 @@
+{
+  "entryWord": "jajil (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "verdad",
+  "definitionDialect": "",
+  "additional_text": "n3d (19911640-43) rz JAJ (1) cfr tujajil",
+  "examples": [
+    {
+      "example_maya": "Aʼ jaj-il-ej maʼ pat-al u-muk-b-ul",
+      "example_spa": "La verdad no se puede esconder",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan uy-al-ik mak u-jaj-il aʼ siʼp-il-ej",
+      "example_spa": "Tiene uno que decir la verdad de un delito",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-ten-e(j) t-u-jaj-il-e(j) komo maʼ inw-ojel-ej pwes (t-)in-mäch-aj kaʼ t-in-chʼuy-kin-t-aj",
+      "example_spa": "Yo, la verdad, como no sé, pues los agarré, y los colgué",
+      "dialect": null
+    }
+  ],
+  "uuid": "04da253d-d922-4ab1-a065-4979de5208cc"
+}

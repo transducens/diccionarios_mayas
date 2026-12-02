@@ -1,0 +1,29 @@
+{
+  "entryWord": "akan (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "bramar, rugir",
+  "definitionDialect": "",
+  "additional_text": "vact cfr ajʼakan, ixʼakan; ajʼakan kʼäm-bʼul, ajʼakan-ʼokʼol",
+  "examples": [
+    {
+      "example_maya": "Tan-uy-akan bʼalum",
+      "example_spa": "Está bramando tigre",
+      "dialect": null
+    },
+    {
+      "example_maya": "tak-u-jan-al-ej k-u-kap-äl ti akan",
+      "example_spa": "(cuando) cuando quiere comer, comienza a bramar (19911862-63)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ bʼalum aʼ-kaʼ akan-n-ak-ej, tak aʼ luʼum k-u-tzʼäl-bʼaj",
+      "example_spa": "El tigre, cuando brama, hasta la tierra tiembla (19932/173)",
+      "dialect": null
+    }
+  ],
+  "uuid": "96ee0d1c-a190-4e58-8352-e3bf32123e53"
+}

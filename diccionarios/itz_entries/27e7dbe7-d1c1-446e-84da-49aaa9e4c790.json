@@ -1,0 +1,24 @@
+{
+  "entryWord": "tiʼij tulakal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "para siempre, para todos",
+  "definitionDialect": "Spanish",
+  "additional_text": "frprep (prep nr)",
+  "examples": [
+    {
+      "example_maya": "Tan-in-ta-s-ik jan-al tiʼij tulakal-oʼon",
+      "example_spa": "Traígo comida para todos nosotros",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan ten meyaj tiʼij tulakal-ooʼ",
+      "example_spa": "Tengo trabajo para todos ellos",
+      "dialect": null
+    }
+  ],
+  "uuid": "27e7dbe7-d1c1-446e-84da-49aaa9e4c790"
+}

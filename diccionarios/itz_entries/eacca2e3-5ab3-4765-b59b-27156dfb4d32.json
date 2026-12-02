@@ -1,0 +1,24 @@
+{
+  "entryWord": "tzʼäkik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "curarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr ʼvi",
+  "examples": [
+    {
+      "example_maya": "Tan-in-tzʼäk-ik aʼ luʼum-ej y-okʼ u-yan-tal u-mukʼ",
+      "example_spa": "Laʼaytiʼ t-u-tzäk-aj-en tiʼij jum=pʼe yaj koj-aʼan-il El me curó de una enfermedad grave",
+      "dialect": null
+    },
+    {
+      "example_maya": "yan-aj-ij in-laj=tzʼäk-ik",
+      "example_spa": "tuve que curarlos todos (199115106)",
+      "dialect": null
+    }
+  ],
+  "uuid": "eacca2e3-5ab3-4765-b59b-27156dfb4d32"
+}

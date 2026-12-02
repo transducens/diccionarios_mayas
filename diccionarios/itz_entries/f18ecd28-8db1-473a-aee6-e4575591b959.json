@@ -1,0 +1,19 @@
+{
+  "entryWord": "pʼutsik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "achibolarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "caus1 cfr pʼutkintik, pʼutlik, pʼutukkintik",
+  "examples": [
+    {
+      "example_maya": "Aʼ jaʼ-ej t-u-put-s-aj u-luʼum-il aʼ kol-ej",
+      "example_spa": "La lluvia dejó chiboludo el terreno de la milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "f18ecd28-8db1-473a-aee6-e4575591b959"
+}

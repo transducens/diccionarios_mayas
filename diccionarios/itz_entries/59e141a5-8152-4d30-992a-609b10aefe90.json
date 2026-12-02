@@ -1,0 +1,24 @@
+{
+  "entryWord": "jam-",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rápido",
+  "definitionDialect": "",
+  "additional_text": "adv jan > jam / __ C[bilabial] rz JAN- (1), cfr jan- (1a)",
+  "examples": [
+    {
+      "example_maya": "Tak-in-jam=bʼel",
+      "example_spa": "Quiero ir rapido",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tak in-jam=bʼet-ik inw-otoch",
+      "example_spa": "Quiero hacer mi casa pronto",
+      "dialect": null
+    }
+  ],
+  "uuid": "59e141a5-8152-4d30-992a-609b10aefe90"
+}

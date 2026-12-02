@@ -1,0 +1,24 @@
+{
+  "entryWord": "chakal (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cocida",
+  "definitionDialect": "",
+  "additional_text": "nva2b rz CHÄK (2)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-täkʼ-äl a-chak-al-ej",
+      "example_spa": "Se está cociendo tu comida",
+      "dialect": null
+    },
+    {
+      "example_maya": "A-chak-al-ej bʼäkʼ?",
+      "example_spa": "¿Lo que estás cociendo es carne?",
+      "dialect": null
+    }
+  ],
+  "uuid": "0877882b-b0dc-4bb9-a6fa-2129ebc94559"
+}

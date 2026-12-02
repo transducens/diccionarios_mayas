@@ -1,0 +1,29 @@
+{
+  "entryWord": "dʼereechaj (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mano derecha",
+  "definitionDialect": "Esp",
+  "additional_text": "nlb (19927/139)",
+  "examples": [
+    {
+      "example_maya": "Bʼin-een y-okʼ in-dʼereechaj",
+      "example_spa": "Fuí sobre mi derecha",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ-kaʼ kʼoch-ok-ech t-u-xaʼay aʼ bʼej-ej, xen y-okʼ a-dʼereechaj",
+      "example_spa": "Cuando llegues al cruce, te vas sobre tu derecha",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-xaʼay-ej k-u-bʼel y-okʼ a-dʼereechaj",
+      "example_spa": "la horqueta va sobre tu derecha",
+      "dialect": null
+    }
+  ],
+  "uuid": "31f3852c-62a1-4a3b-9fa5-93dc3effdb0e"
+}

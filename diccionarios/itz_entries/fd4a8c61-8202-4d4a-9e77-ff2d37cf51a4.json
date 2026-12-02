@@ -1,0 +1,19 @@
+{
+  "entryWord": "jopʼsik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "comenzarse",
+  "definitionDialect": "es",
+  "additional_text": "vr",
+  "examples": [
+    {
+      "example_maya": "K-u-jop-s-ik u-bʼaj et-el u-meyaj",
+      "example_spa": "Se comienza con su trabajo",
+      "dialect": null
+    }
+  ],
+  "uuid": "fd4a8c61-8202-4d4a-9e77-ff2d37cf51a4"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "lotik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "unirse",
+  "definitionDialect": "es",
+  "additional_text": "vr",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej et-el akʼäʼ-ej k-u-lot-ik u-bʼaj et uy-ätan",
+      "example_spa": "El hombre, en la noche, se une con su esposa",
+      "dialect": null
+    }
+  ],
+  "uuid": "ebaf6c43-70d7-4663-8b81-5904754c7606"
+}

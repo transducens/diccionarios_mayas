@@ -1,0 +1,19 @@
+{
+  "entryWord": "xiʼxiʼilkij",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sintiendo escalofrío",
+  "definitionDialect": "Spanish",
+  "additional_text": "adj2 rz XIʼIL (1)",
+  "examples": [
+    {
+      "example_maya": "xiʼ-xiʼil u-pach",
+      "example_spa": "su espalda siente escalofríos",
+      "dialect": "Itza'/Spanish"
+    }
+  ],
+  "uuid": "32bf4e4f-6d38-4bde-a2f5-1c7f6a1215aa"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "cham-bʼel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "despacio",
+  "definitionDialect": "",
+  "additional_text": "cptadv (adv & I) (19805/2915) rz CHAN (1) cfr chan-bʼel",
+  "examples": [
+    {
+      "example_maya": "Ix-chʼup-ej k-u-meyaj jach cham=bʼel",
+      "example_spa": "La mujer trabaja muy despacio",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-tech k-a-bʼel jach cham=bʼel",
+      "example_spa": "Tú vas muy despacio",
+      "dialect": null
+    },
+    {
+      "example_maya": "Em-en cham=bʼel!",
+      "example_spa": "¡Baja despacio!",
+      "dialect": null
+    }
+  ],
+  "uuid": "7ac9d757-420f-4e01-9596-84b79fe9884a"
+}

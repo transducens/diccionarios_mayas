@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "advertencia, admonitivo",
+  "definitionDialect": "",
+  "additional_text": "ADMON (19807/ 296) Abreviación de bʼikij rz BʼIIK (1) cfr bʼikij, bʼiik (1a)",
+  "examples": [
+    {
+      "example_maya": "Bʼik lubʼ-uk-ech!",
+      "example_spa": "¡Puedes caerte!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼik in-kim-es aʼ pekʼ-ej",
+      "example_spa": "Tal vez puedo matar al perro (no vaya a matar el perro)",
+      "dialect": null
+    }
+  ],
+  "uuid": "4d0d774f-efd6-4662-aa7e-0fedc507a839"
+}

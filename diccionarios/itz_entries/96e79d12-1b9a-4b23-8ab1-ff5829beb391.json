@@ -1,0 +1,19 @@
+{
+  "entryWord": "nutzʼbʼul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "juntarlo (fuego)",
+  "definitionDialect": "",
+  "additional_text": "pas1",
+  "examples": [
+    {
+      "example_maya": "Tzʼaj ten jun=kuul tun-ich tiʼij u-nutzʼ-bʼ-ul kʼaakʼ",
+      "example_spa": "Dame una piedra para juntar fuego",
+      "dialect": null
+    }
+  ],
+  "uuid": "96e79d12-1b9a-4b23-8ab1-ff5829beb391"
+}

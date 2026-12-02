@@ -1,0 +1,19 @@
+{
+  "entryWord": "miistik",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "barrerlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt Vocal larga en todas las formas rz MIIS (1)",
+  "examples": [
+    {
+      "example_maya": "K-u-miis-t-ik aʼ naj-ej",
+      "example_spa": "Barre la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "591c79ab-22d0-4b79-a538-539501e48cb4"
+}

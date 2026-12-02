@@ -1,0 +1,24 @@
+{
+  "entryWord": "likʼsäbʼäl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "levantarlo, guardarlo",
+  "definitionDialect": "",
+  "additional_text": "pas1",
+  "examples": [
+    {
+      "example_maya": "Tan-u-likʼ-s-äbʼ-äl",
+      "example_spa": "Lo están guardando",
+      "dialect": null
+    },
+    {
+      "example_maya": "Likʼ-s-äbʼ-ij",
+      "example_spa": "Lo levantaron",
+      "dialect": null
+    }
+  ],
+  "uuid": "a4fdf474-a3ed-438e-aaac-e1c625a0ded9"
+}

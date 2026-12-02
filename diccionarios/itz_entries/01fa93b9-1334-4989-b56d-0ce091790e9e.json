@@ -1,0 +1,44 @@
+{
+  "entryWord": "tuʼlul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "llenarse",
+  "definitionDialect": "",
+  "additional_text": "vi (19912074-77) (199122288-90) (19932/2423) rz TUL (1) cfr tulbʼaj, tultal, tulul",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tuʼl-ul u-jaal aʼ jaʼ-ej",
+      "example_spa": "La orilla del lago se está llenando, subiendo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach tuʼl-ij",
+      "example_spa": "Rebozó, llenó demasiado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-tuʼl-ul aʼ riiyoj-ej",
+      "example_spa": "El río está creciendo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ix-kʼokʼ-och, jeʼ-loʼ, k-u-kap-äl ti polok-tal, ti polok-tal, ʼaastaj u-tuʼl-ul tulakal u-koj et-el, ixiʼim",
+      "example_spa": "Esos cachitos comienzan a engruesar, hasta que se llene todos los granos con maíz",
+      "dialect": null
+    },
+    {
+      "example_maya": "Teʼ k-(u-bʼel)-u-joch-oo-iij tulakal kʼin, ʼaastaj u-tuʼl-ul aʼ noj muchiilaj-ej",
+      "example_spa": "Allí lo van a echar, todos los días, hasta que se llene la gran bolsa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-tuʼl-ul luunaj",
+      "example_spa": "Está llenando la luna",
+      "dialect": null
+    }
+  ],
+  "uuid": "01fa93b9-1334-4989-b56d-0ce091790e9e"
+}

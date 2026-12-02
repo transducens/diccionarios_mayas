@@ -1,0 +1,19 @@
+{
+  "entryWord": "ʼabʼril",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "abril",
+  "definitionDialect": "Spanish",
+  "additional_text": "(1a) np",
+  "examples": [
+    {
+      "example_maya": "Ya t-u-tzʼok u-mes-i(l) ʼabʼril",
+      "example_spa": "Ya al fin del mes de abril (19912046)",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "a33618cc-a1fd-49f6-8964-7faac0cc43c9"
+}

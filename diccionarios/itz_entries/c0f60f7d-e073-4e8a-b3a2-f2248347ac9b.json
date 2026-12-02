@@ -1,0 +1,19 @@
+{
+  "entryWord": "siʼpil (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "endelitar, buscar delito, hacer delito",
+  "definitionDialect": "general",
+  "additional_text": "vact Sólo se usa con status completivo cfr käxtik siʼpil",
+  "examples": [
+    {
+      "example_maya": "siʼp-il-n-aj-ij",
+      "example_spa": "se endelitó",
+      "dialect": null
+    }
+  ],
+  "uuid": "c0f60f7d-e073-4e8a-b3a2-f2248347ac9b"
+}

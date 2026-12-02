@@ -1,0 +1,29 @@
+{
+  "entryWord": "jebʼaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "abierto",
+  "definitionDialect": "es",
+  "additional_text": "part1 (199123322-323) (19927/2722) rz JEBʼ (1) cfr käs-jebʼaʼan",
+  "examples": [
+    {
+      "example_maya": "Pät-äʼ u-jol naj jebʼaʼan",
+      "example_spa": "Dejá la puerta abierta",
+      "dialect": null
+    },
+    {
+      "example_maya": "li aʼkʼu=naj tun-ej, jebʼ-aʼan",
+      "example_spa": "Y la iglesia entonces, estaba abierto",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼjuum-ej jeb-aʼan",
+      "example_spa": "El libro está abierto",
+      "dialect": null
+    }
+  ],
+  "uuid": "35f601fb-dbdd-42c3-8dcc-9f77a40562f2"
+}

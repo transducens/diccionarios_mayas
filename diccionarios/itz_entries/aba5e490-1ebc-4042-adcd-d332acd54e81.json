@@ -1,0 +1,29 @@
+{
+  "entryWord": "muyal (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "nube",
+  "definitionDialect": "es",
+  "additional_text": "nla cfr ajchäk-muyal, chäkil muyal, alkaʼ muyal, chäk-muyal, yaʼaxil muyal",
+  "examples": [
+    {
+      "example_maya": "Aʼ muyal-ooʼ-ej jach täät, bʼay yeebʼ-ej",
+      "example_spa": "Las nubes estaban muy espesas, como neblina (1992291-92)",
+      "dialect": null
+    },
+    {
+      "example_maya": "aʼ nuk-uch muyal-ej yan säk-iʼij yan kʼän-iʼij",
+      "example_spa": "las nubes grandes, hay blancas, hay amarillas (1992295-97)",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-inw-il-aj u-lubʼ-ul kʼaakʼ ti muyal",
+      "example_spa": "Vi caer fuego (estrella fugaz) de las nubes (197912/1217a)",
+      "dialect": null
+    }
+  ],
+  "uuid": "aba5e490-1ebc-4042-adcd-d332acd54e81"
+}

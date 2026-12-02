@@ -1,0 +1,19 @@
+{
+  "entryWord": "soʼojkintik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "enredarlo",
+  "definitionDialect": "Español",
+  "additional_text": "caus2",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej t-u-laj=soʼoj-kin- t-aj aʼ sum-ej i bʼa-laj yan ki-xotʼ-ik",
+      "example_spa": "El hombre enredó todo el mecate y ahora tenemos que cortarlo",
+      "dialect": null
+    }
+  ],
+  "uuid": "5f8334f5-6bad-456d-8a74-5a429562346c"
+}

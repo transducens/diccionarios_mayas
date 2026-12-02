@@ -1,0 +1,19 @@
+{
+  "entryWord": "saap",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "brazada (de mecate), u-saap(-il) aʼ sum-ej la brazada del mecate",
+  "definitionDialect": "Spanish",
+  "additional_text": "(1a) nla Dos varas (66 pulgadas) cfr saapil",
+  "examples": [
+    {
+      "example_maya": "Aʼ saap-ej jach nuk-uch",
+      "example_spa": "La brazada es muy grande (19932/271)",
+      "dialect": null
+    }
+  ],
+  "uuid": "c62ec415-b1f1-4965-9e7a-bc7f8ee63b83"
+}

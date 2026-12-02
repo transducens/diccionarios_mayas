@@ -1,0 +1,24 @@
+{
+  "entryWord": "pʼaʼastik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "burlarlo, imitarlo, remedarlo, decirle indirectas",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt",
+  "examples": [
+    {
+      "example_maya": "Aʼ paal-ej tan-u-pʼaʼas-t-ik uy-okʼot ix-chʼup=paal-ej",
+      "example_spa": "El niño está imitando el baile de la muchacha",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ix-chʼup-ej t-u-pʼaʼas-t-aj uy-etʼok",
+      "example_spa": "La mujer burló a su compañera",
+      "dialect": null
+    }
+  ],
+  "uuid": "a3ea3489-5181-4db9-90d2-380d9ed78e5a"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "primeeroj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "día primero",
+  "definitionDialect": "Spanish",
+  "additional_text": "nla (199123160) sin yax kʼinil",
+  "examples": [
+    {
+      "example_maya": "kaadʼaj ʼaanyoj tiʼ aʼ primeeroj ti nobʼiyeembʼrej",
+      "example_spa": "cada año en el primero de noviembre",
+      "dialect": null
+    }
+  ],
+  "uuid": "32b55dd5-da87-43f1-aad0-3bdd79793d91"
+}

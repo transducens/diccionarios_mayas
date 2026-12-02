@@ -1,0 +1,29 @@
+{
+  "entryWord": "POʼOY (1)",
+  "entryWordDialect": null,
+  "altEntryWord": "poʼoy (1a)",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "flojo (esp de amarre)",
+  "definitionDialect": "es",
+  "additional_text": "A cfr poʼpoʼoy radj (19927/2726) cfr poʼpoʼoy; poʼoy-poʼoy",
+  "examples": [
+    {
+      "example_maya": "Aʼ-kʼax-ej jach poʼoy",
+      "example_spa": "El amarre está muy flojo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ sum tʼin-aʼan-ej poʼoy",
+      "example_spa": "El lazo estirado está flojo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach poʼoy in-wex",
+      "example_spa": "Está muy flojo mi pantalón",
+      "dialect": null
+    }
+  ],
+  "uuid": "4552e8b7-d3a3-47cb-9e89-4f967d62fe65"
+}

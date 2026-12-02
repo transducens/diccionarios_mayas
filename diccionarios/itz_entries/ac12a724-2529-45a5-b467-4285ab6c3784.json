@@ -1,0 +1,34 @@
+{
+  "entryWord": "kuuch (2a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "lugar, posesión de tierra, profesión",
+  "definitionDialect": "es",
+  "additional_text": "nla cfr kuuchil (2), tukuuch; kuuch-lech",
+  "examples": [
+    {
+      "example_maya": "Yan ten jum=pʼe kuuch",
+      "example_spa": "Tengo un lugar",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-kuuch in-meyaj-ej kaʼn-al, noj-och",
+      "example_spa": "La plaza de mi trabajo es alto, importante",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-men u-kuuch aʼ tuʼux yan aʼ jaʼ-ej jach tzʼop-ot",
+      "example_spa": "Porque su lugar donde está el agua está muy suampo (1991107-9)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bix u-kabʼaʼ aʼ kuuch-il je-la?",
+      "example_spa": "¿Cómo se llama este lugar?",
+      "dialect": null
+    }
+  ],
+  "uuid": "ac12a724-2529-45a5-b467-4285ab6c3784"
+}

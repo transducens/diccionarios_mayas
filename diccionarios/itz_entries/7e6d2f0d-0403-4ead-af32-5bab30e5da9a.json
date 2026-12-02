@@ -1,0 +1,19 @@
+{
+  "entryWord": "uktal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ponerse de frente",
+  "definitionDialect": "Español",
+  "additional_text": "vp rz UK (4) cfr äktal (2)",
+  "examples": [
+    {
+      "example_maya": "Uk-l-aj-ij aʼ pekʼ-ej",
+      "example_spa": "El perro se puso de frente",
+      "dialect": null
+    }
+  ],
+  "uuid": "7e6d2f0d-0403-4ead-af32-5bab30e5da9a"
+}

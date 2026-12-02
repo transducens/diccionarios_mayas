@@ -1,0 +1,29 @@
+{
+  "entryWord": "xiʼmal",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "paseo, paso",
+  "definitionDialect": "Spanish",
+  "additional_text": "nval (1a) (1991249) (197911/3120)",
+  "examples": [
+    {
+      "example_maya": "Aʼ xiʼmal jeʼ-loʼ jach yutzil",
+      "example_spa": "El paseo ese fue muy bonito",
+      "dialect": "Itza'/Spanish"
+    },
+    {
+      "example_maya": "u-xiʼmal mak t-in-pach",
+      "example_spa": "el paso de una persona atrás de mí",
+      "dialect": "Itza'/Spanish"
+    },
+    {
+      "example_maya": "Wa k-a-bʼel ti xiʼmal-ej maʼ a-bʼel ti xan-tal",
+      "example_spa": "Si vas a pasear, no vayas a dilatar",
+      "dialect": "Itza'/Spanish"
+    }
+  ],
+  "uuid": "2aa28734-7cf1-4039-a34d-24e49d167237"
+}

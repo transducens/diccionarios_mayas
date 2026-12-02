@@ -1,0 +1,24 @@
+{
+  "entryWord": "tʼokik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cortarlo, bajarlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr ʼvr cfr tʼokkʼesik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tʼok-ik u-leʼ aʼ kʼuutz-ej",
+      "example_spa": "Está cortando la hoja del tabaco",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-tʼok-ik-ooʼ kafej",
+      "example_spa": "Están cortando, recogiendo café",
+      "dialect": null
+    }
+  ],
+  "uuid": "8bd183f7-e46a-4256-b5e6-0242da8d8eb4"
+}

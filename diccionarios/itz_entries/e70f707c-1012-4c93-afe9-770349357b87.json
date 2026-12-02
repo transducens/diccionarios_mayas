@@ -1,0 +1,19 @@
+{
+  "entryWord": "yayaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "algo doloroso, algo cariñoso (para hablar)",
+  "definitionDialect": "es",
+  "additional_text": "adj (redup) rz YAJ (3) cfr yaj (3a)",
+  "examples": [
+    {
+      "example_maya": "Jach k-u-ya-yaj=tʼan",
+      "example_spa": "Habla con mucho cariño",
+      "dialect": null
+    }
+  ],
+  "uuid": "e70f707c-1012-4c93-afe9-770349357b87"
+}

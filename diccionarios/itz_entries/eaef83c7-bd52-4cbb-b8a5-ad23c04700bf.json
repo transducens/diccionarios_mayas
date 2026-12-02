@@ -1,0 +1,24 @@
+{
+  "entryWord": "ʼeechʼ-un-ʼeechʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "con las patas abiertas",
+  "definitionDialect": "",
+  "additional_text": "cptadj (redup), cptadv (redup) rz ECHʼ (1) cfr eechʼ-ʼeechʼ",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej ʼeechʼ=un=ʼeechʼ uy-ok",
+      "example_spa": "El hombre tiene sus piernas muy abiertas",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-xiʼmal ʼeechʼ=un=ʼeechʼ",
+      "example_spa": "Está caminando con las piernas muy abiertas",
+      "dialect": null
+    }
+  ],
+  "uuid": "eaef83c7-bd52-4cbb-b8a5-ad23c04700bf"
+}

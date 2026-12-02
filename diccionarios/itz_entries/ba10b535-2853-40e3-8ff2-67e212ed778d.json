@@ -1,0 +1,19 @@
+{
+  "entryWord": "jäjlajaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ha sido puesto boca arriba",
+  "definitionDialect": "Spanish",
+  "additional_text": "part1 jäjaan rz JÄW (1) cfr jäwaʼan",
+  "examples": [
+    {
+      "example_maya": "Aʼkum-ooʼ-ej laj=jäj-l-aj-aʼan",
+      "example_spa": "Las ollas todas han sido puestas boca arriba",
+      "dialect": null
+    }
+  ],
+  "uuid": "ba10b535-2853-40e3-8ff2-67e212ed778d"
+}

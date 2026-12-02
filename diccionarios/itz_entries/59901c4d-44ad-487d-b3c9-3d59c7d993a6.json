@@ -1,0 +1,29 @@
+{
+  "entryWord": "-eʼex",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ustedes, a ustedes",
+  "definitionDialect": "general",
+  "additional_text": "2PLB (197911/3157i) (19932/429) (19932/157) S en estativas, estatus dependiente; O en todos estatus",
+  "examples": [
+    {
+      "example_maya": "In-teʼex a-kʼaʼt-eʼex il=bʼalum",
+      "example_spa": "Ustedes quieren ver el tigre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Max aʼ kik ich-il-eʼex?",
+      "example_spa": "¿Quién es la hermana mayor entre ustedes?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Laʼaytiʼ-ooʼ t-u-chaʼan-t-aj-eʼex(-ooʼ)",
+      "example_spa": "Ellos vieron a ustedes",
+      "dialect": null
+    }
+  ],
+  "uuid": "59901c4d-44ad-487d-b3c9-3d59c7d993a6"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "bʼaʼax -iliʼij",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "¿qué es?, ¿cuál es de un grupo?",
+  "definitionDialect": "",
+  "additional_text": "inter pro enf (19932/115) cfr bʼaʼax (1b), bʼaʼax -il, bʼaʼaxiʼij",
+  "examples": [
+    {
+      "example_maya": "Bʼaʼax naj-il-iʼij?",
+      "example_spa": "¿Cuál de las casas es?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaʼax ich-il-iʼij?",
+      "example_spa": "¿Cuál de todos es?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaʼax pekʼ-il-iʼij",
+      "example_spa": "¿Cuál de los perros?",
+      "dialect": null
+    }
+  ],
+  "uuid": "a97b72bf-477c-4b59-9c4a-3fde4e1c6900"
+}

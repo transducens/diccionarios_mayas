@@ -1,0 +1,19 @@
+{
+  "entryWord": "ʼespeelmaj",
+  "entryWordDialect": "1a",
+  "altEntryWord": "ʼESPEELMAJ",
+  "altEntryWordDialect": "1",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "espelma, candela",
+  "definitionDialect": "",
+  "additional_text": "N (Esp espelma) nla (199123303-04)",
+  "examples": [
+    {
+      "example_maya": "maʼ tun-män-ik-ooʼ ʼespeelma(j) chen kibʼ",
+      "example_spa": "no compraban ʼespelmas, sólo vela",
+      "dialect": null
+    }
+  ],
+  "uuid": "2db1326b-001a-4e33-b668-f90bc5651d40"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "‘oxej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "en tres días, dentro de tres días",
+  "definitionDialect": "",
+  "additional_text": "adv",
+  "examples": [
+    {
+      "example_maya": "‘Ox-ej im-bʼel t-in-meyaj",
+      "example_spa": "Dentro de tres días voy a mi trabajo",
+      "dialect": null
+    }
+  ],
+  "uuid": "7bb8c659-9e1b-44c5-991e-66cd804891b4"
+}

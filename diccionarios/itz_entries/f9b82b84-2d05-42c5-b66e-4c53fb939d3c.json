@@ -1,0 +1,19 @@
+{
+  "entryWord": "kabʼalkuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "bajarlo",
+  "definitionDialect": "general",
+  "additional_text": "rz KABʼ (2)",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej tan-u-kab-al-kun-t-ik uy-otoch",
+      "example_spa": "El hombre está bajando su casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "f9b82b84-2d05-42c5-b66e-4c53fb939d3c"
+}

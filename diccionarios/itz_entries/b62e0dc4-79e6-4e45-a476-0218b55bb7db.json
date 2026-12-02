@@ -1,0 +1,19 @@
+{
+  "entryWord": "nakal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "topado, pegado",
+  "definitionDialect": "Español",
+  "additional_text": "part3",
+  "examples": [
+    {
+      "example_maya": "Aʼ tzimin-ej nak-al t-aʼ kot-ej",
+      "example_spa": "La bestia está topado al cerco",
+      "dialect": null
+    }
+  ],
+  "uuid": "b62e0dc4-79e6-4e45-a476-0218b55bb7db"
+}

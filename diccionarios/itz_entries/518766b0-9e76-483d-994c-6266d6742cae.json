@@ -1,0 +1,29 @@
+{
+  "entryWord": "sätik",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "perderlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr (19922183-84) cfr satkʼesik, saʼtesik",
+  "examples": [
+    {
+      "example_maya": "T-in-sät-aj in-ta=kʼin",
+      "example_spa": "Perdí mi dinero",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-Jwan-ej t-u-sät-aj-een",
+      "example_spa": "Juan me perdió",
+      "dialect": null
+    },
+    {
+      "example_maya": "maʼan yaabʼ kʼin pat-al u-sät-ik",
+      "example_spa": "no había más días que podía perder",
+      "dialect": null
+    }
+  ],
+  "uuid": "518766b0-9e76-483d-994c-6266d6742cae"
+}

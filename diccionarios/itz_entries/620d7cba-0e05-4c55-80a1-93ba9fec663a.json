@@ -1,0 +1,24 @@
+{
+  "entryWord": "kʼochesik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "llegarlo, traerlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "caus 1 (19927/2623)",
+  "examples": [
+    {
+      "example_maya": "Tun-kʼoch-es-ik aʼ bʼäkʼ-ej",
+      "example_spa": "Está trayendo la carne",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kaʼaj inw-al-ej tiij aj-Josej ke maʼ u-kʼoch-es-ik u-sukuʼun t-in-meyaj",
+      "example_spa": "Voy a decirle a José que no esté llevando su hermano a mi trabajo",
+      "dialect": null
+    }
+  ],
+  "uuid": "620d7cba-0e05-4c55-80a1-93ba9fec663a"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "chʼiJil (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "crecer",
+  "definitionDialect": "Spanish",
+  "additional_text": "vact (19932/923)",
+  "examples": [
+    {
+      "example_maya": "In-kʼaʼt-ij kaʼ chʼiJ-il-n-ak",
+      "example_spa": "Quiero que crezca",
+      "dialect": null
+    },
+    {
+      "example_maya": "ChʼiJ-il-n-aj-een",
+      "example_spa": "Crecí",
+      "dialect": null
+    }
+  ],
+  "uuid": "db675e7e-f410-4105-b889-73fedce8f429"
+}

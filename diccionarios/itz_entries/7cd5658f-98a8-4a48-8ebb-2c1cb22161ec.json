@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼulik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "llenarlo, hundirlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr cfr bʼulkintik",
+  "examples": [
+    {
+      "example_maya": "Aʼ jaʼ-ej t-u-bʼul-aj inw-otoch",
+      "example_spa": "El agua hundió mi casa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ paal-ej tan-u-bʼul-ik u-chuj",
+      "example_spa": "El niño está llenando su tecomate",
+      "dialect": null
+    }
+  ],
+  "uuid": "7cd5658f-98a8-4a48-8ebb-2c1cb22161ec"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "lebʼik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cantearlo, ladearlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr cfr lebʼkʼesik",
+  "examples": [
+    {
+      "example_maya": "Aj-Juanej tan-u-pul-ik u-ja, tan-u-lebʼ-ik u-chuj",
+      "example_spa": "Juan está botando el agua, está ladeando su tecomate",
+      "dialect": null
+    }
+  ],
+  "uuid": "c6ac2436-2245-4324-b62a-e2d5f2869546"
+}

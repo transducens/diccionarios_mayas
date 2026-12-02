@@ -1,0 +1,34 @@
+{
+  "entryWord": "winik (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hombre, casero, amante Tiene sentido de amante cuando está poseído",
+  "definitionDialect": "",
+  "additional_text": "nla (19921100-01) (19921150-52) cfr ajbʼon-bʼon winik, ajbʼoʼoy-winik, ajchʼoochʼ winik, ajchʼupul-winik, ajchʼup-winik, ajkinsäj-winik, ajkol-winik, ajkʼas winik, ajmeyajil-winik, ajnaʼat-winik, ajnoj winik, ajnojoch winik, ajnojoch-winik, ajnoj-pol winik, ajnooch-winik, ajnukuch winikooʼ, ajnukuch-winikooʼ, ajsäk winik, ajsaʼsakʼ winik, ajtusil-winik, ajyaʼax-ʼich winik, ajʼokʼol-winik, ilmaj-winik, ixkinsäj-winik, noj winik, nojoch winik, nojoch-winik, nojoch-winiktal, nooch winik, nukuch winikooʼ, nukuch-winikooʼ, nukuch-winiktalooʼ, tzʼäk-winik",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik jeʼ-laʼ maʼloʼ",
+      "example_spa": "Este hombre es bueno",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pitzʼ-kʼ-aj-ij uy-ok aʼ winik-ej, kaʼ lubʼ-ij ti jaʼ",
+      "example_spa": "Se resbaló el pie del hombre cuando se cayó al agua",
+      "dialect": null
+    },
+    {
+      "example_maya": "Mix=maak t-uy-il-aj, mix=maak uy-ojel tuʼux bʼin-ij aʼ winik-ej",
+      "example_spa": "Nadie lo vio, nadie sabe donde fue el hombre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ix-chʼup-ej yan uy-icham i yan u-winik",
+      "example_spa": "La mujer tiene su esposo y tiene su amante",
+      "dialect": null
+    }
+  ],
+  "uuid": "b1afb57a-7ea6-48f8-b596-2f096a6b6c8d"
+}

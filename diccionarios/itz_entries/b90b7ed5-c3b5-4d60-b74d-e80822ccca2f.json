@@ -1,0 +1,24 @@
+{
+  "entryWord": "yaj-ʼolal",
+  "entryWordDialect": null,
+  "altEntryWord": "(b)",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "resentido, cariñoso",
+  "definitionDialect": "",
+  "additional_text": "cptadj (A & N) rz OOL (1) cfr yaj-ʼoolal (b)",
+  "examples": [
+    {
+      "example_maya": "Jach yaj=ʼol-al u-tʼan",
+      "example_spa": "Es muy cariñoso para hablar",
+      "dialect": null
+    },
+    {
+      "example_maya": "aj-yaj=ʼol-al winik",
+      "example_spa": "El hombre cariñoso",
+      "dialect": null
+    }
+  ],
+  "uuid": "b90b7ed5-c3b5-4d60-b74d-e80822ccca2f"
+}

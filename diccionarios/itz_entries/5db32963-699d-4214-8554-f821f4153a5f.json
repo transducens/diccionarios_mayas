@@ -1,0 +1,24 @@
+{
+  "entryWord": "ʼorasiyonil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "oración de algo",
+  "definitionDialect": "",
+  "additional_text": "n3a, n3c (19911857-58)",
+  "examples": [
+    {
+      "example_maya": "I komo laʼaytiʼ-ej aj-waay bʼin t-u-bʼet-aj u-ʼorasiyon-il",
+      "example_spa": "Y como él, dicen que es brujo, hizo su oración",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ix-chʼup=paal-ej yan u-kʼäm-ik-en In-kaʼaj im-bʼet-ej u-ʼorasiyon-il",
+      "example_spa": "La muchacha tiene que quererme Le voy hacer brujería con oración",
+      "dialect": null
+    }
+  ],
+  "uuid": "5db32963-699d-4214-8554-f821f4153a5f"
+}

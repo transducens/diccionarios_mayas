@@ -1,0 +1,19 @@
+{
+  "entryWord": "ʼibʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "derretirse",
+  "definitionDialect": "es",
+  "additional_text": "vi, vir ʼvi(celer)",
+  "examples": [
+    {
+      "example_maya": "ti ʼibʼ-il aʼ kibʼ ti kʼaakʼ-ej",
+      "example_spa": "a deshacer la cera en el fuego (199123285)",
+      "dialect": null
+    }
+  ],
+  "uuid": "3b6198d3-6d27-427c-8c50-ab8d60ccf408"
+}

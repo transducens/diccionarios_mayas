@@ -1,0 +1,24 @@
+{
+  "entryWord": "KWAARTO- (1)",
+  "entryWordDialect": null,
+  "altEntryWord": "kwaarto-kresiyeentej",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "luna cuarto creciente Lo hace ocho días después de la luna tierna",
+  "definitionDialect": "Español",
+  "additional_text": "X (Esp cuarto) cptnla (X & n1) cfr ixmumum luunaj",
+  "examples": [
+    {
+      "example_maya": "Aʼluunaj-ej tan-u-be-t-ik kwaarto=kresiyeentej",
+      "example_spa": "La luna está en cuarto creciente",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-kwaarto-kresiyeentej aʼ luunaj-ej",
+      "example_spa": "el cuarto creciente de la luna",
+      "dialect": null
+    }
+  ],
+  "uuid": "e3998fc4-19a3-4a25-99e9-696b02de4be8"
+}

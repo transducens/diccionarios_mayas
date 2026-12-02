@@ -1,0 +1,24 @@
+{
+  "entryWord": "sakanil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pereza",
+  "definitionDialect": "",
+  "additional_text": "n3d",
+  "examples": [
+    {
+      "example_maya": "Aʼ sakan-il-ej mas pat-aj-ij ke tech",
+      "example_spa": "La pereza pudo más que tú",
+      "dialect": null
+    },
+    {
+      "example_maya": "tul et-el sakan-il",
+      "example_spa": "lleno de pereza",
+      "dialect": null
+    }
+  ],
+  "uuid": "775f1b68-8c17-49f3-896e-c68bd7c65877"
+}

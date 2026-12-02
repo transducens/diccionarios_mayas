@@ -1,0 +1,19 @@
+{
+  "entryWord": "mentik kʼas",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hacer mal",
+  "definitionDialect": "Español",
+  "additional_text": "frvt (vt & n1) rz MEEN (1)",
+  "examples": [
+    {
+      "example_maya": "T-in-men-t-aj kʼas t-inw-et-kaj-tal-il",
+      "example_spa": "Hice mal a mi vecino",
+      "dialect": null
+    }
+  ],
+  "uuid": "ab862c18-356f-43b6-b64c-16ce2945e6b0"
+}

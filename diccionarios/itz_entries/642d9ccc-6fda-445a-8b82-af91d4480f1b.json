@@ -1,0 +1,29 @@
+{
+  "entryWord": "jelpajal (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cambiarse",
+  "definitionDialect": "",
+  "additional_text": "pas2 rz JEL (1)",
+  "examples": [
+    {
+      "example_maya": "Sam-al u-kaʼaj ti jel-p-aj-al aʼ luunaj",
+      "example_spa": "Mañana va a cambiar la luna",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-jel-p-aj-al uy-ich",
+      "example_spa": "Está cambiando su cara (brujo) (19926/1213)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-jel-p-ad-al aʼ luunaj-ej, bʼa-laj u-jel-p-aj-al",
+      "example_spa": "Está cambiando la luna, ahora es su cambio (19932/2426)",
+      "dialect": null
+    }
+  ],
+  "uuid": "642d9ccc-6fda-445a-8b82-af91d4480f1b"
+}

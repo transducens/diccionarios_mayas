@@ -1,0 +1,39 @@
+{
+  "entryWord": "ich",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cara",
+  "definitionDialect": "es",
+  "additional_text": "(1b) nla cfr ajkaʼ-pʼe-ʼich, ajmeʼmeʼex-ʼich, ʼeʼes-ich, eetzʼ-ich (a), eetzʼ-ich (b), kaʼ-pʼe-ʼich, kʼakʼas-ʼich (b), manäl ukʼabʼ tuyich, meʼmeʼex-ʼich, ʼoʼtzil uyich, pechek uyich, sutik uyich, taan ich, taan uyich, tzʼiibʼtik uyich, tzʼiik uyich",
+  "examples": [
+    {
+      "example_maya": "Aʼ bʼaʼal=cheʼ-ej tulakal uy-ich maʼ chik-aʼan et-el u-tzoʼotz-el",
+      "example_spa": "El animal, toda su cara no se veía con su pelo (19911365-67)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ ich chäk-moch-eʼen-ej",
+      "example_spa": "La (persona con) cara rubia",
+      "dialect": null
+    },
+    {
+      "example_maya": "ʼA(a)sta(j) bʼa-jeʼ-laj tan-kiw-il-ik, aw-ich-ej",
+      "example_spa": "Hasta ahora estamos viendo tu cara (199115192-93)",
+      "dialect": null
+    },
+    {
+      "example_maya": "k-uy-il-ik tulakal kʼin, k-uy-il-ik uy-ich uy-ätan",
+      "example_spa": "la ve todos los días, ve (acariciaba) la cara de su mujer (19911747-48)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jäw-aʼan uy-ich aʼ juʼum-ej",
+      "example_spa": "Está tendido el frente del libro (19927/2723)",
+      "dialect": null
+    }
+  ],
+  "uuid": "4f9e6c18-4055-4dd2-a244-5655c10b4958"
+}

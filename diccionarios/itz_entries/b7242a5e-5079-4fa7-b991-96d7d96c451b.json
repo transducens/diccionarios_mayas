@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼaläl ujanal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "trabarse la comida",
+  "definitionDialect": "es",
+  "additional_text": "frvi (vi n5c) rcs KʼÄL (1), JAN (2) cfr janal (2a)",
+  "examples": [
+    {
+      "example_maya": "Xutʼ-ij uy-ikʼ t-u-men kʼal-ij u-jan-al",
+      "example_spa": "Se cortó su respiración porque se trabó el bocado",
+      "dialect": "itza"
+    }
+  ],
+  "uuid": "b7242a5e-5079-4fa7-b991-96d7d96c451b"
+}

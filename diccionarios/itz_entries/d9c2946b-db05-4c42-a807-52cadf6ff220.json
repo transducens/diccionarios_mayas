@@ -1,0 +1,19 @@
+{
+  "entryWord": "äk-taanbʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estar frente a frente",
+  "definitionDialect": "",
+  "additional_text": "cptadv (cptadv & REFL) rcs ÄK (3), TAAN (3)",
+  "examples": [
+    {
+      "example_maya": "Äk=taan-bʼaj yan-il-00ʼ",
+      "example_spa": "Frente a frente están (el sol y la luna antes y durante el eclipse) (19932/2430)",
+      "dialect": null
+    }
+  ],
+  "uuid": "d9c2946b-db05-4c42-a807-52cadf6ff220"
+}

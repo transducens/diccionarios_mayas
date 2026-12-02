@@ -1,0 +1,29 @@
+{
+  "entryWord": "peeksik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "moverse",
+  "definitionDialect": "",
+  "additional_text": "vr rz PEEK (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-pek-s-ik u-bʼaj",
+      "example_spa": "Se está moviendo (haciendo algo rápido)",
+      "dialect": null
+    },
+    {
+      "example_maya": "kap-ij u-pek-es u-bʼaj uy-ätan-ej",
+      "example_spa": "comenzó a moverse su mujer (19911781)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼ t-uy-il-aj-ooʼ-ej, ya ix-chʼup-ej tan-u-pek-s-ik u-bʼaj",
+      "example_spa": "Entonces vieron la mujer ya está moviéndose (199117205-06)",
+      "dialect": null
+    }
+  ],
+  "uuid": "07356720-6961-4b98-93b6-e3bfe63a9c53"
+}

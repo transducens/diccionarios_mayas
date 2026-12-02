@@ -1,0 +1,19 @@
+{
+  "entryWord": "xiʼxiʼmal",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "caminar un poco y pararse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vact (redup) (19932/850) rz XIʼMAL (1) cfr xiʼmal (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-xiʼ-xiʼmal aʼ paal-ej",
+      "example_spa": "Camina un poco y se para",
+      "dialect": "Itza'/Spanish"
+    }
+  ],
+  "uuid": "3c1afc1d-25ee-4fb0-9e13-ef2c7bfff08b"
+}

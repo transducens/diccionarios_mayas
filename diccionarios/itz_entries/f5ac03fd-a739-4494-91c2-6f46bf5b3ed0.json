@@ -1,0 +1,24 @@
+{
+  "entryWord": "suul",
+  "entryWordDialect": null,
+  "altEntryWord": "b",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aguado, flexible, suave",
+  "definitionDialect": "",
+  "additional_text": "adj4d rz SUL (1) cfr susuul; suul-suul",
+  "examples": [
+    {
+      "example_maya": "Bʼin-een kan jun=tuul ix-chʼup wen-een y-et-el i maʼ pat-aj-een t-u-men jach suul in-chiim",
+      "example_spa": "Fuí a dormir con una mujer pero no pude hacer nada porque estaba muy aguado mi pene",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach maʼ pat-al in-nakʼ-s-ik in-sum, jach suul",
+      "example_spa": "No puedo subir mi ropa, está muy suave",
+      "dialect": null
+    }
+  ],
+  "uuid": "f5ac03fd-a739-4494-91c2-6f46bf5b3ed0"
+}

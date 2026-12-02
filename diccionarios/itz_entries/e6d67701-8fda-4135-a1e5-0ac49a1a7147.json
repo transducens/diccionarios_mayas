@@ -1,0 +1,19 @@
+{
+  "entryWord": "käpik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "trabarlo (cuña), meterlo (cuña), enroscarlo",
+  "definitionDialect": "",
+  "additional_text": "vtr",
+  "examples": [
+    {
+      "example_maya": "Käp-äʼ maloʼu-xoʼom aʼ tun-ich-ej",
+      "example_spa": "Asegura bien la cuña de la piedra",
+      "dialect": null
+    }
+  ],
+  "uuid": "e6d67701-8fda-4135-a1e5-0ac49a1a7147"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "kʼebʼan (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pecado",
+  "definitionDialect": "Spanish",
+  "additional_text": "nval",
+  "examples": [
+    {
+      "example_maya": "Jach yaabʼ u-kʼebʼan",
+      "example_spa": "Tiene muchos pecados",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kʼaʼt-ij in-käx-t-ej kʼebʼan",
+      "example_spa": "Quiero pecar, buscar pecado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tak in-käx-t-ik kʼeban",
+      "example_spa": "Tengo ganas de buscar pecado",
+      "dialect": null
+    }
+  ],
+  "uuid": "f163597f-79da-490d-b41c-5c65a1773214"
+}

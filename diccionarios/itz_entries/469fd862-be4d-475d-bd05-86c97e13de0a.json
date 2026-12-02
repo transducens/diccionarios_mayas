@@ -1,0 +1,19 @@
+{
+  "entryWord": "KWADRAADOJ (1)",
+  "entryWordDialect": null,
+  "altEntryWord": "kwadraadʼoj (1a)",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cuadrado",
+  "definitionDialect": "Español",
+  "additional_text": "N (Esp cuadrado) radj",
+  "examples": [
+    {
+      "example_maya": "U-kuuch aʼ naj-ej toj kwadraadʼoj",
+      "example_spa": "El lugar de la casa está bien cuadrado",
+      "dialect": null
+    }
+  ],
+  "uuid": "469fd862-be4d-475d-bd05-86c97e13de0a"
+}

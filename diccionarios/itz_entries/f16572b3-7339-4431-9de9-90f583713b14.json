@@ -1,0 +1,24 @@
+{
+  "entryWord": "chämach",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "viejo",
+  "definitionDialect": "",
+  "additional_text": "(1b) nla (19911584-85) (19911849-50)",
+  "examples": [
+    {
+      "example_maya": "waʼan aʼ chämach-ej tun-tzʼik u-jan-al u-bʼaʼal=cheʼ-00ʼ",
+      "example_spa": "está parado el viejito dándole comida a sus animales",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ kuch jeʼ-loʼ-ej laʼaytiʼ aʼ k-u-bʼet-ik aʼ chämach-ooʼ uch-ij et-el tämän",
+      "example_spa": "El hilo ése es el que hacían los señores de antes con algodón",
+      "dialect": null
+    }
+  ],
+  "uuid": "f16572b3-7339-4431-9de9-90f583713b14"
+}

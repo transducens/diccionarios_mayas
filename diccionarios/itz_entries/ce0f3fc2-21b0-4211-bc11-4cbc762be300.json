@@ -1,0 +1,29 @@
+{
+  "entryWord": "kʼaʼoltik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "conocerlo, reconocerlo",
+  "definitionDialect": "es",
+  "additional_text": "vt1a rz KʼAʼOOL (1) cfr kʼaʼooltik",
+  "examples": [
+    {
+      "example_maya": "K-in-kʼaʼol-t-ik aʼ cheʼ jeʼ-loʼ",
+      "example_spa": "Reconozco el palo ese",
+      "dialect": "itza"
+    },
+    {
+      "example_maya": "Bʼin-ooʼ u-kʼaʼol-t-ooʼ wa u-tzimin aj-Josej aʼ kim-en-ej",
+      "example_spa": "Fueron a reconocer si es la bestia de José la que está muerta",
+      "dialect": "itza"
+    },
+    {
+      "example_maya": "T-a-kʼaʼol-t-aj aʼ winik jeʼ-la?",
+      "example_spa": "¿Conociste a este hombre?",
+      "dialect": "itza"
+    }
+  ],
+  "uuid": "ce0f3fc2-21b0-4211-bc11-4cbc762be300"
+}

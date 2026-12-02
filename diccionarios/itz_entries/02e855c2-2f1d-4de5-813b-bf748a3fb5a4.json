@@ -1,0 +1,24 @@
+{
+  "entryWord": "lukʼsik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "quitarlo, excluirlo",
+  "definitionDialect": "es",
+  "additional_text": "causl rz LUKʼ (3)",
+  "examples": [
+    {
+      "example_maya": "Lukʼ-es u-kuch!",
+      "example_spa": "¡Descárgalo! ¡Quítale la carga!",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-lukʼ-s-ik u-ʼabʼriigoj",
+      "example_spa": "Está quitando su abrigo",
+      "dialect": null
+    }
+  ],
+  "uuid": "02e855c2-2f1d-4de5-813b-bf748a3fb5a4"
+}

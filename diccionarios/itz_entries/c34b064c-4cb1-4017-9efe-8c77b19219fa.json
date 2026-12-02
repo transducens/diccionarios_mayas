@@ -1,0 +1,39 @@
+{
+  "entryWord": "kʼatik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pedirlo, preguntarlo, solicitarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt kʼaat-t-ik > kʼaatik > kʼatik (op) rz KAAT (1) cfr kʼaatik, kʼaattik; toj-kʼatik",
+  "examples": [
+    {
+      "example_maya": "Kat(-t)-ej bix!",
+      "example_spa": "¡Pregúntale cómo!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-in-kʼat(-t)-ik bix u-men-b-el",
+      "example_spa": "Estoy preguntando cómo se hace",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-kʼat(-t)-ik u-bel",
+      "example_spa": "Está pidiendo su ida",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-kʼat(-t)-ik limooxnaj",
+      "example_spa": "Está pidiendo limosna",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-kat(-t)-aj ox=pe kin permiisoj tiij im-paak-t-ik in-kol",
+      "example_spa": "Pedí tres días de permiso para limpiar mi milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "c34b064c-4cb1-4017-9efe-8c77b19219fa"
+}

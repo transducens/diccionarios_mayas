@@ -1,0 +1,29 @@
+{
+  "entryWord": "jan- (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rápido, pronto",
+  "definitionDialect": "",
+  "additional_text": "adv Siempre ligado var jam-",
+  "examples": [
+    {
+      "example_maya": "Tan-in-jan=tal",
+      "example_spa": "Vengo rápido, pronto",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tak-in-jan=ʼok-ol",
+      "example_spa": "Quiero entrar rápido",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jan=tal-een",
+      "example_spa": "Vine rápido",
+      "dialect": null
+    }
+  ],
+  "uuid": "b4a4b0c0-ae05-4e5c-a7a7-e8049829eb8f"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "u-",
+  "entryWordDialect": null,
+  "altEntryWord": "(a)",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "él, ella",
+  "definitionDialect": "",
+  "additional_text": "3A Forma preconsonantal Sujeto transitivo en todos estatus, sujeto intransitivo en estatus incompletivo vars uy- (1a), y- (a)",
+  "examples": [
+    {
+      "example_maya": "A: Tuʼux t-u-bʼet-aj uy-otoch aj-Jwan-ej?",
+      "example_spa": "A: ¿Dónde hizo la casa de Juan? (19927/2218)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-wol-tal",
+      "example_spa": "Está quedando redondo (19927/2255a)",
+      "dialect": null
+    }
+  ],
+  "uuid": "c062035a-4552-4b3c-81dd-d770f73a6538"
+}

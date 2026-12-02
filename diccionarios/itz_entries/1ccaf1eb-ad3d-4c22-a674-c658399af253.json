@@ -1,0 +1,24 @@
+{
+  "entryWord": "chumukil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "centro de",
+  "definitionDialect": "es",
+  "additional_text": "n3a rz CHUʼM (1) cfr chumuk (a)",
+  "examples": [
+    {
+      "example_maya": "Tuʼux yan u-chum-uk-il?",
+      "example_spa": "¿Dónde está el centro?",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-chʼäk-aj u-chum-uk-il uy-al in-kʼabʼ",
+      "example_spa": "Corté mi dedo cordial",
+      "dialect": null
+    }
+  ],
+  "uuid": "1ccaf1eb-ad3d-4c22-a674-c658399af253"
+}

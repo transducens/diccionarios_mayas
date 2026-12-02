@@ -1,0 +1,19 @@
+{
+  "entryWord": "jat-kʼabʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "jeme, medida entre el pulgar e indice",
+  "definitionDialect": "",
+  "additional_text": "cptcln (T & n1) rcs JÄT (1), KABʼ (2)",
+  "examples": [
+    {
+      "example_maya": "In-tzʼon t-in-män-aj-ej monok Kaʼ=(pʼe)jat-kabʼ u-chawak-il",
+      "example_spa": "La arma que compré es pequeña Dos jemes tiene de largo",
+      "dialect": null
+    }
+  ],
+  "uuid": "0d8c0b48-be15-4587-8491-9b830b016335"
+}

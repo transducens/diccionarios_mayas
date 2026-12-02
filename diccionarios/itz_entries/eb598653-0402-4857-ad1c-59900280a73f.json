@@ -1,0 +1,24 @@
+{
+  "entryWord": "ʼoorajil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hora de, tiempo de",
+  "definitionDialect": "Spanish",
+  "additional_text": "n3a, n3c cfr yan uʼoorajil",
+  "examples": [
+    {
+      "example_maya": "Kʼoch-ij u-ʼooraj-il (tiʼij) chi(l)-tal",
+      "example_spa": "Ya es tiempo de acostarse, llegó la hora de acostarse",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kʼoch-ij u-ʼooraj-il jan-al",
+      "example_spa": "Ya es tiempo de comer, llegó la hora de comer",
+      "dialect": null
+    }
+  ],
+  "uuid": "eb598653-0402-4857-ad1c-59900280a73f"
+}

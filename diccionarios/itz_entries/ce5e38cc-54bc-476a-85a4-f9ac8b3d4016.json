@@ -1,0 +1,19 @@
+{
+  "entryWord": "yaʼaxil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "lo azul, lo verde, verde, azul",
+  "definitionDialect": "es",
+  "additional_text": "n3b, n3d (1992140-42)",
+  "examples": [
+    {
+      "example_maya": "Chen u-yaʼax-il u-nokʼ, k-u-man, tun-sut-ik u-bʼaj y-okʼ jaʼ",
+      "example_spa": "Sólo lo verde de su camisa pasaba, dando vueltas sobre el agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "ce5e38cc-54bc-476a-85a4-f9ac8b3d4016"
+}

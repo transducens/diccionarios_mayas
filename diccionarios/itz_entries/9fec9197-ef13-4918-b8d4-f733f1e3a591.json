@@ -1,0 +1,19 @@
+{
+  "entryWord": "toʼochkintik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "asperosarlo, hacerlo asperoso",
+  "definitionDialect": "Spanish",
+  "additional_text": "caus2 rz TOCH (1)",
+  "examples": [
+    {
+      "example_maya": "Chen tan-u-toʼoch-kin-t-ik aʼ cheʼ-ej",
+      "example_spa": "Sólo está dejando asperosa la madera",
+      "dialect": null
+    }
+  ],
+  "uuid": "9fec9197-ef13-4918-b8d4-f733f1e3a591"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "nakʼäl-cheʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "treparse en árbol, montarlo",
+  "definitionDialect": "Español",
+  "additional_text": "cptvt (vi & n1) rz CHEʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Aj-chämach bʼeraakoj ya maʼ tan-u-nakʼ-ä(l)=cheʼ-t-ik ix-lech-ej",
+      "example_spa": "El barraco (verraco) viejo ya no monta la cocha (19927/176)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-in-nakʼ-äl=cheʼ-t-ik aʼ cheʼ-ej",
+      "example_spa": "Estoy trepándome en el palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "7f4beec5-8b77-4114-b0ee-bb0382751dd8"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "jitik ubʼaj",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "trenzarse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vr",
+  "examples": [
+    {
+      "example_maya": "Ix-chʼup-ej t-u-jitʼ-aj u-bʼaj",
+      "example_spa": "La mujer se trenzó",
+      "dialect": null
+    }
+  ],
+  "uuid": "939cf52b-2160-40fd-b0be-11c9e3f47def"
+}

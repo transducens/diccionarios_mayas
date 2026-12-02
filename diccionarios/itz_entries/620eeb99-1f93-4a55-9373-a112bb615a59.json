@@ -1,0 +1,39 @@
+{
+  "entryWord": "y-",
+  "entryWordDialect": null,
+  "altEntryWord": "(b)",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "su",
+  "definitionDialect": "",
+  "additional_text": "3A- (pos) uy- > y- Forma prevocálica cfr u- (b), uy- (1b)",
+  "examples": [
+    {
+      "example_maya": "Bʼoon y-oʼ-l-al bʼoon?",
+      "example_spa": "¿Cuánto por cuánto? (19932/253)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Αʼ ʼayim-ej, tal-ij, y-alam aʼ jaʼ-ej, kaʼ t-u-mäch-aj",
+      "example_spa": "El lagarto vino abajo del agua, y lo agarró (1992143-45)",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼ t-u-wakʼ-s-(aj-ooʼ), u-tzʼon-ooʼ-ej, y-okʼ u-jakʼ-äl y-ool aʼ ʼayin-ej",
+      "example_spa": "y dispararon sus armas para espantar el lagarto (1992167-68)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ bʼaat bʼaʼax y-et-el t-in-chʼäk-aj aʼ cheʼ-ej kach-ij ten",
+      "example_spa": "La hacha con que corté el palo se me quebró (19933/241)",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-tab-s-aj-oʼon ti kal-tal y-et-el",
+      "example_spa": "Nos conquistó que nos emboláramos con él (19933/261)",
+      "dialect": null
+    }
+  ],
+  "uuid": "620eeb99-1f93-4a55-9373-a112bb615a59"
+}

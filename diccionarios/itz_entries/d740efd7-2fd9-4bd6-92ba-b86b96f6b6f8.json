@@ -1,0 +1,54 @@
+{
+  "entryWord": "yantal (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "haber, nacer",
+  "definitionDialect": "",
+  "additional_text": "vinco (19912317-19) (19912356-58) (199124111-12) Sólo refiere a hijos vivos, si es nacido de huevo, se usa topʼol rz YAAN (1) cfr topʼol sin al (5b)",
+  "examples": [
+    {
+      "example_maya": "Bʼaʼax yan-aj-ij?",
+      "example_spa": "¿Qué hubo?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-yan-tal u-paal ix-chʼup-ej",
+      "example_spa": "Está naciendo el hijo de la mujer",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan-aj-ij kim-en",
+      "example_spa": "Nació muerto",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik jeʼ-laʼ chʼuchʼ yan-aj-ij",
+      "example_spa": "Este hombre es mudo de nacimiento",
+      "dialect": null
+    },
+    {
+      "example_maya": "way yan-aj-een-ej waʼyeʼ chʼij-een-ej waʼyeʼ, yan-en tak bʼa-je-laʼ",
+      "example_spa": "aquí nací, aquí crecí, aquí estoy hasta ahora",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan xan noj-och koʼlel-ooʼ, y-ojel u-chaʼan-t-(ooʼ) u-yan-tal mejen paal",
+      "example_spa": "Hay también grandes mujeres, que saben ver el nacimiento de niños chicos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Wa maʼ u-bʼet-ik jaʼ t-aʼ ʼagoostoj ma tun-yan-tal, näl-ej",
+      "example_spa": "Si no hace lluvia en agosto no hay mazorcas",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ix-chʼup-ej jach yutzil pero maʼ kiʼ t-u-men maʼ tan-u-yan-tal u-paal",
+      "example_spa": "La mujer es muy bonita pero no sirve porque no puede parir hijos",
+      "dialect": null
+    }
+  ],
+  "uuid": "d740efd7-2fd9-4bd6-92ba-b86b96f6b6f8"
+}

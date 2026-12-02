@@ -1,0 +1,24 @@
+{
+  "entryWord": "päkik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "doblarlo empacarlo",
+  "definitionDialect": "",
+  "additional_text": "vtr cfr päkkuntik",
+  "examples": [
+    {
+      "example_maya": "Päk-äʼ u-chiʼ y-okʼ a-chuy-ik!",
+      "example_spa": "¡Dobla la orilla para coserlo!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-päk-ik in-nokʼ",
+      "example_spa": "Está doblando mi ropa",
+      "dialect": null
+    }
+  ],
+  "uuid": "bebd9299-27f3-42c2-bb77-1edbd75bf19c"
+}

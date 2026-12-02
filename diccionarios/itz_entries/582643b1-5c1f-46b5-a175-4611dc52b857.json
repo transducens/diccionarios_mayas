@@ -1,0 +1,22 @@
+{
+  "entryWord": "ʼakʼäʼajij",
+  "entryWordDialect": null,
+  "altEntryWord": [
+    "ʼakʼäʼäjij",
+    "ʼakʼäʼjij"
+  ],
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "entró la noche",
+  "definitionDialect": "Spanish",
+  "additional_text": "adv ʼakʼäʼajij > akʼäʼäjij > akʼäʼjij (op) vars ʼakʼäʼäjij, ʼakʼäʼjij cfr ʼakʼäʼtal",
+  "examples": [
+    {
+      "example_maya": "Akʼäʼ-aj-ij toʼon ti bʼej",
+      "example_spa": "Nos entró la noche en el camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "582643b1-5c1f-46b5-a175-4611dc52b857"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "pechekkuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aplanarlo",
+  "definitionDialect": "",
+  "additional_text": "caus2 ʼpas2",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej tan-u-pech-ek-kun-t-ik aʼ tun-ich-ej",
+      "example_spa": "El hombre está aplanando la piedra",
+      "dialect": null
+    }
+  ],
+  "uuid": "7f51ea58-db97-45ab-9a00-6c97fc6211d6"
+}

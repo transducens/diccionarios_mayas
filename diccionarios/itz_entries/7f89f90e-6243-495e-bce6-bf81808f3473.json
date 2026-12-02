@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼendʼisiyon (la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "bendición",
+  "definitionDialect": "general",
+  "additional_text": "nla bʼendʼisiyon > bendʼisyon (op)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-pul(=chiʼ-t)-ik bʼendʼisiyon",
+      "example_spa": "Está echando bendición",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-tzʼik bʼendʼisiyon",
+      "example_spa": "Está dando bendición",
+      "dialect": null
+    }
+  ],
+  "uuid": "7f89f90e-6243-495e-bce6-bf81808f3473"
+}

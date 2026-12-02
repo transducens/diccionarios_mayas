@@ -1,0 +1,29 @@
+{
+  "entryWord": "bʼaʼax-tiʼaʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "¿para qué?, ¿por qué?",
+  "definitionDialect": "es",
+  "additional_text": "cpt inter (interpro & subord) rz TIʼ (2) cfr tiʼaʼal (b) sin bʼaʼax-yoʼlal",
+  "examples": [
+    {
+      "example_maya": "Bʼaʼax=tiʼ-aʼal tech",
+      "example_spa": "¿Para qué lo quieres?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaʼax=tiʼ-aʼal tal-eech?",
+      "example_spa": "¿Por qué veniste?",
+      "dialect": null
+    },
+    {
+      "example_maya": "I bʼin-een inw-uʼy-i(j) bʼaʼax=tiʼa(ʼ)al-en-00ʼ tiʼij",
+      "example_spa": "Y fui a oir para que me necesitan ellos (199195)",
+      "dialect": null
+    }
+  ],
+  "uuid": "04241e28-171c-4517-9c95-dbf35464eccb"
+}

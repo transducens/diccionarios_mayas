@@ -1,0 +1,19 @@
+{
+  "entryWord": "chokot-wenel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sonambular",
+  "definitionDialect": "es",
+  "additional_text": "ivcpd (adv & iv) rt CHOK (2), WEN (1) cf ajchokot-wenel, ixchokot-wenel syn chokot-wenel",
+  "examples": [
+    {
+      "example_maya": "Tan-u-chok-ot=wen-el",
+      "example_spa": "Está sonambulando, es sonámbulo",
+      "dialect": null
+    }
+  ],
+  "uuid": "090ae8e8-e690-4b1f-960e-3ab6ea614287"
+}

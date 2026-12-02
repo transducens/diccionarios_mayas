@@ -1,0 +1,29 @@
+{
+  "entryWord": "jochik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "echarlo, tapiscarlo",
+  "definitionDialect": "",
+  "additional_text": "vtr ʼvi",
+  "examples": [
+    {
+      "example_maya": "Joch-oʼ u-laakʼ tzʼeek Maʼ toj tul-uk (/tul-ij) Tza(j) u-mas-il",
+      "example_spa": "¡Echa otro poquito! No se ha llenado (se llenó) todavía ¡Pon más!",
+      "dialect": null
+    },
+    {
+      "example_maya": "k-u-kap-äl mak u-joch-oʼ aʼ kol-ej",
+      "example_spa": "comienza uno a tapiscar la milpa (199120119)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Teʼk-(u-bʼel)-u-joch-00ʼ-iij, tulakal kin, aastaj u-tul-ul aʼ noj muchiilaj-ej",
+      "example_spa": "Allí lo van a echar, todos los días, hasta que se llenen la gran bolsa (199122288-90)",
+      "dialect": null
+    }
+  ],
+  "uuid": "9b719efa-3953-4d6c-bbb4-48603cbc533c"
+}

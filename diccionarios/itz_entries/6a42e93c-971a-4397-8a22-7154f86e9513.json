@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼibʼitil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "escurrida de",
+  "definitionDialect": "Spanish",
+  "additional_text": "n3a",
+  "examples": [
+    {
+      "example_maya": "Aʼ-laʼ-ej, u-tzʼibʼit-il aʼ galon-ooʼ-ej",
+      "example_spa": "Esta es la escurrida de los galones",
+      "dialect": null
+    }
+  ],
+  "uuid": "6a42e93c-971a-4397-8a22-7154f86e9513"
+}

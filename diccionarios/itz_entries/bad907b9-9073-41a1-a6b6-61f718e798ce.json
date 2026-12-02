@@ -1,0 +1,19 @@
+{
+  "entryWord": "la-kʼäʼ",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "puño",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptcln (nva4 & n1) Puño con la mano extendida rz LÄJ (1) cfr la- (2)",
+  "examples": [
+    {
+      "example_maya": "jun=la=kʼäʼ ixiʼim",
+      "example_spa": "un puño de maíz (19932/285)",
+      "dialect": null
+    }
+  ],
+  "uuid": "bad907b9-9073-41a1-a6b6-61f718e798ce"
+}

@@ -1,0 +1,39 @@
+{
+  "entryWord": "suʼuk (la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "zacate, paja",
+  "definitionDialect": "",
+  "additional_text": "nla cfr ajkamalootej suʼuk, ajkʼän-chiim, ajsakaton suʼuk, ajsuʼuk-limoon, ajʼejiiptoj suʼuk, bʼutʼbʼil lukʼ etel suʼuk, janal wakax, kamalootej suʼuk, sakaton suʼuk",
+  "examples": [
+    {
+      "example_maya": "suʼuk t-u-joʼol naj",
+      "example_spa": "paja para techo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aa jach yutzil aʼ suʼuk bʼa-laj",
+      "example_spa": "Ah muy bonito es el zacate ahora (199124181)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ya bʼa-la yan noj-och u-pach aʼ suʼuk-iʼij",
+      "example_spa": "Ya, ahora está grande su lugar de zacate (199124209)",
+      "dialect": null
+    },
+    {
+      "example_maya": "I tak aʼ suʼuk-ej k-u-tikin-tal",
+      "example_spa": "Y hasta el zacate se seca (199124231)",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-ta-s-aj suʼuk tiʼij i maʼ u-jan-t-ej",
+      "example_spa": "Le traje zacate a él y no lo ha comido (19807/747)",
+      "dialect": null
+    }
+  ],
+  "uuid": "46067719-d021-49c7-8b44-15db9ac994e5"
+}

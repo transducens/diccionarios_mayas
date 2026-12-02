@@ -1,0 +1,19 @@
+{
+  "entryWord": "kajäl (1)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "vivir",
+  "definitionDialect": "es",
+  "additional_text": "vir rz KAJ (1) sin käjtal (a)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-kaj-äl ich kʼaax",
+      "example_spa": "Está viviendo en la montaña",
+      "dialect": "itz"
+    }
+  ],
+  "uuid": "4f22d5df-4f37-44d1-8401-a2d6b4e525f8"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "chʼulik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mojarlo, empaparlo",
+  "definitionDialect": "",
+  "additional_text": "vtr (199124128) (1992185-87) cfr wewej-chʼultik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-chʼul-ik maʼloʼ a-nokʼe",
+      "example_spa": "Está mojando bien tu ropa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ pwes, maʼ tun-chʼul-ik aʼ luʼum-ej",
+      "example_spa": "No pues, no estaba mojando la tierra",
+      "dialect": null
+    },
+    {
+      "example_maya": "ke kaʼ u-jokʼ-es jaʼ, kaʼ u-chʼul-uʼ tulakal aʼ päkʼ-aal-ooʼ yan t-u-tzeel jun=kul noj naj",
+      "example_spa": "que saque agua, que moje todas las siembras que hay al lado del edificio",
+      "dialect": null
+    }
+  ],
+  "uuid": "666ee4d6-20c1-4652-87d6-008ac1b65be0"
+}

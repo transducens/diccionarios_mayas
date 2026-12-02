@@ -1,0 +1,19 @@
+{
+  "entryWord": "tak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tener deseo, tener ganas",
+  "definitionDialect": "general",
+  "additional_text": "radj Sólo como adjetivo predicado No lleva pronombre de juego B cfr tatak; tak-tak",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej jach tak (u-jan-al)",
+      "example_spa": "El hombre tiene ganas (de comer)",
+      "dialect": null
+    }
+  ],
+  "uuid": "53f6eed4-1ea9-42f6-83e4-252c763281d5"
+}

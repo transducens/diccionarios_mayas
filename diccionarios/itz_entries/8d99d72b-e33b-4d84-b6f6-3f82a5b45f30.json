@@ -1,0 +1,24 @@
+{
+  "entryWord": "xulik",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "terminarlo, dejarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr (18932/953)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-xul-ik u-tal waʼyeʼ",
+      "example_spa": "Está dejando de venir aquí",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-xul-aj u-jan-t-ik",
+      "example_spa": "Dejó de comerlo",
+      "dialect": null
+    }
+  ],
+  "uuid": "8d99d72b-e33b-4d84-b6f6-3f82a5b45f30"
+}

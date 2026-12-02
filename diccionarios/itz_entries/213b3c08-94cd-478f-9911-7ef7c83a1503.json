@@ -1,0 +1,24 @@
+{
+  "entryWord": "kee",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "que",
+  "definitionDialect": "",
+  "additional_text": "SUB Frecuentemente alargado paralingüísticamente rz KEJ (1) cfr kej (1a)",
+  "examples": [
+    {
+      "example_maya": "pwes, kee, bʼel in-kaʼaj inw-il-aʼ",
+      "example_spa": "pues, que voy a ver(lo) (1991113)",
+      "dialect": null
+    },
+    {
+      "example_maya": "I laʼaytiʼ-ooʼ-ej k-u-tzik-bʼal-t-ik ten kee u-tat-ooʼ, k-u-tzik-bʼal-t-ik tiìj-00",
+      "example_spa": "Y ellos me placticaban que su padre les contaba a ellos (1991185-6)",
+      "dialect": null
+    }
+  ],
+  "uuid": "213b3c08-94cd-478f-9911-7ef7c83a1503"
+}

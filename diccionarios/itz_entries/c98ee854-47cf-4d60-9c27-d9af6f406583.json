@@ -1,0 +1,24 @@
+{
+  "entryWord": "-ol (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estatus intransitivo incompletivo",
+  "definitionDialect": "es",
+  "additional_text": "Ell (19927/2615)",
+  "examples": [
+    {
+      "example_maya": "Aʼ tzimin-ej tan-u-tzʼop-ol ich aʼ lukʼ-ej",
+      "example_spa": "La bestia se está hundiendo en el pantano",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kaʼa(j) in-pʼät-äʼ kaʼ tzʼuk-uk y-okʼ u-jokʼ-ol u-nekʼ",
+      "example_spa": "Voy a dejarlo para que se pudra",
+      "dialect": null
+    }
+  ],
+  "uuid": "c98ee854-47cf-4d60-9c27-d9af6f406583"
+}

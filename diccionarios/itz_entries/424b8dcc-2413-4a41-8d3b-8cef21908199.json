@@ -1,0 +1,19 @@
+{
+  "entryWord": "pʼaʼkʼaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "abrirse (de golpe)",
+  "definitionDialect": "Español",
+  "additional_text": "vi (celer) (19932/1123) rz PʼAʼ (1) cfr pʼaʼäl",
+  "examples": [
+    {
+      "example_maya": "Tan-u-pʼaʼ-kʼ-aJ-al aʼ cheʼ-ej, ya maʼ kiʼ",
+      "example_spa": "Está rajando en dos partes el palo, ya no sirve",
+      "dialect": null
+    }
+  ],
+  "uuid": "424b8dcc-2413-4a41-8d3b-8cef21908199"
+}

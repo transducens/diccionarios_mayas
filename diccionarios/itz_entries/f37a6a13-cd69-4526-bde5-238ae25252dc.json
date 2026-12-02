@@ -1,0 +1,24 @@
+{
+  "entryWord": "ok jaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "corriente de agua, río",
+  "definitionDialect": "",
+  "additional_text": "frnposd (n1b of n1) rz JA (1) sin riiyoj (1a)",
+  "examples": [
+    {
+      "example_maya": "uy-ok a jaʼ-ej jach yan u-mukʼ",
+      "example_spa": "la corriente del agua tiene mucha fuerza",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tuʼux yan uy-ok aʼ jaʼ-ej?",
+      "example_spa": "¿Dónde está el río?",
+      "dialect": null
+    }
+  ],
+  "uuid": "f37a6a13-cd69-4526-bde5-238ae25252dc"
+}

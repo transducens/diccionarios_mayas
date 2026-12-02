@@ -1,0 +1,24 @@
+{
+  "entryWord": "chʼiilsik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "criarlo",
+  "definitionDialect": "",
+  "additional_text": "caus1 Forma intransitivo incompletivo reanalizado como raíz I rz CHʼIJ (1) cfr chʼijsik",
+  "examples": [
+    {
+      "example_maya": "tan-u-chʼiil-s-ik",
+      "example_spa": "está criándolo",
+      "dialect": null
+    },
+    {
+      "example_maya": "t-u-chʼiil-s-aj",
+      "example_spa": "lo crió",
+      "dialect": null
+    }
+  ],
+  "uuid": "066998f3-3bf2-4f9e-b408-0f2131b1967c"
+}

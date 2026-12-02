@@ -1,0 +1,34 @@
+{
+  "entryWord": "chilaʼan",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "acostado",
+  "definitionDialect": "Spanish",
+  "additional_text": "part1 (19911068-69) (19911147) (19911487-88) (19927/164) rz CHIL (1)",
+  "examples": [
+    {
+      "example_maya": "I, in-ten-ej t-inw-il-ik aʼ cheʼ-ej chil-aʼan ti luʼum",
+      "example_spa": "Y yo estaba mirando el palo tirado en el suelo",
+      "dialect": null
+    },
+    {
+      "example_maya": "teʼ, chil-aʼan jun=tuul keej-iʼij",
+      "example_spa": "allí estaba echado un venado",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼ t-uy-il-aj aʼ Yun Tʼuʼul-ej teʼ chil-aʼan-iʼij",
+      "example_spa": "cuando vio a don Conejo allí estaba acostado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ wakax-ej chil-aʼan y-okʼ aʼ sum-ej",
+      "example_spa": "El ganado está acostado sobre el lazo",
+      "dialect": null
+    }
+  ],
+  "uuid": "246620fe-c1ea-45cb-9d60-c554ef876580"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "ajtutzʼ-chem",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "empujador de canoa",
+  "definitionDialect": "general",
+  "additional_text": "cptnag (nag & n1) (19927/2266) cfr tutzʼ (1a)",
+  "examples": [
+    {
+      "example_maya": "Aj- Jwan-ej aj-tutzʼ=chem",
+      "example_spa": "Juan es empujador de canoa",
+      "dialect": null
+    }
+  ],
+  "uuid": "34f5107e-74b0-4ab6-874d-42fdba271d6a"
+}

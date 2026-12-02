@@ -1,0 +1,19 @@
+{
+  "entryWord": "tächik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "quebrarle (un pedazo)",
+  "definitionDialect": "es",
+  "additional_text": "vtr Ap no se usa",
+  "examples": [
+    {
+      "example_maya": "Tan-a-täch-ik u-xikin im-pʼuul",
+      "example_spa": "Estás quebrando la oreja de mi jarro",
+      "dialect": null
+    }
+  ],
+  "uuid": "98509b34-94f5-4e33-803f-b5fe895cb9ab"
+}

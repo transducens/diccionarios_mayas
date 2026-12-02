@@ -1,0 +1,19 @@
+{
+  "entryWord": "sulal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "remojado",
+  "definitionDialect": "",
+  "additional_text": "part3",
+  "examples": [
+    {
+      "example_maya": "U-kʼabʼ aʼ cheʼ-ej sul-al t-aʼ jaʼ-ej",
+      "example_spa": "La rama del palo está remojado en el agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "75b6f422-e7dc-4e16-a3a5-31116842e6da"
+}

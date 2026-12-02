@@ -1,0 +1,19 @@
+{
+  "entryWord": "cheech (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ruidoso, bullisto",
+  "definitionDialect": "Spanish",
+  "additional_text": "adj cfr ajcheech, checheech, checheechkij, ixcheech; cheech-cheech",
+  "examples": [
+    {
+      "example_maya": "Jach cheech aʼ winik-ej",
+      "example_spa": "El hombre es muy bullisto",
+      "dialect": null
+    }
+  ],
+  "uuid": "807e6ea1-ac59-4ac1-99a8-dcb7995ffdb9"
+}

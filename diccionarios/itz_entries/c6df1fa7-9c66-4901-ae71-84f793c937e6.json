@@ -1,0 +1,19 @@
+{
+  "entryWord": "kootzʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "enrollarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt Vocal larga en todas las formas",
+  "examples": [
+    {
+      "example_maya": "Tan-u-kootzʼ-t-ik aʼ kuch-ej",
+      "example_spa": "Está enrollando el hilo",
+      "dialect": null
+    }
+  ],
+  "uuid": "c6df1fa7-9c66-4901-ae71-84f793c937e6"
+}

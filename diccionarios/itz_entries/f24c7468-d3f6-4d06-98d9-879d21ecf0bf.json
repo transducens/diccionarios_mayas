@@ -1,0 +1,19 @@
+{
+  "entryWord": "toʼochkinpaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "asperosarse",
+  "definitionDialect": "Spanish",
+  "additional_text": "pas2 rz TOCH (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-toʼoch-kin-p-aJ-al aʼ bʼej-ej",
+      "example_spa": "Están dejando asperoso el camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "f24c7468-d3f6-4d06-98d9-879d21ecf0bf"
+}

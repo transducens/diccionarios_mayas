@@ -1,0 +1,29 @@
+{
+  "entryWord": "kiʼ tuyich",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "gustarle, enamorarse",
+  "definitionDialect": "",
+  "additional_text": "frest (adj frprep(prep-3A-n1]) rcs TIʼ (2), ICH (1) cfr ich (1a)",
+  "examples": [
+    {
+      "example_maya": "Aʼ cheʼ jeʼ-laʼ-ej, laʼaytiʼ aʼ kiʼ t-inw-ich-ej",
+      "example_spa": "El palo este, es él que me gusta (19911030-31)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan mak kiʼ t-uy-ich",
+      "example_spa": "Hay gente que le gusta (199123352)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kiʼt-aw-ich aʼ bʼuʼul t-in-män-aj-e?",
+      "example_spa": "¿Te gusta el frijol que compré? (197911/1411)",
+      "dialect": null
+    }
+  ],
+  "uuid": "abc4eeaf-dde2-489a-ba1f-5432c5fd9fed"
+}

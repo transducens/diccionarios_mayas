@@ -1,0 +1,19 @@
+{
+  "entryWord": "fej",
+  "entryWordDialect": null,
+  "altEntryWord": "FEJ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "fe",
+  "definitionDialect": "Spanish",
+  "additional_text": "N (Esp fe) nla",
+  "examples": [
+    {
+      "example_maya": "Yan ten fej tiʼij ja-jal Dʼiyos",
+      "example_spa": "Tengo fe en Dios",
+      "dialect": null
+    }
+  ],
+  "uuid": "b9807f81-d892-472e-b2df-db56580c2050"
+}

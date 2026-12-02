@@ -1,0 +1,19 @@
+{
+  "entryWord": "lolomik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "clavarlo varias veces",
+  "definitionDialect": "",
+  "additional_text": "vt (redup) (19932/920) rz LOM (1) cfr lomik",
+  "examples": [
+    {
+      "example_maya": "Lo-lom-oʼ kaʼ lubʼ-uk aʼ jaʼas-ej",
+      "example_spa": "Clávalo varias veces para que caiga el plátano",
+      "dialect": null
+    }
+  ],
+  "uuid": "04629a7d-54da-4049-bdf9-c1bed10f3ab2"
+}

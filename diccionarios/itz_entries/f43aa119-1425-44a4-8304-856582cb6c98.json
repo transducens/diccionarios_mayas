@@ -1,0 +1,19 @@
+{
+  "entryWord": "män-kʼekʼen",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "comprar coche",
+  "definitionDialect": "es",
+  "additional_text": "cptap (ap & n1) (19807/269) cfr män (1a)",
+  "examples": [
+    {
+      "example_maya": "T-in-män=kʼekʼen y-okʼ in-kin-s-aj",
+      "example_spa": "Estoy comprando coche para matar",
+      "dialect": null
+    }
+  ],
+  "uuid": "f43aa119-1425-44a4-8304-856582cb6c98"
+}

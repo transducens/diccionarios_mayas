@@ -1,0 +1,19 @@
+{
+  "entryWord": "jiltik",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "jalarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt (19932/1848) rz JIIL (1) cfr jiiltik",
+  "examples": [
+    {
+      "example_maya": "Tal-een y-okʼ in-kareetaj k-u-jil-t-ik in-wakax-oo-ej",
+      "example_spa": "Vine sobre mi carreta que jalan mis bueyes",
+      "dialect": null
+    }
+  ],
+  "uuid": "3cba8404-ecc5-4282-87be-2814f8ad0b77"
+}

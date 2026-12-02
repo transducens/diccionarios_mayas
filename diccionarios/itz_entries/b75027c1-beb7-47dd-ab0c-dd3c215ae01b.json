@@ -1,0 +1,19 @@
+{
+  "entryWord": "nooltik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "chuparlo (fruta de cocoyol)",
+  "definitionDialect": "Español",
+  "additional_text": "vt ʼvr Vocal puede acortarse en formas con la base transitiva, var noltik",
+  "examples": [
+    {
+      "example_maya": "Ix-chʼup k-u-tal-ej tan-u-nool-t-ik tukʼ",
+      "example_spa": "La mujer que viene está chupando cocoyol",
+      "dialect": null
+    }
+  ],
+  "uuid": "b75027c1-beb7-47dd-ab0c-dd3c215ae01b"
+}

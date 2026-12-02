@@ -1,0 +1,19 @@
+{
+  "entryWord": "tʼichik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sacarlo (espina con aguja), quitarlo (espina)",
+  "definitionDialect": "",
+  "additional_text": "vtr cfr tʼichkʼesik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tich-ik aʼ kʼiʼix-ej",
+      "example_spa": "Está sacando la espina",
+      "dialect": null
+    }
+  ],
+  "uuid": "95339e14-da11-4da4-8547-5a0f1f310bca"
+}

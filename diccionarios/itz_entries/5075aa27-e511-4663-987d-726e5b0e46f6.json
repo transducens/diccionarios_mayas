@@ -1,0 +1,19 @@
+{
+  "entryWord": "xitʼik",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "extenderlo, tenderlo, abrirlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr cfr xitʼkʼesik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-xitʼ-ik aʼ kʼaan-ej",
+      "example_spa": "Está (ex)tendiendo la hamaca",
+      "dialect": null
+    }
+  ],
+  "uuid": "5075aa27-e511-4663-987d-726e5b0e46f6"
+}

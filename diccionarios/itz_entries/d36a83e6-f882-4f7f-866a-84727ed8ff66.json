@@ -1,0 +1,19 @@
+{
+  "entryWord": "tukuuchil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "en su lugar",
+  "definitionDialect": "general",
+  "additional_text": "adv, nr (prep-3A-n3) rcs TIʼ (2), KUUCH (2)",
+  "examples": [
+    {
+      "example_maya": "Maʼ a-pek-s-ik-eʼex aʼ kuch-ej, pʼät-eʼex t-u-kuuch-il",
+      "example_spa": "No muevan la carga, dejénlo en su lugar",
+      "dialect": null
+    }
+  ],
+  "uuid": "d36a83e6-f882-4f7f-866a-84727ed8ff66"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "ke (a)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "que",
+  "definitionDialect": "Español",
+  "additional_text": "SUB (199118) (19911597) (1991164-6) rz KEJ (1) cfr kej (1a)",
+  "examples": [
+    {
+      "example_maya": "ke wa pat-al in-jokʼ-s-ik tulakal aʼ cheʼ-ej",
+      "example_spa": "que si puede sacar toda la madera",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Kon ke tech aj-tzʼon-ech-ej",
+      "example_spa": "Con que tú eres el tirador",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "li k-uy-al-ik ten-ej ke wa inw-ojel bix u-men-bʼ-el u-sekreetoj-il",
+      "example_spa": "Y me dice que si yo sé como se hace el secreto",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "3656f37f-ca95-48c6-9a43-e0bfd2bf03bc"
+}

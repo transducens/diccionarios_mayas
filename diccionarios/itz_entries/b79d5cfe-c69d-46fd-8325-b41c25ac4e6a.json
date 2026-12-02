@@ -1,0 +1,19 @@
+{
+  "entryWord": "pʼotik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "brotarlo, hacerlo que nazca",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt rz PʼOT (1) cfr pʼotkʼesik, pʼotsik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-pʼot-ik aʼ jaʼ-ej",
+      "example_spa": "Está haciendo que salga, nazca el agua (19927/289)",
+      "dialect": null
+    }
+  ],
+  "uuid": "b79d5cfe-c69d-46fd-8325-b41c25ac4e6a"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "ok-jaʼ (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "bautismo",
+  "definitionDialect": "",
+  "additional_text": "cptnva (I & n1) ok=jaʼ > okjaaʼ (op, esp / __#) rz JAʼ (1) var ok-jaaʼ (a)",
+  "examples": [
+    {
+      "example_maya": "uy-ok=jaʼ aʼ paal-ej,",
+      "example_spa": "el bautismo del niño",
+      "dialect": null
+    },
+    {
+      "example_maya": "aʼ ok=jaʼ-ej maʼ men-bʼ-ij",
+      "example_spa": "El bautismo no se hizo",
+      "dialect": null
+    }
+  ],
+  "uuid": "82d10e4f-e23c-4609-bfd5-c5ebb68cb772"
+}

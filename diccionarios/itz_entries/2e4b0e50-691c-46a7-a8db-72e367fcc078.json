@@ -1,0 +1,19 @@
+{
+  "entryWord": "ʼaltal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ponerse pesado",
+  "definitionDialect": "Español",
+  "additional_text": "vinco rz ʼAL (4) cfr ʼal (4a)",
+  "examples": [
+    {
+      "example_maya": "U-ʼal-il u-yiʼij k-u-bʼet-ik u-ʼal-tal",
+      "example_spa": "El peso de la espiga lo hace pesado (19912494)",
+      "dialect": null
+    }
+  ],
+  "uuid": "2e4b0e50-691c-46a7-a8db-72e367fcc078"
+}

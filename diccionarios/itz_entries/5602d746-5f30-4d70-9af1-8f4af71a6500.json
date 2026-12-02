@@ -1,0 +1,19 @@
+{
+  "entryWord": "ajchʼaʼ-bʼej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "guía",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptnag (nag & n1) cfr chʼaʼ (1a)",
+  "examples": [
+    {
+      "example_maya": "Käx-t-ej ten maʼloʼ aj- chʼaʼ=bʼej tiʼij in-bʼen-il",
+      "example_spa": "Búscame buen guía para el camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "5602d746-5f30-4d70-9af1-8f4af71a6500"
+}

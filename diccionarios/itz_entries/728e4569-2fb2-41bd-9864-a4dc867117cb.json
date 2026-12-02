@@ -1,0 +1,24 @@
+{
+  "entryWord": "ootzʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "arrugar, espumar",
+  "definitionDialect": "Spanish",
+  "additional_text": "(1c) vact cfr ajʼootzʼ, ixʼootzʼ",
+  "examples": [
+    {
+      "example_maya": "aʼ winik k-u-ʼootzʼ-ej",
+      "example_spa": "el hombre que arruga",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-uy-ootzʼ aʼ jaʼ-ej",
+      "example_spa": "Está espumando el agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "728e4569-2fb2-41bd-9864-a4dc867117cb"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼik ikʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "dar aire, abanicar",
+  "definitionDialect": "Spanish",
+  "additional_text": "frvt (vtr n1) rz TZʼAJ (1) cfr tzʼik (2)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tzʼik ikʼ t-u-bʼaj",
+      "example_spa": "Está dándose aire, está soplándose",
+      "dialect": null
+    }
+  ],
+  "uuid": "1bdd5b50-28e3-41a6-8e32-4b7fb5c59b8e"
+}

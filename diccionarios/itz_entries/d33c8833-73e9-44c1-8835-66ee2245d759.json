@@ -1,0 +1,29 @@
+{
+  "entryWord": "-l (1)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "posicional",
+  "definitionDialect": "general",
+  "additional_text": "POSIT Aparece en los estatus completivo, dependiente e imperativo cfr -tal (1c)",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej ya pech-l-aj-ij ya ma u-kaʼa(j) ti likʼ-il",
+      "example_spa": "El hombre se cayó, ya no va a levantarse",
+      "dialect": null
+    },
+    {
+      "example_maya": "Käj-l-aj-ooʼ jum=pʼe(el) jaabʼ-iʼij",
+      "example_spa": "Vivieron un año allí",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼik-i(j) xik-ech ti jaʼ Näk-l-en kabʼal",
+      "example_spa": "Puedes irte al agua Siéntate abajo",
+      "dialect": null
+    }
+  ],
+  "uuid": "d33c8833-73e9-44c1-8835-66ee2245d759"
+}

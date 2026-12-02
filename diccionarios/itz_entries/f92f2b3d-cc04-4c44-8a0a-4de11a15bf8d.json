@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼonol",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mancharse, pintarse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vi",
+  "examples": [
+    {
+      "example_maya": "Maʼ a-tzʼik, jeʼ-u-bʼon-ol-ej",
+      "example_spa": "No lo pongas, se va a manchar",
+      "dialect": null
+    }
+  ],
+  "uuid": "f92f2b3d-cc04-4c44-8a0a-4de11a15bf8d"
+}

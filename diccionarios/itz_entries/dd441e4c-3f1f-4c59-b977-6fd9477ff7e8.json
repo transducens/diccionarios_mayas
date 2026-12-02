@@ -1,0 +1,24 @@
+{
+  "entryWord": "kimenil (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cadáver",
+  "definitionDialect": "",
+  "additional_text": "n3a (19932/2324) cfr kimen (b)",
+  "examples": [
+    {
+      "example_maya": "Il-b-ij u-kim-en-il",
+      "example_spa": "Vieron su cadaver",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼix-chʼup tal-ij jatzʼ=ka-ej, käx-äm-b-ij u-kim-en-il ich kaj",
+      "example_spa": "La mujer la que vino temprano, encontraron su cadáver dentro del pueblo",
+      "dialect": null
+    }
+  ],
+  "uuid": "dd441e4c-3f1f-4c59-b977-6fd9477ff7e8"
+}

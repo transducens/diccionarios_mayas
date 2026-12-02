@@ -1,0 +1,34 @@
+{
+  "entryWord": "-kʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "celeritivo",
+  "definitionDialect": "Español",
+  "additional_text": "CELER (19927/2326) (19927/2626) (19932/11c) (19927/283) Formas celerativas se derivan de raíces Af, P y T",
+  "examples": [
+    {
+      "example_maya": "Aʼ sogiiyaj-ej letzʼ-kʼ-etak u-tunich-il",
+      "example_spa": "La soguía está bien brillosa su piedra",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach k-u-kuy-k-aJ-al",
+      "example_spa": "Mucho se tuerce",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-tzel-k-es-ik",
+      "example_spa": "Está poniéndolo de lado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ kostal-ej maʼkiʼ t-u-men pʼaʼ-k-aj-aʼan u-chiʼ",
+      "example_spa": "El costal no sirve porque está desgajada la boca",
+      "dialect": null
+    }
+  ],
+  "uuid": "c3024f32-205f-4e85-8aa9-706825512cf3"
+}

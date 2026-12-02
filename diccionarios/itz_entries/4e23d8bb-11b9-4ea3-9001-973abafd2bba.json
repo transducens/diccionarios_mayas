@@ -1,0 +1,39 @@
+{
+  "entryWord": "mentäk (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "por eso",
+  "definitionDialect": "general",
+  "additional_text": "advpt",
+  "examples": [
+    {
+      "example_maya": "Mentäk-ej, maʼ tal-ij laʼaytiʼ",
+      "example_spa": "Por eso no vino él",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼan u-kʼin-il mentäk",
+      "example_spa": "No hay tiempo, por eso",
+      "dialect": null
+    },
+    {
+      "example_maya": "Mentäk-ej, k-inw-aʼ[a]l-ik tech",
+      "example_spa": "Por eso, te digo (1991616-17)",
+      "dialect": null
+    },
+    {
+      "example_maya": "I mentäk-ej, k-in-kʼubʼen-t-ik ti tulakal inw-etʼok-ooʼ",
+      "example_spa": "Y por eso, les recomiendo a todos mis compañeros (199110128-29)",
+      "dialect": null
+    },
+    {
+      "example_maya": "I y-oʼ-l-al aʼ paal jeʼ-loʼ, k-u-man t-aw-et-el-ej, mentäk-ej maʼ t-im-bʼi-s-ik-ech",
+      "example_spa": "Por ese niño, que anda contigo, por eso no te llevo (199116127-",
+      "dialect": null
+    }
+  ],
+  "uuid": "4e23d8bb-11b9-4ea3-9001-973abafd2bba"
+}

@@ -1,0 +1,34 @@
+{
+  "entryWord": "bʼaxtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "jugarlo, juguetearlo, manosearlo",
+  "definitionDialect": "",
+  "additional_text": "vt cfr bʼaxältik",
+  "examples": [
+    {
+      "example_maya": "Tan-in-bʼax-t-ik im-pekʼ-ej",
+      "example_spa": "Estoy jugando mi perro",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-bʼax-t-ik in-jan-al",
+      "example_spa": "Está manoseando mi comida",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼin-ij u-bʼax-t-ej",
+      "example_spa": "fue a jugarlo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kiʼ t-uy-ich u-bʼax-t-ik jaʼ",
+      "example_spa": "Le gusta jugar agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "aff17886-8605-4d18-9e27-749d612880ca"
+}

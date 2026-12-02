@@ -1,0 +1,19 @@
+{
+  "entryWord": "-in",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "causativo de vt2",
+  "definitionDialect": "es",
+  "additional_text": "(3) CAUS (vt2)",
+  "examples": [
+    {
+      "example_maya": "T-u-siʼ-in-t-aj",
+      "example_spa": "Lo leño",
+      "dialect": "itza'"
+    }
+  ],
+  "uuid": "821dcb40-98db-4a49-a7b7-7cea2827779e"
+}

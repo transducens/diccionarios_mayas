@@ -1,0 +1,19 @@
+{
+  "entryWord": "lichal",
+  "entryWordDialect": "itza",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "salido",
+  "definitionDialect": "es-ES",
+  "additional_text": "part3",
+  "examples": [
+    {
+      "example_maya": "Lich-al u-niʼ",
+      "example_spa": "Está salido su punta",
+      "dialect": "itza"
+    }
+  ],
+  "uuid": "19325b14-284e-4f69-8043-0e9b479b0b27"
+}

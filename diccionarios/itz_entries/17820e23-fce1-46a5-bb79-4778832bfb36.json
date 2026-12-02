@@ -1,0 +1,19 @@
+{
+  "entryWord": "kol (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hacer milpa",
+  "definitionDialect": "Español",
+  "additional_text": "ap cfr ajkol, ixkol, kool (1); ajkol-winik",
+  "examples": [
+    {
+      "example_maya": "Keʼen-en ich kʼaax tan-in-kol",
+      "example_spa": "He estado en la montaña sembrando milpa (19807/1017d)",
+      "dialect": null
+    }
+  ],
+  "uuid": "17820e23-fce1-46a5-bb79-4778832bfb36"
+}

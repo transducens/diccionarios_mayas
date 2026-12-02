@@ -1,0 +1,24 @@
+{
+  "entryWord": "men (c)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "porque",
+  "definitionDialect": "general",
+  "additional_text": "conj Abreviación de tumen rz MEEN (1) cfr tumen",
+  "examples": [
+    {
+      "example_maya": "Men kim-en in-noolaj",
+      "example_spa": "Porque está muerta mi abuela (1991611)",
+      "dialect": null
+    },
+    {
+      "example_maya": "I men yan u-jol-ej kaʼ tzʼa-bʼ-ij u-kabʼaʼ-t-ej Jobʼon=pich",
+      "example_spa": "Y es porque tenía un hueco, por eso le pusieron por nombre Jobompiche (pich hueco) (19911314-15)",
+      "dialect": null
+    }
+  ],
+  "uuid": "6daf86ba-4041-4219-9b67-ebe10b85084a"
+}

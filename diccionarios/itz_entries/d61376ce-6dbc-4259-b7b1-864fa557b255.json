@@ -1,0 +1,24 @@
+{
+  "entryWord": "kabil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "miel de, colmena de",
+  "definitionDialect": "es",
+  "additional_text": "n3a (19932/437) rz KABʼ (1) cfr kabil kaanyaj",
+  "examples": [
+    {
+      "example_maya": "u-kab-il kʼaax",
+      "example_spa": "miel silvestre (lit, miel del bosque)",
+      "dialect": "itz"
+    },
+    {
+      "example_maya": "u-kabil luʼum",
+      "example_spa": "colmena de la tierra, que viven en la tierra",
+      "dialect": "itz"
+    }
+  ],
+  "uuid": "d61376ce-6dbc-4259-b7b1-864fa557b255"
+}

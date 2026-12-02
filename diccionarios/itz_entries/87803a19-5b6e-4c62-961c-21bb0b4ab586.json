@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼat-pektziltik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "preguntar noticias, buscar información",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptvt (vact & n7a) (19921145) rcs KAAT (1), PEEK (1) cfr kʼaat (1b); pektzil",
+  "examples": [
+    {
+      "example_maya": "Tan-ki-kʼat=pek-tzil-t-ik bʼaʼax u-kaʼaj maʼ tal-ij aj-Jwan",
+      "example_spa": "Estabamos buscando noticias porqué no vino Juan",
+      "dialect": null
+    }
+  ],
+  "uuid": "87803a19-5b6e-4c62-961c-21bb0b4ab586"
+}

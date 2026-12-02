@@ -1,0 +1,19 @@
+{
+  "entryWord": "al ok",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "dedo del pie",
+  "definitionDialect": "",
+  "additional_text": "frnposd (n1b of n1) rcs AL (5), OK (4) cfr al uyok",
+  "examples": [
+    {
+      "example_maya": "Aʼ-laʼ uy-al ok",
+      "example_spa": "Este es dedo del pie",
+      "dialect": null
+    }
+  ],
+  "uuid": "e4356e7a-c830-4943-9a47-94ddf2c1b462"
+}

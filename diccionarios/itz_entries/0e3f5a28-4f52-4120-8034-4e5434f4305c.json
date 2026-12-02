@@ -1,0 +1,29 @@
+{
+  "entryWord": "tzelaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "de lado, de canto",
+  "definitionDialect": "es",
+  "additional_text": "part1 (19927/1716) (19927/1633j) (19927/2318)",
+  "examples": [
+    {
+      "example_maya": "Aʼ kaaroj-ej tzel-aʼan t-u-chiʼ aʼ bʼej-ej",
+      "example_spa": "El carro está de lado en la orilla de la calle",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik-ej chil-aʼan tzel-aʼan",
+      "example_spa": "El hombre está acostado de lado",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-retraatoj ix-chʼup-ej tzel-aʼan y-okʼ aʼ meesaj-ej",
+      "example_spa": "El retrato de la mujer está de canto sobre la mesa",
+      "dialect": null
+    }
+  ],
+  "uuid": "0e3f5a28-4f52-4120-8034-4e5434f4305c"
+}

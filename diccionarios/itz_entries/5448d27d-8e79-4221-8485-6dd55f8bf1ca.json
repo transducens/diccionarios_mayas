@@ -1,0 +1,24 @@
+{
+  "entryWord": "nokoykintik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "nublarlo",
+  "definitionDialect": "es",
+  "additional_text": "caus2 ʼpas2",
+  "examples": [
+    {
+      "example_maya": "Aʼ muyal k-u-ta-s-ik aʼ ikʼ-ej k-u-nokoy-kin-t-ik aʼ kʼin-ej",
+      "example_spa": "La nube que trae el viento pone nublado el sol",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ bʼutzʼ-ej k-u-nokoy-kin-t-ik aʼ kʼin-ej",
+      "example_spa": "El humo pone nublado el sol",
+      "dialect": null
+    }
+  ],
+  "uuid": "5448d27d-8e79-4221-8485-6dd55f8bf1ca"
+}

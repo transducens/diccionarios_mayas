@@ -1,0 +1,19 @@
+{
+  "entryWord": "pʼeʼik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "picarlo (pájaro), agujerearlo",
+  "definitionDialect": "",
+  "additional_text": "vtr rz PʼEʼ (1) cfr pʼeʼkʼesik sin chʼejik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-pʼeʼ-ik näl aj-kolon=teʼ-ej",
+      "example_spa": "Está picando la mazorca el carpintero",
+      "dialect": null
+    }
+  ],
+  "uuid": "b44ff613-3f1e-4cf0-9284-86b4bdb1d867"
+}

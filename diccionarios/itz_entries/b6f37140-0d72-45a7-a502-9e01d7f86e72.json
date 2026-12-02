@@ -1,0 +1,24 @@
+{
+  "entryWord": "machil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "agarrando, en el agarre",
+  "definitionDialect": "general",
+  "additional_text": "ger rz MÄCH (1)",
+  "examples": [
+    {
+      "example_maya": "Tan u-mach-il aʼ xiʼ=paal-ooʼ-ej",
+      "example_spa": "Están en el agarre de los muchachos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan ki-mach-il",
+      "example_spa": "Están en el agarre de nosotros",
+      "dialect": null
+    }
+  ],
+  "uuid": "b6f37140-0d72-45a7-a502-9e01d7f86e72"
+}

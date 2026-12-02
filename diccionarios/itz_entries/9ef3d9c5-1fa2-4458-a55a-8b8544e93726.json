@@ -1,0 +1,39 @@
+{
+  "entryWord": "olak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "apenas, ya mero Se usa para describir casos peligrosos evitados",
+  "definitionDialect": "general",
+  "additional_text": "(1a) adv",
+  "examples": [
+    {
+      "example_maya": "Olak maʼ in-kʼoch-ol",
+      "example_spa": "Ya mero no llegaba",
+      "dialect": null
+    },
+    {
+      "example_maya": "Olak kuchij in-kʼoch-ol",
+      "example_spa": "Ya mero iba a llegar",
+      "dialect": null
+    },
+    {
+      "example_maya": "Olak maʼ im-bʼe-t-ik",
+      "example_spa": "Ya mero no lo hacia",
+      "dialect": null
+    },
+    {
+      "example_maya": "Olak-aj-ij in-tal",
+      "example_spa": "Ya mero venía",
+      "dialect": null
+    },
+    {
+      "example_maya": "Olak u-lom-ik inw-ich aʼ cheʼ-ej",
+      "example_spa": "Ya mero me punzaba el ojo el palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "9ef3d9c5-1fa2-4458-a55a-8b8544e93726"
+}

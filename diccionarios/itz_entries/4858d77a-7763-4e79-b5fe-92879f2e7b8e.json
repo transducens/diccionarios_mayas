@@ -1,0 +1,19 @@
+{
+  "entryWord": "tʼäbʼbʼäl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "prenderlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "pas1 var tʼäʼbʼäl",
+  "examples": [
+    {
+      "example_maya": "K-u-tʼäbʼ-(b)-äl kibʼ",
+      "example_spa": "Se prende la vela (199123182)",
+      "dialect": null
+    }
+  ],
+  "uuid": "4858d77a-7763-4e79-b5fe-92879f2e7b8e"
+}

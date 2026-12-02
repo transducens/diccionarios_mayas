@@ -1,0 +1,24 @@
+{
+  "entryWord": "cheʼej (la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "risa",
+  "definitionDialect": "Spanish",
+  "additional_text": "nval cfr jaʼjaʼ-cheʼej (a), säk-cheʼej (a)",
+  "examples": [
+    {
+      "example_maya": "Aʼ cheʼej-ej jach kiʼ",
+      "example_spa": "La risa es muy buena",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-cheʼej aʼ winik-ej",
+      "example_spa": "la risa del hombre",
+      "dialect": null
+    }
+  ],
+  "uuid": "a0387593-b5f2-4df3-85f8-58fe4ea729ff"
+}

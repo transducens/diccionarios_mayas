@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼakäl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "salirse de agua, aorillarse",
+  "definitionDialect": "",
+  "additional_text": "vir",
+  "examples": [
+    {
+      "example_maya": "U-lukʼ-il aʼ jaʼ-ej tan-u-tzʼak-äl t-u-jaal",
+      "example_spa": "La suciedad de la laguna se está saliendo a la orilla",
+      "dialect": null
+    }
+  ],
+  "uuid": "4cd28c86-0c6c-416c-bcc8-c2639dc5333b"
+}

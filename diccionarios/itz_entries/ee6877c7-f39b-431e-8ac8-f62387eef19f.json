@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼomen (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sesos",
+  "definitionDialect": "es",
+  "additional_text": "nla (19932/1775)",
+  "examples": [
+    {
+      "example_maya": "T-u-tzʼuʼ im-pol yan in-tzʼomen",
+      "example_spa": "En el centro de mi cabeza está mi seso",
+      "dialect": null
+    }
+  ],
+  "uuid": "ee6877c7-f39b-431e-8ac8-f62387eef19f"
+}

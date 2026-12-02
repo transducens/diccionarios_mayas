@@ -1,0 +1,24 @@
+{
+  "entryWord": "päxik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tocarlo (marimba, instrumento musical), repicarlo",
+  "definitionDialect": "",
+  "additional_text": "vtr ʼvr",
+  "examples": [
+    {
+      "example_maya": "Tan-im-päx-ik aʼ pax-ej",
+      "example_spa": "Estoy tocando la marimba",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tanu-päx-ik kampaanaj",
+      "example_spa": "Está tocando las campanas",
+      "dialect": null
+    }
+  ],
+  "uuid": "fde3d52b-9875-4ed0-9444-bd73e2344152"
+}

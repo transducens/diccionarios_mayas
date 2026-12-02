@@ -1,0 +1,19 @@
+{
+  "entryWord": "jolal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ahoyado, tener hoyo, perforado",
+  "definitionDialect": "es",
+  "additional_text": "part3",
+  "examples": [
+    {
+      "example_maya": "Ya jol-al in-kum-ej",
+      "example_spa": "Ya está ahoyada mi olla",
+      "dialect": null
+    }
+  ],
+  "uuid": "27a1321d-cfe2-4066-92ea-51161b7de1f3"
+}

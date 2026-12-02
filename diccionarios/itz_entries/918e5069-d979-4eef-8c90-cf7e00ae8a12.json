@@ -1,0 +1,29 @@
+{
+  "entryWord": "jebʼaʼaxakej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cualquier, cualquier cosa, cualquiera",
+  "definitionDialect": "",
+  "additional_text": "pro jebʼaʼaxak > jebʼaʼaxak > jebʼaxak -ej (2b) puede aparecer al fin de la frase: je-bʼaʼax-ak -ej rcs JEʼ- (1), ΒʼΑʼΑΧ (1) var jebaxakej cfr -ej (2b)",
+  "examples": [
+    {
+      "example_maya": "Käx-t-ej jeʼ-baʼax-ak-ej, i pät-äʼt-aʼ bej-ej",
+      "example_spa": "¡Busca cualquier cosa y pónlo en el camino!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tal-es ten jeʼ-bʼaʼax-ak-ej",
+      "example_spa": "Tráeme cualquier cosa (19932/2549)",
+      "dialect": null
+    },
+    {
+      "example_maya": "jeʼ-baʼax-ak u-tool-ej",
+      "example_spa": "a cualquier precio, como sea el precio (19932/2542)",
+      "dialect": null
+    }
+  ],
+  "uuid": "918e5069-d979-4eef-8c90-cf7e00ae8a12"
+}

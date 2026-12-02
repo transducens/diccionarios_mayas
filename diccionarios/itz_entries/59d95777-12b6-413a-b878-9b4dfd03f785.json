@@ -1,0 +1,24 @@
+{
+  "entryWord": "ajwitʼtal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "volverse bandido",
+  "definitionDialect": "general",
+  "additional_text": "vinco rz WITʼ (1) cfr ajwitʼ, witʼtal",
+  "examples": [
+    {
+      "example_maya": "Tan-uy-äj-witʼ-tal",
+      "example_spa": "Está volviéndose bandido",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-witʼ-aj-ij",
+      "example_spa": "Se volvió un bandido",
+      "dialect": null
+    }
+  ],
+  "uuid": "59d95777-12b6-413a-b878-9b4dfd03f785"
+}

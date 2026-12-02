@@ -1,0 +1,29 @@
+{
+  "entryWord": "paaktik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "limpiarlo, rozarlo (con machete)",
+  "definitionDialect": "general",
+  "additional_text": "vt Vocal larga en todas las formas rz PAAK (2)",
+  "examples": [
+    {
+      "example_maya": "T-inw-aʼl-aj tiʼij kaʼ meyaj-n-ak kaʼ=pʼe kʼin k(aʼ)-u-paak-t-ej kaʼax chen u-bʼaakʼ aʼ naj-ej",
+      "example_spa": "Le dije que trabaje dos días, que limpie aunque sea sólo la vuelta de la casa (1991812-14)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ya nuk-uch, jum=bʼuy chun cheʼ-ej, k-u-kap-äl mak u-paak-t-ej",
+      "example_spa": "Ya cuando está grande, a nivel del tronco del palo, comienza uno a limpiarlo (19912063-64)",
+      "dialect": null
+    },
+    {
+      "example_maya": "ten-ej tan-in-jan-t-es-ik in-kol tan-in-paak-t-ik tzʼe-tzʼ(e)ek-tak",
+      "example_spa": "yo estoy limpiando mi milpa, estoy desyerbando poco a poco (1991247-8)",
+      "dialect": null
+    }
+  ],
+  "uuid": "e02a16a1-7270-4d41-8eff-4e4913220885"
+}

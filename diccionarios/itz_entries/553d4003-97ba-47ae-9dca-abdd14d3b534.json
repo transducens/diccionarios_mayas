@@ -1,0 +1,19 @@
+{
+  "entryWord": "pʼakil kʼaax",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "miltomate Guía silvestre",
+  "definitionDialect": "Spanish",
+  "additional_text": "frnposd (n3a of n1) Solanaceae Physalis spp lcs cfr pʼak (1a)",
+  "examples": [
+    {
+      "example_maya": "u-pʼak-il aʼ kʼaax-ej",
+      "example_spa": "el miltomate",
+      "dialect": null
+    }
+  ],
+  "uuid": "553d4003-97ba-47ae-9dca-abdd14d3b534"
+}

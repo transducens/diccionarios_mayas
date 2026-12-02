@@ -1,0 +1,29 @@
+{
+  "entryWord": "kʼabʼaʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "nombrarlo, llamarlo",
+  "definitionDialect": "Español",
+  "additional_text": "vtla (19911314-15) ʼpas1, ʼpas1 part1, part2 cfr tzʼik ukʼabʼaʼ",
+  "examples": [
+    {
+      "example_maya": "Bʼaʼax k-u-kabʼaʼ-t-ik?",
+      "example_spa": "¿Cómo lo llaman?",
+      "dialect": null
+    },
+    {
+      "example_maya": "I men yan u-jol-ej kaʼ tza-b-ij u-kabʼa-t-ej Jobʼon=pich",
+      "example_spa": "Y es porque tenía un hueco, le pusieron por nombre “Pich Hueco”",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ inw-oj-el baax k-u-bel u-kabaʼ-t-ej?",
+      "example_spa": "¿No sé como va ser su nombre",
+      "dialect": null
+    }
+  ],
+  "uuid": "41e3438d-1f87-4883-993e-59dc4d6dfd9b"
+}

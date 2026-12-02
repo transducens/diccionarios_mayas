@@ -1,0 +1,19 @@
+{
+  "entryWord": "tox jaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "fuente de agua",
+  "definitionDialect": "Spanish",
+  "additional_text": "frnposd (nva4 of n1)",
+  "examples": [
+    {
+      "example_maya": "Tuʼux yan u-tox aʼ jaʼ-ej?",
+      "example_spa": "¿Dónde está la fuente del agua?",
+      "dialect": null
+    }
+  ],
+  "uuid": "8c2e0786-9190-463f-a624-fec4b8e735b9"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "guustoj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "deseo, preferencia, sabor",
+  "definitionDialect": "",
+  "additional_text": "(la) nla",
+  "examples": [
+    {
+      "example_maya": "bʼaʼax maʼloʼ u-guustoj",
+      "example_spa": "cosa de buen gusto",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach in-guustoj kaʼ xiʼik im-paal-iʼij",
+      "example_spa": "Estoy muy de acuerdo que mi hijo vaya allí",
+      "dialect": null
+    }
+  ],
+  "uuid": "9950d50b-cafe-4edf-afc0-6ff7931a8d0d"
+}

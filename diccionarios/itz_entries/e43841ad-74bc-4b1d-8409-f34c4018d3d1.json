@@ -1,0 +1,19 @@
+{
+  "entryWord": "lochaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "doblado",
+  "definitionDialect": "",
+  "additional_text": "part1",
+  "examples": [
+    {
+      "example_maya": "Aʼ ʼalaambʼrej-ej loch-aʼan u-niʼ",
+      "example_spa": "El alambre tiene torcida la punta (19927/2729)",
+      "dialect": null
+    }
+  ],
+  "uuid": "e43841ad-74bc-4b1d-8409-f34c4018d3d1"
+}

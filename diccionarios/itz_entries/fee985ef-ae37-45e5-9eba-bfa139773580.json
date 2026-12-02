@@ -1,0 +1,24 @@
+{
+  "entryWord": "raayaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "raya, linea",
+  "definitionDialect": "Español",
+  "additional_text": "(1a) n1a",
+  "examples": [
+    {
+      "example_maya": "T-u-bʼet-aj jum=pʼe raayaj",
+      "example_spa": "Hizo una raya, linea",
+      "dialect": null
+    },
+    {
+      "example_maya": "Waʼyeʼ jokʼ-es jum=pʼe raayaj",
+      "example_spa": "Aquí sacá una raya, brecha",
+      "dialect": null
+    }
+  ],
+  "uuid": "fee985ef-ae37-45e5-9eba-bfa139773580"
+}

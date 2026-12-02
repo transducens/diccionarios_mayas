@@ -1,0 +1,19 @@
+{
+  "entryWord": "laʼaytiʼooʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ellos, ellas",
+  "definitionDialect": "es",
+  "additional_text": "3PLprol (1991613) var laytiʼooʼ",
+  "examples": [
+    {
+      "example_maya": "Laʼaytiʼ-ooʼ-ej yan u-bʼet-ik-ooʼ jan-al",
+      "example_spa": "Ellas tienen que hacer comida",
+      "dialect": null
+    }
+  ],
+  "uuid": "58959d51-7da2-4ee7-9b42-bec5351230f9"
+}

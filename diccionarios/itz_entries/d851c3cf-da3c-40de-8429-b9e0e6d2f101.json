@@ -1,0 +1,24 @@
+{
+  "entryWord": "ixkuxul-näl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "elote",
+  "definitionDialect": "es",
+  "additional_text": "cptn2dii (adj1c & n1) (19911949-50) ix-kʼux-ul=näl > ixkuxunäl (op) Más común con ix- rz KUX (1) cfr kuxul-näl",
+  "examples": [
+    {
+      "example_maya": "ix-kux-u(l)=näl yäj",
+      "example_spa": "elote sazón",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-kʼoch-ol u-kin-il ke ya yan ix-kux-u(l)=näl ich aʼ kol-ej",
+      "example_spa": "Llega el día que ya hay elotes tiernos en la milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "d851c3cf-da3c-40de-8429-b9e0e6d2f101"
+}

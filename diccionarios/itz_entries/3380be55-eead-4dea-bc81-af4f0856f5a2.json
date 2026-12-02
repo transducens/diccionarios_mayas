@@ -1,0 +1,39 @@
+{
+  "entryWord": "-tiich (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cuerda, hilo grueso de fibra, manojo de fibra, cadejo de fibras, cuarto de carne",
+  "definitionDialect": "es",
+  "additional_text": "cln (19927/1633d1) (19932/331) cfr jun-tiich sin -taach (1a)",
+  "examples": [
+    {
+      "example_maya": "jun=tiich kij",
+      "example_spa": "una fibra gruesa de henequén, un manojo de henequén",
+      "dialect": "itza'"
+    },
+    {
+      "example_maya": "jun=tiich bʼäkʼ",
+      "example_spa": "una pieza de carne",
+      "dialect": "itza'"
+    },
+    {
+      "example_maya": "jun=tiich ok",
+      "example_spa": "una pierna de carne",
+      "dialect": "itza'"
+    },
+    {
+      "example_maya": "jun=tiich bʼrasweeloj",
+      "example_spa": "cuarto de carne",
+      "dialect": "itza'"
+    },
+    {
+      "example_maya": "Aʼ pekʼ-ej t-u-bʼi-s-aj u-jun=tiich aʼ bʼäkʼ-ej",
+      "example_spa": "El perro se llevó una pieza de la carne",
+      "dialect": "itza'"
+    }
+  ],
+  "uuid": "3380be55-eead-4dea-bc81-af4f0856f5a2"
+}

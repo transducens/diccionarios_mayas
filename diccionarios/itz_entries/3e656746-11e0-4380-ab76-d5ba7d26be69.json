@@ -1,0 +1,19 @@
+{
+  "entryWord": "xaach (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "separación, abertura (ej, de puntadas de costura)",
+  "definitionDialect": "es",
+  "additional_text": "nval",
+  "examples": [
+    {
+      "example_maya": "U-xaach uy-ok ix-chʼup-ej jach kʼas",
+      "example_spa": "La separación de los pies de la mujer es muy feo",
+      "dialect": null
+    }
+  ],
+  "uuid": "3e656746-11e0-4380-ab76-d5ba7d26be69"
+}

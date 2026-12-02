@@ -1,0 +1,29 @@
+{
+  "entryWord": "icham",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "esposo, marido",
+  "definitionDialect": "es",
+  "additional_text": "(1a) nla (nval) cfr ixkimen-ʼicham, ixmaʼ-ʼicham",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-e(j), uy-icham ix-chʼup-ej",
+      "example_spa": "El hombre fue esposo de la mujer (1991175)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ pat-al im-bʼel t-u-men inw-icham-ej tan-u-wen-el",
+      "example_spa": "No puedo ir porque mi marido está durmiendo (199117145-46)",
+      "dialect": null
+    },
+    {
+      "example_maya": "k-in-ta-s-ik tech jun=kuul tun-ich K-a-tzʼik y-alam u-pol aw-icham-ej",
+      "example_spa": "te traigo una piedra Lo ponés bajo de la cabeza de tu marido (199117154-55)",
+      "dialect": null
+    }
+  ],
+  "uuid": "18b55944-bddf-4f60-a95a-924532ddc483"
+}

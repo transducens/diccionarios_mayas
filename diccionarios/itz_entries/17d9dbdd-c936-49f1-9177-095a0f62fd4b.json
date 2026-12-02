@@ -1,0 +1,19 @@
+{
+  "entryWord": "kuuch pax",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "lugar de marimba",
+  "definitionDialect": "es",
+  "additional_text": "frnposd (nlb of nva4) rz PÄX (1)",
+  "examples": [
+    {
+      "example_maya": "u-kuuch im-pax",
+      "example_spa": "el lugar de mi marimba",
+      "dialect": null
+    }
+  ],
+  "uuid": "17d9dbdd-c936-49f1-9177-095a0f62fd4b"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "päkʼäch (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tortear",
+  "definitionDialect": "es",
+  "additional_text": "vact cfr ajpäkʼäch, ixpäkʼäch",
+  "examples": [
+    {
+      "example_maya": "Tan-u-päkʼ-äch ti kʼaakʼ",
+      "example_spa": "Está torteando en el fuego",
+      "dialect": null
+    }
+  ],
+  "uuid": "cd63bfe3-c5f4-4b8a-81fb-35ffb173c65a"
+}

@@ -1,0 +1,34 @@
+{
+  "entryWord": "ʼaastaj",
+  "entryWordDialect": null,
+  "altEntryWord": "ʼAASTAJ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hasta",
+  "definitionDialect": "es",
+  "additional_text": "(1) Pt (Esp hasta) (1a) prep sin tak (5a)",
+  "examples": [
+    {
+      "example_maya": "ka näk-l-aj-een, im-pakʼ-t-ej ʼaasta(j) kaʼ man-ij u-kas-il inw-ool",
+      "example_spa": "y me senté a esperar hasta que se paso lo feo de mi cuerpo (1991282-84)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Iʼaasta(j) u-kʼoch-ol mak tak t-u-xul aʼ bʼej",
+      "example_spa": "Y hasta que llegue uno hasta la terminación del camino (1991522)",
+      "dialect": null
+    },
+    {
+      "example_maya": "ʼAsta(j) inw-a (a)l-ik tech ke k-a-jebʼ-eʼ aw-ich-ej k-a-jebʼ-ik",
+      "example_spa": "Hasta que te diga que abras tus ojos los abres (199115139-41)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Dʼiyes, kiinsej, bʼeeyntej, ʼaasta(j) treeynta(j) kintal chiikle(j) yan u-kʼubʼ-ik-ooʼ t-aʼ tzʼul-ej",
+      "example_spa": "Diez, quince, veinte, hasta treinta quintales de chicle hay que entregar al patrón (199122195-96)",
+      "dialect": null
+    }
+  ],
+  "uuid": "36266199-2980-4897-89fb-70b374aa1186"
+}

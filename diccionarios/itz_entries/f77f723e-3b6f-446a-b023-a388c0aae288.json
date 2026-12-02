@@ -1,0 +1,19 @@
+{
+  "entryWord": "jinik",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "regarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr ʼap, ʼpas2 rz JIN (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-jin-ik uy-ich aʼ che-ej",
+      "example_spa": "Está regando la fruta el palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "f77f723e-3b6f-446a-b023-a388c0aae288"
+}

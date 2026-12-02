@@ -1,0 +1,24 @@
+{
+  "entryWord": "pʼook (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sombrero",
+  "definitionDialect": "general",
+  "additional_text": "nla cfr ajmen-pʼook, it pʼook",
+  "examples": [
+    {
+      "example_maya": "U-bʼak aʼ keej-ej jach yutzil tiʼij u-lech-bʼ-el nokʼ(-tak) wa pʼook(-tak)",
+      "example_spa": "Lo cuernos del venado son muy bonitos para colgar ropa o sombreros (19926/1219)",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-pol aʼ winik-ej yan u-pʼook",
+      "example_spa": "La cabeza del hombre tiene su sombrero (19927/2237)",
+      "dialect": null
+    }
+  ],
+  "uuid": "95c427cf-cc81-4e41-8ea2-537080713bef"
+}

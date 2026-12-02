@@ -1,0 +1,39 @@
+{
+  "entryWord": "koʼoj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "caro",
+  "definitionDialect": "",
+  "additional_text": "radj (19912382-83) (19806/1215a) (19808/91) ʼadj(redup) cfr koʼoj-koʼoj",
+  "examples": [
+    {
+      "example_maya": "Maʼ koʼoj (u-tool)",
+      "example_spa": "No es caro (su precio)",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-a-kon-ol jach koʼoj",
+      "example_spa": "Vendes muy caro",
+      "dialect": null
+    },
+    {
+      "example_maya": "Mas bin k-u-xan-tal, pero jach koʼoj bʼa-jeʼ-la",
+      "example_spa": "Dicen que dura más, pero es muy caro ahora",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-aʼ kaj jeʼ-lo jach koʼoj t(iʼij)-u-kux-tal mak",
+      "example_spa": "En ese pueblo es muy caro para vivir (uno)",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-ten xan-ej kin-s-aj-n-aj-aʼan-en uch-ij, maʼ koʼoj aʼ bʼaʼal=cheʼ-ooʼ-ej",
+      "example_spa": "Yo también he sido matador hace tiempo, cuando no estaban caros los animales",
+      "dialect": null
+    }
+  ],
+  "uuid": "e36c780c-f0aa-4a5c-9e1a-61b84648fe83"
+}

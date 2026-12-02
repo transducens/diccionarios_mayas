@@ -1,0 +1,19 @@
+{
+  "entryWord": "päy-tʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "anunciar (palabra), llamar (en palabras)",
+  "definitionDialect": "",
+  "additional_text": "cptap (ap & nva4) rz TÂN (1)",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej tan-u-päy=tʼan t-u-paal",
+      "example_spa": "El hombre está llamando con palabras a su hijo",
+      "dialect": null
+    }
+  ],
+  "uuid": "6885fe6b-181e-4bc1-8f58-b182664baf7a"
+}

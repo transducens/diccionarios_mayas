@@ -1,0 +1,19 @@
+{
+  "entryWord": "utzkinbʼil (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "componerlo, repararlo",
+  "definitionDialect": "Español",
+  "additional_text": "pasl",
+  "examples": [
+    {
+      "example_maya": "In-kaʼaj im-bʼen-es kaʼ utz-kin-bʼ-ik in-xanaʼ",
+      "example_spa": "Voy a llevar mis zapatos para que lo reparen",
+      "dialect": null
+    }
+  ],
+  "uuid": "68da9bcd-0cca-4128-93fb-f4eb147a969c"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "tuchiʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "a la orilla",
+  "definitionDialect": "",
+  "additional_text": "prep, nr (prep-3A-n1a) rcs TIʼ (2), CHIʼ (1) cfr chiʼ (1a)",
+  "examples": [
+    {
+      "example_maya": "T-u-chiʼ yan",
+      "example_spa": "Está en la orilla",
+      "dialect": null
+    },
+    {
+      "example_maya": "t-u-chiʼ aʼ jaʼ kabʼ-al-ej",
+      "example_spa": "en la orilla de la laguna abajo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ kaaroj-ej tzel-aʼan t-u-chiʼ aʼ bʼej-ej",
+      "example_spa": "El carro está de lado en la orilla de la calle (19927/1716)",
+      "dialect": null
+    }
+  ],
+  "uuid": "bd91a643-20ca-4229-b357-4c058229fa43"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "ixtensaakʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "zarza",
+  "definitionDialect": "",
+  "additional_text": "n2bii Monte bajo con espinas rz TENSAAKʼ (1) cfr tensaakʼ (1a)",
+  "examples": [
+    {
+      "example_maya": "Ich in-katokʼ-ej, maʼ pat-al in-man",
+      "example_spa": "Dentro de mi cañada no puedo pasar",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach yan ix-tensaakʼ",
+      "example_spa": "Hay mucha zarza",
+      "dialect": null
+    }
+  ],
+  "uuid": "c3271fcd-acb8-4b9e-bac6-609d55750245"
+}

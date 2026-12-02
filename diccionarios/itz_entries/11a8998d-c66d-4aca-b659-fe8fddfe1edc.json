@@ -1,0 +1,19 @@
+{
+  "entryWord": "xikik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ampollarlo, estallarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr cfr xikkʼesik",
+  "examples": [
+    {
+      "example_maya": "Aʼ bʼaat-ej t-u-xik-aj in-kʼabʼ",
+      "example_spa": "La hacha me ampolló la mano",
+      "dialect": null
+    }
+  ],
+  "uuid": "11a8998d-c66d-4aca-b659-fe8fddfe1edc"
+}

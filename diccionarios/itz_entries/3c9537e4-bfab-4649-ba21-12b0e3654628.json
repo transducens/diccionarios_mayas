@@ -1,0 +1,19 @@
+{
+  "entryWord": "wolistal",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "redondearse, ponerse redondo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vinco cfr wolbʼaj, woloktal, wolol, woltal",
+  "examples": [
+    {
+      "example_maya": "In-kʼaʼt-ij kaʼ wol-is-ak",
+      "example_spa": "Quiero que se ponga redondo (19932/877)",
+      "dialect": null
+    }
+  ],
+  "uuid": "3c9537e4-bfab-4649-ba21-12b0e3654628"
+}

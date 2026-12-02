@@ -1,0 +1,19 @@
+{
+  "entryWord": "et-käjtal",
+  "entryWordDialect": "a",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "vivir juntos",
+  "definitionDialect": "",
+  "additional_text": "cptvi (prep & vp) rz KÄJ (1) cfr ajʼet-käjtal, ixʼetkäjtal, käjtal (a)",
+  "examples": [
+    {
+      "example_maya": "Tan-uy-et=käj-tal",
+      "example_spa": "Están viviendo juntos",
+      "dialect": null
+    }
+  ],
+  "uuid": "e96757a6-d06e-4bc5-a89a-cc4e2599e31b"
+}

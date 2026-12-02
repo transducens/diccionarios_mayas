@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼämkʼaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hundirse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vi (celer) cfr tzʼamäl, tzʼamkʼaJal",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tzʼäm-kʼ-aJ-al aʼ paal ti jaʼ",
+      "example_spa": "Está hundiéndose el niño en el agua (19927/2868)",
+      "dialect": null
+    }
+  ],
+  "uuid": "9a3f9f5e-4dea-4085-a825-9e1e89cf2d6c"
+}

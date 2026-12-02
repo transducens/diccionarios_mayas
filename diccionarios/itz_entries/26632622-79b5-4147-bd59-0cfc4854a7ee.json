@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼaat chaak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "obsidiana (lit, hacha del rayo, trueno)",
+  "definitionDialect": "",
+  "additional_text": "frnposd (n1 of n1)",
+  "examples": [
+    {
+      "example_maya": "T-in-käx-t-aj jum=pʼeel u-bʼaat chaak",
+      "example_spa": "Encontré un pedazo de obsidiana",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-xotʼ-aj in-kʼabʼ et-el u-bʼaat aʼ chaak-ej",
+      "example_spa": "Corté mi mano con la obsidiana",
+      "dialect": null
+    }
+  ],
+  "uuid": "26632622-79b5-4147-bd59-0cfc4854a7ee"
+}

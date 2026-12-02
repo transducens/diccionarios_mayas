@@ -1,0 +1,29 @@
+{
+  "entryWord": "tutzʼik",
+  "entryWordDialect": "itza",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "empujarlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr Refiere al movimiento de cosas largas cfr tutzʼkʼesik sin pitzʼik",
+  "examples": [
+    {
+      "example_maya": "aʼ sukuʼun-tzil-ej t-u-tutzʼ-aj u-chem-ej kaʼ kap-ij ti bʼaʼteʼ",
+      "example_spa": "el hermano empujó su canoa y empezó a bogar (199113144-46)",
+      "dialect": null
+    },
+    {
+      "example_maya": "I kaʼ t-u-tutzʼ-aj-ooʼ jum=pʼe moʼn-ok chem",
+      "example_spa": "Y cuando empujaron una canoa pequeña (1992154)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tutzʼ-uʼ ten u-laakʼ tzʼeek",
+      "example_spa": "Empújamelo otro poco (de palo) (19927/277)",
+      "dialect": null
+    }
+  ],
+  "uuid": "fae3edb9-02d0-4c33-a1ea-c90e67adb189"
+}

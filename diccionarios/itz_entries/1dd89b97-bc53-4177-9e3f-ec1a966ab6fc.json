@@ -1,0 +1,19 @@
+{
+  "entryWord": "chuk-bʼaj",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "alcanzar",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptap (ap & REFL) (19926/161)",
+  "examples": [
+    {
+      "example_maya": "K-u-chuk=bʼaj-ooʼ",
+      "example_spa": "Se alcanzan (unos a otros)",
+      "dialect": null
+    }
+  ],
+  "uuid": "1dd89b97-bc53-4177-9e3f-ec1a966ab6fc"
+}

@@ -1,0 +1,34 @@
+{
+  "entryWord": "chupil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "inflamación, hinchazón El tratamiento de la infección del encordio es sobar el lugar con la cabeza del pene nueve veces después de despertarse También es bueno sobarlo con saliva agria a medianoche",
+  "definitionDialect": "general",
+  "additional_text": "n3d cfr chupalil",
+  "examples": [
+    {
+      "example_maya": "Tzʼäk-äʼ aw-ok-ej, t-u-men jach noj-och u-chup-il",
+      "example_spa": "Curá tu pie porque está muy grande lo inflamado",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-chup-il in-jeʼej",
+      "example_spa": "la infección de mi encordio",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-chup-il in-je-ej",
+      "example_spa": "la infección de mi testículo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ chup-il-ej tan-u-kʼas-tal",
+      "example_spa": "La infección está empeorándose",
+      "dialect": null
+    }
+  ],
+  "uuid": "86121729-ff89-40be-b20e-473d116f6863"
+}

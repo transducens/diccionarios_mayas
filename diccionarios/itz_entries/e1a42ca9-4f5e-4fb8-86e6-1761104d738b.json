@@ -1,0 +1,19 @@
+{
+  "entryWord": "yax",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "primero",
+  "definitionDialect": "es",
+  "additional_text": "(1b) adv cfr yaxil (b); yax-chunik, yax-tal, yax-tzʼik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-yax=kʼoch-ol",
+      "example_spa": "Está llegando primero",
+      "dialect": null
+    }
+  ],
+  "uuid": "e1a42ca9-4f5e-4fb8-86e6-1761104d738b"
+}

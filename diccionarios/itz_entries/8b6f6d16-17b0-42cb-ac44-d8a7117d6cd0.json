@@ -1,0 +1,24 @@
+{
+  "entryWord": "ixchʼup-paal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "muchacha",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptn2cia (n2c & n1) (19927/2344) (19927/2354) ixchʼup-paal > ixchʼupaal (op) var ixchʼupaal",
+  "examples": [
+    {
+      "example_maya": "Ix-chʼup=paal-ej bʼon-aʼan lukʼ t-u-tzem-il u-nokʼ",
+      "example_spa": "La muchacha tiene manchado con lodo la parte del pecho de su vestido",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jun=tuul paal waʼan u-bal-m-aj u-baj pach jum=pʼe cheʼ i jun=tuul ix-chʼup=paal tan-u-käx-t-ik",
+      "example_spa": "Un niño está parado escondido atrás de un árbol y una niña lo está buscando",
+      "dialect": null
+    }
+  ],
+  "uuid": "8b6f6d16-17b0-42cb-ac44-d8a7117d6cd0"
+}

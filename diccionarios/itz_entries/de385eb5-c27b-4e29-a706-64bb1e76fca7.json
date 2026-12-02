@@ -1,0 +1,19 @@
+{
+  "entryWord": "kuchbʼul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cargarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "pasl (19933/265) rz KUCH (1)",
+  "examples": [
+    {
+      "example_maya": "K-in-täkaʼ-t-ik kaʼ kuch-bʼ-uk-ech",
+      "example_spa": "Mando que te carguen",
+      "dialect": null
+    }
+  ],
+  "uuid": "de385eb5-c27b-4e29-a706-64bb1e76fca7"
+}

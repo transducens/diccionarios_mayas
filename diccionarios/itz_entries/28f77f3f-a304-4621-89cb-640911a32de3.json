@@ -1,0 +1,24 @@
+{
+  "entryWord": "xibʼil- (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "macho",
+  "definitionDialect": "Spanish",
+  "additional_text": "adj4a (19932/ 52) (19932/55) cfr xibʼal (b); ajxibʼil-tʼutʼ",
+  "examples": [
+    {
+      "example_maya": "aj-xibʼ-il=tʼutʼ",
+      "example_spa": "loro macho",
+      "dialect": null
+    },
+    {
+      "example_maya": "aj-xibʼ-il=tʼuʼul",
+      "example_spa": "conejo macho",
+      "dialect": null
+    }
+  ],
+  "uuid": "28f77f3f-a304-4621-89cb-640911a32de3"
+}

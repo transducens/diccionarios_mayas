@@ -1,0 +1,19 @@
+{
+  "entryWord": "tʼojbʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sonar (golpe de hacha)",
+  "definitionDialect": "es",
+  "additional_text": "vaf",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tʼoj-bʼaj u-chʼak aʼ winik-ej",
+      "example_spa": "Está sonando el corte del hombre",
+      "dialect": null
+    }
+  ],
+  "uuid": "1aa00722-d88b-43f7-bb51-03938e3c6312"
+}

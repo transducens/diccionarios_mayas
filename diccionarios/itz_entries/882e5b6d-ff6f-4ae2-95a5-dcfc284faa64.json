@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼibʼittik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "escurrirlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt",
+  "examples": [
+    {
+      "example_maya": "Tzʼibʼit-t-ej!",
+      "example_spa": "¡Escúrrilo!",
+      "dialect": null
+    }
+  ],
+  "uuid": "882e5b6d-ff6f-4ae2-95a5-dcfc284faa64"
+}

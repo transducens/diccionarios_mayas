@@ -1,0 +1,19 @@
+{
+  "entryWord": "et-kajtalil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "vecino de aldea, vecino de rancho",
+  "definitionDialect": "",
+  "additional_text": "cptn3b (prep & n3d) rz KAJ (1) cfr kajtalil; et-käjtalil",
+  "examples": [
+    {
+      "example_maya": "Yan-im-pakʼ-t-ik aj-Jwan t-u-men inw-et-kaj-tal-il",
+      "example_spa": "Tengo que esperar a Juan porque es mi vecino",
+      "dialect": null
+    }
+  ],
+  "uuid": "5fe6bdaf-febf-4865-9808-863ee401d628"
+}

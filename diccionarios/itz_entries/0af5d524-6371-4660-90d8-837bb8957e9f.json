@@ -1,0 +1,29 @@
+{
+  "entryWord": "xotik",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cortarlo, cruzarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr (19912397-98) (1992321-22) cfr xotkʼesik; kʼat-xottik, ses-xottik",
+  "examples": [
+    {
+      "example_maya": "Tan-in-xot-ik aʼ pʼak-ej",
+      "example_spa": "Estoy cortando el tomate",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-xot-ik-ooʼ kwaandʼoj yäj-ej",
+      "example_spa": "Los cortan cuando está sazón",
+      "dialect": null
+    },
+    {
+      "example_maya": "maʼ pat-aj-ij u-xot-ik aʼ tzimin, t-u-ta-s-ik t-u-laakʼ, u-jaal aʼ jaʼ-ej",
+      "example_spa": "no pudo cruzar la bestia, para traerlo a la otra orilla del lago",
+      "dialect": null
+    }
+  ],
+  "uuid": "0af5d524-6371-4660-90d8-837bb8957e9f"
+}

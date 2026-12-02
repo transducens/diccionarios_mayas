@@ -1,0 +1,19 @@
+{
+  "entryWord": "uchʼik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "reventarlo, destriparlo",
+  "definitionDialect": "",
+  "additional_text": "vtr cfr uchʼkʼesik sin ächʼik",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej t-uy-uchʼaj aʼ put-ej tuʼux näk-l-aj-ij y-okʼ aʼ kostal-ej",
+      "example_spa": "El hombre destripó la papaya donde se sentó sobre el bulto",
+      "dialect": null
+    }
+  ],
+  "uuid": "d64a103c-3d39-4d23-9f2d-ff774a080061"
+}

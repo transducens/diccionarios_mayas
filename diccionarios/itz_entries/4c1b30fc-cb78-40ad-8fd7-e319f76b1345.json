@@ -1,0 +1,19 @@
+{
+  "entryWord": "maʼan bʼaʼax ukaʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "no hay porque, no hay motivos",
+  "definitionDialect": "",
+  "additional_text": "frest (neg relpro vi) rcs MAʼ (1), YAAN (1), KAʼAJ (1) cfr bʼaʼax ukaʼaj (b)",
+  "examples": [
+    {
+      "example_maya": "Aʼ pekʼ jeʼ-laʼ maʼan bʼaʼax u-kaʼaj ka kun(-1)-ak waʼyeʼ",
+      "example_spa": "El perro este no hay razón, para que se quede aquí",
+      "dialect": null
+    }
+  ],
+  "uuid": "4c1b30fc-cb78-40ad-8fd7-e319f76b1345"
+}

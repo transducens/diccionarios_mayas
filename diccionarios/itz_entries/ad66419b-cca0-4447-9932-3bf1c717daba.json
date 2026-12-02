@@ -1,0 +1,24 @@
+{
+  "entryWord": "Peten",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Petén, Guatemala",
+  "definitionDialect": "",
+  "additional_text": "np (1c) rz PEET (1)",
+  "examples": [
+    {
+      "example_maya": "Jun=tu noj-och winik u-kaal, ʼEstaadʼos ʼUniidʼos, i u-kʼaʼt-ij uy-ojel-t-ej, bʼix u-meyaj-bʼ-äl kol, waʼyeʼ ti Peten-ej",
+      "example_spa": "Un señor, su pueblo es Estados Unidos y el quiere saber como se trabaja la milpa aquí en El Petén (1991207-11),",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tal-ooʼ (u-)sut-in-t-ooʼ Peten",
+      "example_spa": "Vinieron a visitar Petén (19912334)",
+      "dialect": null
+    }
+  ],
+  "uuid": "ad66419b-cca0-4447-9932-3bf1c717daba"
+}

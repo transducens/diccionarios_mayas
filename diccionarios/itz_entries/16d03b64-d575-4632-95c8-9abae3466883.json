@@ -1,0 +1,19 @@
+{
+  "entryWord": "nej ikʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cola de viento",
+  "definitionDialect": "Español",
+  "additional_text": "frnposd (n1b of n1)",
+  "examples": [
+    {
+      "example_maya": "Chen u-nej aʼ (noj) ikʼ man-ij waʼyej",
+      "example_spa": "Sólo la cola del viento (huracán) pasó por aquí",
+      "dialect": null
+    }
+  ],
+  "uuid": "16d03b64-d575-4632-95c8-9abae3466883"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "ʼotel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hotel",
+  "definitionDialect": "",
+  "additional_text": "(1a) nla (19921130-31)",
+  "examples": [
+    {
+      "example_maya": "(kampin) tuʼux k-u-kʼoch-ol tulakal aj-turiistaj-ooʼ, ke maʼ u-kʼaʼt-ooʼ u-bʼoʼt-ooʼ ʼotel-ej",
+      "example_spa": "(«camping») donde llegan todos los turistas que no quieren pagar hotel",
+      "dialect": null
+    }
+  ],
+  "uuid": "57b4d371-77d1-4cc6-b4af-ab179dfc4391"
+}

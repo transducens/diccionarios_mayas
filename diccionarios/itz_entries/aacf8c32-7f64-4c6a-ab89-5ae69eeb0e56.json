@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼoʼoksik utʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "obedecer, cumplir lo que dicen",
+  "definitionDialect": "general",
+  "additional_text": "frvt (caus1 nva) rz TʼÄN (1) sin ubʼik utʼan",
+  "examples": [
+    {
+      "example_maya": "Yan a-tzʼoʼok-s-ik u-tʼan a-tat-ooʼ",
+      "example_spa": "Tienes que obedecer a tus padres, cumplir lo que dicen",
+      "dialect": null
+    }
+  ],
+  "uuid": "aacf8c32-7f64-4c6a-ab89-5ae69eeb0e56"
+}

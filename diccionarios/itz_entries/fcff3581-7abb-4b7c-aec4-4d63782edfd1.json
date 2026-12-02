@@ -1,0 +1,34 @@
+{
+  "entryWord": "kinsäj-bʼalum",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "matar tigre",
+  "definitionDialect": "general",
+  "additional_text": "cptap (ap2 & n1) (197911/141) (197911/289) (19807/710) (19807/2417) rz KIM (1) cfr kinsaj (a); ajkinsäj-bʼalum",
+  "examples": [
+    {
+      "example_maya": "U-kaʼaj ti kin-s-ä(j)=bʼalum",
+      "example_spa": "Va a matar tigre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-toj in-kin-s-ä(j)=balum",
+      "example_spa": "Acabo de matar tigre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ix-chʼup-ej kin-s-ä(j)=bʼalum-n-aj-ij",
+      "example_spa": "La mujer mató al tigre",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-kʼaʼt-ij kaʼkin-s-ä(j)=bʼalum-n-ak-en",
+      "example_spa": "El quiere que yo mate al tigre",
+      "dialect": null
+    }
+  ],
+  "uuid": "fcff3581-7abb-4b7c-aec4-4d63782edfd1"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "taanlik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cuidarlo, atenderlo, adorarlo",
+  "definitionDialect": "",
+  "additional_text": "vt3 (199123154) ʼpas2 Vocal puede acortase en formas derivado con -1 rz TAAN (2) var tanlik",
+  "examples": [
+    {
+      "example_maya": "in-kaʼaj in-ta(a)n-l-ej",
+      "example_spa": "voy a atenderlo",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-noj-och-il aʼ meyaj-ej maʼ u-kʼaʼt-een Jach kʼas u-ta(a)n-l-ik-en",
+      "example_spa": "El jefe del trabajo no me quiere Muy mal me trata",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-jach bʼin t-u-ta(a)n-l-aj kʼu=naj",
+      "example_spa": "Dicen que mucho atendió la iglesia",
+      "dialect": null
+    }
+  ],
+  "uuid": "a71de871-0dfc-4632-8106-8ffddc0f213f"
+}

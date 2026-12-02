@@ -1,0 +1,24 @@
+{
+  "entryWord": "sikʼil uyool",
+  "entryWordDialect": "itza",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "enojarse",
+  "definitionDialect": "es",
+  "additional_text": "frvi (vir nlb) ʼvi(celer) rz OOL (1) sin tzʼiiktal",
+  "examples": [
+    {
+      "example_maya": "Jach k-u-sikʼ-il inw-ool ik-in-tzʼiik-tal",
+      "example_spa": "Me enfada mucho y me pongo bravo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan u-sikʼ-il uy-ool",
+      "example_spa": "Está enfadándose",
+      "dialect": null
+    }
+  ],
+  "uuid": "634d880c-ede3-4e1b-98d5-1aa8ebfc2f40"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "maayoj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mayo",
+  "definitionDialect": "",
+  "additional_text": "(1a) np (19912051) cfr kʼinilu Krusil Maayoj",
+  "examples": [
+    {
+      "example_maya": "ya k-u-chuʼum-p-aJ-al u-mes-il maayoj",
+      "example_spa": "ya se comienza el mes de mayo",
+      "dialect": null
+    }
+  ],
+  "uuid": "38cf2bca-6a1f-431d-b1ec-fbd9fb11adf6"
+}

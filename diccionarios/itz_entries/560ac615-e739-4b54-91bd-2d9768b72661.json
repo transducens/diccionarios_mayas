@@ -1,0 +1,29 @@
+{
+  "entryWord": "A-",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "detransitivo",
+  "definitionDialect": "Spanish",
+  "additional_text": "(3) DTR -aJ-al> -aal cfr -ad (3b)",
+  "examples": [
+    {
+      "example_maya": "Mix bʼi=kʼin k-im-bʼel ti sut-kʼ-a-al ti kaj",
+      "example_spa": "Nunca voy a regresar al pueblo (19932/2525)",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "an-u-bʼäj-p-a-al",
+      "example_spa": "Está sembrándose (19932/116)",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Tan-u-bʼuj-kʼ-a(j)-al",
+      "example_spa": "Está rajándose por la mitad (19932/ 118)",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "560ac615-e739-4b54-91bd-2d9768b72661"
+}

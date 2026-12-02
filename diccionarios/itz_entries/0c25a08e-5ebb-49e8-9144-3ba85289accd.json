@@ -1,0 +1,24 @@
+{
+  "entryWord": "naachtal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "alejarse",
+  "definitionDialect": "Español",
+  "additional_text": "vinco (1992210-12) rz NAACH (1) cfr naachajaʼan",
+  "examples": [
+    {
+      "example_maya": "Tan-u-naach-tal aʼ winik-ej",
+      "example_spa": "Se está alejando el hombre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ten-ej, kʼäs saak-en t-u-men mix jum=pak naach-ak-en, t-inw-otoch",
+      "example_spa": "Yo, sentía algo de miedo, porque ni una vez me he alejado de mi casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "0c25a08e-5ebb-49e8-9144-3ba85289accd"
+}

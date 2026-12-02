@@ -1,0 +1,54 @@
+{
+  "entryWord": "käxtik",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "buscarlo, encontrarlo",
+  "definitionDialect": "Español",
+  "additional_text": "vtl (199117173-74) (19932/2545) cfr käxäntik",
+  "examples": [
+    {
+      "example_maya": "T-u-käx-t-aj i t-uy-il-aj u-bʼaj y-et-el",
+      "example_spa": "Lo buscó y se encontró con él",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "T-u-käx-t-aj pero maʼyan-aj-ij",
+      "example_spa": "Lo buscó pero no hubo",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "T-u-käx-t-aj i yan-aj-ij i ki-aj-ij t-uy-ich",
+      "example_spa": "Lo buscó y hubo y le gustó",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "T-u-käx-t-aj pero maʼ t-uy-il-aj",
+      "example_spa": "Lo buscó pero no lo vio",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Bʼaʼax tan-a-käx-t-ik?",
+      "example_spa": "¿Qué estás buscando?",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "K-in-käx-t-ik aʼ bʼej-ej",
+      "example_spa": "Buscó el camino",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Aʼ-kaʼ kʼoch-ooʼti jum=pʼe(el) noj kaj-ej, t-u-käx-t-aj-ooʼjun=ku(ul) monok naj",
+      "example_spa": "Cuando llegaron a una ciudad, buscaron una pequeña casa",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Wa=max t-u-käx-t-aj in-ta=kin-ej kaʼ u-sut-uʼten",
+      "example_spa": "Si alguien encontró mi dinero, que me lo traiga",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "7479352f-61f0-4c8d-b9bf-e1f6908ae3ad"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼelbʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tostarse",
+  "definitionDialect": "general",
+  "additional_text": "vaf cfr kʼeelbʼaj",
+  "examples": [
+    {
+      "example_maya": "Tan-u-kʼel-bʼaj in-xanaʼ",
+      "example_spa": "Está tostándose mi zapato",
+      "dialect": null
+    }
+  ],
+  "uuid": "2e0c8a1d-b9ea-4c9c-b210-8e4bfd3c5b26"
+}

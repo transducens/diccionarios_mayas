@@ -1,0 +1,29 @@
+{
+  "entryWord": "yaabʼtal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "abundarse",
+  "definitionDialect": "general",
+  "additional_text": "vinco rz YAABʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Yaabʼ-aj-ij",
+      "example_spa": "Abundó",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-im-päkʼ-ik aʼ ixiʼim jeʼ-laʼ t-u-men aʼ-laj jach k-u-yaabʼ-tal",
+      "example_spa": "Siembro este maíz, porque éste produce mucho",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-laakʼ, koʼlel-ooʼ, k-u-yaabʼ-tal mak t-u-pach",
+      "example_spa": "Las otras mujeres, mucha gente viene atrás (199123174-75)",
+      "dialect": null
+    }
+  ],
+  "uuid": "c6d9fd04-a5dc-4559-b340-7e8bebd8337b"
+}

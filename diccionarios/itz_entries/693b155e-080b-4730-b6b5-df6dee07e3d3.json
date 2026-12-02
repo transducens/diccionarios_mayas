@@ -1,0 +1,24 @@
+{
+  "entryWord": "kʼat-kʼatäl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cruzar varias veces",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptvi (redup) rz KÄT (1) cfr kʼatäl",
+  "examples": [
+    {
+      "example_maya": "Laj ʼooraj in-tech k-a-kat-kat-äl t-aʼ bej-ej Bʼaʼax k-a-käx-t-ik",
+      "example_spa": "A cada rato tú te cruzas en el camino ¿Qué es lo que buscas?",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-ten k-in-kʼat=kʼat-äl t-aʼ bʼej-ej Tan-in-käx-t-ik in-kʼekʼen",
+      "example_spa": "Y me cruzo muchas veces el camino Estoy buscando mi cerdo",
+      "dialect": null
+    }
+  ],
+  "uuid": "693b155e-080b-4730-b6b5-df6dee07e3d3"
+}

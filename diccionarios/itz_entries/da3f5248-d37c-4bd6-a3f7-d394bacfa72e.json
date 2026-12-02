@@ -1,0 +1,19 @@
+{
+  "entryWord": "yoʼom",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "embarazada",
+  "definitionDialect": "Spanish",
+  "additional_text": "(1a) radj cfr yoʼyoʼom; yoʼom-yoʼom",
+  "examples": [
+    {
+      "example_maya": "Yoʼom ix-chʼup-ej",
+      "example_spa": "Está embarazada la mujer",
+      "dialect": null
+    }
+  ],
+  "uuid": "da3f5248-d37c-4bd6-a3f7-d394bacfa72e"
+}

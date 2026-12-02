@@ -1,0 +1,24 @@
+{
+  "entryWord": "läjik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cachetearlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr (197910/ 2253)",
+  "examples": [
+    {
+      "example_maya": "T-u-läj-aj uy-ich aʼ winik-ej",
+      "example_spa": "Le cacheteó la cara al hombre",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-läj-ik in-kik-e(j) k-u-sik-s-ik inw-ool",
+      "example_spa": "Cuando cachetea a mi hermana me enfado",
+      "dialect": null
+    }
+  ],
+  "uuid": "da7c9979-b5db-4041-8867-8701eed228bd"
+}

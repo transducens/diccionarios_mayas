@@ -1,0 +1,34 @@
+{
+  "entryWord": "kʼäxik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "amarrarlo, uncirlo",
+  "definitionDialect": "",
+  "additional_text": "vtr cfr lot-kʼäxik, lot-käxtik, loot-käxik, loot-käxtik, mooch-käxik, mooch-käxtik, wol-käxik",
+  "examples": [
+    {
+      "example_maya": "Toj=käx-äʼ ten aʼ kʼekʼen-ej y-okʼ maʼ u-jal-k-aJ-al",
+      "example_spa": "Amárrame bien el coche para que no se suelte",
+      "dialect": null
+    },
+    {
+      "example_maya": "Käx-äʼ-eʼex!",
+      "example_spa": "¡Amárrenlo!",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kaʼa(j) in-kʼäx-äʼ",
+      "example_spa": "Lo voy a amarrar",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-käx-ik u-wakax",
+      "example_spa": "Está unciendo su buey",
+      "dialect": null
+    }
+  ],
+  "uuid": "d855510e-de54-4951-a109-5def42a54d14"
+}

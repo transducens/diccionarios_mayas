@@ -1,0 +1,24 @@
+{
+  "entryWord": "mutzʼik uyich",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cerrar los ojos",
+  "definitionDialect": "",
+  "additional_text": "frvt (vtr & n1) (199115134) (199115137-38) Requiere ich, ʼojosʼ como objeto rz ICH (1)",
+  "examples": [
+    {
+      "example_maya": "Pero yan a-mutzʼ-ik aw-ich",
+      "example_spa": "Pero tienes que cerrar tus ojos",
+      "dialect": null
+    },
+    {
+      "example_maya": "aj-tzʼon-ej kaʼ t-u-mutzʼ-aj uy-ich",
+      "example_spa": "el tirador, entonces cerró sus ojos",
+      "dialect": null
+    }
+  ],
+  "uuid": "b5421f47-a56c-468e-a78c-ac9599e6f10f"
+}

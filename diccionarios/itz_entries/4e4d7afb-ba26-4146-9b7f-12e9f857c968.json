@@ -1,0 +1,24 @@
+{
+  "entryWord": "nuuk (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "contestación, respuesta, eco",
+  "definitionDialect": "",
+  "additional_text": "nval",
+  "examples": [
+    {
+      "example_maya": "K-u-jokʼ-ol u-nuuk a-tʼan",
+      "example_spa": "Sale el eco de tu voz",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-nuuk aʼ chämach-ej",
+      "example_spa": "la respuesta del viejo",
+      "dialect": null
+    }
+  ],
+  "uuid": "4e4d7afb-ba26-4146-9b7f-12e9f857c968"
+}

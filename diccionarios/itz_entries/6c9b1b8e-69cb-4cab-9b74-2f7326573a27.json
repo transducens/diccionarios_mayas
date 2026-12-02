@@ -1,0 +1,29 @@
+{
+  "entryWord": "pʼuʼpʼuʼut",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hinchado, chiboludo, empelotado",
+  "definitionDialect": "Spanish",
+  "additional_text": "adj4f (adj2) (19927/278) (19927/279) rz PʼUT (1) cfr pʼuʼpʼuʼutkij; ajpʼuʼpʼuʼut witz",
+  "examples": [
+    {
+      "example_maya": "Pʼuʼ-pʼuʼut u-chup-il in-wok",
+      "example_spa": "La hinchazón de mi pie está chiboluda, está por partes",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pʼuʼ-pʼuʼut aʼ luʼum ich aʼ naj-ej",
+      "example_spa": "El piso de la casa está empelotado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pʼuʼ-pʼuʼut u-pach aʼ ʼayim-ej",
+      "example_spa": "Chiboludo está el lomo del lagarto",
+      "dialect": null
+    }
+  ],
+  "uuid": "6c9b1b8e-69cb-4cab-9b74-2f7326573a27"
+}

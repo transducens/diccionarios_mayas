@@ -1,0 +1,19 @@
+{
+  "entryWord": "topʼsik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "brotarlo, reventarlo",
+  "definitionDialect": "es",
+  "additional_text": "caus1 cfr topʼik, topʼkʼesik",
+  "examples": [
+    {
+      "example_maya": "Ix-kax-ej maʼ kiʼ, maʼ tan-u-topʼ-s-ik aʼ jeʼ-ej",
+      "example_spa": "La gallina no sirve, no revienta los huevos",
+      "dialect": null
+    }
+  ],
+  "uuid": "32de61ba-8a85-4e08-bea4-1bfecd731aad"
+}

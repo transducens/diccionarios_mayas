@@ -1,0 +1,24 @@
+{
+  "entryWord": "wiʼijil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hambre",
+  "definitionDialect": "",
+  "additional_text": "n3d",
+  "examples": [
+    {
+      "example_maya": "aʼ wiʼij-il-ej",
+      "example_spa": "el hambre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼan ixiʼim, u-kaʼaj ti yan-tal wiʼij-il",
+      "example_spa": "No hay maíz, va a ver hambre",
+      "dialect": null
+    }
+  ],
+  "uuid": "84f2e913-dfe6-4ca9-91ef-8d3966a3c188"
+}

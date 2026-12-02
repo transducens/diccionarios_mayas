@@ -1,0 +1,19 @@
+{
+  "entryWord": "koomtal (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "acortarse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vinco rz KOОМ (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-koom-tal aʼ bʼej-ej",
+      "example_spa": "Se está acortando el camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "a538f716-cfbb-47b0-ab64-52a7633a049f"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "pulik kʼikʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "botar sangre, sangrar (de una herida)",
+  "definitionDialect": "",
+  "additional_text": "frvt (vtr n4) (19911543-44)",
+  "examples": [
+    {
+      "example_maya": "Tan-im-pul-ik kʼikʼ",
+      "example_spa": "Estoy botando sangre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ bʼaʼal-cheʼ-ej t-u-pul-aj yaabʼ kʼikʼ",
+      "example_spa": "El animal botó bastante sangre",
+      "dialect": null
+    }
+  ],
+  "uuid": "ea742996-ca76-4f21-aa7b-4e6b168581b9"
+}

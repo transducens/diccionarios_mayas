@@ -1,0 +1,29 @@
+{
+  "entryWord": "topʼ (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "flor, bellota, espiga",
+  "definitionDialect": "es",
+  "additional_text": "nla (19911757-58) (19911766-67) (19912069-71) cfr topʼil, topʼinkil; ixnokʼolil topʼ, ixtopʼ-kaj, kʼabʼ topʼ, topʼ ʼensiinoj, topʼ näl, topʼ-kaj",
+  "examples": [
+    {
+      "example_maya": "T-u-chiʼ aj-chʼoʼ, k-u-ta-s-ik aʼ topʼ-ej",
+      "example_spa": "En la boca del ratón traía la flor",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chen t-u-mäch-aj aʼ topʼ-ej, i aj-chʼoʼ-ej bʼin-ij",
+      "example_spa": "Sólo agarró la flor y el ratón se fue",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-joʼm-ol u-chʼiJ-il=kʼoʼ aʼ kol-ej k-u-wachʼ-äl u-topʼ",
+      "example_spa": "Termina de candelear la milpa, revienta su flor",
+      "dialect": null
+    }
+  ],
+  "uuid": "c877cc85-7f7e-486c-bc74-9d283ec1ccb6"
+}

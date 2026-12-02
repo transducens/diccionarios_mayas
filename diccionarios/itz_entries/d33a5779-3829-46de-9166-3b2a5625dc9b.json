@@ -1,0 +1,19 @@
+{
+  "entryWord": "xaakʼ",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "especias, condimentos, saborines, recado",
+  "definitionDialect": "Spanish",
+  "additional_text": "(1a) nla cfr xaakʼil; akʼ-xaakʼ",
+  "examples": [
+    {
+      "example_maya": "T-a-tzʼaj u-xaakʼ aʼ jan-al-ej?",
+      "example_spa": "¿Pusiste las especias a la comida?",
+      "dialect": null
+    }
+  ],
+  "uuid": "d33a5779-3829-46de-9166-3b2a5625dc9b"
+}

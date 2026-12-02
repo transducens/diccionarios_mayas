@@ -1,0 +1,19 @@
+{
+  "entryWord": "lem-lem",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "relámpago",
+  "definitionDialect": "es",
+  "additional_text": "cptnla (redup) (19932/ 1540) lem=lem > lenlem (op) var len-lem",
+  "examples": [
+    {
+      "example_maya": "Tan-u-lem-bʼ-aj aʼ lem=lem-ej",
+      "example_spa": "Está relampagueando el relámpago",
+      "dialect": null
+    }
+  ],
+  "uuid": "aea3941f-4049-40ae-b7d7-713827ca6ee3"
+}

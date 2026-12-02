@@ -1,0 +1,19 @@
+{
+  "entryWord": "tosbʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "regarse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vaf cfr tosol",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tos-bʼaj aʼ taʼan et aʼ ikʼ-ej",
+      "example_spa": "Está regándose la cal con el viento",
+      "dialect": null
+    }
+  ],
+  "uuid": "6efef1c7-11ca-4a4f-ae8b-898dd02e85ad"
+}

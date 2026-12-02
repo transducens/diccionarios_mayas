@@ -1,0 +1,19 @@
+{
+  "entryWord": "KWEENTAJ (1)",
+  "entryWordDialect": null,
+  "altEntryWord": "kweentaj (1a)",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cuenta",
+  "definitionDialect": "Español",
+  "additional_text": "N (Esp cuenta) nla (199122342-46)",
+  "examples": [
+    {
+      "example_maya": "I aʼ-loʼ k-u-tzʼiibʼ-t-ik-ooʼ y-okʼ u-bi-s-äb-äl maloʼ, u-kweentaj-ooʼ, bʼoon kintal k-u-jok-s-ik-ooʼ tiij ju-jum=pʼe mes",
+      "example_spa": "Y eso lo escriben para que lleven bien sus cuentas de cuantos quintales sacan en cada mes",
+      "dialect": null
+    }
+  ],
+  "uuid": "b81e6434-e44e-4636-a800-6a19b342d174"
+}

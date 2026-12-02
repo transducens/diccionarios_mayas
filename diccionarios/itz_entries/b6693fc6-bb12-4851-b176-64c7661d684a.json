@@ -1,0 +1,19 @@
+{
+  "entryWord": "poloktal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "engordarse",
+  "definitionDialect": "es",
+  "additional_text": "vinco",
+  "examples": [
+    {
+      "example_maya": "Ix-kʼokʼoch, jeʼ-loʼ, k-u-kap-äl ti pol-ok-tal, ti polok-tal, ʼaasta u-tuʼl-ul tulakal u-koj et-ej, ixiʼim",
+      "example_spa": "Esos cachitos comienzan a engruesar, a engruesar, hasta que se llene todos los granos con maíz (19912074 77)",
+      "dialect": null
+    }
+  ],
+  "uuid": "b6693fc6-bb12-4851-b176-64c7661d684a"
+}

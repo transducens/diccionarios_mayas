@@ -1,0 +1,19 @@
+{
+  "entryWord": "yaʼyachʼ-kʼäʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "disolverlo, amasarlo con la mano",
+  "definitionDialect": "general",
+  "additional_text": "cptvt (ap[redup] & n1) rcs YÄCHʼ (1), KʼÄʼ (1) cfr yachʼ",
+  "examples": [
+    {
+      "example_maya": "Tan-u-ya-yachʼ=kʼäʼ-t-ik säkan ich aʼ jaʼ-ej",
+      "example_spa": "Está disolviendo la masa dentro del agua con la mano",
+      "dialect": null
+    }
+  ],
+  "uuid": "f1f662ef-fd79-438a-b6e6-199ab61a64d7"
+}

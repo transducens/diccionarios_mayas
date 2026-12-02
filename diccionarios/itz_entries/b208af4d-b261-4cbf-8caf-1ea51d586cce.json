@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼechek",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "canteado, torcido",
+  "definitionDialect": "Spanish",
+  "additional_text": "adj1b cfr kʼekʼechek, kʼekʼechkij; kʼechek-kʼechek",
+  "examples": [
+    {
+      "example_maya": "Ya kʼech-ek uy-okom-il inw-otoch-ej",
+      "example_spa": "Ya están canteados los horcones de mi casa (y va a caerse)",
+      "dialect": null
+    }
+  ],
+  "uuid": "b208af4d-b261-4cbf-8caf-1ea51d586cce"
+}

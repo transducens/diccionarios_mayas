@@ -1,0 +1,24 @@
+{
+  "entryWord": "chʼuuy (c)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "manojo",
+  "definitionDialect": "Spanish",
+  "additional_text": "nva4 rz CHʼUY (1)",
+  "examples": [
+    {
+      "example_maya": "u-chʼuuy-il aʼ jaʼas-ej",
+      "example_spa": "el manojo de plátanos (19932/348)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ chʼuuy jeʼ-laʼ jach moʼnok",
+      "example_spa": "El manojo este es muy pequeño (19932/350)",
+      "dialect": null
+    }
+  ],
+  "uuid": "700c1a48-4eb8-43e6-ae2c-e2a58c8150b4"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "ootzʼkintik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "arrugarse, espumarse",
+  "definitionDialect": "general",
+  "additional_text": "vr",
+  "examples": [
+    {
+      "example_maya": "Aʼ jaʼ-ej tan-uy-ootzʼ-kin-t-ik u-bʼaj et-el aʼ kʼin-ej",
+      "example_spa": "El agua está espumándose con el sol",
+      "dialect": null
+    }
+  ],
+  "uuid": "02336581-fc7b-427c-ab63-62fa32cdc862"
+}

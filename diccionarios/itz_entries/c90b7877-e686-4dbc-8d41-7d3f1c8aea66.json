@@ -1,0 +1,19 @@
+{
+  "entryWord": "jäkätik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "inhalarlo (líquido)",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt",
+  "examples": [
+    {
+      "example_maya": "T-u-jäkäʼ-t-aj aʼ jaʼ-ej",
+      "example_spa": "Inhaló el agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "c90b7877-e686-4dbc-8d41-7d3f1c8aea66"
+}

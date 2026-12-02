@@ -1,0 +1,24 @@
+{
+  "entryWord": "litzʼbʼaj (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "brillar, ponerse resbaloso",
+  "definitionDialect": "",
+  "additional_text": "vaf cfr litzʼkʼaJal, liʼlitzʼkijtal",
+  "examples": [
+    {
+      "example_maya": "Tan-u-litzʼ-bʼaj aʼ cheʼ-ej",
+      "example_spa": "Está poniéndose brilloso la madera",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-litzʼ bʼaj aʼ bʼej-ej",
+      "example_spa": "El camino está poniéndose ligoso, resbaloso",
+      "dialect": null
+    }
+  ],
+  "uuid": "49122bc2-fb86-4a8d-81e1-1eb4abd25715"
+}

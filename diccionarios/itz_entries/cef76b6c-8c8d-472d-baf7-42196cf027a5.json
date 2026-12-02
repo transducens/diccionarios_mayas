@@ -1,0 +1,34 @@
+{
+  "entryWord": "bʼalaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ahora, hoy",
+  "definitionDialect": "",
+  "additional_text": "adv rcs BʼA- (2), -LAʼ (1) cfr bʼajeʼlaʼ, bʼajeʼlaj, bʼalaʼ, bʼaʼlaʼ",
+  "examples": [
+    {
+      "example_maya": "Bʼa-laj jach kiʼ inw-ool",
+      "example_spa": "Ahora estoy muy contento (1991417)",
+      "dialect": null
+    },
+    {
+      "example_maya": "I bʼa-laj, koʼox, tak kaʼn-al",
+      "example_spa": "Y ahora vamos hasta arriba (19911127-28)",
+      "dialect": null
+    },
+    {
+      "example_maya": "bʼa-laj in-kaʼaj ti jan-al, tumen wiʼij-en",
+      "example_spa": "ahora voy a comer, porque tengo hambre (19911246-47)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Laj-kʼäj-aʼan ten tak bʼa-laj",
+      "example_spa": "Todo me recuerdo hasta ahora (199123321)",
+      "dialect": null
+    }
+  ],
+  "uuid": "cef76b6c-8c8d-472d-baf7-42196cf027a5"
+}

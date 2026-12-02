@@ -1,0 +1,59 @@
+{
+  "entryWord": "tujunal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "solo, sólo, a solas",
+  "definitionDialect": "",
+  "additional_text": "adv, nr (prep-3A-n6) rcs TIʼ (2), JUN (1) cfr -junal, tinjunal, tajunal",
+  "examples": [
+    {
+      "example_maya": "Bʼin-een t-in-jun-al",
+      "example_spa": "Fui solo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kun-een t-in-jun-al",
+      "example_spa": "Me quedé a solas",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pʼat-een t-in-jun-al",
+      "example_spa": "Me quede solo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pʼat-eech t-a-jun-al",
+      "example_spa": "Quedaste solo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pʼat-ij t-u-jun-al",
+      "example_spa": "Se quedó solo",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-täka-t-aj-ech tiʼij u-wen-el t-u-jun-al",
+      "example_spa": "Te mandó para que duerma solo (19808/317)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ti-ki-jun-al bʼin-oʼon",
+      "example_spa": "Solo fuimos",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-jun-al(-00ʼ) bʼin-ooʼ",
+      "example_spa": "Fueron solos",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-a-jun-al-eʼex yan-eʼex?",
+      "example_spa": "¿Ustedes están solas?",
+      "dialect": null
+    }
+  ],
+  "uuid": "e990c6ea-8b73-401a-83ac-ea7a0c13f88f"
+}

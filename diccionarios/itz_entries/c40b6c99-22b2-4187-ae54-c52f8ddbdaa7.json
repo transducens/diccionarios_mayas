@@ -1,0 +1,29 @@
+{
+  "entryWord": "tzʼiibʼbʼil (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "escribirlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "pasl",
+  "examples": [
+    {
+      "example_maya": "t-u-men bʼel u-kaʼaj ti tzʼii(b)ʼ-bʼ-il, u-juʼum-il",
+      "example_spa": "porque van a escribir en el libro (de actas) (1991947)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ii, k-u-tzʼiibʼ-bʼ-il jum=pʼe kontraatoj",
+      "example_spa": "Y se firma un contrato (199122192)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼ tzʼiibʼ-bʼ-ik tiʼij!",
+      "example_spa": "¡Qué se lo escriban a él! (19932/2349)",
+      "dialect": null
+    }
+  ],
+  "uuid": "c40b6c99-22b2-4187-ae54-c52f8ddbdaa7"
+}

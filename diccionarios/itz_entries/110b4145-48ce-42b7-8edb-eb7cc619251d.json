@@ -1,0 +1,19 @@
+{
+  "entryWord": "nayäl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cantearse, ladearse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vir, vi (19912442-43) cfr naykʼaJal",
+  "examples": [
+    {
+      "example_maya": "tzʼuʼ-tzʼuʼ-ki(j) aʼ luʼum-ej, ya chʼul mentäk-ej k-u-nay-äl",
+      "example_spa": "está suave la tierra ya está mojada, por eso se ladea (la siembra)",
+      "dialect": null
+    }
+  ],
+  "uuid": "110b4145-48ce-42b7-8edb-eb7cc619251d"
+}

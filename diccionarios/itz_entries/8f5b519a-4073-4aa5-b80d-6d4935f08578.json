@@ -1,0 +1,24 @@
+{
+  "entryWord": "ajxibʼ (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "valiente",
+  "definitionDialect": "general",
+  "additional_text": "adj (19932/58) rz XIBʼ (1) cfr xibʼ (1a)",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej, jach aj-xibʼ",
+      "example_spa": "El hombre es muy varón, macho, valiente",
+      "dialect": null
+    },
+    {
+      "example_maya": "aj-xibʼ winik",
+      "example_spa": "el hombre valiente",
+      "dialect": null
+    }
+  ],
+  "uuid": "8f5b519a-4073-4aa5-b80d-6d4935f08578"
+}

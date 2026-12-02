@@ -1,0 +1,24 @@
+{
+  "entryWord": "muk-bʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "esconderse",
+  "definitionDialect": "",
+  "additional_text": "cptap (ap & REFL) cfr muuk-bʼaj, mukik ubʼaj",
+  "examples": [
+    {
+      "example_maya": "Tan-in-muk=bʼaj",
+      "example_spa": "Me estoy escondiendo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Muk=bʼaj-n-aj-een",
+      "example_spa": "Me escondí",
+      "dialect": null
+    }
+  ],
+  "uuid": "1b8a3500-60ee-42d1-98d1-cfd52f8ef26d"
+}

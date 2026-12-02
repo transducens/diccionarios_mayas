@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼobʼolnak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "abollándose, disparejo",
+  "definitionDialect": "general",
+  "additional_text": "part4 (19932/1711) rz BʼOL (2)",
+  "examples": [
+    {
+      "example_maya": "U-yej in-maskabʼ-ej bʼo-bʼol-nak",
+      "example_spa": "El filo de mi machete está abollándose",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼo-bʼol-nak u-luʼum aʼ bʼej-ej",
+      "example_spa": "Está muy quebrado (inundable, con bajos) el terreno del camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "351bf0cb-9de9-4c2d-9c63-4df0a90121ba"
+}

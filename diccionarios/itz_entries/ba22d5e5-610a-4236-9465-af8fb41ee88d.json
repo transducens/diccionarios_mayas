@@ -1,0 +1,19 @@
+{
+  "entryWord": "kiʼ-bʼokkintik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ponerlo oloroso, dar buen olor",
+  "definitionDialect": "",
+  "additional_text": "cpt caus2 (adj & n1) rz BOK (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-kiʼ=bʼok-kin-t-ik aʼ jan-al-ej",
+      "example_spa": "Está dando olor agradable a la comida",
+      "dialect": null
+    }
+  ],
+  "uuid": "ba22d5e5-610a-4236-9465-af8fb41ee88d"
+}

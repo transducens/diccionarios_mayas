@@ -1,0 +1,19 @@
+{
+  "entryWord": "uk-taan (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estar de frente",
+  "definitionDialect": "Español",
+  "additional_text": "cptvact (P & n1) rz TAAN (3) cfr ajʼuk-taan, ixʼuk-taan",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej tan-u-ʼuk=taan tiʼij u-tzik-bʼal et aj-Josej",
+      "example_spa": "El hombre se pone de frente para platicar con José",
+      "dialect": null
+    }
+  ],
+  "uuid": "255965f9-782c-4b91-96b0-3ee2a7c093af"
+}

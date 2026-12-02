@@ -1,0 +1,19 @@
+{
+  "entryWord": "kiloometroj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "kilómetro",
+  "definitionDialect": "",
+  "additional_text": "nlc (19927/ 138)",
+  "examples": [
+    {
+      "example_maya": "Yan a-xiʼma(l)-t-ik ox=pʼeel kiloometroj",
+      "example_spa": "Tienes que caminar tres kilómetros",
+      "dialect": null
+    }
+  ],
+  "uuid": "75c3ff5d-fc71-4f17-9879-e34b6e32121f"
+}

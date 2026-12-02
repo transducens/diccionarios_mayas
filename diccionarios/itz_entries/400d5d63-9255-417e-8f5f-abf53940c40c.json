@@ -1,0 +1,29 @@
+{
+  "entryWord": "chichtal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "congelar, endurecerse",
+  "definitionDialect": "",
+  "additional_text": "vinco rz CHICH (1) cfr chichajaʼan",
+  "examples": [
+    {
+      "example_maya": "K-u-chich-tal aʼ jaʼ-ej et-el u-siis-il",
+      "example_spa": "Se congela el agua por lo frío",
+      "dialect": null
+    },
+    {
+      "example_maya": "li (aʼ-kaʼ) täkʼ-äk maʼloʼ aʼ uy-itz aʼ cheʼ jeʼ-loʼ-ej ya k-u-chich-tal",
+      "example_spa": "Y cuando todo se cocine bien, la resina de ese palo ya se endurece",
+      "dialect": "1991.22.296-98"
+    },
+    {
+      "example_maya": "li jaʼ, k-uy-ok-ol ich aʼ paaylaj-ej, tuʼux k-u-choko(j)-tal aʼ uy-itz aʼ cheʼ-ej, k-u-chich-tal bʼay kibʼ-ej",
+      "example_spa": "Y es líquido que entra en la paila, donde se calienta la resina del palo, se pone duro como la cera",
+      "dialect": "1991.22.303-06"
+    }
+  ],
+  "uuid": "400d5d63-9255-417e-8f5f-abf53940c40c"
+}

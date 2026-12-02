@@ -1,0 +1,34 @@
+{
+  "entryWord": "janal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "comer",
+  "definitionDialect": "",
+  "additional_text": "vact (1992335-38) (197911/278) (197911/312) Se reduce a janäl- en palabras compuestas rz JAN (2) var janäl- (2) cfr ajjanal, ixjanal, jantik; ajjanal-kax ff, ixjanal-näl, ixjanäl-näl, janal seebʼ, janäl-bäkʼ ff, mukul-janal, seeb-janal",
+  "examples": [
+    {
+      "example_maya": "Koch-ij u-ʼooraj-il jan-al",
+      "example_spa": "Llegó la hora de comer",
+      "dialect": null
+    },
+    {
+      "example_maya": "Laʼayti-ooʼ-ej t-u-tʼan-ooʼ-ej ke aʼ bʼaʼal=che-ej k-u-jan-al je-bix ki-jan-al in-toʼon mak-oʼon-ej",
+      "example_spa": "Ellos pensaban que el animal comía como comemos nosotros gentes",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-inw-il-ik(-ej) ke laʼaytiʼ tun-jan-al",
+      "example_spa": "Veo que él está comiendo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ tan-u-jan-al-iij",
+      "example_spa": "No está comiendo allí",
+      "dialect": null
+    }
+  ],
+  "uuid": "39020299-68a1-4cf5-ad02-65dd46374e21"
+}

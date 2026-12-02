@@ -1,0 +1,29 @@
+{
+  "entryWord": "yaabʼ (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mucho, bastante, más, demasiado",
+  "definitionDialect": "general",
+  "additional_text": "adj, cuant cfr yayaabʼ; jach yaabʼ, yan yaabʼ ff, yaabʼ-yaabʼ",
+  "examples": [
+    {
+      "example_maya": "Jach yaabʼ mak kʼoch-ij",
+      "example_spa": "Mucha gente llegó",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yaabʼ-ooʼ",
+      "example_spa": "Son muchos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yaabʼ winik-ooʼ tal-00ʼ",
+      "example_spa": "Muchos hombres vinieron",
+      "dialect": null
+    }
+  ],
+  "uuid": "c0b9d6cc-7081-470c-a40a-beae512d6346"
+}

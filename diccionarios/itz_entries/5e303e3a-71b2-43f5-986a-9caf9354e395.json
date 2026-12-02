@@ -1,0 +1,24 @@
+{
+  "entryWord": "nuuk (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "contestar, responder, dar eco",
+  "definitionDialect": "",
+  "additional_text": "vact cfr ajnuuk, ixnuuk",
+  "examples": [
+    {
+      "example_maya": "Tan-u-nuuk aʼ witz-ej",
+      "example_spa": "Está repitiendo el eco el cerro",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-nuuk aʼ winik-ej",
+      "example_spa": "Está respondiendo el hombre",
+      "dialect": null
+    }
+  ],
+  "uuid": "5e303e3a-71b2-43f5-986a-9caf9354e395"
+}

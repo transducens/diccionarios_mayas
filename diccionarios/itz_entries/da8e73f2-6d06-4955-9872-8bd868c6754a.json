@@ -1,0 +1,24 @@
+{
+  "entryWord": "uxul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "bajarse",
+  "definitionDialect": "",
+  "additional_text": "vi ʼvi(celer)",
+  "examples": [
+    {
+      "example_maya": "Chuʼum-p-aj-ij uy-ux-ul aʼ limoon-ej",
+      "example_spa": "Comenzó la bajada del limón",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-uy-ux-ul aʼ limoon-ej",
+      "example_spa": "Se está bajando el limón",
+      "dialect": null
+    }
+  ],
+  "uuid": "da8e73f2-6d06-4955-9872-8bd868c6754a"
+}

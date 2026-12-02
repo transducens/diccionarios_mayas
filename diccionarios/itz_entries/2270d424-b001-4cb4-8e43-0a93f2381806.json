@@ -1,0 +1,34 @@
+{
+  "entryWord": "chaʼik",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "permitirlo, dejarlo, soltarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr (19932/356) ʼvi, ʼpas2 rz CHAʼ (2)",
+  "examples": [
+    {
+      "example_maya": "Maʼ t-in-chaʼ-ik",
+      "example_spa": "No lo permito",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Im-maakinaj jeʼ-laʼ t-u-chun-aj meyaj jach maʼloʼ Bʼa-jeʼ-laj maʼ u-kʼaʼt-ij meyaj, maʼ tun-chaʼ-ik u-mukʼ",
+      "example_spa": "Mi máquina esta comenzó a trabajar muy bien Ahora no quiere trabajar, no desarrolla toda su fuerza",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Tan-in-chaʼ-ik u-bʼel",
+      "example_spa": "Estoy permitiendo que se vaya",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Chaaʼ u-lubʼ-ul tzʼe-tzʼeek aʼ jaʼ-ej Ya tzʼeek u-bʼel u-tuʼl-ul",
+      "example_spa": "Deja que caiga poco a poco el agua Ya poco falta para llenarse",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "2270d424-b001-4cb4-8e43-0a93f2381806"
+}

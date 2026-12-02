@@ -1,0 +1,24 @@
+{
+  "entryWord": "naraanjaj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "naranja, naranjo",
+  "definitionDialect": "Español",
+  "additional_text": "N (Esp naranja) cfr ixnaraanjaj, chʼuuk naraanjaj, ixchʼuuk naraanjaj, ixpäj naraanjaj, päj naraanjaj n2bii u-kuuch u-pach (ix-)naraanjaj el lugar del plantel del naranjal cfr ixnaraanjaj",
+  "examples": [
+    {
+      "example_maya": "Aʼ naraanjaj-ej tan-u-chin-il u-kʼabʼ et-el u-ʼal-il uy-ich",
+      "example_spa": "La naranja se está agachando las ramas con el peso de las frutas (19926/ 119b)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ naraanjaj wol-ok",
+      "example_spa": "La naranja es redonda (19927/ 271)",
+      "dialect": null
+    }
+  ],
+  "uuid": "8e4188af-0ffa-4180-996d-6514cf417922"
+}

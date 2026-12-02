@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼälaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "escondido, desaparecido",
+  "definitionDialect": "general",
+  "additional_text": "part1 (19932/2427) cfr bʼalaʼan",
+  "examples": [
+    {
+      "example_maya": "Bʼäl-aʼan aʼ luunaj-ej men aʼ kʼin-ej",
+      "example_spa": "Está tapada la luna por el sol",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼäl-aʼan aʼ kʼin-ej men aʼ luunaj-ej",
+      "example_spa": "Está tapado el sol por la luna",
+      "dialect": null
+    }
+  ],
+  "uuid": "53085160-8f84-4952-8001-d21a56a1d87e"
+}

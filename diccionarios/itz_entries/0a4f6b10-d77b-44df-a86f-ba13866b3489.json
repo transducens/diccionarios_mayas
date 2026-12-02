@@ -1,0 +1,29 @@
+{
+  "entryWord": "jum- (1)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "uno",
+  "definitionDialect": "general",
+  "additional_text": "num jun > jum / __C[bilabial] rz JUN- (1) cfr jun- (1a); jum-pak, jum-pʼe ff, tiij jum-pʼeel kʼin, yan jum-pʼeel jaabʼ",
+  "examples": [
+    {
+      "example_maya": "em-el ti jum=pʼeel witz",
+      "example_spa": "bajar de una cuesta",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jum=pʼe kindʼomiingoj",
+      "example_spa": "Un día domingo (199121)",
+      "dialect": null
+    },
+    {
+      "example_maya": "I yan jum=pʼe noj kol",
+      "example_spa": "Y hay una gran milpa (199125)",
+      "dialect": null
+    }
+  ],
+  "uuid": "0a4f6b10-d77b-44df-a86f-ba13866b3489"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "tʼochol",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tropezar",
+  "definitionDialect": "es",
+  "additional_text": "vi cfr tʼochbʼaj, tʼochkʼaJal",
+  "examples": [
+    {
+      "example_maya": "Tʼoch-ij inw-ok",
+      "example_spa": "Tropezé",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-tʼoch-ol inw-ok",
+      "example_spa": "Está tropezando mi pie",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-in-tʼoch-ol",
+      "example_spa": "Estoy tropezando",
+      "dialect": null
+    }
+  ],
+  "uuid": "1f7d620b-dbad-4c5d-bb56-922099db78fe"
+}

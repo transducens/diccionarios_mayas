@@ -1,0 +1,24 @@
+{
+  "entryWord": "poch-kiyep",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hartón",
+  "definitionDialect": "",
+  "additional_text": "cptadj (adj & n1) cfr ajpoch-kiyep sin wiʼij-kiyep",
+  "examples": [
+    {
+      "example_maya": "aj-poch=kiyep winik",
+      "example_spa": "el hombre hambriento",
+      "dialect": null
+    },
+    {
+      "example_maya": "aʼ winik poch=kiyep-ej",
+      "example_spa": "el hombre hambriento",
+      "dialect": null
+    }
+  ],
+  "uuid": "e98eb7bd-72de-4b3f-be5d-cf8f9dba799e"
+}

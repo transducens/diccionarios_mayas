@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼiʼchich",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "colador, colador de frijol, pichacha, filtro Para hacerlo se hacen agujeros en una jícara",
+  "definitionDialect": "Español",
+  "additional_text": "(b) n1a",
+  "examples": [
+    {
+      "example_maya": "T-im-bʼe-t-aj im-bʼiʼchich tiʼij im-may-t-ik-al im-bʼuʼul",
+      "example_spa": "Hice mi colador para colar mi frijol",
+      "dialect": null
+    }
+  ],
+  "uuid": "9d38f2f6-c48c-4779-a74f-098569ddb99c"
+}

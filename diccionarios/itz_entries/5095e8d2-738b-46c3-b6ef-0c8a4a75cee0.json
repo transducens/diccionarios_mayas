@@ -1,0 +1,34 @@
+{
+  "entryWord": "siis (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "frío, fresco, húmedo, helado",
+  "definitionDialect": "general",
+  "additional_text": "radj cfr sisiis; ajsiis luʼum, siis-siis sin keʼel (1a)",
+  "examples": [
+    {
+      "example_maya": "aj-siis jaʼ-ej",
+      "example_spa": "el agua fría",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ jaʼ siis-ej jach kiʼ",
+      "example_spa": "El agua fría es muy sabrosa",
+      "dialect": null
+    },
+    {
+      "example_maya": "siis-en",
+      "example_spa": "estoy frío, helado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ ikʼ-ej, jach siis",
+      "example_spa": "El viento es muy frío",
+      "dialect": null
+    }
+  ],
+  "uuid": "5095e8d2-738b-46c3-b6ef-0c8a4a75cee0"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "jeʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "huevo, testículo",
+  "definitionDialect": "",
+  "additional_text": "(2a) nla, nvalb cfr jeinkil; ajxotʼ-jeʼ, jeʼ ajkechʼ ff, jeil uchiim, jeil ukiyep, känil jeʼ, noy jeʼ, noyil jeʼ, pach jeʼ, säkil jeʼ, sool jeʼ, xotʼ-jeʼ",
+  "examples": [
+    {
+      "example_maya": "U-bʼaʼal in-waj-ej, jeʼ",
+      "example_spa": "La presa que traigo es huevo (19808/64a)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ jeʼ-ej ich aʼ lak yan-ej",
+      "example_spa": "El huevo está dentro del cajete (19927/2273)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ich u-kubʼeetaj-il aʼ jaʼ-ej yan jun=kuul jeʼ",
+      "example_spa": "Adentro de la cubeta del agua hay un huevo (19927/2277)",
+      "dialect": null
+    }
+  ],
+  "uuid": "3f9a7e1f-4aa0-4f1b-a8fe-4cc63a60c60f"
+}

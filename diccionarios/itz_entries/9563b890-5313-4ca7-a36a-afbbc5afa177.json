@@ -1,0 +1,44 @@
+{
+  "entryWord": "xächik ubʼaj tiʼij",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "oponerse a, oponérsele",
+  "definitionDialect": "es",
+  "additional_text": "frvr (vr proOl)",
+  "examples": [
+    {
+      "example_maya": "Maʼ u-kʼaʼt-ij bʼel K-u-xäch-ik ten u-bʼaj",
+      "example_spa": "No quiere ir Se me opone",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-xäch-ik u-bʼaj ten",
+      "example_spa": "Se me opone",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-in-xäch-ik im-bʼaj tech",
+      "example_spa": "Me opongo a ti",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-a-xäch-ik a-bʼaj tiʼij",
+      "example_spa": "Estás opuesto a él",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ a-bʼel a-xäch-äʼ a-bʼaj tiʼij t-u-men pat-al u-kin-s-ik-ech",
+      "example_spa": "No vayas a oponerte porque puede matarte",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-xäch-ik u-bʼaj tiʼij",
+      "example_spa": "Se le opone",
+      "dialect": null
+    }
+  ],
+  "uuid": "9563b890-5313-4ca7-a36a-afbbc5afa177"
+}

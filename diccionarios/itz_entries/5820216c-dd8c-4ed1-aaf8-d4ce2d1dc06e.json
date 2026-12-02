@@ -1,0 +1,64 @@
+{
+  "entryWord": "saak (2a)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "miedoso, tímido",
+  "definitionDialect": "Spanish",
+  "additional_text": "radj (19911826) (19808/319) cfr sasaak; ajsaak-kiyep, saak-kiyep, saak-pel, saak-saak",
+  "examples": [
+    {
+      "example_maya": "aʼ winik saak-ej",
+      "example_spa": "el hombre miedoso",
+      "dialect": null
+    },
+    {
+      "example_maya": "aj-saak winik",
+      "example_spa": "el hombre miedoso",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ saak, yan u-mukʼ u-kʼikʼ-el, yan u-mukʼ u-pixan",
+      "example_spa": "No tiene miedo, tiene mucho valor (fuerza su sangre), es de espíritu fuerte",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ma kiʼ, jach saak",
+      "example_spa": "No sirve, es miedoso",
+      "dialect": null
+    },
+    {
+      "example_maya": "saak-en (tiʼij)",
+      "example_spa": "(le) tengo miedo (de eso)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ paal-ej saak",
+      "example_spa": "El niño tiene miedo",
+      "dialect": null
+    },
+    {
+      "example_maya": "li tulakal aʼ mak-ooʼ-ej saak-ooʼ",
+      "example_spa": "Y toda la gente tienen miedo",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-täkaʼ-t-aj-ech tiʼij uy-il-ik-ech wa saak-ech",
+      "example_spa": "Te mandó para ver(te) si tienes miedo",
+      "dialect": null
+    },
+    {
+      "example_maya": "А: Bʼaʼax tiʼij saak-ech?",
+      "example_spa": "A: ¿De qué tienes miedo?",
+      "dialect": null
+    },
+    {
+      "example_maya": "B: Saak-en tiʼij aj-koj",
+      "example_spa": "B: Tengo miedo al león",
+      "dialect": null
+    }
+  ],
+  "uuid": "5820216c-dd8c-4ed1-aaf8-d4ce2d1dc06e"
+}

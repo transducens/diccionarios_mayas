@@ -1,0 +1,24 @@
+{
+  "entryWord": "tzʼolalil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "peladura, raspadura",
+  "definitionDialect": "general",
+  "additional_text": "n3d",
+  "examples": [
+    {
+      "example_maya": "Jach yaj u-tzʼol-al-il in-pach",
+      "example_spa": "Me duele mucho la peladura de mi espalda",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yaj u-tzʼol-al-il inw-ok, maʼ tak in-xiʼm-al",
+      "example_spa": "Duele la raspadura de mi pie; no quiero caminar",
+      "dialect": null
+    }
+  ],
+  "uuid": "ceb013a6-a9a1-4c3c-a2a6-18ddb24a9604"
+}

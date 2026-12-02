@@ -1,0 +1,19 @@
+{
+  "entryWord": "papax-kʼäʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aplaudirlo",
+  "definitionDialect": "",
+  "additional_text": "cptvt (ap & n1) rcs PÄX (1), KʼÄʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Ix-chʼup-ej k-u- pa-pax=kʼäʼ-t-ik u-tʼan u-paal",
+      "example_spa": "La mujer aplaude las palabras de su hijo",
+      "dialect": null
+    }
+  ],
+  "uuid": "7cd1b6eb-3930-4e78-9fd2-31260b0a47d6"
+}

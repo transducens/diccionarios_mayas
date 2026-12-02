@@ -1,0 +1,24 @@
+{
+  "entryWord": "chay (2a)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "astilla de vidrio",
+  "definitionDialect": "Spanish",
+  "additional_text": "nla cfr xetʼel chay",
+  "examples": [
+    {
+      "example_maya": "u-xet-el chay",
+      "example_spa": "pedazo de vidrio",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "in-chay",
+      "example_spa": "mi astilla de vidrio",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "68668c71-610e-4a60-91b1-42e222fc5977"
+}

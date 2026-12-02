@@ -1,0 +1,59 @@
+{
+  "entryWord": "teʼ (3a)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "allí, allá",
+  "definitionDialect": "Español",
+  "additional_text": "LOC (1991235) (1991236) (19911744-45) (19932/1840) (19932/2112) (19932/2139) El clítico teʼ está seguido por -iʼij o -loʼ var teʼe- cfr teʼ -iʼij; tak teʼloʼ",
+  "examples": [
+    {
+      "example_maya": "A: Teʼ-iʼij",
+      "example_spa": "A: Allí",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "B: Waʼyeʼ?",
+      "example_spa": "B: ¿Aquí?",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "A: Teʼ-loʼ, bäj-äʼ!",
+      "example_spa": "A: Allí mero, ¡sembrálo!",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "teʼ k-u-käx-t-ik-iʼij",
+      "example_spa": "allí lo busca",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "teʼ k-u-bʼel",
+      "example_spa": "alli va",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "I aʼ winik-ej, teʼ yan ich aʼ muk-nal ket et uy-ätan-ej",
+      "example_spa": "Y el hombre, allí está dentro de la tumba juntos con su mujer",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Yan siʼ teʼ-loʼ kan aj-Josej",
+      "example_spa": "Hay leña allí con José",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Maʼloʼ tun a-kux-tal teʼ-loʼ?",
+      "example_spa": "¿Pues tú vives bien allá?",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Teʼ-iliʼ yan in-meyaj-iʼij",
+      "example_spa": "Todavía trabajo allí, tengo mis trabajos allí",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "51e580a5-08ec-4ccf-99b7-ea9694bdb952"
+}

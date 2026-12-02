@@ -1,0 +1,24 @@
+{
+  "entryWord": "päkʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pared",
+  "definitionDialect": "",
+  "additional_text": "n3a rz PÄKʼ (2)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-jut-kʼ-aJ-al u-päkʼ-il aʼ naj-ej",
+      "example_spa": "Se está derrumbando la pared de la casa (19927/1218)",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-päkʼ-il pach inw-otoch",
+      "example_spa": "la pared atrás de mi casa (19927/ 2215a)",
+      "dialect": null
+    }
+  ],
+  "uuid": "9de01b8e-8cd4-409e-8901-04ebe390d381"
+}

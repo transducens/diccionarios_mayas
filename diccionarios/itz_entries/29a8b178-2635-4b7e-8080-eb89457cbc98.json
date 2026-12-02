@@ -1,0 +1,24 @@
+{
+  "entryWord": "teʼyoos (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "saludo, buenos días, buenas tardes, buenas noches, adiós",
+  "definitionDialect": "Español",
+  "additional_text": "excl (19932/241) (19932/243b) teʼ=Dʼyoos > teʼyoos",
+  "examples": [
+    {
+      "example_maya": "Teʼyoos noj-och winik",
+      "example_spa": "Buenas tardes señor",
+      "dialect": null
+    },
+    {
+      "example_maya": "Teʼyoos taat Ok-[e]en",
+      "example_spa": "Buenas tardes papá Pase adelante (respuesta)",
+      "dialect": null
+    }
+  ],
+  "uuid": "29a8b178-2635-4b7e-8080-eb89457cbc98"
+}

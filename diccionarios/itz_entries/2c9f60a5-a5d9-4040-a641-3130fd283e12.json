@@ -1,0 +1,24 @@
+{
+  "entryWord": "pʼujul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "alborotarse",
+  "definitionDialect": "general",
+  "additional_text": "vir, vi cfr pʼujbʼaj, pʼujkʼaJal",
+  "examples": [
+    {
+      "example_maya": "Pʼuj-ij aʼ sinik-ej",
+      "example_spa": "Se alborotó el hormiguero",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ xux-ej pʼuj-ij i tal-00 y-okʼ aʼ winik-ej",
+      "example_spa": "Las avispas se alborotaron y vinieron sobre el hombre",
+      "dialect": null
+    }
+  ],
+  "uuid": "2c9f60a5-a5d9-4040-a641-3130fd283e12"
+}

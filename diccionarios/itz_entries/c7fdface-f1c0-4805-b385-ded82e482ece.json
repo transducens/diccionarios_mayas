@@ -1,0 +1,39 @@
+{
+  "entryWord": "ʼoʼolkij",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sedoso, suave, blando, esponjoso, fino (ej, papel, algodón)",
+  "definitionDialect": "",
+  "additional_text": "adj2 rz OL (4) sin wäwälkij",
+  "examples": [
+    {
+      "example_maya": "ʼO-ʼol-kij inw-aj",
+      "example_spa": "Está suave mi tortilla",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ya ʼo-ʼol-kij in-xanaʼ",
+      "example_spa": "Mis zapatos ya están suaves (ej, después de dejarlos en un balde de agua)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-choko(j) waj-ej jach kiʼ t-in-chiʼ t-u-men jach ʼo-ʼol-kij",
+      "example_spa": "La tortilla caliente me gusta mucho porque es muy suave",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-ʼo-ʼol-ki(j) waj-eʼ jach kiʼ",
+      "example_spa": "La tortilla suave es muy sabroso",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach ʼo-ʼol-kij in-juʼum-ej",
+      "example_spa": "Muy suave, fino es mi papel",
+      "dialect": null
+    }
+  ],
+  "uuid": "c7fdface-f1c0-4805-b385-ded82e482ece"
+}

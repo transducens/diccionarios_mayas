@@ -1,0 +1,19 @@
+{
+  "entryWord": "-äj (3)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "detransitivo,",
+  "definitionDialect": "",
+  "additional_text": "DTR, NOM (nva3) -aj > äj / [-accento] (op) cfr -aj (3a)",
+  "examples": [
+    {
+      "example_maya": "k-u-kin-s-äj=bʼalum",
+      "example_spa": "mata tigres",
+      "dialect": null
+    }
+  ],
+  "uuid": "53a47c56-d638-42f4-95e7-78ac0ab0ae6c"
+}

@@ -1,0 +1,34 @@
+{
+  "entryWord": "kinsäj-kʼekʼen",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "matar coche",
+  "definitionDialect": "general",
+  "additional_text": "cptap (ap2 & n1) (197911/19) (197911/158b) (199111/223a) (197912/19) rz KIM (1) cfr kinsaj (a); ajkinsäj-keken, kinsäj-kekennajaʼanen",
+  "examples": [
+    {
+      "example_maya": "K-inw-il-ik aj-Jwan tun-kin-s-äj=kʼeken",
+      "example_spa": "Veo a Juan matando coche",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-inw-il-aj tan-a-kin-s-ä(j)=kʼeken",
+      "example_spa": "Vi que estabas matando coche",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-täkaʼ-t-aj aʼ winik k-u-kin-s-aj=kʼekʼen",
+      "example_spa": "Mandé al hombre que mata coche",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik kin-s-ä(j)=kʼeken-n-aj-i(j)",
+      "example_spa": "El hombre fue matador de coches",
+      "dialect": null
+    }
+  ],
+  "uuid": "7fabb5b3-35d4-4c75-ba75-87ae28c7ee17"
+}

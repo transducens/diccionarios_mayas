@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzeʼektal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "astillarse, destorcerse",
+  "definitionDialect": "es",
+  "additional_text": "vinco (19927/2873) cfr tzeʼek (1b)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tzeʼek-tal aʼ cheʼ-ej",
+      "example_spa": "Está astillándose el palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "7c36099a-f27a-4194-a2d3-4bb6a623e30b"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "juulyoj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "julio",
+  "definitionDialect": "general",
+  "additional_text": "np (19912112) (199122273-76) (19922178-81)",
+  "examples": [
+    {
+      "example_maya": "chumuk t-u-mes-il juulyo(j)",
+      "example_spa": "medio mes de julio",
+      "dialect": null
+    },
+    {
+      "example_maya": "li, k-u-chuʼum-p-aJ-al u-meyaj-il ti juulyo(j), i k-u-joʼm-ol, ʼaastaj chum-uk u-mes-i(l) febʼreeroj",
+      "example_spa": "Y da principio su trabajo en julio y termina hasta el medio mes de febrero",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼ tal-oʼon t-u-kaj-il Gwatemaalaj kiw-utz-kin-t-ej in-juʼum, in-pasapoortej, in-bìisaj t-u-mes-il juulyoj",
+      "example_spa": "cuando venimos a la ciudad de Guatemala a componer mis papeles, mi pasaporte, mi visa, en el mes de julio",
+      "dialect": null
+    }
+  ],
+  "uuid": "9a7110ba-e5f4-4bc2-b09c-43e7507376da"
+}

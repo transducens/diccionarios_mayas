@@ -1,0 +1,19 @@
+{
+  "entryWord": "jaal (2a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "excavación",
+  "definitionDialect": "es",
+  "additional_text": "nva cfr jal-luʼumil",
+  "examples": [
+    {
+      "example_maya": "U-jaal aʼ winik-ej noj-och",
+      "example_spa": "La excavación del hombre es grande",
+      "dialect": null
+    }
+  ],
+  "uuid": "00a0f2f3-1a9a-43af-813a-2c651a0a3cb2"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "sankochaartik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sancocharlo",
+  "definitionDialect": "",
+  "additional_text": "vt Vocal larga",
+  "examples": [
+    {
+      "example_maya": "K-u-sankochaar-t-ik-ooʼ, k-u-jochʼ-t-ik-ooʼ k-u-jay=kʼin-t-ik-ooʼ",
+      "example_spa": "Los sancochan (jícaras), los raspan, los asolean",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-sankochaar-t-ik u-nokʼ ix-chʼup-ej",
+      "example_spa": "Está sancochando su ropa la mujer",
+      "dialect": null
+    }
+  ],
+  "uuid": "8ca4ff9f-f24e-41f0-b61a-cb224b37276d"
+}

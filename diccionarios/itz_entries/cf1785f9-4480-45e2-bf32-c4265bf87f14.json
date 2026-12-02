@@ -1,0 +1,29 @@
+{
+  "entryWord": "kimen (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "muerto, cadáver, ánima",
+  "definitionDialect": "",
+  "additional_text": "n7 (1991346) (19911140) cfr kimenil; pixan kimen",
+  "examples": [
+    {
+      "example_maya": "Tan-uy-okʼ-ol-bʼol aʼkim-en-ej",
+      "example_spa": "Están llorando el muerto",
+      "dialect": null
+    },
+    {
+      "example_maya": "tuʼux k-u-muk-bʼ-ul aʼ kim-en-ooʼ-ej",
+      "example_spa": "donde se entierran los muertos",
+      "dialect": null
+    },
+    {
+      "example_maya": "tuʼux yan u-muk-nal aʼkim-en-00ʼ ʼuch=bʼen-00ʼ",
+      "example_spa": "donde están las tumbas de los muertos antiguos",
+      "dialect": null
+    }
+  ],
+  "uuid": "cf1785f9-4480-45e2-bf32-c4265bf87f14"
+}

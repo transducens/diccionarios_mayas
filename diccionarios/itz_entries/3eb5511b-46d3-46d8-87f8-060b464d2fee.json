@@ -1,0 +1,19 @@
+{
+  "entryWord": "ʼadʼiyoos",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "adiós",
+  "definitionDialect": "Spanish",
+  "additional_text": "(la) nla vars adʼios, adʼyoos",
+  "examples": [
+    {
+      "example_maya": "T-in-tzʼaj in-adʼiyoos",
+      "example_spa": "Di mi adios",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "3eb5511b-46d3-46d8-87f8-060b464d2fee"
+}

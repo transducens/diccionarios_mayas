@@ -1,0 +1,19 @@
+{
+  "entryWord": "potzʼkʼaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "zafarse, sobarse",
+  "definitionDialect": "es",
+  "additional_text": "vi (celer) (19926/ 1115c) cfr potzʼol sins jalkʼaJal, wachʼkʼaJal",
+  "examples": [
+    {
+      "example_maya": "Aʼ kʼax-ej tan-u-potzʼ-kʼ-aJ-al",
+      "example_spa": "El amarre está sobándose (de golpe)",
+      "dialect": null
+    }
+  ],
+  "uuid": "dcb6aa08-a3aa-49d7-af0c-184b42327c19"
+}

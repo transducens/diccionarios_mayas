@@ -1,0 +1,19 @@
+{
+  "entryWord": "chäkil muyal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rojo de la nube",
+  "definitionDialect": "es",
+  "additional_text": "frnposd (n3d of n1) rz CHÄK (1)",
+  "examples": [
+    {
+      "example_maya": "U-chäk-il muyal y-okʼ kʼaax chik-aʼan naach-il",
+      "example_spa": "Lo rojo de la nube sobre la montaña se mira a lo lejos",
+      "dialect": null
+    }
+  ],
+  "uuid": "efe0c140-cf24-43f7-b4b1-c63bc644f83b"
+}

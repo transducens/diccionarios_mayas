@@ -1,0 +1,29 @@
+{
+  "entryWord": "äj- (2)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "masculino",
+  "definitionDialect": "",
+  "additional_text": "MASC Variante poseida cfr aj- (1a)",
+  "examples": [
+    {
+      "example_maya": "Uy-äj-kapaacho(j) in-paal-ej men-bʼ-i(j) ten bʼi tunich",
+      "example_spa": "La muñeca de mi hijo, me lo hicieron de piedra (19927/269)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼoon uy-äj-ton-il?",
+      "example_spa": "¿Cuántos machos hubo (de gatos, perros)? (19932/ 225)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kim-ij jun=tuul inw-äj-kax",
+      "example_spa": "Murió una de mis gallinas (19932/310)",
+      "dialect": null
+    }
+  ],
+  "uuid": "941b6e89-5d22-4e1e-bce7-1a6644b71efe"
+}

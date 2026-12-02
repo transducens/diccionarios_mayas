@@ -1,0 +1,29 @@
+{
+  "entryWord": "im- (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "yo",
+  "definitionDialect": "general",
+  "additional_text": "1SGA in-> im / __C [bilabial] cfr in- (1a)",
+  "examples": [
+    {
+      "example_maya": "In-ten-ej maʼ t-inw-il-aj mix=bʼaʼal",
+      "example_spa": "Yo no vi nada (19927/1770)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ niʼ tuʼux k-im-pakʼ-ej men-b-i(j) ten bʼi yeeroj",
+      "example_spa": "La punta con que siembro me lo hicieron de hierro (19927/2611)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jun-tzʼaak in-kol t-im-bʼet-aj",
+      "example_spa": "Una tarea (de 25 varas quadradas) hice de milpa (19927/2711)",
+      "dialect": null
+    }
+  ],
+  "uuid": "b0641c56-6cba-426a-8045-efa8dcd81754"
+}

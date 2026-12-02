@@ -1,0 +1,24 @@
+{
+  "entryWord": "kʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "amargo",
+  "definitionDialect": "es",
+  "additional_text": "(2b) radj cfr kakʼaj; kaj-kaj, kaj-ool",
+  "examples": [
+    {
+      "example_maya": "bʼaʼax kʼaj",
+      "example_spa": "cosa amarga",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ ukʼ-ul jeʼ-laʼ jach kaj",
+      "example_spa": "Esta bebida es muy amarga",
+      "dialect": null
+    }
+  ],
+  "uuid": "b256633f-f7ab-44ec-9be9-2ba42f60bf41"
+}

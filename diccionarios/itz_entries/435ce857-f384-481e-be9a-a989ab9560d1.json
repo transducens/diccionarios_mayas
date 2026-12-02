@@ -1,0 +1,29 @@
+{
+  "entryWord": "soj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "liviano, seco, ágil",
+  "definitionDialect": "Español",
+  "additional_text": "radj cfr sosoj",
+  "examples": [
+    {
+      "example_maya": "Aʼ kuch-ej jach soj",
+      "example_spa": "La carga es muy liviano",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ cheʼ-ej jach soj, toj tikin",
+      "example_spa": "El palo está liviano, está bien seco",
+      "dialect": null
+    },
+    {
+      "example_maya": "aj-soj ik",
+      "example_spa": "el chile seco",
+      "dialect": null
+    }
+  ],
+  "uuid": "435ce857-f384-481e-be9a-a989ab9560d1"
+}

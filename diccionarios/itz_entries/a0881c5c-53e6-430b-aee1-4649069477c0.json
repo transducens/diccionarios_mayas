@@ -1,0 +1,29 @@
+{
+  "entryWord": "jobʼ- (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cinco",
+  "definitionDialect": "",
+  "additional_text": "num var joʼ- (2) cfr joʼ- (2), jobʼ-pʼeel, jojobʼ-tuul, joʼ-lajun, joʼ-pʼeel sin siinkoj (1a)",
+  "examples": [
+    {
+      "example_maya": "jobʼ=pak",
+      "example_spa": "cinco veces",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kaʼaj ti tal ich(-il) job-pʼeel kin",
+      "example_spa": "Voy a venir dentro de cinco días (19932/363)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ich job-pʼeel kin im-bel",
+      "example_spa": "Dentro de cinco días me voy (19932/367)",
+      "dialect": null
+    }
+  ],
+  "uuid": "a0881c5c-53e6-430b-aee1-4649069477c0"
+}

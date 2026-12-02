@@ -1,0 +1,29 @@
+{
+  "entryWord": "taabʼ (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cordón, cuerda",
+  "definitionDialect": "es",
+  "additional_text": "nla cfr taabʼ sotʼotʼ ff",
+  "examples": [
+    {
+      "example_maya": "u-taabʼ u-pik",
+      "example_spa": "cordón de su nagua",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-taabʼ u-wex",
+      "example_spa": "cordón de su pantalón, calzoncillo cord of his pants, underpants",
+      "dialect": null
+    },
+    {
+      "example_maya": "aʼ taabʼ tuʼux kʼäx-aʼan(-il) aʼ kʼekʼen-ej",
+      "example_spa": "el cordón donde está amarrado el coche",
+      "dialect": null
+    }
+  ],
+  "uuid": "e78bb76c-7991-4131-a13b-c5c6461113f5"
+}

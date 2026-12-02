@@ -1,0 +1,24 @@
+{
+  "entryWord": "juʼ (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cintura",
+  "definitionDialect": "general",
+  "additional_text": "nla (1992149) (19927/2322) cfr bakel juʼ",
+  "examples": [
+    {
+      "example_maya": "kaʼt-u-mäch-aj t-u-juʼ",
+      "example_spa": "lo agarró de la cintura",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-juʼ ix-chʼup-ej jep-aʼan et-el u-käx=näkʼ",
+      "example_spa": "La cintura de la mujer está apretada con el cincho",
+      "dialect": null
+    }
+  ],
+  "uuid": "6ffd8ac2-9cb4-479d-8334-df2cecc1df7c"
+}

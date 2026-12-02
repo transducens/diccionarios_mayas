@@ -1,0 +1,24 @@
+{
+  "entryWord": "yeʼyeʼ-loxtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "amenazar con pegarle",
+  "definitionDialect": "",
+  "additional_text": "cptvt (ap[redup] & T) (19911437-38) rz LOX (1) cfr loxik; yeʼ-loxtik",
+  "examples": [
+    {
+      "example_maya": "yeʼ-yeʼ=lox-t-ej!",
+      "example_spa": "¡Amenaza con pegarlo!",
+      "dialect": null
+    },
+    {
+      "example_maya": "in-ten-ej bʼel in-kaʼaj in-yeʼ-yeʼ=lox-t-ej y-okʼ u-tal uy-alkäʼ-t-een",
+      "example_spa": "yo voy a amenazar con pegarle para que venga a corretearme",
+      "dialect": null
+    }
+  ],
+  "uuid": "df925c48-43b9-41ae-a50d-a8e1974f6479"
+}

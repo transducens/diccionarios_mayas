@@ -1,0 +1,44 @@
+{
+  "entryWord": "tzʼok (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "fin, terminación, último, tope",
+  "definitionDialect": "general",
+  "additional_text": "nla (199122197-98) (199122218-21) cfr tutzʼok sins fin (1a), xul (1b)",
+  "examples": [
+    {
+      "example_maya": "u-tzʼok jaabʼ",
+      "example_spa": "fin de año",
+      "dialect": null
+    },
+    {
+      "example_maya": "t-u-tzʼok aʼ bʼej-ej",
+      "example_spa": "al fin del camino",
+      "dialect": null
+    },
+    {
+      "example_maya": "maʼan u-tzʼok",
+      "example_spa": "no tiene fin",
+      "dialect": null
+    },
+    {
+      "example_maya": "Sam-al u-tzʼok kʼin in-meyaj t-u-men ya joʼm-ij",
+      "example_spa": "Mañana es el último día de mi trabajo porque ya se terminó",
+      "dialect": null
+    },
+    {
+      "example_maya": "I yan u-meyaj-bʼ-äl ʼaastaj u-jokʼ-ol u-tzʼok aʼ kintal-ej",
+      "example_spa": "Y se tiene que trabajar hasta que salga el último quintal",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tulakal u-tzʼok aʼ kʼin, k-u-joʼm-ol aʼ meesej, k-u-kʼoch-ol ix-chʼup, u-chʼaaʼ u-ta=kʼin",
+      "example_spa": "Todos los fines de mes, llega la mujer a recoger su dinero",
+      "dialect": null
+    }
+  ],
+  "uuid": "54c50f34-07ab-41b5-9495-6d3d2d74a4cb"
+}

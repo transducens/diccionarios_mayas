@@ -1,0 +1,24 @@
+{
+  "entryWord": "noj-kʼin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "día de fiesta, día grande",
+  "definitionDialect": "",
+  "additional_text": "cptn2dii (adj & n1) Generalmente sin clasificador nominal cfr nojoch-kʼin sins ajʼal-kʼinal, man-kʼinal",
+  "examples": [
+    {
+      "example_maya": "Bʼa-laj noj=kʼin",
+      "example_spa": "Ahora es día grande, día de fiesta (19932/227)",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-aʼ noj=kʼin-ej, kim-ij yaabʼ mak",
+      "example_spa": "En la fiesta murieron bastantes hombres (19932/228)",
+      "dialect": null
+    }
+  ],
+  "uuid": "7dff6d14-448f-4bf1-b751-fda94ad02856"
+}

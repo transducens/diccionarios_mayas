@@ -1,0 +1,29 @@
+{
+  "entryWord": "kʼojaʼan (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "enfermo",
+  "definitionDialect": "Spanish",
+  "additional_text": "part1 (adj) (1991115) (19808/316) ʼadj(redup) cfr kʼojaʼankil; kʼäs kʼojaʼan, kʼojaʼan-kʼojaʼan, tʼon-tʼon kʼojaʼan",
+  "examples": [
+    {
+      "example_maya": "jach kʼoj-aʼan",
+      "example_spa": "está muy enfermo",
+      "dialect": null
+    },
+    {
+      "example_maya": "t-u-men yan jun=tuul im-paal kʼoj-aʼan",
+      "example_spa": "porque tengo un hijo enfermo",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-täkaʼ-t-aj-ech tiïj aw-il-ik-en kʼoj-aʼan-en",
+      "example_spa": "Te mandó para que me veas enfermo",
+      "dialect": null
+    }
+  ],
+  "uuid": "7039a3a1-a819-4976-8986-3431d13317dc"
+}

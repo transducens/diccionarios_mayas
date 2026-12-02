@@ -1,0 +1,34 @@
+{
+  "entryWord": "ajchaakil-jaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tempestad",
+  "definitionDialect": "",
+  "additional_text": "cptn2ai (adj4a & n1) (19912052-53) (19912131) (19799/115l) rcs CHAAK (1), JAʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tal aj-chaak-il=jaʼ",
+      "example_spa": "Está viniendo la tempestad",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ya k-u-lubʼ-ul aʼ yax jaʼ-ooʼ aj-chaak-i(l)=jaʼ-00ʼ-ej",
+      "example_spa": "Ya caen las primeras lluvias, las lluvias con truenos",
+      "dialect": null
+    },
+    {
+      "example_maya": "I k-u-tal nuk-uch aj-chaak-i(l)=jaʼ",
+      "example_spa": "Y vienen fuertes lluvias con truenos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Lubʼ-i(j) ten jum=pʼel aj-chaak-i(l)-jaʼ",
+      "example_spa": "Me cayó un aguacero con truenos",
+      "dialect": null
+    }
+  ],
+  "uuid": "a8f5ed99-d8e7-44a6-9ffd-ed35ffe88651"
+}

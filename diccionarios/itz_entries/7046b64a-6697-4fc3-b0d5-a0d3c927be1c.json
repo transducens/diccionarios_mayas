@@ -1,0 +1,29 @@
+{
+  "entryWord": "tzoʼotz (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pelo",
+  "definitionDialect": "general",
+  "additional_text": "n4 Generalmente no pegado al cuerpo, no poseído cfr tzoʼotzel; ajsäk-tzoʼotz, ajtzoʼotz-niʼ, tzoʼotz-niʼ",
+  "examples": [
+    {
+      "example_maya": "Yan tzoʼotz ich in-jan-al",
+      "example_spa": "Hay pelo adentro de mi comida",
+      "dialect": null
+    },
+    {
+      "example_maya": "choom tzoʼotz",
+      "example_spa": "amarre, puño de cabello",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-kʼew-el-al aʼ bʼalum-ej jach letzʼ-kʼ-etak t-u-men tan-u-jokʼ-ol u-tuʼum-bʼen tzoʼotz(-el)",
+      "example_spa": "La piel del tigre está muy brillosa porque le está saliendo pelo nuevo",
+      "dialect": null
+    }
+  ],
+  "uuid": "7046b64a-6697-4fc3-b0d5-a0d3c927be1c"
+}

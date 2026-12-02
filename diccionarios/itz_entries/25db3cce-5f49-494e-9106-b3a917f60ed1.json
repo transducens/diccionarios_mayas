@@ -1,0 +1,24 @@
+{
+  "entryWord": "kaʼ-lakʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mancornados, dos juntos, dos pegados, una pareja",
+  "definitionDialect": "es",
+  "additional_text": "cptadj, cptnum (num & cln) rz KA- (2) sin ka-lot",
+  "examples": [
+    {
+      "example_maya": "Yan ten (aj-)kaʼ=lakʼ wakax",
+      "example_spa": "Tengo una yunta de bueyes",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-jeʼ aʼ tzimin-ej kaʼ=lakʼ",
+      "example_spa": "Los testículos del caballo son dos juntos",
+      "dialect": null
+    }
+  ],
+  "uuid": "25db3cce-5f49-494e-9106-b3a917f60ed1"
+}

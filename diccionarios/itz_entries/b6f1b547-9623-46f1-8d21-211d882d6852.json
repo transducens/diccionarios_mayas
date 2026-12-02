@@ -1,0 +1,19 @@
+{
+  "entryWord": "näkʼ witz",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "falda del cerro, pie de cerro",
+  "definitionDialect": "general",
+  "additional_text": "frnposd (n1b of n1) (19911811-12)",
+  "examples": [
+    {
+      "example_maya": "t-u-näkʼ aʼ witz-ooʼ-ej yan, nuk-uch chʼeʼem",
+      "example_spa": "en el pie de los cerros hay unas grandes cuevas",
+      "dialect": null
+    }
+  ],
+  "uuid": "b6f1b547-9623-46f1-8d21-211d882d6852"
+}

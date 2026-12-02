@@ -1,0 +1,39 @@
+{
+  "entryWord": "tech (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tú, te, usted, a usted",
+  "definitionDialect": "",
+  "additional_text": "pro (2SGprol) (19911258) (19806/131a) (19806/ 1544) (19807/951) cfr intech",
+  "examples": [
+    {
+      "example_maya": "Bʼaʼax=ʼu-kaʼaj in-tech tan-a-pʼät-ik a-tat?",
+      "example_spa": "¿Por qué estás tú dejando a tu padre?",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-tech noj-och winik?",
+      "example_spa": "¿Tú eres un hombre grande?",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-tech-ej maʼ bʼin-eech",
+      "example_spa": "Tú no fuiste",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-käx-t-ik-ech teʼ-loj i in-tech-ej jeʼ-laʼ-ech-ej",
+      "example_spa": "Te estoy buscando allí y tú, aquí estás",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tech k-a(-bʼel-a)-tal-es aʼ bʼäkʼ-ej",
+      "example_spa": "Tú vas a traer la carne",
+      "dialect": null
+    }
+  ],
+  "uuid": "7b1ea801-57af-4aa5-981e-afa331ecba29"
+}

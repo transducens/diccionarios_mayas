@@ -1,0 +1,29 @@
+{
+  "entryWord": "keʼen (la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estar al presente, estar presente en, anda",
+  "definitionDialect": "",
+  "additional_text": "adj No ocurre en construcciones de enfoque locativo",
+  "examples": [
+    {
+      "example_maya": "Aʼtaʼ=kin jeʼ-loʼk-u-kʼubʼ-ik aʼ ʼayikʼal t-uy-ätan aʼ winik keʼen ich kʼaax-ej, (u-)kʼabʼaʼ-ej, menswalidʼadʼ",
+      "example_spa": "El dinero ese que entrega el rico a la esposa del hombre que está en la montaña, se llama “mensualidad” (199122213-17)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tuʼux keʼen-ech ke maʼ inw-il-a-ech?",
+      "example_spa": "¿Dónde estabas que no te había visto? (19807/1017d)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Keʼen ti Peten",
+      "example_spa": "Anda en Flores (19807/1126a)",
+      "dialect": null
+    }
+  ],
+  "uuid": "a0c52e4c-4e48-4410-9481-571c614eb3cd"
+}

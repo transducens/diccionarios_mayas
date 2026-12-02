@@ -1,0 +1,19 @@
+{
+  "entryWord": "ʼiskiyeerdʼaj",
+  "entryWordDialect": "1a",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "izquierda",
+  "definitionDialect": "general",
+  "additional_text": "adj",
+  "examples": [
+    {
+      "example_maya": "t-u u-kʼabʼ ʼiskiyeerdʼaj",
+      "example_spa": "en su mano izquierda",
+      "dialect": null
+    }
+  ],
+  "uuid": "db2be605-b583-45c9-8165-9fc301d03060"
+}

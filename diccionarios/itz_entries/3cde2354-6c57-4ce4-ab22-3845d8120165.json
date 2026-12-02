@@ -1,0 +1,24 @@
+{
+  "entryWord": "jekʼpaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "romperse",
+  "definitionDialect": "es",
+  "additional_text": "pas2 (19926/1130) Sujeto inanimado",
+  "examples": [
+    {
+      "example_maya": "Tan-u-jek-p-aJ-al aʼnaj-ej",
+      "example_spa": "Están rompiendo la casa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ okom-ej tan-u-jek-p-aJ-al et-el (/men) aʼ kin-ej",
+      "example_spa": "El horcón está partiéndose con (/por) el sol",
+      "dialect": null
+    }
+  ],
+  "uuid": "3cde2354-6c57-4ce4-ab22-3845d8120165"
+}

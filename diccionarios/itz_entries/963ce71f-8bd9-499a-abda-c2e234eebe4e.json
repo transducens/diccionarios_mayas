@@ -1,0 +1,29 @@
+{
+  "entryWord": "jelik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cambiarlo",
+  "definitionDialect": "",
+  "additional_text": "vtr rz JEL (1) cfr jelsik, jelbesik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-jel-ik u-kukʼum-al aʼ chìichʼ-oo-ej",
+      "example_spa": "Están cambiando de plumas los pájaros",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kaaj in-jel-eʼ",
+      "example_spa": "Lo voy a cambiar",
+      "dialect": null
+    },
+    {
+      "example_maya": "Koch-ooʼ u-jel-e-en-ooʼ",
+      "example_spa": "Llegaron a relevarme",
+      "dialect": null
+    }
+  ],
+  "uuid": "963ce71f-8bd9-499a-abda-c2e234eebe4e"
+}

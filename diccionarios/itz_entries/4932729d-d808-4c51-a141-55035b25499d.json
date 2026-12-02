@@ -1,0 +1,19 @@
+{
+  "entryWord": "kaachoj (1a)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cacho, cuerno, cuerno de vaca, tarro",
+  "definitionDialect": "Español",
+  "additional_text": "nla (19808/622) cfr bak (1a)",
+  "examples": [
+    {
+      "example_maya": "In-ten xan in-kin-sä-m-aj jun=tuul keej noj-och i jeʼ-laʼ u-kaachoj-ej",
+      "example_spa": "Yo también he matado un venado grande y aquí están los cuernos",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "4932729d-d808-4c51-a141-55035b25499d"
+}

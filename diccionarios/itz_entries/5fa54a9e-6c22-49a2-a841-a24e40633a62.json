@@ -1,0 +1,19 @@
+{
+  "entryWord": "jukaʼankil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ya acostado, ya botado, ya echado",
+  "definitionDialect": "general",
+  "additional_text": "partlc",
+  "examples": [
+    {
+      "example_maya": "Aʼ wakax-ej kim-en Juk-aʼan-k-il kaʼkʼoch-een wayej",
+      "example_spa": "La vaca está muerta Ya estaba echada aquí cuando yo llegué",
+      "dialect": null
+    }
+  ],
+  "uuid": "5fa54a9e-6c22-49a2-a841-a24e40633a62"
+}

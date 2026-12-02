@@ -1,0 +1,29 @@
+{
+  "entryWord": "konol (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "venta, negocio",
+  "definitionDialect": "es",
+  "additional_text": "nva4c cfr konbʼol",
+  "examples": [
+    {
+      "example_maya": "Ix-Mariiya(j) t-u-tz-aj yaab u-kon-ol i aʼ otzil-ej bìn-ij kas-il tiij",
+      "example_spa": "María puso mucha venta y le fue muy mal a la pobre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼt-u-kon-aj mix=bʼaʼal",
+      "example_spa": "No vendió nada",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ti kaj-ej yan yaabʼ kon-ol",
+      "example_spa": "En el pueblo hay mucha venta",
+      "dialect": "(1979.10/16.3)"
+    }
+  ],
+  "uuid": "b00a76ef-563c-45ef-967c-fe794f03a7bb"
+}

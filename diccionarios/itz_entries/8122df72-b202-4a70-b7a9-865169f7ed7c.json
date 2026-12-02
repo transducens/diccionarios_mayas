@@ -1,0 +1,19 @@
+{
+  "entryWord": "jaran-chʼaak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cortar por mitad, mal cortar",
+  "definitionDialect": "",
+  "additional_text": "cptap (X & ap) Esp de chapeo de sitios rz CHÄK (1) cfr jaran-chʼak",
+  "examples": [
+    {
+      "example_maya": "Tan-u-jaran-chʼaak",
+      "example_spa": "Está cortando por mitad (mal trabajo)",
+      "dialect": null
+    }
+  ],
+  "uuid": "8122df72-b202-4a70-b7a9-865169f7ed7c"
+}

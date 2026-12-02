@@ -1,0 +1,19 @@
+{
+  "entryWord": "koom uyool",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estar triste (lit, está corto su aliento)",
+  "definitionDialect": "Spanish",
+  "additional_text": "frest (adj nlb) rz OOL (1)",
+  "examples": [
+    {
+      "example_maya": "Bʼaʼax u-kaaj jach koom aw-ool?",
+      "example_spa": "¿Por qué estás tan triste?",
+      "dialect": null
+    }
+  ],
+  "uuid": "39c387e4-3b04-4a1f-b75d-b8ea160bc781"
+}

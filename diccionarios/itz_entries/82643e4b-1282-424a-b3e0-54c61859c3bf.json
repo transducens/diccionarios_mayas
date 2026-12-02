@@ -1,0 +1,29 @@
+{
+  "entryWord": "tuʼux",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "donde",
+  "definitionDialect": "es",
+  "additional_text": "(1b) rel (1991136) (1992250-52) (19927/262) cfr jeʼtuʼuxakej, mix-tuʼux, wa-tuʼux, yan tuʼux",
+  "examples": [
+    {
+      "example_maya": "t-u-men aʼ naj tuʼux, käj-aʼan-il-ej jach chok-oj",
+      "example_spa": "porque la casa donde vive es muy caliente",
+      "dialect": null
+    },
+    {
+      "example_maya": "inw-ojel-t-ik, tuʼux (u-)jol-il tak aʼ naj, tuʼux pat-al in-jokʼ-ol i tuʼux pat-al inw-ok-ol",
+      "example_spa": "yo puedo saber donde están las puertas, donde puedo salir y donde puedo entrar",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik-ej chäk=moch-eʼen wabʼin tuʼux tal-ij ich aʼ kʼin-ej",
+      "example_spa": "El hombre llegó bien colorado de donde vino, bajo el sol",
+      "dialect": null
+    }
+  ],
+  "uuid": "82643e4b-1282-424a-b3e0-54c61859c3bf"
+}

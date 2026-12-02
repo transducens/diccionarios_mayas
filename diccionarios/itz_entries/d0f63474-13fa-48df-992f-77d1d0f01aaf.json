@@ -1,0 +1,24 @@
+{
+  "entryWord": "kinsäj-ʼajkax",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "matar gallina",
+  "definitionDialect": "general",
+  "additional_text": "cptap (ap2 & n2) (197912/14a) (19807/2414b) rcs KIM (1), KAX (1) cfr kinsaj (a), kinsäj-kax, kinsäj-ixkax",
+  "examples": [
+    {
+      "example_maya": "T-inw-il-ik a-kin-s-ä(j)=ʼaj-kax",
+      "example_spa": "Estoy viendo que matas la gallina",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-in-kin-s-ä(j)=(aj-)kax",
+      "example_spa": "Estoy matando gallina",
+      "dialect": null
+    }
+  ],
+  "uuid": "d0f63474-13fa-48df-992f-77d1d0f01aaf"
+}

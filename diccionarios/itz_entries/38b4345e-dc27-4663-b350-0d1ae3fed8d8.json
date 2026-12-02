@@ -1,0 +1,19 @@
+{
+  "entryWord": "wejpaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "regarse",
+  "definitionDialect": "es",
+  "additional_text": "pas2",
+  "examples": [
+    {
+      "example_maya": "wej-p-aj-ij aʼ jaʼ-ej",
+      "example_spa": "se regó el agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "38b4345e-dc27-4663-b350-0d1ae3fed8d8"
+}

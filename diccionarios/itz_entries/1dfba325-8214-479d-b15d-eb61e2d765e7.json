@@ -1,0 +1,19 @@
+{
+  "entryWord": "teleefonoj (1a)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "teléfono",
+  "definitionDialect": "Español",
+  "additional_text": "nla (19927/ 2310)",
+  "examples": [
+    {
+      "example_maya": "Aʼ teleefonoj pech-aʼan y-okʼ aʼ meesaj-ej",
+      "example_spa": "El teléfono está puesto sobre la mesa",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "1dfba325-8214-479d-b15d-eb61e2d765e7"
+}

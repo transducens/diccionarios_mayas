@@ -1,0 +1,19 @@
+{
+  "entryWord": "tan-",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aspecto durativo (segunda persona)",
+  "definitionDialect": "Español",
+  "additional_text": "(b) 2A/DUR tan-a > tan rz TAAN (1) cfr a- (1a)",
+  "examples": [
+    {
+      "example_maya": "In-tech tan-xok",
+      "example_spa": "Tú estás leyendo (19932/988c)",
+      "dialect": null
+    }
+  ],
+  "uuid": "093b4ae5-ecd5-43c4-ae95-e7f29871137a"
+}

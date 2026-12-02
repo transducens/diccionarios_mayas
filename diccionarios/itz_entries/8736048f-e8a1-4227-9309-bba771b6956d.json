@@ -1,0 +1,24 @@
+{
+  "entryWord": "ajtʼuʼul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "conejo Más común con aj-",
+  "definitionDialect": "general",
+  "additional_text": "n2di Sylvilagus floridanus, S brasiliensis atr, se (19911417) (19927/239) rz TʼUʼUL (1) cfr ixtʼuʼul; ajton tʼuʼul, ajxibʼal tʼuʼul, ixnuk tʼuʼul",
+  "examples": [
+    {
+      "example_maya": "Aʼ ʼoch-ej mas yan bʼin u-mukʼ ke aj- Tʼuʼul-ej",
+      "example_spa": "El zorro, dicen que tiene mas fuerza que el Señor Conejo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-tʼuʼul-ej kʼäl-aʼan ich kajon",
+      "example_spa": "El conejo está encerrado adentro del cajón",
+      "dialect": null
+    }
+  ],
+  "uuid": "8736048f-e8a1-4227-9309-bba771b6956d"
+}

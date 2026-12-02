@@ -1,0 +1,19 @@
+{
+  "entryWord": "tokʼik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sangrarlo, punzarlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr cfr tokʼ-yajtik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tokʼ-ik u-pol ix-chʼup-ej",
+      "example_spa": "Está sangrando la cabeza de la mujer",
+      "dialect": null
+    }
+  ],
+  "uuid": "9e8735e2-3d6b-4b19-be80-abf0e2c4f61c"
+}

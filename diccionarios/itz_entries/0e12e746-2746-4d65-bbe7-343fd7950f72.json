@@ -1,0 +1,29 @@
+{
+  "entryWord": "kooch (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ancho",
+  "definitionDialect": "",
+  "additional_text": "radj cfr kokooch; kooch-kooch",
+  "examples": [
+    {
+      "example_maya": "Aʼbʼej-ej jach kooch",
+      "example_spa": "El camino es muy ancho",
+      "dialect": null
+    },
+    {
+      "example_maya": "I aʼ chʼeʼem-ej, bʼel in-k(aʼa)-im-bet-ej kooch aʼ jol tuʼux k-u-bʼel ti ok-ol-ej i nuutʼ pach-il",
+      "example_spa": "Y la cueva, voy hacer ancha la boca donde va a entrar, y angosto atrás (19911428-31)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ ʼak-tun-ej sas-il u-jol, chik-aʼan kooch ich-il",
+      "example_spa": "La cueva, está clara su entrada, se ve ancho adentro (19911566-68)",
+      "dialect": null
+    }
+  ],
+  "uuid": "0e12e746-2746-4d65-bbe7-343fd7950f72"
+}

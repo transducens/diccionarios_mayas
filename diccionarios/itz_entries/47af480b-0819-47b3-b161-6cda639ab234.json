@@ -1,0 +1,39 @@
+{
+  "entryWord": "satäl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "perderse, desaparecer, extraviarse",
+  "definitionDialect": "",
+  "additional_text": "vi (197910/164) (19927/1311) rz SÄT (1) cfr satkʼaJal; satäl tiʼij",
+  "examples": [
+    {
+      "example_maya": "Sat-ij ten in-takʼin",
+      "example_spa": "Se perdió mi dinero",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ti kaj-ej sat-ij jun=tuul paal",
+      "example_spa": "En el pueblo se perdió un niño",
+      "dialect": null
+    },
+    {
+      "example_maya": "I aʼ mak k-u-man ich kʼaax-ej uy-ojel aʼ-loʼ-ej, maʼ tan-u-sat-äl",
+      "example_spa": "Y la persona que anda en la montaña que saben eso (como indican los bejucos) no se pierde",
+      "dialect": null
+    },
+    {
+      "example_maya": "Sat-ij in-tzimin-ooʼ",
+      "example_spa": "Se perdieron mis bestias",
+      "dialect": null
+    },
+    {
+      "example_maya": "Sat-ooʼ u-tzimin-ooʼ-ej",
+      "example_spa": "Se les perdieron sus bestias",
+      "dialect": null
+    }
+  ],
+  "uuid": "47af480b-0819-47b3-b161-6cda639ab234"
+}

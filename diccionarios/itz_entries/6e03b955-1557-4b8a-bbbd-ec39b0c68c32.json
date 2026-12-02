@@ -1,0 +1,19 @@
+{
+  "entryWord": "cham-bʼel-cham-bʼel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "poco a poco, muy despacio",
+  "definitionDialect": "",
+  "additional_text": "cptadv (cptadv & cptadv) rz CHAN (1) cfr chan-cham-bʼel, chin-cham-bʼel",
+  "examples": [
+    {
+      "example_maya": "Koʼon cham=bʼel=cham=bʼel!",
+      "example_spa": "¡Venga muy despacio!",
+      "dialect": null
+    }
+  ],
+  "uuid": "6e03b955-1557-4b8a-bbbd-ec39b0c68c32"
+}

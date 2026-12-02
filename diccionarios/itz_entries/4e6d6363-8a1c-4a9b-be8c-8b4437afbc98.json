@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼaʼax ukaʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": "(b)",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "porqué",
+  "definitionDialect": "",
+  "additional_text": "fr pro rel (interpro aux) (19799/115de) rz KAʼAJ (1) cfr maʼan bʼaʼax ukaʼaj",
+  "examples": [
+    {
+      "example_maya": "Maʼ inw-ojel bʼaʼax u-kaʼaj maʼ t-u-chʼaʼ-aj-ooʼ in-jookʼ",
+      "example_spa": "No se porqué no agarraron mi anzuelo",
+      "dialect": null
+    }
+  ],
+  "uuid": "4e6d6363-8a1c-4a9b-be8c-8b4437afbc98"
+}

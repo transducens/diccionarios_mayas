@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼoʼoksik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "terminarse, suicidarse",
+  "definitionDialect": "general",
+  "additional_text": "vr",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej tan-u-bʼul-ik u-niʼ Tan-u-tzʼoʼok-s-ik u-bʼaj",
+      "example_spa": "El hombre se está ahogando Está terminándose",
+      "dialect": null
+    }
+  ],
+  "uuid": "6ffdea49-e37e-4846-9f95-2a46dfc6c301"
+}

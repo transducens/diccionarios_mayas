@@ -1,0 +1,24 @@
+{
+  "entryWord": "tuny-",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aspecto durativo (tercera pesona)",
+  "definitionDialect": "Español",
+  "additional_text": "DUR/3A taan-uy > tuny (op) Forma prevocálica rz TAAN (1) cfr tan- (a), tun- (1), u- (a)",
+  "examples": [
+    {
+      "example_maya": "Tuny-il-ik aʼ pekʼ-ej",
+      "example_spa": "Está mirando al perro",
+      "dialect": null
+    },
+    {
+      "example_maya": "t-u-men uy-ojel ke laʼaytiʼ u-siʼp-il t-u-jaj-il aʼ tuny-aal-bʼ-ä(l) tiʼij-ej",
+      "example_spa": "porque sabe que es su delito, es verdad lo que le estaban diciendo a él (199115114-16)",
+      "dialect": null
+    }
+  ],
+  "uuid": "4edfcc2d-1fae-4fd4-852b-5aa0eba0550c"
+}

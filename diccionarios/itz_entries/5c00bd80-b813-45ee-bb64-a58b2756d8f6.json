@@ -1,0 +1,29 @@
+{
+  "entryWord": "moliinoj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "molino",
+  "definitionDialect": "",
+  "additional_text": "nla (19912085) (19927/2286) (19927/2287)",
+  "examples": [
+    {
+      "example_maya": "k-u-juchʼ-bʼ-ul, et-e(l) moliinoj",
+      "example_spa": "se muele con molino",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan säkan ich aʼ moliinoj-ej",
+      "example_spa": "Hay masa adentro del molino",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ säkan-ej pix-aʼan ich aʼ moliinoj-ej",
+      "example_spa": "La masa está tapada adentro del molino",
+      "dialect": null
+    }
+  ],
+  "uuid": "5c00bd80-b813-45ee-bb64-a58b2756d8f6"
+}

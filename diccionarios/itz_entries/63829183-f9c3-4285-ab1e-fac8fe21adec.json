@@ -1,0 +1,19 @@
+{
+  "entryWord": "tʼup (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hijo menor",
+  "definitionDialect": "es",
+  "additional_text": "nla cfr tʼupil upaal",
+  "examples": [
+    {
+      "example_maya": "Yan ʼox=tuul im-paal Aʼ tʼup-ej aʼ jach kuy-ej",
+      "example_spa": "Tengo tres hijos El menor es el más travieso",
+      "dialect": null
+    }
+  ],
+  "uuid": "63829183-f9c3-4285-ab1e-fac8fe21adec"
+}

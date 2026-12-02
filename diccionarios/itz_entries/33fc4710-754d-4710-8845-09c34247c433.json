@@ -1,0 +1,24 @@
+{
+  "entryWord": "kin-kʼabʼaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cumpleaños",
+  "definitionDialect": "",
+  "additional_text": "cptnla (n1 & n1) cfr kin ukʼaba",
+  "examples": [
+    {
+      "example_maya": "Aʼkin=kʼabaʼ-ej men-b-ij jach yutzil",
+      "example_spa": "El cumpleaños lo celebraron muy bonito",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-kin-il aʼ kin=kʼabʼa-ej, yaabʼ jan-al tza-b-ij",
+      "example_spa": "El día de cumpleaños, mucha comida dieron",
+      "dialect": null
+    }
+  ],
+  "uuid": "33fc4710-754d-4710-8845-09c34247c433"
+}

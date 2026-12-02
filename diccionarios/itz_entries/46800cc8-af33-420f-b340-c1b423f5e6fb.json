@@ -1,0 +1,24 @@
+{
+  "entryWord": "koop (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "enrollo, rollo",
+  "definitionDialect": "Spanish",
+  "additional_text": "nva4 rz KOP (1) cfr kop (1b) sins kootzʼ (1a), rooyoj (1a)",
+  "examples": [
+    {
+      "example_maya": "U-koop aʼ winik-ej maʼ kiʼ",
+      "example_spa": "El enrollo del hombre no sirve",
+      "dialect": null
+    },
+    {
+      "example_maya": "Man-es ten aʼ koop-ej",
+      "example_spa": "Pásame el rollo",
+      "dialect": null
+    }
+  ],
+  "uuid": "46800cc8-af33-420f-b340-c1b423f5e6fb"
+}

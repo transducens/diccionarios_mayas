@@ -1,0 +1,24 @@
+{
+  "entryWord": "ʼeʼ-cheʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "treparlo, subirlo (con escalas)",
+  "definitionDialect": "general",
+  "additional_text": "cptvt (X & n1) rcs Eʼ- (3), CHEʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-eʼ=cheʼ-t-ik aʼ witz-ej",
+      "example_spa": "Está subiendo el cerro con escalones",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-eʼ=cheʼ-t-ik aʼ naj-ej et-el u-eʼ=cheʼ",
+      "example_spa": "Está subiendo a la casa con su escalera",
+      "dialect": null
+    }
+  ],
+  "uuid": "7db2567f-946c-42fb-9f16-c0956879c522"
+}

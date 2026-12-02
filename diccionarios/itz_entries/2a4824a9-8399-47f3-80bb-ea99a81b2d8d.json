@@ -1,0 +1,19 @@
+{
+  "entryWord": "maʼantal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "terminarse, escasearse",
+  "definitionDialect": "",
+  "additional_text": "vinco ʼcaus2 rcs MAʼ (1), YAAN (1) sin joʼmol",
+  "examples": [
+    {
+      "example_maya": "Tan-u-maʼan-tal in-meyaj",
+      "example_spa": "Se me está terminando mi trabajo",
+      "dialect": null
+    }
+  ],
+  "uuid": "2a4824a9-8399-47f3-80bb-ea99a81b2d8d"
+}

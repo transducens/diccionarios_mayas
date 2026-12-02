@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼipil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "torcerse",
+  "definitionDialect": "general",
+  "additional_text": "vi ʼvi(celer)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tzʼip-il aʼ kʼuch-ej",
+      "example_spa": "El hilo está torciéndose",
+      "dialect": null
+    }
+  ],
+  "uuid": "c9c533ea-a0ec-4f20-9669-6f24a0b24d4b"
+}

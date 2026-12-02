@@ -1,0 +1,24 @@
+{
+  "entryWord": "kʼaskuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "malformarlo, hacerlo mal, dejarlo mal, dejarlo feo, enchuecarlo, desarreglarlo, descomponerlo",
+  "definitionDialect": "",
+  "additional_text": "caus1 rz KAS (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-in-bʼon-ik jum=pʼe juum i jun=tuul paal t-u-kʼas-kun-t-a(j) ten",
+      "example_spa": "Estaba pintando un papel y un patojo me lo descompuso",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ yax=kin-ej k-u-kas-kun-t-ik, k-u-tikin-kun-t-es-ik",
+      "example_spa": "El verano lo descompone, lo seca (199124165-66)",
+      "dialect": null
+    }
+  ],
+  "uuid": "5af8d22a-f862-4af3-b276-8e27d073c8cc"
+}

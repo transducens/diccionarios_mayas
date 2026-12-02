@@ -1,0 +1,29 @@
+{
+  "entryWord": "okol kʼin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "atardecer, entrar la noche, (como a las siete)",
+  "definitionDialect": "es",
+  "additional_text": "frvi (vi n1) (19932/2226) rz OK (4) sins bʼel kʼin, lubʼul kʼin, tzʼamäl kʼin",
+  "examples": [
+    {
+      "example_maya": "Tan-uy-ok-ol kʼin",
+      "example_spa": "Está entrando la noche",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tantoj uy-ok-ol kʼin",
+      "example_spa": "Acaba de anochecer, entrar el sol",
+      "dialect": null
+    },
+    {
+      "example_maya": "Koʼox, ya ok-ij aʼ kʼin-ej",
+      "example_spa": "Vamos, ya se fue el sol",
+      "dialect": null
+    }
+  ],
+  "uuid": "f5e7ec15-011b-4d96-a4cb-e2a750d689f1"
+}

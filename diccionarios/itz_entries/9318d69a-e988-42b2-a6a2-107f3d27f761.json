@@ -1,0 +1,29 @@
+{
+  "entryWord": "Maayaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Maya, idioma Maya",
+  "definitionDialect": "",
+  "additional_text": "(1b) np (1992219-21) (19922150) (19932/1755)",
+  "examples": [
+    {
+      "example_maya": "Ten-e(j) chen inw- ojel tʼan ich Maayaj iij, espanyol",
+      "example_spa": "Yo sólo, se hablar en maya y español",
+      "dialect": null
+    },
+    {
+      "example_maya": "laʼayti-ej tan-u-kän-ik, Maaya(j) Itzaj",
+      "example_spa": "él está aprendiendo Maya Itzáj",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tʼan-n-aj-een ich Maayaj",
+      "example_spa": "Hablé en Maya",
+      "dialect": null
+    }
+  ],
+  "uuid": "9318d69a-e988-42b2-a6a2-107f3d27f761"
+}

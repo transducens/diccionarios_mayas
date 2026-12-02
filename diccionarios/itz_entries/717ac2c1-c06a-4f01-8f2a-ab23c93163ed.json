@@ -1,0 +1,49 @@
+{
+  "entryWord": "alkaʼ (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "correr, galopear, trotear",
+  "definitionDialect": "Español",
+  "additional_text": "vact var alkäʼ- cfr ajʼalkaʼ, ixʼalkaʼ; alkäʼ-pach, ket-ʼalkaʼ",
+  "examples": [
+    {
+      "example_maya": "Tan-uy-alka et-el (/y-okʼ) tzimin",
+      "example_spa": "Está galopeando con (/sobre) caballo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-uy-alkaʼ aʼ jaʼ-ej",
+      "example_spa": "El agua está corriendo",
+      "dialect": null
+    },
+    {
+      "example_maya": "aʼ bʼaʼal=cheʼ-ej kaʼ jokʼ-ij uy-alkaʼ-ej",
+      "example_spa": "El animal entonces salió corriendo (19911533-34)",
+      "dialect": null
+    },
+    {
+      "example_maya": "tuʼux k-uy-alkaʼ-ej k-u-pan-t-ik",
+      "example_spa": "donde corren lo escarba (199124202-03)",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kʼaʼt-i(j) kaʼ alkaʼ-n-ak-ech",
+      "example_spa": "Quiero que corras (197912/114d)",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kaʼa(j) ti ʼalkaʼ tiʼij in-tal",
+      "example_spa": "Voy a correr para venir (19807/1741h)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan ki-bʼaʼteʼ-t-ik aʼ chem-ej y-okʼ uy-alkaʼ",
+      "example_spa": "Tenemos que remar para que corra la canoa (19926/118)",
+      "dialect": null
+    }
+  ],
+  "uuid": "717ac2c1-c06a-4f01-8f2a-ab23c93163ed"
+}

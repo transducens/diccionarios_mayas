@@ -1,0 +1,54 @@
+{
+  "entryWord": "taanil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "primero, antes, adelante de, en frente",
+  "definitionDialect": "Spanish",
+  "additional_text": "adv, prep rz TAAN (3) cfr dʼeesdʼej bʼajeʼlaʼ taanilej, manäl taanil",
+  "examples": [
+    {
+      "example_maya": "A-sebʼ-il, koʼox, yan ki-kʼoch-ol taan-il",
+      "example_spa": "Rápido, vamos, tenemos que llegar primero, en frente",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kʼoch-ij taan-il t-uy-etʼok-ooʼ",
+      "example_spa": "Llegó primero que sus compañeros",
+      "dialect": null
+    },
+    {
+      "example_maya": "Man-en taan-il!",
+      "example_spa": "¡Pase adelante, por adelante!",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-tzʼaj u-bʼaj taan-il",
+      "example_spa": "Se puso adelante",
+      "dialect": null
+    },
+    {
+      "example_maya": "Laʼaytiʼ jokʼ-ij taan-il",
+      "example_spa": "El salió en frente, adelante, primero",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-bʼel taan-il",
+      "example_spa": "Va adelante, en frente",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-Jwan-ej kim-ij taan-il ke u-tat",
+      "example_spa": "Juan murió antes de su papá",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-Jwan-ej bʼin-ij taan-il t-u-tat",
+      "example_spa": "Juan se fue adelante de su papá",
+      "dialect": null
+    }
+  ],
+  "uuid": "6930f81b-7cb1-480d-b3d0-ae33b647624a"
+}

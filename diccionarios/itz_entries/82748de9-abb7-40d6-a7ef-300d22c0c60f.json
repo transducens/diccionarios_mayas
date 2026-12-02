@@ -1,0 +1,39 @@
+{
+  "entryWord": "ich",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "adentro",
+  "definitionDialect": "es",
+  "additional_text": "(1e) prep cfr ichil; dʼeesdʼej bʼajeʼlaʼ ich bʼeeyntej, ich käm-pʼeel kʼin, ich kaʼ-pʼeel semaanaj, ich ox-pʼeel kʼin, xiʼmal ich jaʼ",
+  "examples": [
+    {
+      "example_maya": "ich naj",
+      "example_spa": "adentro de la casa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ich naj yan",
+      "example_spa": "Está adentro de la casa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ a-käx-t-ik taan=kaʼ, ich(-il) aʼ naj yan-ej",
+      "example_spa": "No lo busques afuera, adentro de la casa está",
+      "dialect": null
+    },
+    {
+      "example_maya": "ich aʼ kʼin-ooʼ jeʼ-laʼ",
+      "example_spa": "dentro de estos días (1991125)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ten-e(j) chen inw-ojel tʼan ich Maayaj iij, Espanyol",
+      "example_spa": "Yo sólo, sé hablar en maya y español (1992219-21)",
+      "dialect": null
+    }
+  ],
+  "uuid": "82748de9-abb7-40d6-a7ef-300d22c0c60f"
+}

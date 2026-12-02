@@ -1,0 +1,19 @@
+{
+  "entryWord": "tʼokaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cortado, bajado",
+  "definitionDialect": "es",
+  "additional_text": "part1 (19932/2244)",
+  "examples": [
+    {
+      "example_maya": "Uy-ich aʼ cheʼ-ooʼ-ej, ya tʼok-aʼan-il-ik kaʼ kʼoch-oʼon",
+      "example_spa": "Las frutas de los palos ya estaban bajados cuando llegamos",
+      "dialect": null
+    }
+  ],
+  "uuid": "6c1118f2-b37e-4476-b175-8876296a2832"
+}

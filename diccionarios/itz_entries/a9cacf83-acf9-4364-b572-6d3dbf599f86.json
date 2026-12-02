@@ -1,0 +1,29 @@
+{
+  "entryWord": "waj (2b)",
+  "entryWordDialect": null,
+  "altEntryWord": "wa",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "acaso",
+  "definitionDialect": "",
+  "additional_text": "inter waj > wa (op) var wa (b) cfr jaj waj",
+  "examples": [
+    {
+      "example_maya": "T-a-täka-t-aj wa(j) aʼ winik ti kaj-e?",
+      "example_spa": "¿Acaso mandaste (al fin) el hombre al pueblo? (19804/ 313a)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tak=waj-a-kin-s-ik?",
+      "example_spa": "¿Acaso tienes ganas de matarlo? (19932/2130)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan=wa(j)-aw-il-ik kaʼ bʼi-sä-b-ij?",
+      "example_spa": "¿Acaso estabas mirándolo cuando lo llevaron? (19932/2133)",
+      "dialect": null
+    }
+  ],
+  "uuid": "a9cacf83-acf9-4364-b572-6d3dbf599f86"
+}

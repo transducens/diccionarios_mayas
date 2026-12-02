@@ -1,0 +1,24 @@
+{
+  "entryWord": "jäwän-kaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "extendido, sin fin, parte limpio",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptadj (adj & n1) rz KABʼ (2) cfr -kaʼ (4) sin jon-ka",
+  "examples": [
+    {
+      "example_maya": "Aʼ naj-ej, ya jäw-än=kaʼ",
+      "example_spa": "La casa ya está toda descubierta, desocupada",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼkuuch-ej jäw-än=kaʼ",
+      "example_spa": "El lugar está limpio, descubierto",
+      "dialect": null
+    }
+  ],
+  "uuid": "3040d7d7-87aa-4cb5-8ec5-0eae26636b06"
+}

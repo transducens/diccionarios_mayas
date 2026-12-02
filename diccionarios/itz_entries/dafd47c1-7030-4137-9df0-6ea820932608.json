@@ -1,0 +1,29 @@
+{
+  "entryWord": "jakʼsik uyool",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "asustarlo, darle miedo",
+  "definitionDialect": "",
+  "additional_text": "frvt (caus1 nlb) (19806/ 1623) rz OOL (1) sin saakkuntik",
+  "examples": [
+    {
+      "example_maya": "T-a-jak-s-aj inw-ool",
+      "example_spa": "Me asusataste",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaʼax k-u-jak-s-ik aw-ool?",
+      "example_spa": "¿Qué te asusta?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ bʼalum jeʼ-loʼ(-ej) t-u-jak-s-aj inw-ool ti bʼej",
+      "example_spa": "El tigre ese me asustó en el camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "dafd47c1-7030-4137-9df0-6ea820932608"
+}

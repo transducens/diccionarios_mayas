@@ -1,0 +1,29 @@
+{
+  "entryWord": "leetzʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "lamerlo",
+  "definitionDialect": "",
+  "additional_text": "vt Vocal puede acortarse en formas con la base transitiva cfr letzʼtik",
+  "examples": [
+    {
+      "example_maya": "Aʼ pekʼ-ej tan-u-le(e)tzʼ-t-ik in-kʼabʼ",
+      "example_spa": "El perro está lamiendo mi mano",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tun-le(e)tzʼ-t-ik u-taan u-kʼabʼ, tun-letzʼ-t-ik u-meʼex",
+      "example_spa": "Está lamiendo la planta de su mano, está lamiendo su barba (19911249-50)",
+      "dialect": null
+    },
+    {
+      "example_maya": "ʼA(a)staj k-a-le(e)tzʼ- t-ik a-meʼex maxaʼ tiiyoj",
+      "example_spa": "Hasta te lames los bigotes no, tío (Dijo una viejita a un hombre admirando a una mujer indicando que quiere comerla con el deseo de sexo)",
+      "dialect": null
+    }
+  ],
+  "uuid": "f058035f-c7bd-4b6f-ada0-0a6dcf3a74b4"
+}

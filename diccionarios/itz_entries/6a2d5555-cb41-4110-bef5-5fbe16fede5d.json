@@ -1,0 +1,29 @@
+{
+  "entryWord": "tätäknak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "haciéndose de lado, trastabillándose",
+  "definitionDialect": "es",
+  "additional_text": "part4 (19932/ 2376) rz TÄK (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-bʼel tä-täk-nak",
+      "example_spa": "Se va balanceando",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik-ej tä-täk-nak waʼan-il",
+      "example_spa": "El hombre se está meciendo parado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ käl-aʼan-ej tä-täk-nak",
+      "example_spa": "El bolo está trastumbando",
+      "dialect": null
+    }
+  ],
+  "uuid": "6a2d5555-cb41-4110-bef5-5fbe16fede5d"
+}

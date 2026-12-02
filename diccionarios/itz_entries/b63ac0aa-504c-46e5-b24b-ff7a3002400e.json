@@ -1,0 +1,54 @@
+{
+  "entryWord": "jum (3a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sonido, ruido",
+  "definitionDialect": "general",
+  "additional_text": "nvalc cfr jum uniʼ (a)",
+  "examples": [
+    {
+      "example_maya": "Yutzil wabin u-jum!",
+      "example_spa": "¡Qué bonito es su sonido!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼan u-jum",
+      "example_spa": "No tiene sonido",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-jum kampaanaj",
+      "example_spa": "el sonido de campana",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kiʼ wabin u-jum u-tzaj",
+      "example_spa": "¡Qué bonito suena lo que frie!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kʼas wabin u-jum!",
+      "example_spa": "¡Qué feo es su sonido!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼan u-jum mix=bʼaʼal",
+      "example_spa": "No hay sonido de nada",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-inw-uy-ik u-jum u-tal aʼok t-in-pach-ej",
+      "example_spa": "yo estaba oyendo el sonido del paso que venía atrás de mi (1991259)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ jum-ej",
+      "example_spa": "el sonido",
+      "dialect": null
+    }
+  ],
+  "uuid": "b63ac0aa-504c-46e5-b24b-ff7a3002400e"
+}

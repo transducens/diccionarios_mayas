@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼiʼix-kʼiʼix",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "muy espinudo",
+  "definitionDialect": "",
+  "additional_text": "cptadj (redup) cfr kiix (1b)",
+  "examples": [
+    {
+      "example_maya": "Aʼ cheʼ-ej kiix=kiix",
+      "example_spa": "El palo es muy espinudo",
+      "dialect": null
+    }
+  ],
+  "uuid": "4eb4f526-f0ca-4e9c-bbaf-9e0da79c1af8"
+}

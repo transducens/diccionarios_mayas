@@ -1,0 +1,29 @@
+{
+  "entryWord": "bʼoʼolbʼol",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pagarlo",
+  "definitionDialect": "",
+  "additional_text": "pas1",
+  "examples": [
+    {
+      "example_maya": "Bʼoʼol-bʼ-ij",
+      "example_spa": "Le pagaron",
+      "dialect": null
+    },
+    {
+      "example_maya": "yan u-bʼoʼol-bʼ-ol u-meyaj ix-chʼup-ej",
+      "example_spa": "se tiene que pagar el trabajo de la mujer (199122169)",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-im-pʼis=mukʼ-t-aj im-meyaj I bʼa-laj maʼ tan-im-bʼoʼol-bʼ-ol",
+      "example_spa": "Me forcé en trabajar (más que normal) y ahora no me pagan (19933/262)",
+      "dialect": null
+    }
+  ],
+  "uuid": "63e01760-69db-4503-ab6d-972feff93c28"
+}

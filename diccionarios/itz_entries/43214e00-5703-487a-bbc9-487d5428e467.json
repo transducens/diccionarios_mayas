@@ -1,0 +1,24 @@
+{
+  "entryWord": "taan-kooch",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mitad de cantidades",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptn1, cuant (N & A) (199123132-34)",
+  "examples": [
+    {
+      "example_maya": "Peeroj, yan xan mak-ooʼ, kaasij taan=kooch-ej, katoolikoj-ooʼ",
+      "example_spa": "Pero también hay gente, casi la mitad, católicos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kim-ooʼtaan=kooch in-pekʼ-ooʼ",
+      "example_spa": "La mitad de mis perros murieron",
+      "dialect": null
+    }
+  ],
+  "uuid": "43214e00-5703-487a-bbc9-487d5428e467"
+}

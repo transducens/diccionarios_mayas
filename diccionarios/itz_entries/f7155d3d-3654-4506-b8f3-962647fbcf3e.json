@@ -1,0 +1,19 @@
+{
+  "entryWord": "jebel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "abrirlo",
+  "definitionDialect": "",
+  "additional_text": "pas1 jebʼ-b-el > jebel (op) rz JEBʼ (1) cfr jebbel",
+  "examples": [
+    {
+      "example_maya": "tan-u-jeʼ-bʼ-el",
+      "example_spa": "lo están abriendo",
+      "dialect": null
+    }
+  ],
+  "uuid": "f7155d3d-3654-4506-b8f3-962647fbcf3e"
+}

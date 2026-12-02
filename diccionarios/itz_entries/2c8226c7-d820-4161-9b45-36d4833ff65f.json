@@ -1,0 +1,19 @@
+{
+  "entryWord": "jijichkij",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "muy abundante (de fruta), muy cargado (de fruta)",
+  "definitionDialect": "Spanish",
+  "additional_text": "adj2 rz JICH (1)",
+  "examples": [
+    {
+      "example_maya": "ji-jich-kij uy-ich in-kookoj-ej",
+      "example_spa": "Muy cargado, abundante de fruta está mi mata de coco",
+      "dialect": null
+    }
+  ],
+  "uuid": "2c8226c7-d820-4161-9b45-36d4833ff65f"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "lechel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "colgarse, caer en trampa",
+  "definitionDialect": "es",
+  "additional_text": "vi cfr lechkʼaJal, lechtal",
+  "examples": [
+    {
+      "example_maya": "U-kaʼaj ti lech-el",
+      "example_spa": "Va a caer en la trampa",
+      "dialect": null
+    }
+  ],
+  "uuid": "6c744116-ccb7-45ed-a5d5-a2ad42c963af"
+}

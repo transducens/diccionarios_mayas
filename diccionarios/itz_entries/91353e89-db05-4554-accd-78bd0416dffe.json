@@ -1,0 +1,24 @@
+{
+  "entryWord": "chon-jul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "corredizo, tener cordón corredizo",
+  "definitionDialect": "Spanish",
+  "additional_text": "adjcpd (Af & T) rts CHOM (1), JUL (1)",
+  "examples": [
+    {
+      "example_maya": "U-jol in-muchiilaj chon=jul",
+      "example_spa": "La boca de la mochila es corredizo",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-pik ix-chʼup-ej chon=jul",
+      "example_spa": "La falda de la mujer es corrediza",
+      "dialect": null
+    }
+  ],
+  "uuid": "91353e89-db05-4554-accd-78bd0416dffe"
+}

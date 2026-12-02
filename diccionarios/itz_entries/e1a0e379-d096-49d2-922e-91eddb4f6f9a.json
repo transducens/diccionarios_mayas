@@ -1,0 +1,29 @@
+{
+  "entryWord": "kinal (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tibio",
+  "definitionDialect": "",
+  "additional_text": "adj4b cfr kikinal; kinal-kinal",
+  "examples": [
+    {
+      "example_maya": "aʼ jaʼkin-al-ej",
+      "example_spa": "el agua tibia",
+      "dialect": null
+    },
+    {
+      "example_maya": "aj-kin-al jaʼ(-ej)",
+      "example_spa": "el agua tibia",
+      "dialect": null
+    },
+    {
+      "example_maya": "jach kinal aʼ jaʼ-ej",
+      "example_spa": "está muy tibia el agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "e1a0e379-d096-49d2-922e-91eddb4f6f9a"
+}

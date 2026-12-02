@@ -1,0 +1,29 @@
+{
+  "entryWord": "jajil (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "verdadero",
+  "definitionDialect": "",
+  "additional_text": "adv enf, adj4a rz JAJ (1)",
+  "examples": [
+    {
+      "example_maya": "jach jaj-il",
+      "example_spa": "muy verdadero",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ bʼaʼax k-inw-al-ik tech-ej jach jaj-il",
+      "example_spa": "Lo que te estoy diciendo es muy cierto",
+      "dialect": null
+    },
+    {
+      "example_maya": "aj-jaj-il=tʼan-ej",
+      "example_spa": "el que dice la verdad",
+      "dialect": null
+    }
+  ],
+  "uuid": "824c18f5-5ce2-4d7f-bb36-450adb14d1e7"
+}

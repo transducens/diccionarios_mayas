@@ -1,0 +1,39 @@
+{
+  "entryWord": "polok (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "grueso, gordo, grande de circunferencia",
+  "definitionDialect": "es",
+  "additional_text": "adj (199122117-118) (199123289-291) cfr popolok; polok-polok",
+  "examples": [
+    {
+      "example_maya": "Jach pol-ok aʼ bʼäkʼ-ej",
+      "example_spa": "Está muy gorda la carne",
+      "dialect": null
+    },
+    {
+      "example_maya": "Lukʼ-es u-polok-il",
+      "example_spa": "Quítale la grasa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ix-chʼup-ej pol-ok",
+      "example_spa": "La mujer está gorda (embarazada)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ sum, jeʼ-loʼ-eʼ, sum polok",
+      "example_spa": "El lazo ese, es lazo grueso",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-aʼ tʼämän-ej, k- u-kun-tal, (u-)foormaj jum=pʼe kibʼ, polok",
+      "example_spa": "En el algodón queda su forma de una vela gruesa",
+      "dialect": null
+    }
+  ],
+  "uuid": "5dab4db2-5a5a-42ea-b60e-82155d11223f"
+}

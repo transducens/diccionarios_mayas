@@ -1,0 +1,39 @@
+{
+  "entryWord": "ya",
+  "entryWordDialect": null,
+  "altEntryWord": "(1)",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ya, ya mero",
+  "definitionDialect": "",
+  "additional_text": "adv yaj > ya (op) cfr YAJ (2)",
+  "examples": [
+    {
+      "example_maya": "Ya tan-ki-bʼel",
+      "example_spa": "Ya estamos yendo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ya bʼel ki-kaʼaj",
+      "example_spa": "Ya vamos a ir",
+      "dialect": null
+    },
+    {
+      "example_maya": "ya tan-uy-ok-ol kʼin",
+      "example_spa": "ya estaba entrando el sol (199128)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ya ʼakʼä",
+      "example_spa": "Ya fue de noche (1991212)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ya mix=bʼi=kʼin kaʼ=ʼil-bʼ-ij t-u-kaʼ=yeʼ",
+      "example_spa": "Ya nunca más la volvieron a ver (19911887)",
+      "dialect": null
+    }
+  ],
+  "uuid": "53ec7062-a602-4154-949e-0ea43c733996"
+}

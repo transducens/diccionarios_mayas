@@ -1,0 +1,19 @@
+{
+  "entryWord": "molestaartik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "molestarlo",
+  "definitionDialect": "es",
+  "additional_text": "vt",
+  "examples": [
+    {
+      "example_maya": "Aʼ paal-ej, jach k-u-molestar-t-ik aʼ pekʼ-ej",
+      "example_spa": "El niño molesta mucho al perro",
+      "dialect": null
+    }
+  ],
+  "uuid": "3644962b-0909-46d1-b640-1229b5f239c7"
+}

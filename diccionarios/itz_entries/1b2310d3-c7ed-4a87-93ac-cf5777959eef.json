@@ -1,0 +1,24 @@
+{
+  "entryWord": "sansamal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "todos los días",
+  "definitionDialect": "",
+  "additional_text": "adv (redup) (1991712) (199122146-47) rz SAM (1) cfr samal",
+  "examples": [
+    {
+      "example_maya": "I bʼa-laj san-sam-al yan ki-kän-än-t-ik",
+      "example_spa": "Y ahora todos los días tenemos que cuidarlos",
+      "dialect": null
+    },
+    {
+      "example_maya": "san-sam-al, yan u-likʼ-il-ooʼ akʼäʼ=ʼu-sas-tal,",
+      "example_spa": "todos los días tienen que levantarse en la madrugada",
+      "dialect": null
+    }
+  ],
+  "uuid": "1b2310d3-c7ed-4a87-93ac-cf5777959eef"
+}

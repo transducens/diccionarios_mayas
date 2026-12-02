@@ -1,0 +1,29 @@
+{
+  "entryWord": "mukʼaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "fuerte",
+  "definitionDialect": "general",
+  "additional_text": "adj4 (part1) cfr mukʼ-mukʼaʼan sins chich (1a), yan umukʼ",
+  "examples": [
+    {
+      "example_maya": "Mukʼ-aʼan aʼ cheʼ-ej",
+      "example_spa": "Está fuerte el palo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik-ej jach mukʼ-aʼan, yan u-mukʼ",
+      "example_spa": "El hombre está fuerte, tiene fuerza",
+      "dialect": null
+    },
+    {
+      "example_maya": "Mukʼaʼan tun-chij-il aʼ paalej",
+      "example_spa": "Fuerte está creciendo el niño",
+      "dialect": null
+    }
+  ],
+  "uuid": "ab324f6a-baef-42a4-9906-0e7e6375acd9"
+}

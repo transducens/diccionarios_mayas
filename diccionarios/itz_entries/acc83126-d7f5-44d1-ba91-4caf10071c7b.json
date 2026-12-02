@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼasik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "recordarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "caus 1 rz KʼAJ (1) kajsik > kʼasik (op) cfr kajsik",
+  "examples": [
+    {
+      "example_maya": "Ix-Maria tan-u-ka(j)-s-ik aʼ ʼakä kaʼ okʼot-n-aj-ij et-el aj-Jwan",
+      "example_spa": "María está recordando la noche que bailó con Juan",
+      "dialect": null
+    }
+  ],
+  "uuid": "acc83126-d7f5-44d1-ba91-4caf10071c7b"
+}

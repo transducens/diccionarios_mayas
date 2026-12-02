@@ -1,0 +1,19 @@
+{
+  "entryWord": "jeʼmaxakej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "quienquiera, cualquiera",
+  "definitionDialect": "Spanish",
+  "additional_text": "pro -ej (2b) puede aparecer al fin de la frase: jeʼ-max-ak -ej rcs JEʼ- (1), MAAX (1) cfr -ej (2b), max (2b), maax (1b)",
+  "examples": [
+    {
+      "example_maya": "jeʼ-max-ak kaʼ tak-ej",
+      "example_spa": "cualquiera que venga",
+      "dialect": null
+    }
+  ],
+  "uuid": "f19783f5-c207-43e9-9792-df8019a0e965"
+}

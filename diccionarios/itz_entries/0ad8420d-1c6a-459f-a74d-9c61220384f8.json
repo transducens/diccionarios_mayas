@@ -1,0 +1,29 @@
+{
+  "entryWord": "pʼusuk",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "jorobado, encorvado",
+  "definitionDialect": "Spanish",
+  "additional_text": "adjlb (19927/2274) (19927/2815) ʼadj (redup) cfr ajpʼusuk-pach, pʼusuk-pʼusuk",
+  "examples": [
+    {
+      "example_maya": "Jach pʼus-uk u-pach aʼ winik-ej",
+      "example_spa": "Está muy jorobado la espalda del hombre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pʼus-uk u-näkʼ aʼ winik-ej et-el u-polok-il",
+      "example_spa": "Le abulta la barriga al hombre por su gordura",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pus-uk wabʼin u-näkʼ aʼ kʼekʼen-ej",
+      "example_spa": "¡Qué abultada está la barriga del coche! ¡Qué panzón está el coche!",
+      "dialect": null
+    }
+  ],
+  "uuid": "0ad8420d-1c6a-459f-a74d-9c61220384f8"
+}

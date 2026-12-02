@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼoʼolbʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pagado",
+  "definitionDialect": "",
+  "additional_text": "part2",
+  "examples": [
+    {
+      "example_maya": "Laj bʼoʼol-bʼil",
+      "example_spa": "Todo está pagado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼoʼol-bʼil jum=pak-il-ik",
+      "example_spa": "Que sea pagado de una vez",
+      "dialect": null
+    }
+  ],
+  "uuid": "1162ed30-b635-4e99-9202-bc784f1a12fa"
+}

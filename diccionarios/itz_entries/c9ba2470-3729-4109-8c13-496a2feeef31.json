@@ -1,0 +1,19 @@
+{
+  "entryWord": "xiʼ-keʼelil",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "escalofríos",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptn2dii/3d (Af & A) rcs XIʼIL (1), KEʼEL (1) cfr xiʼil-keʼelil",
+  "examples": [
+    {
+      "example_maya": "yan u-xiʼ=keʼel-il",
+      "example_spa": "tiene escalofríos",
+      "dialect": "Itza'/Spanish"
+    }
+  ],
+  "uuid": "c9ba2470-3729-4109-8c13-496a2feeef31"
+}

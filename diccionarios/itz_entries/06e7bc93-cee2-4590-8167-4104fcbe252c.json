@@ -1,0 +1,24 @@
+{
+  "entryWord": "tanaj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "casa",
+  "definitionDialect": "Español",
+  "additional_text": "nla (19912372-75) (19912379-81) Palabra (Yukateka?) usado por algunos hablantes cfr naj (1a)",
+  "examples": [
+    {
+      "example_maya": "u-tanaj-ooʼ k-u-bʼet-ik-ooʼ-ej, puuro xaʼan porkeʼ k(-u)y-(aʼ)al-ik-ooʼ-ej jach bʼin mas siis=ʼool",
+      "example_spa": "sus casas que hacen son de puro guano, porque dicen que es mucho más fresco",
+      "dialect": null
+    },
+    {
+      "example_maya": "Peeroj bʼe-jeʼ-laʼ-ej, kaasiʼ laʼ naj-ooʼ-ej puuroj laaminaj, u-tanaj aʼ mak-ooʼ",
+      "example_spa": "Pero ahora, casi, las casas, son de pura lámina, las casas de la gente",
+      "dialect": null
+    }
+  ],
+  "uuid": "06e7bc93-cee2-4590-8167-4104fcbe252c"
+}

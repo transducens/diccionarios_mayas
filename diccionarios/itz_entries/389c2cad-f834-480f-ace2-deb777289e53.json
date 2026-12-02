@@ -1,0 +1,19 @@
+{
+  "entryWord": "lem-lemil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "relámpago de",
+  "definitionDialect": "es",
+  "additional_text": "cptn3a (19932/1543)",
+  "examples": [
+    {
+      "example_maya": "U-len=lem-il aʼ jaʼ-ej t-u-kin-s-aj im-päkʼ-aal",
+      "example_spa": "El relámpago, rayo de la lluvia mató a mi siembra",
+      "dialect": null
+    }
+  ],
+  "uuid": "389c2cad-f834-480f-ace2-deb777289e53"
+}

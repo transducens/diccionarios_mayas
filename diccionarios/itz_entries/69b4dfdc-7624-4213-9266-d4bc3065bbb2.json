@@ -1,0 +1,39 @@
+{
+  "entryWord": "yaam (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "abra, ranura, canal, abertura",
+  "definitionDialect": "",
+  "additional_text": "nla (19911345)",
+  "examples": [
+    {
+      "example_maya": "t-u-yaam",
+      "example_spa": "en la abra",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-yaam cheʼ",
+      "example_spa": "la ranura, abra del palo",
+      "dialect": null
+    },
+    {
+      "example_maya": "t-u-yaam aʼ witz-ej",
+      "example_spa": "en la abra del cerro",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-noj yaam aʼ witz-ej, ekʼ=jochʼ-eʼen",
+      "example_spa": "La gran gretadura del cerro está oscura",
+      "dialect": null
+    },
+    {
+      "example_maya": "t-aʼ yaam-ej",
+      "example_spa": "en la abra",
+      "dialect": null
+    }
+  ],
+  "uuid": "69b4dfdc-7624-4213-9266-d4bc3065bbb2"
+}

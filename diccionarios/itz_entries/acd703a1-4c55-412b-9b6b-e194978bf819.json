@@ -1,0 +1,19 @@
+{
+  "entryWord": "jom-kʼakʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": "jonkʼakʼtik",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "incendiarlo, chamuscarlo, quemarlo con llamas de antorcha, darle pasón de fuego con antorcha",
+  "definitionDialect": "es",
+  "additional_text": "cptvt (N & n1) jom=kakʼ-t-ik > jonkʼakʼtik (op) rcs JOM (3), KAAKʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Aʼ paal-ooʼ t-u-jom=ka(a)k-t-aj-ooʼ xux i t-u-chuj-aj-00ʼuy-otoch-00ʼ",
+      "example_spa": "Los niños quemaron avispa (en el techo) y quemaron su casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "acd703a1-4c55-412b-9b6b-e194978bf819"
+}

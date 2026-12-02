@@ -1,0 +1,29 @@
+{
+  "entryWord": "-ej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estatus transitivo imperativo",
+  "definitionDialect": "Spanish",
+  "additional_text": "(1b) ETIMP Aparece con verbos transitivos derivados con -t; igual a ETD, -ej (1a) var -e (2)",
+  "examples": [
+    {
+      "example_maya": "Pech-kun-t-ej teʼ-loj",
+      "example_spa": "Déjalo allí (19927/2258)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Näk-kun-t-ej chan-bʼel a-kuch-ej y-okʼ maʼ u-puchʼ-ul aʼ jaʼas-ej",
+      "example_spa": "Asienta despacio tu carga para que no se golpée el plátano (19927/2837)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Se-seebʼ bʼet-ej!",
+      "example_spa": "¡Hazlo rápido! (19932/476b)",
+      "dialect": null
+    }
+  ],
+  "uuid": "d5b6a9f0-1305-4dfd-819e-55e239323442"
+}

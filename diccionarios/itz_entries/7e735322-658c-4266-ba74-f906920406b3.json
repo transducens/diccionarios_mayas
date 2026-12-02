@@ -1,0 +1,19 @@
+{
+  "entryWord": "säk-pet",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "totoposte",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptnla (adj & n1) rz PEET (1)",
+  "examples": [
+    {
+      "example_maya": "Aʼ säk=pet-ej tan-u-ʼel-el",
+      "example_spa": "El totoposte está quemándose",
+      "dialect": null
+    }
+  ],
+  "uuid": "7e735322-658c-4266-ba74-f906920406b3"
+}

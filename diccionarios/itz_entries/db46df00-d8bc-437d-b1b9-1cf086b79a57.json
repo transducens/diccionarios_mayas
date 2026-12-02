@@ -1,0 +1,19 @@
+{
+  "entryWord": "tuʼumbʼenkunbʼul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "renovarlo, repararlo",
+  "definitionDialect": "es",
+  "additional_text": "pasl",
+  "examples": [
+    {
+      "example_maya": "kaʼ tuʼum-bʼen-kum-bʼ-uk in-xanaʼ",
+      "example_spa": "que renoven mis zapatos",
+      "dialect": null
+    }
+  ],
+  "uuid": "db46df00-d8bc-437d-b1b9-1cf086b79a57"
+}

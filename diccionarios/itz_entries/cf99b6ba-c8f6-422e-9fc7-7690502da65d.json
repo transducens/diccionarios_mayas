@@ -1,0 +1,24 @@
+{
+  "entryWord": "pʼaʼik uchiʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "guanaquearlo, boquearlo, abrir su boca",
+  "definitionDialect": "Español",
+  "additional_text": "frvt (vtr n1b) rcs PʼAʼ (1), CHIʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-pʼaʼ-ik u-chiʼ",
+      "example_spa": "Está guanaqueando (abriendo la boca)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ a-pʼaʼ-ik a-chiʼ!",
+      "example_spa": "¡No guanaquées!",
+      "dialect": null
+    }
+  ],
+  "uuid": "cf99b6ba-c8f6-422e-9fc7-7690502da65d"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "tichbʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "paralizarse, ponerse tieso",
+  "definitionDialect": "Español",
+  "additional_text": "vaf rz TICH (1) cfr titichbʼaj",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tich-bʼaj aʼ winik-ej",
+      "example_spa": "El hombre se está quedando tieso",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-tich-bʼaj uy-ok",
+      "example_spa": "Está poniéndose tieso su pie",
+      "dialect": null
+    }
+  ],
+  "uuid": "cc878f87-8d23-4643-b79d-70d776d4888a"
+}

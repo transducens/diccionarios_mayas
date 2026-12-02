@@ -1,0 +1,19 @@
+{
+  "entryWord": "lukʼsik umukʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "quitarle la fuerza",
+  "definitionDialect": "es",
+  "additional_text": "frvt (caus1 nlb) rcs LUKʼ (3), MUKʼ (1) cfr lukʼul umukʼ",
+  "examples": [
+    {
+      "example_maya": "Aʼ tzʼak k-uy-ukʼ-ik aʼ winik-ej, tan-u-lukʼ-s-ik u-mukʼ",
+      "example_spa": "La medicina que toma el hombre le está quitando la fuerza",
+      "dialect": null
+    }
+  ],
+  "uuid": "04aeb67d-fb21-4a80-a5f5-a561a17ead71"
+}

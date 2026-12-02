@@ -1,0 +1,29 @@
+{
+  "entryWord": "choʼik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pelarlo, deshojarlo, limpiarlo, trapearlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "rtv",
+  "examples": [
+    {
+      "example_maya": "Tan-u-choʼ-ik aʼ näl-ej",
+      "example_spa": "Está deshojando la mazorca",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-choʼ-ik et-el nokʼ",
+      "example_spa": "Está trapeándolo con trapos",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-choʼ-aj u-jool",
+      "example_spa": "Peló su mecapal",
+      "dialect": null
+    }
+  ],
+  "uuid": "e632b39f-aef3-465e-a945-f0a86891a069"
+}

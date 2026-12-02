@@ -1,0 +1,34 @@
+{
+  "entryWord": "ʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pesado",
+  "definitionDialect": "",
+  "additional_text": "radj (4a) ʼnadj cfr ʼalkunaʼan ff, ʼaltal, ʼaʼal (2); ajʼal-kʼinal, ʼal-kʼinal (a), ʼal-kʼinal (b), ʼal-ʼal",
+  "examples": [
+    {
+      "example_maya": "Maʼ ʼal",
+      "example_spa": "No está pesado (está leve)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Im-pol-ej, ʼal, ʼal",
+      "example_spa": "Mi cabeza, está pesada, pesada (1991265)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Waʼyeʼ t-u-jaj-il jach al aʼ keʼel-ej",
+      "example_spa": "Aquí de veras es muy pesado el frío (19922120)",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-män-aj jum=pʼe chem ʼal",
+      "example_spa": "Compré una canoa pesada (19807/ 98)",
+      "dialect": null
+    }
+  ],
+  "uuid": "f967118d-fcc9-409a-96c7-11be88f3006a"
+}

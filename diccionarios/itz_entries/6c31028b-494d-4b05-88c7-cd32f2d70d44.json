@@ -1,0 +1,19 @@
+{
+  "entryWord": "tʼuchik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "agacharlo, atucharlo",
+  "definitionDialect": "general",
+  "additional_text": "vtr cfr tʼuchkintik, tʼuchkʼesik",
+  "examples": [
+    {
+      "example_maya": "Ix-chʼup-ej k-u-tʼuch-ik u-paal ti wix",
+      "example_spa": "La mujer atucha a su hijo para orinar",
+      "dialect": null
+    }
+  ],
+  "uuid": "6c31028b-494d-4b05-88c7-cd32f2d70d44"
+}

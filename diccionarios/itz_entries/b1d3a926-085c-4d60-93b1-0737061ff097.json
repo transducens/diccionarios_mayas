@@ -1,0 +1,19 @@
+{
+  "entryWord": "mukaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "escondido",
+  "definitionDialect": "",
+  "additional_text": "part1",
+  "examples": [
+    {
+      "example_maya": "Aʼ-loʼ man-ij waak=jaabʼ muk-aʼan-ooʼ, ich aʼ muk-nal-ej",
+      "example_spa": "Eso pasó siete años enterrados",
+      "dialect": null
+    }
+  ],
+  "uuid": "b1d3a926-085c-4d60-93b1-0737061ff097"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "jäyaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tendido (cosas planas)",
+  "definitionDialect": "Spanish",
+  "additional_text": "part1",
+  "examples": [
+    {
+      "example_maya": "Aʼ waj-ej toj jäy-aʼan y-okʼ aʼ meesaj-ej",
+      "example_spa": "La tortilla está bien tendida sobre la mesa",
+      "dialect": null
+    }
+  ],
+  "uuid": "d811c633-f938-46cf-b545-02daa9b12629"
+}

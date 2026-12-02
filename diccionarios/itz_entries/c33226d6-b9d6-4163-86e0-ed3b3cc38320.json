@@ -1,0 +1,19 @@
+{
+  "entryWord": "kabʼal yan kin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estar bajo el sol",
+  "definitionDialect": "general",
+  "additional_text": "frest (adj exist n1) rcs KABʼ (2), YAAN (1)",
+  "examples": [
+    {
+      "example_maya": "Ya kabʼ-al yan aʼ kʼin-ej",
+      "example_spa": "Ya está bajo el sol (es la tarde)",
+      "dialect": null
+    }
+  ],
+  "uuid": "c33226d6-b9d6-4163-86e0-ed3b3cc38320"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "ukʼul (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "bebida",
+  "definitionDialect": "Español",
+  "additional_text": "nvi, nva2b rz UKʼ (2) cfr ukʼulil; jäl-ʼukʼul, kuuch ukʼul",
+  "examples": [
+    {
+      "example_maya": "Aʼ ukʼ-ul jeʼ-laʼ jach kʼaj",
+      "example_spa": "Esta bebida es bien amarga",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-joʼm-ol ki-bʼet-ik kiw-ukʼ-ul-ej",
+      "example_spa": "Después que hagamos la bebida (19911328)",
+      "dialect": null
+    }
+  ],
+  "uuid": "b792a1a0-fb96-4187-8a57-3b026474b406"
+}

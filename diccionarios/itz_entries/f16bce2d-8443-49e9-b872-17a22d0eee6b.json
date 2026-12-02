@@ -1,0 +1,19 @@
+{
+  "entryWord": "-ik (3)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "irrealis, estatus intransitivo dependiente",
+  "definitionDialect": "Spanish",
+  "additional_text": "IRREAL, EID (19932/233) -Vk suf",
+  "examples": [
+    {
+      "example_maya": "Yan jum=pʼe jaabʼ kim-ik aj-Jwan",
+      "example_spa": "Hace un año que murió Juan",
+      "dialect": null
+    }
+  ],
+  "uuid": "f16bce2d-8443-49e9-b872-17a22d0eee6b"
+}

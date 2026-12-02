@@ -1,0 +1,59 @@
+{
+  "entryWord": "tun (2a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "entonces, pues",
+  "definitionDialect": "Español",
+  "additional_text": "adv cfr bʼix tun, jaʼlakij waj tun, maʼ tun, maʼak tun",
+  "examples": [
+    {
+      "example_maya": "Maʼ tun",
+      "example_spa": "No pues",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼix tun?",
+      "example_spa": "¿Cómo pues?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Koʼon tun!",
+      "example_spa": "¡Ven pues!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaʼax uch-ij tun?",
+      "example_spa": "¿Qué sucedió entónces?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach uch-i(j) tun bʼin-ej jaal bʼin jum=pʼe noj kaj-ej, käj-aʼan bʼin jun=tuul winik",
+      "example_spa": "Hace mucho tiempo pues, dicen, a la orilla de un gran pueblo, dicen, que vivía un hombre (1991124-6)",
+      "dialect": null
+    },
+    {
+      "example_maya": "k-im-mäch-ik tun-ej",
+      "example_spa": "lo agarró entonces (19911449)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼn-aʼan ix-chʼup-ej bʼay käl-aʼan-ej, t-u-men uch-ij tun muk-aʼan ich aʼ muk-nal-ej",
+      "example_spa": "Está cansada la mujer, como que está bola, porque hace mucho tiempo, estaba enterrada dentro de la tumba (199117116-18)",
+      "dialect": null
+    },
+    {
+      "example_maya": "li aʼ kʼu=naj tun-ej, jebʼ-aʼan",
+      "example_spa": "Y, la iglesia entonces, estaba abierta (199123322-23)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Baʼax uch-ij tun?",
+      "example_spa": "¿Qué sucedió entonces?",
+      "dialect": null
+    }
+  ],
+  "uuid": "73e68294-bf81-4f72-ab3f-594ffc35d52c"
+}

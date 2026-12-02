@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼujik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "partirlo, rajarlo (esp frutas redondas y leña)",
+  "definitionDialect": "es",
+  "additional_text": "vtr cfr bʼujkʼesik sins jetik, paʼik, tajsik, tejik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-bʼuj-ik aʼ put-ej",
+      "example_spa": "Está partiendo la papaya",
+      "dialect": null
+    },
+    {
+      "example_maya": "Buj-uʼ!",
+      "example_spa": "¡Pártilo!",
+      "dialect": null
+    }
+  ],
+  "uuid": "59009d33-835f-4edf-a119-7105be03b728"
+}

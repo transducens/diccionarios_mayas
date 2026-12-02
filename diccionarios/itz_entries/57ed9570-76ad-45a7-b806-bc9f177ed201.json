@@ -1,0 +1,19 @@
+{
+  "entryWord": "tikinbʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "secarlo",
+  "definitionDialect": "Español",
+  "additional_text": "pasl cfr tikinkunbʼul",
+  "examples": [
+    {
+      "example_maya": "Aʼ nokʼ-ej yan u-tik-in-bʼ-il Wa maj, u-kaʼaj ti kux-un-tal",
+      "example_spa": "La ropa hay que secarla Si no, se va a enmohecer",
+      "dialect": null
+    }
+  ],
+  "uuid": "57ed9570-76ad-45a7-b806-bc9f177ed201"
+}

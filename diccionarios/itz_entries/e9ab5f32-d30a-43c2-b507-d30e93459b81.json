@@ -1,0 +1,19 @@
+{
+  "entryWord": "päjtal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "agriarse",
+  "definitionDialect": "",
+  "additional_text": "vinco",
+  "examples": [
+    {
+      "example_maya": "Tan-u-päj-tal a-säkan-ej",
+      "example_spa": "Se está agriando tu masa",
+      "dialect": null
+    }
+  ],
+  "uuid": "e9ab5f32-d30a-43c2-b507-d30e93459b81"
+}

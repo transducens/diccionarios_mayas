@@ -1,0 +1,34 @@
+{
+  "entryWord": "yaj-kuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "causarle dolor, herirlo, hacerlo doloroso, contemplarlo, cuidarlo, apreciarlo",
+  "definitionDialect": "",
+  "additional_text": "caus2 yaj-kuntik > yakuntik (op) Formas reducidas (ya-kun [a] ff, tienen sentido positivo de contemplación rz KUN (2) var ya-kuntik sins yajintik; yaj-ʼolalkuntik, yaj-ʼolaltik, yaj-ʼooltik",
+  "examples": [
+    {
+      "example_maya": "In-xanaʼ tan-u-yaj-kun-t-ik inw-ok",
+      "example_spa": "Mi zapato me está lastimando (doliendo) mi pie",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-yaj=kun-t-ik",
+      "example_spa": "Está haciendo que le duela",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-Josej-ej tan-u-chʼin=chʼin=kʼeʼey-t-ik aj-Jwan y-okʼ u-yaj-kun-t-ik uy-ool",
+      "example_spa": "José está diciéndole regaños a Juan para que se sienta ofendido",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-yaj-kun-tik u-paal",
+      "example_spa": "Está contemplando su hijo",
+      "dialect": null
+    }
+  ],
+  "uuid": "d841d193-cbcf-43ef-b927-46b5b0944976"
+}

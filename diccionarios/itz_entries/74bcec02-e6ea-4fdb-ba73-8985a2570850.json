@@ -1,0 +1,34 @@
+{
+  "entryWord": "kontraatoj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "contrato",
+  "definitionDialect": "es",
+  "additional_text": "nla",
+  "examples": [
+    {
+      "example_maya": "li, k-u-tziibʼ-bʼ-il jum=pʼe kontraatoj",
+      "example_spa": "Y se firma un contrato",
+      "dialect": "(1991.22.192)"
+    },
+    {
+      "example_maya": "Aʼ kontraatoj-ej yan u-men-t-ik mak",
+      "example_spa": "El contrato, hay que hacerlo uno",
+      "dialect": "(1991.22.193-194)"
+    },
+    {
+      "example_maya": "Laʼayt(i) u-kin-il aʼ-loʼ u-joʼm-ol aʼ kontraatoj-ej",
+      "example_spa": "Es ese día que se vence el contrato",
+      "dialect": "(1991.22.203-04)"
+    },
+    {
+      "example_maya": "ʼAasta(j) u-chuk-p-aJ-al aʼ diyes, wa(j) kiinse(j) wa(j) bʼeeynte(j) kintal u-kontraatoj aʼ chikleeroj-ej, ʼentoonses ya pat-al uy-em-el",
+      "example_spa": "Hasta que complete los diez, quince o veinte quintales de contrato del chiclero, entonces puede bajar (a su casa)",
+      "dialect": "(1991.22.347-350)"
+    }
+  ],
+  "uuid": "74bcec02-e6ea-4fdb-ba73-8985a2570850"
+}

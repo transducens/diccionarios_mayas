@@ -1,0 +1,19 @@
+{
+  "entryWord": "representaantej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "representante",
+  "definitionDialect": "Español",
+  "additional_text": "(1a) n1a",
+  "examples": [
+    {
+      "example_maya": "yan jun=tuul u-noj-och-il, i laʼaytiʼ u-representaantej aʼ tzʼul-ej",
+      "example_spa": "hay uno, que es el jefe y él es el representante del patrón (199122320-23)",
+      "dialect": null
+    }
+  ],
+  "uuid": "354f5776-be2c-47f5-9a05-5afb529d4452"
+}

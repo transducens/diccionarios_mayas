@@ -1,0 +1,34 @@
+{
+  "entryWord": "juʼum (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "papel, carta, libro",
+  "definitionDialect": "general",
+  "additional_text": "nla cfr ajbisäj-juʼum, ajbisaj-juum, läk-juʼum",
+  "examples": [
+    {
+      "example_maya": "Yutz-il wabin aʼjuʼum-ej!",
+      "example_spa": "¡Bonito está el papel!",
+      "dialect": null
+    },
+    {
+      "example_maya": "jun=tzaap juʼum",
+      "example_spa": "una pila de papeles, o un libro",
+      "dialect": null
+    },
+    {
+      "example_maya": "A: Bʼaʼax juʼum-il k-a-bet-ik?",
+      "example_spa": "A: ¿Qué papel haces?",
+      "dialect": null
+    },
+    {
+      "example_maya": "B: In-ten-ej in-juʼum k-in-bet-ik-ej, k-inw-okʼot-t-ik ix-Chatoonaj",
+      "example_spa": "B: Yo, mi papel que hago, bailo la Chatona",
+      "dialect": null
+    }
+  ],
+  "uuid": "c5d42067-f08d-4ef8-bfea-6b3f30cec31f"
+}

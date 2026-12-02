@@ -1,0 +1,19 @@
+{
+  "entryWord": "chäk-chäktal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ponerse muy rojo",
+  "definitionDialect": "es",
+  "additional_text": "vinco (19927/2622c) rz CHAK (1) cfr chäk-chäk",
+  "examples": [
+    {
+      "example_maya": "Chäk-chäk-aj-ij aʼ topʼ-ej",
+      "example_spa": "Se puso muy roja la flor",
+      "dialect": null
+    }
+  ],
+  "uuid": "d348b52a-1876-4b47-8459-c784e72067d3"
+}

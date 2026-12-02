@@ -1,0 +1,19 @@
+{
+  "entryWord": "luʼlutʼbʼajkuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "temblarlo, ponerlo tembloroso",
+  "definitionDialect": "Spanish",
+  "additional_text": "caus2 rz LUUTʼ (1) cfr luluutʼbʼajkuntik",
+  "examples": [
+    {
+      "example_maya": "Aʼ keʼel-ej tan-u-luʼ-lutʼ-bʼaj-kun-t-ik aʼ winik-ej",
+      "example_spa": "El frío está poniendo tembloroso al hombre",
+      "dialect": null
+    }
+  ],
+  "uuid": "9b436a65-3173-4569-ad45-2ed270cea3ae"
+}

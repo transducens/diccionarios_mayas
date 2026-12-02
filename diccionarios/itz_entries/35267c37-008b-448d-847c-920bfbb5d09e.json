@@ -1,0 +1,24 @@
+{
+  "entryWord": "tachäl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "quitarse el pedazo",
+  "definitionDialect": "general",
+  "additional_text": "vi rz TÄCH (2)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tach-äl u-chiʼ in-kum-ej",
+      "example_spa": "Se le está quitando un pedazo de la orilla de mi olla",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tach-ij in-koj",
+      "example_spa": "Se quebró un pedazo de mi diente",
+      "dialect": null
+    }
+  ],
+  "uuid": "35267c37-008b-448d-847c-920bfbb5d09e"
+}

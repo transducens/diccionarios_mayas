@@ -1,0 +1,34 @@
+{
+  "entryWord": "jaʼjakij",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "líquido, aguado, ralo",
+  "definitionDialect": "",
+  "additional_text": "adj2 ʼvaf, ʼpart4 rz JAʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Jach jaʼ-jaʼ-kij jokʼ-ij ten in-säkän=sa-ej",
+      "example_spa": "Me salió muy aguachoso mi atole",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-ten-ej in-kʼaʼt-ij kuch-ij jach tät",
+      "example_spa": "Yo lo quería mas espeso",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ säkän=saʼ-ej maʼ tät-aj-ij",
+      "example_spa": "El atol no quedó espeso",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pʼat-ij jajaʼ-kij",
+      "example_spa": "Salió ralo",
+      "dialect": null
+    }
+  ],
+  "uuid": "0084c5fa-179d-4e46-abe3-d92e4653b371"
+}

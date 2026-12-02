@@ -1,0 +1,29 @@
+{
+  "entryWord": "pixaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tapado",
+  "definitionDialect": "",
+  "additional_text": "part1 rz PIX (1)",
+  "examples": [
+    {
+      "example_maya": "Aʼ kum-ej pix-aʼan",
+      "example_spa": "La olla está tapado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pixaʼan u-joʼol et-el teejaj",
+      "example_spa": "Su techo está tapado por tejas",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ säkan-ej pix-aʼan ich aʼ moliinoj-ej",
+      "example_spa": "La masa está tapada adentro del molino (19927/2287)",
+      "dialect": null
+    }
+  ],
+  "uuid": "9950999d-4bab-49b4-a461-3a273985913e"
+}

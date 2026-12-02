@@ -1,0 +1,19 @@
+{
+  "entryWord": "pʼipʼis-kuchtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cargarlo a la fuerza (con dificultad)",
+  "definitionDialect": "",
+  "additional_text": "cptvt (adv & T) rcs PʼIS (1), KUCH (1) cfr kuchik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-pʼi-pʼis=kuch-t-ik peeroj maʼ pat-al",
+      "example_spa": "Está cargándolo a la fuerza pero no puede, rcs PʼIS (1), KUCH (1)",
+      "dialect": null
+    }
+  ],
+  "uuid": "7516fe71-07af-47a5-b1a3-3253e6e86827"
+}

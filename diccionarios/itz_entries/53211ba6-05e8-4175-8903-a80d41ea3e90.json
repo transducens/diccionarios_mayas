@@ -1,0 +1,19 @@
+{
+  "entryWord": "ʼindʼeksyon",
+  "entryWordDialect": "1a",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "inyección",
+  "definitionDialect": "general",
+  "additional_text": "nla",
+  "examples": [
+    {
+      "example_maya": "Aʼ ʼindʼeksyon-ej jach yan u-mukʼ",
+      "example_spa": "La inyección tiene mucha fuerza",
+      "dialect": null
+    }
+  ],
+  "uuid": "53211ba6-05e8-4175-8903-a80d41ea3e90"
+}

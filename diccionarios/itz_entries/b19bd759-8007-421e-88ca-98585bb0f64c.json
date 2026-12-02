@@ -1,0 +1,24 @@
+{
+  "entryWord": "maʼ lukʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "no sucio, limpio",
+  "definitionDialect": "",
+  "additional_text": "fradj (neg adj) rz LUKʼ (2) sin liimpiyoj",
+  "examples": [
+    {
+      "example_maya": "Maʼ lukʼ aʼ naj-ej, liimpiyoj",
+      "example_spa": "No está sucia la casa, está limpio",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ lukʼ in-nokʼ",
+      "example_spa": "No está sucia mi ropa",
+      "dialect": null
+    }
+  ],
+  "uuid": "b19bd759-8007-421e-88ca-98585bb0f64c"
+}

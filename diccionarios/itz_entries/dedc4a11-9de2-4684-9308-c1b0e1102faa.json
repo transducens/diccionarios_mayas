@@ -1,0 +1,19 @@
+{
+  "entryWord": "kaJal (2)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "comenzado",
+  "definitionDialect": "es",
+  "additional_text": "part3 kaJ-al > kaal rz KAJ (2) cfr kaal (2b)",
+  "examples": [
+    {
+      "example_maya": "KaJ-al aʼ meyaj-ej",
+      "example_spa": "Está comenzado el trabajo",
+      "dialect": "itz"
+    }
+  ],
+  "uuid": "dedc4a11-9de2-4684-9308-c1b0e1102faa"
+}

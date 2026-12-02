@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼabʼlik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rodarlo",
+  "definitionDialect": "general",
+  "additional_text": "vt3a ʼpas2 rz BʼABʼ (1) cfr bʼabʼlesik sins bʼibʼlik, kʼokʼoltik",
+  "examples": [
+    {
+      "example_maya": "Yan ki-bʼabʼ-l-ik aʼ tun-ich-ej",
+      "example_spa": "Tenemos que rodar la piedra",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-bʼabʼ-l-ik aʼ cheʼ-ej",
+      "example_spa": "Está rodando el palo (19932/151)",
+      "dialect": null
+    }
+  ],
+  "uuid": "d814cf31-c3e4-4651-86a0-747400534672"
+}

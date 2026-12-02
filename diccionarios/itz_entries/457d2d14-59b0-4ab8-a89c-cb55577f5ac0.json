@@ -1,0 +1,19 @@
+{
+  "entryWord": "kilkaʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sudarlo",
+  "definitionDialect": "",
+  "additional_text": "vt",
+  "examples": [
+    {
+      "example_maya": "Tan-u-kilkaʼ-t-ik u-goomaj",
+      "example_spa": "Está sudando su goma",
+      "dialect": null
+    }
+  ],
+  "uuid": "457d2d14-59b0-4ab8-a89c-cb55577f5ac0"
+}

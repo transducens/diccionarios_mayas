@@ -1,0 +1,24 @@
+{
+  "entryWord": "mechek",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "encogido, torcido",
+  "definitionDialect": "",
+  "additional_text": "adjlb (19927/2733) ʼadj(redup) cfr ajmechek-ʼok, mechek- mechek",
+  "examples": [
+    {
+      "example_maya": "Yan winik mech-ek uy- ok",
+      "example_spa": "Hay hombres con pies torcidos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ cheʼ-ej maʼ kiʼ t-u- men jach mech-ek",
+      "example_spa": "El palo no sirve porque está torcido",
+      "dialect": null
+    }
+  ],
+  "uuid": "fd7a2c40-64cd-4b02-a729-3d54809ea79c"
+}

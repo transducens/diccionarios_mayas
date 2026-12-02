@@ -1,0 +1,19 @@
+{
+  "entryWord": "jokʼsik kikʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sangrarlo",
+  "definitionDialect": "es",
+  "additional_text": "frvt (caus1 n4)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-jok-s-ik kikʼ (/u-kikʼ-el)",
+      "example_spa": "Está sacando sangre (/su sangre)",
+      "dialect": null
+    }
+  ],
+  "uuid": "8400f12c-955d-4ccd-9102-b7555135ef4f"
+}

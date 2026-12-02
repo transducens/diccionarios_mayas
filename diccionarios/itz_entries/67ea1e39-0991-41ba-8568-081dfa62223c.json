@@ -1,0 +1,29 @@
+{
+  "entryWord": "chäk-mocheʼen",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "colorado, rubio, color rojo de la tez",
+  "definitionDialect": "es",
+  "additional_text": "cptadj4c (adj & T) (19927/262) rcs CHÄK (1), MOCH (1)",
+  "examples": [
+    {
+      "example_maya": "Aʼ paal jeʼ-laʼ chäk=moch-eʼen",
+      "example_spa": "Este niño está colorado",
+      "dialect": null
+    },
+    {
+      "example_maya": "aj-chäk=moch-eʼen paal-ej",
+      "example_spa": "el niño rubio",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik-ej chäk=moch-eʼen wabʼin tuʼux tal-ij ich aʼ kʼin-ej",
+      "example_spa": "El hombre está bien colorado de donde vino bajo el sol",
+      "dialect": null
+    }
+  ],
+  "uuid": "67ea1e39-0991-41ba-8568-081dfa62223c"
+}

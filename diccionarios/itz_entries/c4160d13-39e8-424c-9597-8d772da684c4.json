@@ -1,0 +1,29 @@
+{
+  "entryWord": "ajxibʼ (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "varón (de gente)",
+  "definitionDialect": "general",
+  "additional_text": "nadj2cia rz XIBʼ (1) cfr ajxiibʼ, xibʼ (1a), xibʼ (1b); ajnoj-xibʼ, ajnukuch xibʼooʼ, ajnukuch-xibʼooʼ, ajnukuch xiibʼooʼ, nukuch xibʼooʼ, nukuch-xibʼooʼ, nukuch xiibʼooʼ",
+  "examples": [
+    {
+      "example_maya": "Yan jun=tuul aj-xibʼ",
+      "example_spa": "Hay un hombre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach aj-xibʼ (winik)",
+      "example_spa": "Es muy valiente, hombre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-xibʼ man-ij waʼyej, joʼm-ij u-kin-s-äb-äl",
+      "example_spa": "El hombre que pasó aquí, ya lo mataron",
+      "dialect": null
+    }
+  ],
+  "uuid": "c4160d13-39e8-424c-9597-8d772da684c4"
+}

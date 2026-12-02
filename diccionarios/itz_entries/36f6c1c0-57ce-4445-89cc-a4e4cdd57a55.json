@@ -1,0 +1,19 @@
+{
+  "entryWord": "maʼaj (la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "seca, linfático",
+  "definitionDialect": "",
+  "additional_text": "nla",
+  "examples": [
+    {
+      "example_maya": "U-yaj-il inw-ok-ej jokʼ-ij u-maʼaj",
+      "example_spa": "La herida de mi pie, me salió la seca",
+      "dialect": null
+    }
+  ],
+  "uuid": "36f6c1c0-57ce-4445-89cc-a4e4cdd57a55"
+}

@@ -1,0 +1,34 @@
+{
+  "entryWord": "chikleeroj",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "chiclero",
+  "definitionDialect": "Spanish",
+  "additional_text": "(1a) nla (19912268-71) (199122110-11) (199122170-71) (199122328-29)",
+  "examples": [
+    {
+      "example_maya": "I aʼ winik-ooʼ jeʼ-laʼ, k-u-bʼel u-meyaj-t-ooʼ aʼ chiiklej-ej, u-kʼabʼaʼ-ooʼ-ej, chikleero(j)",
+      "example_spa": "Y estos hombres, que van a trabajar el chicle se llaman chicleros",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ muchiilaj-ooʼ jeʼ-loʼ-ej laʼaytiʼ k-u-bʼel ti kʼabʼeet-tal t-aʼ chikleeroj-ej",
+      "example_spa": "Esas bolsas, las va a necesitar el chiclero",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ii, kaadʼaj mes, yan u-bʼo-t-ik aʼ chikleeroj-ej u-meyaj ix-chʼup-ej",
+      "example_spa": "Y cada mes, tiene que pagar el chiclero el trabajo de su mujer",
+      "dialect": null
+    },
+    {
+      "example_maya": "I l(aʼ)aytiʼ yan u-laj=pʼis-ik aʼ chiikle(j) jeʼ-loʼ k-u-kʼubʼ-ik aʼ chikleeroj-ej",
+      "example_spa": "Y el tiene que pesar todo, el chicle, eso que entrega el chiclero",
+      "dialect": null
+    }
+  ],
+  "uuid": "465ec26c-6ee5-4e94-bef8-0ff14e8ecc79"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "tak-tak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tener muchas ganas",
+  "definitionDialect": "general",
+  "additional_text": "cptadj (redup) rz TAK (4) cfr tak (4a)",
+  "examples": [
+    {
+      "example_maya": "Tak-tak aʼ winik-ej",
+      "example_spa": "El hombre tiene muchas ganas",
+      "dialect": null
+    }
+  ],
+  "uuid": "89c7592f-e32a-48ed-ac2b-8197d6d4c8d9"
+}

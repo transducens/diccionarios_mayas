@@ -1,0 +1,24 @@
+{
+  "entryWord": "tzʼän-tzʼän-jaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "saturado con agua, bajo, empozadero de agua, tierra inundable",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptadj (T & T & n1) rcs TZʼÄM (1), JAʼ (1)",
+  "examples": [
+    {
+      "example_maya": "aj-tzʼän=tzʼän=jaʼ luʼum",
+      "example_spa": "la tierra baja, saturada con agua",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ luʼum-ej tzʼän=tzʼän=jaʼ",
+      "example_spa": "La tierra está saturada con agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "a55e6f2a-f21d-4859-8c20-f39b76960db2"
+}

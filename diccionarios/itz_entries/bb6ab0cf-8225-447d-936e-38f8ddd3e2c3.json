@@ -1,0 +1,19 @@
+{
+  "entryWord": "teesil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "lo bajo, poca profundidad",
+  "definitionDialect": "Español",
+  "additional_text": "n3b, n3d",
+  "examples": [
+    {
+      "example_maya": "U-tees-il aʼ jaʼ-ej maʼ tun-chaʼ-ik in-xot=jaʼ",
+      "example_spa": "Lo bajo del agua no me deja nadar",
+      "dialect": null
+    }
+  ],
+  "uuid": "bb6ab0cf-8225-447d-936e-38f8ddd3e2c3"
+}

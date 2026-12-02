@@ -1,0 +1,49 @@
+{
+  "entryWord": "tziik (la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "respeto",
+  "definitionDialect": "es",
+  "additional_text": "nval tziik > tzik (op) var tzik cfr yan utziik (tiʼij)",
+  "examples": [
+    {
+      "example_maya": "Ma-an a-tzi(i)k",
+      "example_spa": "No tienes respeto, eres malcriado",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-ten maʼ-an in-tzi(i)k",
+      "example_spa": "Yo, no tengo respeto, soy malcriado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach yan u-tzik aʼ winik-ej",
+      "example_spa": "El hombre tiene mucho respeto",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-uy-otoch kaʼan-s-äbʼ-ij kaʼ yan-ak u-tzik",
+      "example_spa": "En su casa lo enseñaron a tener (a que tenga) respeto",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik-ej maʼan u-tzi(i)k",
+      "example_spa": "El hombre no tiene respeto, es grosero",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach yan in-tzik tiʼij ix-Mariiyaj",
+      "example_spa": "Tengo mucho respeto a María",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ yan-aj-ij u-tzik tiʼij",
+      "example_spa": "No tuvo respeto para él",
+      "dialect": null
+    }
+  ],
+  "uuid": "398b5893-dcd3-4c13-9845-93e29adc2f35"
+}

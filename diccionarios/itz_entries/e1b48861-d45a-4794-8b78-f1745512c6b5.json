@@ -1,0 +1,29 @@
+{
+  "entryWord": "tzolik uxikin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aconsejarlo",
+  "definitionDialect": "general",
+  "additional_text": "frvt (vtr n1b) rz XIKIN (1)",
+  "examples": [
+    {
+      "example_maya": "Tzol-oʼ u-xikin!",
+      "example_spa": "¡Aconséjalo!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-in-tzol-ik u-xikin",
+      "example_spa": "Estoy aconsejándolo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-tzol-ik in-xikin",
+      "example_spa": "Me está aconsejando",
+      "dialect": null
+    }
+  ],
+  "uuid": "e1b48861-d45a-4794-8b78-f1745512c6b5"
+}

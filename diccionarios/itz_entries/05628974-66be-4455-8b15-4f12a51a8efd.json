@@ -1,0 +1,19 @@
+{
+  "entryWord": "paak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "chapear (con machete)",
+  "definitionDialect": "",
+  "additional_text": "vact (19927/138) cfr ajpaak, ixpaak",
+  "examples": [
+    {
+      "example_maya": "K-a-kʼoch-ol-ej k-a-paak, laʼaytiʼ aʼ-loʼ a-meyaj-ej",
+      "example_spa": "Cuando llegués, chapeás, eso es el trabajo",
+      "dialect": null
+    }
+  ],
+  "uuid": "05628974-66be-4455-8b15-4f12a51a8efd"
+}

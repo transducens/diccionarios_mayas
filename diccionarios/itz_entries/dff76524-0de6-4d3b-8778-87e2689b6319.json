@@ -1,0 +1,19 @@
+{
+  "entryWord": "watzʼkʼatak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "doblándose, meciéndose",
+  "definitionDialect": "",
+  "additional_text": "adj3 rz WÄTZʼ (1) var wätzʼkʼätak",
+  "examples": [
+    {
+      "example_maya": "U-kʼabʼ aʼ cheʼ-ej watzʼ-kʼ-atak",
+      "example_spa": "La rama del palo se dobla",
+      "dialect": null
+    }
+  ],
+  "uuid": "dff76524-0de6-4d3b-8778-87e2689b6319"
+}

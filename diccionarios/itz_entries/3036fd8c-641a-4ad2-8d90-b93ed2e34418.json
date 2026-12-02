@@ -1,0 +1,29 @@
+{
+  "entryWord": "-ek",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "adjetivo",
+  "definitionDialect": "Spanish",
+  "additional_text": "(2) ADJ (adj1b) -Vk suf",
+  "examples": [
+    {
+      "example_maya": "Aʼ tun-ich-ej pech-ek",
+      "example_spa": "La piedra tiene un lado plano (está ovalada) (19927/ 2256)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ cheʼ-ej maʼ kiʼ t-u-men jach mech-ek",
+      "example_spa": "El palo no sirve porque está torcido (19927/2733)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ cheʼ-ej tzel-ek",
+      "example_spa": "El palo está de canto (19927/2742)",
+      "dialect": null
+    }
+  ],
+  "uuid": "3036fd8c-641a-4ad2-8d90-b93ed2e34418"
+}

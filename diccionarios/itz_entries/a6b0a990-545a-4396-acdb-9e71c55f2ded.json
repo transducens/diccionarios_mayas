@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼäs chʼul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "medio mojado, algo mojado, húmedo",
+  "definitionDialect": "",
+  "additional_text": "fradj (cuant adj) sin chʼuchʼul",
+  "examples": [
+    {
+      "example_maya": "Im-pol-ej käs chʼul et-el aʼ yeebʼk-u-lubʼ-ul-ej",
+      "example_spa": "Mi cabeza está humeda con la nieve que cae",
+      "dialect": null
+    }
+  ],
+  "uuid": "a6b0a990-545a-4396-acdb-9e71c55f2ded"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "chochok-wenel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sonámbular",
+  "definitionDialect": "es",
+  "additional_text": "cptvi (adv & vi) rcs CHOK (2), WEN (1) cfr ajchochok-wenel, chokot-wenel, ixchochok-wenel",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej, tulakal kʼin k-u-cho-chok=wen-el",
+      "example_spa": "El hombre, todos los días es sonámbulo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Cho-chok-wen-een et-e(l) akʼäʼ",
+      "example_spa": "Fui sonámbulo anoche",
+      "dialect": null
+    }
+  ],
+  "uuid": "b850edb5-dbb5-4a5c-9d42-28fef44c953e"
+}

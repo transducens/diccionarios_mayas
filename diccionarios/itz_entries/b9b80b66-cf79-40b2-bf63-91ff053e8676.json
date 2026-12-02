@@ -1,0 +1,24 @@
+{
+  "entryWord": "yaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "chicozapote Sapotaceae Manilkara zapota",
+  "definitionDialect": "es",
+  "additional_text": "(1a) nla npf, ap (19912266) (19933/112) Árbol silvestre Madera para horcones Cáscara da tinta roja para curtir pieles Fruta es comestible Se distingue los tipos por la forma de la hoja El zapote colorado tiene hojas más grandes Nombrados por el color de la cáscara y la fruta cfr chikibʼul (1a); ajbʼox tzʼitzʼ-yaʼ, ajchäk yaʼ, ajsäk tzʼitzʼ-yaʼ, ajsäk yaʼ, bʼox tzʼitzʼ-yaʼ, chäk yaʼ, itz yaʼ, säk tzʼitzʼ-yaʼ, säk yaʼ, sikil-yaʼ, tzʼitzʼ-yaʼ",
+  "examples": [
+    {
+      "example_maya": "tuʼux yan yaabʼ, (u-)cheʼ-i(l) yaʼ",
+      "example_spa": "donde hay muchos palos de chicozapote",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ-loʼ maʼ yaʼ-iʼij",
+      "example_spa": "Eso no es chicozapote",
+      "dialect": null
+    }
+  ],
+  "uuid": "b9b80b66-cf79-40b2-bf63-91ff053e8676"
+}

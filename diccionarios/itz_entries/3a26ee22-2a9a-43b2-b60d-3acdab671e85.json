@@ -1,0 +1,24 @@
+{
+  "entryWord": "ajnojol",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sur",
+  "definitionDialect": "",
+  "additional_text": "nadj2aii rz NOJOL (1) cfr nojol (1b); ajnojol-kaʼan, tojil ajnojol",
+  "examples": [
+    {
+      "example_maya": "i tuʼux k-u-tal aj-nojol, ii u-laakʼ-ej u-kʼabʼaʼ aj-xäman",
+      "example_spa": "ydonde viene ajnojol (sur), y el otro se llama ajxaman (norte) (19911936-37)",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-chun aʼ witz-ej, y-okʼ aj-nojol yan",
+      "example_spa": "En el tronco del cerro, sobre el sur está (19927/137)",
+      "dialect": null
+    }
+  ],
+  "uuid": "3a26ee22-2a9a-43b2-b60d-3acdab671e85"
+}

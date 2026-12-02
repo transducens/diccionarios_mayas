@@ -1,0 +1,39 @@
+{
+  "entryWord": "täkaʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mandarlo, ordenarlo",
+  "definitionDialect": "es",
+  "additional_text": "vt (199122238-40) ʼpas2, ʼvr rz TÄKAʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Tuʼux yan aʼ pekʼ t-u-täkaʼ-t-aj ten aj-Jwan-ej",
+      "example_spa": "¿Dónde está el perro que me mandó Juan?",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-täkaʼ-t-aj aʼ juʼum tzʼiibʼ-aʼan t-aʼ winik-ej",
+      "example_spa": "Le mandé la carta (el papel escrito) al hombre",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-täkaʼ-t-aj aj-Josej kaʼ u-tal-es in-tzimin",
+      "example_spa": "Mandé a José a traer mi bestia",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-in-täkaʼ-t-ik-ooʼ kaʼ u-bʼet-ooʼ",
+      "example_spa": "Estoy mandándolos que lo hagan",
+      "dialect": null
+    },
+    {
+      "example_maya": "yan u-tzʼäk-ik u-bʼaj mak et-el aʼ tzʼak k-u-täkaʼ-t-ik aʼ tzʼul-ej",
+      "example_spa": "hay que curarse uno con la medicina que manda el patrón",
+      "dialect": null
+    }
+  ],
+  "uuid": "aa21e880-9f81-4495-ae73-a25322037def"
+}

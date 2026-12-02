@@ -1,0 +1,29 @@
+{
+  "entryWord": "satäl tiʼij",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "perderse",
+  "definitionDialect": "",
+  "additional_text": "frvi (vi proOI) (19805/3020) (19932/1472) cfr satäl, tiʼij (1c)",
+  "examples": [
+    {
+      "example_maya": "Sat-ij ten in-kʼekʼen säk joʼlej-ij",
+      "example_spa": "Perdí mi cerdo blanco ayer",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ tzimin jeʼ-loʼ jach bʼay aʼ sat-ij ten-ej",
+      "example_spa": "El caballo ése se parece mucho al que se me perdió",
+      "dialect": null
+    },
+    {
+      "example_maya": "Sat-ij (tiʼij) u-tzimin-ooʼ",
+      "example_spa": "Se le perdió a él sus bestias",
+      "dialect": null
+    }
+  ],
+  "uuid": "984293f9-bd0c-44a8-b55b-427a067b7d0f"
+}

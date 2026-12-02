@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼaʼ uchuʼuch",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "leche de su pecho",
+  "definitionDialect": "Spanish",
+  "additional_text": "frnposd (n1b of nlb) rz CHUUCH (1) cfr kʼaʼ chuuch sin kʼaupel",
+  "examples": [
+    {
+      "example_maya": "u-kʼaʼu-chuʼuch ix-chʼup-ej",
+      "example_spa": "la leche de la teta de la mujer",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "badadb40-4386-4821-97bd-85ec723adcd2"
+}

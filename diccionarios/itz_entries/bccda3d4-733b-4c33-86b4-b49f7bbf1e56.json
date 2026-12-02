@@ -1,0 +1,24 @@
+{
+  "entryWord": "kʼäxik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "amarrarse",
+  "definitionDialect": "",
+  "additional_text": "vr (19912174-77) (199122120-21)",
+  "examples": [
+    {
+      "example_maya": "I ti aʼ tiyeempo(j) tan-uy-alkä-pach-ooʼ-ej tziik-ooʼ porke(j) u-laj-käx-m-aj u-baj, aj-ton i u-chʼup-al-ej",
+      "example_spa": "Y en el tiempo que están en brama, están bravos, porque andan entorchandos, el macho y la hembra",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ii, tuux k-u-käx-ik u-baj aʼ winik tuʼux k-u-bʼel ti nakʼ-äl t-aʼ cheʼ-ej",
+      "example_spa": "Y donde se amarra el hombre es donde va a subir al palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "bccda3d4-733b-4c33-86b4-b49f7bbf1e56"
+}

@@ -1,0 +1,39 @@
+{
+  "entryWord": "nojoch",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "grande, divino, importante",
+  "definitionDialect": "",
+  "additional_text": "adjla nojoch > nooch (op) Se usa en singular var nooch cfr noj (1a), nonojoch, nukuch; ajNojoch Dʼiyos ff, ajnooch-winik, kʼäs nojoch, ixnojoch-koʼlel, ixnojoch-tat, ixnooch-koʼlel, ixnooch-tat, nojoch-nojoch, nooch-koʼlel, nooch-winik",
+  "examples": [
+    {
+      "example_maya": "aʼ noj-och naj-ej",
+      "example_spa": "la gran casa",
+      "dialect": null
+    },
+    {
+      "example_maya": "aʼ naj noj-och-ej",
+      "example_spa": "la casa grande",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach noj-och",
+      "example_spa": "muy grande",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ kol tuʼux k-in-meyaj-ej noj-och",
+      "example_spa": "La milpa donde trabajo es grande (19799/251)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik noj-och-ej kim-ij",
+      "example_spa": "El hombre grande murió",
+      "dialect": null
+    }
+  ],
+  "uuid": "a2ff6f17-3b51-449e-bd2c-4b43e5dd5634"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "jum-pak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "una vez",
+  "definitionDialect": "",
+  "additional_text": "cptnum (num & cln) jun=pak > jumpak (op) rcs JUN- (1), PAK (2)",
+  "examples": [
+    {
+      "example_maya": "ʼOochoj kekʼen-00ʼ kʼoch-ooʼ jum=pak ich aʼ kol-ej",
+      "example_spa": "Ocho coches llegaron una vez adentro de la milpa",
+      "dialect": null
+    },
+    {
+      "example_maya": "I laʼaytiʼ, käj-aʼan ten t-uy-al-aj ten jum=pak",
+      "example_spa": "Y yo, me recuerdo, me dijo una vez (19922158-59)",
+      "dialect": null
+    },
+    {
+      "example_maya": "jum=pak t-aʼ jaab-ej",
+      "example_spa": "una vez al año, anual",
+      "dialect": null
+    }
+  ],
+  "uuid": "a5111c42-5d48-4460-8beb-174f03b516d0"
+}

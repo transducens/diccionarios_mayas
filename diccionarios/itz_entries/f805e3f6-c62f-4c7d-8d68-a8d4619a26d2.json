@@ -1,0 +1,24 @@
+{
+  "entryWord": "il",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ver, cuidar",
+  "definitionDialect": "es",
+  "additional_text": "(6a) ap cfr ajʼil, ilik (3), ilnajaʼan, ixʼil, iil; ajʼil-kʼekʼen, ajʼil-naj, il-bʼaj, il-bʼakum, il-kʼekʼen, il-naj, il-paal",
+  "examples": [
+    {
+      "example_maya": "Bʼin-een ti ʼil",
+      "example_spa": "Fui a ver",
+      "dialect": "itza'"
+    },
+    {
+      "example_maya": "il-n-aj-een",
+      "example_spa": "fui cuidador",
+      "dialect": "itza'"
+    }
+  ],
+  "uuid": "f805e3f6-c62f-4c7d-8d68-a8d4619a26d2"
+}

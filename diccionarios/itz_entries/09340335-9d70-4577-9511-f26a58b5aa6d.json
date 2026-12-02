@@ -1,0 +1,29 @@
+{
+  "entryWord": "läkik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "despegarlo, arrancarlo, desclavarlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr (199113107) cfr lakkʼesik",
+  "examples": [
+    {
+      "example_maya": "Läk-äʼ!",
+      "example_spa": "¡Despégalo!",
+      "dialect": null
+    },
+    {
+      "example_maya": "ya maʼ pat-aj-ij u-läk-ik",
+      "example_spa": "ya no pudo arrancarlo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ paal-ej tan-u-läk-ik u-taan u-xanaʼ",
+      "example_spa": "El niño está arrancando la suela de su zapato",
+      "dialect": null
+    }
+  ],
+  "uuid": "09340335-9d70-4577-9511-f26a58b5aa6d"
+}

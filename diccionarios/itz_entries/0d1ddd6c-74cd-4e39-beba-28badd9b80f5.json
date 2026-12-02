@@ -1,0 +1,29 @@
+{
+  "entryWord": "jutzʼkʼaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "zafarse, sobarse, caerse",
+  "definitionDialect": "general",
+  "additional_text": "vi (celer) cfr jutzʼul",
+  "examples": [
+    {
+      "example_maya": "Tan-u-jutzʼ-k-aJ-al aʼ tun-ich-ej",
+      "example_spa": "Está zafándose la piedra",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-jutzʼ-k-aj-al pach-il",
+      "example_spa": "Está cayéndose para atrás",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-jutzʼ-k-aJ-al ich-il",
+      "example_spa": "Está cayéndose para adentro",
+      "dialect": null
+    }
+  ],
+  "uuid": "0d1ddd6c-74cd-4e39-beba-28badd9b80f5"
+}

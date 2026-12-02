@@ -1,0 +1,34 @@
+{
+  "entryWord": "bʼisik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "llevarlo, conducirlo",
+  "definitionDialect": "",
+  "additional_text": "caus1 rz BʼIN (2) cfr bʼelsik, bʼensik; taan-bʼisik",
+  "examples": [
+    {
+      "example_maya": "Tan-in-bʼi-s-ik aj-Josej t- u-men maʼ u-kʼaʼool waʼyeʼ",
+      "example_spa": "Estoy llevando a José porque no conoce aquí",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-bʼi-s-ik bʼaʼal=cheʼ ti jan-al ii yan im- bʼi-s-ik ti tzʼäk-bʼ-äl",
+      "example_spa": "y tengo que llevarlo a curación (1991116)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ t-in-bʼi-s-ik-ech bʼa-jeʼ-laʼ-ej",
+      "example_spa": "No te llevo ahora (199116124)",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-täkaʼ-t-ik-ech ke maʼ a-bʼi-s-ik (/a-bʼen-s-ik)",
+      "example_spa": "Te estoy mandando que no lo lleves (197912/49)",
+      "dialect": null
+    }
+  ],
+  "uuid": "db145832-cfbb-4f41-b6b0-8505a5d5c4cd"
+}

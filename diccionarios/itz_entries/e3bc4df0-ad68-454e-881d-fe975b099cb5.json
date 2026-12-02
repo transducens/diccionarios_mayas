@@ -1,0 +1,19 @@
+{
+  "entryWord": "pitik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "soltarlo",
+  "definitionDialect": "general",
+  "additional_text": "vtr rz PIT (1) cfr pitkʼesik sin jal-kʼäʼtik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-pit-ik aʼ tzimin-ej",
+      "example_spa": "Está soltando la bestia",
+      "dialect": null
+    }
+  ],
+  "uuid": "e3bc4df0-ad68-454e-881d-fe975b099cb5"
+}

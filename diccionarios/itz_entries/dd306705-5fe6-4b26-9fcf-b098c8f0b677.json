@@ -1,0 +1,34 @@
+{
+  "entryWord": "mes",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mes",
+  "definitionDialect": "Español",
+  "additional_text": "(la) nla (199115189-90) (199122170-71) (19933/131) cfr mesil; dʼeesdʼej bʼajeʼlaʼ tuchumuk mes, yax semaanajil mes",
+  "examples": [
+    {
+      "example_maya": "Ya yan, ox=pʼe mes xik-ech, ti tzʼon",
+      "example_spa": "Ya tiene tres meses que fuiste a tirar",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ii, kaadʼaj mes, yan u-bʼoʼ-t-ik aʼ chikleeroj-ej u-meyaj ix-chʼup-ej",
+      "example_spa": "Y cada mes, tiene que pagar el chiclero su trabajo de la mujer",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ix-chʼup-ej bʼel u-kaʼaj t-u-men ya chuk-p-aj-ij u-mes",
+      "example_spa": "La mujer ya se va porque ya completó su mes",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan jum=pʼe mes kaJ-ak im-pakʼ-t-ik-ech",
+      "example_spa": "Ya tiene un mes que te he estado esperando",
+      "dialect": null
+    }
+  ],
+  "uuid": "dd306705-5fe6-4b26-9fcf-b098c8f0b677"
+}

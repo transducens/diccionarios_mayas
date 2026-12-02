@@ -1,0 +1,19 @@
+{
+  "entryWord": "waaykuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hacerlo brujo",
+  "definitionDialect": "es",
+  "additional_text": "caus2 Teach witchcraft to another cfr waaytik",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej tan-u-waay-kun-t-ik u-paal",
+      "example_spa": "El hombre está haciendo brujo a su hijo",
+      "dialect": null
+    }
+  ],
+  "uuid": "f2da6ae1-954f-41a3-920c-8a4e1b52dce4"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "pinool (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pinole, bebida de maíz tostado",
+  "definitionDialect": "general",
+  "additional_text": "nla",
+  "examples": [
+    {
+      "example_maya": "Aʼ pinool-ej, u-kafej-il kʼel-bʼil ixiʼim",
+      "example_spa": "El pinol es café, de maíz tostado",
+      "dialect": null
+    }
+  ],
+  "uuid": "dca70625-5560-478f-85f9-188195d86191"
+}

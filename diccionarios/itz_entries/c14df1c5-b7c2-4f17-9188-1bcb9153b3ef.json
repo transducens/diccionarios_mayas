@@ -1,0 +1,24 @@
+{
+  "entryWord": "kristiyaanoj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cristiano, persona",
+  "definitionDialect": "Spanish",
+  "additional_text": "nlc (199123152-153) sin maak (1a)",
+  "examples": [
+    {
+      "example_maya": "K-u-jok-s-ik-oo jum=pʼee(l) joʼol, kristyaano(j), winik-ooʼ",
+      "example_spa": "Sacan una calabera de hombres cristianos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach yaabʼ kristiyaanoj-ooʼ",
+      "example_spa": "Hay muchas personas",
+      "dialect": null
+    }
+  ],
+  "uuid": "c14df1c5-b7c2-4f17-9188-1bcb9153b3ef"
+}

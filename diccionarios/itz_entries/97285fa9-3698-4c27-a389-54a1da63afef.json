@@ -1,0 +1,24 @@
+{
+  "entryWord": "temlik",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "empozarlo",
+  "definitionDialect": "Español",
+  "additional_text": "vt3 ʼnva2b cfr temik",
+  "examples": [
+    {
+      "example_maya": "Tan-in-tem-l-ik jaʼ",
+      "example_spa": "Estoy empozando agua",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "U-kaʼaj u-tem-l-ej",
+      "example_spa": "Va a empozarlo",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "97285fa9-3698-4c27-a389-54a1da63afef"
+}

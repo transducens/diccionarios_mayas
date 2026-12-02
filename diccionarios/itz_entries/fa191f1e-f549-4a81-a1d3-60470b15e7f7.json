@@ -1,0 +1,29 @@
+{
+  "entryWord": "nojoch-winik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "señor, hombre de respeto, adulto, antepasado",
+  "definitionDialect": "",
+  "additional_text": "frn2ciia (adj n1) Se usa en singular var nooch-winik cfr ajnojoch-winik, nojoch winik",
+  "examples": [
+    {
+      "example_maya": "kaʼ nakʼ-äk-en t-aʼ noj naj tuʼux yan aʼ noj-och winik-ej",
+      "example_spa": "que yo suba a la gran casa donde está el gran hombre (alcalde) (199192-3)",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼ t-uy-il-a(j) bʼin u-bʼaj aʼ ʼoch-ej et-e(l) jun=tuul noj-och winik u-kʼabʼaʼ ʼAyim",
+      "example_spa": "entonces se encontraron el zorro con un gran hombre que se llama Lagarto (19911462-63)",
+      "dialect": null
+    },
+    {
+      "example_maya": "laʼaytiʼ t-u-kin-s-aj aʼ noj-och winik xan jeʼ-loj",
+      "example_spa": "él mató a ese señor también (1992190-93)",
+      "dialect": null
+    }
+  ],
+  "uuid": "fa191f1e-f549-4a81-a1d3-60470b15e7f7"
+}

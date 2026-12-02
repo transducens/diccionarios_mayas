@@ -1,0 +1,34 @@
+{
+  "entryWord": "naaltik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ganarlo",
+  "definitionDialect": "Español",
+  "additional_text": "vt Vocal larga en todas formas",
+  "examples": [
+    {
+      "example_maya": "A: T-a-jokʼ-s-aj u-tool a-kon-ol-ej? B: T-in-jokʼ-s-aj I yaabʼ t-in-naal-t-aj",
+      "example_spa": "A: ¿Sacaste el precio de tu venta? B: Lo saqué Y bastante le gané",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-naal-t-ik u-kux-tal",
+      "example_spa": "Se está ganando la vida",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-meyaj-ej tan-u-naal-t-ik jornal",
+      "example_spa": "El trabajador está ganando jornal",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-naal-t-ik maʼloʼ ta=kʼin t-u-meyaj-ej",
+      "example_spa": "Está ganando buen dinero en su trabajo",
+      "dialect": null
+    }
+  ],
+  "uuid": "a57a0c2a-881c-41e6-b94e-908ab68dbcf5"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "sinik",
+  "entryWordDialect": "itza",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hormiga",
+  "definitionDialect": "es",
+  "additional_text": "(1a) nla cfr ajsakal, ajsay, ajwex, ixmandʼiingaj; ajbʼox chibʼil-sinik, ajchäk chibʼil-sinik, ajchibʼil-sinik, ajsinik-cheʼ, ajtuʼ-sinik, bʼalum-sinik, bʼox chibʼil-sinik, chak chibʼil-sinik, chibʼil-sinik, ixbʼalum-sinik, muuchʼ-sinik, muul sinik, tuʼ-sinik",
+  "examples": [
+    {
+      "example_maya": "Aʼ jun=muuchʼ sinik-ej laj kim-ij",
+      "example_spa": "El montón de hormigas todos murieron",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-muuchʼ-al aʼ sinik-ej bʼin-00ʼ",
+      "example_spa": "El montón de hormigas se fueron",
+      "dialect": null
+    }
+  ],
+  "uuid": "411653d3-edb7-42b2-bdab-af3fa80d7a9d"
+}

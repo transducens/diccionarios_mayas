@@ -1,0 +1,19 @@
+{
+  "entryWord": "lukʼsäpaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "quitarse",
+  "definitionDialect": "es",
+  "additional_text": "pas2 No usado en el pasado o con la primera o segunda persona rz LUKʼ (3)",
+  "examples": [
+    {
+      "example_maya": "U-kaʼaj ti lukʼ-sä-p-aJ-al ich-il-oʼon",
+      "example_spa": "Van a sacar alguien entre nosotros",
+      "dialect": null
+    }
+  ],
+  "uuid": "dd3498de-75b9-4c9a-80ca-a18533b413e0"
+}

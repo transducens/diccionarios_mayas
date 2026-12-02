@@ -1,0 +1,19 @@
+{
+  "entryWord": "jun-teek",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "una mata",
+  "definitionDialect": "es",
+  "additional_text": "cptnum (num & cln) Se usa este clasificador numeral para plantas con tallo o tronco",
+  "examples": [
+    {
+      "example_maya": "jun=teek cheʼ",
+      "example_spa": "una mata de palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "16ca6aac-19c3-43bb-a941-ed212b40c258"
+}

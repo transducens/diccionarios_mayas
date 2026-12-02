@@ -1,0 +1,29 @@
+{
+  "entryWord": "tzimin (la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "bestia, caballo, mula",
+  "definitionDialect": "",
+  "additional_text": "nla",
+  "examples": [
+    {
+      "example_maya": "Lubʼ-ij y-okʼ u-tzimin, lubʼ-ij t-u-tzimin",
+      "example_spa": "cayó de su caballo",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-tal aʼ tzimin jeʼ-laj yaabʼ u-kuch",
+      "example_spa": "Viene esta bestia demasiado cargada",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼoon t-a-bʼoʼ-t-aj y-okʼ aʼ tzimin-ej?",
+      "example_spa": "¿Cuánto pagaste por",
+      "dialect": null
+    }
+  ],
+  "uuid": "349a4837-ecc6-46c8-8a07-0aa05e2b52ab"
+}

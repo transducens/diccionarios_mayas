@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼaʼ-teʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "remarlo",
+  "definitionDialect": "es",
+  "additional_text": "vt ʼpas2, ʼvr rcs BʼAʼ- (1), -ΤΕʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Yan ki-bʼaʼ=teʼ-t-ik aʼ chem-ej y-okʼ uy-alkaʼ",
+      "example_spa": "Tenemos que remar la canoa para que corra (19926/118)",
+      "dialect": null
+    }
+  ],
+  "uuid": "f7a29c80-6d67-4c73-8460-5e27364ef5f8"
+}

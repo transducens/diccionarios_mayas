@@ -1,0 +1,19 @@
+{
+  "entryWord": "trokopas (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "brecha",
+  "definitionDialect": "",
+  "additional_text": "nla",
+  "examples": [
+    {
+      "example_maya": "Yan ki-jol-ik jum=pʼe trokopas waʼyej y-okʼ maʼ ki-sät-ik tuʼux lubʼ-ij aʼ pʼis-ej",
+      "example_spa": "Tenemos que abrir una brecha aquí para que no perdamos donde cayó la medida",
+      "dialect": null
+    }
+  ],
+  "uuid": "768e380f-8002-4bde-b217-157d0ed21ea3"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "lotik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "unirlo (dos cosas juntas)",
+  "definitionDialect": "es",
+  "additional_text": "vtr cfr lotkintik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-lot-ik u-kuch",
+      "example_spa": "Está uniendo (dos bultos de) su carga",
+      "dialect": null
+    }
+  ],
+  "uuid": "0280cb0c-1f1c-4575-b6ff-3417e3e31dd2"
+}

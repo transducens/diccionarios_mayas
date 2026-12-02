@@ -1,0 +1,34 @@
+{
+  "entryWord": "jokʼsik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sacarlo, expulsarlo, rescatarlo, sacarlo",
+  "definitionDialect": "es",
+  "additional_text": "caus1 (19912288-93)",
+  "examples": [
+    {
+      "example_maya": "Koʼox ki-jok-es taablaj",
+      "example_spa": "Vamos a sacar tabla",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jokʼ-es jaʼ et-el luch!",
+      "example_spa": "¡Saca aqua con jícara!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-Josej kʼoch-ij u-jokʼ-es-een",
+      "example_spa": "José llegó a sacarme",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ yax meyaj, yan u-bet-ik-ooʼ-ej k-u-bel u-chʼäk-a-ooʼ aʼ yax, cheʼ-ooʼ k-u-bel u-käx-t-ooʼ-ej t-u-jokʼ-s-ik-al-ooʼ uy-itz",
+      "example_spa": "El primer trabajo que tienen que hacer, van a cortar los primeros palos que van a buscar para sacarle su resina",
+      "dialect": null
+    }
+  ],
+  "uuid": "951f5276-0dac-405f-bcd5-42916d3fe677"
+}

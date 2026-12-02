@@ -1,0 +1,29 @@
+{
+  "entryWord": "sij",
+  "entryWordDialect": "itza",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sí",
+  "definitionDialect": "es",
+  "additional_text": "(1a) prz sij > si (op) var si (1) sin jaj (1a)",
+  "examples": [
+    {
+      "example_maya": "Pwes bʼa-laʼ sij tun-bʼet-ik jaʼ",
+      "example_spa": "Pues ahora sí está haciendo lluvia",
+      "dialect": null
+    },
+    {
+      "example_maya": "A(a)ʼ-loʼ sij maʼloʼ",
+      "example_spa": "Eso sí es bueno",
+      "dialect": null
+    },
+    {
+      "example_maya": "sij waʼyej, tulakal, yan kiw-an-t-ik ki-baj",
+      "example_spa": "sí, aquí, todos, nos tenemos que ayudar",
+      "dialect": null
+    }
+  ],
+  "uuid": "8a5a1cdc-8c7b-471e-b59e-bda46a904b86"
+}

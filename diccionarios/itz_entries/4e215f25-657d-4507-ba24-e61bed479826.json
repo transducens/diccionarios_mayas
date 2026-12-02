@@ -1,0 +1,39 @@
+{
+  "entryWord": "jakʼaʼan uyool",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estar asustado",
+  "definitionDialect": "",
+  "additional_text": "frest (part1 n1b) (199115180-82) (1992352-54) rz OOL (1) cfr ajjakʼaʼan-ʼool",
+  "examples": [
+    {
+      "example_maya": "Aʼ paal-ej, jak-aʼan uy-ool",
+      "example_spa": "El niño, está asustado",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-tzʼäk-ik t-u-men jak-aʼan uy-ool",
+      "example_spa": "Estoy curándolo porque está asustado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jakʼ-aʼan uy-ool t-u-laakʼ mak",
+      "example_spa": "Está asustado por otra gente",
+      "dialect": null
+    },
+    {
+      "example_maya": "I laʼayti-ej jak-aʼan uy-ool, k-uy-al-ik t-u-paal-ooʼ",
+      "example_spa": "Y él, está asustado, le dice a sus hijos",
+      "dialect": null
+    },
+    {
+      "example_maya": "i laʼaytiʼ-00ʼ aʼ nuk-uch winik-ooʼ t-u-tzʼaj u-baj-ooʼ u-kän-än-t-ooʼ aʼ tzimin-ej, ya jak-aʼan uy-ool-ooʼ",
+      "example_spa": "y ellos, los señores, se pusieron a cuidar la bestia ya estaban asustados",
+      "dialect": null
+    }
+  ],
+  "uuid": "4e215f25-657d-4507-ba24-e61bed479826"
+}

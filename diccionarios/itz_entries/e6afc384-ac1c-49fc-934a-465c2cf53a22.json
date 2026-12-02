@@ -1,0 +1,24 @@
+{
+  "entryWord": "cheʼ-cheʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "crudo",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptadj (redup) Sólo aparece en forma reduplicada rz CHEʼ (2) cfr ajcheʼ-cheʼ gas, gas cheʼ-cheʼ",
+  "examples": [
+    {
+      "example_maya": "Aʼ waj-ej maʼ kiʼ, jach cheʼ=cheʼ",
+      "example_spa": "La tortilla no sirve está muy cruda",
+      "dialect": null
+    },
+    {
+      "example_maya": "bʼaʼax cheʼ cheʼ",
+      "example_spa": "cosa cruda",
+      "dialect": null
+    }
+  ],
+  "uuid": "e6afc384-ac1c-49fc-934a-465c2cf53a22"
+}

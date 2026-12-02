@@ -1,0 +1,29 @@
+{
+  "entryWord": "ilik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "verlo, darse cuenta, dirijirlo",
+  "definitionDialect": "",
+  "additional_text": "(3) vtr",
+  "examples": [
+    {
+      "example_maya": "Aj-Jwan-ej maʼ kuch-ij uy-il-aʼ ke putzʼ-ij u-paal i aʼ-kaʼ t-uy-il-aj-ej, kap-ij ti okʼ-ol",
+      "example_spa": "Juan no se había dado cuenta que se huyó su hija y cuando se dio cuenta, se puso a llorar",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-ten in-kaʼa(j) inw-il-aʼ aʼ meyaj-ej kaʼ jokʼ-ok maʼloʼ",
+      "example_spa": "Yo voy a ver el trabajo para que salga bien",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-inw-il-ik maʼloʼ",
+      "example_spa": "Lo estoy viendo",
+      "dialect": null
+    }
+  ],
+  "uuid": "2ec30864-fd7f-4649-8b83-aa229538df53"
+}

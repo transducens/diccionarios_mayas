@@ -1,0 +1,19 @@
+{
+  "entryWord": "cheʼep-cheʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hacer cortes a la madera",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptvact (vact & n1) rz CHEʼ (1) cfr cheʼep (1b)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-cheʼep=cheʼ",
+      "example_spa": "Está haciendo muchos cortes a la madera",
+      "dialect": null
+    }
+  ],
+  "uuid": "010b2259-48fe-405a-9a17-f2e675038441"
+}

@@ -1,0 +1,44 @@
+{
+  "entryWord": "laj (4a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "todo, completamente",
+  "definitionDialect": "general",
+  "additional_text": "adv Frecuentemente incorporado en verbos cfr laj-tzʼopol, laj-ʼelel",
+  "examples": [
+    {
+      "example_maya": "Joʼm-ij in-laj=man t-u-bʼaakʼ tulakal aʼ kol-ej",
+      "example_spa": "Terminé de andar por toda la orilla de la milpa",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-laj=tzʼop-ol ich aʼ lukʼ-ej",
+      "example_spa": "Se hunde todo dentro del lodo",
+      "dialect": null
+    },
+    {
+      "example_maya": "tulakal u-koloj=cheʼ il tuʼux kot-aʼan aʼ naj-ej laj okol-aʼan",
+      "example_spa": "todo el cerco de palos donde está cercada la casa, todo está robado",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-täkʼ-ik kʼaakʼ tiʼij y-okʼ-ol u-laj=ʼel-el",
+      "example_spa": "Prende fuego a la (milpa) para que todo se queme",
+      "dialect": null
+    },
+    {
+      "example_maya": "Laj=kʼäj-aʼan ten tak bʼa-laj",
+      "example_spa": "Todo me recuerdo hasta ahora",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pwes bʼa-laʼ kasi(j) tulaka(l) aʼ mejen kol-ooʼ laj maʼloʼ",
+      "example_spa": "Pues ahora casi todas las milpitas están todas buenas",
+      "dialect": null
+    }
+  ],
+  "uuid": "89c9918b-a3bf-448b-881f-d30867661c97"
+}

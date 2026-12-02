@@ -1,0 +1,24 @@
+{
+  "entryWord": "maʼ tuyool yan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "no estar en sus cinco sentidos, estar loco",
+  "definitionDialect": "",
+  "additional_text": "frest (neg frprep exist) rcs OOL (1), YAAN (1)",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej maʼ t-uy-ool yan(-iʼij)",
+      "example_spa": "El hombre está loco",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ t-inw-ool yan-en",
+      "example_spa": "No estoy en mis cinco sentidos",
+      "dialect": null
+    }
+  ],
+  "uuid": "a906e32d-228d-48c9-b333-01410a4b51ee"
+}

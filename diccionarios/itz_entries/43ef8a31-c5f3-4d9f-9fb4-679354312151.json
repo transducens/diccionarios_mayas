@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzeʼektik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "astillarlo, destorcerlo",
+  "definitionDialect": "es",
+  "additional_text": "vt cfr tzeʼekkuntik sin tzeʼejtik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tzeʼek-t-ik aʼ cheʼ-ej tiʼij u-tʼäbʼ-ik u-kʼaakʼ",
+      "example_spa": "Está astillando el palo para encender su fuego",
+      "dialect": null
+    }
+  ],
+  "uuid": "43ef8a31-c5f3-4d9f-9fb4-679354312151"
+}

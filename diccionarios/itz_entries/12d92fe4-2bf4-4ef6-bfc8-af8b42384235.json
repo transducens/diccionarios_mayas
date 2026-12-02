@@ -1,0 +1,19 @@
+{
+  "entryWord": "lotol",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "unirse (un par)",
+  "definitionDialect": "Spanish",
+  "additional_text": "vi ʼvi(celer) cfr lottal",
+  "examples": [
+    {
+      "example_maya": "Aʼ pekʼ-ej tan-u-lot-ol et uy-etʼok",
+      "example_spa": "El perro se está uniendo con su compañero",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "12d92fe4-2bf4-4ef6-bfc8-af8b42384235"
+}

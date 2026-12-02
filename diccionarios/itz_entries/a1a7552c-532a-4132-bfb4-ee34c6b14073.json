@@ -1,0 +1,19 @@
+{
+  "entryWord": "wejaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "regado",
+  "definitionDialect": "es",
+  "additional_text": "part1 (19927/1713) sin kʼitaʼan",
+  "examples": [
+    {
+      "example_maya": "Aʼ bʼuʼul-ej wej-aʼan ti luʼum",
+      "example_spa": "El frijol está regado en el suelo",
+      "dialect": null
+    }
+  ],
+  "uuid": "a1a7552c-532a-4132-bfb4-ee34c6b14073"
+}

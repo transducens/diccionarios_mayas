@@ -1,0 +1,19 @@
+{
+  "entryWord": "tʼaʼtʼaraʼat (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "brinco, baile de lado",
+  "definitionDialect": "Spanish",
+  "additional_text": "nval",
+  "examples": [
+    {
+      "example_maya": "T-aw-il-aj u-tʼaʼtʼaraʼat aʼ winik-ej?",
+      "example_spa": "¿Viste su brinco del hombre?",
+      "dialect": null
+    }
+  ],
+  "uuid": "6f5f97da-3f1c-4440-bf4f-56fb354fb167"
+}

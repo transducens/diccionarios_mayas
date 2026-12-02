@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzaʼyäl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pegarse (tiro)",
+  "definitionDialect": "",
+  "additional_text": "vi ʼvi(celer)",
+  "examples": [
+    {
+      "example_maya": "i aʼ kʼa wakʼ-kʼ-aj-ij u-bʼaʼal in-tzon-ej maʼ tzaʼy-ij t-aʼ keej-ej",
+      "example_spa": "y cuando reventó el tiro de mi escopeta no le pegó al venado (19927/1213d)",
+      "dialect": null
+    }
+  ],
+  "uuid": "d9d57169-db86-41a7-8143-7a7c925eaabb"
+}

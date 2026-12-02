@@ -1,0 +1,19 @@
+{
+  "entryWord": "lukʼul umukʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "quitarse la fuerza, desmayarse",
+  "definitionDialect": "es",
+  "additional_text": "frvi (vir nlb) rcs LUKʼ (3), MUKʼ (1) cfr lukʼsik umukʼ sins lubʼul umukʼ, lubʼul uyool, lukʼul uyool",
+  "examples": [
+    {
+      "example_maya": "Lukʼ-ij u-mukʼ",
+      "example_spa": "Se quitó su fuerza",
+      "dialect": null
+    }
+  ],
+  "uuid": "bab2ac21-32c9-4d79-8174-7e2716579f93"
+}

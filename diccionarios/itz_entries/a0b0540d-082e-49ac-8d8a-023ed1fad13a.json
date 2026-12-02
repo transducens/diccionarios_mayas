@@ -1,0 +1,24 @@
+{
+  "entryWord": "tuchukbʼesaj dʼiiyes jaabʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cumplió diez años",
+  "definitionDialect": "",
+  "additional_text": "frvt (caus1 num n1) rz CHUK (1) cfr chukbʼesik; tubʼetaj dʼiiyes jaabʼ",
+  "examples": [
+    {
+      "example_maya": "Aʼ paal-ej t-u-chuk-bʼ-es-aj dʼiyes jaabʼ",
+      "example_spa": "El niño cumplió diez años",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-chuk-bʼ-es-ik dʼiyes jaabʼ",
+      "example_spa": "Está cumpliendo diez años",
+      "dialect": null
+    }
+  ],
+  "uuid": "a0b0540d-082e-49ac-8d8a-023ed1fad13a"
+}

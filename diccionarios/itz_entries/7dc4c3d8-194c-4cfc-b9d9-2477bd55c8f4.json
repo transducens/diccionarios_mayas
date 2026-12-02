@@ -1,0 +1,29 @@
+{
+  "entryWord": "nutzik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "añadirlo, extenderlo, ancharlo, alargarlo",
+  "definitionDialect": "",
+  "additional_text": "vtr ʼvr Esp cosas largas, ej, palo, mecate",
+  "examples": [
+    {
+      "example_maya": "T-u-nutz-aj aʼ cheʼ t-aʼ bʼej-ej",
+      "example_spa": "Añadió el palo en el camino",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ix chʼup-ej yan-aj-ij u-nutz-ik u-laakʼ u-xetʼ-el nokʼ t-u-chiʼ u-pik",
+      "example_spa": "La mujer tuvo que añadir otro pedazo de tela a su falda",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-nutz-aj u-pik",
+      "example_spa": "Alargó su falda",
+      "dialect": null
+    }
+  ],
+  "uuid": "7dc4c3d8-194c-4cfc-b9d9-2477bd55c8f4"
+}

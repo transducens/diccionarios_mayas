@@ -1,0 +1,24 @@
+{
+  "entryWord": "ajkinsäj-kʼekʼen",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "matador de coche",
+  "definitionDialect": "general",
+  "additional_text": "cptnag (nag & n1) (197911/223bc) (197911/ 132ab) rz KIM (1) cfr kinsaj (a), ajkinsaj-kʼekʼen, kinsäj- kʼekʼen",
+  "examples": [
+    {
+      "example_maya": "T-in-täkaʼ-t-aj aʼ winik aj-kin-s-ä(j)=kʼekʼen",
+      "example_spa": "Mandé al hombre, el matador de coche",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-kin- s-ä(j)=kʼekʼen-en",
+      "example_spa": "Soy matador de coches",
+      "dialect": null
+    }
+  ],
+  "uuid": "85f6e970-8fff-4bc1-bd84-511924b0820c"
+}

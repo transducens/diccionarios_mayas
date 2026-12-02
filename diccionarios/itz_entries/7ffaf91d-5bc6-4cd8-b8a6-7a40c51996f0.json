@@ -1,0 +1,24 @@
+{
+  "entryWord": "laʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "el, la, determinativo, artículo definido",
+  "definitionDialect": "",
+  "additional_text": "(2a) DET (19912379-81) (199123281-82) Forma rara, aparentemente equivalente arcaico de aʼ (1a) cfr aʼ (la), laʼloʼ",
+  "examples": [
+    {
+      "example_maya": "Peero bʼe-jeʼ-laʼ-ej, kaasiʼ laʼ naj-ooʼ-ej puuroj laaminaj u-tanaj aʼ mak-ooʼ",
+      "example_spa": "Pero ahora, casi, las casas, puro lamina hablan la gente",
+      "dialect": null
+    },
+    {
+      "example_maya": "Laʼ kʼuch jeʼ-loʼ-ej tiʼij u-bʼet-ik-al-ooʼ aʼ kibʼ-ej",
+      "example_spa": "El hilo eso es para hacer las velas",
+      "dialect": null
+    }
+  ],
+  "uuid": "7ffaf91d-5bc6-4cd8-b8a6-7a40c51996f0"
+}

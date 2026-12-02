@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzaamtal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ranciarse",
+  "definitionDialect": "",
+  "additional_text": "vinco",
+  "examples": [
+    {
+      "example_maya": "Maʼ a-jan-t-ik aʼ bʼäkʼ-ej t-u-men ya tan-u-tzaam-tal",
+      "example_spa": "No comas la carne porque está ranciándose",
+      "dialect": null
+    }
+  ],
+  "uuid": "f7e36633-3057-47d0-9c0b-94cba974ce90"
+}

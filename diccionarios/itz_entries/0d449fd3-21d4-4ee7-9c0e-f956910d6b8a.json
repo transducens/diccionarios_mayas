@@ -1,0 +1,24 @@
+{
+  "entryWord": "koton (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "camisa",
+  "definitionDialect": "",
+  "additional_text": "nla cfr ajkoton-chiʼik",
+  "examples": [
+    {
+      "example_maya": "Aʼ cheʼ-ej t-u-jät-kʼ-es-aj in-koton",
+      "example_spa": "El palo me rompió mi camisa (19927/124)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ koton-ej lech-aʼan t-aʼ jokʼ-o(l)=cheʼ-ej",
+      "example_spa": "La camisa está colgada en el gancho (19927/2243)",
+      "dialect": null
+    }
+  ],
+  "uuid": "0d449fd3-21d4-4ee7-9c0e-f956910d6b8a"
+}

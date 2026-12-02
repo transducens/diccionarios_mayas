@@ -1,0 +1,39 @@
+{
+  "entryWord": "yach",
+  "entryWordDialect": null,
+  "altEntryWord": "(la)",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aguijón, pene de niño",
+  "definitionDialect": "",
+  "additional_text": "nla",
+  "examples": [
+    {
+      "example_maya": "u-yach sinaʼan",
+      "example_spa": "aguijón de alacrán",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-yach xux",
+      "example_spa": "aguijón de avispa",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-yach sinik",
+      "example_spa": "aguijón de hormiga",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-jupʼ aʼ yach-ej jach yaj",
+      "example_spa": "El piquete del aguijón duele mucho",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-yach aʼ paal-ej",
+      "example_spa": "el pene del niño",
+      "dialect": null
+    }
+  ],
+  "uuid": "5f89713f-b79c-4cc4-b1a2-76e7ed7e3b9b"
+}

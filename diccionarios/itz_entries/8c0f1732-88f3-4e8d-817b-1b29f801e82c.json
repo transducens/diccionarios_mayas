@@ -1,0 +1,24 @@
+{
+  "entryWord": "nabʼaajaj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "navaja",
+  "definitionDialect": "Español",
+  "additional_text": "N (Esp navaja) nla",
+  "examples": [
+    {
+      "example_maya": "Aʼ nabʼaajaj jeʼ-laj jach kiʼ jiʼ-aʼan(-il), jach kiʼ u-yej",
+      "example_spa": "Esta navaja está bien afilada, tiene buen filo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-in-jiʼ-ik in-nabʼaajaj",
+      "example_spa": "Estoy afilando mi navaja",
+      "dialect": null
+    }
+  ],
+  "uuid": "8c0f1732-88f3-4e8d-817b-1b29f801e82c"
+}

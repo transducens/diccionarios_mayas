@@ -1,0 +1,29 @@
+{
+  "entryWord": "wälkʼesik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "darse vuelta, dar vuelta de gato",
+  "definitionDialect": "es",
+  "additional_text": "vr rz WÄL (1)",
+  "examples": [
+    {
+      "example_maya": "Wäl-kʼ-es a-bʼaj!",
+      "example_spa": "¡Da vuelta de gato!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-wäl-kʼ-es-ik u-bʼaj",
+      "example_spa": "Está dando vuelta de gato, está dándose vuelta",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-wäl-kʼ-es(-aj) u-bʼaj",
+      "example_spa": "Se dió vuelta de gato",
+      "dialect": null
+    }
+  ],
+  "uuid": "37e62086-a5c7-471e-bfd5-f7363ffdd6a2"
+}

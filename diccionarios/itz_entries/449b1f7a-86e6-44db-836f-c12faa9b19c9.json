@@ -1,0 +1,19 @@
+{
+  "entryWord": "sätzʼik ubʼaj",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estirarse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vr (19932/827)",
+  "examples": [
+    {
+      "example_maya": "Chil-en i sätzʼ-äʼ a-bʼaj",
+      "example_spa": "Acuéstate y estirá tu cuerpo",
+      "dialect": null
+    }
+  ],
+  "uuid": "449b1f7a-86e6-44db-836f-c12faa9b19c9"
+}

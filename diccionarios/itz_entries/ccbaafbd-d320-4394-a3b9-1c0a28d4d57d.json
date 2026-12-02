@@ -1,0 +1,19 @@
+{
+  "entryWord": "reyal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "real, moneda",
+  "definitionDialect": "Español",
+  "additional_text": "(1a) n1a",
+  "examples": [
+    {
+      "example_maya": "Aʼ reyal-ej ta=kʼin-aj-ij",
+      "example_spa": "El real fue dinero",
+      "dialect": null
+    }
+  ],
+  "uuid": "ccbaafbd-d320-4394-a3b9-1c0a28d4d57d"
+}

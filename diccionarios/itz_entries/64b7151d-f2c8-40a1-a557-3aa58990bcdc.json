@@ -1,0 +1,19 @@
+{
+  "entryWord": "ʼäyik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "extenderlo, tenderlo (cosa aguada)",
+  "definitionDialect": "",
+  "additional_text": "vtr cfr äykʼesik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-ʼäy-ik-ooʼ u-luʼum-il aʼ naj-ej",
+      "example_spa": "Están extendiendo el piso de la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "64b7151d-f2c8-40a1-a557-3aa58990bcdc"
+}

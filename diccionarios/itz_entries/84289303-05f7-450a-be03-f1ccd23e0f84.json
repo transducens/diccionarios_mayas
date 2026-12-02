@@ -1,0 +1,24 @@
+{
+  "entryWord": "tutzʼtal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "echarse, quedarse echado, estirarse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vp (19927/2264) (19927/2265) rz TUTZʼ (1)cf tutzʼbʼaj, tutzʼul",
+  "examples": [
+    {
+      "example_maya": "Jach kiʼ t-aw-ich a-tutzʼ-tal t-aʼ kʼaan-ej",
+      "example_spa": "Mucho te gusta estar echado en la hamaca",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ pekʼ-ej k-u-tutzʼ-tal tuʼux k-u-man-äl mak",
+      "example_spa": "El perro se echa donde uno pasa",
+      "dialect": null
+    }
+  ],
+  "uuid": "84289303-05f7-450a-be03-f1ccd23e0f84"
+}

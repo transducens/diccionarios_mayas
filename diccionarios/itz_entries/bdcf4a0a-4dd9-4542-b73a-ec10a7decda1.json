@@ -1,0 +1,29 @@
+{
+  "entryWord": "kiʼ uyool",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estar tranquilo, estar calmado, estar contento, estar alegre",
+  "definitionDialect": "",
+  "additional_text": "frest (adj nlb) rz OOL (1) cfr kiintik uyool, kikuntik uyool",
+  "examples": [
+    {
+      "example_maya": "Jach kiʼ uy-ool",
+      "example_spa": "Está calmada, contenta",
+      "dialect": null
+    },
+    {
+      "example_maya": "I laʼaytiʼ-ooʼ-ej jach kiʼ uy-ool-ooʼ",
+      "example_spa": "y ellos, están muy contentos (19911341)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼjach kiʼ inw-ool",
+      "example_spa": "No me sentía muy bien (1992224)",
+      "dialect": null
+    }
+  ],
+  "uuid": "bdcf4a0a-4dd9-4542-b73a-ec10a7decda1"
+}

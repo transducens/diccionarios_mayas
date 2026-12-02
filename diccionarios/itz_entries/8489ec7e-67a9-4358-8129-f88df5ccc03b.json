@@ -1,0 +1,44 @@
+{
+  "entryWord": "chikpaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aparecer, resultar",
+  "definitionDialect": "",
+  "additional_text": "pas2 rz CHIK (1) cfr chikaʼan",
+  "examples": [
+    {
+      "example_maya": "T-aʼ bej jeʼ-laj k-u-chik-p-ad-al bʼabʼaʼal",
+      "example_spa": "En este camino aparecen espantos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chik-p-aj-ij bʼabʼaʼal",
+      "example_spa": "Apareció espanto",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chik-p-aj-ij u-ta=kʼin aj-Jwan",
+      "example_spa": "Apareció el dinero de Juan",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ tuʼux k-u-chik-p-aJ-al aʼ luʼum maʼloʼ-ej k-u-pʼis-ik mak bʼoon, mansaana(j) u-kʼaʼt-ij mak u-bʼet-ej",
+      "example_spa": "Donde aparezca la tierra buena, mide uno cuantas manzanas quiere uno hacer",
+      "dialect": "1991.20.25-28"
+    },
+    {
+      "example_maya": "t-u-men aʼ ʼaleman-ej, maʼ chik-p-aj-ij, mix bʼi=kʼin chik-p-aj-ij",
+      "example_spa": "porque el alemán no apareció, nunca apareció",
+      "dialect": "1992.1.138-40"
+    },
+    {
+      "example_maya": "chik-p-aj-eech",
+      "example_spa": "apareciste",
+      "dialect": null
+    }
+  ],
+  "uuid": "8489ec7e-67a9-4358-8129-f88df5ccc03b"
+}

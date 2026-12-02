@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼamaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "lo ha dado, lo ha puesto",
+  "definitionDialect": "",
+  "additional_text": "vprf tzʼaj-m-aj > tzʼamaj (obl) rz TZʼAJ (1) cfr tzʼaJmaj",
+  "examples": [
+    {
+      "example_maya": "Uy-ok ix-chʼup-ej u-tzʼa-m-aj u-xanaʼ",
+      "example_spa": "El pie de la mujer tiene puesto el zapato (19927/2341)",
+      "dialect": null
+    }
+  ],
+  "uuid": "8c7b1f9d-8659-4eb6-892e-03a9f30bcb73"
+}

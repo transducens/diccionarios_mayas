@@ -1,0 +1,24 @@
+{
+  "entryWord": "määntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "prestarlo, darlo prestado",
+  "definitionDialect": "es",
+  "additional_text": "vt (199141) mäjantik > määntik (obl) ʼpas2, ʼvr rz MÄJAN (1)",
+  "examples": [
+    {
+      "example_maya": "Mään-t-ej ten a-chem-ej y aʼl-ej ten bʼoon u-tool",
+      "example_spa": "Préstame tu canoa y decime cuanto es su valor",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-mään-t-aj in-tzʼon ti jun=tu winik",
+      "example_spa": "Presté mi escopeta a un hombre",
+      "dialect": null
+    }
+  ],
+  "uuid": "c2880b44-5658-4537-a1cb-c77f2a5b6740"
+}

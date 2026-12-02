@@ -1,0 +1,24 @@
+{
+  "entryWord": "tzʼumik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hundirlo, bajarlo, digestionarlo (comida), aplastarlo (zacate)",
+  "definitionDialect": "general",
+  "additional_text": "vtr cfr tzʼumkintik, tzʼumkʼesik sin tzʼämik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tzʼum-ik u-jan-al",
+      "example_spa": "Está bajando su comida",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ kʼin-ej tan-u-tzʼum-ik u-taʼ ki-meyaj-ej",
+      "example_spa": "El sol está bajando la basura de nuestro trabajo (monte cortado)",
+      "dialect": null
+    }
+  ],
+  "uuid": "0c97312f-cb20-4b2f-9d19-a7bd1a48ded8"
+}

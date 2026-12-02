@@ -1,0 +1,19 @@
+{
+  "entryWord": "luunes",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "lunes",
+  "definitionDialect": "general",
+  "additional_text": "np (n1c) (19932/2160)",
+  "examples": [
+    {
+      "example_maya": "Bʼin-een aʼ kʼin luunes man-ij-ej",
+      "example_spa": "Fui el lunes pasado",
+      "dialect": null
+    }
+  ],
+  "uuid": "6a6ed5ef-6e6b-4068-a30a-d95de1d6a230"
+}

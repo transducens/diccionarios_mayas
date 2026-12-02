@@ -1,0 +1,19 @@
+{
+  "entryWord": "chun-kʼinkuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aclararlo (el mundo)",
+  "definitionDialect": "general",
+  "additional_text": "caus2 rz KʼIN (1)",
+  "examples": [
+    {
+      "example_maya": "Dʼiyos t-u-chun=kʼin-kun-t-aj tulakal y-okʼ-ol=kaʼ",
+      "example_spa": "Dios aclaró todo el mundo",
+      "dialect": null
+    }
+  ],
+  "uuid": "dce8eb10-7685-4c3d-8972-197181f51e9b"
+}

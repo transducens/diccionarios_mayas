@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼekʼenil kʼaax",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "coche de monte",
+  "definitionDialect": "general",
+  "additional_text": "frnposd (n3a of n1) (197911/2928) sin kitam (1a)",
+  "examples": [
+    {
+      "example_maya": "U-kʼekʼen-i(l) kʼaax tun-jan-t-ik in-kol",
+      "example_spa": "Es coche de monte comiendo mi milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "2acddf6f-be1a-41c2-ac7d-a085a2b199b8"
+}

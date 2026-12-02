@@ -1,0 +1,29 @@
+{
+  "entryWord": "uʼuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "untar, sobar",
+  "definitionDialect": "",
+  "additional_text": "vt",
+  "examples": [
+    {
+      "example_maya": "Uʼun-t-ej aʼ bʼiks t-a-kal-ej",
+      "example_spa": "Unta Vicks en tu garganta",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-inw-uʼun-t-ik gas t-in-tzel-ek",
+      "example_spa": "Estoy untando gas en mi canilla (para reumatismo)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-in-wuʼun-t-ik in-waj t-in-jan-al-ej",
+      "example_spa": "Estoy untando mi tortilla en la comida",
+      "dialect": null
+    }
+  ],
+  "uuid": "b1f29c43-6d7c-4c1c-a788-164872b30507"
+}

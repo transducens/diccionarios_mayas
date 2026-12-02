@@ -1,0 +1,29 @@
+{
+  "entryWord": "yax-chun",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "principio",
+  "definitionDialect": "es",
+  "additional_text": "cptnlb (adj & n1)",
+  "examples": [
+    {
+      "example_maya": "u-yax=chun aʼ semaanaj-ej",
+      "example_spa": "el principio de la semana",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-yax=chun aʼ meyaj-ej",
+      "example_spa": "el principio del trabajo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ix-kiʼmak-ʼool-al-ej, bʼi-kʼin u-yax-chun",
+      "example_spa": "La fiesta, ¿cuándo comienza?",
+      "dialect": null
+    }
+  ],
+  "uuid": "14148615-f631-4717-affd-8b1de4afe59f"
+}

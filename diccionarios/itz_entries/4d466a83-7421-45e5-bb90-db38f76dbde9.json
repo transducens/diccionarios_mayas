@@ -1,0 +1,19 @@
+{
+  "entryWord": "maanoj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mano (medida de maíz)",
+  "definitionDialect": "es",
+  "additional_text": "nla Una mano es cinco mazorcas",
+  "examples": [
+    {
+      "example_maya": "Tzʼaj ten jum-pʼe maanoj näl",
+      "example_spa": "Dame una mano de mazorcas",
+      "dialect": null
+    }
+  ],
+  "uuid": "4d466a83-7421-45e5-bb90-db38f76dbde9"
+}

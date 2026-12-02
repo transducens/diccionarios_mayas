@@ -1,0 +1,24 @@
+{
+  "entryWord": "kampameentoj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "campamento",
+  "definitionDialect": "Esp",
+  "additional_text": "KAMPAMEENTOJ (1) N (Esp campamento) (1a) n1a (199122315-17) (199122355-56)",
+  "examples": [
+    {
+      "example_maya": "k-u-kʼoch-ol aʼ ʼariyeero(j), et-el u-tzimin-ooʼ, tuʼux yan aʼ kampameentoj-ej",
+      "example_spa": "llega el arriero con sus mulas donde está el campamento",
+      "dialect": null
+    },
+    {
+      "example_maya": "aʼkin jeʼ-loʼ pat-al u-jok-ol t-u-kampameentoj-ej i (u-)tal-el t-uy-otoch",
+      "example_spa": "ese día puede salir de su campamento y venir a su casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "7054a978-1688-44bf-86bd-c28413c735c1"
+}

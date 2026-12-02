@@ -1,0 +1,19 @@
+{
+  "entryWord": "mut (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "almud, medida de diez libras",
+  "definitionDialect": "general",
+  "additional_text": "nla",
+  "examples": [
+    {
+      "example_maya": "u-mut ixiʼim",
+      "example_spa": "su almud de maíz",
+      "dialect": null
+    }
+  ],
+  "uuid": "a0b5524b-b51b-45ae-9478-947f51512e31"
+}

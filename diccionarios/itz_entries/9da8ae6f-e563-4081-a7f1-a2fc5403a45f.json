@@ -1,0 +1,24 @@
+{
+  "entryWord": "täkʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cocido",
+  "definitionDialect": "",
+  "additional_text": "adjle? ʼadj(redup) rz TÄKʼ (2) cfr täkʼan-täkʼan",
+  "examples": [
+    {
+      "example_maya": "Aʼ bʼäkʼ k-a-jan-t-ik-ej maʼ täkʼ-an",
+      "example_spa": "La carne que estás comiendo no está cocida",
+      "dialect": null
+    },
+    {
+      "example_maya": "toj täkʼan",
+      "example_spa": "bien cocido",
+      "dialect": null
+    }
+  ],
+  "uuid": "9da8ae6f-e563-4081-a7f1-a2fc5403a45f"
+}

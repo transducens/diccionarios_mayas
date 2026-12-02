@@ -1,0 +1,24 @@
+{
+  "entryWord": "ʼasuukar (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "azúcar",
+  "definitionDialect": "",
+  "additional_text": "nla",
+  "examples": [
+    {
+      "example_maya": "Aʼ ʼasuukar t-a-män-aj-ej jach bʼox",
+      "example_spa": "El azúcar que compraste es muy negro",
+      "dialect": null
+    },
+    {
+      "example_maya": "lij, k-u-tzʼa-bʼ-äl tzʼeek ʼasuukar ich-il",
+      "example_spa": "Y se le echa un poco de azúcar adentro (19912086)",
+      "dialect": null
+    }
+  ],
+  "uuid": "311484a0-1979-4ae5-8d21-4b7a2fc9567a"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "KWAANDOJ (1)",
+  "entryWordDialect": null,
+  "altEntryWord": "kwaandʼoj (1a)",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cuando",
+  "definitionDialect": "Español",
+  "additional_text": "Pt (Esp cuando) adv (199120125-26) (199120143-45) (19912397-98)",
+  "examples": [
+    {
+      "example_maya": "kwaandʼo(j) k-u-joʼm-ol mak u-joch-ej, yan u-yej-t-ik mak tulakal aʼ nuk-uch näl",
+      "example_spa": "cuando termina uno su tapisca, uno tiene que escoger todo el maíz grande",
+      "dialect": null
+    },
+    {
+      "example_maya": "I kwaandʼo(j) natzʼ aʼ kol-ej, yan u-put-ik mak et-e(l) tzimin",
+      "example_spa": "Y cuando la milpa está cerca, uno tiene que acarrearlo con mulas",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-xot-ik-ooʼkwaandʼo(j) yäj-ej",
+      "example_spa": "Los cortan cuando están sazones",
+      "dialect": null
+    }
+  ],
+  "uuid": "6fbdde9b-ae48-40f5-ba63-96ee65eed013"
+}

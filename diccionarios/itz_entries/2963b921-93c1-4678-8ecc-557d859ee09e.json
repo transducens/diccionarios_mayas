@@ -1,0 +1,24 @@
+{
+  "entryWord": "nakäl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "topar",
+  "definitionDialect": "Español",
+  "additional_text": "vir, vi",
+  "examples": [
+    {
+      "example_maya": "In-kaʼa(j) in-kot-oʼ u-xetʼ-el aʼ bʼej-ej y-okʼ maʼ u-man aʼ tzimin-ej t-in-kol Aʼ-kʼa tak-ooʼ-ej, waʼyeʼ k-u-bʼel-ooʼ ti nak-äl",
+      "example_spa": "Voy a cercar un pedazo del camino para que no pasen las bestias en mi milpa Cuando vengan, aquí van a topar",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-nak-äl t-aʼ päkʼ-ej",
+      "example_spa": "Se está pegando a la pared (19932/1413)",
+      "dialect": null
+    }
+  ],
+  "uuid": "2963b921-93c1-4678-8ecc-557d859ee09e"
+}

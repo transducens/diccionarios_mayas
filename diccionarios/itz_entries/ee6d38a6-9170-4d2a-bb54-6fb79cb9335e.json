@@ -1,0 +1,19 @@
+{
+  "entryWord": "siyaʼan",
+  "entryWordDialect": "itza",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "regalado",
+  "definitionDialect": "es",
+  "additional_text": "part1 cfr siyik",
+  "examples": [
+    {
+      "example_maya": "Aʼ naj jeʼ-laj siy-aʼan ten",
+      "example_spa": "La casa ésta, me la tienen regalada",
+      "dialect": null
+    }
+  ],
+  "uuid": "ee6d38a6-9170-4d2a-bb54-6fb79cb9335e"
+}

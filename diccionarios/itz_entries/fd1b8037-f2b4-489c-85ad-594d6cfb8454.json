@@ -1,0 +1,29 @@
+{
+  "entryWord": "aʼlaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ésta, éste, esto, demostrativo próximo",
+  "definitionDialect": "general",
+  "additional_text": "pro Contracción de aʼjeʼlaʼ var aʼlaj rcs Aʼ (1), LAʼ (1) cfr aʼjeʼlaʼ",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik aʼ-laʼ t-uy-il-aj",
+      "example_spa": "El hombre este, lo vio (197912/840)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaʼax cheʼ-il aʼ-la?",
+      "example_spa": "¿Qué palo es éste? (197912/1226d)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ in-kʼaʼt-ij aʼ-loʼ-e(j), in-kʼaʼt-ij aʼ-laʼ(-eʼ)",
+      "example_spa": "No quiero ése, quiero éste (19804/132b)",
+      "dialect": null
+    }
+  ],
+  "uuid": "fd1b8037-f2b4-489c-85ad-594d6cfb8454"
+}

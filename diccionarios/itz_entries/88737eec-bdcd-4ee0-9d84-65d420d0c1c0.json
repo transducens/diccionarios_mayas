@@ -1,0 +1,39 @@
+{
+  "entryWord": "jelaʼan (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "raro, diferente, distinto, extraño, cambiado",
+  "definitionDialect": "es",
+  "additional_text": "part1 (199123227-28) (199123343)",
+  "examples": [
+    {
+      "example_maya": "Jel-aʼan, maʼ bʼay-iij maʼ laʼ-iij",
+      "example_spa": "Es raro, no es parecido, no es así",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach jel-aʼan",
+      "example_spa": "Está muy extraño",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼpaal je-laʼ jach jel-aʼan ich u-sukuʼun-ooʼ",
+      "example_spa": "El niño este es muy diferente entre sus hermanos",
+      "dialect": null
+    },
+    {
+      "example_maya": "jach jelaʼan k-uy-il-ik mak, maʼ, je-bix uch-ij-ej",
+      "example_spa": "muy diferente ve uno, no como antes",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach jel-aʼan tulakal",
+      "example_spa": "Muy diferente, cambiado todo",
+      "dialect": null
+    }
+  ],
+  "uuid": "88737eec-bdcd-4ee0-9d84-65d420d0c1c0"
+}

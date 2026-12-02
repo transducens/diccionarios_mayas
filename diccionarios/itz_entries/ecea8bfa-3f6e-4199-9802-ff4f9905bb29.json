@@ -1,0 +1,24 @@
+{
+  "entryWord": "ʼasebʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rápido, pronto, japúrate!",
+  "definitionDialect": "",
+  "additional_text": "adj4a?, adv ʼadj(redup), ʼcptadj(redup) Forma fija rz SEEBʼ (1) cfr ʼasebʼak",
+  "examples": [
+    {
+      "example_maya": "ʼA-sebʼ-il! Koʼox!",
+      "example_spa": "Apurate! Vamos!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Koʼon a-sebʼ-il!",
+      "example_spa": "¡Ven rápido! ¡Apurate!",
+      "dialect": null
+    }
+  ],
+  "uuid": "ecea8bfa-3f6e-4199-9802-ff4f9905bb29"
+}

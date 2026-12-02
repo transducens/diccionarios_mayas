@@ -1,0 +1,19 @@
+{
+  "entryWord": "melenkuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aflojarlo",
+  "definitionDialect": "general",
+  "additional_text": "caus2",
+  "examples": [
+    {
+      "example_maya": "Aʼ kʼoj-aʼan-il-ej tan-u-melen-kun-t-ik aʼ winik-ej",
+      "example_spa": "La enfermedad está aflojando al hombre",
+      "dialect": null
+    }
+  ],
+  "uuid": "8b2f0862-061a-4339-bb16-6e61354bb41a"
+}

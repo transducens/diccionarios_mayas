@@ -1,0 +1,29 @@
+{
+  "entryWord": "-uk",
+  "entryWordDialect": null,
+  "altEntryWord": "(3)",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "",
+  "definitionDialect": "",
+  "additional_text": "EID, IRREAL, estatus intransitivo dependiente, irrealis -Vk suf",
+  "examples": [
+    {
+      "example_maya": "Aʼ sus-ej u-kʼaʼt-ij kaʼ muuchʼ-bʼ-uk",
+      "example_spa": "La arena quiere amontonada (19927/2653b)",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kaʼaj in-pʼät-aʼ kaʼ tzʼuk-uk y-okʼ u-jokʼ-ol u-nekʼ",
+      "example_spa": "Voy a dejarlo para que se pudra para que salga su semilla (19927/2716)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Saak-en kaʼ puchʼ-uk",
+      "example_spa": "Tengo miedo que se golpeé (19927/2838)",
+      "dialect": null
+    }
+  ],
+  "uuid": "d9cb1404-5f89-4e83-b10f-1d6e388e1aa8"
+}

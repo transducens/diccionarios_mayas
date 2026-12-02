@@ -1,0 +1,34 @@
+{
+  "entryWord": "antik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ayudarlo",
+  "definitionDialect": "Español",
+  "additional_text": "vt ʼpart1 Vocal generalmente se acorta en formas con la base transitiva rz AAN (1) cfr ambʼäl, ambʼil, ampaJal, anbʼil, anmaj, antaj (a), antaj (b), aantaj",
+  "examples": [
+    {
+      "example_maya": "Koʼon aw-an-t-een!",
+      "example_spa": "¡Ven ayúdarme!",
+      "dialect": null
+    },
+    {
+      "example_maya": "bʼel ki-kaʼa(j) kiw-il-aʼ max u-kʼaʼt uy-an-t-oʼon",
+      "example_spa": "Vamos a ver quien quiere ayudarnos (1991926-27)",
+      "dialect": null
+    },
+    {
+      "example_maya": "li, kaʼ t-u- tzʼaj ten jun=tuul aj-wach jun=tuul aj-Yukatan-il u-yan-t-een in-meyaj-t-ej",
+      "example_spa": "Y entonces me vino un mejicano, un yucateco, a ayudarme a trabajarlo (19911021-24)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Dʼiyos t-uy-an-t-aj-en",
+      "example_spa": "Dios me ayudó (1992229)",
+      "dialect": null
+    }
+  ],
+  "uuid": "6d5b781e-7804-46d8-9b60-afcef0fecf18"
+}

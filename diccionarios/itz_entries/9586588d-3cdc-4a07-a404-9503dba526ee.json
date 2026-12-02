@@ -1,0 +1,19 @@
+{
+  "entryWord": "kiʼ-ʼichtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "admirarlo, enamorarse de, gustarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptvt (adj & n1) rz ICH (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-kiʼ=ich-t-ik ix-chʼup-ej",
+      "example_spa": "Está enamorándose de la mujer",
+      "dialect": null
+    }
+  ],
+  "uuid": "9586588d-3cdc-4a07-a404-9503dba526ee"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "tochol",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pelarse, despeltrarse",
+  "definitionDialect": "",
+  "additional_text": "vi cfr tochbʼaj, tochkʼaJal",
+  "examples": [
+    {
+      "example_maya": "Toch-ij in-kum-ej",
+      "example_spa": "Se peló, despeltró mi olla",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-toch-ol u-joʼol im-piix",
+      "example_spa": "Está pelándose mi rodilla",
+      "dialect": null
+    }
+  ],
+  "uuid": "60562885-5cdb-41a7-8b31-3d759c39cefd"
+}

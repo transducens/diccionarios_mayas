@@ -1,0 +1,19 @@
+{
+  "entryWord": "xonkintik",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hincarlo, arrodillarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "caus2 (19932/1627) cfr xonkʼesik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-xon-kin-t-ik aʼ paal-ej",
+      "example_spa": "Está arrodillando al niño",
+      "dialect": null
+    }
+  ],
+  "uuid": "1dcc16ec-617a-4138-9ef3-3ea7b1987c6e"
+}

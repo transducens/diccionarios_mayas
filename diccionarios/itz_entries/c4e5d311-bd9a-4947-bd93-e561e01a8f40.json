@@ -1,0 +1,29 @@
+{
+  "entryWord": "känäntik ubʼaj",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cuidarse, abstenerse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vr",
+  "examples": [
+    {
+      "example_maya": "Yan-ki-kän-än-t-ik ki-baj",
+      "example_spa": "Tenemos que cuidarnos",
+      "dialect": null
+    },
+    {
+      "example_maya": "I mentäk-ej, k-in-kub-en-t-ik ti tulakal inw-etʼok-ooʼ k-u-meyaj-t-ik-ooʼ aʼ meyaj jeʼ-loj k(a)-u-kän-än-t(-ej) u-bʼaj-ooʼ",
+      "example_spa": "Y por eso, les recomiendo a todos mis compañeros que hacen el trabajo ese que se cuiden ellos mismos (199110128-31)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach kän-än-t-ej a-baj!",
+      "example_spa": "¡Cuídate mucho! ¡Ten mucho cuidado!",
+      "dialect": null
+    }
+  ],
+  "uuid": "c4e5d311-bd9a-4947-bd93-e561e01a8f40"
+}

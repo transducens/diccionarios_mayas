@@ -1,0 +1,19 @@
+{
+  "entryWord": "man-kʼinal",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "día de fiesta, día grande Es peligroso trabajar en día grande Suceden accidentes",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptnla (nvi & n6) rcs MAN (3), KʼIN (1) sins ajʼal-kʼinal, nojoch-kʼin",
+  "examples": [
+    {
+      "example_maya": "Bʼa=jeʼ-laj maʼ tan-im-bʼel ti meyaj t-u-men man=kʼinal",
+      "example_spa": "Hoy no voy a trabajar porque es día de fiesta",
+      "dialect": null
+    }
+  ],
+  "uuid": "f52bac63-1357-4f4e-b30a-bb6ac915dfaf"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "jopsik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "encenderlo, prenderlo",
+  "definitionDialect": "es",
+  "additional_text": "caus1 cfr jopik, jopkʼesik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-jop-s-ik aʼ kaakʼ-ej",
+      "example_spa": "Está prendiendo el fuego",
+      "dialect": null
+    }
+  ],
+  "uuid": "46a2d4fd-bf76-4f47-86db-109e262f3c87"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "ʼakʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "laguna pequeña, aguada dentro de la selva, aguada",
+  "definitionDialect": "Spanish",
+  "additional_text": "(1a) nla Derivación no está claro rz KʼÄL (1) cfr kʼal (2b), Tikʼal",
+  "examples": [
+    {
+      "example_maya": "Koʼox t-aʼ ʼakʼal-ej",
+      "example_spa": "Vamos a la aguada",
+      "dialect": null
+    },
+    {
+      "example_maya": "ti ʼakʼal",
+      "example_spa": "a una aguada",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-ʼakʼal aj-Josej",
+      "example_spa": "la aguada de José",
+      "dialect": null
+    }
+  ],
+  "uuid": "f26e9a81-d592-445c-8b45-eff229f56780"
+}

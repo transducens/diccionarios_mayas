@@ -1,0 +1,19 @@
+{
+  "entryWord": "tasäj-bʼalum",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "traer tigre",
+  "definitionDialect": "Español",
+  "additional_text": "cptap (ap & n1) (197911/145d) rz TAL (1)",
+  "examples": [
+    {
+      "example_maya": "U-kaʼaj ti ta-s-ä(j)=bʼalum",
+      "example_spa": "Él va a traer el tigre",
+      "dialect": null
+    }
+  ],
+  "uuid": "4d57fb6b-e8f4-4690-baf3-0d1d210af23f"
+}

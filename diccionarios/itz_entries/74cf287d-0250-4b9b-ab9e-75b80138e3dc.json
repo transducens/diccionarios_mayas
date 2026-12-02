@@ -1,0 +1,29 @@
+{
+  "entryWord": "xik (1)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "vaya",
+  "definitionDialect": "Spanish",
+  "additional_text": "vi (EID) (19932/2521) (19932/2114) (19932/2534) xiʼik > xik (op) cfr xiʼik",
+  "examples": [
+    {
+      "example_maya": "Mix jum=pak xik-en",
+      "example_spa": "Ni una vez he ido",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ toj xik-oʼon",
+      "example_spa": "Todavía no nos hemos ido",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼax xik-en et-e akʼäʼ, yan-in-joʼom-s-ik aʼ meyaj jeʼ-laʼ",
+      "example_spa": "Aunque me vaya de noche, tengo que terminar este trabajo",
+      "dialect": null
+    }
+  ],
+  "uuid": "74cf287d-0250-4b9b-ab9e-75b80138e3dc"
+}

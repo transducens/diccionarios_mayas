@@ -1,0 +1,19 @@
+{
+  "entryWord": "temaʼan",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "empozado aj-tem-aʼan jaʼ agua empozada",
+  "definitionDialect": "Español",
+  "additional_text": "part1 (19927/2272) cfr ajtemaʼan jaʼ",
+  "examples": [
+    {
+      "example_maya": "Tem-aʼan aʼ jaʼ taʼ bʼej-ej",
+      "example_spa": "Está empozada el agua en el camino",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "65016ae8-60a3-4ffa-9e46-6ad2655327fc"
+}

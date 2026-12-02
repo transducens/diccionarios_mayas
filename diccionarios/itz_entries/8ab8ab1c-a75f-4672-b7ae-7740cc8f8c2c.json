@@ -1,0 +1,34 @@
+{
+  "entryWord": "chʼochʼ-tunich",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cincel",
+  "definitionDialect": "",
+  "additional_text": "cptn2aii (nag & n7) rcs CHʼOOCHʼ (1), TUN (3) cfr ajchʼochʼ-tunich",
+  "examples": [
+    {
+      "example_maya": "aʼ chʼochʼ=tun-ich-ej",
+      "example_spa": "el cincel",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik-ej tan-u-meyaj et-el u-chʼochʼ=tun-ich",
+      "example_spa": "El hombre está trabajando con su cincel",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan in-chʼochʼ=tun-ich",
+      "example_spa": "Tengo mi cincel",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan jum=pʼe chʼochʼ-tun-ich ten",
+      "example_spa": "Tengo un cincel",
+      "dialect": null
+    }
+  ],
+  "uuid": "8ab8ab1c-a75f-4672-b7ae-7740cc8f8c2c"
+}

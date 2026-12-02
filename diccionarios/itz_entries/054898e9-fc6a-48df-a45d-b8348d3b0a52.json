@@ -1,0 +1,24 @@
+{
+  "entryWord": "noy",
+  "entryWordDialect": "1a",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "carnaza, parte fina, tuétano",
+  "definitionDialect": "Español",
+  "additional_text": "nla",
+  "examples": [
+    {
+      "example_maya": "Aʼ tutz t-in-jan-t-aj-ej jach kiʼ u-noy",
+      "example_spa": "El corozo que comí está bien sabrosa la carnaza",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-noy aʼ kookoj-ej ya yäj",
+      "example_spa": "La carnaza del coco ya está sazón",
+      "dialect": null
+    }
+  ],
+  "uuid": "054898e9-fc6a-48df-a45d-b8348d3b0a52"
+}

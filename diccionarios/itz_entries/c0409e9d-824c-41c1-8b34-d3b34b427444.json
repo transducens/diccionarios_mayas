@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼinaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ausente, ido",
+  "definitionDialect": "",
+  "additional_text": "part1 sin bʼenaʼan",
+  "examples": [
+    {
+      "example_maya": "Laʼaytiʼ bʼin-aʼan",
+      "example_spa": "El está ausente, se ha ido",
+      "dialect": null
+    }
+  ],
+  "uuid": "c0409e9d-824c-41c1-8b34-d3b34b427444"
+}

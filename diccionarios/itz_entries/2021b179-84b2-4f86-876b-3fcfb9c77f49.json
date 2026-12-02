@@ -1,0 +1,19 @@
+{
+  "entryWord": "tukʼik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "quebrarlo, troncharlo",
+  "definitionDialect": "general",
+  "additional_text": "vtr cfr tukʼkʼesik sin kächik",
+  "examples": [
+    {
+      "example_maya": "Aʼ paal-ooʼ-ej tan-u-tukʼ-ik-ooʼ u-kʼabʼ aʼ topʼ-ej",
+      "example_spa": "Los niños están quebrando las ramas de la flor",
+      "dialect": null
+    }
+  ],
+  "uuid": "2021b179-84b2-4f86-876b-3fcfb9c77f49"
+}

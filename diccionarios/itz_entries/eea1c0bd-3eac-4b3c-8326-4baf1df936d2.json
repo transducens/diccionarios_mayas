@@ -1,0 +1,34 @@
+{
+  "entryWord": "uchul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pasar, suceder, acontecer",
+  "definitionDialect": "",
+  "additional_text": "vir ʼcaus1, cfr uchij; yan dʼiiyes jaabʼ uchuk",
+  "examples": [
+    {
+      "example_maya": "Waʼyeʼ uch-ij bʼa=teʼ-il i yan-aj-ij yaabʼ kim-en",
+      "example_spa": "Aquí hubo un pleito y hubo muchos muertos",
+      "dialect": null
+    },
+    {
+      "example_maya": "li aʼ bʼaʼax uch-ij toʼon-ej",
+      "example_spa": "Y la cosa que nos pasó (19911162)",
+      "dialect": null
+    },
+    {
+      "example_maya": "bʼix uy-uch-ul aʼ meyaj-ooʼ waʼyeʼ kil u-kʼoch-ol aʼ mes-il ʼagoostoj",
+      "example_spa": "como sucede los trabajos aquí cuando llega el mes de agosto (1991216-7)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ kibʼ-ej, k-u-tʼäbʼ-ik-ooʼ, tan-(u)y-uch-ul paay=chiʼ",
+      "example_spa": "La vela, lo prenden cuando hacen rezo (199123309-11)",
+      "dialect": null
+    }
+  ],
+  "uuid": "eea1c0bd-3eac-4b3c-8326-4baf1df936d2"
+}

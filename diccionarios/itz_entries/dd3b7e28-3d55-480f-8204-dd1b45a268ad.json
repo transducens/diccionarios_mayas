@@ -1,0 +1,34 @@
+{
+  "entryWord": "äknal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "con (alguien), estar presente con",
+  "definitionDialect": "",
+  "additional_text": "nr, n7b rz ÄK (3) cfr etel, uknal",
+  "examples": [
+    {
+      "example_maya": "t-aw-äk- nal",
+      "example_spa": "contigo",
+      "dialect": null
+    },
+    {
+      "example_maya": "mentäk-ej waʼyeʼ yan-en, t-aw-äk-nal tan-in- kän-än-t-ik-ech",
+      "example_spa": "por eso aquí estoy contigo cuidándote (199117104-05)",
+      "dialect": null
+    },
+    {
+      "example_maya": "jach kʼäj-aʼan Dʼyoos uy-äk-nal-ooʼ",
+      "example_spa": "se recuerdan mucho de Dios (199123348)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan mak chen u-kʼoch-ol u-chʼemaʼ-t-ej-ej k-u-lukʼ-ul y-äk-nal-ooʼ",
+      "example_spa": "Hay gente que sólo llegan a espiar, se quitan con ellos (199123353-54)",
+      "dialect": null
+    }
+  ],
+  "uuid": "dd3b7e28-3d55-480f-8204-dd1b45a268ad"
+}

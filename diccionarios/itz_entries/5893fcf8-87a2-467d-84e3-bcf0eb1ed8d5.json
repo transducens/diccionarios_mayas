@@ -1,0 +1,19 @@
+{
+  "entryWord": "ajbʼoʼol",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pagador",
+  "definitionDialect": "",
+  "additional_text": "nag (19807/47) cfr bʼoʼol (1b)",
+  "examples": [
+    {
+      "example_maya": "Bʼi-sä-bʼ-een t-u-meyaj jun=tuul tzʼul i aʼ meyaj tzʼa-bʼ-ij ten-ej chen aj-bʼoʼol-en",
+      "example_spa": "Me llevaron al trabajo de un rico y el trabajo que me dieron, sólo fue de pagador",
+      "dialect": null
+    }
+  ],
+  "uuid": "5893fcf8-87a2-467d-84e3-bcf0eb1ed8d5"
+}

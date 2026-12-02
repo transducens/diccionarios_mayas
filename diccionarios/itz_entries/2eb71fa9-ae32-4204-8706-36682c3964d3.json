@@ -1,0 +1,29 @@
+{
+  "entryWord": "säkan (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "masa",
+  "definitionDialect": "Spanish",
+  "additional_text": "nla cfr säkän-saʼ, säkän-saʼil, uy-säkan",
+  "examples": [
+    {
+      "example_maya": "Ukʼ-aj-en In-kaʼaj in-puk-uʼ tzʼeek säkan ich aʼ jaʼ-ej",
+      "example_spa": "Tengo sed, voy a deshacer un poco de masa dentro del agua",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ säkan yan ich aʼ luch-ej",
+      "example_spa": "La masa que está dentro de la jícara (19927/1618)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan säkan ich aʼ moliinoj-ej",
+      "example_spa": "Hay masa adentro del molino (19927/2286)",
+      "dialect": null
+    }
+  ],
+  "uuid": "2eb71fa9-ae32-4204-8706-36682c3964d3"
+}

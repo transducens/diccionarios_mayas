@@ -1,0 +1,19 @@
+{
+  "entryWord": "chejel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "formar racimo (plantas frutales)",
+  "definitionDialect": "",
+  "additional_text": "vi cfr chejkʼaJal",
+  "examples": [
+    {
+      "example_maya": "Tan-u-chej-el uy-ich in-jaʼas",
+      "example_spa": "Está formando el racimo la fruta de mi plátano",
+      "dialect": null
+    }
+  ],
+  "uuid": "b1d1891b-4def-44ad-9232-9dd4b995f1bc"
+}

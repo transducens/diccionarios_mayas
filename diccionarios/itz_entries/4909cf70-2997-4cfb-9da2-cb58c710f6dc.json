@@ -1,0 +1,24 @@
+{
+  "entryWord": "jalakij waj tun",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hace mucho tiempo que",
+  "definitionDialect": "",
+  "additional_text": "fradv (adv Prt adv) Frase formulaica rcs JALIʼ (1), WAJ (2), TUN (2)",
+  "examples": [
+    {
+      "example_maya": "Jal-ak-ij wa(j) tun xiʼik",
+      "example_spa": "Hace mucho tiempo que se fue",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jal-ak-ij wa(j) tun topʼ-ok in-pekʼ",
+      "example_spa": "Hace tiempo que nacieron mis perros",
+      "dialect": null
+    }
+  ],
+  "uuid": "4909cf70-2997-4cfb-9da2-cb58c710f6dc"
+}

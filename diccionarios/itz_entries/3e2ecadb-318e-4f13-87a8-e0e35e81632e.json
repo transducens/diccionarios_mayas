@@ -1,0 +1,29 @@
+{
+  "entryWord": "waj (2a)",
+  "entryWordDialect": null,
+  "altEntryWord": "wa",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "si, o",
+  "definitionDialect": "",
+  "additional_text": "COND waj > wa (op) Generalmente aparece como wa Cláusulas condicionales generalmente comienzan con wa y terminan con el marcador del tópico, -ej var wa (a) cfr jaj waj, jaʼlakij waj tun sins sij (2a), ʼoj (1a)",
+  "examples": [
+    {
+      "example_maya": "In-kaʼaj inw-il-aʼ aj-Jwan-ej wa(j) uy-ätan",
+      "example_spa": "Voy a ver a Juan o a su esposa",
+      "dialect": null
+    },
+    {
+      "example_maya": "uy-itz cheʼ wa(j) uy-ich",
+      "example_spa": "resina de una planta o su fruta",
+      "dialect": null
+    },
+    {
+      "example_maya": "t-u-men waʼyeʼ yan-aj-ooʼ-ej laʼaytiʼ-ooʼ-ej maʼ tuny-ubʼ-ik-ooʼ wa(j) yaj",
+      "example_spa": "porque aquí nacieron ellos no sienten si duele (19922123-25)",
+      "dialect": null
+    }
+  ],
+  "uuid": "3e2ecadb-318e-4f13-87a8-e0e35e81632e"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "miistik ubʼaj",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "barrerse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vr rz MIIS (1)",
+  "examples": [
+    {
+      "example_maya": "Aʼ luʼum-ej tan-u-miis-t-ik u-bʼaj et aʼ ikʼ-ej",
+      "example_spa": "La tierra se está barriendo por el viento",
+      "dialect": null
+    }
+  ],
+  "uuid": "ccf22e58-2aa2-45af-8fce-59671030c9e3"
+}

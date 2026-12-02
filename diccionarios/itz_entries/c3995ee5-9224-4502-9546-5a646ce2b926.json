@@ -1,0 +1,34 @@
+{
+  "entryWord": "chukbʼesik",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "completarlo, cumplirlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "caus1 rz CHUK (1) cfr tuchukbʼesaj dʼiiyes jaabʼ",
+  "examples": [
+    {
+      "example_maya": "Inw-ixiʼim-ej maʼ chuk-aʼan maʼloʼ In-kʼaʼt-ij kaʼ a-chuk-bʼ-es-eʼex ten",
+      "example_spa": "Mi maíz no está bien completo Quiero que me lo ajusten, completen bien",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chuk-bʼ-es!",
+      "example_spa": "Completalo!",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-chuk-bʼ-es-aj dʼiiyes jaabʼ",
+      "example_spa": "Cumplí diez años",
+      "dialect": null
+    },
+    {
+      "example_maya": "Joʼm-ij in-chuk-bʼ-es-ik seteenta=y=kwaatro(j) ʼaanyo(j)",
+      "example_spa": "Terminé de completar setentaicuatro años (19912323)",
+      "dialect": null
+    }
+  ],
+  "uuid": "c3995ee5-9224-4502-9546-5a646ce2b926"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "las-kwaatroj",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "a las cuatro",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptadv (prt & num)",
+  "examples": [
+    {
+      "example_maya": "ʼAstaʼ las=trees las=kwaatroj tun-sas-tal kabʼ-ej",
+      "example_spa": "Hasta las tres o a las cuatro, se está amaneciendo (199123333-34)",
+      "dialect": null
+    }
+  ],
+  "uuid": "90380118-119d-4add-8af5-b8908744853a"
+}

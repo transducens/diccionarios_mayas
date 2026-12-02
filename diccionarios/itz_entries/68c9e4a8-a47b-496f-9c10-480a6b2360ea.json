@@ -1,0 +1,34 @@
+{
+  "entryWord": "okʼol (1)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "su parte superior, sobre, encima",
+  "definitionDialect": "es",
+  "additional_text": "nr, n5c Forma en tercera persona está gramaticalizado como una preposición rz OKʼ (1) cfr okʼolal, yokʼ (a), yokʼol (a)",
+  "examples": [
+    {
+      "example_maya": "Y-okʼ-ol aʼ witz-ej yan yaabʼ suʼuk",
+      "example_spa": "Encima del cerro hay bastante zacate",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ nokʼ yan y-okʼ-ol aʼ winik-ej jat-al",
+      "example_spa": "La ropa que tiene encima el hombre está rota",
+      "dialect": null
+    },
+    {
+      "example_maya": "y-okʼ-ol aʼ witz yan-ej",
+      "example_spa": "está en la cima del cerro",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tikin-aj-ij in-nokʼ t-inw-okʼ-ol",
+      "example_spa": "Se me secó mi ropa encima",
+      "dialect": null
+    }
+  ],
+  "uuid": "68c9e4a8-a47b-496f-9c10-480a6b2360ea"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "lukʼik ubʼajooʼ",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tragarse (unos a otros)",
+  "definitionDialect": "Spanish",
+  "additional_text": "vr (recip)",
+  "examples": [
+    {
+      "example_maya": "Aʼ kan-ooʼ-ej k-u-lukʼ-ik u-bʼaj-00ʼ",
+      "example_spa": "Las culebras se tragan unas con otras",
+      "dialect": null
+    }
+  ],
+  "uuid": "e6215569-ac50-4f75-957e-a45e8014f2b4"
+}

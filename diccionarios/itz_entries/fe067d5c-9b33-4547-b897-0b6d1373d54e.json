@@ -1,0 +1,24 @@
+{
+  "entryWord": "ʼaantes",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "antes",
+  "definitionDialect": "",
+  "additional_text": "(1a) adv (199123230-32) (199124386)",
+  "examples": [
+    {
+      "example_maya": "ʼaantes kaʼ kʼoch-ok aʼ kʼin-ej kwaan(dʼo), tu(n)-faaltar komo kaʼ=pʼe ox=pʼe semaanaj k-u-jokʼ-ol aʼ nuk-uch winik-ooʼ-ej",
+      "example_spa": "antes que llegue el tiempo, cuando faltan como dos o tres semanas, salen los grandes hombres",
+      "dialect": null
+    },
+    {
+      "example_maya": "Si pwes ʼa(a)ntes kaʼ u-jan-t(-ej) aj-chʼom",
+      "example_spa": "Si pues, antes que lo coma el zopilote",
+      "dialect": null
+    }
+  ],
+  "uuid": "fe067d5c-9b33-4547-b897-0b6d1373d54e"
+}

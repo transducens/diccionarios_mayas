@@ -1,0 +1,19 @@
+{
+  "entryWord": "alintik ubʼajooʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "parirse unas con otras",
+  "definitionDialect": "Español",
+  "additional_text": "vr (recip) (19926/104b) rz AL (5)",
+  "examples": [
+    {
+      "example_maya": "Ich u-kol-ooʼ k-uy-al-in-t-ik u-baj-ooʼ",
+      "example_spa": "Entre sus milpas, y viviendas paren unas con otras",
+      "dialect": null
+    }
+  ],
+  "uuid": "4e7bfc5d-400a-4e06-ad4e-623cd5f8f133"
+}

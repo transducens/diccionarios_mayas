@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼuyul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "desaparecer, enterrarse",
+  "definitionDialect": "",
+  "additional_text": "vi cfr bʼuykʼaJal",
+  "examples": [
+    {
+      "example_maya": "Tan-u-bʼuy-ul u-xotʼ-aʼan-il in-kʼabʼ",
+      "example_spa": "Está desapareciendo (cicatrizando) la cortada de mi mano",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik-ej tan-u-bʼuy-ul y-alam aʼ näl-ej",
+      "example_spa": "El hombre está desapareciendo bajo el maíz",
+      "dialect": null
+    }
+  ],
+  "uuid": "678ad927-5ee4-477d-9f84-53d5baef272e"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "ajnojoch-winik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "señor, hombre anciano, hombre viejo",
+  "definitionDialect": "",
+  "additional_text": "cptn2cii (adjla n1) aj-noj-och=winik > ajnoochwinik (op) rz NOJ (1) var ajnooch-winik cfr ajnojoch winik, nojoch-winik",
+  "examples": [
+    {
+      "example_maya": "kʼoch-ij u-laakʼ, aj-nojoch=winik",
+      "example_spa": "llegó el otro hombre mayor (1992181)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Uch-ij, kʼoch-ij u-laakʼ, aj-noj-och=winik, aj-meyaj xan, tuʼum-bʼen aj meyaj",
+      "example_spa": "Hace tiempo, llegó otro señor, trabajador también, un nuevo trabajador (1992181-83)",
+      "dialect": null
+    }
+  ],
+  "uuid": "06765bf1-6a77-4425-bbab-d221c737b9d7"
+}

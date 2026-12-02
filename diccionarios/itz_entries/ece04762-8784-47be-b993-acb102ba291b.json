@@ -1,0 +1,29 @@
+{
+  "entryWord": "pulaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tirado, botado",
+  "definitionDialect": "",
+  "additional_text": "part1 (19911034-35) (197910/2242b) (19927/1631)",
+  "examples": [
+    {
+      "example_maya": "Aʼ cheʼ-ej pul-aʼan",
+      "example_spa": "El palo estaba botado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaʼax k-inw-il-ik-e pach naj pul-aʼan",
+      "example_spa": "Cuando (que) lo veo, atrás de la casa está botado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ sum-ej pul-aʼan ti luʼum",
+      "example_spa": "El lazo está tirado en el suelo",
+      "dialect": null
+    }
+  ],
+  "uuid": "ece04762-8784-47be-b993-acb102ba291b"
+}

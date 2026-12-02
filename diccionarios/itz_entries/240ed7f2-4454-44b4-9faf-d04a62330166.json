@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼak",
+  "entryWordDialect": null,
+  "altEntryWord": "(1b)",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "flaco, desnutrido",
+  "definitionDialect": "general",
+  "additional_text": "radj cfr bʼabʼak, bʼakil; bʼak-bʼak",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej jach bʼak",
+      "example_spa": "El hombre está muy flaco, desnutrido",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach bʼak-ech",
+      "example_spa": "Estás muy flaco",
+      "dialect": null
+    }
+  ],
+  "uuid": "240ed7f2-4454-44b4-9faf-d04a62330166"
+}

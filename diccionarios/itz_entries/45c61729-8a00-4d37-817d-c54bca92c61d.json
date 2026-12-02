@@ -1,0 +1,19 @@
+{
+  "entryWord": "mansaanaj (2a)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "manzana (palo o fruta)",
+  "definitionDialect": "Spanish",
+  "additional_text": "nla, adj (19927/2292) cfr gineeyoj-mansaanaj, ixgineeyoj-mansaanaj, ixmansaanaj pʼak, mansaanaj pʼak",
+  "examples": [
+    {
+      "example_maya": "Aʼ laapis-ej tzʼop-aʼan u-niʼ ich jum=pʼe mansaanaj",
+      "example_spa": "El lápiz está sembrado en la punta de una manzana",
+      "dialect": null
+    }
+  ],
+  "uuid": "45c61729-8a00-4d37-817d-c54bca92c61d"
+}

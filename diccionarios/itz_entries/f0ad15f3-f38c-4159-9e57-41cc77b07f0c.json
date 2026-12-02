@@ -1,0 +1,19 @@
+{
+  "entryWord": "chaʼbʼäl",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "permitirlo, soltarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "pas1 rz CHAʼ (2)",
+  "examples": [
+    {
+      "example_maya": "In-kaʼaj in-kʼat-ej kaʼ chaʼ-bʼ-äk im-bel kaʼ=pʼe kʼin",
+      "example_spa": "Voy a pedir que me dejen, me permitan ir por dos días",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "f0ad15f3-f38c-4159-9e57-41cc77b07f0c"
+}

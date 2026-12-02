@@ -1,0 +1,34 @@
+{
+  "entryWord": "ilik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "verse uno con otro, encontrarse, tener encuentro",
+  "definitionDialect": "es",
+  "additional_text": "vr (recip) rz IL (6) sin nupʼik ubʼajooʼ",
+  "examples": [
+    {
+      "example_maya": "T-inw-il-aj im-bʼaj (y-)et-el jun=tuul kan",
+      "example_spa": "Mé encontré con una culebra",
+      "dialect": "itza'"
+    },
+    {
+      "example_maya": "kaʼ t-uy-il-a(j) bʼin u-bʼaj aʼ ʼoch-ej et-e(l) jun=tuul noj-och winik u-kʼabʼaʼ ʼAyim",
+      "example_spa": "Entonces se encontraron, dicen, el zorro con un gran hombre que se llama Lagarto",
+      "dialect": "itza'"
+    },
+    {
+      "example_maya": "T-uy-il-aj u-bʼaj-ooʼ",
+      "example_spa": "Se encontraron",
+      "dialect": "itza'"
+    },
+    {
+      "example_maya": "Y-okʼ aʼ witzʼ-ej, teʼ t-uy-il-aj u-bʼaj aʼ winik et aʼ bʼalum-e(j)",
+      "example_spa": "Arriba del cerro, allí se encontraron el hombre con el tigre",
+      "dialect": "itza'"
+    }
+  ],
+  "uuid": "dc4d9ce8-50d6-4bf2-958f-3c38ac7f3763"
+}

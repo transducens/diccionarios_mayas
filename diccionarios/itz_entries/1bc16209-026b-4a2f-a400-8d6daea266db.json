@@ -1,0 +1,24 @@
+{
+  "entryWord": "yeeroj (la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hierro",
+  "definitionDialect": "",
+  "additional_text": "nla (19927/2611) (19927/2612) sin fiyeeroj (1a)",
+  "examples": [
+    {
+      "example_maya": "Aʼ niʼ tuʼux k-im-pakʼ-ej men-bʼ-i(j) ten bʼi yeeroj",
+      "example_spa": "La punta donde siembro me lo hicieron de hierro",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-im-bʼe-t-aj bʼi yeeroj",
+      "example_spa": "Lo hice de hierro",
+      "dialect": null
+    }
+  ],
+  "uuid": "1bc16209-026b-4a2f-a400-8d6daea266db"
+}

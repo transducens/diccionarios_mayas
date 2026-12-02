@@ -1,0 +1,29 @@
+{
+  "entryWord": "pochʼik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "destruirlo, desbaratarlo, deshacerlo, aplastarlo",
+  "definitionDialect": "",
+  "additional_text": "vtr cfr pochʼkʼesik",
+  "examples": [
+    {
+      "example_maya": "Tan-in-pochʼ-ik inw-otoch",
+      "example_spa": "Estoy desbaratando mi casa",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-pochʼ-aj-00ʼ ten",
+      "example_spa": "Me lo desbarataron",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-kʼaʼt-ij kaʼ in-pochʼ-oʼ",
+      "example_spa": "Quiere que la desbarate",
+      "dialect": null
+    }
+  ],
+  "uuid": "7bd84794-a0f3-46f3-89c0-398a97d1808e"
+}

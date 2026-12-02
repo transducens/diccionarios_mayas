@@ -1,0 +1,19 @@
+{
+  "entryWord": "noytal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "formarse carnaza sobre la semilla",
+  "definitionDialect": "Español",
+  "additional_text": "vinco",
+  "examples": [
+    {
+      "example_maya": "Tan-u-noy-tal uy-ich aʼ wayum-ej",
+      "example_spa": "Ya está teniendo carnaza la fruta de la waya",
+      "dialect": null
+    }
+  ],
+  "uuid": "4a800d07-32b3-4c7a-b3ae-ad56b0730064"
+}

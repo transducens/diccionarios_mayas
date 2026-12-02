@@ -1,0 +1,19 @@
+{
+  "entryWord": "tʼotʼojnak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sonando (hacha)",
+  "definitionDialect": "es",
+  "additional_text": "part4 rz TʼOJ (1)",
+  "examples": [
+    {
+      "example_maya": "Tʼo-tʼoj-nak u-jum u-bʼaat aʼ winik-ej",
+      "example_spa": "Está sonando el golpe de la hacha del hombre",
+      "dialect": null
+    }
+  ],
+  "uuid": "8231caa2-1d93-4efb-b46e-1819341ddbb1"
+}

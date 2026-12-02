@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼensäbʼäl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "llevarlo",
+  "definitionDialect": "general",
+  "additional_text": "pas1 (19932/2135) rz BʼEN (2)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-ben-sä-bʼ-äl kabʼ-al",
+      "example_spa": "Lo están llevando para abajo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan=bʼin-u-bʼen-sä-bʼ-äl",
+      "example_spa": "Dicen que están llevándolo",
+      "dialect": null
+    }
+  ],
+  "uuid": "0325801d-4192-481b-b9a0-9630eb58052d"
+}

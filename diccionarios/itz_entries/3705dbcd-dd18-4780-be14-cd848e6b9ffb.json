@@ -1,0 +1,19 @@
+{
+  "entryWord": "luchtik",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "remojarlo (comida, ej, tortilla en caldo)",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt rz LUUCH (2) cfr luuchtik",
+  "examples": [
+    {
+      "example_maya": "Lu(u)ch-t-ej a-waj ich u-kʼaʼ a-jan-al",
+      "example_spa": "Remoja tu tortilla en el caldo de tu comida",
+      "dialect": null
+    }
+  ],
+  "uuid": "3705dbcd-dd18-4780-be14-cd848e6b9ffb"
+}

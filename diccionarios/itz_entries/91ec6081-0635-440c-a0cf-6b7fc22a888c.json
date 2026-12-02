@@ -1,0 +1,24 @@
+{
+  "entryWord": "pʼuruʼus-niʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rebuznar",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptap (Af & n1) (19932/311)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-pʼuruʼus=niʼ aʼ tzimin-ej",
+      "example_spa": "Está rebuznando la bestia",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-pʼuruʼus=niʼ aʼ kʼekʼen-ej",
+      "example_spa": "Está pujando el coche",
+      "dialect": null
+    }
+  ],
+  "uuid": "91ec6081-0635-440c-a0cf-6b7fc22a888c"
+}

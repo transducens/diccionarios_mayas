@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzintal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "agacharse, ponerse con la cabeza agachada",
+  "definitionDialect": "es",
+  "additional_text": "vp cfr tzinbʼaj, tzinil",
+  "examples": [
+    {
+      "example_maya": "Tzin-l-aj-ij aʼ wakax-ej, tzin-l-aj-ij u-pol aʼ wakax-ej",
+      "example_spa": "Se puso agachada la vaca, se puso con la cabeza agachada la vaca",
+      "dialect": null
+    }
+  ],
+  "uuid": "b70401eb-fe93-4f9c-87e7-fa714b87c317"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "tan-xelil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "de otro lado, en otra parte, aparte",
+  "definitionDialect": "Español",
+  "additional_text": "cptadj4a, cptadv4a (N & X) rcs TAAN (3), -XEEL (1) cfr tan-xeelil",
+  "examples": [
+    {
+      "example_maya": "Inw-otoch-ej ok-ij ti jaʼ Bʼa-laj bʼel in-kaʼaj im-bʼet-ej u-laakʼ tan=xel-il",
+      "example_spa": "En mi casa entró el agua Ahora voy a hacer otra en otro lugar",
+      "dialect": null
+    },
+    {
+      "example_maya": "Man-es tan=xel-il!",
+      "example_spa": "¡Pásalo al otro lado!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼin-een tan=xel-il t-u-chiʼ aʼ jaʼ-ej",
+      "example_spa": "Fui a la otra orilla del lago",
+      "dialect": null
+    }
+  ],
+  "uuid": "9107bbd4-476a-44a1-a5c9-98424caa56cd"
+}

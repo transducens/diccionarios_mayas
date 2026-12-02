@@ -1,0 +1,29 @@
+{
+  "entryWord": "nol (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "abuelo, bisabuelo",
+  "definitionDialect": "es",
+  "additional_text": "n2cia (19932/243a) (19932/431) Tiene clasificador nominal cuando no está poseída en discurso directo cfr ajnol",
+  "examples": [
+    {
+      "example_maya": "In-nol jach u-kʼaʼt-een",
+      "example_spa": "Mi abuelo me quiere mucho",
+      "dialect": null
+    },
+    {
+      "example_maya": "Teʼyoos nol",
+      "example_spa": "Buenas tardes abuelo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Max u-nol-il(-00ʼ)?",
+      "example_spa": "¿Quién es el abuelo entre ellos?",
+      "dialect": null
+    }
+  ],
+  "uuid": "8c872735-711e-4522-891f-631cade6aa31"
+}

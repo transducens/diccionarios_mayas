@@ -1,0 +1,19 @@
+{
+  "entryWord": "cheechbʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "le fue hecho bulla",
+  "definitionDialect": "Spanish",
+  "additional_text": "part2",
+  "examples": [
+    {
+      "example_maya": "Cheech-bʼil u-kʼaʼt-ij y-okʼ u-nay-äl uy-ool",
+      "example_spa": "Quiere que se le haga bulla para que se entretenga",
+      "dialect": null
+    }
+  ],
+  "uuid": "ee4b532e-940c-46d9-96db-fe093fb7342d"
+}

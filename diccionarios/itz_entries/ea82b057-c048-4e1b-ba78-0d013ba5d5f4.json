@@ -1,0 +1,29 @@
+{
+  "entryWord": "-bʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "participio pasivo",
+  "definitionDialect": "",
+  "additional_text": "(1) PART2",
+  "examples": [
+    {
+      "example_maya": "Aʼ sum-ej u-kʼaʼt-ij toj sätzʼ-bʼil",
+      "example_spa": "El lazo quiere bien estirado (19927/2844)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-Jwan-ej kon-bʼil t-u-bʼet-aj",
+      "example_spa": "Juan vendido lo hizo (19932/1859)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kuch-bʼ-il t-in-ta-s-aj",
+      "example_spa": "Cargado lo traje (19932/1862)",
+      "dialect": null
+    }
+  ],
+  "uuid": "ea82b057-c048-4e1b-ba78-0d013ba5d5f4"
+}

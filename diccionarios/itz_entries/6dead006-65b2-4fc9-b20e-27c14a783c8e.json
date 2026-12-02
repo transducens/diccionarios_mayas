@@ -1,0 +1,34 @@
+{
+  "entryWord": "bʼajeʼlaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ahora, hoy",
+  "definitionDialect": "general",
+  "additional_text": "temporal adv (19922133) (19932/2214) (19932/2215) rcs BʼA- (2), JEʼ- (1), -LAʼ (1) cfr bʼajeʼlaʼ",
+  "examples": [
+    {
+      "example_maya": "ya bʼa-jeʼ-laj",
+      "example_spa": "ya ahora",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼa-jeʼ-laj ki-chun-ik aʼ meyaj-ej",
+      "example_spa": "Ahora, hoy comenzamos el trabajo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Im-bʼel bʼa-jeʼ-laj",
+      "example_spa": "Voy hoy",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼa-jeʼ-laj im-bʼel",
+      "example_spa": "Ahora (hoy) voy",
+      "dialect": null
+    }
+  ],
+  "uuid": "6dead006-65b2-4fc9-b20e-27c14a783c8e"
+}

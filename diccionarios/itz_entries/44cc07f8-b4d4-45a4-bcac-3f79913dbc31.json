@@ -1,0 +1,29 @@
+{
+  "entryWord": "nojochil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "jefe, líder, cacique",
+  "definitionDialect": "general",
+  "additional_text": "n3a, n3e",
+  "examples": [
+    {
+      "example_maya": "ich-il aj-meyaj-ooʼ-ej yan jun=tuul u-noj-och-il",
+      "example_spa": "entre los trabajadores hay uno que es el jefe",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-noj-och-il aʼ paarkej-ej",
+      "example_spa": "el jefe del parque",
+      "dialect": null
+    },
+    {
+      "example_maya": "tʼan-aj-00ʼ et-el u-noj-och-il aʼ Tayasal-ej",
+      "example_spa": "hablaron con el jefe de Tayasal",
+      "dialect": null
+    }
+  ],
+  "uuid": "44cc07f8-b4d4-45a4-bcac-3f79913dbc31"
+}

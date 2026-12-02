@@ -1,0 +1,24 @@
+{
+  "entryWord": "suʼlak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "vergonzoso",
+  "definitionDialect": "",
+  "additional_text": "adj4 ʼadj(redup) rz SUʼ (1) cfr suʼlak-suʼlak",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej jach suʼ-l-ak",
+      "example_spa": "El hombre es muy vergonzoso",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaʼax tiʼij suʼ-l-ak-ech?",
+      "example_spa": "¿De qué tienes vergüenza?",
+      "dialect": null
+    }
+  ],
+  "uuid": "c7e90425-83fa-4648-8c9b-a777f7e3068c"
+}

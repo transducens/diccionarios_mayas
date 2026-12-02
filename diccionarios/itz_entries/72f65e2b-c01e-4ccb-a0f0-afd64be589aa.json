@@ -1,0 +1,34 @@
+{
+  "entryWord": "siʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "leña",
+  "definitionDialect": "",
+  "additional_text": "(1a) nla, nvalb (199164) (19911210) (19911326-27) (197911/218) cfr ajkuch-siʼ, ajpaʼ-siʼ, ajtasäj-siʼ, bʼuj-siʼ, niʼi-siʼ, niʼ-siʼ, paʼ-siʼ, peeksik siʼ, tasäj-siʼ, tas-siʼ",
+  "examples": [
+    {
+      "example_maya": "Bʼel in-k(aʼaj) in-chʼäk-äʼ yaabʼ siʼ",
+      "example_spa": "Voy a cortar mucha leña",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼan ki-siʼ",
+      "example_spa": "No tenemos leña",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tʼäbʼ-äʼ aʼ kʼaakʼ-ej i ten-ej bʼel=ʼin-kaʼaj in-chʼäk-äʼ tzʼeek siʼ",
+      "example_spa": "Encendé el fuego, y yo voy a cortar un poco de leña",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-inw-il-aj aʼ winik tun-ta-s-ik aʼ siʼ-ej",
+      "example_spa": "Vi al hombre que está trayendo la leña",
+      "dialect": null
+    }
+  ],
+  "uuid": "72f65e2b-c01e-4ccb-a0f0-afd64be589aa"
+}

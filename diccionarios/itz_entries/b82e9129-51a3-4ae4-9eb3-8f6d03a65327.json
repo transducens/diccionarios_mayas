@@ -1,0 +1,19 @@
+{
+  "entryWord": "sapʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "secar (líquido)",
+  "definitionDialect": "",
+  "additional_text": "ap No se usa nag rz SÄPʼ (1) cfr säpʼ- (1a); sapʼ-jaʼ",
+  "examples": [
+    {
+      "example_maya": "Tan-u-sapʼ aʼ kʼin-ej",
+      "example_spa": "El sol está secando",
+      "dialect": null
+    }
+  ],
+  "uuid": "b82e9129-51a3-4ae4-9eb3-8f6d03a65327"
+}

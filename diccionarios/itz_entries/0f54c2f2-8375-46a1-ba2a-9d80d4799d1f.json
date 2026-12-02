@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼaap",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "montón, pila, estiba",
+  "definitionDialect": "Spanish",
+  "additional_text": "(a) nva4 Vocal puede acortarse rz TZʼÄP (1) cfr tzʼap (c), tzʼaapal sin paak (la) (19932/46)",
+  "examples": [
+    {
+      "example_maya": "Aʼ tzʼaap yan pach-il-ej ya ok-ol-bʼ-ij",
+      "example_spa": "La estiba que estaba atrás se lo robaron",
+      "dialect": null
+    }
+  ],
+  "uuid": "0f54c2f2-8375-46a1-ba2a-9d80d4799d1f"
+}

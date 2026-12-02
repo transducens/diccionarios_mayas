@@ -1,0 +1,19 @@
+{
+  "entryWord": "ooxtik (2)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "vaporarlo, calentarlo",
+  "definitionDialect": "general",
+  "additional_text": "vt Vocal larga en todas las formas rz OOX (2)",
+  "examples": [
+    {
+      "example_maya": "Aʼ kʼin-ej tan-uy-oox-t-ik aʼ bʼej-ej",
+      "example_spa": "El sol está vaporando el camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "3e156e31-3dc5-4585-bbff-5d1f697171a7"
+}

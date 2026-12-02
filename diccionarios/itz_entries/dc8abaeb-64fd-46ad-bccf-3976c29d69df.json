@@ -1,0 +1,34 @@
+{
+  "entryWord": "saak (la)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rayo, reflejo, claridad (ej, del sol), u-sa(a)k kʼin rayo del sol aʼ sa(a)k-ej el reflejo",
+  "definitionDialect": "Spanish",
+  "additional_text": "nval (199123238-40) saak > sak (op) No es reflejo de persona var sak cfr bʼoʼoy (1a); saak ixʼuj, saak luunaj, tzʼik usaak",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej tan-uy-il-ik u-bʼoʼoy t-u-sa(a)k aʼ jaʼ-ej",
+      "example_spa": "El hombre está mirando su sombra en el reflejo del agua",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ jaʼ-ej tan-u-tzʼik u-sa(a)k t-aʼ winik-ej",
+      "example_spa": "El agua está dando reflejo al hombre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tuʼux yan u-tuʼuch-ej k-u-waʼ-tal-ooʼ, t-u-sa(a)k aʼ kʼin-ej",
+      "example_spa": "Donde está su nudo, se paran en la claridad del sol",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ jaʼ-ej tan-u-tzʼik u-sa(a)k t-uy-ich a paal-ej",
+      "example_spa": "El agua está dando reflejo a la cara del niño",
+      "dialect": null
+    }
+  ],
+  "uuid": "dc8abaeb-64fd-46ad-bccf-3976c29d69df"
+}

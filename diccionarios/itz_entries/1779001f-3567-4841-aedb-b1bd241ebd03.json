@@ -1,0 +1,19 @@
+{
+  "entryWord": "tutzʼok",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "al final, en la terminación",
+  "definitionDialect": "Spanish",
+  "additional_text": "prep, nr (prep-3A-n1) rcs TIʼ (2), TZʼOK (1)",
+  "examples": [
+    {
+      "example_maya": "t-u-tzʼok aʼ bʼej-ej, teʼ tzʼoʼk-ij aʼ meyaj-iʼij-ej",
+      "example_spa": "al fin del camino, allí se terminó el trabajo",
+      "dialect": null
+    }
+  ],
+  "uuid": "1779001f-3567-4841-aedb-b1bd241ebd03"
+}

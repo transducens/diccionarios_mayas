@@ -1,0 +1,24 @@
+{
+  "entryWord": "tiich (la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cuerda, manojo de hilos, pieza, cuarto de carne",
+  "definitionDialect": "Spanish",
+  "additional_text": "nla cfr jun-tiich sin taach (1a)",
+  "examples": [
+    {
+      "example_maya": "Yan ten u-tiich aʼ bʼäkʼ-ej",
+      "example_spa": "Tengo el cuarto de carne",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan ten yaabʼ tiich kij",
+      "example_spa": "Tengo muchos cadejos de henequén",
+      "dialect": null
+    }
+  ],
+  "uuid": "4ca986d5-d5f4-42eb-84c1-25eb3091f743"
+}

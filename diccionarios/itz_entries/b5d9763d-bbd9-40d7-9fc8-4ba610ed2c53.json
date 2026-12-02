@@ -1,0 +1,19 @@
+{
+  "entryWord": "nekʼ ich",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "globo del ojo",
+  "definitionDialect": "Español",
+  "additional_text": "frnposd (n1b of n1) cfr ich (1a); nekʼ uyich",
+  "examples": [
+    {
+      "example_maya": "u-nekʼ aʼ ich-ej",
+      "example_spa": "el globo del ojo",
+      "dialect": null
+    }
+  ],
+  "uuid": "b5d9763d-bbd9-40d7-9fc8-4ba610ed2c53"
+}

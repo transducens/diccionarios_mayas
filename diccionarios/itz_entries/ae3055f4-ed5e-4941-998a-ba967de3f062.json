@@ -1,0 +1,24 @@
+{
+  "entryWord": "okʼol (2a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "llanto",
+  "definitionDialect": "es",
+  "additional_text": "nva2b rz OKʼ (2) cfr ajʼokʼol-winik, awat-ʼokʼol (a), ixʼokʼol-chʼup",
+  "examples": [
+    {
+      "example_maya": "kap-ij uy-okʼ-ol",
+      "example_spa": "comenzó su llanto",
+      "dialect": null
+    },
+    {
+      "example_maya": "Uy-okʼol-ej t-u-kʼoj-aʼan-kun-t-es-aj",
+      "example_spa": "Su llanto lo enfermó",
+      "dialect": null
+    }
+  ],
+  "uuid": "ae3055f4-ed5e-4941-998a-ba967de3f062"
+}

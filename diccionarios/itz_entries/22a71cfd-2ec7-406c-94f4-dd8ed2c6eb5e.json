@@ -1,0 +1,24 @@
+{
+  "entryWord": "seebʼtal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "apurarse, ponerse listo",
+  "definitionDialect": "",
+  "additional_text": "vinco",
+  "examples": [
+    {
+      "example_maya": "Kaʼ seebʼ-ak!",
+      "example_spa": "¡Qué sea rápido!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-seebʼ-tal aʼ winik-ej",
+      "example_spa": "Está apurándose el hombre",
+      "dialect": null
+    }
+  ],
+  "uuid": "22a71cfd-2ec7-406c-94f4-dd8ed2c6eb5e"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "teʼex (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ustedes",
+  "definitionDialect": "general",
+  "additional_text": "2PLprol cfr inteʼex",
+  "examples": [
+    {
+      "example_maya": "Teʼex-ej ma a-saak-il-eex",
+      "example_spa": "Ustedes no tengan miedo (19923140)",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-teʼex a-kʼaʼt-eʼex il-bʼalum",
+      "example_spa": "Ustedes quieren ver al tigre (197911/3157i)",
+      "dialect": null
+    }
+  ],
+  "uuid": "857f4db0-9055-419f-a99a-55e9b267400d"
+}

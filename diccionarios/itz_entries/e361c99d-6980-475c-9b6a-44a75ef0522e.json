@@ -1,0 +1,29 @@
+{
+  "entryWord": "toʼon (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "nosotros (exclusivo)",
+  "definitionDialect": "Spanish",
+  "additional_text": "1PLprol (19921133) (19927/2224) cfr intoʼon",
+  "examples": [
+    {
+      "example_maya": "ich-il toʼon",
+      "example_spa": "entre nosotros",
+      "dialect": null
+    },
+    {
+      "example_maya": "I, toʼon-ej ki-tuk-l-ik",
+      "example_spa": "Y nosotros lo pensamos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ bʼaat-ej ich-il toʼon yan ti ki-toj-il",
+      "example_spa": "La hacha entre nosotros está en nuestra dirección",
+      "dialect": null
+    }
+  ],
+  "uuid": "e361c99d-6980-475c-9b6a-44a75ef0522e"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "nuutʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estrecharlo",
+  "definitionDialect": "general",
+  "additional_text": "vt var nutʼtik cfr nuutʼkintik",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej tan-u-nuutʼ-t-ik aʼ bʼekan tuʼux k-u-man-äl-ej",
+      "example_spa": "El hombre está estrechando el arroyo donde pasa",
+      "dialect": null
+    }
+  ],
+  "uuid": "5bf2a20f-f3e1-4a9b-bc82-1f617135f788"
+}

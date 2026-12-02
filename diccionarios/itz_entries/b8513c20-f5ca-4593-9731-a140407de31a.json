@@ -1,0 +1,19 @@
+{
+  "entryWord": "dʼepoositoj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "depósito",
+  "definitionDialect": "Esp",
+  "additional_text": "nla (199122280-81)",
+  "examples": [
+    {
+      "example_maya": "yan nuk-uch muchiila(j), u-kʼabʼaʼ-e(j) dʼepoosito(j)",
+      "example_spa": "hay grandes bolsas, se llaman depósitos",
+      "dialect": null
+    }
+  ],
+  "uuid": "b8513c20-f5ca-4593-9731-a140407de31a"
+}

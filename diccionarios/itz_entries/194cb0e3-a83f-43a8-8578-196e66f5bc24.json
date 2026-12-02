@@ -1,0 +1,39 @@
+{
+  "entryWord": "chämach (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "viejo (macho)",
+  "definitionDialect": "",
+  "additional_text": "adj (199123141-42) aj-chämach wakax(-ej) el toro viejo aʼ wakax chämach-ej el toro viejo cfr ajchämach bʼalum ff, ixchämach luunaj",
+  "examples": [
+    {
+      "example_maya": "Aj-Peedʼroj jach chämach kej in-ten",
+      "example_spa": "Pedro es más viejo que yo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik-ej jach chämach",
+      "example_spa": "El hombre está muy viejo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pwees bʼa-jeʼ-laʼ yaj, tun-kʼoch-ol u-kʼin-il ya kaasi(j), chämach-en k-inw-uʼ(u)y-ik-",
+      "example_spa": "Pues ahora ya está llegando el tiempo, ya casi me siento muy viejo",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-inw-il-aj jun=tuul aj-chämach wakax",
+      "example_spa": "Vi un ganado, toro viejo",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-inw-il-aj jun=tuul wakax chämach",
+      "example_spa": "Vi un ganado viejo",
+      "dialect": null
+    }
+  ],
+  "uuid": "194cb0e3-a83f-43a8-8578-196e66f5bc24"
+}

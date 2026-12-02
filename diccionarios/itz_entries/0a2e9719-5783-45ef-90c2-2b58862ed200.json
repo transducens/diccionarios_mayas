@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chojtal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "colgarse (de peso de fruta)",
+  "definitionDialect": "es",
+  "additional_text": "vp",
+  "examples": [
+    {
+      "example_maya": "Tan-u-choj-tal uy-ich aʼ bʼuʼul-ej",
+      "example_spa": "Está colgando bastante frijol",
+      "dialect": null
+    }
+  ],
+  "uuid": "0a2e9719-5783-45ef-90c2-2b58862ed200"
+}

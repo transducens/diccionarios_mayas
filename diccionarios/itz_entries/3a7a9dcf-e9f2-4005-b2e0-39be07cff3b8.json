@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼas",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mal, cosa mala",
+  "definitionDialect": "es",
+  "additional_text": "(1b) nla cfr kʼasil; ajmen-kʼas, mentik kʼas",
+  "examples": [
+    {
+      "example_maya": "aʼ kʼas t-u-bʼetaj-ej",
+      "example_spa": "el mal que hizo",
+      "dialect": null
+    }
+  ],
+  "uuid": "3a7a9dcf-e9f2-4005-b2e0-39be07cff3b8"
+}

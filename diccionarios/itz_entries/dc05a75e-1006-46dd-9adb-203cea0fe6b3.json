@@ -1,0 +1,34 @@
+{
+  "entryWord": "kinsäbil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "matado",
+  "definitionDialect": "",
+  "additional_text": "part2 (19932/814) (19932/ 2312) (19932/2313) (19932/ 2353b) rz KIM (1)",
+  "examples": [
+    {
+      "example_maya": "Aj-Jwan-ej t-u-täkaʼ-t-aj kin-sä-bil aj-Josej",
+      "example_spa": "Juan mandó a matar a José",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bìn-ij kin-sä-bil aj-Jwan",
+      "example_spa": "Se fueron a matar a Juan",
+      "dialect": null
+    },
+    {
+      "example_maya": "A-kaʼa(j) kin-sä-bil",
+      "example_spa": "Van a matarte, te van a matar",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kin-sä-bʼ-il-ech",
+      "example_spa": "Has sido matado",
+      "dialect": null
+    }
+  ],
+  "uuid": "dc05a75e-1006-46dd-9adb-203cea0fe6b3"
+}

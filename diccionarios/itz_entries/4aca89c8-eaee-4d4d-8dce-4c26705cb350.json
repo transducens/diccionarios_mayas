@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼuʼmental",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ponerse espeso (masa)",
+  "definitionDialect": "",
+  "additional_text": "vinco cfr tzʼuʼmul",
+  "examples": [
+    {
+      "example_maya": "Tan-u-juchʼ-ik kaʼ tzʼuʼm-en-ak",
+      "example_spa": "Está moliéndolo para que se espese",
+      "dialect": null
+    }
+  ],
+  "uuid": "4aca89c8-eaee-4d4d-8dce-4c26705cb350"
+}

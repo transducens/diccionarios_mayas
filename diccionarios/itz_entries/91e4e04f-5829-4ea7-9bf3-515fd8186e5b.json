@@ -1,0 +1,19 @@
+{
+  "entryWord": "len-lem",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rayo, relámpago",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptn (redup) El primer consonante nasal es velar rz LEM (1) cfr lem-lem",
+  "examples": [
+    {
+      "example_maya": "u-sak len-lem",
+      "example_spa": "el reflejo del relámpago (19932/489)",
+      "dialect": null
+    }
+  ],
+  "uuid": "91e4e04f-5829-4ea7-9bf3-515fd8186e5b"
+}

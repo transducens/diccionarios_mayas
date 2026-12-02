@@ -1,0 +1,24 @@
+{
+  "entryWord": "tzʼiibʼaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "escrito",
+  "definitionDialect": "general",
+  "additional_text": "part1",
+  "examples": [
+    {
+      "example_maya": "Pʼät-äʼ tzʼiibʼ-aʼan",
+      "example_spa": "¡Déjalo escrito!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kim-ij T-u-pʼät-aj tulakal tzʼiibʼ-aʼan t-u-kʼabʼaʼ u-paal-ooʼ",
+      "example_spa": "Murió Dejó todo escrito a nombre de sus hijos",
+      "dialect": null
+    }
+  ],
+  "uuid": "592a63d3-4121-412a-b103-c58984bbffec"
+}

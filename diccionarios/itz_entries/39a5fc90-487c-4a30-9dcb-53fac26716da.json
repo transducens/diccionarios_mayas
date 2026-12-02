@@ -1,0 +1,24 @@
+{
+  "entryWord": "näytal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ponerse de lado",
+  "definitionDialect": "general",
+  "additional_text": "vp (19926/119c)",
+  "examples": [
+    {
+      "example_maya": "Aʼ naj-ej tan-u-näy-tal",
+      "example_spa": "La casa está cayéndose de lado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Näy-l-aj-ij",
+      "example_spa": "Se puso de lado",
+      "dialect": null
+    }
+  ],
+  "uuid": "39a5fc90-487c-4a30-9dcb-53fac26716da"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "tzʼon (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tirar",
+  "definitionDialect": "es",
+  "additional_text": "ap (199122) (1991111) (19911511-12) cfr ajtzʼon, ixtzʼon, tzʼoon; ajtzʼon-bʼaʼal-cheʼ, jol-tzʼontik, maan-tzʼontik, ojel tzʼon, tzʼon-keej, tzʼon-kitam",
+  "examples": [
+    {
+      "example_maya": "jokʼ-een ti tzʼon",
+      "example_spa": "fui a tirar",
+      "dialect": null
+    },
+    {
+      "example_maya": "Akäʼ-aj-ij bʼin-oʼon ti tzʼon",
+      "example_spa": "Anoche fuimos a tirar",
+      "dialect": null
+    },
+    {
+      "example_maya": "kap-ij ti tzʼon i ti tzʼon",
+      "example_spa": "comenzó a tirar y a tirar",
+      "dialect": null
+    }
+  ],
+  "uuid": "9acc164e-f80d-497c-bbe2-98bac8fc367d"
+}

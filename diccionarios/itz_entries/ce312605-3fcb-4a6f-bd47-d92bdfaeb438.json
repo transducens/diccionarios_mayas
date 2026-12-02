@@ -1,0 +1,19 @@
+{
+  "entryWord": "män-bʼalum",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "comprar tigre",
+  "definitionDialect": "es",
+  "additional_text": "cptap (ap & n1) (197911/146b) cfr män (1a)",
+  "examples": [
+    {
+      "example_maya": "U-kaʼa(j) ti män=bʼalum",
+      "example_spa": "Va a comprar tigre",
+      "dialect": null
+    }
+  ],
+  "uuid": "ce312605-3fcb-4a6f-bd47-d92bdfaeb438"
+}

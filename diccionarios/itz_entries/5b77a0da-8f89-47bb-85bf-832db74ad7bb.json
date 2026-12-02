@@ -1,0 +1,29 @@
+{
+  "entryWord": "taktal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sentir ganas, animarse",
+  "definitionDialect": "general",
+  "additional_text": "vinco, advasp (19932/286) rz TAK (4) cfr tak (4b)",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej tan-u-tak-tal u-wen-el",
+      "example_spa": "El hombre está sintiendo ganas de dormir",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-tak-tal in-jan-al",
+      "example_spa": "Están dándome ganas de comer",
+      "dialect": null
+    },
+    {
+      "example_maya": "Mix jum=pak tak-ak in-jan-t-ik",
+      "example_spa": "Ni una vez, me ha dado ganas de comerlo",
+      "dialect": null
+    }
+  ],
+  "uuid": "5b77a0da-8f89-47bb-85bf-832db74ad7bb"
+}

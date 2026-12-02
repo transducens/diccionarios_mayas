@@ -1,0 +1,34 @@
+{
+  "entryWord": "inten",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "yo, yo mismo, me",
+  "definitionDialect": "general",
+  "additional_text": "prol (ENF-1SGprol) (19927/1770) (19927/2863) (1992125-27) (19932/370) No aparece como proOl cfr ten (a)",
+  "examples": [
+    {
+      "example_maya": "Jokʼ-een ket et-el aj-Josej ti tzʼon Aj-Josej t-u-chʼaʼ-aj u-laakʼ bʼej In-ten bʼin-een t-im-bʼen-il Aj-Josej-ej tzʼon-n-aj-ij In-ten-ej maʼ t-inw-il-aj mix=bʼaʼal",
+      "example_spa": "Salimos a tirar juntos con José José agarró otro camino Yo, fui en mi camino José tiró Yo no vi nada",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ inw-ojel In-ten t-in-tubʼ-s-aj",
+      "example_spa": "No sé Yo lo olvidé (intencionalmente)",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-ten-ej jach tak in-jan-t-ik käy, i bʼel in-kaʼaj inw-il-aʼ, wa pat-al in-litz-ik",
+      "example_spa": "Yo, mucho quiero comer pescado, y voy a ver si puedo pescarlo",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-ten jun=tuul mak-en kiʼ t-inw-ich in-jokʼol ti xiʼmal",
+      "example_spa": "Yo soy una persona que me gusta salir a pasear",
+      "dialect": null
+    }
+  ],
+  "uuid": "970fc6d6-5e41-4936-b0bf-5d7fd8c319f3"
+}

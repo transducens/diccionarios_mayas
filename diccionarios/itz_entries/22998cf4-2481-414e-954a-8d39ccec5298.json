@@ -1,0 +1,29 @@
+{
+  "entryWord": "taan (3b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sobre, en frente de",
+  "definitionDialect": "Spanish",
+  "additional_text": "prep cfr taan-bʼisik",
+  "examples": [
+    {
+      "example_maya": "Aʼ chem-ej k-u-bʼel taan jaʼ",
+      "example_spa": "La canoa va sobre el agua",
+      "dialect": null
+    },
+    {
+      "example_maya": "Im-bʼaat-ej taan inw-otoch yan",
+      "example_spa": "Mi hacha en frente de mi casa está",
+      "dialect": null
+    },
+    {
+      "example_maya": "taan aʼ cheʼ-ej",
+      "example_spa": "en frente del palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "22998cf4-2481-414e-954a-8d39ccec5298"
+}

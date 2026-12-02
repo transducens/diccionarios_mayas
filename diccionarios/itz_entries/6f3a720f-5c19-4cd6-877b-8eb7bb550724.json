@@ -1,0 +1,19 @@
+{
+  "entryWord": "cheʼeptik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mal cortarlo, escarbarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt",
+  "examples": [
+    {
+      "example_maya": "Tan-u-cheʼep-t-ik aʼ luʼum-ej",
+      "example_spa": "Está escarbando el suelo",
+      "dialect": null
+    }
+  ],
+  "uuid": "6f3a720f-5c19-4cd6-877b-8eb7bb550724"
+}

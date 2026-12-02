@@ -1,0 +1,24 @@
+{
+  "entryWord": "kʼukʼuykij",
+  "entryWordDialect": null,
+  "altEntryWord": "kʼuykʼutak",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "torcido, retorcido, no firme, flojo",
+  "definitionDialect": "Spanish",
+  "additional_text": "adj2 (19927/2625) rz KUY (1) sin kʼuykʼutak",
+  "examples": [
+    {
+      "example_maya": "Maʼ pat-al in-kʼäx-ik aʼ cheʼ-ej t-u-men jach kʼu-kuy-kij",
+      "example_spa": "No puedo amarrar el palo porque mucho se tuerce, no está firme",
+      "dialect": null
+    },
+    {
+      "example_maya": "Im-päkʼ-aal-ej maʼ kiʼt-inw-ich Tan-u-chìJ-il jach kʼu-kuy-kij",
+      "example_spa": "Mi siembra no me gusta Está creciendo muy retorcido",
+      "dialect": null
+    }
+  ],
+  "uuid": "443655a4-6aa5-40b0-9cb8-ef19b1504384"
+}

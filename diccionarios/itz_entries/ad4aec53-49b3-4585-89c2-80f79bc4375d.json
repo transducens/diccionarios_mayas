@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼik ukʼabʼaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ponerle nombre",
+  "definitionDialect": "Spanish",
+  "additional_text": "frvt (vtr & nval) rcs TZʼAJ (1), KʼABʼAʼ (1) cfr kʼabʼaʼtik, tzʼik (2)",
+  "examples": [
+    {
+      "example_maya": "Bʼi=kʼin in-tzʼik u-kʼabʼaʼ?",
+      "example_spa": "¿Cuándo le pongo nombre?",
+      "dialect": null
+    }
+  ],
+  "uuid": "ad4aec53-49b3-4585-89c2-80f79bc4375d"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "tiimbʼrej (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "timbre",
+  "definitionDialect": "Spanish",
+  "additional_text": "nla",
+  "examples": [
+    {
+      "example_maya": "T-aʼ tiimbʼrej-ej yan u-retraatoj jun=tuul ix-chʼup",
+      "example_spa": "En el timbre está un retrato de una mujer",
+      "dialect": null
+    }
+  ],
+  "uuid": "afb97e1c-387a-4c64-a5df-8fbdc146b1b4"
+}

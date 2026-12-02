@@ -1,0 +1,19 @@
+{
+  "entryWord": "täsik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estibarlo, alinearlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr cfr täskuntik, tusik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-täs-ik aʼ cheʼ-ej",
+      "example_spa": "Está estibando la madera",
+      "dialect": null
+    }
+  ],
+  "uuid": "4c4b790e-6fb4-4bc0-ae5c-15f4f399c5a4"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "chʼeʼejtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "llenarlo, estivarlo",
+  "definitionDialect": "",
+  "additional_text": "vt",
+  "examples": [
+    {
+      "example_maya": "Maʼ chuk-aʼan u-mas-il aʼ kuch ich aʼ naj-ej Ya joʼm-ij ki-chʼeʼej-t-ik",
+      "example_spa": "No cabe más bultos dentro de la casa Ya terminamos de llenarlo bien",
+      "dialect": null
+    }
+  ],
+  "uuid": "1a5dba02-2511-4062-b03d-8f97c9f5788c"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "bʼel (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ida, viaje",
+  "definitionDialect": "",
+  "additional_text": "nval, nvi (19911535-37) cfr tzʼoʼkaʼan ubʼel, tzʼoʼkol ubʼel, tzʼoʼkol-bʼel, tzʼoʼoksik ubʼel",
+  "examples": [
+    {
+      "example_maya": "A-bʼel-ej pʼät-äʼ tiʼij samal",
+      "example_spa": "Tu idea, déjalo para mañana",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-kʼat-ik u-bʼel",
+      "example_spa": "Pide su ida, salida",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼ bʼin-ij, ok-ij ich kʼaax-ej, bʼel t-u-bʼet-aj",
+      "example_spa": "cuando se fue entró en el monte, y se fue",
+      "dialect": null
+    }
+  ],
+  "uuid": "ca7c88f4-4c8f-4514-bb05-9939ebd3f473"
+}

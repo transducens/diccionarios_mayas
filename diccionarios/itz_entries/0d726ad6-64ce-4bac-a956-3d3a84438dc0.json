@@ -1,0 +1,19 @@
+{
+  "entryWord": "POOSTEJ (1)",
+  "entryWordDialect": null,
+  "altEntryWord": "poostej (1a)",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "poste",
+  "definitionDialect": "es",
+  "additional_text": "N (Esp poste) nla (199124263)",
+  "examples": [
+    {
+      "example_maya": "wa maʼ in-ta-s-ik waʼyeʼ ti poostej-ej",
+      "example_spa": "si no, lo traigo aquí al poste",
+      "dialect": null
+    }
+  ],
+  "uuid": "0d726ad6-64ce-4bac-a956-3d3a84438dc0"
+}

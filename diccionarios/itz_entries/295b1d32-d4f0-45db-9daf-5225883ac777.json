@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cerrar",
+  "definitionDialect": "es",
+  "additional_text": "(2a) ap cfr ajkal, ixkal, käl (1a); ajkal-naj",
+  "examples": [
+    {
+      "example_maya": "tan-in-kʼal",
+      "example_spa": "estoy cerrando (una casa)",
+      "dialect": null
+    }
+  ],
+  "uuid": "295b1d32-d4f0-45db-9daf-5225883ac777"
+}

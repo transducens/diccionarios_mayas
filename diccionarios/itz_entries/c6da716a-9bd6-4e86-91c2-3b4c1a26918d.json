@@ -1,0 +1,34 @@
+{
+  "entryWord": "kuchik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cargarlo (con mecapal)",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr (19911053-54) (199112132) (199120148-49) rz KUCH (1) cfr lot-kuchik, lot-kuchtik, loot-kuchik, loot-kuchtik, pipis-kuchtik, uk-pachtik",
+  "examples": [
+    {
+      "example_maya": "Aʼ-loʼ maʼ pat-al a-kuch-ik",
+      "example_spa": "Eso, no puedes cargarlo",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼt-in-tzaj y-alam y-okʼ u-kuch-ik u-niʼ aʼ cheʼ-ej",
+      "example_spa": "y los puse abajo para que cargue la punta del palo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼt-u-kuch(-aj) u-siʼaʼ noj-och winik-ej",
+      "example_spa": "Entonces cargó su lena, el señor",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan u-kuch-ik mak tulakal aʼu-näl-ej, u-tal-es u-likʼ-es t-uy-otoch",
+      "example_spa": "Uno tiene que cargar todo su maíz y a traerlo a guardarlo en su casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "c6da716a-9bd6-4e86-91c2-3b4c1a26918d"
+}

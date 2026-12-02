@@ -1,0 +1,24 @@
+{
+  "entryWord": "waayil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "brujería",
+  "definitionDialect": "es",
+  "additional_text": "n3d cfr waay (1a)",
+  "examples": [
+    {
+      "example_maya": "bʼaʼax-tak waay-il",
+      "example_spa": "cosas de brujería",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-waay(-il) aʼ winik-ej",
+      "example_spa": "la brujería del hombre",
+      "dialect": null
+    }
+  ],
+  "uuid": "e113a00f-be92-4faa-bb96-996b247f42c6"
+}

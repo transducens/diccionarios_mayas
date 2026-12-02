@@ -1,0 +1,29 @@
+{
+  "entryWord": "sutik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "devolverlo, volverlo, girarlo, regresarlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr cfr sutkintik, sutkʼesik; kaʼ-sutik",
+  "examples": [
+    {
+      "example_maya": "Yan in-sut-ik aʼ bʼaʼax kʼas t-u-bʼet-a(j) ten-ej",
+      "example_spa": "Tengo que devolver el mal que me hizo",
+      "dialect": null
+    },
+    {
+      "example_maya": "¡Sut-uʼ!",
+      "example_spa": "¡Devuélvalo!",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼ t-u-tzʼäm-aj y-al-am aʼ jaʼ-ej i kaʼ kap-ij u-sut-uʼ",
+      "example_spa": "y (el cocodrilo) lo hundió bajo del agua y comenzó a darle vueltas (1992150-51)",
+      "dialect": null
+    }
+  ],
+  "uuid": "ca7bdd7f-ae6d-43dd-ae14-546f13d34f17"
+}

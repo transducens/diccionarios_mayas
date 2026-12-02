@@ -1,0 +1,24 @@
+{
+  "entryWord": "loxik",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "golpearlo, pegarlo, pelearlo con manos",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt cfr loʼloxik, loʼloxtik; yeʼ-loxtik, yeʼyeʼloxtik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-lox-ik-ooʼ",
+      "example_spa": "Están pegándolo",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Tak u-lox-ik",
+      "example_spa": "Quiere pegarle",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "ea479f96-7b92-49e9-ac90-657056ae690d"
+}

@@ -1,0 +1,34 @@
+{
+  "entryWord": "tiʼij (1c)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "para él, para ella, a él, a ella",
+  "definitionDialect": "es",
+  "additional_text": "3proOl (199119) (1992119-20) (19932/2290) cfr bʼaʼax kʼabʼeet tiʼij, bʼaʼax utʼan tiʼij, bʼetik puutzʼil ubʼaj (tiʼij), bʼetik ubʼaj puutzʼil (tiʼij), chʼiʼik ʼoʼtzilil tiʼij, dʼyos-bʼoʼtik (tiʼij), kʼabʼeet tiʼij, kʼaJal tiʼij, kʼajäl tiʼij, kʼäjaʼan tiʼij, kʼaal tiʼij, likʼsik motzil tiʼij, maʼan tiʼij, maax tiʼij, satäl tiʼij, tubʼal tiʼij, tubʼul tiʼij, tzʼik paartej tiʼij, uchul bʼaʼax kʼas tiʼij, uchul tiʼij, xächik ubʼaj tiʼij, yan tiʼij, yan tiʼij yaabʼ bʼaʼaxtak, yan utziik (tiʼij), yan yaabʼ bʼaʼaxtak tiʼij, yaabʼ bʼaʼaxtak tiʼij, yaabʼ baʼaxtak yan tiʼij",
+  "examples": [
+    {
+      "example_maya": "kaʼ in-jokʼ-es tiʼij",
+      "example_spa": "que yo se lo saque",
+      "dialect": "itza'"
+    },
+    {
+      "example_maya": "Laʼaytiʼ tun-bʼet-ik tiʼij",
+      "example_spa": "Él se lo está haciendo a él",
+      "dialect": "itza'"
+    },
+    {
+      "example_maya": "i toʼon-e(j) ti-kiw-aʼl-aj tiʼij, ke maʼ u-bʼel",
+      "example_spa": "y nosotros le dijimos que no fuera",
+      "dialect": "itza'"
+    },
+    {
+      "example_maya": "Tzʼaj aʼ juʼum tiʼij-ej",
+      "example_spa": "Dale el papel a él",
+      "dialect": "itza'"
+    }
+  ],
+  "uuid": "213febd2-05e2-4fb0-a109-a189717d1a9d"
+}

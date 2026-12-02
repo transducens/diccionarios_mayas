@@ -1,0 +1,44 @@
+{
+  "entryWord": "tupach",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "atrás, por la espalda",
+  "definitionDialect": "Español",
+  "additional_text": "prep, nr (prep-3A-n1) rcs TIʼ (1), PACH (1) cfr pach (1b), pachil; manäl tupach, tʼan kʼas tupach",
+  "examples": [
+    {
+      "example_maya": "i bʼin-een t-u-pach",
+      "example_spa": "y fuí atrás (1991231)",
+      "dialect": null
+    },
+    {
+      "example_maya": "tzay-een t-u-pach",
+      "example_spa": "lo seguí (seguí atrás) (1991232)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tzay-een t-u-pach",
+      "example_spa": "Seguí atrás",
+      "dialect": null
+    },
+    {
+      "example_maya": "tun-jokʼ-ol u-kʼikʼ-el t-u-pach",
+      "example_spa": "la sangre está saliendo de su espalda (199112117)",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼ t-u-wäl-aj aʼ kʼewel t-u-pach-ej",
+      "example_spa": "y tendió la piel en su espalda (199113104)",
+      "dialect": null
+    },
+    {
+      "example_maya": "k-u-yaabʼ-tal mak t-u-pach",
+      "example_spa": "mucha gente viene atrás (199123175)",
+      "dialect": null
+    }
+  ],
+  "uuid": "2c6ce497-8632-4c9c-99be-3f572b91fba6"
+}

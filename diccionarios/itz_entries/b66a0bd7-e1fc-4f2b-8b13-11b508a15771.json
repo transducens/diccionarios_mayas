@@ -1,0 +1,24 @@
+{
+  "entryWord": "litzik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pescarlo (con anzuelo pequeño de la orilla)",
+  "definitionDialect": "",
+  "additional_text": "vtr (1992126-27)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-litz-ik aj-xixiʼ",
+      "example_spa": "Está pescando pescaditos",
+      "dialect": null
+    },
+    {
+      "example_maya": "i bʼel in-kaʼaj inw-il-aʼ, wa(j) pat-al in-litz-ik",
+      "example_spa": "y voy a ver si puedo pescarlo",
+      "dialect": null
+    }
+  ],
+  "uuid": "b66a0bd7-e1fc-4f2b-8b13-11b508a15771"
+}

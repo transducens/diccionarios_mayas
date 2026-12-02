@@ -1,0 +1,19 @@
+{
+  "entryWord": "alkäʼ-pach",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estar en brama",
+  "definitionDialect": "Español",
+  "additional_text": "cptvact (vact & n1) rz ALKAʼ (1) cfr alkaʼ (1b)",
+  "examples": [
+    {
+      "example_maya": "t-u-men aʼ tiyeempo(j) jeʼ-laʼ ke u-kʼabʼaʼ-ej kaniikula(j) tan-uy-alkäʼ=pach kan",
+      "example_spa": "porque este tiempo que se llama canícula, las culebras están en brama (19912164-66)",
+      "dialect": null
+    }
+  ],
+  "uuid": "89c52b64-7178-410f-aecf-5125fe82f5bc"
+}

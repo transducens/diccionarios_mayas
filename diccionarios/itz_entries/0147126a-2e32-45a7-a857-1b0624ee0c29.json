@@ -1,0 +1,49 @@
+{
+  "entryWord": "maʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "no hay",
+  "definitionDialect": "",
+  "additional_text": "neg exist Contracción de maʼ yaan rcs MAʼ (1), YAAN (1)",
+  "examples": [
+    {
+      "example_maya": "Maʼan u-meyaj",
+      "example_spa": "No tienen trabajo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach maʼan u-naʼat",
+      "example_spa": "No tiene ideas",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼan (toʼon) mix=bʼaʼal ki-pa(a)kʼ-t-ej",
+      "example_spa": "No tenemos nada que esperar",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼan (ten) mix=bʼaʼal im-pa(a)kʼ-t-ej",
+      "example_spa": "No tengo nada que esperar",
+      "dialect": null
+    },
+    {
+      "example_maya": "maʼan t-u-kuuch-il",
+      "example_spa": "no estaba en su lugar (1991226)",
+      "dialect": null
+    },
+    {
+      "example_maya": "k-uy-il-ik-ej, ya maʼan keej-(iʼ)ij",
+      "example_spa": "lo ve, ya no hay venado allí",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-ten-ej tal-een in-käx-t-eech i maʼan-ech t-aw-otoch",
+      "example_spa": "Yo vine a buscarte y no estabas en tu casa (19807/1127)",
+      "dialect": null
+    }
+  ],
+  "uuid": "0147126a-2e32-45a7-a857-1b0624ee0c29"
+}

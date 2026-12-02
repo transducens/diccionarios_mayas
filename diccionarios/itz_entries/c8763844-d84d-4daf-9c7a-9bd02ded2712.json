@@ -1,0 +1,44 @@
+{
+  "entryWord": "tubʼul tiʼij",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "olvidarse, olvidar",
+  "definitionDialect": "",
+  "additional_text": "frvi (vir & proOI) rz TUB΄ (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tubʼ-ul ten",
+      "example_spa": "Se me está olvidando",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tubʼ-ij ten",
+      "example_spa": "Se me olvidó",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tubʼ-ij tiʼij-ooʼ",
+      "example_spa": "Se les olvidó a ellos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tubʼ-ooʼ tiʼij",
+      "example_spa": "Se les olvidó a ellos, maʼ tubʼ-uk ten no se me ha olvidado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tak bʼa-jeʼ-laʼ-ej maʼ tubʼ-uk ten",
+      "example_spa": "Hasta ahora no se me ha olvidado (199115223-24)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-Jwan-ej tan-u-sut-k-aJ-al t-u-men tubʼ-ij u-maskabʼ",
+      "example_spa": "Juan está regresando porque se le olvidó su machete (19926/1819c)",
+      "dialect": null
+    }
+  ],
+  "uuid": "c8763844-d84d-4daf-9c7a-9bd02ded2712"
+}

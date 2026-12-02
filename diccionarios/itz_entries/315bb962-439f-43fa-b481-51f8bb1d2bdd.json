@@ -1,0 +1,29 @@
+{
+  "entryWord": "jebʼixakej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "de todos modos, comoquiera, como sea",
+  "definitionDialect": "es",
+  "additional_text": "adv (19932/2267) (19932/2532) (19933/126) rcs JEʼ- (1), BʼIX (1) cfr bʼix (1b), -ej (2b)",
+  "examples": [
+    {
+      "example_maya": "In-kaʼaj im-bʼet-ej je-bʼix-ak-ej",
+      "example_spa": "Voy a hacerlo a comoquiera",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ in-kʼaʼt-ij je-bʼix-ak-ej",
+      "example_spa": "No quiero de ninguna forma",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ in-kʼaʼt-ij mix je-bʼix-ak-ej",
+      "example_spa": "No quiero de ninguna manera",
+      "dialect": null
+    }
+  ],
+  "uuid": "315bb962-439f-43fa-b481-51f8bb1d2bdd"
+}

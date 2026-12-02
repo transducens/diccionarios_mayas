@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼäkäl (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "olote, bacal",
+  "definitionDialect": "es",
+  "additional_text": "nla",
+  "examples": [
+    {
+      "example_maya": "Aʼ bʼoteeyaj-ej mäk-aʼan et-el u-xetʼ-el bʼäkäl",
+      "example_spa": "La botella está tapado con un pedazo de olote (19927/2346)",
+      "dialect": null
+    }
+  ],
+  "uuid": "7200df00-f000-49f2-9f21-a17a3cb875ed"
+}

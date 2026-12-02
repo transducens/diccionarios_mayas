@@ -1,0 +1,24 @@
+{
+  "entryWord": "etʼoktik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "acompañarlo",
+  "definitionDialect": "general",
+  "additional_text": "vt ʼpas2",
+  "examples": [
+    {
+      "example_maya": "Tan-inw-etʼ=ok-t-ik inw-ätan",
+      "example_spa": "Estoy acompañando a mi esposa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼel in-kaʼaj inw-etʼ=ok-t-ej tzʼeek",
+      "example_spa": "Voy a acompañarlo un poco",
+      "dialect": null
+    }
+  ],
+  "uuid": "258398f2-df5c-443d-a6c3-16e833eefae1"
+}

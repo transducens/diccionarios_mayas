@@ -1,0 +1,29 @@
+{
+  "entryWord": "nuuktik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "contestarlo, responderlo",
+  "definitionDialect": "",
+  "additional_text": "vt Vocal puede acortarse en formas con la base transitiva var nuktik",
+  "examples": [
+    {
+      "example_maya": "Tan-in-nu(u)k-t-ik u-tʼan aʼ chämach-ej",
+      "example_spa": "Estoy contestando la palabra del viejo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ-laj t-u-nu(u)k-t-a(j) ten",
+      "example_spa": "Este me contestó ya",
+      "dialect": null
+    },
+    {
+      "example_maya": "Laʼaytiʼ maʼ u-nu(u)k-t-ej ten",
+      "example_spa": "El no me ha contestado",
+      "dialect": null
+    }
+  ],
+  "uuid": "1edcbcdb-cfd5-4d0d-811e-2ad7b29a424b"
+}

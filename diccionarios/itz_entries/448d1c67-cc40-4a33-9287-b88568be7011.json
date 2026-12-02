@@ -1,0 +1,29 @@
+{
+  "entryWord": "alkäʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "correrlo, corretearlo",
+  "definitionDialect": "Español",
+  "additional_text": "vt rz ALKAʼ (1)",
+  "examples": [
+    {
+      "example_maya": "In-ten-ej bʼel in-kaʼa(j) in-yeʼyeʼ=lox-t-ej y-okʼ u-tal uy-alkäʼ-t-een",
+      "example_spa": "yo voy amenazar que voy a pegarlo para que venga a corretearme (19911437-38)",
+      "dialect": null
+    },
+    {
+      "example_maya": "k-u-tal-el uy-alkäʼ-t-ooʼ mak, tzʼiik-ooʼ",
+      "example_spa": "vienen a correrlo a uno, son bravos (19912180-81)",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-kaʼa(j) uy-alkä -t-oʼon-eʼex",
+      "example_spa": "Nosotros, todos, él va a corretearnos (197911/219b)",
+      "dialect": null
+    }
+  ],
+  "uuid": "448d1c67-cc40-4a33-9287-b88568be7011"
+}

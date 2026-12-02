@@ -1,0 +1,19 @@
+{
+  "entryWord": "jun-taach",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "un brazuelo, pierna, pedazo grande de carne",
+  "definitionDialect": "",
+  "additional_text": "cptnum (num & cln) sin jun-tiich",
+  "examples": [
+    {
+      "example_maya": "Aʼ pekʼ-ej t-u-bi-s-aj jun=taach bäkʼ",
+      "example_spa": "El perro llevó una pieza de carne (19932/332)",
+      "dialect": null
+    }
+  ],
+  "uuid": "32af6baa-8408-44df-bba1-08ce226afc41"
+}

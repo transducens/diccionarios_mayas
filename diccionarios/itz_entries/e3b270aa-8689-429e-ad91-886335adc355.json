@@ -1,0 +1,34 @@
+{
+  "entryWord": "titichkij",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tieso",
+  "definitionDialect": "",
+  "additional_text": "adj2 rz TICH (1)",
+  "examples": [
+    {
+      "example_maya": "U-tzoʼotz-el im-pol-ej ti-tich-kij",
+      "example_spa": "Mi pelo es muy tieso",
+      "dialect": null
+    },
+    {
+      "example_maya": "aj-ti-tich-kij=tzoʼotz winik",
+      "example_spa": "el hombre con pelo tieso",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ kimen-ej ti-tich-kij",
+      "example_spa": "El muerto está bien tieso",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik-ej ti-tich-kij Maʼ pat-al u-xiʼm-al",
+      "example_spa": "El hombre está tieso, paralítico No puede caminar",
+      "dialect": null
+    }
+  ],
+  "uuid": "e3b270aa-8689-429e-ad91-886335adc355"
+}

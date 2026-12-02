@@ -1,0 +1,19 @@
+{
+  "entryWord": "meetʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "postemilla",
+  "definitionDialect": "es",
+  "additional_text": "nla (1a)",
+  "examples": [
+    {
+      "example_maya": "U-meetʼ yaj",
+      "example_spa": "Su postemilla duele (19932/162)",
+      "dialect": "itza"
+    }
+  ],
+  "uuid": "abeb5882-a25d-4fb7-9701-7031300d1a3d"
+}

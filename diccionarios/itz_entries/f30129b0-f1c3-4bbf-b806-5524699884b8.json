@@ -1,0 +1,29 @@
+{
+  "entryWord": "jobʼ-pʼeel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cinco",
+  "definitionDialect": "",
+  "additional_text": "cptnum (num & cln) Con numeros cinco y adelante, generalmente se usa el clasificador pʼeel var jo-pʼeel",
+  "examples": [
+    {
+      "example_maya": "Käj-l-aj-ij joʼ=pʼe(el) jaabʼ",
+      "example_spa": "Vivió cinco años",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jobʼ=pʼeel kin u-bet-ej in-jan-t-ej",
+      "example_spa": "Hace cinco días que lo comí",
+      "dialect": null
+    },
+    {
+      "example_maya": "Job-peel-oʼon",
+      "example_spa": "Somos cinco",
+      "dialect": null
+    }
+  ],
+  "uuid": "f30129b0-f1c3-4bbf-b806-5524699884b8"
+}

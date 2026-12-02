@@ -1,0 +1,34 @@
+{
+  "entryWord": "tʼäbʼik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "prenderlo, encenderlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr sin nutzʼik",
+  "examples": [
+    {
+      "example_maya": "Tʼäbʼ-äʼ kʼaakʼ!",
+      "example_spa": "¡Prendé fuego!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tʼäbʼ-äʼ aʼ kandʼil-ej kaʼ sas-il-ak",
+      "example_spa": "Prendé el candil para que esté claro",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tʼäbʼ-äʼ aʼ kʼaakʼ-ej i ten-ej bʼel-ʼin-kaʼaj in-chʼäk-äʼ tzʼeek siʼ",
+      "example_spa": "Encendé el fuego, y yo voy a cortar un poco de leña (19911326-27)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ kibʼ-ej, k-u-tʼäbʼ-ik-ooʼ, tan-(u)y-uch-ul paay=chiʼ",
+      "example_spa": "La vela, la prenden cuando están haciendo rezo (199123309-11)",
+      "dialect": null
+    }
+  ],
+  "uuid": "047d3eb3-abdc-4040-9249-485ee2e6428b"
+}

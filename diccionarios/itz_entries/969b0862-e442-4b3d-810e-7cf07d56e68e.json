@@ -1,0 +1,19 @@
+{
+  "entryWord": "jupik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "punzarse",
+  "definitionDialect": "general",
+  "additional_text": "vr (19926/1216) cfr jupʼ-bʼaj",
+  "examples": [
+    {
+      "example_maya": "Aʼ paal-ej tan-u-jupʼ-ik u-baj",
+      "example_spa": "El niño está punzándose",
+      "dialect": null
+    }
+  ],
+  "uuid": "969b0862-e442-4b3d-810e-7cf07d56e68e"
+}

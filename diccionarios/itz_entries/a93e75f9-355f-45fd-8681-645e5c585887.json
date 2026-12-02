@@ -1,0 +1,29 @@
+{
+  "entryWord": "oklik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "robarlo, secuestrarlo",
+  "definitionDialect": "es",
+  "additional_text": "vt (197910/419) (19804/617) (19806/510) ʼpas2 rz OK (3) cfr okol (2a), okol (2b) okolaʼan ff",
+  "examples": [
+    {
+      "example_maya": "Maʼ aw-ok-l-ik inw-ixiʼim",
+      "example_spa": "No me robes mi maíz",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jeʼ-laʼ (aʼ) winik t-uy-ok-l-aj in-ta=kʼin-e",
+      "example_spa": "Aquí está el hombre que robó mi dinero",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik-ej t-u-kin-s-aj bʼalum, aʼ k-uy ok-l-ik aj-kax-ej",
+      "example_spa": "El hombre mató el tigre, el que roba la gallina",
+      "dialect": null
+    }
+  ],
+  "uuid": "a93e75f9-355f-45fd-8681-645e5c585887"
+}

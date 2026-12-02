@@ -1,0 +1,29 @@
+{
+  "entryWord": "pitzʼkʼaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "resbalarse",
+  "definitionDialect": "",
+  "additional_text": "vi (celer) cfr pitzʼil",
+  "examples": [
+    {
+      "example_maya": "Pitzʼ-kʼaj-ij uy-ok aʼ winik-ej",
+      "example_spa": "Se resbaló el pie del hombre (19921100)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-pitzʼ-kʼaJ-al aʼ bʼej-ej",
+      "example_spa": "Se está poniendo resbaloso el camino (19927/1729)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pitzʼ-kʼ-aj-ij uy-ok aʼ winik-ej, kaʼ lubʼ-ij ti jaʼ",
+      "example_spa": "Se resbaló el pie del hombre y se cayó al agua (19921100-01)",
+      "dialect": null
+    }
+  ],
+  "uuid": "46edb59b-cce2-4b1e-9c5b-365a9ab1a8ed"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "juʼ-cheʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rastrojo",
+  "definitionDialect": "general",
+  "additional_text": "cptnla (T & n1) Más viejo que el rastrojo de pok-che-kol rcs JUBʼ (1), CHEʼ (1) cfr pok-cheʼ-kol",
+  "examples": [
+    {
+      "example_maya": "In-kʼaʼt-ij im-bet-ej kol Yan in-juʼ=cheʼ kaʼn-al",
+      "example_spa": "Yo quiero hacer milpa Tengo un rastrojo ya alto",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-uch-bʼen juʼ=cheʼ-ej ya sut-n-aj-ij kaax-il",
+      "example_spa": "Mi rastrojo viejo ya se volvió montaña",
+      "dialect": null
+    }
+  ],
+  "uuid": "2c135161-5db2-4e24-b377-2d8a03597cd5"
+}

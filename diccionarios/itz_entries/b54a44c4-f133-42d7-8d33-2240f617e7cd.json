@@ -1,0 +1,24 @@
+{
+  "entryWord": "pochʼbʼol",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "destruirlo, desbaratarlo",
+  "definitionDialect": "",
+  "additional_text": "pas1 (19927/2834)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-pochʼ-b-ol aʼ kot-ej t-u-men jach natzʼ ti bʼej",
+      "example_spa": "Están destruyendo el cerco porque está muy cerca al camino",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kʼaʼt-ij kaʼ pochʼ-bʼ-ok inw-otoch",
+      "example_spa": "Quiero que destruyan mi casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "b54a44c4-f133-42d7-8d33-2240f617e7cd"
+}

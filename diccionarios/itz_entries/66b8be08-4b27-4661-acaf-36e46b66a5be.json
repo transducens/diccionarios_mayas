@@ -1,0 +1,24 @@
+{
+  "entryWord": "mooch (2a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cuto, mocho (esp sin manos)",
+  "definitionDialect": "",
+  "additional_text": "adj aj-mooch winik ej cfr momooch; mooch-chʼäkaʼan ff, mooch-mooch",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej mooch u-kʼabʼ",
+      "example_spa": "El hombre no tiene manos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Mooch u-xikin",
+      "example_spa": "Está mocho de la oreja",
+      "dialect": null
+    }
+  ],
+  "uuid": "66b8be08-4b27-4661-acaf-36e46b66a5be"
+}

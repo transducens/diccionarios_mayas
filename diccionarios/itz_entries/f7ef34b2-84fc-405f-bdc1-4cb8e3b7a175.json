@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼutzʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "humo",
+  "definitionDialect": "es",
+  "additional_text": "(1a) nla cfr bʼuutzʼ (1a); ajmen-bʼutzʼ, men-butzʼ, pʼulsik bʼutzʼ, tanat bʼutzʼ",
+  "examples": [
+    {
+      "example_maya": "Tan-u-pʼul yaabʼ bʼutzʼ t-aʼ kʼaakʼ-ej",
+      "example_spa": "Está saliendo bastante humo del fuego (19927/1720)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ bʼutzʼ-ej k-u-bʼel y-okʼ aj-xäman",
+      "example_spa": "El humo va sobre el norte (19927/1721)",
+      "dialect": null
+    }
+  ],
+  "uuid": "f7ef34b2-84fc-405f-bdc1-4cb8e3b7a175"
+}

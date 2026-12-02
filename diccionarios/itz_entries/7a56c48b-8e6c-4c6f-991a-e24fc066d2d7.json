@@ -1,0 +1,19 @@
+{
+  "entryWord": "chʼeeppaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "picarse",
+  "definitionDialect": "",
+  "additional_text": "pas2",
+  "examples": [
+    {
+      "example_maya": "Tan-im-bʼe-t-ik u-chʼe(e)p-p-aJ-al",
+      "example_spa": "Estoy haciendo que me lo piquen, escarben Sólo en tercera persona",
+      "dialect": null
+    }
+  ],
+  "uuid": "7a56c48b-8e6c-4c6f-991a-e24fc066d2d7"
+}

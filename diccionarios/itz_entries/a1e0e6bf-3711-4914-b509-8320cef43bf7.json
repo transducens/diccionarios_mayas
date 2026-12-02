@@ -1,0 +1,29 @@
+{
+  "entryWord": "piyor (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "peor",
+  "definitionDialect": "",
+  "additional_text": "adj cfr maʼ-kiʼ",
+  "examples": [
+    {
+      "example_maya": "Jmm mas piyor wal-ej",
+      "example_spa": "Talvez peor (199124478)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik-ej jach piyor u-kʼoj-aʼan-il",
+      "example_spa": "El hombre, su enfermedad está peor",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-meyaj aj-Josej-ej mas piyor ke u-meyaj aj-Jwan",
+      "example_spa": "El trabajo de José es peor que el trabajo de Juan",
+      "dialect": null
+    }
+  ],
+  "uuid": "a1e0e6bf-3711-4914-b509-8320cef43bf7"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "lubʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "caído",
+  "definitionDialect": "",
+  "additional_text": "part3",
+  "examples": [
+    {
+      "example_maya": "t-u-men, u-chʼup-al-ej ya lubʼ-al ti luʼum i maʼ tan-u-likʼ-il",
+      "example_spa": "porque la hembra ya está caída en el suelo y ya no se levanta (199121101-03)",
+      "dialect": null
+    },
+    {
+      "example_maya": "tuʼux yan jum=pʼe noj cheʼ, lubʼ-al-ej",
+      "example_spa": "donde hay un gran palo caído (1991281)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik-ej lubʼ-al",
+      "example_spa": "El hombre está caído (19932/817)",
+      "dialect": null
+    }
+  ],
+  "uuid": "a6dfae33-1231-4515-95f7-e3541d715c7e"
+}

@@ -1,0 +1,34 @@
+{
+  "entryWord": "awat (1c)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "gritar, mugir (ganado), bramar, relinchar (bestia), graznar",
+  "definitionDialect": "",
+  "additional_text": "vact cfr ajʼawat, ixʼawat",
+  "examples": [
+    {
+      "example_maya": "Tan-uy-awat in-kʼekʼen",
+      "example_spa": "Mi puerco está gritando",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-uy-awat wakax",
+      "example_spa": "Está mugiendo el ganado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-uy-awat aʼ chʼiichʼ-ej",
+      "example_spa": "El pájaro está graznando",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼ jopʼ-ij ti awat aʼ bʼalum-ej",
+      "example_spa": "Entonces el tigre empezó a bramar (199112103)",
+      "dialect": null
+    }
+  ],
+  "uuid": "b6a36baf-b9dd-4802-9c4e-8af1a9bd86df"
+}

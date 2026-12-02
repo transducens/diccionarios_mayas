@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzeen (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mantenimiento, pensión, crianza",
+  "definitionDialect": "es",
+  "additional_text": "nval",
+  "examples": [
+    {
+      "example_maya": "Aʼ tzeen k-u-tzʼa-bʼ-äl t-aj Josej-ej, maʼ kiʼ",
+      "example_spa": "El mantenimiento que le dan a José no sirve",
+      "dialect": null
+    }
+  ],
+  "uuid": "e882412e-cab3-488f-9702-5c57e84ecdbf"
+}

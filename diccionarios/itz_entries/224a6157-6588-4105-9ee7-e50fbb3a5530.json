@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼix yanilech",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "¿cómo estás?",
+  "definitionDialect": "Español",
+  "additional_text": "frinter (inter exist[foc]) rz YAAN (1) var bʼix yanech",
+  "examples": [
+    {
+      "example_maya": "Teʼyoos yun-Josej, bʼix yan(-il)-ech?",
+      "example_spa": "Buenos días don José, ¿cómo está usted?",
+      "dialect": null
+    }
+  ],
+  "uuid": "224a6157-6588-4105-9ee7-e50fbb3a5530"
+}

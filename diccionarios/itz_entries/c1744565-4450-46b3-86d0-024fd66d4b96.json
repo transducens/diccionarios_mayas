@@ -1,0 +1,24 @@
+{
+  "entryWord": "tuʼtal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "podrirse",
+  "definitionDialect": "",
+  "additional_text": "vinco rz TUʼ (1)",
+  "examples": [
+    {
+      "example_maya": "T-im-män-aj im-bʼäkʼ i tuʼ-aj-ij ten",
+      "example_spa": "Compré mi carne y se me pudrió",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ kiʼ-aj-ij inw-ixiʼim Laj tuʼ-aj-ij t-u-men jach t-u-bʼet-aj jaʼ",
+      "example_spa": "No fue buena mi milpa Se perdió, se pudrió todo porque llovió mucho",
+      "dialect": null
+    }
+  ],
+  "uuid": "c1744565-4450-46b3-86d0-024fd66d4b96"
+}

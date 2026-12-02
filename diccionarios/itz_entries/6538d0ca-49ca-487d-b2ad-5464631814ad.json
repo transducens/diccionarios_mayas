@@ -1,0 +1,29 @@
+{
+  "entryWord": "suʼlakil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "vergüenza",
+  "definitionDialect": "",
+  "additional_text": "n3d rz SUʼ (1) cfr suʼtal",
+  "examples": [
+    {
+      "example_maya": "Aʼ Josej-ej maʼ u-kʼaʼool suʼ-l-ak-il (/suʼ-tal)",
+      "example_spa": "José no conoce vergüenza",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan u-su-l-ak-il",
+      "example_spa": "Tiene vergüenza",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yaabʼ u-suʼ-l-ak-il",
+      "example_spa": "Siente mucha vergüenza",
+      "dialect": null
+    }
+  ],
+  "uuid": "6538d0ca-49ca-487d-b2ad-5464631814ad"
+}

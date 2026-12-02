@@ -1,0 +1,19 @@
+{
+  "entryWord": "sekreetoj",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "secreto",
+  "definitionDialect": "Spanish",
+  "additional_text": "(1a) nla",
+  "examples": [
+    {
+      "example_maya": "Bʼa-jeʼ-laj joʼm-ij im-bʼet-ik aʼ sekreetoj t-uy-aʼl-aj ten-ej",
+      "example_spa": "Ahora, terminé de hacer el secreto que me dijo (19911644-46)",
+      "dialect": null
+    }
+  ],
+  "uuid": "9fbadbc1-1971-4620-a8be-dfd941a64b25"
+}

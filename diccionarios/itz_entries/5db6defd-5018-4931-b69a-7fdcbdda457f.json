@@ -1,0 +1,39 @@
+{
+  "entryWord": "mochaʼan",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "encogido",
+  "definitionDialect": "Spanish",
+  "additional_text": "part1",
+  "examples": [
+    {
+      "example_maya": "Aj-Jwan-ej kil u-kal-tal-ej, tuʼux k-u-näk-tal-ej teʼ k-u-pʼat-äl moch-aʼan-iʼij",
+      "example_spa": "Juan cuando se embola, donde se sienta, allí se queda todo tirado (19927/162)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chen t-u-pʼät-aj-ooʼ aʼ sum moch-aʼan-ej",
+      "example_spa": "Sólo dejaron el mecate amontonando (19927/1622)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaʼax u-kaʼa(j) moch-aʼan-ech? Sätzʼ-äʼ aw-ok",
+      "example_spa": "¿Por qué estás muy encogida? ¡Estira tus canillas! (19927/1623)",
+      "dialect": null
+    },
+    {
+      "example_maya": "näk-aʼan moch-aʼan uy-ok",
+      "example_spa": "sentado con las canillas encogidas (19927/1633g)",
+      "dialect": null
+    },
+    {
+      "example_maya": "moch-aʼan u-kʼäʼ",
+      "example_spa": "su mano está empuñado",
+      "dialect": null
+    }
+  ],
+  "uuid": "5db6defd-5018-4931-b69a-7fdcbdda457f"
+}

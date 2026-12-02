@@ -1,0 +1,24 @@
+{
+  "entryWord": "waʼ-pul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "parado, a lo largo",
+  "definitionDialect": "",
+  "additional_text": "cptadv (P & T) cfr kʼat-pul",
+  "examples": [
+    {
+      "example_maya": "Aʼ cheʼ-ej lubʼ-ij waʼ=pul t-aʼ bʼej-ej",
+      "example_spa": "El palo se cayó a lo largo del camino",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ cheʼ-ej waʼ=pul yan-il",
+      "example_spa": "El palo está bien parado",
+      "dialect": null
+    }
+  ],
+  "uuid": "5b86c251-df66-47d3-9469-2877c0d6bbfd"
+}

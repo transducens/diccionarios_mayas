@@ -1,0 +1,19 @@
+{
+  "entryWord": "ukʼajil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sequía, sed",
+  "definitionDialect": "Español",
+  "additional_text": "n3d",
+  "examples": [
+    {
+      "example_maya": "ʼA-sebʼ-il, tzʼaj ten jaʼ t-u-men tan-in-kim-il et-el ukʼ-aj-il!",
+      "example_spa": "¡Apúrate, dame agua porque me estoy muriendo de sed!",
+      "dialect": null
+    }
+  ],
+  "uuid": "faaea228-e33b-47f6-8692-6db6ad048c53"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "sukʼintik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ayunarlo",
+  "definitionDialect": "",
+  "additional_text": "vt No tiene objeto vivo menos que en el reflexivo",
+  "examples": [
+    {
+      "example_maya": "T-u-sukʼin-t-aj ox-pʼe kʼin",
+      "example_spa": "Ayunó tres días",
+      "dialect": null
+    }
+  ],
+  "uuid": "eb3c358c-3732-4348-809a-d105c7bb5c03"
+}

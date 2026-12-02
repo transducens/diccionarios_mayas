@@ -1,0 +1,24 @@
+{
+  "entryWord": "chuchuʼ(la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "teta, pechos",
+  "definitionDialect": "Spanish",
+  "additional_text": "nla Tiene relación con chuʼuch cf chuʼuch (la), ixchichuʼ-pʼak syns im (2a), chuʼuch (la)",
+  "examples": [
+    {
+      "example_maya": "Ix-chʼup-ej jach noj-och u-chuchuʼ",
+      "example_spa": "La mujer tiene muy grandes sus pechos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼchuchuʼ-ej tan-u-nojoch-tal",
+      "example_spa": "La teta está creciendo",
+      "dialect": null
+    }
+  ],
+  "uuid": "233e33f5-c097-4f83-86f9-6dc6a50ea89b"
+}

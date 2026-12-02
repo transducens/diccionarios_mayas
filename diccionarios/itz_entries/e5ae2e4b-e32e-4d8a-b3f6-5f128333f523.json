@@ -1,0 +1,39 @@
+{
+  "entryWord": "bʼensik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "llevarlo",
+  "definitionDialect": "general",
+  "additional_text": "caus1 (1992256) (19807/1137) rz Β΄ΕΝ (2) cfr bʼelsik, bʼisik",
+  "examples": [
+    {
+      "example_maya": "Bʼen-es tak teʼloʼ!",
+      "example_spa": "¡Llévalo hasta allá!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼen-es kaʼn-al!",
+      "example_spa": "¡Llévalo para arriba!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼen-es t-u-laakʼ tuʼux!",
+      "example_spa": "¡Llévalo para otra parte!",
+      "dialect": null
+    },
+    {
+      "example_maya": "in-ten k-im-bʼel im-bʼen-es-eech",
+      "example_spa": "yo te voy a llevar",
+      "dialect": null
+    },
+    {
+      "example_maya": "Koʼox ki-bʼen-es yaabʼ waj ich kol-ej, chak t-u-tzʼon-aj keej a-tat",
+      "example_spa": "Vamos a llevar bastante tortilla a la milpa, tal vez tiró venado tu papa",
+      "dialect": null
+    }
+  ],
+  "uuid": "e5ae2e4b-e32e-4d8a-b3f6-5f128333f523"
+}

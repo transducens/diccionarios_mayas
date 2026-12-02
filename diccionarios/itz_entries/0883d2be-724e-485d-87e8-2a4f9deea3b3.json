@@ -1,0 +1,29 @@
+{
+  "entryWord": "-een",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "yo, me",
+  "definitionDialect": "",
+  "additional_text": "1SGB (19927/1770) (19927/227) (19927/2614) S en completivo; O en dependiente cfr -en",
+  "examples": [
+    {
+      "example_maya": "Jokʼ-een ket et-el aj-Josej ti tzʼon Aj-Josej t-u-chʼaʼ-aj u-laakʼ bʼej In-ten bʼin-een t-im-bʼen-il",
+      "example_spa": "Salimos a tirar juntos con José José agarró otro camino Yo, fui en mi camino",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pʼat-een y-äk-n-al",
+      "example_spa": "Me quedé con él",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼin-een t-aj-tzʼoʼ-tzʼop-ki(j) bʼej-ej",
+      "example_spa": "Fui al camino pantanoso",
+      "dialect": null
+    }
+  ],
+  "uuid": "0883d2be-724e-485d-87e8-2a4f9deea3b3"
+}

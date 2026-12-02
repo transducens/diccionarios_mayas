@@ -1,0 +1,19 @@
+{
+  "entryWord": "chilkʼajal",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "colgarse de cabeza",
+  "definitionDialect": "Spanish",
+  "additional_text": "vi (celer) rz CHIL (1) cfr chilil",
+  "examples": [
+    {
+      "example_maya": "chil-kʼ-aj-ij",
+      "example_spa": "se colgó de cabeza",
+      "dialect": null
+    }
+  ],
+  "uuid": "3c94ea48-5eef-4c99-b11e-87a50db41b03"
+}

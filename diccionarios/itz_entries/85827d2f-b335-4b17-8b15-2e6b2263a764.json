@@ -1,0 +1,34 @@
+{
+  "entryWord": "-pʼis (1c)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "medida",
+  "definitionDialect": "",
+  "additional_text": "cln (19799/2742) cfr -pʼiis (c)",
+  "examples": [
+    {
+      "example_maya": "jum=pʼi(i)s nokʼ",
+      "example_spa": "una medida de tela",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach chuk-al a-pʼis",
+      "example_spa": "Tu medida es muy completa",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kʼaʼt-ij in-män-äʼ jun=pʼi(i)s(-iʼij)",
+      "example_spa": "Quiero comprar una medida",
+      "dialect": null
+    },
+    {
+      "example_maya": "jum=pʼi(i)s luʼum",
+      "example_spa": "una medida de tierra (un mecate)",
+      "dialect": null
+    }
+  ],
+  "uuid": "85827d2f-b335-4b17-8b15-2e6b2263a764"
+}

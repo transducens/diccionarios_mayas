@@ -1,0 +1,24 @@
+{
+  "entryWord": "-yuul (1c)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "trozo",
+  "definitionDialect": "general",
+  "additional_text": "cln (19911231) yuul > yul (op) var -yul (1c)",
+  "examples": [
+    {
+      "example_maya": "jun=yuul cheʼ",
+      "example_spa": "un trozo de palo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼ t-u-pʼis-aj jun=yuul-(iʼ)ij",
+      "example_spa": "Entonces me dio un trozo",
+      "dialect": null
+    }
+  ],
+  "uuid": "3c472e58-b3ee-498e-bb33-e7ca1e1bffd9"
+}

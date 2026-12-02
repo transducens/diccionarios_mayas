@@ -1,0 +1,34 @@
+{
+  "entryWord": "ʼakʼäʼäjij",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "anoche",
+  "definitionDialect": "Spanish",
+  "additional_text": "adv ʼakʼäʼajij > akʼäʼäjij > akʼäʼjij (op) cfr ʼakʼäʼajij, ʼakʼäʼjij, ʼakʼäʼtal",
+  "examples": [
+    {
+      "example_maya": "ʼAkʼäʼ-äj-ij kin-sä-bʼ-ij jun=tuul winik",
+      "example_spa": "Anoche mata ron a un hombre",
+      "dialect": null
+    },
+    {
+      "example_maya": "ʼAkäʼ-äj-ij bʼin-oʼon ti tzʼon",
+      "example_spa": "Anoche fuimos a tirar (1991111)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ lox-bʼ-ij ʼakʼäʼ-äj-ij(-ej) laʼaytiʼ aʼ winik jeʼ-loj",
+      "example_spa": "Al que le pegaron anoche; él, es ése hombre (19806/1540)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Akʼäʼ-äj-ij putzʼ-ij ix-Mariiyaj",
+      "example_spa": "Anoche se huyó (la) doña María (19932/238)",
+      "dialect": null
+    }
+  ],
+  "uuid": "f92c975b-fd09-4b94-b7cf-8ae0d062dcb2"
+}

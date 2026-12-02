@@ -1,0 +1,19 @@
+{
+  "entryWord": "nätzbʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pegado",
+  "definitionDialect": "general",
+  "additional_text": "part2",
+  "examples": [
+    {
+      "example_maya": "Aʼ eʼ=cheʼ-ej nätz-bʼil t-aʼ witz-ej, mentäk-ej t-u-bʼet-aj-ooʼ aʼ meyaj-ej",
+      "example_spa": "La escalera fue pegado, por eso hicieron el trabajo",
+      "dialect": null
+    }
+  ],
+  "uuid": "5d2258a4-0cb7-46b6-8339-4b570a72ae6e"
+}

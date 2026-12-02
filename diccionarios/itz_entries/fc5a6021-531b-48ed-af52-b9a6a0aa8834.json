@@ -1,0 +1,19 @@
+{
+  "entryWord": "leʼ ʼixiʼim",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hoja de milpa",
+  "definitionDialect": "Spanish",
+  "additional_text": "frnposd (n1b of n1) sin leʼ näl",
+  "examples": [
+    {
+      "example_maya": "u-leʼ ʼixiʼim",
+      "example_spa": "la hoja de milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "fc5a6021-531b-48ed-af52-b9a6a0aa8834"
+}

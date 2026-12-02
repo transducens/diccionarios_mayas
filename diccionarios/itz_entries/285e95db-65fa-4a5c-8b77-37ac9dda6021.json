@@ -1,0 +1,24 @@
+{
+  "entryWord": "chin-chin",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cascabel, sonaja, chinchin",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptnla (redup, onom) (19932/1152) rz CHIN (2)",
+  "examples": [
+    {
+      "example_maya": "aʼ chin=chin-ej",
+      "example_spa": "la sonaja",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-pek-s-ik u-chinchin",
+      "example_spa": "Está moviendo, sonando su chinchín",
+      "dialect": null
+    }
+  ],
+  "uuid": "285e95db-65fa-4a5c-8b77-37ac9dda6021"
+}

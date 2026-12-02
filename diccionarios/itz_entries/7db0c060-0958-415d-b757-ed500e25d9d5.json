@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼosaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "remojado, pegado en líquido",
+  "definitionDialect": "Spanish",
+  "additional_text": "part1",
+  "examples": [
+    {
+      "example_maya": "Bʼos-aʼan ti jaʼ aʼ nokʼ-ej",
+      "example_spa": "Está pegado al agua la ropa",
+      "dialect": null
+    }
+  ],
+  "uuid": "7db0c060-0958-415d-b757-ed500e25d9d5"
+}

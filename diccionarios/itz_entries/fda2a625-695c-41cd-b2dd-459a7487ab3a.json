@@ -1,0 +1,24 @@
+{
+  "entryWord": "kiʼmak-ʼool (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estar alegre",
+  "definitionDialect": "",
+  "additional_text": "cptvact (adj & n1) rz OOL (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-ki-kiʼmak=ʼool",
+      "example_spa": "Estamos alegres",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kiʼmak-ʼool-n-aj-een",
+      "example_spa": "Estuve alegre",
+      "dialect": null
+    }
+  ],
+  "uuid": "fda2a625-695c-41cd-b2dd-459a7487ab3a"
+}

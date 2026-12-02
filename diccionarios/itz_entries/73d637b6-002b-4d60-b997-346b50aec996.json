@@ -1,0 +1,34 @@
+{
+  "entryWord": "kʼubik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "entregarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr (199122195-96)",
+  "examples": [
+    {
+      "example_maya": "Tan-in-kʼubʼ-ik-ech tiij polis",
+      "example_spa": "Te estoy entregando a la policía",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-Josej t-u-kubʼ-aj uy-otoch t-u-paal",
+      "example_spa": "José entregó su casa a su hijo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kubʼ-u!",
+      "example_spa": "¡Entrégalo!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Diyes, kiinsej, bʼeeyntej, aasta(j) treeynta(j) kintal chiikle(j) yan u-kʼub-ik-ooʼt-aʼ tzʼul-ej",
+      "example_spa": "Diez, quince, veinte, hasta trenta quintales de chicle hay que entregar al patrón",
+      "dialect": null
+    }
+  ],
+  "uuid": "73d637b6-002b-4d60-b997-346b50aec996"
+}

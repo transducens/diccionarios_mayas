@@ -1,0 +1,24 @@
+{
+  "entryWord": "säk-kaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "talpetate, tierra blanca",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptn2aii (adj & n1) rz KABʼ (2) cfr kaʼ (4); ajsäk-kaʼ",
+  "examples": [
+    {
+      "example_maya": "Aʼ säk=kaʼ-ej",
+      "example_spa": "el talpetate",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chen säk=kaʼ ti-ki-päkʼ-aj",
+      "example_spa": "Con sólo talpetate embarramos",
+      "dialect": null
+    }
+  ],
+  "uuid": "924f8055-8f2e-4e80-b393-55e4ccf7ccc9"
+}

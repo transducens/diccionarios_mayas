@@ -1,0 +1,19 @@
+{
+  "entryWord": "okʼol unäkʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tronar el estómago",
+  "definitionDialect": "es",
+  "additional_text": "frvi (vact n1b) rcs OKʼ (2), NÄKʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-uy-okʼol in-näkʼ",
+      "example_spa": "Mi estómago está tronando",
+      "dialect": null
+    }
+  ],
+  "uuid": "ab486ece-64ce-421f-a926-d073e484ba0f"
+}

@@ -1,0 +1,39 @@
+{
+  "entryWord": "ʼaanyoj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "año",
+  "definitionDialect": "",
+  "additional_text": "(la) nla (19912323) (199123221-24) (19912436) (199124100) sin jaabʼ (1a)",
+  "examples": [
+    {
+      "example_maya": "Joʼm-ij (in)-chuk-b-es-ik seteenta=y=kwaatro(j) ʼaanyo(j)",
+      "example_spa": "Terminé de completar sententaicuatro años",
+      "dialect": null
+    },
+    {
+      "example_maya": "Uch-ij-ej pwes tun-chaʼan-t-ik mak, kaada(j) ʼaanyo(j), kaadʼa(j) ʼaanyo(j), kaadʼa(j) ʼaanyo(j)",
+      "example_spa": "Pues antes ve uno cada año, cada año, cada año",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ-loʼ tulakal ʼaanyo(j) bʼay-loʼ",
+      "example_spa": "Eso es todos los años es así",
+      "dialect": null
+    },
+    {
+      "example_maya": "mas, t-aʼ ʼaanyo(j) man-ij-ej",
+      "example_spa": "Más que el año que pasó",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼoon u-ʼaanyoj aʼ winik-ej",
+      "example_spa": "¿Cuantos años tiene el hombre?",
+      "dialect": null
+    }
+  ],
+  "uuid": "e0b9a7cf-0f5b-4aa8-9a38-c2fe8097457e"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "xibʼal (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "macho (de animal)",
+  "definitionDialect": "Spanish",
+  "additional_text": "adj4b cfr xibʼ (1a), xibʼil (a); ajxibʼal chʼiichʼ ff",
+  "examples": [
+    {
+      "example_maya": "aʼ bʼaʼal-cheʼ xibʼ-al-ej",
+      "example_spa": "el animal macho",
+      "dialect": null
+    },
+    {
+      "example_maya": "aj-xibʼ(-al) bʼaʼal-cheʼ-ej",
+      "example_spa": "el animal macho",
+      "dialect": null
+    },
+    {
+      "example_maya": "aʼ chʼiichʼ xibʼ-al-ej",
+      "example_spa": "el pájaro macho",
+      "dialect": null
+    }
+  ],
+  "uuid": "53ce0b0c-dfc6-4e82-a5c8-2de29dcbe690"
+}

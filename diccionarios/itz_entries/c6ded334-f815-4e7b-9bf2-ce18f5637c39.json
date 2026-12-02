@@ -1,0 +1,24 @@
+{
+  "entryWord": "mukʼ uyok",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "su muslo, fuerza de su pie",
+  "definitionDialect": "general",
+  "additional_text": "frnposd (n1b of n1b) rz OK (4) cfr chun umukʼ uyok, mukʼ ok",
+  "examples": [
+    {
+      "example_maya": "Jebʼ-eʼ u-mukʼ aw-ok!",
+      "example_spa": "¡Abrí tus piernas!",
+      "dialect": null
+    },
+    {
+      "example_maya": "i aʼ winik-ej t-u-tzʼaj u-pol y-okʼ u-mukʼ uy-ok uy-ätan-ej",
+      "example_spa": "y el hombre puso su cabeza sobre la pierna de su mujer (199117132-33)",
+      "dialect": null
+    }
+  ],
+  "uuid": "c6ded334-f815-4e7b-9bf2-ce18f5637c39"
+}

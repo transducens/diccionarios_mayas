@@ -1,0 +1,19 @@
+{
+  "entryWord": "toʼik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "envolverlo, enrollar",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr",
+  "examples": [
+    {
+      "example_maya": "Tan-in-toʼ-ik in-bʼooyoj",
+      "example_spa": "Estoy envolviendo mi bollo",
+      "dialect": null
+    }
+  ],
+  "uuid": "2ac423f5-0644-4bfc-8e80-00e1bdb6c5ab"
+}

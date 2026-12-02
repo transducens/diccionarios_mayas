@@ -1,0 +1,24 @@
+{
+  "entryWord": "luʼluutʼkijtal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ponerse tembloroso",
+  "definitionDialect": "Spanish",
+  "additional_text": "vinco rz LUUTʼ (1) cfr luʼluutʼbʼaj, luʼluutʼnaktal",
+  "examples": [
+    {
+      "example_maya": "Tan-u-luʼ-lu(u)tʼ- kij-tal et aʼ keʼel-ej",
+      "example_spa": "Está temblando con el frío",
+      "dialect": null
+    },
+    {
+      "example_maya": "Luʼ lu(u)tʼ- kij-aj-een",
+      "example_spa": "Me puse tembloroso",
+      "dialect": null
+    }
+  ],
+  "uuid": "33a97e31-72f1-40e3-92df-856c21113955"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "bʼayoriitaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ahorita",
+  "definitionDialect": "",
+  "additional_text": "temporal adv (199151) (1991510) (1991231-3) Parece que su origen es BʼA (2) + ahorita cfr bʼayooraj",
+  "examples": [
+    {
+      "example_maya": "Bʼayori(i)taj, ich kʼaax-ej",
+      "example_spa": "Ahora, en la montana",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼayori(i)taj-ej jach kʼas aʼ bʼej-ej",
+      "example_spa": "Ahorita el camino está muy feo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼayoriitaj-ej aʼ mes tuʼux yan-oʼon-ej, u-mes-i(l) juunyoj",
+      "example_spa": "Ahora, el mes en que estamos, es el mes de junio",
+      "dialect": null
+    }
+  ],
+  "uuid": "5b5c4100-1da4-4a84-94e1-3f169341e018"
+}

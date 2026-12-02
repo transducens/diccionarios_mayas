@@ -1,0 +1,19 @@
+{
+  "entryWord": "pitkʼaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "soltarse, resbalarse, zafarse",
+  "definitionDialect": "general",
+  "additional_text": "vi (celer) (19926/1110) rz PIT (1) cfr pitil",
+  "examples": [
+    {
+      "example_maya": "Aʼ cheʼ-ej tan-u-pit-kʼ-aJ-al",
+      "example_spa": "El palo se está resbalando, zafando",
+      "dialect": null
+    }
+  ],
+  "uuid": "e99cc8ff-ce6e-4d38-a73e-9feee8e07984"
+}

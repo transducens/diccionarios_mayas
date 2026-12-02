@@ -1,0 +1,24 @@
+{
+  "entryWord": "maʼak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "¡cómo no!",
+  "definitionDialect": "",
+  "additional_text": "neg Se aparece negative maʼ con -Vk sufijo irrealis rz MAʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Jeʼ-im-bʼet-ik tech-ej Maʼ-ak? Jeʼ-leʼ!",
+      "example_spa": "Si te lo voy hacer ¡Como no! ¡Si!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ-ak, jeʼ-in-jan-t ik-ej",
+      "example_spa": "¿Cómo no? sí lo como (19933/134)",
+      "dialect": null
+    }
+  ],
+  "uuid": "d8bd5dbe-3cec-44e5-a39c-131e5cbad850"
+}

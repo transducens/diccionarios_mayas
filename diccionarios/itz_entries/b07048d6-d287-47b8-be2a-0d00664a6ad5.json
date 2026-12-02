@@ -1,0 +1,24 @@
+{
+  "entryWord": "dʼyos-bʼoʼtik (tiʼij)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "gracias (a él)",
+  "definitionDialect": "",
+  "additional_text": "frn (n1 & vt [proOI]) (formula) rcs DʼIYOOS (1), BʼOʼOL (1)",
+  "examples": [
+    {
+      "example_maya": "Dʼyos=bʼoʼ-t-ik tech",
+      "example_spa": "Dios te lo pague",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-tzʼik dʼyos=bʼoʼ-t-ik tiʼij",
+      "example_spa": "Está dando gracias a él",
+      "dialect": null
+    }
+  ],
+  "uuid": "b07048d6-d287-47b8-be2a-0d00664a6ad5"
+}

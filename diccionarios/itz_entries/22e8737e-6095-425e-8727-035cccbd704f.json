@@ -1,0 +1,19 @@
+{
+  "entryWord": "paasmoj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pasmo, congestión, agrura del estómago",
+  "definitionDialect": "Español",
+  "additional_text": "nla",
+  "examples": [
+    {
+      "example_maya": "In-janal-ej t-u-bʼet-aj ten kʼas, t-u-tzʼaj ten paasmoj",
+      "example_spa": "Mi comida me hizo daño, me dio congestión",
+      "dialect": null
+    }
+  ],
+  "uuid": "22e8737e-6095-425e-8727-035cccbd704f"
+}

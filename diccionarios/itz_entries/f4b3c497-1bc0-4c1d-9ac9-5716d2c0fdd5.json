@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼaʼ-teʼ-bʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "remar",
+  "definitionDialect": "es",
+  "additional_text": "cptvact (cptvact & REFL) rcs BʼAʼ- (1), -ΤΕʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Yan ki-bʼaʼ=teʼ=bʼaj",
+      "example_spa": "Tenemos que remar entre todos (19926/ 117)",
+      "dialect": null
+    }
+  ],
+  "uuid": "f4b3c497-1bc0-4c1d-9ac9-5716d2c0fdd5"
+}

@@ -1,0 +1,39 @@
+{
+  "entryWord": "tojil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "derecho, dirección, rectitud",
+  "definitionDialect": "",
+  "additional_text": "n3d (19927/134) rz TOJ (3) cfr tutojil; kʼab-tojil, tzʼik tutojil sin ruumbʼoj (1a)",
+  "examples": [
+    {
+      "example_maya": "Laʼaytiʼ yan tiʼij u-toj-il tulakal",
+      "example_spa": "El tiene derecho de todo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Man-en in-tech t-u-toj-il",
+      "example_spa": "Pase usted a la derecha",
+      "dialect": null
+    },
+    {
+      "example_maya": "Xen t-u-toj-il xäman",
+      "example_spa": "Andá a la dirección del norte",
+      "dialect": null
+    },
+    {
+      "example_maya": "Man-en t-in-tzeel t-in-toj-il",
+      "example_spa": "Pasá a mi lado derecho",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tuʼux toj-il yan?",
+      "example_spa": "¿En qué dirección (línea) está?",
+      "dialect": null
+    }
+  ],
+  "uuid": "7195f3ad-240d-4e1e-b455-2cbd78597e51"
+}

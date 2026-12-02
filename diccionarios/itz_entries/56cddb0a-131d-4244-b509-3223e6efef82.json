@@ -1,0 +1,29 @@
+{
+  "entryWord": "jokʼaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "salido, sacado, ha salido",
+  "definitionDialect": "",
+  "additional_text": "part1 (19807/187) (19807/1913) (19926/172) cfr jokʼol",
+  "examples": [
+    {
+      "example_maya": "Jokʼ-aʼan-en t-aʼ meyaj-ej",
+      "example_spa": "He salido del trabajo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jokʼ-aʼan ich in-kin-s-ik",
+      "example_spa": "Estaba salido cuando lo maté",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ya jok-aʼan aj-Josej-ej kaʼ k-in-s-äb-ij aj-Juan",
+      "example_spa": "Ya había salido José cuando mataron a Juan",
+      "dialect": null
+    }
+  ],
+  "uuid": "56cddb0a-131d-4244-b509-3223e6efef82"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "tzʼakil (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "curación, medicina",
+  "definitionDialect": "",
+  "additional_text": "n3d rz TZʼÄK (1) cfr tzʼak (1b)",
+  "examples": [
+    {
+      "example_maya": "Yan-aj-ij u-tzʼak-il",
+      "example_spa": "Tuvo curación (19927/2865)",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-kal uy-ok täkʼ-aʼan u-tzʼak-il",
+      "example_spa": "En su canilla está pegado su medicina (19927/2236)",
+      "dialect": null
+    }
+  ],
+  "uuid": "e9cdb590-f801-4015-a5db-bf117a452e91"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "xiʼxiʼil-keʼel",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "escalofrío (de enfermedad)",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptnla (vaf & A/N) (c) cfr xiʼxiʼilbʼaj (b)",
+  "examples": [
+    {
+      "example_maya": "Aʼ xiʼ-xiʼil=keʼel-ej, ol-ak maʼ u-man-äl ten",
+      "example_spa": "El escalofrío, ya mero no se me pasaba",
+      "dialect": "Itza'/Spanish"
+    }
+  ],
+  "uuid": "2dcc7568-4d03-4b72-b277-c1a277471e83"
+}

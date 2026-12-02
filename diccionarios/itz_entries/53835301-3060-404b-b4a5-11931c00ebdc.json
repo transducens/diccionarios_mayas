@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼuʼustal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "taparse, cerrarse (nariz, garganta)",
+  "definitionDialect": "",
+  "additional_text": "vinco rz TZʼUS (1) cfr tzʼusul",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tzʼuʼus-tal u-niʼ",
+      "example_spa": "Está tapandose su nariz",
+      "dialect": null
+    }
+  ],
+  "uuid": "53835301-3060-404b-b4a5-11931c00ebdc"
+}

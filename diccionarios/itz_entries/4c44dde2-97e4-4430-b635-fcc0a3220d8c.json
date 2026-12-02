@@ -1,0 +1,19 @@
+{
+  "entryWord": "jätik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "romperlo, rasgarlo, ararlo, desvirgarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr cfr jatkesik sin tzilik",
+  "examples": [
+    {
+      "example_maya": "In-kaʼaj in-jät-äʼaʼ nok-ej",
+      "example_spa": "Voy a romper la camisa",
+      "dialect": null
+    }
+  ],
+  "uuid": "4c44dde2-97e4-4430-b635-fcc0a3220d8c"
+}

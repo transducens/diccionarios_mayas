@@ -1,0 +1,19 @@
+{
+  "entryWord": "tees (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "bajo (profundidad de agua)",
+  "definitionDialect": "Español",
+  "additional_text": "radj cfr tetees; tees-tees",
+  "examples": [
+    {
+      "example_maya": "Waʼyeʼ tees aʼ jaʼ-ej Pat-al ki-kʼat=xot-t-ik",
+      "example_spa": "Aquí está bajita el agua Podemos cruzarlo",
+      "dialect": null
+    }
+  ],
+  "uuid": "00d8e731-a25a-4ff0-9128-9a8590cd1bea"
+}

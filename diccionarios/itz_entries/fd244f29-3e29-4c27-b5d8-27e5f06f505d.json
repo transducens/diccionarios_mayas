@@ -1,0 +1,19 @@
+{
+  "entryWord": "mochkintik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "encogerse, acostarse encogido",
+  "definitionDialect": "es",
+  "additional_text": "vr",
+  "examples": [
+    {
+      "example_maya": "Tan-in-moch-kin-t-ik im-bʼaj ti wen-el",
+      "example_spa": "Estoy encogiéndome para dormir",
+      "dialect": null
+    }
+  ],
+  "uuid": "fd244f29-3e29-4c27-b5d8-27e5f06f505d"
+}

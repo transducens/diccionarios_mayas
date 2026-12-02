@@ -1,0 +1,19 @@
+{
+  "entryWord": "tuun",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "probada (de comida)",
+  "definitionDialect": "es",
+  "additional_text": "(2a) nval",
+  "examples": [
+    {
+      "example_maya": "u-tuun in-jan-al",
+      "example_spa": "su probada de mi comida",
+      "dialect": null
+    }
+  ],
+  "uuid": "8c54533b-1f25-451d-b1dc-1a95ba0d0c0b"
+}

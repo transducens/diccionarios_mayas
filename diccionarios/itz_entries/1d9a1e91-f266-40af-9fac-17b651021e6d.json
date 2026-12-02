@@ -1,0 +1,24 @@
+{
+  "entryWord": "keebʼ (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "eructo",
+  "definitionDialect": "",
+  "additional_text": "nval cfr päj-keebʼ ff",
+  "examples": [
+    {
+      "example_maya": "päj in-keebʼ",
+      "example_spa": "mi eructo es agrio",
+      "dialect": null
+    },
+    {
+      "example_maya": "aʼ keeb-ej",
+      "example_spa": "el eructo",
+      "dialect": null
+    }
+  ],
+  "uuid": "1d9a1e91-f266-40af-9fac-17b651021e6d"
+}

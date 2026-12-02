@@ -1,0 +1,19 @@
+{
+  "entryWord": "jantik maʼ etel waj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "comer sin tortilla",
+  "definitionDialect": "es",
+  "additional_text": "frvt (vt neg prep n1) rcs JAN (2), ET (1), WAJ (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-jan-t-ik buʼul, maʼ et-el waj",
+      "example_spa": "Está comiendo frijol, sin tortilla",
+      "dialect": null
+    }
+  ],
+  "uuid": "c3440650-068b-41ec-8df5-357b60337880"
+}

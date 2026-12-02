@@ -1,0 +1,44 @@
+{
+  "entryWord": "semaanaj",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "semana",
+  "definitionDialect": "Spanish",
+  "additional_text": "(la) nla cfr ich kaʼ-pʼeel semaanaj, yax semaanajil mes",
+  "examples": [
+    {
+      "example_maya": "Ki-meyaj ki-bʼet-ik ich kaʼ=pʼe semaana",
+      "example_spa": "Nuestro trabajo, lo hacemos entre dos semanas",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pʼat-een dʼiyes semaanaj",
+      "example_spa": "Me quedé diez semanas",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pʼat-een waʼyej jum=pʼe semaanaj",
+      "example_spa": "Estuve aquí una semana entera",
+      "dialect": null
+    },
+    {
+      "example_maya": "wa maʼ k-in-pakʼ-t-ej u-laakʼ aʼ semaanaj-ej",
+      "example_spa": "si no, que yo espere a la otra semana (1991126)",
+      "dialect": null
+    },
+    {
+      "example_maya": "ʼaantes kaʼ kʼoch-ok aʼ kʼin-ej kwaandʼoj, tun-faltaar komo kaʼ=pʼe ʼox=pʼe semaanaj k-u-jokʼ-ol aʼ nuk-uch winik-ooʼ-ej",
+      "example_spa": "antes que llegue el tiempo, cuando faltan como dos o tres semanas, salen los grandes hombres (199123230-32)",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-semaanaj aj-Josej-ej, ya tan-u-joʼm-ol",
+      "example_spa": "La semana (de trabajo) de José ya está terminando",
+      "dialect": null
+    }
+  ],
+  "uuid": "618f9cba-86d6-4127-928a-b2aa3a4a52ed"
+}

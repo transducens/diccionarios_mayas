@@ -1,0 +1,19 @@
+{
+  "entryWord": "xäʼnantik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "enviarlo a hacer mandados",
+  "definitionDialect": "es",
+  "additional_text": "vt",
+  "examples": [
+    {
+      "example_maya": "Tan-in-xäʼn-an-t-ik aʼ paal-ej kaʼ xiʼik ti man-al",
+      "example_spa": "Estoy mandando al niño para que vaya a comprar",
+      "dialect": null
+    }
+  ],
+  "uuid": "22b94bb1-c7ee-4280-84c5-3821baa16505"
+}

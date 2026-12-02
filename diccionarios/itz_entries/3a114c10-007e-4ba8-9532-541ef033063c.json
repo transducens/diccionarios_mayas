@@ -1,0 +1,19 @@
+{
+  "entryWord": "saaktik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "reflejarse",
+  "definitionDialect": "es",
+  "additional_text": "vr rz SAAK (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-sa(a)k-t-ik u-bʼaj t-aʼ jaʼ-ej",
+      "example_spa": "Se está reflejando en el agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "3a114c10-007e-4ba8-9532-541ef033063c"
+}

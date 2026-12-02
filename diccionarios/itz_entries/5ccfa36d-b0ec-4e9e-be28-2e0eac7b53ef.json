@@ -1,0 +1,34 @@
+{
+  "entryWord": "tutojil",
+  "entryWordDialect": "itza",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "recto, en su dirección, fijo, en su puesto",
+  "definitionDialect": "es",
+  "additional_text": "nr (prep-3A-n3d) rcs TIʼ (2), TOJ (2) cfr tzʼik tutojil",
+  "examples": [
+    {
+      "example_maya": "Xen t-u-toj-il aʼ bʼej-ej Maʼ a-chʼiʼ-ik u-xaʼay Wa maʼ, maʼ tan-a-bʼel ti kʼoch-ol",
+      "example_spa": "Anda recto al camino No vayas a coger la horqueta Si no, no vas a llegar",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kaʼaj in-jokʼ-es aʼ bʼej-ej t-u-toj-il San Bʼeniitoj",
+      "example_spa": "Voy a sacar el camino recto (con dirección) a San Benito",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-Kortes-ej, bʼin-ij wa tal-ij t-u-toj-il Gwatemaalaj",
+      "example_spa": "Cortés, se fue o vino en la dirección de Guatemala (1992347-49)",
+      "dialect": null
+    },
+    {
+      "example_maya": "I ya kiw-ojel ke t-u-toj-il aj-la-kʼin-ej k-u-jokʼ-ol aʼ kʼin-ej",
+      "example_spa": "Y ya sabemos que en la dirección del oriente sale el sol (19927/1311)",
+      "dialect": null
+    }
+  ],
+  "uuid": "5ccfa36d-b0ec-4e9e-be28-2e0eac7b53ef"
+}

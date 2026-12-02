@@ -1,0 +1,19 @@
+{
+  "entryWord": "tʼesik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "inflarlo (barriga), hacerlo panzón",
+  "definitionDialect": "",
+  "additional_text": "vtr cfr tʼeskʼesik sin tʼosik",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej tan-u-tʼes-ik u-näkʼ uy-ätan",
+      "example_spa": "El hombre está haciendo panzona a su mujer (embarazándola)",
+      "dialect": null
+    }
+  ],
+  "uuid": "ebbde6f8-9390-4eaf-ac91-9553bd4d10fc"
+}

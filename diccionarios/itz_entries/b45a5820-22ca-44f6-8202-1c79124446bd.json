@@ -1,0 +1,19 @@
+{
+  "entryWord": "nokkintik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "embrocarlo",
+  "definitionDialect": "es",
+  "additional_text": "caus2 nok-kin-t-ik > nokintik (op)",
+  "examples": [
+    {
+      "example_maya": "Ix=chʼup-ej tan-u-nok-(k)in-t-ik aʼ kum-ej y-okʼ u-laj=chul u-jaʼ-il",
+      "example_spa": "La mujer está embrocando la olla para que se escurra todo el agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "b45a5820-22ca-44f6-8202-1c79124446bd"
+}

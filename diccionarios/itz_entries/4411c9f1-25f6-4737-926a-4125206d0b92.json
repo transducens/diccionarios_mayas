@@ -1,0 +1,34 @@
+{
+  "entryWord": "tʼänik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "llamarlo, hablarle, invocarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr cfr ket-tʼänik ubʼajooʼ, kiʼkiʼ-tʼänik, kiʼkiʼ-tʼäntik, kʼakʼas-tʼantik, kʼakʼas-tʼänik, kʼakʼas-tʼäntik, kʼas-tʼänik, kʼas-tʼäntik, paj-tʼänik, paj-tʼäntik, xakach-tʼantik",
+  "examples": [
+    {
+      "example_maya": "In-kaʼaj in-tʼän-äʼ",
+      "example_spa": "Voy a llamarlo, invocarlo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tʼän-äʼ u-pixan aʼ winik-ej!",
+      "example_spa": "¡Lama el espíritu del hombre!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-tʼän-ik kaʼ xiʼik y-et-el",
+      "example_spa": "Lo está llamando que se vaya con él",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-in-tʼän-ik aʼ winik-ej",
+      "example_spa": "Llamó al hombre, habló al hombre",
+      "dialect": null
+    }
+  ],
+  "uuid": "4411c9f1-25f6-4737-926a-4125206d0b92"
+}

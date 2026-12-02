@@ -1,0 +1,24 @@
+{
+  "entryWord": "tʼältal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "asentar (sobre otra cosa), asentar en alto",
+  "definitionDialect": "Spanish",
+  "additional_text": "vp",
+  "examples": [
+    {
+      "example_maya": "Aʼ limoon-ej tan-u-tʼäl-tal y-okʼ aʼ meesaj-ej",
+      "example_spa": "El limón está asentado sobre la mesa (19927/2252)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-in-tʼäl-tal y-okʼ aʼ meesaj-ej",
+      "example_spa": "Estoy asentado sobre la mesa (19927/2253)",
+      "dialect": null
+    }
+  ],
+  "uuid": "6e385e26-1629-4910-b1ee-9f59c891ba1c"
+}

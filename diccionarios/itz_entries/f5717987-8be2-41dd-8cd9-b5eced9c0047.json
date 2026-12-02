@@ -1,0 +1,34 @@
+{
+  "entryWord": "päkʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "paredón, muro, pared",
+  "definitionDialect": "",
+  "additional_text": "nla (2b) cfr ajmen-päkʼ",
+  "examples": [
+    {
+      "example_maya": "päkʼ k-u-kʼäl-ik jaʼ",
+      "example_spa": "muro que encierra agua, presa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-in-tzʼik u-mukʼ im-päkʼ-ej",
+      "example_spa": "Estoy reforzando mi pared",
+      "dialect": null
+    },
+    {
+      "example_maya": "päkʼ bʼi lukʼ",
+      "example_spa": "pared de lodo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ich aʼ bʼaʼay chʼuy-aʼan näkʼ aʼ päkʼ-ej, teʼ yan-iʼij",
+      "example_spa": "En el matate que está colgado pegado a la pared, allí está (19927/ 1614b)",
+      "dialect": null
+    }
+  ],
+  "uuid": "f5717987-8be2-41dd-8cd9-b5eced9c0047"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "tzʼetzʼeek",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "poco, un poco, poco a poco",
+  "definitionDialect": "general",
+  "additional_text": "adj(redup), adv rz TZʼEEK (1) cfr tzʼeek (1b)",
+  "examples": [
+    {
+      "example_maya": "ChaJ-aʼ u-lubʼ-ul tzʼe-tzʼeek aʼ jaʼ-ej",
+      "example_spa": "Deja que caiga poco a poco el agua",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ya tzʼeek u-bʼel u-tuʼl-ul",
+      "example_spa": "Ya poco falta para llenarse (19932/356)",
+      "dialect": null
+    }
+  ],
+  "uuid": "1348c47d-72ba-4580-a8b7-d59c373dbbca"
+}

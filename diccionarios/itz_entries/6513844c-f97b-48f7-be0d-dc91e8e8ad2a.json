@@ -1,0 +1,19 @@
+{
+  "entryWord": "pʼuyik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "picarlo, picotearlo (con machete)",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr ʼvr",
+  "examples": [
+    {
+      "example_maya": "Pʼuy-uʼ aʼ kaanyaj i k-a-tʼox-ik t-aʼ paal-ooʼ-ej",
+      "example_spa": "Pica la caña y lo repartis a los niños",
+      "dialect": null
+    }
+  ],
+  "uuid": "6513844c-f97b-48f7-be0d-dc91e8e8ad2a"
+}

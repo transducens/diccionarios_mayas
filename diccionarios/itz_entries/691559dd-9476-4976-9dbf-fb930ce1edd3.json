@@ -1,0 +1,29 @@
+{
+  "entryWord": "ʼentoonses",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "entonces",
+  "definitionDialect": "",
+  "additional_text": "(la) adv (199115117-19) (199115128-29) (199122347-50)",
+  "examples": [
+    {
+      "example_maya": "I ento(o)nses aʼ noj-och winik-ej k-uy-aʼl-ik bʼin tiʼij-ej",
+      "example_spa": "Y entonces el anciano dicen que le dice",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ento(o)nses aʼ winik-ej, kaʼ t-u-chʼaʼ-aj saak-il",
+      "example_spa": "Entonces el hombre, tuvo miedo",
+      "dialect": null
+    },
+    {
+      "example_maya": "ʼAasta(j) u-chuk-p-ad-al aʼ dʼiiyes, wa kiinse(j) wa bʼeeynte(j) kintal u-kontraatoj aʼ chikleeroj-ej, entoonses ya pat-al uy-em-el",
+      "example_spa": "Hasta que se acomplete los diez o quince o veinte quintales de su contrato del chiclero; entonces puede bajar",
+      "dialect": null
+    }
+  ],
+  "uuid": "691559dd-9476-4976-9dbf-fb930ce1edd3"
+}

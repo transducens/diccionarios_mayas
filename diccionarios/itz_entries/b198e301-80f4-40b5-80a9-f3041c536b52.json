@@ -1,0 +1,49 @@
+{
+  "entryWord": "kʼaʼool (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "conocimiento",
+  "definitionDialect": "es",
+  "additional_text": "nva (19911130-31) (1992246) (1992333) (19806/517a) Parece como verbo, pero no tiene aspecto cfr kʼaʼool (1b)",
+  "examples": [
+    {
+      "example_maya": "In-ten in-kʼaʼool aj-Josej In-kʼaʼool aj-Josej ke jach maloʼ winik",
+      "example_spa": "Yo conozco a José Conosco a Jose, que es muy buen hombre",
+      "dialect": "itza"
+    },
+    {
+      "example_maya": "Jach u-kʼaʼool",
+      "example_spa": "El conoce bien, tiene mucho conocimiento",
+      "dialect": "itza"
+    },
+    {
+      "example_maya": "Jach uch-ij in-kʼaʼool",
+      "example_spa": "Hace tiempo que le conozco",
+      "dialect": "itza"
+    },
+    {
+      "example_maya": "yan u-laakʼ kol in-kʼaʼool",
+      "example_spa": "hay otra milpa que yo conozco",
+      "dialect": "itza"
+    },
+    {
+      "example_maya": "t-u-men maʼ in-kʼaʼool mix=maak",
+      "example_spa": "porque no conozco a ninguno",
+      "dialect": "itza"
+    },
+    {
+      "example_maya": "maʼ u-kʼaʼool u-tzimin",
+      "example_spa": "no conocían su caballo",
+      "dialect": "itza"
+    },
+    {
+      "example_maya": "In-ten-ej maʼ in-kʼaʼool aʼ kaj a-loj",
+      "example_spa": "Yo no conozco el pueblo ese",
+      "dialect": "itza"
+    }
+  ],
+  "uuid": "b198e301-80f4-40b5-80a9-f3041c536b52"
+}

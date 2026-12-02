@@ -1,0 +1,24 @@
+{
+  "entryWord": "ixchʼuptal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "volverse mujer adulta, ser mujer valiente",
+  "definitionDialect": "Spanish",
+  "additional_text": "vinco rz CHUP (1) cfr chʼuptal, ixchʼup (a)",
+  "examples": [
+    {
+      "example_maya": "Tan-uy-ix-chʼup-tal",
+      "example_spa": "Está volviendose mujer",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ-laʼ ix-chʼup-aj-ij",
+      "example_spa": "Esta se hizo muy mujer",
+      "dialect": null
+    }
+  ],
+  "uuid": "3a0cd79f-389f-4ffe-8936-4a81b6a5aa7d"
+}

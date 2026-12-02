@@ -1,0 +1,34 @@
+{
+  "entryWord": "tantoj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pasado inmediato, acaba de, recién, hace poco",
+  "definitionDialect": "Español",
+  "additional_text": "INM (advasp) (1991330) tantoj > tant (op) var tant- cfr tantojilik",
+  "examples": [
+    {
+      "example_maya": "Tantoj uy-uch-ul aʼ kin-s-aj heʼ-laʼ",
+      "example_spa": "Acaba de suceder esta muerte",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tantoj u-kʼoch-ol aj-Peedroj",
+      "example_spa": "Acaba de llegar Pedro",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tantoj u-yan-tal aʼ paal-ej",
+      "example_spa": "Acaba de nacer el niño",
+      "dialect": null
+    },
+    {
+      "example_maya": "I tantoj inw-ok-ol ich naj",
+      "example_spa": "Y acabo de entrar en la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "a95776b2-6c45-4ce7-b8bd-f47c54aecdf2"
+}

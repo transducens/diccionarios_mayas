@@ -1,0 +1,24 @@
+{
+  "entryWord": "kʼaʼ (2a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "jugo, caldo, líquido",
+  "definitionDialect": "Spanish",
+  "additional_text": "nla cfr kʼaïl unekʼ ich",
+  "examples": [
+    {
+      "example_maya": "Jach yaabʼ u-kʼaʼ",
+      "example_spa": "Tiene mucho jugo, es muy jugoso",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-pʼä-pʼäl=chiʼ-t-ik u-kaʼ u-jan-al",
+      "example_spa": "El está saboreando su caldo",
+      "dialect": null
+    }
+  ],
+  "uuid": "38dbc835-c0d5-414a-99b3-c4a279406676"
+}

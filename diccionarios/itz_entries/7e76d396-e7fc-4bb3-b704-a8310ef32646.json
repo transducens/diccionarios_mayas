@@ -1,0 +1,24 @@
+{
+  "entryWord": "NESESIDʼADʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "nesesidʼadʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "necesidad",
+  "definitionDialect": "Español",
+  "additional_text": "(1) N (Esp necesidad) (1a) nla (199122229-32)",
+  "examples": [
+    {
+      "example_maya": "komo k-u-man-s-ik mak, jach yaabʼ nesesidʼadʼ ich kʼaax, t-u-men ʼabʼeeses-ej yan kʼin k-u-kʼoj-aʼan-tal mak",
+      "example_spa": "como pasa uno muchas necesidades en la montaña, porque a veces hay días que uno se enferma",
+      "dialect": null
+    },
+    {
+      "example_maya": "aʼ nesesidʼadʼ-ooʼ-ej",
+      "example_spa": "las necesidades",
+      "dialect": null
+    }
+  ],
+  "uuid": "7e76d396-e7fc-4bb3-b704-a8310ef32646"
+}

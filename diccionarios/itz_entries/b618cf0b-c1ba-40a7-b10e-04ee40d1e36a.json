@@ -1,0 +1,29 @@
+{
+  "entryWord": "luubʼ (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "legua (quatro kilometros)",
+  "definitionDialect": "",
+  "additional_text": "nla (19932/268b) (19932/ 268c)",
+  "examples": [
+    {
+      "example_maya": "Aʼ luubʼ ti-ki-xiʼmal-t-aj-ej, yan ki-kaʼ=sut-kʼ-es-ik",
+      "example_spa": "La legua que caminamos, tenemos que regresarlo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ luub-ej k-u-kʼoch-ol t-u-xul u-luʼum aj-Jwan",
+      "example_spa": "La legua llega hasta al final de la tierra de Juan",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-luubʼ aʼ bʼej-ej jach yan u-lukʼ-il",
+      "example_spa": "La legua de camino tiene mucho lodo",
+      "dialect": null
+    }
+  ],
+  "uuid": "b618cf0b-c1ba-40a7-b10e-04ee40d1e36a"
+}

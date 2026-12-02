@@ -1,0 +1,24 @@
+{
+  "entryWord": "solteeraj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "soltera",
+  "definitionDialect": "Español",
+  "additional_text": "adj cfr ixsolteeraj",
+  "examples": [
+    {
+      "example_maya": "ix-chʼup solteeraj-ej",
+      "example_spa": "la mujer soltera",
+      "dialect": null
+    },
+    {
+      "example_maya": "ix-solteeraj chʼup-ej",
+      "example_spa": "la mujer soltera",
+      "dialect": null
+    }
+  ],
+  "uuid": "6dfc7bc7-1ce7-4ea7-a8a7-80a0bcc1bc0e"
+}

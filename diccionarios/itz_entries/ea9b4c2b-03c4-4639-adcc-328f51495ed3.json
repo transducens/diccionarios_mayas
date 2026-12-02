@@ -1,0 +1,19 @@
+{
+  "entryWord": "xichʼ (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "nervio",
+  "definitionDialect": "Spanish",
+  "additional_text": "n4 cfr xichʼel sin jichʼ (la)",
+  "examples": [
+    {
+      "example_maya": "Kaʼ t-in-chʼäk-aj inw-ok-ej, tak aʼ xichʼ jokʼ-ij",
+      "example_spa": "Cuando corté mi pie, hasta el nervio salió",
+      "dialect": null
+    }
+  ],
+  "uuid": "ea9b4c2b-03c4-4639-adcc-328f51495ed3"
+}

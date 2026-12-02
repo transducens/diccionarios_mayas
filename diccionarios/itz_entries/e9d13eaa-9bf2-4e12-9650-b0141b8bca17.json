@@ -1,0 +1,39 @@
+{
+  "entryWord": "talel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "venir",
+  "definitionDialect": "Español",
+  "additional_text": "vir (Ell) cfr tal (1a)",
+  "examples": [
+    {
+      "example_maya": "k-in-tal-el jach kaʼn-aʼan-en t-aʼ bʼej-ej",
+      "example_spa": "vengo muy cansado del camino",
+      "dialect": null
+    },
+    {
+      "example_maya": "Joʼlej-ij, tal-ij im-bʼal",
+      "example_spa": "Ayer vino mi cuñado (199111)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ya t-in-tal-el chum-uk bʼej-ej",
+      "example_spa": "Y ya estaba viniendo a medio camino (1991246)",
+      "dialect": null
+    },
+    {
+      "example_maya": "k-u-tal-el-ooʼ ich kʼaax-ej las-seeys",
+      "example_spa": "vienen del monte a las seis (199122154-55)",
+      "dialect": null
+    },
+    {
+      "example_maya": "aʼ kʼin jeʼ-loʼ pat-al u-jokʼ-ol t-u-kampameentoj-ej i (u-)tal-el t-uy-otoch",
+      "example_spa": "ese día puede salir de su campamento y venir a su casa (199122355-56)",
+      "dialect": null
+    }
+  ],
+  "uuid": "e9d13eaa-9bf2-4e12-9650-b0141b8bca17"
+}

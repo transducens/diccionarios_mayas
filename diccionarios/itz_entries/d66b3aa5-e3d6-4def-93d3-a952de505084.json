@@ -1,0 +1,29 @@
+{
+  "entryWord": "juchʼ-ʼixiʼim",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "moler maíz",
+  "definitionDialect": "",
+  "additional_text": "cptap (ap & n1) (197910/2917b) (19804/626) (19807/2452f) cfr juchʼ (1a); ajjuchʼ-ʼixiʼim, juchʼ-ʼixiʼimnajaʼan",
+  "examples": [
+    {
+      "example_maya": "K-in-tän-ik-ech ti juchʼ=ʼixiʼim",
+      "example_spa": "Te llamo a moler maíz",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-in-tʼän-ik y-okʼ u-juchʼ=ʼixiʼim",
+      "example_spa": "Le llamo para que muela maíz",
+      "dialect": null
+    },
+    {
+      "example_maya": "Juchʼ=ʼixiʼim-n-aj-een",
+      "example_spa": "Molí maíz, fui moledor de maíz",
+      "dialect": null
+    }
+  ],
+  "uuid": "d66b3aa5-e3d6-4def-93d3-a952de505084"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "kal kʼabʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "muñeca (lit, pescuezo de la mano)",
+  "definitionDialect": "es",
+  "additional_text": "frnposd (n1b of n1) (19927/2246) rcs KAL (1), KʼABʼ (2) cfr kal ukʼabʼ",
+  "examples": [
+    {
+      "example_maya": "T-u-kal aʼ kab-ej yan jum=pʼe ʼargooyaj",
+      "example_spa": "En el antebrazo hay una argolla",
+      "dialect": "itz"
+    }
+  ],
+  "uuid": "8e513642-8f47-40b2-8544-44c387a67ad4"
+}

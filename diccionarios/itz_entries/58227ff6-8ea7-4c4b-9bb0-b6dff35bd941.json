@@ -1,0 +1,19 @@
+{
+  "entryWord": "chʼot-sum",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "torcer lazo (de cuatro hilos)",
+  "definitionDialect": "",
+  "additional_text": "cptap (ap & n1) (19932/1578) cfr chʼot (la)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-chʼot=sum aʼ winik-ej",
+      "example_spa": "Está torciendo lazo (de cuatro hilos) el hombre",
+      "dialect": null
+    }
+  ],
+  "uuid": "58227ff6-8ea7-4c4b-9bb0-b6dff35bd941"
+}

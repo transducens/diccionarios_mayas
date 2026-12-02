@@ -1,0 +1,24 @@
+{
+  "entryWord": "paak (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "paquete, estiba",
+  "definitionDialect": "",
+  "additional_text": "nla Vocal larga Paquete de cosas estibadas rz PÄK (1) cfr paakal, paakil (1) sin tzʼaap (a)",
+  "examples": [
+    {
+      "example_maya": "Xen tuʼux yan u-paak aʼ juʼum-ej!",
+      "example_spa": "¡Vete donde está la estiba de papel!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ nokʼ-ej t-u-paak yan",
+      "example_spa": "La ropa está en el paquete",
+      "dialect": null
+    }
+  ],
+  "uuid": "02d5733e-de5f-4b3c-b0e9-21faaaefe5ef"
+}

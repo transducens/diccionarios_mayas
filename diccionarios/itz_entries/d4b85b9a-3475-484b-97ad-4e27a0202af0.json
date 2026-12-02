@@ -1,0 +1,54 @@
+{
+  "entryWord": "likʼil (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "levantarse",
+  "definitionDialect": "",
+  "additional_text": "vir (1991221) (19911338) (199121101-03) (19799/2719) ʼvi(celer)",
+  "examples": [
+    {
+      "example_maya": "Tan-in-likʼ-il ti wen-el",
+      "example_spa": "Estoy levantándome de dormir",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tantoj in-likʼ-il",
+      "example_spa": "Acabo de leventarme",
+      "dialect": null
+    },
+    {
+      "example_maya": "Likʼ-ij aʼ kʼin-ej",
+      "example_spa": "Se levantó el sol",
+      "dialect": null
+    },
+    {
+      "example_maya": "Likʼ-ij aʼ jaʼ-ej",
+      "example_spa": "Subió la nube (dejo de llover)",
+      "dialect": null
+    },
+    {
+      "example_maya": "tuʼux likʼ-ij u-siitʼ",
+      "example_spa": "donde levantó el brinco",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼ t-uy-ubʼ-aj-ooʼ u-jum u-likʼ-il aʼ kʼäm=bʼul-ej",
+      "example_spa": "cuando oyeron el sonido del vuelo del faisán",
+      "dialect": null
+    },
+    {
+      "example_maya": "t-u-men, u-chʼup-al-ej ya lubʼ-al ti luʼum i maʼ tan-u-likʼ-il",
+      "example_spa": "porque la hembra ya está caída en el suelo y ya no se levanta",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ likʼ-ik la(ʼa)yliʼ tan-u-wen-el-ej",
+      "example_spa": "No se ha leventado, todavía está durmiendo",
+      "dialect": null
+    }
+  ],
+  "uuid": "d4b85b9a-3475-484b-97ad-4e27a0202af0"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "-ej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tópico",
+  "definitionDialect": "Spanish",
+  "additional_text": "(2a) TOP eʼ > ej > e (op) cfr -e (1), -eʼ (1), jeʼ- (1b); aʼkaʼ -ej, aʼkaʼ-tiʼ -ej, bʼajeʼlaʼ jatzʼ-kaʼej, kaʼ-tiʼ -ej",
+  "examples": [
+    {
+      "example_maya": "i kaʼ in-much-kin-t-ej t-u-chiʼ aʼ noj bʼej-ej",
+      "example_spa": "y que yo se lo amontone a la orilla de la gran calle (1991110)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Wa maʼ tan-u-mas=kʼoj-aʼan-tal-ej",
+      "example_spa": "Si no se enferma más (1991118)",
+      "dialect": null
+    },
+    {
+      "example_maya": "I in-ten-ej, ya maʼ pat-aj-ij in-xiʼmal",
+      "example_spa": "I yo, ya no pude andar (1991268)",
+      "dialect": null
+    }
+  ],
+  "uuid": "55246d26-9c2f-43dd-909d-a118b7a0ccc0"
+}

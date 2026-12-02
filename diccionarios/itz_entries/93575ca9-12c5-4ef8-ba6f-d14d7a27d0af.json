@@ -1,0 +1,24 @@
+{
+  "entryWord": "määnbʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "prestado",
+  "definitionDialect": "es",
+  "additional_text": "part2 mäjanbʼil > määnbʼil (obl) rz MÄJAN (1)",
+  "examples": [
+    {
+      "example_maya": "T-u-tzʼaj mään-bʼil",
+      "example_spa": "Lo dio prestado",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-kʼat-aj mään-bʼil",
+      "example_spa": "Lo pidió prestado",
+      "dialect": null
+    }
+  ],
+  "uuid": "93575ca9-12c5-4ef8-ba6f-d14d7a27d0af"
+}

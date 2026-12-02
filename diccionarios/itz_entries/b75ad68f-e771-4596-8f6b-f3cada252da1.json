@@ -1,0 +1,19 @@
+{
+  "entryWord": "tʼinik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estirarlo (cosas)",
+  "definitionDialect": "",
+  "additional_text": "vtr cfr tʼinkʼesik sin sätzʼik",
+  "examples": [
+    {
+      "example_maya": "Tan-in-tʼin-ik aʼ sum-ej tiʼij u-xitʼ-bʼ-il nokʼ",
+      "example_spa": "Estoy estirando el lazo para tender ropa",
+      "dialect": null
+    }
+  ],
+  "uuid": "b75ad68f-e771-4596-8f6b-f3cada252da1"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "kʼaskuntik uyool",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "molestarlo, causarle pena",
+  "definitionDialect": "Spanish",
+  "additional_text": "frvt (caus1 & n1) (19932/530) (19932/ 820) rcs KʼAS (1), OOL (1)",
+  "examples": [
+    {
+      "example_maya": "Aj-Jwan-ej tal-ij u-kas-kun-t-ej uy-ool ix-Mariiyaj",
+      "example_spa": "Juan vino a darle pena, a enfermar a María",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼbej yu-yul-kij-ej, k-u-kas-kun-t-ik inw-ool",
+      "example_spa": "El camino resbaloso me molesta",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-tal aʼ winik-ej, k-u-kas-kun-t-ik inw-ool",
+      "example_spa": "La venida del hombre me pone de mal humor",
+      "dialect": null
+    }
+  ],
+  "uuid": "b8e868b5-664b-465e-9ad6-45a35e85b37c"
+}

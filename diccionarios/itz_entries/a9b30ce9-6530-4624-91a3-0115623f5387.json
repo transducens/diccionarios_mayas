@@ -1,0 +1,49 @@
+{
+  "entryWord": "jujun-",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cada uno, uno por uno, unos cuantos",
+  "definitionDialect": "general",
+  "additional_text": "num (redup) rz JUN (1)",
+  "examples": [
+    {
+      "example_maya": "Man-es ten ju-jum=pʼeel",
+      "example_spa": "Pásame cada uno (uno por uno)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ju-jun=tuul k(a)-u-bʼen-es u-kuch",
+      "example_spa": "Cada quien que lleve su carga",
+      "dialect": null
+    },
+    {
+      "example_maya": "ju-jun=kuul",
+      "example_spa": "uno por uno",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chen ju-jun=tuul, maʼ tulakal-iij",
+      "example_spa": "Sólo unos cuantos, no todos",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-ʼal-il aʼ chiiklej-ej k-u-tziibʼ-t-ik-ooʼ ti juʼum bʼoon markeetaj k-u-kʼubʼ-ik ju-jun=tuul winik i boon u-al-il",
+      "example_spa": "El peso del chicle, lo escriben en papel cuantas marquetas que entrega cada uno de los hombres y cuanto es su peso (199122337-41)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-bʼel-ooʼ ju-jun=tuul",
+      "example_spa": "Están yendo uno por uno",
+      "dialect": null
+    },
+    {
+      "example_maya": "ju-jun=tuus tun-ich",
+      "example_spa": "varios montones de piedra (19932/ 247)",
+      "dialect": null
+    }
+  ],
+  "uuid": "a9b30ce9-6530-4624-91a3-0115623f5387"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "tubʼsik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "olvidarse",
+  "definitionDialect": "",
+  "additional_text": "vr",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej sat-al uy-ool Maʼ uy-ojel u-kʼabʼaʼ Tun-tubʼ-s-ik ubʼaj",
+      "example_spa": "El hombre está loco No sabe su nombre Está olvidándose de todo",
+      "dialect": null
+    }
+  ],
+  "uuid": "afd0868c-b846-4c1c-b026-43bf3d53d825"
+}

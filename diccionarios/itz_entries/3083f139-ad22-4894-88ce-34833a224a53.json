@@ -1,0 +1,34 @@
+{
+  "entryWord": "ichkil (c)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "bañarse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vact (19921154) (19807/944) cfr ajʼichkil, ichkil (a), ixʼichkil; ajʼichkil-mak (b)",
+  "examples": [
+    {
+      "example_maya": "Tan-uy-ichk-il et-el kʼim-bʼil jaʼ (/aj- kʼin-al jaʼ)",
+      "example_spa": "Se está bañando con agua calentado (/agua tibia)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ichk-il-n-en!",
+      "example_spa": "¡Báñate!",
+      "dialect": null
+    },
+    {
+      "example_maya": "miiyaj em-ij ti ich-kil",
+      "example_spa": "tal vez se bajó a bañarse",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ-kaʼ ichk-il-n-aj-ij-ej kaʼ ti kim-ij",
+      "example_spa": "Cuando se bañó es cuando murió",
+      "dialect": null
+    }
+  ],
+  "uuid": "3083f139-ad22-4894-88ce-34833a224a53"
+}

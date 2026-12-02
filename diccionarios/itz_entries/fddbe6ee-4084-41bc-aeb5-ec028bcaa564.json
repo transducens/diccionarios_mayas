@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼoxil (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "moretón, lo negro",
+  "definitionDialect": "",
+  "additional_text": "n3d rz BʼOX (1)",
+  "examples": [
+    {
+      "example_maya": "Aʼ nokʼ jeʼ-laʼ kiʼ t-inw-ich y-oʼ-l-al u-bʼox-il",
+      "example_spa": "La tela esta me gusta por lo negro",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-bʼox-il u-puchʼ-al-il tan-u-tu-tal",
+      "example_spa": "Lo negro de lo mallugado se está pudriendo",
+      "dialect": null
+    }
+  ],
+  "uuid": "fddbe6ee-4084-41bc-aeb5-ec028bcaa564"
+}

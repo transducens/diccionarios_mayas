@@ -1,0 +1,29 @@
+{
+  "entryWord": "chäkbʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cocido",
+  "definitionDialect": "es",
+  "additional_text": "part2 (19932/1867) rz CHÄK (2)",
+  "examples": [
+    {
+      "example_maya": "Aʼ käy-ej, tan-u-kʼas-tal u-bʼok",
+      "example_spa": "El pescado está agarrando mal olor",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-kʼaʼt-ij chak-bʼil",
+      "example_spa": "Hay que cocerlo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ bʼäkʼ-ej chäk-bʼil",
+      "example_spa": "La carne tiene que ser cocida",
+      "dialect": null
+    }
+  ],
+  "uuid": "1e1eb9f0-af68-41c3-9071-f2d20ad259ea"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "pul-cheʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tumbar palos, talar palos",
+  "definitionDialect": "",
+  "additional_text": "cptap (ap & n1) (19912031) pul=cheʼ > pulcheeʼ (op) rz CHEʼ (1)",
+  "examples": [
+    {
+      "example_maya": "k-u-kap-äl mak ti pul=cheʼ",
+      "example_spa": "comienza uno a tumbar Árboles",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-pul=cheeʼ",
+      "example_spa": "Está tumbando palos",
+      "dialect": null
+    }
+  ],
+  "uuid": "c06fb777-3051-4cf3-a185-4ca46715ba5c"
+}

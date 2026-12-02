@@ -1,0 +1,19 @@
+{
+  "entryWord": "xach-ʼokbʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "medido a pasos",
+  "definitionDialect": "",
+  "additional_text": "part2 (19932/272d) rcs XAACH (1), OK (4)",
+  "examples": [
+    {
+      "example_maya": "Pʼis-iʼ xach=ʼok-bʼil",
+      "example_spa": "Medílo con pasos largos",
+      "dialect": null
+    }
+  ],
+  "uuid": "3a8da0f5-489a-4b28-8255-2738e7a6c294"
+}

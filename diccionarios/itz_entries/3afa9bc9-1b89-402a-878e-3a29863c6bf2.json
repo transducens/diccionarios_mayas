@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼik usaak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "reflejar, dar reflejo",
+  "definitionDialect": "Spanish",
+  "additional_text": "frvt (vtr nval) rcs TZʼAJ (1), SAAK (1) cfr saaktik, tzʼik (2)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tzʼik u-saak aʼ kʼin-ej",
+      "example_spa": "Está dando su reflejo el sol",
+      "dialect": null
+    }
+  ],
+  "uuid": "3afa9bc9-1b89-402a-878e-3a29863c6bf2"
+}

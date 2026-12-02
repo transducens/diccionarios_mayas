@@ -1,0 +1,19 @@
+{
+  "entryWord": "muʼukbʼul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "zambullirlo",
+  "definitionDialect": "es",
+  "additional_text": "pas 1",
+  "examples": [
+    {
+      "example_maya": "Tan-u-muʼuk-bʼ-ul aʼ tun-ich lubʼ-ij t-aʼ jaʼ-ej",
+      "example_spa": "Están zambullendo (para sacar) la piedra que cayó al agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "cba8de0a-2451-48b8-b50a-b9ede48637f5"
+}

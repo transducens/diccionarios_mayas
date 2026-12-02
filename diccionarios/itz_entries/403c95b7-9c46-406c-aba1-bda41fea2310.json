@@ -1,0 +1,19 @@
+{
+  "entryWord": "lemel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "calmarse",
+  "definitionDialect": "es",
+  "additional_text": "vir No se usa forma causativa cfr lemtal",
+  "examples": [
+    {
+      "example_maya": "Lem-ij aʼ jaʼ-ej",
+      "example_spa": "Se calmó la laguna",
+      "dialect": null
+    }
+  ],
+  "uuid": "403c95b7-9c46-406c-aba1-bda41fea2310"
+}

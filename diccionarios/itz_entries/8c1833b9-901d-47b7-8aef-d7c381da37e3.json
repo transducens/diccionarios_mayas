@@ -1,0 +1,19 @@
+{
+  "entryWord": "lepʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rasguñarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt rz LEEPʼ (1) cfr leepʼtik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-lepʼ-t-ik uy-ich",
+      "example_spa": "Está rasguñando su cara",
+      "dialect": null
+    }
+  ],
+  "uuid": "8c1833b9-901d-47b7-8aef-d7c381da37e3"
+}

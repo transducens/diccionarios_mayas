@@ -1,0 +1,34 @@
+{
+  "entryWord": "bʼabʼaʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "(la)",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cadejo, fantasma, espanto, tentación, bulto",
+  "definitionDialect": "general",
+  "additional_text": "nla Se puede usar los clasificadores nominales tuul o pʼeel Más común con tuul",
+  "examples": [
+    {
+      "example_maya": "T-inw-il-aj bʼabʼaʼal",
+      "example_spa": "Ví espanto",
+      "dialect": null
+    },
+    {
+      "example_maya": "Saak tiʼij jum=pʼeel bʼabʼaʼal",
+      "example_spa": "Tiene miedo a un espanto",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jakʼ-ij uy-ool ti jun=tuul bʼabʼaʼal",
+      "example_spa": "Se asustó de un fantasma",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-bʼabʼaʼal aj-Josej",
+      "example_spa": "el espanto de José (quien es brujo)",
+      "dialect": null
+    }
+  ],
+  "uuid": "fb77b962-1a09-4608-904c-c397eb13bac8"
+}

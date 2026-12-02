@@ -1,0 +1,69 @@
+{
+  "entryWord": "säk",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "blanco, gris",
+  "definitionDialect": "Spanish",
+  "additional_text": "(1a) radj cfr säsäk; ajmejen säk pech, ajmejen-säk-xikin, ajnukuch säk pech, ajsäj-kaʼ, ajsäk bʼakel-ʼaak ff, ixsäk chʼup ff, mejen säk pech, mejen-säk-xikin, nukuch säk pech, säj-kaʼ, säk-bʼej ff, säk-kabʼ, säk-kaʼ, säk-mäkʼeʼen ff, säk-säk, Säk-tunich ff",
+  "examples": [
+    {
+      "example_maya": "aj-säk saabʼanaj",
+      "example_spa": "la sábana blanca",
+      "dialect": null
+    },
+    {
+      "example_maya": "aʼ saabʼana(j) säk-ej",
+      "example_spa": "la sábana blanca",
+      "dialect": null
+    },
+    {
+      "example_maya": "in-saabʼanaj säk-ej",
+      "example_spa": "mi sábana blanca",
+      "dialect": null
+    },
+    {
+      "example_maya": "inw-äj-säk saabʼanaj",
+      "example_spa": "mi sábana blanca",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-inw-il-aj aj-säk tun-ich",
+      "example_spa": "Ví piedra blanca",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-inw-il-ik (chen) aj-säk tun-ich (/tun-ich säk)",
+      "example_spa": "Estoy viendo sólo piedra blanca",
+      "dialect": null
+    },
+    {
+      "example_maya": "aj-säk tzimin",
+      "example_spa": "(el) caballo blanco",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ tzimin säk-ej kim-ij",
+      "example_spa": "El caballo blanco murió",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik säk-ej kim-ij",
+      "example_spa": "El hombre blanco murió",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-säk winik kim-ij",
+      "example_spa": "El hombre blanco murió",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jun=tuul aj-säk winik-ej kim-ij",
+      "example_spa": "Un hombre blanco murió",
+      "dialect": null
+    }
+  ],
+  "uuid": "3e08ed87-767c-4e8d-8be8-11cc83bb2431"
+}

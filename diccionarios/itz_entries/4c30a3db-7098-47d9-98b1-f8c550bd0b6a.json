@@ -1,0 +1,24 @@
+{
+  "entryWord": "wixik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "orinarlo",
+  "definitionDialect": "",
+  "additional_text": "vtr cfr wixintik, wixtik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-wix-ik kʼikʼ",
+      "example_spa": "Está orinando sangre",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-wix-aj aʼ luʼum-ej",
+      "example_spa": "Orinó el suelo",
+      "dialect": null
+    }
+  ],
+  "uuid": "4c30a3db-7098-47d9-98b1-f8c550bd0b6a"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "chʼuyul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "colgarse",
+  "definitionDialect": "",
+  "additional_text": "vi cfr chʼuykʼaJal",
+  "examples": [
+    {
+      "example_maya": "Tan-u-chʼuy-ul uy-ich in-jaʼas-ej",
+      "example_spa": "Está colgando la fruta de mi plátano",
+      "dialect": null
+    }
+  ],
+  "uuid": "e36209b7-8a8d-4805-a1ee-897692741ab3"
+}

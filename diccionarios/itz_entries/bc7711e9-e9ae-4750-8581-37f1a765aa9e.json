@@ -1,0 +1,24 @@
+{
+  "entryWord": "okolnajaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ha sido robador, ha sido ladrón",
+  "definitionDialect": "es",
+  "additional_text": "part1b (19807/2511b) (19808/343) rz OK (3) cfr okol (2b)",
+  "examples": [
+    {
+      "example_maya": "aʼ winik ok-ol-n-aj-aʼan-ej",
+      "example_spa": "el hombre que ha sido ladrón",
+      "dialect": null
+    },
+    {
+      "example_maya": "ok-ol-n-aj-aʼan-ech",
+      "example_spa": "has sido ladrón",
+      "dialect": null
+    }
+  ],
+  "uuid": "bc7711e9-e9ae-4750-8581-37f1a765aa9e"
+}

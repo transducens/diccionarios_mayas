@@ -1,0 +1,29 @@
+{
+  "entryWord": "bʼoteeyaj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "botella, litro",
+  "definitionDialect": "Spanish",
+  "additional_text": "nla (1991710) (19927/1619)",
+  "examples": [
+    {
+      "example_maya": "jum=pʼe bʼoteeyaj",
+      "example_spa": "una botella",
+      "dialect": null
+    },
+    {
+      "example_maya": "I ki-tzʼik, t-u-jol jum=pʼeel bʼoteeya(j)",
+      "example_spa": "Y lo ponemos en la boca de una botella",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-mak aʼ bʼoteeyaj-ej ti luʼum takʼ-al",
+      "example_spa": "La tapa de la botella está pegada al suelo",
+      "dialect": null
+    }
+  ],
+  "uuid": "c308aaa2-2092-4e36-af41-fa8902225bff"
+}

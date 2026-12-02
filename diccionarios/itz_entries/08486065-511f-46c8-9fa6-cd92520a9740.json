@@ -1,0 +1,29 @@
+{
+  "entryWord": "jokʼsäbʼäl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sacarlo",
+  "definitionDialect": "es",
+  "additional_text": "pasl (1992171) (1992171) (19932/1772)",
+  "examples": [
+    {
+      "example_maya": "Ya (a) winik-ej kim-en ich u-jok-sä-b-äl",
+      "example_spa": "Ya el hombre estaba muerto cuando lo sacaron",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ya winik-ej kim-en ich u-jokʼ-sä-bʼ-äl",
+      "example_spa": "Ya el hombre estaba muerto cuando lo sacaron",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-tzʼuʼ aʼ witz-ej, jokʼ-sä-bʼ-ij, u-bak-el kim-en",
+      "example_spa": "En el centro del cerro sacaron huesos de muertos",
+      "dialect": null
+    }
+  ],
+  "uuid": "08486065-511f-46c8-9fa6-cd92520a9740"
+}

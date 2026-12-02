@@ -1,0 +1,24 @@
+{
+  "entryWord": "-il",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "",
+  "definitionDialect": "es",
+  "additional_text": "(1b) POS posesivo de lugar (de origen) (n3b)",
+  "examples": [
+    {
+      "example_maya": "aj-San Josej-il",
+      "example_spa": "el San Josejeño",
+      "dialect": "itza'"
+    },
+    {
+      "example_maya": "aʼ kamut-il-ej",
+      "example_spa": "montón o plantel de camote",
+      "dialect": "itza'"
+    }
+  ],
+  "uuid": "6538ac49-37c6-4e6f-9dfb-d1219da7ab6c"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "tiim (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "brinca",
+  "definitionDialect": "Spanish",
+  "additional_text": "nval",
+  "examples": [
+    {
+      "example_maya": "U-puulsoj jach chich u-tiim",
+      "example_spa": "Su pulso brinca muy fuerte, está muy agitado",
+      "dialect": null
+    }
+  ],
+  "uuid": "02a7d57f-d4af-435b-902b-e77e5f1f82d0"
+}

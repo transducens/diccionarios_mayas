@@ -1,0 +1,24 @@
+{
+  "entryWord": "mukʼ-yajtik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aguantarse",
+  "definitionDialect": "general",
+  "additional_text": "vr rz YAJ (3)",
+  "examples": [
+    {
+      "example_maya": "Maʼ tan-u-mukʼ=yaj-t-ik u-bʼaj Tak u-bʼet-ik",
+      "example_spa": "Él no se aguanta Quiere hacerlo (aunque no debe hacerlo)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan u-mukʼ=yaj-t-ik u-bʼaj ich kʼaax, ʼaasta(j) u-kʼoch-ol treeyntay-ʼuuno(j), dʼe maarso(j)",
+      "example_spa": "Se tiene que aguantar en la montaña hasta que llega el treinta y uno de marzo (199122201-02)",
+      "dialect": null
+    }
+  ],
+  "uuid": "b444ab06-7048-4f92-b6b8-33ff87ffc8da"
+}

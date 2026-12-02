@@ -1,0 +1,29 @@
+{
+  "entryWord": "kʼabʼeet",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "necesario",
+  "definitionDialect": "",
+  "additional_text": "(1c) adj, adv (199122243-46) ʼadj(redup) cfr ajkʼabʼeet, ixkʼabʼeetʼ; bʼaʼax kʼabʼeet tiij, kʼabʼeet-kabʼeet, kabʼeet tiij, kʼabʼeet tuseebʼal",
+  "examples": [
+    {
+      "example_maya": "li wa[a]j, maʼan tzimin aʼ kin jeʼ-loʼ kʼabʼeet ke aʼ winik jach, yaj u-koj-aʼan-il-ej, yan u-kuch-b-ul ti kaan",
+      "example_spa": "Y si no hay bestia ese día que se necesita, que el hombre está muy grave su enfermedad, se tiene que cargar en hamaca",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kʼabeet kaʼ tak-ech",
+      "example_spa": "Es necesario que vengas",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach kʼabʼeet ke yan im-bʼet-ik yaabʼ jan-al bix a-kʼaʼt-ij",
+      "example_spa": "Es muy necesario que tengo que hacer mucha comida como quieres",
+      "dialect": null
+    }
+  ],
+  "uuid": "34469210-2924-4d09-b3c4-013c63c4fcf7"
+}

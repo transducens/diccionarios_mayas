@@ -1,0 +1,39 @@
+{
+  "entryWord": "pixan (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "alma, espíritu",
+  "definitionDialect": "",
+  "additional_text": "nla cfr ajpäy-pixan, ajtʼän-pixan, ixpäy-pixan",
+  "examples": [
+    {
+      "example_maya": "u-pixan aʼ winik-ej k-u-tal ti jakʼ-s-äj=ʼool",
+      "example_spa": "El espíritu del hombre viene a espantar",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-pixan winik maʼ tan-u-kim-il",
+      "example_spa": "el alma del hombre es eterna",
+      "dialect": null
+    },
+    {
+      "example_maya": "Miiyaj laʼaytiʼ u-pix-an, aʼ k-u-tal t-im-pach-ej",
+      "example_spa": "Creo, él es el espíritu que viene atrás de mi (1991277-78)",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-kʼin aʼ pixan-ooʼ-ej",
+      "example_spa": "el día de los espíritus (199167)",
+      "dialect": null
+    },
+    {
+      "example_maya": "k-uy-aʼl-ik-ooʼ k-u-tal aʼ pix-an-ooʼ u-sut-in-t-ooʼ u-yum-il aʼ naj-ej",
+      "example_spa": "dicen que vienen las almas a visitar el dueño de la casa (199123150-51)",
+      "dialect": null
+    }
+  ],
+  "uuid": "34b1f443-02c4-4cee-9331-a401375b0c27"
+}

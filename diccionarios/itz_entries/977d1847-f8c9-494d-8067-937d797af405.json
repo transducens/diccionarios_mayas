@@ -1,0 +1,24 @@
+{
+  "entryWord": "kʼatäl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cruzar, estorbar, atravesar",
+  "definitionDialect": "Spanish",
+  "additional_text": "vi (19932/ 246) rz KÄT (1) cfr kʼat-kʼatäl",
+  "examples": [
+    {
+      "example_maya": "Jach sak-an-ech Mejor a-bʼel t-u-men jach k-a-kat-äl t-im-ben-il",
+      "example_spa": "Eres muy haragán Mejor te vas porque mucho me estorbas en mi camino",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-kat-äl ekʼ-00ʼ",
+      "example_spa": "Las estrellas se cruzan",
+      "dialect": null
+    }
+  ],
+  "uuid": "977d1847-f8c9-494d-8067-937d797af405"
+}

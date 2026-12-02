@@ -1,0 +1,24 @@
+{
+  "entryWord": "kʼuyuk",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "torcido",
+  "definitionDialect": "",
+  "additional_text": "adj1b cfr kʼukʼuyuk",
+  "examples": [
+    {
+      "example_maya": "aʼ cheʼ-ej kʼuy-uk",
+      "example_spa": "el palo es torcido",
+      "dialect": null
+    },
+    {
+      "example_maya": "aj-kuy-uk cheʼ",
+      "example_spa": "el palo torcido",
+      "dialect": null
+    }
+  ],
+  "uuid": "290a478d-663b-4615-b708-1f6454fae361"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "chuuchʼ (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "chupada",
+  "definitionDialect": "general",
+  "additional_text": "nval",
+  "examples": [
+    {
+      "example_maya": "U-chuuchʼ aʼ paal-ej maʼ tan-u-jokʼ-s-ik u-kaʼ u-chuʼuch u-naʼ",
+      "example_spa": "La chupada del niño no está sacando la leche de la teta de la mama",
+      "dialect": null
+    }
+  ],
+  "uuid": "b48c5246-27e9-4ea2-8c0b-516d5c0279c3"
+}

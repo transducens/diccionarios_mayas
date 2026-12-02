@@ -1,0 +1,24 @@
+{
+  "entryWord": "molik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "recogerlo, unirlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr",
+  "examples": [
+    {
+      "example_maya": "Tan-u-mol-ik ta=kʼin",
+      "example_spa": "Está recogiendo dinero",
+      "dialect": null
+    },
+    {
+      "example_maya": "Koʼox ki-mol-oʼ aʼ ki-chʼiichʼ-ej",
+      "example_spa": "Vamos",
+      "dialect": null
+    }
+  ],
+  "uuid": "00b51512-bf3b-4ad8-a67e-da870df2c4a5"
+}

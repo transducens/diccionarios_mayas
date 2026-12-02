@@ -1,0 +1,24 @@
+{
+  "entryWord": "loochʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "chinearlo, ponerlo en sus brazos (con cabeza sobre brazo), sacar (líquido) con las manos",
+  "definitionDialect": "",
+  "additional_text": "vt Vocal puede acortarse en formas con la base transitiva var lochʼtik cfr luʼuchtik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-lo(o)chʼ t-ik aʼ jaʼ-ej",
+      "example_spa": "Está sacando el agua con sus manos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-lo(o)chʼ-t-ik uy-ätan",
+      "example_spa": "Tiene la cabeza de la esposa sobre el brazo",
+      "dialect": null
+    }
+  ],
+  "uuid": "70afb5c0-1dd0-4ff0-95e7-35622589b7b0"
+}

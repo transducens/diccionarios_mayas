@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼiyeernes",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "viernes",
+  "definitionDialect": "Español",
+  "additional_text": "(1a) np (n1c) (19932/2239) (19911839-41)",
+  "examples": [
+    {
+      "example_maya": "In-ten-kʼoch-een bʼiyeernes i saabʼadʼoj uch-ij aʼ kin-s-aj-ej",
+      "example_spa": "Yo llegué viernes y sábado fue cuando sucedió la matanza",
+      "dialect": null
+    },
+    {
+      "example_maya": "li jum=pʼe kʼin-ej jum=pʼe kʼin bʼiyeernes, bʼin-ij bʼin",
+      "example_spa": "Y un día, un día viernes, se fue, dicen",
+      "dialect": null
+    }
+  ],
+  "uuid": "e5dcc876-fd9f-4de8-813f-0e0b269ca31e"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "kaʼ-lot",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "dos pegados, dos unidos",
+  "definitionDialect": "es",
+  "additional_text": "cptadj, cptnum (num & adj/ncl) rz KAʼ- (2) cfr lot (1c), lot (1d) sin kwach; ka-lak",
+  "examples": [
+    {
+      "example_maya": "Uy-ich aʼ cheʼ-ej kaʼ=lot",
+      "example_spa": "La fruta del palo son dos juntos, pegados",
+      "dialect": null
+    }
+  ],
+  "uuid": "019b71ae-beaa-445c-ae1b-00eab90dc64f"
+}

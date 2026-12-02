@@ -1,0 +1,24 @@
+{
+  "entryWord": "puutzʼ (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aguja, alesna, enemigo",
+  "definitionDialect": "Español",
+  "additional_text": "nla cfr ajpuutzʼ-kisin, jil-puutzʼ, jujulik upuutzʼ ff, jul-puutzʼ (a) ff, puutzʼ-kisin, puutzʼ-maskabʼ",
+  "examples": [
+    {
+      "example_maya": "Aʼ paal-ej tan-u-jupʼ-ul et-el aʼ puutzʼ-ej",
+      "example_spa": "El niño se está punzando con la aguja (19926/1215)",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-puutzʼ",
+      "example_spa": "su enemigo",
+      "dialect": null
+    }
+  ],
+  "uuid": "88d504a2-38eb-430f-b6ff-5b27341eeff3"
+}

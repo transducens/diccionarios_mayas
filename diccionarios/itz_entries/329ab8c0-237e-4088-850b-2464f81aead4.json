@@ -1,0 +1,19 @@
+{
+  "entryWord": "säkkuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "blanquearlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "caus2 rz SÄK (1) cfr säkkuntesik",
+  "examples": [
+    {
+      "example_maya": "Tan-in säk-kun-t-ik in-nokʼ",
+      "example_spa": "Estoy blanqueando mi ropa",
+      "dialect": null
+    }
+  ],
+  "uuid": "329ab8c0-237e-4088-850b-2464f81aead4"
+}

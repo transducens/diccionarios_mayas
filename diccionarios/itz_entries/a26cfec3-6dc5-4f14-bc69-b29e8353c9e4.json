@@ -1,0 +1,19 @@
+{
+  "entryWord": "graadʼoj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "grado",
+  "definitionDialect": "Spanish",
+  "additional_text": "nla",
+  "examples": [
+    {
+      "example_maya": "In-graadʼoj-ej kapitan",
+      "example_spa": "Mi grado es capitán",
+      "dialect": null
+    }
+  ],
+  "uuid": "a26cfec3-6dc5-4f14-bc69-b29e8353c9e4"
+}

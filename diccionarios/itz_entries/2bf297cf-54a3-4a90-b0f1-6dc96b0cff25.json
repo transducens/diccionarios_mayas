@@ -1,0 +1,19 @@
+{
+  "entryWord": "joʼop-luʼum",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rascar tierra",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptvact (vact & n1) cfr joʼop (1b)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-joʼop=luʼum in-tzimin-ej t-u-men tak u-bel",
+      "example_spa": "Está raspando la tierra mi bestia porque se quiere ir",
+      "dialect": null
+    }
+  ],
+  "uuid": "2bf297cf-54a3-4a90-b0f1-6dc96b0cff25"
+}

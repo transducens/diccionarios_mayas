@@ -1,0 +1,24 @@
+{
+  "entryWord": "mochtal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "acostarse encogido",
+  "definitionDialect": "es",
+  "additional_text": "vp",
+  "examples": [
+    {
+      "example_maya": "Moch-l-aj-ij ti wen-el",
+      "example_spa": "Se acostó encogido a dormir",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-mis-ej tan-u-moch-tal y-okʼ aʼ kʼan-cheʼ-ej",
+      "example_spa": "El gato está echandose sobre la banca",
+      "dialect": null
+    }
+  ],
+  "uuid": "85e252fc-ecdd-4fde-a6e3-b5aa75ab4721"
+}

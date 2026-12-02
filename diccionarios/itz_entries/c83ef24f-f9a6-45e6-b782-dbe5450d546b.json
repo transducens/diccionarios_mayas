@@ -1,0 +1,29 @@
+{
+  "entryWord": "noortej",
+  "entryWordDialect": "1a",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "norte, temporal de frío",
+  "definitionDialect": "Español",
+  "additional_text": "nla cfr ajxäman",
+  "examples": [
+    {
+      "example_maya": "Aʼ-laʼ maʼ tan-u-bʼel ti man, aʼ-laʼ noortej",
+      "example_spa": "Esto no va a pasar, este es norte",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ noortej-ej maʼ tan-u-man-äl",
+      "example_spa": "El norte no está pasando",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-im-bʼel y-okʼ u-toj-il noortej",
+      "example_spa": "Voy sobre la dirección del norte",
+      "dialect": null
+    }
+  ],
+  "uuid": "c83ef24f-f9a6-45e6-b782-dbe5450d546b"
+}

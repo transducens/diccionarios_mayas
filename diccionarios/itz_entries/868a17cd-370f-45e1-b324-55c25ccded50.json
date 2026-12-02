@@ -1,0 +1,24 @@
+{
+  "entryWord": "al ukʼabʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "su dedo",
+  "definitionDialect": "",
+  "additional_text": "frnposd (n1b of n1b) rcs AL (5), ΚʼΑΒʼ (2) cfr al kʼabʼ, ʼoʼolkijil uyal ukʼabʼ",
+  "examples": [
+    {
+      "example_maya": "uy-al in-kʼabʼ",
+      "example_spa": "mi dedo",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼ t-u-laj-xotʼ-aj uy-al u-kabʼ aʼ bʼalum-ej",
+      "example_spa": "y cortó todo sus dedos de las manos del tigre (199112126)",
+      "dialect": null
+    }
+  ],
+  "uuid": "868a17cd-370f-45e1-b324-55c25ccded50"
+}

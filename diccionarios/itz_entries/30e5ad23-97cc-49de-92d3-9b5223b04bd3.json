@@ -1,0 +1,19 @@
+{
+  "entryWord": "kaʼkaʼ-tuul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "de dos en dos",
+  "definitionDialect": "es",
+  "additional_text": "cptnum (num(redup] & cln) rz KAʼ (2), TUUL (2)",
+  "examples": [
+    {
+      "example_maya": "Ka-ka-tuul u-bʼel-ooʼ",
+      "example_spa": "De dos en dos van (19932/249)",
+      "dialect": null
+    }
+  ],
+  "uuid": "30e5ad23-97cc-49de-92d3-9b5223b04bd3"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "cheʼep (1c)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "disparejo",
+  "definitionDialect": "Spanish",
+  "additional_text": "adj cfr cheʼcheʼep (a), cheʼcheʼep (b); cheʼep-cheʼep",
+  "examples": [
+    {
+      "example_maya": "U-pol aʼ paal-ej cheʼep",
+      "example_spa": "La cabeza del niño está dispareja",
+      "dialect": null
+    }
+  ],
+  "uuid": "ddee5b2a-8a7e-4d25-9b7f-c5b2507823d9"
+}

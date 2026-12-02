@@ -1,0 +1,24 @@
+{
+  "entryWord": "ajwach",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mejicano",
+  "definitionDialect": "",
+  "additional_text": "nadj2ciib (19911021-23) rz WACH (1) cfr wach (la)",
+  "examples": [
+    {
+      "example_maya": "li, kaʼ t-u-tzʼaj ten jun=tuul aj-wach jun=tuul aj-Yukatan-il uy-an-t-een",
+      "example_spa": "Y entonces me dió un mejicano, un yucateco, a ayudarme",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-pekʼ-ej aj-wach",
+      "example_spa": "Mi perro es mejicano",
+      "dialect": null
+    }
+  ],
+  "uuid": "810b33f4-6714-4b9a-ab7c-4a8fe656302c"
+}

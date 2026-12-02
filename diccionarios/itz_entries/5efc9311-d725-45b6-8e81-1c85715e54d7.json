@@ -1,0 +1,24 @@
+{
+  "entryWord": "pätbʼal (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hacer olla",
+  "definitionDialect": "",
+  "additional_text": "vact Se usa pät- en formas con objeto incorporado cfr ajpätbʼal, ixpätbʼal, pät- (1a); ajpät-kum, ajpät-lukʼ",
+  "examples": [
+    {
+      "example_maya": "Tan-u-pät-bʼal ix-chʼup-ej",
+      "example_spa": "Está haciendo ollas la mujer",
+      "dialect": null
+    },
+    {
+      "example_maya": "pät-bʼal-n-aj-ij",
+      "example_spa": "hizo ollas",
+      "dialect": null
+    }
+  ],
+  "uuid": "5efc9311-d725-45b6-8e81-1c85715e54d7"
+}

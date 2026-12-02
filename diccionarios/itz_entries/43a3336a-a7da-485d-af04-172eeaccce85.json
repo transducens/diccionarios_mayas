@@ -1,0 +1,24 @@
+{
+  "entryWord": "lechkuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tenderlo, colgarlo, engancharlo",
+  "definitionDialect": "es",
+  "additional_text": "caus2 (19927/135) cfr lechik",
+  "examples": [
+    {
+      "example_maya": "Koʼox ki-lech-kun-t-ej",
+      "example_spa": "Vamos a tenderlo",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-lech-kun-t-aj t-u xaʼay jum=pʼe moʼnok cheʼ",
+      "example_spa": "Lo dejé colgado en la horqueta de un palito",
+      "dialect": null
+    }
+  ],
+  "uuid": "43a3336a-a7da-485d-af04-172eeaccce85"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzolik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "acusarlo",
+  "definitionDialect": "general",
+  "additional_text": "vtr ʼvi",
+  "examples": [
+    {
+      "example_maya": "Aʼ paal-ej tan-u-tzol-ik uy-itzʼ-in",
+      "example_spa": "El niño está acusando a su hermanito",
+      "dialect": null
+    }
+  ],
+  "uuid": "0a4422fb-8fa6-461c-a339-36c89e8da5af"
+}

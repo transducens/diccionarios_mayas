@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼoʼol-meyajnajaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ha sido pagador de trabajos",
+  "definitionDialect": "",
+  "additional_text": "partlb (vact & nval) rz MEYAJ (1)",
+  "examples": [
+    {
+      "example_maya": "bʼoʼol=meyaj-n-aj-aʼan-en",
+      "example_spa": "he sido pagador de trabajos (19807/2450e)",
+      "dialect": null
+    }
+  ],
+  "uuid": "cc0d2d3f-5cfa-4a30-bde7-e6a7a9ddafc5"
+}

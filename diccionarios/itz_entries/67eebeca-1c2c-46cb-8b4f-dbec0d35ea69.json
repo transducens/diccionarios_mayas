@@ -1,0 +1,24 @@
+{
+  "entryWord": "suurdʼoj",
+  "entryWordDialect": null,
+  "altEntryWord": "1a",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "zurdo, izquierda",
+  "definitionDialect": "",
+  "additional_text": "adj cfr ajsuurdʼoj, suurdʼaj (la); kʼabʼ-suurdʼoj, kʼabʼ-suurdʼojil",
+  "examples": [
+    {
+      "example_maya": "in-kʼabʼ suurdʼoj",
+      "example_spa": "mi mano izquierda",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-tech-ej suurdʼoj-ech",
+      "example_spa": "Tú eres zurdo",
+      "dialect": null
+    }
+  ],
+  "uuid": "67eebeca-1c2c-46cb-8b4f-dbec0d35ea69"
+}

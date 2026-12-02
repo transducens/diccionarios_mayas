@@ -1,0 +1,24 @@
+{
+  "entryWord": "pach cheʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cáscara de palo",
+  "definitionDialect": "es",
+  "additional_text": "frnposd (n1b of n1) (199122122-27) rz CHEʼ (1)",
+  "examples": [
+    {
+      "example_maya": "u-bäkʼ-el u-pach cheʼ",
+      "example_spa": "la corteza de la cáscara de palo",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-noj maskabʼ-ej, jay, jay bʼay u-yej xileetej y-okʼ-ol-al maʼ u-paʼ-ik u-pach aʼ cheʼ k-u-(bʼe)l u-chʼäk-äʼ-ej",
+      "example_spa": "Su gran machete está delgado, afilado como el filo de gilete para que no raje la corteza del palo que va a cortar",
+      "dialect": null
+    }
+  ],
+  "uuid": "0d86f590-a846-490f-acee-bbef57c71fd8"
+}

@@ -1,0 +1,34 @@
+{
+  "entryWord": "noj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "grande",
+  "definitionDialect": "",
+  "additional_text": "(1a) radj ʼadj(redup), ʼcptadj(redup), ʼvinco, ʼcaus2 Adjetivo siempre precede sustantivo No requiere clasificadores nominales cfr nojoch; ajchäk-noj-ʼek, ajnoj winik ff, ajnoj-pol ff, ajno-xiʼ, chäk-noj-ʼek, ixnoj-jaʼ ff, no-xiʼ, no-xiʼ tunich",
+  "examples": [
+    {
+      "example_maya": "aʼ noj winik-ej",
+      "example_spa": "el hombre grande",
+      "dialect": null
+    },
+    {
+      "example_maya": "i kaʼ in-much-kin-t-ej t-u-chiʼ aʼ noj bʼej-ej",
+      "example_spa": "y que yo se lo amontone a la orilla de la calle (1991110)",
+      "dialect": null
+    },
+    {
+      "example_maya": "yan bʼin jum=pʼe noj cheʼ",
+      "example_spa": "había, dicen, un gran árbol (19911312)",
+      "dialect": null
+    },
+    {
+      "example_maya": "ke kaʼ u-jokʼ-es jaʼ kaʼ u-chʼul-uʼ tulakal aʼ päkʼ-aal-ooʼ yan t-u-tzeel jun=kul noj naj",
+      "example_spa": "que saque agua, que moje todas las siembras que hay a lado del edificio (1992185-87)",
+      "dialect": null
+    }
+  ],
+  "uuid": "60ddc3d5-ef06-4a81-b2e8-d2905707e22f"
+}

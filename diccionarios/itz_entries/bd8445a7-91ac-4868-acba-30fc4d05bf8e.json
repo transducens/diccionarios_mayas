@@ -1,0 +1,19 @@
+{
+  "entryWord": "sätzʼ (la)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estirar (algo)",
+  "definitionDialect": "Spanish",
+  "additional_text": "ap cfr ajsätzʼ, ixsätzʼ, satzʼ",
+  "examples": [
+    {
+      "example_maya": "Sätzʼ-n-aj-een",
+      "example_spa": "Fui estirador",
+      "dialect": null
+    }
+  ],
+  "uuid": "bd8445a7-91ac-4868-acba-30fc4d05bf8e"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "lakkʼaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "arrancarse (de golpe)",
+  "definitionDialect": "",
+  "additional_text": "vi (celer) (19926/1119) (19927/2636) rz LÄK (1) cfr lakäl",
+  "examples": [
+    {
+      "example_maya": "Aʼ cheʼ-ej lak-kʼ-aj-ij t-aʼ päkʼ-ej",
+      "example_spa": "El palo se arrancó de la pared",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u lak-kʼ-ad-al aʼ cheʼ-ej",
+      "example_spa": "El palo está arrancándose (está a punto de caerse)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Lak-kʼ-aj-ij aʼ cheʼ-ej",
+      "example_spa": "Se arrancó el palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "7f8816ac-7eee-4e68-8b8d-1711d2eb031c"
+}

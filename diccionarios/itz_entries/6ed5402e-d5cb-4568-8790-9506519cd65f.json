@@ -1,0 +1,29 @@
+{
+  "entryWord": "wäläkʼtaʼ (la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "al revés",
+  "definitionDialect": "es",
+  "additional_text": "adv, adj",
+  "examples": [
+    {
+      "example_maya": "In-nokʼ-ej t-in-jup-aj t-inw-okʼ-ol wäläkʼtaʼ",
+      "example_spa": "Mi camisa, me la puse al revés",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-nokʼ-ej wäläkʼ-taʼ",
+      "example_spa": "Mi ropa está al revés",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-inw-il-aj u-siitʼ wäläkʼtaʼ",
+      "example_spa": "Ví su brinco al revés, su vuelta de gato",
+      "dialect": null
+    }
+  ],
+  "uuid": "6ed5402e-d5cb-4568-8790-9506519cd65f"
+}

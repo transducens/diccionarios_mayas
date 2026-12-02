@@ -1,0 +1,19 @@
+{
+  "entryWord": "lukʼsik ufreenoj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "desenfrenarlo",
+  "definitionDialect": "es",
+  "additional_text": "frvt (caus1 n1b) rcs LUKʼ (3), FREENOJ (1)",
+  "examples": [
+    {
+      "example_maya": "Lukʼ-es u-freenoj aʼ tzimin-ej",
+      "example_spa": "¡Quítale el freno al caballo!",
+      "dialect": null
+    }
+  ],
+  "uuid": "3c83cdc3-6844-4e1a-9882-e0e942baab92"
+}

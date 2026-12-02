@@ -1,0 +1,19 @@
+{
+  "entryWord": "itztal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "oxidarse",
+  "definitionDialect": "general",
+  "additional_text": "vinco rz ITZ (1)",
+  "examples": [
+    {
+      "example_maya": "Ya itz-aj-ij",
+      "example_spa": "Ya se oxidó",
+      "dialect": null
+    }
+  ],
+  "uuid": "0dda5c27-306c-461e-9c66-9e4b02346c1a"
+}

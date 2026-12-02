@@ -1,0 +1,24 @@
+{
+  "entryWord": "peesoj (la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "peso (arcaico)",
+  "definitionDialect": "",
+  "additional_text": "nla",
+  "examples": [
+    {
+      "example_maya": "In-tech tan-a-pʼäx-ik ten toj käm=pʼel peesoj",
+      "example_spa": "Tú me estás debiendo todavía cuatro pesos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ten t-im-bʼoʼ-t-aj siyen peesoj-ooʼ",
+      "example_spa": "Yo pagué cien pesos Dinero de antes",
+      "dialect": null
+    }
+  ],
+  "uuid": "2d243ccd-a37e-4f28-be73-1d78c5429695"
+}

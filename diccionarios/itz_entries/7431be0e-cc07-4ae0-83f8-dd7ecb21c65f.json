@@ -1,0 +1,29 @@
+{
+  "entryWord": "lobʼ (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "maldad, daño, enfermedad hecha",
+  "definitionDialect": "",
+  "additional_text": "nvalc, nva4, n1 var loʼ (2) cfr lobʼil (a), lobʼil (b), loobʼ (b); ajmen-lobʼ ff, ixmen-lobʼ, ixmen-loʼ",
+  "examples": [
+    {
+      "example_maya": "U-lobʼ aj-Jwan pakʼ-ij ten",
+      "example_spa": "La enfermedad de Juan se me pegó",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ lobʼ t-u-bʼet-aj aj-waay-ej takʼ-ij ten",
+      "example_spa": "El daño que hizo el brujo se me pegó",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik-ej aʼ lobʼ yan tiʼij-ej jach kʼas",
+      "example_spa": "El hombre, el daño que tiene es my feo, complicado",
+      "dialect": null
+    }
+  ],
+  "uuid": "7431be0e-cc07-4ae0-83f8-dd7ecb21c65f"
+}

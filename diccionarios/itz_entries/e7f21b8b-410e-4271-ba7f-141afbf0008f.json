@@ -1,0 +1,24 @@
+{
+  "entryWord": "uʼlul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "venir, llegar (aquí)",
+  "definitionDialect": "",
+  "additional_text": "vir ʼcaus1 cfr ajʼuʼlul, ixʼuʼlul (19932/1827)",
+  "examples": [
+    {
+      "example_maya": "Joʼlej-ij uʼl-ij",
+      "example_spa": "Ayer llegó (aquí)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Uʼl-een ti Peten",
+      "example_spa": "Vine, llegué de Flores",
+      "dialect": null
+    }
+  ],
+  "uuid": "e7f21b8b-410e-4271-ba7f-141afbf0008f"
+}

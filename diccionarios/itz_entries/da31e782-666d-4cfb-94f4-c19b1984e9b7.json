@@ -1,0 +1,19 @@
+{
+  "entryWord": "joʼol witz",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "punta, cabeza del cerro",
+  "definitionDialect": "Spanish",
+  "additional_text": "frnposd (n1b of n1) (19932/1771) sin pol witz",
+  "examples": [
+    {
+      "example_maya": "T-u-joʼol witz yan jum=pʼe noj cheʼ",
+      "example_spa": "En la punta del cerro hay un gran palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "da31e782-666d-4cfb-94f4-c19b1984e9b7"
+}

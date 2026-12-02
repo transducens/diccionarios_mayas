@@ -1,0 +1,29 @@
+{
+  "entryWord": "bʼutʼik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "llenarlo, cargarlo (arma)",
+  "definitionDialect": "",
+  "additional_text": "vtr (19911693) cfr bʼutʼkʼesik",
+  "examples": [
+    {
+      "example_maya": "U-kaʼa(j) u-bʼutʼ-uʼ u-chem",
+      "example_spa": "Va a llenar su canoa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ya joʼm-ij Koʼox ki-butʼ-uʼ",
+      "example_spa": "Ya terminó (con eso es suficiente) Vamos a meterlo, llenarlo Itʼs finished now (we have enough) Letʼs fill it (eg, the canoe)",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼ t-u-kaʼ=bʼutʼ-aj u-tzʼon-ej",
+      "example_spa": "entonces volvió a cargar su escopeta",
+      "dialect": null
+    }
+  ],
+  "uuid": "8310a086-5265-463b-87c6-6443b81a66cf"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "POORKEJ (1)",
+  "entryWordDialect": null,
+  "altEntryWord": "poorkej (1a)",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "porque",
+  "definitionDialect": "es",
+  "additional_text": "Pt (Esp porque) cfr porkej conj (19911095-96) (19911370) (19911513-15) poorkej > porkej > porke (op) var porkej sins tumen; baʼax ukaʼaj",
+  "examples": [
+    {
+      "example_maya": "porkej lubʼ-een leʼ=leʼ=kal ich-il tulakal u-seʼes aʼ cheʼ-ooʼ",
+      "example_spa": "porque caí de cabeza dentro de todas las astillas de los palos",
+      "dialect": null
+    },
+    {
+      "example_maya": "porkej aʼ bʼaʼal=cheʼ-ej tan-u-jan-t-ik aʼ chʼiichʼ-ej",
+      "example_spa": "porque el animal estaba comiendo el pájaro",
+      "dialect": null
+    },
+    {
+      "example_maya": "I laʼaytiʼ, k-u-kon-ik yaabʼ bʼäk porke(j) chen aʼ-loʼ u-meyaj-ej",
+      "example_spa": "Y él, vende mucha carne porque sólo eso es su trabajo",
+      "dialect": null
+    }
+  ],
+  "uuid": "0afc4ae4-cc7c-4dfd-bbb8-3c2e0a1ae2ff"
+}

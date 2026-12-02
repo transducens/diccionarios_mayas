@@ -1,0 +1,19 @@
+{
+  "entryWord": "pastel (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pastel",
+  "definitionDialect": "",
+  "additional_text": "nla (19927/2340)",
+  "examples": [
+    {
+      "example_maya": "Aʼ kibʼ-ooʼ tʼäbʼ-aʼan-ej tan-u-bʼaakʼ- t-ik-ooʼ aʼ pastel-ej",
+      "example_spa": "Las candelas prendidas están circulando el pastel",
+      "dialect": null
+    }
+  ],
+  "uuid": "cfe0d482-afba-4b98-af90-0ae90c4f78d2"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "kʼoxol (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "zancudo, plaga",
+  "definitionDialect": "",
+  "additional_text": "nla cfr ajtuutzʼ, ʼus (1a); ajbʼox kʼoxol, ajkän kʼoxol, ajsäk kʼoxol, ajyaʼax kʼoxol, ajʼal-kʼoxol, al-kʼoxol, bʼox kʼoxol, ixʼal-kʼoxol, kän kʼoxol, säk koxol, yaʼax kʼoxol",
+  "examples": [
+    {
+      "example_maya": "t-u-men jach yaabʼ kʼoxol",
+      "example_spa": "porque hay tantos zancudos (199153)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tuʼux k-im-bel ti wen-el-ej jach yan kʼoxol",
+      "example_spa": "Donde voy a dormir hay muchos zancudos (197912/315)",
+      "dialect": null
+    }
+  ],
+  "uuid": "8a79d485-dabf-40aa-8ca1-db47ce07cfe4"
+}

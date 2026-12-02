@@ -1,0 +1,19 @@
+{
+  "entryWord": "tʼujuʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "toserlo con garraspera",
+  "definitionDialect": "general",
+  "additional_text": "vt",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tʼujuʼ-t-ik aʼ seʼen-ej",
+      "example_spa": "Está tosiendo por el catarro",
+      "dialect": null
+    }
+  ],
+  "uuid": "9e4ef42e-37c5-4f77-8c9d-36ab73526bc3"
+}

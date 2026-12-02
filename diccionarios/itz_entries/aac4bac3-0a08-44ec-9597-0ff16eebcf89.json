@@ -1,0 +1,19 @@
+{
+  "entryWord": "chʼinaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tirado (a mano)",
+  "definitionDialect": "",
+  "additional_text": "part1",
+  "examples": [
+    {
+      "example_maya": "Aʼ put-ej chʼin-aʼan t-u-mum-il mentäk-ej tuʼ-aj-ij",
+      "example_spa": "La papaya fue tirada cuando estaba tierna, por eso se pudrió",
+      "dialect": null
+    }
+  ],
+  "uuid": "aac4bac3-0a08-44ec-9597-0ff16eebcf89"
+}

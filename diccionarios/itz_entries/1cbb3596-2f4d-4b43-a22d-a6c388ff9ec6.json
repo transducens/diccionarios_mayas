@@ -1,0 +1,29 @@
+{
+  "entryWord": "äkkuntik (2)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hacerlo de frente",
+  "definitionDialect": "",
+  "additional_text": "caus2 Oclusivo glotal firme con primera y segunda persona rz ÄK (3) cfr ukkintik; äk-taankuntik",
+  "examples": [
+    {
+      "example_maya": "Tan-uy-äk-kun-t-ik u-chaw-ak-il u-taan-il uy-otoch",
+      "example_spa": "Está componiendo lo largo del frente de su casa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Äk-kun-t-ej ten!",
+      "example_spa": "¡Ponemelo de frente!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-in-ʼäk-kun-t-ik u-taan inw-otoch",
+      "example_spa": "Estoy buscándole el frente de mi casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "1cbb3596-2f4d-4b43-a22d-a6c388ff9ec6"
+}

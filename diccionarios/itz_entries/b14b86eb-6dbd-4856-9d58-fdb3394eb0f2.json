@@ -1,0 +1,19 @@
+{
+  "entryWord": "päjkuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "agriarlo",
+  "definitionDialect": "",
+  "additional_text": "caus2",
+  "examples": [
+    {
+      "example_maya": "Tan-u-päj-kun-t-ik u-jan-al et-el limoon",
+      "example_spa": "Está agriándo su comida con limón",
+      "dialect": null
+    }
+  ],
+  "uuid": "b14b86eb-6dbd-4856-9d58-fdb3394eb0f2"
+}

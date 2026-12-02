@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼetik uyax-kʼinil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hacer tiempo seco (de un período temporal)",
+  "definitionDialect": "general",
+  "additional_text": "frvt (vt cptn3a[adj & N]) rcs YAX (1), KʼIN (1) cfr yax-kʼinil",
+  "examples": [
+    {
+      "example_maya": "ʼagoostoj-ej jach t-u-bʼe-t-aj u-yax=kʼin-il",
+      "example_spa": "Agosto hizo mucho verano",
+      "dialect": null
+    }
+  ],
+  "uuid": "b9eff089-65c4-45db-a3df-7c07d44ad749"
+}

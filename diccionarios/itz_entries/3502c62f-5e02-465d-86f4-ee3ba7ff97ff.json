@@ -1,0 +1,24 @@
+{
+  "entryWord": "tʼuchaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "acurrucado, atuchado",
+  "definitionDialect": "general",
+  "additional_text": "part1 (19927/1633s) (19927/2353)",
+  "examples": [
+    {
+      "example_maya": "tʼuch-aʼan moch-aʼan u-kʼabʼ i uy-ok",
+      "example_spa": "atuchado con las manos y canillas encogidas",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-laakʼ paal tʼuch-aʼan pach aʼ kʼan=cheʼ-ej",
+      "example_spa": "El otro niño está atuchado atrás del asiento",
+      "dialect": null
+    }
+  ],
+  "uuid": "3502c62f-5e02-465d-86f4-ee3ba7ff97ff"
+}

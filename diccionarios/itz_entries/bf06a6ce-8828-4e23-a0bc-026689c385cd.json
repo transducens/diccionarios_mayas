@@ -1,0 +1,19 @@
+{
+  "entryWord": "woltal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "redondearse, ponerse redondo",
+  "definitionDialect": "",
+  "additional_text": "vp (19932/877) cfr wolbʼaj, wolistal, woloktal, wolol",
+  "examples": [
+    {
+      "example_maya": "In-kʼaʼt-ij kaʼ wol-ak",
+      "example_spa": "Quiero que se ponga redondo",
+      "dialect": null
+    }
+  ],
+  "uuid": "bf06a6ce-8828-4e23-a0bc-026689c385cd"
+}

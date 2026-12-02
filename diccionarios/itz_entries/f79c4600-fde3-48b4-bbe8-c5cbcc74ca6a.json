@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼäkʼsaj-kitam",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cazar coche de monte",
+  "definitionDialect": "general",
+  "additional_text": "cptvact (vact & n1) (19804/632b) (19802/3031) bʼäkʼsaj-kitam > bʼäkʼsäj-kitam (op) rz BʼÄKʼ (1) cfr bʼäkʼsaj (a)",
+  "examples": [
+    {
+      "example_maya": "bʼäkʼ-s-aj=kitam-n-aj-ij",
+      "example_spa": "fue cazador de coche de monte",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-bʼäkʼ-s-aj=kitam",
+      "example_spa": "Está cazando coche de monte",
+      "dialect": null
+    }
+  ],
+  "uuid": "f79c4600-fde3-48b4-bbe8-c5cbcc74ca6a"
+}

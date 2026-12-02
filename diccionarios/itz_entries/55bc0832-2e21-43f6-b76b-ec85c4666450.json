@@ -1,0 +1,24 @@
+{
+  "entryWord": "tzʼik ukʼabʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "dar la mano",
+  "definitionDialect": "Spanish",
+  "additional_text": "frvt (vtr nlb) rcs TZʼAJ (1), KʼABʼ (2) cfr tzʼik (2), tzʼik ukʼäʼ",
+  "examples": [
+    {
+      "example_maya": "Tzʼaj a-kʼabʼ!",
+      "example_spa": "¡Da la mano!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-tzʼik u-kʼabʼ",
+      "example_spa": "Está dando la mano",
+      "dialect": null
+    }
+  ],
+  "uuid": "55bc0832-2e21-43f6-b76b-ec85c4666450"
+}

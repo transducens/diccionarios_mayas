@@ -1,0 +1,19 @@
+{
+  "entryWord": "alkaʼ jaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "corriente de agua",
+  "definitionDialect": "Español",
+  "additional_text": "frnposd (nval of n1) rz JAʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Jach chich uy-alkaʼ jaʼ",
+      "example_spa": "Muy fuerte es la corriente de agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "d7edf80f-9bd4-4470-8d61-d24562020df2"
+}

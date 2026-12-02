@@ -1,0 +1,19 @@
+{
+  "entryWord": "jächik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "prenderlo (fósforo)",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr ʼvr sin kächik, kirichtik, tʼächik",
+  "examples": [
+    {
+      "example_maya": "Jäch-äʼ aʼkʼaak-ej",
+      "example_spa": "¡Prende el fósforo!",
+      "dialect": null
+    }
+  ],
+  "uuid": "011d60ac-63ff-47e5-a3e7-5de237f06aa0"
+}

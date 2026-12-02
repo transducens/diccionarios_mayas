@@ -1,0 +1,19 @@
+{
+  "entryWord": "konik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "venderse",
+  "definitionDialect": "es",
+  "additional_text": "vr",
+  "examples": [
+    {
+      "example_maya": "T-u-kon-aj u-baj",
+      "example_spa": "Se vendió",
+      "dialect": null
+    }
+  ],
+  "uuid": "dd01ae3b-1905-4936-ac3a-f47590165c88"
+}

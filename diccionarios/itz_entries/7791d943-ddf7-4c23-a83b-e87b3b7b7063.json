@@ -1,0 +1,29 @@
+{
+  "entryWord": "meesaj (la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mesa",
+  "definitionDialect": "",
+  "additional_text": "nla (199123180-81) (199123316) (199123364-67) cfr kajonil meesaj",
+  "examples": [
+    {
+      "example_maya": "K-u-mäch-ik-ej, k-u-bʼen-s-ik ti meesaj",
+      "example_spa": "Lo agarra, lo lleva a la mesa",
+      "dialect": null
+    },
+    {
+      "example_maya": "chen puuro(j) kibʼ-i(ʼij) yan t-aʼ meesaj",
+      "example_spa": "sólo pura cera está en la mesa",
+      "dialect": null
+    },
+    {
+      "example_maya": "I ʼaasta(j) u-joʼm-ol u-men-bʼ-el aʼ miisa(j) laʼ mak-ooʼ k-u-man-äl, uy-utzʼ-in-t-ooʼ aʼ kalabʼeera(j) ʼaanimas yan t-aʼ meesaj-ej",
+      "example_spa": "Y hasta que se termina de hacer la misa, la gente pasan a besar la calavera de ánimas que está en la mesa",
+      "dialect": null
+    }
+  ],
+  "uuid": "7791d943-ddf7-4c23-a83b-e87b3b7b7063"
+}

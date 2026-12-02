@@ -1,0 +1,24 @@
+{
+  "entryWord": "jeenyoj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "genio, carácter",
+  "definitionDialect": "Spanish",
+  "additional_text": "nla",
+  "examples": [
+    {
+      "example_maya": "Maloʼ u-jeenyoj",
+      "example_spa": "Es de buen caracter",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kʼas u-jeenyoj",
+      "example_spa": "Es de mal carácter",
+      "dialect": null
+    }
+  ],
+  "uuid": "5646475c-82ac-4ca8-850d-3601ad3d405c"
+}

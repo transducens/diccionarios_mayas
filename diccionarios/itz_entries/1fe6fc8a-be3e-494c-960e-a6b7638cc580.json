@@ -1,0 +1,39 @@
+{
+  "entryWord": "seʼes (la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pedacito, migaja, aserrín, picapica, chispa",
+  "definitionDialect": "",
+  "additional_text": "nla cfr seʼepʼ (a), tzeel (1a) sin xeʼex (1a)",
+  "examples": [
+    {
+      "example_maya": "u-seʼes juʼum",
+      "example_spa": "pedacito de papel",
+      "dialect": null
+    },
+    {
+      "example_maya": "aʼ seʼes-ej",
+      "example_spa": "el aserrín",
+      "dialect": null
+    },
+    {
+      "example_maya": "porkej lubʼ-een leʼ=leʼ=kal ich-il tulakal u-seʼes aʼ cheʼ-ooʼ",
+      "example_spa": "porque caí de cabeza dentro de todas las astillitas de los palos (19911095-96)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-siitʼ u-seʼes kʼaakʼ",
+      "example_spa": "Está brincando la chispa del fuego",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ seʼes tʼäbʼ-aʼan-ej t-u-chuj aj-een",
+      "example_spa": "La chispa prendida me quemó",
+      "dialect": null
+    }
+  ],
+  "uuid": "1fe6fc8a-be3e-494c-960e-a6b7638cc580"
+}

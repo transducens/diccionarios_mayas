@@ -1,0 +1,24 @@
+{
+  "entryWord": "tupik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "apagarlo, borrarlo, extinguirlo, tacharlo",
+  "definitionDialect": "Español",
+  "additional_text": "vtr rz TUP (2) cfr tupkʼesik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tup-ik u-tzʼiibʼ-aʼan-il aʼ juʼum-ej",
+      "example_spa": "Está borrando lo escrito del papel",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-joʼom-ol aʼ paay=chiʼ-ej k-u-tup-ik-00ʼ",
+      "example_spa": "Después del rezo la apagan (199123312-13)",
+      "dialect": null
+    }
+  ],
+  "uuid": "fc13f210-9079-4143-965d-b527a79c32f1"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "xeʼxeetʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "en muchos pedazos, quebrado en muchos pedazos",
+  "definitionDialect": "Spanish",
+  "additional_text": "adj4f rz XETʼ (1)",
+  "examples": [
+    {
+      "example_maya": "U-pach aʼ kʼaʼas=chiʼ-ej jach xeʼ-xeetʼ",
+      "example_spa": "La cáscara de la fruta está en muchos pedazos",
+      "dialect": null
+    }
+  ],
+  "uuid": "0e9161be-fa44-4693-bf8c-bdeb5f2ab1da"
+}

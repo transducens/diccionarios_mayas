@@ -1,0 +1,19 @@
+{
+  "entryWord": "tulaakʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ajeno, de otro",
+  "definitionDialect": "general",
+  "additional_text": "prep (prep-3A-n1) rcs TIʼ (2), LAAKʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Aʼ bʼaat-ej t-u-laakʼ mak Maʼ in-tiʼ-aʼal-iʼij",
+      "example_spa": "La hacha es de otra persona No es mía",
+      "dialect": null
+    }
+  ],
+  "uuid": "2c3cd99e-3bc6-4cc2-a5e2-a1cd83a99630"
+}

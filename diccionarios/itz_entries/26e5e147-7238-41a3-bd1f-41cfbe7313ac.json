@@ -1,0 +1,19 @@
+{
+  "entryWord": "sokol",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "apretarse",
+  "definitionDialect": "Español",
+  "additional_text": "vi ʼvi(celer)",
+  "examples": [
+    {
+      "example_maya": "Aʼ moʼok-ej maʼ pat-al u-wachʼ-äl Ya sok-ij",
+      "example_spa": "El nudo no puede soltarse Ya se apretó",
+      "dialect": null
+    }
+  ],
+  "uuid": "26e5e147-7238-41a3-bd1f-41cfbe7313ac"
+}

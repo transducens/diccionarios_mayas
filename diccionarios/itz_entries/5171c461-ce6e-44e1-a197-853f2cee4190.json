@@ -1,0 +1,39 @@
+{
+  "entryWord": "wabʼin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "enfático, pues, como, qué",
+  "definitionDialect": "Spanish",
+  "additional_text": "excl (1a)",
+  "examples": [
+    {
+      "example_maya": "Yutzil wabʼin aʼ kʼew-el-ej!",
+      "example_spa": "¡Qué bonito está el cuero! (199113100)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach yutzil wabʼin ix-chʼup-ej",
+      "example_spa": "Muy bonita está la mujer (197910/ 215)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Utz wabʼin jun=pʼe tzʼon",
+      "example_spa": "¡Qué buena está una escopeta! (197911/2919)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼin-een t-u-chiʼ aʼ kʼaʼ-naabʼ-ej i yutzil wabʼin u-jaʼ-il",
+      "example_spa": "Fui a la orilla del mar y que bonita es su agua (197912/1812)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan wabʼin käy ti jaʼ!",
+      "example_spa": "¡Cómo hay peces en el agua! (19804/638)",
+      "dialect": null
+    }
+  ],
+  "uuid": "5171c461-ce6e-44e1-a197-853f2cee4190"
+}

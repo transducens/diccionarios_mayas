@@ -1,0 +1,19 @@
+{
+  "entryWord": "yax semaanajil mes",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "la primera semana del mes",
+  "definitionDialect": "es",
+  "additional_text": "frnposd (frn3a[adj n1] of n1) rz SEMAANAJ (1)",
+  "examples": [
+    {
+      "example_maya": "Yan-oʼon t-u-yax semaanaj-il mes",
+      "example_spa": "Estamos en la primera semana del mes",
+      "dialect": null
+    }
+  ],
+  "uuid": "5d41dee5-06a7-4fc4-bcd3-f4f8d14459e5"
+}

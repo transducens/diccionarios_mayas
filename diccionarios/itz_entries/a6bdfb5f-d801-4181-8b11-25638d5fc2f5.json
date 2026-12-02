@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzäjbʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "frito",
+  "definitionDialect": "",
+  "additional_text": "part2",
+  "examples": [
+    {
+      "example_maya": "Aʼ jum=pʼeel jeʼ-laj in-kaʼaj in-jan-t-ej tzäj-bʼil",
+      "example_spa": "Este uno voy a comerlo frito (19805/272)",
+      "dialect": null
+    }
+  ],
+  "uuid": "a6bdfb5f-d801-4181-8b11-25638d5fc2f5"
+}

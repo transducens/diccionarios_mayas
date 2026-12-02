@@ -1,0 +1,19 @@
+{
+  "entryWord": "jal-luʼumil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tierra excavada",
+  "definitionDialect": "",
+  "additional_text": "cptnva3c (N & n1) rcs JAAL (2), LUUM (1) cfr jaal (2a)",
+  "examples": [
+    {
+      "example_maya": "U-jal=luʼum-il aʼ winik-ej ok-ol-bʼ-ij",
+      "example_spa": "La tierra excavada por el hombre la robaron",
+      "dialect": null
+    }
+  ],
+  "uuid": "66eb3f7e-f915-412e-aad1-22404dba516c"
+}

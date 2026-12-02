@@ -1,0 +1,29 @@
+{
+  "entryWord": "inw- (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mi",
+  "definitionDialect": "general",
+  "additional_text": "1SGA (pos) in- > inw- / _V cfr in- (1a)",
+  "examples": [
+    {
+      "example_maya": "u-taan inw-otoch",
+      "example_spa": "el frente de mi casa (19927/2214)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jokʼ-ij u-kʼaʼ-il inw-ich",
+      "example_spa": "Salió el líquido de (adentro de) mi ojo (19932/15)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kun-aj-ij t-inw-äk-n-al",
+      "example_spa": "Se quedó conmigo (19927/226)",
+      "dialect": null
+    }
+  ],
+  "uuid": "8ac25edb-d2f0-4dbd-b1d2-0d69960ecd33"
+}

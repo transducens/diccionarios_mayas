@@ -1,0 +1,19 @@
+{
+  "entryWord": "näk (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "topar, arrimar",
+  "definitionDialect": "Spanish",
+  "additional_text": "ap cfr ajnäk, ixnäk, nak (2a)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-näk aʼ chem-ej",
+      "example_spa": "La canoa está topando",
+      "dialect": null
+    }
+  ],
+  "uuid": "c585250c-431f-4727-b314-409eb815f860"
+}

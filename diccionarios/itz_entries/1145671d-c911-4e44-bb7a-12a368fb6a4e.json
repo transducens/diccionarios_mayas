@@ -1,0 +1,34 @@
+{
+  "entryWord": "xächik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "oponerse",
+  "definitionDialect": "es",
+  "additional_text": "vr Sólo usado en reflexivo",
+  "examples": [
+    {
+      "example_maya": "K-in-xäch-ik im-bʼaj",
+      "example_spa": "Estoy opuesto",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-in-xäch-ik im-bʼaj ke maʼ t-im-bʼel",
+      "example_spa": "Me opongo a que no voy a ir",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-in-xäch-ik im-bʼaj kaʼ meyaj-n-ak-ech",
+      "example_spa": "Yo me opongo para que tú trabajes",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-in-xäch-ik im-bʼaj ke maʼ a-meyaj",
+      "example_spa": "Me opongo (a ellos) que tú no trabajes",
+      "dialect": null
+    }
+  ],
+  "uuid": "1145671d-c911-4e44-bb7a-12a368fb6a4e"
+}

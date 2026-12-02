@@ -1,0 +1,19 @@
+{
+  "entryWord": "kal uyok",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "su tobillo",
+  "definitionDialect": "es",
+  "additional_text": "frnposd (n1b of n1b) (19927/2236) rcs KAL (1), OK (4) cfr kal ok",
+  "examples": [
+    {
+      "example_maya": "T-u-kal uy-ok täkʼ-aʼan u-tzʼak-il",
+      "example_spa": "En su tobillo está pegado su medicina",
+      "dialect": "itz"
+    }
+  ],
+  "uuid": "19dd5e2c-8235-4182-842f-88e9201620fd"
+}

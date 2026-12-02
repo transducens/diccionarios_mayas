@@ -1,0 +1,19 @@
+{
+  "entryWord": "meetzʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "lamerlo",
+  "definitionDialect": "",
+  "additional_text": "vt Vocal puede acortarse en formas con la base transitiva var metzʼtik sin leetz tik",
+  "examples": [
+    {
+      "example_maya": "Aʼ pekʼ-ej tan-u-meetzʼ-t-ik uy-ich aʼ paal-ej",
+      "example_spa": "El perro está lamiendo la cara del niño",
+      "dialect": null
+    }
+  ],
+  "uuid": "70cc4da2-4f14-4124-8cc1-f1b16bfab516"
+}

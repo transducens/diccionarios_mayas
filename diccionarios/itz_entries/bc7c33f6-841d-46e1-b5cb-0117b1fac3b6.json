@@ -1,0 +1,19 @@
+{
+  "entryWord": "chul (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "caída (de agua), corriente",
+  "definitionDialect": "es",
+  "additional_text": "nva4 cfr chuul (1a), chulbʼaj (b)",
+  "examples": [
+    {
+      "example_maya": "Kʼaʼam u-jum u-chul aʼ jaʼ-ej",
+      "example_spa": "Recio es el sonido de la corriente de agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "bc7c33f6-841d-46e1-b5cb-0117b1fac3b6"
+}

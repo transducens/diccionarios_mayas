@@ -1,0 +1,34 @@
+{
+  "entryWord": "jutzʼik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "acercarlo, arrimarlo, ponerlos juntos (ej, palos en el fuego)",
+  "definitionDialect": "general",
+  "additional_text": "vtr cfr jutzkʼesik",
+  "examples": [
+    {
+      "example_maya": "Jutzʼ-uʼ ten aʼ cheʼ-ej!",
+      "example_spa": "¡Arrímame el palo!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jutzʼ-uʼ aʼ kʼaakʼ-ej!",
+      "example_spa": "¡Meté los palos más para adentro del fuego!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jutz-uʼ pach naj!",
+      "example_spa": "¡Arrímalo atrás de la casa!",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kaʼaj in-jutzʼ-uʼ tech y-okʼ a-mäch-ik",
+      "example_spa": "Voy a arrimartelo para que lo agarrés",
+      "dialect": null
+    }
+  ],
+  "uuid": "5b649e15-9858-4084-ba3f-c9c74c1af507"
+}

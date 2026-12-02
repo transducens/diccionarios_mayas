@@ -1,0 +1,29 @@
+{
+  "entryWord": "jelinbil (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sustituido",
+  "definitionDialect": "",
+  "additional_text": "part2 rz JEL (1)",
+  "examples": [
+    {
+      "example_maya": "Bin-ij jel-in-bil",
+      "example_spa": "Fue sustituido, fueron a sustituirlo",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-ten-ej jel-in-bil-en",
+      "example_spa": "Yo fui relevado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bin-een jel-in-bil",
+      "example_spa": "Fui relevado, sustituido",
+      "dialect": null
+    }
+  ],
+  "uuid": "58860955-db34-44ec-817e-4f1604edf3ea"
+}

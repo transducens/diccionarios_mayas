@@ -1,0 +1,24 @@
+{
+  "entryWord": "kʼakʼaʼat",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rayado",
+  "definitionDialect": "es",
+  "additional_text": "adj (redup) rz KʼAʼAT (1) cfr ajkʼakʼaʼat-kʼabʼ koj",
+  "examples": [
+    {
+      "example_maya": "Kʼaʼ-kʼaʼat aʼ juʼum-ej",
+      "example_spa": "El papel es rayado",
+      "dialect": "itza"
+    },
+    {
+      "example_maya": "Kʼaʼ-kʼaʼat u-pach aʼ sandiiyajej",
+      "example_spa": "Rayada es la cáscara de la sandía",
+      "dialect": "itza"
+    }
+  ],
+  "uuid": "ead428e6-9e13-4580-b33c-6933f3dcc45f"
+}

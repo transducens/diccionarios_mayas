@@ -1,0 +1,19 @@
+{
+  "entryWord": "pʼotol",
+  "entryWordDialect": "itza",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "brotar",
+  "definitionDialect": "es",
+  "additional_text": "vi, vir rz PʼOT (1) cfr pʼotbʼaj, pʼotkʼajal",
+  "examples": [
+    {
+      "example_maya": "Tan-u-pʼot-ol jaʼ",
+      "example_spa": "Está brotando agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "d7268bee-ae6d-4937-ab22-35df94d6bd3a"
+}

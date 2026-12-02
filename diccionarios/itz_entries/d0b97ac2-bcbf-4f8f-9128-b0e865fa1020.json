@@ -1,0 +1,39 @@
+{
+  "entryWord": "bʼoon",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "¿cuánto?, ¿cuántos?",
+  "definitionDialect": "",
+  "additional_text": "(2a) inter (cuant)",
+  "examples": [
+    {
+      "example_maya": "Bʼoon winik-oo?",
+      "example_spa": "¿Cuántos hombres?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼoon yan a-bʼoʼ-t-ik?",
+      "example_spa": "¿Cuánto tienes que pagar?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼoon t-a-bʼoʼ-t-aj y-okʼ aʼ tzimin-ej?",
+      "example_spa": "¿Cuánto pagaste por la bestia?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼoon-eʼex?",
+      "example_spa": "¿Cuántos son ustedes?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼoon baʼax-tak t-a-ta-s-aj?",
+      "example_spa": "¿Cuántas cosas trajiste?",
+      "dialect": null
+    }
+  ],
+  "uuid": "d0b97ac2-bcbf-4f8f-9128-b0e865fa1020"
+}

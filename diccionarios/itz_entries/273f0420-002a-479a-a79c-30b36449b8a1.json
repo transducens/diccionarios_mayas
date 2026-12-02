@@ -1,0 +1,44 @@
+{
+  "entryWord": "jol (2b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hoyo, puerta, pozo, abertura, agujero, cueva",
+  "definitionDialect": "es",
+  "additional_text": "nla, nva4 (19911566-68) cfr ajkänan-jol-naj, bʼetik jol, jol-naj, men-jol, noj jol, päkaalil ujol naj",
+  "examples": [
+    {
+      "example_maya": "noj jol tul et-el jaʼ",
+      "example_spa": "gran pozo lleno de agua",
+      "dialect": null
+    },
+    {
+      "example_maya": "jol tuux k-u-jok-ol butz",
+      "example_spa": "chimenea (hoyo donde sale humo)",
+      "dialect": null
+    },
+    {
+      "example_maya": "jol tuux k-u-jok-ol jaʼ",
+      "example_spa": "pozo (hoyo donde sale agua)",
+      "dialect": null
+    },
+    {
+      "example_maya": "t-u-jol riiyoj",
+      "example_spa": "a la boca del río",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jebʼ-eʼ u-jol aʼ kum-ej",
+      "example_spa": "Abra la boca de la olla",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ ʼaktun-ej sas-il u-jol, chik-aan kooch ich-il",
+      "example_spa": "La cueva, está clara su entrada, se ve ancho adentro",
+      "dialect": null
+    }
+  ],
+  "uuid": "273f0420-002a-479a-a79c-30b36449b8a1"
+}

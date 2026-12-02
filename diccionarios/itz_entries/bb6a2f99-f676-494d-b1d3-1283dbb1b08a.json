@@ -1,0 +1,24 @@
+{
+  "entryWord": "nuup (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "uno de un par, compañero (de objetos)",
+  "definitionDialect": "",
+  "additional_text": "nla",
+  "examples": [
+    {
+      "example_maya": "Tuʼux yan u-nuup in-xanaʼ?",
+      "example_spa": "¿Dónde está el compañero de mi zapato?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tuʼux yan u-nuup in meedʼias?",
+      "example_spa": "¿Dónde está el compañero de mi calcetín?",
+      "dialect": null
+    }
+  ],
+  "uuid": "bb6a2f99-f676-494d-b1d3-1283dbb1b08a"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "jokʼol (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "salida",
+  "definitionDialect": "",
+  "additional_text": "nva2b, nvi (19933/271)",
+  "examples": [
+    {
+      "example_maya": "u-jok-ol aj-Josej-ej",
+      "example_spa": "la salida de José",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-inw-il-ik a-jokʼ-ol, känän-t(-ej) a-bʼaj",
+      "example_spa": "Estoy mirando tu salida, cuídate",
+      "dialect": null
+    }
+  ],
+  "uuid": "515a056a-2bc2-462f-9d10-dee7fef234f9"
+}

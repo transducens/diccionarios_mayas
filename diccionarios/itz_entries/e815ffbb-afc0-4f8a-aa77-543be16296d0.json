@@ -1,0 +1,29 @@
+{
+  "entryWord": "piix (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rodilla",
+  "definitionDialect": "",
+  "additional_text": "nla (199159) (19927/16330) cfr joʼol piix, joʼol upiix, moʼok piix, moʼok upiix, pol piix, pol upiix, waatzʼ ok, xon-piix",
+  "examples": [
+    {
+      "example_maya": "K-u-kʼoch-ol aʼ lukʼ tak t-u-joʼol u-piix mak-ej",
+      "example_spa": "El lodo llega hasta la rodilla de uno",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼot-ij im-piix",
+      "example_spa": "Se golpeó mi rodilla",
+      "dialect": null
+    },
+    {
+      "example_maya": "xon-aʼan et-el jun=pʼeel u-piix",
+      "example_spa": "hincado en una rodilla",
+      "dialect": null
+    }
+  ],
+  "uuid": "e815ffbb-afc0-4f8a-aa77-543be16296d0"
+}

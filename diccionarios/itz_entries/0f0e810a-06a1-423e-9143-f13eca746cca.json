@@ -1,0 +1,19 @@
+{
+  "entryWord": "pʼook jitʼaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sombrero tejido",
+  "definitionDialect": "general",
+  "additional_text": "frnla (nla part1) rz JIT (1)",
+  "examples": [
+    {
+      "example_maya": "Yan im-pʼook jitʼ-aʼan",
+      "example_spa": "Tengo mi sombrero tejido",
+      "dialect": null
+    }
+  ],
+  "uuid": "0f0e810a-06a1-423e-9143-f13eca746cca"
+}

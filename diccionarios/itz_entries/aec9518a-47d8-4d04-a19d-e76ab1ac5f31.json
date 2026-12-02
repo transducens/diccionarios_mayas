@@ -1,0 +1,24 @@
+{
+  "entryWord": "niʼ (la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "nariz, pico, punta, cabo, trompa, hocico",
+  "definitionDialect": "es",
+  "additional_text": "nla",
+  "examples": [
+    {
+      "example_maya": "u-niʼ puutzʼ",
+      "example_spa": "la punta de la aguja",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼan u-niʼ",
+      "example_spa": "No tiene punta",
+      "dialect": null
+    }
+  ],
+  "uuid": "aec9518a-47d8-4d04-a19d-e76ab1ac5f31"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "mumkintik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ponerlo tierno",
+  "definitionDialect": "general",
+  "additional_text": "caus 1 Forma rara",
+  "examples": [
+    {
+      "example_maya": "Aʼ sen=kech xiʼmal-ej tan-u-mum-kin-t-ik u-taan inw-ok",
+      "example_spa": "De tanto caminar está poniendose tierno la planta de mis pies",
+      "dialect": null
+    }
+  ],
+  "uuid": "74cef073-89a0-4500-a480-ab0a0a1c4dc4"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "tuʼuch (1a)",
+  "entryWordDialect": "itza",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "nudo",
+  "definitionDialect": "es",
+  "additional_text": "nla",
+  "examples": [
+    {
+      "example_maya": "U-tuʼuch aʼ cheʼ-ej jach noj-och",
+      "example_spa": "El nudo del palo es muy grande",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tuʼux yan u-tuʼuch-ej k-u-waʼ-tal-ooʼ t-u-sak aʼ kʼin-ej",
+      "example_spa": "Donde está su nudo, se paran en la claridad del sol (199123238-40)",
+      "dialect": null
+    }
+  ],
+  "uuid": "7a8e296c-2ea4-4fc7-8ef8-f19d1d5d446c"
+}

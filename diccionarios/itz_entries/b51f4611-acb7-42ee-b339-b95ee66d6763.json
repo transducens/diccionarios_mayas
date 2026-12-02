@@ -1,0 +1,24 @@
+{
+  "entryWord": "-ilik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "siempre, de costumbre",
+  "definitionDialect": "es",
+  "additional_text": "(2) adv var -iliʼ (2) cfr bʼaayloʼilik",
+  "examples": [
+    {
+      "example_maya": "Bʼaay-loʼ käj-l-aj-aʼan-ilik-en",
+      "example_spa": "Así he vivido siempre",
+      "dialect": "itza'"
+    },
+    {
+      "example_maya": "Bʼaay-loʼ käj-l-aj-aʼan-ilik-en et-el in-ʼotzil-il",
+      "example_spa": "Así he vivido con mi pobreza",
+      "dialect": "itza'"
+    }
+  ],
+  "uuid": "b51f4611-acb7-42ee-b339-b95ee66d6763"
+}

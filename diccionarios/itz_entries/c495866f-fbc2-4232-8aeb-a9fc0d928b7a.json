@@ -1,0 +1,24 @@
+{
+  "entryWord": "lukʼ (2b)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sucio, desaseado",
+  "definitionDialect": "Spanish",
+  "additional_text": "radj cfr luʼlukʼ; lukʼ-lukʼ, maʼ lukʼ",
+  "examples": [
+    {
+      "example_maya": "Ix-chʼup-ej jach lukʼ u-nokʼ",
+      "example_spa": "La mujer, tiene muy sucio su ropa",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kʼaan-ej lukʼ",
+      "example_spa": "Mi hamaca está sucia (19932/162)",
+      "dialect": null
+    }
+  ],
+  "uuid": "c495866f-fbc2-4232-8aeb-a9fc0d928b7a"
+}

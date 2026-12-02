@@ -1,0 +1,19 @@
+{
+  "entryWord": "tan-xeelil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "a otro lado, opuesto",
+  "definitionDialect": "Español",
+  "additional_text": "cptadj4a, cptadv (N & X) (19911440-41) rcs TAAN (3), -XEEL (1) var tan-xelil",
+  "examples": [
+    {
+      "example_maya": "in-ten-ej k-inw-ok-ol t-aʼ chʼeʼem-ej i k-in-jokʼ-ol tan=xeel-il",
+      "example_spa": "yo entro en la cueva y salgo por el otro lado",
+      "dialect": null
+    }
+  ],
+  "uuid": "aa0dcdf5-52f0-4b7f-9416-be45bb6dcc64"
+}

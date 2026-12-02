@@ -1,0 +1,19 @@
+{
+  "entryWord": "kabʼil kaanyaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "miel de caña",
+  "definitionDialect": "es",
+  "additional_text": "frnposd (n3a n1) rz KABʼ (1)",
+  "examples": [
+    {
+      "example_maya": "U-kabʼ-il kaanyaj jach kiʼ",
+      "example_spa": "La miel de caña es muy sabrosa",
+      "dialect": "itz"
+    }
+  ],
+  "uuid": "98893bdf-444b-4578-be35-d66ffd7df677"
+}

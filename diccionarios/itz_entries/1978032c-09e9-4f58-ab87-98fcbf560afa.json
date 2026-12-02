@@ -1,0 +1,54 @@
+{
+  "entryWord": "tzeel (2)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "lado, costado, rincón, lado del cuerpo",
+  "definitionDialect": "es",
+  "additional_text": "n7, nva4 (199124408) (1992185-87) rz TZEL (1) cfr tutzeel, xaax (1a)",
+  "examples": [
+    {
+      "example_maya": "Tzʼaj t-u-tzeel aʼ naj-ej!",
+      "example_spa": "¡Pónlo al lado de la casa!",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-tzeel yan",
+      "example_spa": "Está en su lado",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-tzeel aw-otoch",
+      "example_spa": "el rincón de tu casa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tzʼaj ten u-tzeel aw-otoch t(iʼij)-inw-en-el",
+      "example_spa": "Dame un ladito de tu casa para dormir",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kʼaʼt-ij aʼ tzeel tuʼux yan aʼ chʼiichʼ-ej",
+      "example_spa": "Quiero el lado donde está el pájaro",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ten k-inw-il-ik aʼ mejen kol-ooʼ t-u-tzeel aʼ bʼej-ej yutzil",
+      "example_spa": "Yo miro las milpitas al lado del camino bonitas",
+      "dialect": null
+    },
+    {
+      "example_maya": "ke kaʼ u-jokʼ-es jaʼ kaʼ u-chʼul-uʼ tulakal aʼ päkʼ-aal-ooʼ yan t-u-tzeel jun=kul noj naj",
+      "example_spa": "que saque agua, que moje todas las siembras que estan al lado del edificio",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼ pʼiʼix-een jach yaj in-tzeel",
+      "example_spa": "Cuando desperté me dolía mucho mi costado",
+      "dialect": null
+    }
+  ],
+  "uuid": "1978032c-09e9-4f58-ab87-98fcbf560afa"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "muuchʼbʼul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "amontonarlo",
+  "definitionDialect": "es",
+  "additional_text": "pas1",
+  "examples": [
+    {
+      "example_maya": "Aʼ sus-ej u-kʼaʼt-ij kaʼ mu(u)chʼ-bʼ-uk",
+      "example_spa": "La arena quiere que la amontonen (19927/2653b)",
+      "dialect": null
+    }
+  ],
+  "uuid": "e3898781-3e13-4433-9dbe-a74cc8fb3b68"
+}

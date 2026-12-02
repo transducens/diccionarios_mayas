@@ -1,0 +1,19 @@
+{
+  "entryWord": "ʼechʼik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "abrir piernas, desbaratarlo",
+  "definitionDialect": "",
+  "additional_text": "vtr cfr ʼechʼkesik",
+  "examples": [
+    {
+      "example_maya": "K-u-ʼechʼ-ik (uy-ok) ix-chʼup-ej",
+      "example_spa": "Abre las piernas de la mujer",
+      "dialect": null
+    }
+  ],
+  "uuid": "b9ec86f7-6174-496c-9b8c-528648508195"
+}

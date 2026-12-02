@@ -1,0 +1,19 @@
+{
+  "entryWord": "motʼ (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "encoger",
+  "definitionDialect": "",
+  "additional_text": "ap cfr ajmotʼ, ixmotʼ, mootʼ",
+  "examples": [
+    {
+      "example_maya": "Tan-u-motʼ aʼ winik-ej",
+      "example_spa": "El hombre está encogiendo (algo)",
+      "dialect": null
+    }
+  ],
+  "uuid": "ec1b42c3-8229-4d4b-b0ec-af5d7beb29ba"
+}

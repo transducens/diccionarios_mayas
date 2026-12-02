@@ -1,0 +1,19 @@
+{
+  "entryWord": "jichʼel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "nervio, gonce, tendón",
+  "definitionDialect": "Spanish",
+  "additional_text": "n4 rz JICHʼ (1) cfr jichʼ (1a) jichìl (1) sin xichel",
+  "examples": [
+    {
+      "example_maya": "U-jichʼ-el inw-ok-ej yaj et-el aʼkeʼel-ej",
+      "example_spa": "El nervio de mi pie me duele con el frío",
+      "dialect": null
+    }
+  ],
+  "uuid": "668c9e21-0908-41ab-9a66-c22be3ea6a22"
+}

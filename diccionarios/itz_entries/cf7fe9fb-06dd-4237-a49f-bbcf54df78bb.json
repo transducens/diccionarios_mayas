@@ -1,0 +1,24 @@
+{
+  "entryWord": "wakʼäl (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "erupción, tiro, explosión",
+  "definitionDialect": "",
+  "additional_text": "nvi",
+  "examples": [
+    {
+      "example_maya": "U-wakʼ-äl aʼ witz-ej yaabʼ mak t-u-kin-s-aj t-u-men el-ooʼ et-el kʼaakʼ",
+      "example_spa": "La erupción del cerro mató a mucha gente porque se quemaron con el fuego",
+      "dialect": null
+    },
+    {
+      "example_maya": "A wakʼ-äl-ej jach kaʼam-aj-ij u-jum",
+      "example_spa": "La explosión hizo un fuerte ruido, sonido",
+      "dialect": null
+    }
+  ],
+  "uuid": "cf7fe9fb-06dd-4237-a49f-bbcf54df78bb"
+}

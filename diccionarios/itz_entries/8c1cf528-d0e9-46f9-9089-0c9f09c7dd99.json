@@ -1,0 +1,24 @@
+{
+  "entryWord": "peʼpeʼet",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "por partes, desnivelado, disparejo, empelotado",
+  "definitionDialect": "",
+  "additional_text": "adj4 rz PEET (1) cfr peʼpeʼetkij",
+  "examples": [
+    {
+      "example_maya": "Peʼ-peʼet u-sipʼ-al-il in-kʼabʼ",
+      "example_spa": "Tengo varias ronchas en la mano",
+      "dialect": null
+    },
+    {
+      "example_maya": "Peʼ-peʼet u-luʼum-il ich inw-otoch",
+      "example_spa": "Está empelotado el piso de mi casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "8c1cf528-d0e9-46f9-9089-0c9f09c7dd99"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "lolochkij",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "retorcido, encorvado",
+  "definitionDialect": "",
+  "additional_text": "adj2 (19927/2642) rz LOCH (1) sin lochkʼotak",
+  "examples": [
+    {
+      "example_maya": "Jach lo-loch-kij u-bʼel aw-ok",
+      "example_spa": "Muy retorcido va tus canillas",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ cheʼ-ej maʼ kiʼ t-u-men jach lo-loch-kij",
+      "example_spa": "El palo no sirve porque está muy torcido",
+      "dialect": null
+    }
+  ],
+  "uuid": "ecd8757e-ae61-474c-92ea-4a7d3635c65e"
+}

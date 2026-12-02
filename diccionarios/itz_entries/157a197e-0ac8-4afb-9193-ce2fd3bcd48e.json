@@ -1,0 +1,29 @@
+{
+  "entryWord": "täkʼaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pegado",
+  "definitionDialect": "",
+  "additional_text": "part1 (19927/2236) (19927/2241) (19927/235) rz TÄKʼ (1)",
+  "examples": [
+    {
+      "example_maya": "T-u-kal uy-ok täkʼ-aʼan u-tzʼak-il",
+      "example_spa": "En su canilla está pegada su medicina",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ leʼ-ej täkʼ-aʼan t-u-cheʼ-il",
+      "example_spa": "La hoja está pegada al palo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ lukʼ-ej täkʼ-aʼan t-aʼ bʼäkʼ-ej",
+      "example_spa": "El lodo está pegado a la carne",
+      "dialect": null
+    }
+  ],
+  "uuid": "157a197e-0ac8-4afb-9193-ce2fd3bcd48e"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "ajmaʼ-meyaj",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "vago, uno sin trabajo",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptnadj2cib (neg & nval)",
+  "examples": [
+    {
+      "example_maya": "Aj-maʼ=meyaj tan-u-man sat-al",
+      "example_spa": "El vago anda perdido",
+      "dialect": null
+    }
+  ],
+  "uuid": "7d7adcd7-0157-4e5b-a484-bbcdb06f6606"
+}

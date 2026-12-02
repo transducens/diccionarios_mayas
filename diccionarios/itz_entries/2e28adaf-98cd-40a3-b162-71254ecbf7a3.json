@@ -1,0 +1,24 @@
+{
+  "entryWord": "pʼoxik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ampollarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr sin xäkik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-pʼox-ik u-kʼabʼ",
+      "example_spa": "Está ampollando su mano",
+      "dialect": null
+    },
+    {
+      "example_maya": "A jatzʼ-ej, t-u-pʼox-aj im-pach",
+      "example_spa": "La cuereada me ampolló la espalda (19932/835)",
+      "dialect": null
+    }
+  ],
+  "uuid": "2e28adaf-98cd-40a3-b162-71254ecbf7a3"
+}

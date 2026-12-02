@@ -1,0 +1,24 @@
+{
+  "entryWord": "chiʼchiʼkij",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "desesperado, aburrido, molestoso",
+  "definitionDialect": "es",
+  "additional_text": "adj2 (redup) rz CHIʼ (4)",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej jach chiʼ-chiʼ-kij",
+      "example_spa": "El hombre está muy desesperado, molestoso",
+      "dialect": null
+    },
+    {
+      "example_maya": "chiʼ-chiʼ-kij-ech",
+      "example_spa": "estás desesperado",
+      "dialect": null
+    }
+  ],
+  "uuid": "3cd815cc-7be6-4830-b5f6-82481cee23bd"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "kafej (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "café",
+  "definitionDialect": "es",
+  "additional_text": "nla (199123192-94) (19927/2290)",
+  "examples": [
+    {
+      "example_maya": "K-u-man-s-äbʼ-äl-ooʼ ich naj uy-uk-uʼ kafej, u-jan-t-ooʼ bʼooyoj",
+      "example_spa": "Los pasan en la casa a tomar café, a comer bollos",
+      "dialect": "itz"
+    },
+    {
+      "example_maya": "Ich aʼ jaaroj-ej yan jum=pʼe bʼoolsaj kafej",
+      "example_spa": "Adentro del pichel hay una bolsa de café",
+      "dialect": "itz"
+    }
+  ],
+  "uuid": "98bbb2b2-b502-4bf2-922b-b96ee3cd8b01"
+}

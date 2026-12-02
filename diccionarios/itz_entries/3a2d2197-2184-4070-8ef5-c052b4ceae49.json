@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼajil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "uno mismo, uno a otro",
+  "definitionDialect": "general",
+  "additional_text": "refl (n3e) De un grupo rz BʼAJ (1)",
+  "examples": [
+    {
+      "example_maya": "natzʼ t-u-bʼaj-il",
+      "example_spa": "cerca uno a otro",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ bʼaat et-el aʼ miis-ej natzʼ u-bʼaj-il-ooʼ",
+      "example_spa": "La hacha y la escoba están cerca una a la otra (19927/ 1738)",
+      "dialect": null
+    }
+  ],
+  "uuid": "3a2d2197-2184-4070-8ef5-c052b4ceae49"
+}

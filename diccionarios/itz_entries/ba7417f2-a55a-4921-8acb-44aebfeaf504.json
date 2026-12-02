@@ -1,0 +1,29 @@
+{
+  "entryWord": "kʼewel (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cuero, piel",
+  "definitionDialect": "general",
+  "additional_text": "nla (199113100) (19932/112) cfr ajmeyaj-kʼewel, ajkʼut-kʼewel",
+  "examples": [
+    {
+      "example_maya": "Aʼ-laʼ u-kʼewel aʼ keej kim-ij-ej",
+      "example_spa": "Este es el cuero del venado que murió",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yutz-il wabin aʼ kʼewel-ej!",
+      "example_spa": "¡Qué bonito es el cuero!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-kurtiir-t-ik kʼewel",
+      "example_spa": "Está curtiendo pieles",
+      "dialect": null
+    }
+  ],
+  "uuid": "ba7417f2-a55a-4921-8acb-44aebfeaf504"
+}

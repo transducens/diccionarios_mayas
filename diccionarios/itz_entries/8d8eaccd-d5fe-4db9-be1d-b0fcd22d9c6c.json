@@ -1,0 +1,24 @@
+{
+  "entryWord": "puchʼik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "golpearlo, tajarlo, machucarlo, magullarlo",
+  "definitionDialect": "",
+  "additional_text": "vtr Usando instrumento sin kʼolik",
+  "examples": [
+    {
+      "example_maya": "T-im-puchʼ-aj im-pol",
+      "example_spa": "Golpié mi cabeza",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-in-puchʼ-ik u cheʼ-il inw-otoch",
+      "example_spa": "Estoy pelando con golpes la madera de mi casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "8d8eaccd-d5fe-4db9-be1d-b0fcd22d9c6c"
+}

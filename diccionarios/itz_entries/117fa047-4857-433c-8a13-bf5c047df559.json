@@ -1,0 +1,19 @@
+{
+  "entryWord": "tʼulul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "llenarse",
+  "definitionDialect": "general",
+  "additional_text": "vi ʼvi(celer)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tʼul-ul aʼ chuj-ej",
+      "example_spa": "El tecomate está llenándose",
+      "dialect": null
+    }
+  ],
+  "uuid": "117fa047-4857-433c-8a13-bf5c047df559"
+}

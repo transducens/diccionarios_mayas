@@ -1,0 +1,29 @@
+{
+  "entryWord": "sutik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rodarlo, darle vueltas",
+  "definitionDialect": "es",
+  "additional_text": "vr cfr suʼsuʼutik ubʼaj",
+  "examples": [
+    {
+      "example_maya": "Bʼel in-kaʼaj in-sut-uʼ im-bʼaj y-okʼ-ol=kaʼ",
+      "example_spa": "Voy a rodar por el mundo",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼ t-u-sut(-aj) u-bʼaj (i) k-u-tal",
+      "example_spa": "entonces dio vuelta, y viene (199124298-99)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chen u-yaʼax-il u-nokʼ, k-u-man, tun-sut-ik u-bʼaj y-okʼ jaʼ",
+      "example_spa": "Sólo lo verde de su camisa pasaba, dando vueltas sobre el agua (1992140-42)",
+      "dialect": null
+    }
+  ],
+  "uuid": "8211b1cd-0c5a-4f76-8068-a8357ab3d015"
+}

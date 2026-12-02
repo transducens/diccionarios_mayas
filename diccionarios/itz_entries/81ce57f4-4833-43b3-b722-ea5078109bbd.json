@@ -1,0 +1,19 @@
+{
+  "entryWord": "yan jum-pʼeel jaabʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hace un año",
+  "definitionDialect": "es",
+  "additional_text": "fradv (exist num & cln n1) rz YAAN (1), JUN- (1)",
+  "examples": [
+    {
+      "example_maya": "Yan jum=pʼe jaabʼ kim-ik im-pekʼ",
+      "example_spa": "Hace un año que murió mi perro",
+      "dialect": null
+    }
+  ],
+  "uuid": "81ce57f4-4833-43b3-b722-ea5078109bbd"
+}

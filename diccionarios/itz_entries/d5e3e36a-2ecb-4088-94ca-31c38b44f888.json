@@ -1,0 +1,19 @@
+{
+  "entryWord": "kiich (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "calentar",
+  "definitionDialect": "Spanish",
+  "additional_text": "vact cfr ajkiich, ixkiich; kiich-kʼaakʼ, kiich-kʼaaktik, kiich-paal",
+  "examples": [
+    {
+      "example_maya": "Tan-u-kiich taʼ kʼaak-ej",
+      "example_spa": "Está calentándose con fuego",
+      "dialect": null
+    }
+  ],
+  "uuid": "d5e3e36a-2ecb-4088-94ca-31c38b44f888"
+}

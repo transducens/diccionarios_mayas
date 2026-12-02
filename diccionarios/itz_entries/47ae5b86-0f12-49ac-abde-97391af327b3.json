@@ -1,0 +1,29 @@
+{
+  "entryWord": "pul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tirada",
+  "definitionDialect": "",
+  "additional_text": "(1b) nva4 (19932/346) (19932/347) cfr puul (b); pul-ʼok",
+  "examples": [
+    {
+      "example_maya": "Aʼ pul-ej tan-u-bʼel seebʼ",
+      "example_spa": "La botada va rápido",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-pul u-jookʼ aʼ winik-ej, k-u-bʼel naach-il",
+      "example_spa": "El tiro del anzuelo del hombre va lejos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ pul-ej maʼ tun-bʼel naach-il",
+      "example_spa": "El tiro no va lejos",
+      "dialect": null
+    }
+  ],
+  "uuid": "47ae5b86-0f12-49ac-abde-97391af327b3"
+}

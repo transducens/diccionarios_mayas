@@ -1,0 +1,24 @@
+{
+  "entryWord": "xetʼel cheʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pedazo de palo, garrote",
+  "definitionDialect": "Spanish",
+  "additional_text": "frnposd (n5c of n1) (19932/261) rz CHEʼ (1)",
+  "examples": [
+    {
+      "example_maya": "T-u-mäch-aj u-xetʼ-el cheʼ",
+      "example_spa": "Agarró su garrote Agarró el garrote",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-xotʼ-ik u-xetʼ-el cheʼ",
+      "example_spa": "Está cortando pedazos de palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "6badb2b5-3572-45bb-956a-6791877e1839"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "chikuntik",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "acostarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "caus2 rz CHIL (1) cfr chilkuntik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-chi-kun-t-ik u-kuch",
+      "example_spa": "Está acostando su carga",
+      "dialect": null
+    }
+  ],
+  "uuid": "2a988b02-cc01-476d-bd84-4981d246c345"
+}

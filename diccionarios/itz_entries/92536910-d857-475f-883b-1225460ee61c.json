@@ -1,0 +1,34 @@
+{
+  "entryWord": "bʼa-",
+  "entryWordDialect": null,
+  "altEntryWord": "BʼA-",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "temporal partícula temporal",
+  "definitionDialect": "es",
+  "additional_text": "(2) Pt Posiblemente viene de BʼAʼ cfr bʼajeʼlaj, bʼajeʼlaʼ, bʼalaj, bʼalaʼ, bʼayoriitaj, bʼayooraj, bʼaʼlaʼ, bʼe-, bʼejeʼlaʼ, bʼelaʼ; bʼajeʼlaʼ jatzʼ-kaʼej, chen bʼajeʼlaʼ, dʼeesdʼej bʼajeʼlaʼ ff, tak bʼajeʼlaʼ (2a) TEMP",
+  "examples": [
+    {
+      "example_maya": "La(ʼa)ytiʼ tal-ij kuch-ij, bʼa-laj, maʼ tan-u-tal",
+      "example_spa": "El venía antes, ahora ya no viene (19932/2110)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kuch-ij k-im-bʼet-ik aʼ meyaj jeʼ-loʼ Bʼa-laj maʼ",
+      "example_spa": "Antes hice ese trabajo Ahora no (19932/985)",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kʼat-eech kuch-ij, bʼa-laj maʼ pat-al",
+      "example_spa": "Te quería antes, ahora ya no puedo (19932/9100)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Miiyaj u-tal bʼa-laj",
+      "example_spa": "Tal vez viene hoy (19932/108)",
+      "dialect": null
+    }
+  ],
+  "uuid": "92536910-d857-475f-883b-1225460ee61c"
+}

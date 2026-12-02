@@ -1,0 +1,24 @@
+{
+  "entryWord": "chäk-teʼ-kok",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "chaltecoc",
+  "definitionDialect": "",
+  "additional_text": "cptnla (radj & n1 & X) Caesalpiniaceae Caesalpinia velutina (Britt and Rose) Standl ap (19932/369) Árbol silvestre Se usa para hacer las teclas de marimba y para horcones, gradas rcs CHÄK (1), -TEʼ (1), -KOK (1) cfr ajchäk chäk-teʼ-kok, ajkʼän chäk-teʼ-kok",
+  "examples": [
+    {
+      "example_maya": "Aʼ chäk=teʼ=kok-ej jach maʼloʼ cheʼ",
+      "example_spa": "El chaltekok es buena madera",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ cheʼ jeʼ-laʼ chäk=teʼ=kok, u-cheʼ-il pax",
+      "example_spa": "Este palo es chaltecoc, el palo de marimba",
+      "dialect": null
+    }
+  ],
+  "uuid": "e324d23b-2213-4365-a6b3-ded0de2538f4"
+}

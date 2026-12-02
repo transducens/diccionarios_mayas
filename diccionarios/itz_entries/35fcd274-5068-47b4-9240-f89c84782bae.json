@@ -1,0 +1,24 @@
+{
+  "entryWord": "mäkäl (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "malanga, macal",
+  "definitionDialect": "",
+  "additional_text": "nla Araceae Xanthosoma spp X sagittifolium care, npf Mata cultivada Tubérculos cfr wiʼ (2a); ajchäk mäkäl, ajsäk mäkäl, chäk mäkäl, mäkäl ajchʼoʼ, säk mäkäl",
+  "examples": [
+    {
+      "example_maya": "T-u-jan-t-aj-ooʼ mäkäl",
+      "example_spa": "Comieron malanga (199124 372)",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-män-aj bʼäkʼ tiʼij a-jan-tik (et-el) mäkäl",
+      "example_spa": "Compré carne para que comas con macales (19807/214d)",
+      "dialect": null
+    }
+  ],
+  "uuid": "35fcd274-5068-47b4-9240-f89c84782bae"
+}

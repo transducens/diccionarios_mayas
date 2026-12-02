@@ -1,0 +1,19 @@
+{
+  "entryWord": "ʼapeyiidʼoj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "apellido",
+  "definitionDialect": "es",
+  "additional_text": "(1a) nla (19912312-14)",
+  "examples": [
+    {
+      "example_maya": "U-kʼabʼaʼ-ej dʼon ʼAndʼres, peero(j) maʼ tun-kʼaJ-al tak ten, u-ʼapeyiidʼo(j)",
+      "example_spa": "Se llama don Ándres, pero no se me queda su apellido",
+      "dialect": null
+    }
+  ],
+  "uuid": "4e42a646-c514-4ac5-a258-96c531baa751"
+}

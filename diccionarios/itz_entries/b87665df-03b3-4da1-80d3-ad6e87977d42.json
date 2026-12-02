@@ -1,0 +1,24 @@
+{
+  "entryWord": "täʼtäkʼkij",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "chicloso, pegajoso",
+  "definitionDialect": "es",
+  "additional_text": "adj2 (199122310-13) rz TÄKʼ (1) tätäkʼkij > tätäkʼkij (op) var tätäkʼkij cfr ajtäʼtäkʼkij itz, itz täʼtäkʼkij sin takʼkʼatak",
+  "examples": [
+    {
+      "example_maya": "Aʼ säk-an jeʼ-laʼ maʼ pat-al im-päkʼ-äch-t-ik t-u-men jach täʼ-täkʼ-kij",
+      "example_spa": "Esta masa no puedo tortearla porque está muy pegajosa",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-bʼon-ik-ooʼ yaabʼ, jabʼon ich aʼ mooldʼej-ej y-okʼ maʼ u-takʼ-äl porkej täʼ-täkʼ-kij",
+      "example_spa": "Le echan mucho jabón en el molde para que no se pegue, porque es muy pegajoso",
+      "dialect": null
+    }
+  ],
+  "uuid": "b87665df-03b3-4da1-80d3-ad6e87977d42"
+}

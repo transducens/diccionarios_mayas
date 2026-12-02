@@ -1,0 +1,19 @@
+{
+  "entryWord": "täkʼkuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pegarlo",
+  "definitionDialect": "",
+  "additional_text": "caus2 rz TÄKʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-täkʼ-kun-t-ik aʼ cheʼ t-aʼ päkʼ-ej",
+      "example_spa": "Está pegando el palo a la pared",
+      "dialect": null
+    }
+  ],
+  "uuid": "998984ca-d51b-468f-8d9b-25424aeb8d21"
+}

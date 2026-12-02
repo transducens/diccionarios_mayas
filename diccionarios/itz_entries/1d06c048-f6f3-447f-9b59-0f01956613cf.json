@@ -1,0 +1,34 @@
+{
+  "entryWord": "nakäl uyool",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aburrirse, sentir tedio",
+  "definitionDialect": "Español",
+  "additional_text": "frvi (vir & n1b) rz OOL (1)",
+  "examples": [
+    {
+      "example_maya": "Nak-i(j) inw-ool ti bʼej",
+      "example_spa": "Me aburri en el camino",
+      "dialect": null
+    },
+    {
+      "example_maya": "I nak-ij inw-ool ti sen=kech xiʼm-al",
+      "example_spa": "Y me aburri de tanto caminar (1991233)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Nak-i(j) inw-ool in-pul-ik in-jookʼ",
+      "example_spa": "Me aburri de tirar mi ansuelo (19799/115f)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Nak-ij inw-ool ti jan-al i maʼ t-in-naʼaj-tal",
+      "example_spa": "Me cansé de comer y no me lleno (197911/ 2732)",
+      "dialect": null
+    }
+  ],
+  "uuid": "1d06c048-f6f3-447f-9b59-0f01956613cf"
+}

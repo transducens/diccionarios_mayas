@@ -1,0 +1,19 @@
+{
+  "entryWord": "chulkʼutak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "escurriendo (mucho)",
+  "definitionDialect": "es",
+  "additional_text": "adj3 cfr chuchulkij",
+  "examples": [
+    {
+      "example_maya": "T-u-chun aʼ witz-ej, je-tuʼux-ak chul-kʼ-utak aʼ jaʼ-ej",
+      "example_spa": "En el pie del cerro, por donde quiera está escurriendo el agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "ff7cff97-f42a-48d9-9f3a-64046e4cdae3"
+}

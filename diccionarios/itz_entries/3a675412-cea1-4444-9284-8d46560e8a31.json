@@ -1,0 +1,19 @@
+{
+  "entryWord": "yan yaabʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hay abundancia, hay cantidad",
+  "definitionDialect": "",
+  "additional_text": "frest (exist cuant) rz YAAN (1)",
+  "examples": [
+    {
+      "example_maya": "Yan yaabʼ bʼaʼal=cheʼ ich kʼaax",
+      "example_spa": "Hay muchos animales adentro del bosque",
+      "dialect": null
+    }
+  ],
+  "uuid": "3a675412-cea1-4444-9284-8d46560e8a31"
+}

@@ -1,0 +1,39 @@
+{
+  "entryWord": "ʼooraj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hora, tiempo",
+  "definitionDialect": "Spanish",
+  "additional_text": "(1a) nla cfr kʼin (1a); bʼaʼax ʼooraj",
+  "examples": [
+    {
+      "example_maya": "Koʼox, ya kʼoch-ij ʼooraj",
+      "example_spa": "Vamos, ya llegó la hora",
+      "dialect": null
+    },
+    {
+      "example_maya": "Uch-ij, t-aʼ kʼin jeʼ-laʼ, i t-aʼ ʼooraj jeʼ-laʼ, kim-ij aj-Josej",
+      "example_spa": "Hace tiempo, en este día y en esta hora se murió José (19932/357)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ-laʼ in-ʼooraj tiʼij in-wen-el",
+      "example_spa": "Esta es mi hora de dormir",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ich jum=pʼe ʼooraj im-bʼel",
+      "example_spa": "Dentro de una hora me voy (19932/2217)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ pat-aj-ij in-kʼoch-ol t-aʼ ʼooraj kʼabʼe(e)t-bʼ-een-ej",
+      "example_spa": "No pude llegar a la hora que me necesitaban (19932/2218)",
+      "dialect": null
+    }
+  ],
+  "uuid": "1974e57e-7829-4ac3-be6b-dbcde7d17697"
+}

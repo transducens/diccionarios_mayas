@@ -1,0 +1,24 @@
+{
+  "entryWord": "peet (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rueda, isla",
+  "definitionDialect": "",
+  "additional_text": "nla Sólo de agua o tierra cfr pʼeet (la); säk-pet",
+  "examples": [
+    {
+      "example_maya": "u-peet luʼum",
+      "example_spa": "la rueda de tierra",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-peet jaʼ",
+      "example_spa": "la rueda de agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "f93aa2f2-89f0-4c14-b338-8994dcba111a"
+}

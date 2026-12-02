@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼiikkuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "enojarlo, hacerlo bravo, embravecerlo",
+  "definitionDialect": "general",
+  "additional_text": "caus2",
+  "examples": [
+    {
+      "example_maya": "Tan-ki-tzʼiik-kun-t-ik aʼ pekʼ-ej",
+      "example_spa": "Estamos embraveciendo al perro",
+      "dialect": null
+    }
+  ],
+  "uuid": "7bd98698-5989-40b3-b84e-43e1c32378a5"
+}

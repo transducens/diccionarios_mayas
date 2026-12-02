@@ -1,0 +1,19 @@
+{
+  "entryWord": "chʼichʼilkij",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tieso",
+  "definitionDialect": "Spanish",
+  "additional_text": "adj2 rz CHʼIL (1) sin jäjäxkij",
+  "examples": [
+    {
+      "example_maya": "Chʼi-chʼil-kij u-meʼex aʼ winik-ej",
+      "example_spa": "Está tiesa la barba del hombre",
+      "dialect": null
+    }
+  ],
+  "uuid": "eb76097c-b40d-4ffd-a448-ec4a5d6201cd"
+}

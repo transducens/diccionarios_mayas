@@ -1,0 +1,24 @@
+{
+  "entryWord": "aʼlaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ésta, éste, esto, demostrativo próximo",
+  "definitionDialect": "general",
+  "additional_text": "pro Contracción de aʼjeʼlaʼ rcs Aʼ (1), LAʼ (1) cfr aʼjeʼlaʼ, aʼlaʼ",
+  "examples": [
+    {
+      "example_maya": "In-pekʼ l(aʼ)ayti aʼ-laj aʼ t-u-jan-t-aj in-bʼäkʼ-ej",
+      "example_spa": "Mi perro, es éste que comió mi carne (19805/3033)",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-män-aj aʼ-laj tiʼ-aʼal a-jan-t-ik-al bʼäkʼ",
+      "example_spa": "Compré este para que comas (con) carne (19807/28)",
+      "dialect": null
+    }
+  ],
+  "uuid": "e7d86a8f-383c-4f7a-9100-7e3083389d1c"
+}

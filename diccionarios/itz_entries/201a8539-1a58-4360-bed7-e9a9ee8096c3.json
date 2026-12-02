@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼäkʼaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "enredado, enrollado",
+  "definitionDialect": "es",
+  "additional_text": "part1",
+  "examples": [
+    {
+      "example_maya": "Aʼ kʼaap-ej bʼäkʼ-aʼan t-u-kal ix-chʼup-ej",
+      "example_spa": "El collar está enrollado en el cuello de la mujer (19927/232)",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-chun aʼ cheʼ-ej bʼäkʼ-aʼan et-el sum",
+      "example_spa": "El tronco del palo tiene enrollado un lazo (19927/233)",
+      "dialect": null
+    }
+  ],
+  "uuid": "201a8539-1a58-4360-bed7-e9a9ee8096c3"
+}

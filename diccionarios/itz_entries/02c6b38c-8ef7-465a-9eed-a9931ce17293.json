@@ -1,0 +1,24 @@
+{
+  "entryWord": "maax -iʼij",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "¿quién es?",
+  "definitionDialect": "",
+  "additional_text": "inter enf cfr maxiʼij, maaxiʼij (a)",
+  "examples": [
+    {
+      "example_maya": "Max-ech-iʼij?",
+      "example_spa": "¿Quién eres?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Max winik-iʼij",
+      "example_spa": "¿Quién es el hombre?",
+      "dialect": null
+    }
+  ],
+  "uuid": "02c6b38c-8ef7-465a-9eed-a9931ce17293"
+}

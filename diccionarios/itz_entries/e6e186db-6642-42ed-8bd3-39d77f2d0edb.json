@@ -1,0 +1,29 @@
+{
+  "entryWord": "wätzʼaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "doblado",
+  "definitionDialect": "es",
+  "additional_text": "part1 (199120100-02) (199124375) (19927/2731)",
+  "examples": [
+    {
+      "example_maya": "k-u-pʼät-ik mak, kaʼ=pʼe mes, ya wätzʼ-aʼan aʼ kol-ej y-okʼ u-laj=tikin-tal maʼloʼ",
+      "example_spa": "lo deja uno dos meses, ya doblado la milpa, para que todo se seque bien",
+      "dialect": null
+    },
+    {
+      "example_maya": "t-u-jan-t-aj, koomoj wätzʼ-aʼan aʼ näl-ej",
+      "example_spa": "lo comieron como está doblada la mazorca",
+      "dialect": null
+    },
+    {
+      "example_maya": "Wätzʼ-aʼan in-kʼabʼ",
+      "example_spa": "Está doblado mi brazo",
+      "dialect": null
+    }
+  ],
+  "uuid": "e6e186db-6642-42ed-8bd3-39d77f2d0edb"
+}

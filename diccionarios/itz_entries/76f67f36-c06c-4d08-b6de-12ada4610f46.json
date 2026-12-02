@@ -1,0 +1,19 @@
+{
+  "entryWord": "sätik ubʼäj",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "perderse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vr",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej kim-ij i pʼat-ij u-pixan tan-u-sät-ik u-bʼaj",
+      "example_spa": "El hombre murió y su espíritu quedó perdiéndose, perdido",
+      "dialect": null
+    }
+  ],
+  "uuid": "76f67f36-c06c-4d08-b6de-12ada4610f46"
+}

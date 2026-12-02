@@ -1,0 +1,24 @@
+{
+  "entryWord": "ʼariyeeroj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "arriero",
+  "definitionDialect": "",
+  "additional_text": "nla",
+  "examples": [
+    {
+      "example_maya": "ʼAriyeeroj-ooʼ-ej, yan uy-ojel-t-ik-ooʼ u-nakʼ-äl-ooʼ tiʼ(ij) ʼoox",
+      "example_spa": "Los arrieros tienen que saber treparse al ramón (19912252-55)",
+      "dialect": null
+    },
+    {
+      "example_maya": "k-u-kʼoch-ol aʼ ʼariyeeroj, et-el u-tzimin-ooʼ, tuʼux yan aʼ kampameentoj-ej",
+      "example_spa": "llega el arriero con sus mulas donde está el campamento (199122315-17)",
+      "dialect": null
+    }
+  ],
+  "uuid": "e5d8b9fc-08f7-42c9-99e7-e99ad07d007a"
+}

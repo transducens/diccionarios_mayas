@@ -1,0 +1,19 @@
+{
+  "entryWord": "jekel (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "trabada",
+  "definitionDialect": "es",
+  "additional_text": "nvi",
+  "examples": [
+    {
+      "example_maya": "(T-u-men) u-jek-el aʼ sun-ej ma pat-aj-ij ki-joʼom-s-ik ki-meyaj",
+      "example_spa": "La trabada del lazo causó que no pudimos terminar nuestro trabajo",
+      "dialect": null
+    }
+  ],
+  "uuid": "53e9f126-b090-4bd9-971c-1d26728f6672"
+}

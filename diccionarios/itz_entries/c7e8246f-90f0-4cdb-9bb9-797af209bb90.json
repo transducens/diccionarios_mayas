@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzay-lox",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "seguir pegando",
+  "definitionDialect": "es",
+  "additional_text": "cptap (ap & ap) rz TZÄY (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tzay=lox",
+      "example_spa": "Está siguiendo y pegando",
+      "dialect": null
+    }
+  ],
+  "uuid": "c7e8246f-90f0-4cdb-9bb9-797af209bb90"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "chʼaj (la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "gotear",
+  "definitionDialect": "",
+  "additional_text": "ap cfr ajchʼaj, ixchʼaj; chʼaj-jaʼ",
+  "examples": [
+    {
+      "example_maya": "Tan-u-chʼaj aʼ jaʼ-ej",
+      "example_spa": "Está goteando el agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "aa047e6a-c7bc-446f-b5d1-3f982cb2c237"
+}

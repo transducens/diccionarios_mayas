@@ -1,0 +1,19 @@
+{
+  "entryWord": "näʼäch (la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "barbilla y quijada",
+  "definitionDialect": "general",
+  "additional_text": "nla sin kämäʼäch (1a)",
+  "examples": [
+    {
+      "example_maya": "Aʼ näʼäch-ej tan-u-tzoʼ-tzoʼotz-tal",
+      "example_spa": "La quijada se está poniendo peludo",
+      "dialect": null
+    }
+  ],
+  "uuid": "25c5d9d3-d7b2-458d-83c0-a806f7eeb0bf"
+}

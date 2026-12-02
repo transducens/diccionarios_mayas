@@ -1,0 +1,24 @@
+{
+  "entryWord": "tuʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "podrido, apestoso",
+  "definitionDialect": "",
+  "additional_text": "(1a) radj ʼadj(redup) cfr ajtuʼ-sinik, tuʼ-sinik, tuʼ-tuʼ",
+  "examples": [
+    {
+      "example_maya": "Tuʼ u-bʼok",
+      "example_spa": "Apestoso es su olor, apesta",
+      "dialect": null
+    },
+    {
+      "example_maya": "Winik, jach tuʼ u-bʼok aʼ bʼäkʼ-ej",
+      "example_spa": "Hombre, cómo hiede esta carne",
+      "dialect": null
+    }
+  ],
+  "uuid": "74b28dae-d4ff-41cf-9d99-51ccadc6db03"
+}

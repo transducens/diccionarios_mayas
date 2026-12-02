@@ -1,0 +1,19 @@
+{
+  "entryWord": "kiich (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "calentada",
+  "definitionDialect": "Spanish",
+  "additional_text": "nval",
+  "examples": [
+    {
+      "example_maya": "u-kiich aʼ winik-ej",
+      "example_spa": "la calentada del hombre",
+      "dialect": null
+    }
+  ],
+  "uuid": "6c5e3d6a-0aa4-4b27-9090-acd520fbffd6"
+}

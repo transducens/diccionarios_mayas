@@ -1,0 +1,34 @@
+{
+  "entryWord": "ti- (1)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aspecto completivo (primera persona plural)",
+  "definitionDialect": "Español",
+  "additional_text": "COM/1PLA (19932/265c) (1992119-20) (19932/1512) (19932/2455b) cfr ki- (a), t- (1)",
+  "examples": [
+    {
+      "example_maya": "Aʼ muul ti-kiw-il-aj joʼlej-ij maʼ yan",
+      "example_spa": "El montón que vimos ayer ya no está",
+      "dialect": null
+    },
+    {
+      "example_maya": "i toʼon-e(j) ti-kiw-aʼl-aj tiʼij, ke maʼ u-bʼel",
+      "example_spa": "y nosotros le dijimos que no vaya",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-toʼon ti-kiw-il-aj-eʼex",
+      "example_spa": "Nosotros los vimos a ustedes",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaay-loʼ ti-ki-jan-t-aj",
+      "example_spa": "Así lo comimos",
+      "dialect": null
+    }
+  ],
+  "uuid": "e1aed947-de49-4ba8-99e5-141e586d1400"
+}

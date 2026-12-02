@@ -1,0 +1,19 @@
+{
+  "entryWord": "chaʼintik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mascarlo (chicle)",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt2 rz CHAʼ (1)",
+  "examples": [
+    {
+      "example_maya": "A paal-ej k-u-cha-in-tik aʼ kibʼ-ej",
+      "example_spa": "El niño está mascando la cera",
+      "dialect": null
+    }
+  ],
+  "uuid": "140a9988-caf7-4e27-aecc-d5ac0d57c57c"
+}

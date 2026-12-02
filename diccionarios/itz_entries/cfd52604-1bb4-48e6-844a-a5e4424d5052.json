@@ -1,0 +1,19 @@
+{
+  "entryWord": "Melchor (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Melchor",
+  "definitionDialect": "general",
+  "additional_text": "np",
+  "examples": [
+    {
+      "example_maya": "Las=dʼoosej-ej k-u-jokʼ-ol kamiyoneetaj k-u-bʼel Melchor",
+      "example_spa": "A las doce sale la camioneta que va a Melchor (19927/139)",
+      "dialect": null
+    }
+  ],
+  "uuid": "cfd52604-1bb4-48e6-844a-a5e4424d5052"
+}

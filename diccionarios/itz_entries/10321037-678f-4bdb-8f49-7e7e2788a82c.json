@@ -1,0 +1,19 @@
+{
+  "entryWord": "xitʼil",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "abrirse, extenderse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vi cfr xitʼbʼaj, xitʼkʼaJal",
+  "examples": [
+    {
+      "example_maya": "Xitʼ-ij aʼ topʼ-ej",
+      "example_spa": "Se abrió, se extendió la flor",
+      "dialect": null
+    }
+  ],
+  "uuid": "10321037-678f-4bdb-8f49-7e7e2788a82c"
+}

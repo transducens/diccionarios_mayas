@@ -1,0 +1,24 @@
+{
+  "entryWord": "pok-cheʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "yerbas",
+  "definitionDialect": "",
+  "additional_text": "n3a, n3c rcs POK (2) CHEʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Ich in-kot-ej, im-päkʼ-m-aj yaabʼ pok=cheʼ(-il) ti jan-bʼ-äl",
+      "example_spa": "Dentro de mi cerco sembré bastantes yerbas para comer",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-bʼen-il in-kol-ej yan u-pok-cheʼ-il u-chibʼ-al kan",
+      "example_spa": "En el camino de mi milpa hay bastantes yerbas para el piquete de culebra",
+      "dialect": null
+    }
+  ],
+  "uuid": "0a891b49-7b11-4788-bf8d-5a99b6c75309"
+}

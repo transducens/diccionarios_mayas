@@ -1,0 +1,29 @@
+{
+  "entryWord": "chokojil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "calor",
+  "definitionDialect": "es",
+  "additional_text": "n3d (19912136-37) rt CHOK (2)",
+  "examples": [
+    {
+      "example_maya": "U-chok-oj-il t-u-bʼet-aj u-bʼel ix-chʼup-ej",
+      "example_spa": "Su calentura lo hizo ir con la mujer (con el hombre)",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-chok-oj-il aʼ kin-ej",
+      "example_spa": "el calor del sol",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ päkʼaal-ooʼ tantoj u-jokʼ-ol-ej, k-u-laj=kim-il et-el u-chok-oj-il aʼluʼum-ej",
+      "example_spa": "Las siembras que acaban de salir se mueren todas con el calor de la tierra",
+      "dialect": null
+    }
+  ],
+  "uuid": "1020d31d-6ef9-42f6-9f82-3d11aa9d9101"
+}

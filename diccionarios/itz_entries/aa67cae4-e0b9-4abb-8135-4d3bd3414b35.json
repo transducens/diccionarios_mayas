@@ -1,0 +1,19 @@
+{
+  "entryWord": "juchʼul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "molerse",
+  "definitionDialect": "general",
+  "additional_text": "vi ʼvi(celer)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-laj=juchʼ-ul aʼ kʼuʼum-ej",
+      "example_spa": "Está moliéndose todo el nixtamal",
+      "dialect": null
+    }
+  ],
+  "uuid": "aa67cae4-e0b9-4abb-8135-4d3bd3414b35"
+}

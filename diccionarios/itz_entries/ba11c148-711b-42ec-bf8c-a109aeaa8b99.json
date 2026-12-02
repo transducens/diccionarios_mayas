@@ -1,0 +1,39 @@
+{
+  "entryWord": "mukul (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "escondido, en secreto, en escondidas",
+  "definitionDialect": "",
+  "additional_text": "adjlc, adv cfr ajmuku-tiʼ chʼoʼ, ajmukul-ʼokol, mukul-janal ff",
+  "examples": [
+    {
+      "example_maya": "aj-muk-ul juʼum",
+      "example_spa": "el papel secreto",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-in-jan-al muk-ul",
+      "example_spa": "Estoy comiendo en secreto",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-muk-ul=tʼan-ooʼ",
+      "example_spa": "Están hablando en secreto",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-bʼet-ik-ooʼ muk-ul",
+      "example_spa": "Están haciéndolo en secreto",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-muk-ul=chuukʼ-ooʼ",
+      "example_spa": "Están cogiendo en escondidas",
+      "dialect": null
+    }
+  ],
+  "uuid": "ba11c148-711b-42ec-bf8c-a109aeaa8b99"
+}

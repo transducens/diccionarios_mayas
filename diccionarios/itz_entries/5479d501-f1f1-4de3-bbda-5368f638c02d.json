@@ -1,0 +1,29 @@
+{
+  "entryWord": "putil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "en la acarreada de, acarreada de",
+  "definitionDialect": "",
+  "additional_text": "ger, n3a, n3c putil > puutil (op) rz PUT (2)",
+  "examples": [
+    {
+      "example_maya": "Tan u-put-il aʼ näl-ej",
+      "example_spa": "Están en la acarreada de maíz",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-put-il aʼ näl-ej",
+      "example_spa": "el acarreo del maíz",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-put-il aʼ winik-ooʼ-ej",
+      "example_spa": "el acarreo de los hombres",
+      "dialect": null
+    }
+  ],
+  "uuid": "5479d501-f1f1-4de3-bbda-5368f638c02d"
+}

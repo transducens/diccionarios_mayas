@@ -1,0 +1,19 @@
+{
+  "entryWord": "akʼil käy",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "barbasco, bejuco de matar pescado",
+  "definitionDialect": "Spanish",
+  "additional_text": "frnposd (n3a/n3c of n1) rz AKʼ (1) cfr ajkinsäj-käy akʼ",
+  "examples": [
+    {
+      "example_maya": "uy-akʼ-il aʼ käy-ej",
+      "example_spa": "El bejuco barbasco",
+      "dialect": null
+    }
+  ],
+  "uuid": "7fb4c832-3212-462b-b75d-93db0c098a7b"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "chaʼik ubʼaj",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "soltarse, dejarse, entregarse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vr",
+  "examples": [
+    {
+      "example_maya": "K-u-chaʼ-ik u-bʼaj kaʼ käx-bʼ-äk",
+      "example_spa": "Él se deja, se entrega para que lo amarren",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Maʼ a-chaʼ-ik a-bʼaj, bʼikij kim-ik-ech",
+      "example_spa": "No te",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "c2163512-71b2-4921-a908-206b063d6d70"
+}

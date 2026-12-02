@@ -1,0 +1,19 @@
+{
+  "entryWord": "wenelaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ha sido dormido",
+  "definitionDialect": "es",
+  "additional_text": "part1",
+  "examples": [
+    {
+      "example_maya": "Ya wen-el-aʼan aʼ ʼakʼäʼ-ooʼ maʼ pat-aj-ij u-wen-el-ooʼ",
+      "example_spa": "Ya están dormidas las noches que no pudieron dormir",
+      "dialect": null
+    }
+  ],
+  "uuid": "b81e6e0f-e043-4ce7-80c9-90e165b81671"
+}

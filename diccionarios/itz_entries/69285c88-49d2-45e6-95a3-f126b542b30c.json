@@ -1,0 +1,39 @@
+{
+  "entryWord": "kʼojaʼantal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "enfermarse",
+  "definitionDialect": "",
+  "additional_text": "vinco",
+  "examples": [
+    {
+      "example_maya": "Bi-kin-ij kʼoj-aʼan-ak-ech?",
+      "example_spa": "¿Desde cuándo te enfermaste?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼkʼoj-aʼan-aj-ij uy ätan kaʼ kim-ij",
+      "example_spa": "Cuándo se enfermó su esposa, cuándo se murió (19911730-31)",
+      "dialect": null
+    },
+    {
+      "example_maya": "koomo k-u-man-s-ik mak, jach yaabʼ nesesidʼadʼ ich kʼaax, t-u-men ʼabʼeeses-ej yan kin k-u-koj-aʼan-tal mak",
+      "example_spa": "cómo pasa uno muchas necesidades en la montaña, porque a veces hay días que uno se enferma (199122229-32)",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-meyaj-ej koj-aʼan-aj-een",
+      "example_spa": "En mi trabajo, me enfermé (19799/257)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Koj-aʼan-aj-een i yan-aj-ij in-kon-ik",
+      "example_spa": "Me enfermé y tuve que venderlo (19932/ 1851)",
+      "dialect": null
+    }
+  ],
+  "uuid": "69285c88-49d2-45e6-95a3-f126b542b30c"
+}

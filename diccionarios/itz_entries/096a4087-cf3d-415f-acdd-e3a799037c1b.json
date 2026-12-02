@@ -1,0 +1,24 @@
+{
+  "entryWord": "chokʼaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "metido",
+  "definitionDialect": "es",
+  "additional_text": "partl",
+  "examples": [
+    {
+      "example_maya": "Chokʼ-aʼan ich aʼ naj-ej",
+      "example_spa": "El está metido dentro de la casa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chokʼ-aʼan u-bʼaj ich aj-lox-ooʼ-ej",
+      "example_spa": "Está metido entre los peleadores",
+      "dialect": null
+    }
+  ],
+  "uuid": "096a4087-cf3d-415f-acdd-e3a799037c1b"
+}

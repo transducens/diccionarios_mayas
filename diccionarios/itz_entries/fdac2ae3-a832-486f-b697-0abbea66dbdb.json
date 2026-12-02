@@ -1,0 +1,19 @@
+{
+  "entryWord": "ajtzʼus",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cerrador",
+  "definitionDialect": "",
+  "additional_text": "nag2a ʼixtzʼus cfr ajtzʼuus, tzʼus (la)",
+  "examples": [
+    {
+      "example_maya": "Aʼ chokwil-ej aj-tzʼus",
+      "example_spa": "La calentura es cerrador (de garganta)",
+      "dialect": null
+    }
+  ],
+  "uuid": "fdac2ae3-a832-486f-b697-0abbea66dbdb"
+}

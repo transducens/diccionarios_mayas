@@ -1,0 +1,19 @@
+{
+  "entryWord": "jäwaʼankil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ya estaba boca arriba",
+  "definitionDialect": "Spanish",
+  "additional_text": "part1c",
+  "examples": [
+    {
+      "example_maya": "Aʼ-kaʼkʼoch-een-ej, aʼkeej-ej tan-u-pʼeʼes-bʼel Jäw-aʼan-k-il yan-il",
+      "example_spa": "Cuando llegué el venado lo estaban pelando Ya estaba boca arriba",
+      "dialect": null
+    }
+  ],
+  "uuid": "22b730d1-d657-40ba-89ef-3a4cf14adb5c"
+}

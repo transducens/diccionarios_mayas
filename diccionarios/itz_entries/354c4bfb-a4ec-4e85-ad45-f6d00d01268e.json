@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼilik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "enrollarlo",
+  "definitionDialect": "",
+  "additional_text": "vtr",
+  "examples": [
+    {
+      "example_maya": "(Aʼ kʼuch-ej,) k-u-bʼil-ik-ooʼ et-el pecheech",
+      "example_spa": "(El hilo,) lo enrollan con el palo torcedor (19911851)",
+      "dialect": null
+    }
+  ],
+  "uuid": "354c4bfb-a4ec-4e85-ad45-f6d00d01268e"
+}

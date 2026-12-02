@@ -1,0 +1,29 @@
+{
+  "entryWord": "chiʼik (2)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "morderlo, masticarlo (sin comerlo)",
+  "definitionDialect": "es",
+  "additional_text": "vtr rz CHIʼ (1) cfr chibʼaltik sin kʼuxik",
+  "examples": [
+    {
+      "example_maya": "T-u-chiʼ-aj-en (jun=tuul) pekʼ",
+      "example_spa": "Me mordió un perro",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ix-nokʼ-ol jeʼ-loj, l(aʼ)aytiʼ k-u-kap-äl u-jan-t-ej bʼin, u-chiiʼ, u-mum-il uy-ok aʼ keej-ej",
+      "example_spa": "El gusano ese, comienza a comerlo, dicen, a morder lo tierno de la pata del venado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chiiʼ!",
+      "example_spa": "¡Mórdelo! (19932/1119e)",
+      "dialect": null
+    }
+  ],
+  "uuid": "030b266c-9f74-4294-bff8-3686ff3714f7"
+}

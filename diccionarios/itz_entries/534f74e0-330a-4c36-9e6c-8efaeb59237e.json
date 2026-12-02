@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼubʼeenaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "recomendado",
+  "definitionDialect": "Spanish",
+  "additional_text": "part1 (199184-6)",
+  "examples": [
+    {
+      "example_maya": "Aʼ naj-ej pʼät-aʼan, kʼubʼ-(e)en-aʼan ten",
+      "example_spa": "La casa fue dejada, está recomendada a mi",
+      "dialect": null
+    }
+  ],
+  "uuid": "534f74e0-330a-4c36-9e6c-8efaeb59237e"
+}

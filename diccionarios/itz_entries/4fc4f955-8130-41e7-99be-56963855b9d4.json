@@ -1,0 +1,19 @@
+{
+  "entryWord": "pitzʼbʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ponerse resbaloso",
+  "definitionDialect": "general",
+  "additional_text": "vaf (19927/1729) sin jolbʼaj, pitbʼaj",
+  "examples": [
+    {
+      "example_maya": "Tan-u-pitzʼ-bʼaj aʼ bʼej-ej",
+      "example_spa": "Se está poniendo resbaloso el camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "4fc4f955-8130-41e7-99be-56963855b9d4"
+}

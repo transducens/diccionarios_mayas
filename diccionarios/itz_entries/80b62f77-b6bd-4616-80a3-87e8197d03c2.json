@@ -1,0 +1,24 @@
+{
+  "entryWord": "pätik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hacer olla, fabricar olla",
+  "definitionDialect": "",
+  "additional_text": "vtr ʼvi",
+  "examples": [
+    {
+      "example_maya": "Tan-u-pät-ik kum",
+      "example_spa": "Está haciendo olla",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-pät-ik pʼuul",
+      "example_spa": "Está haciendo tinaja, cántaro",
+      "dialect": null
+    }
+  ],
+  "uuid": "80b62f77-b6bd-4616-80a3-87e8197d03c2"
+}

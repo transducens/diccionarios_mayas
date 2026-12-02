@@ -1,0 +1,29 @@
+{
+  "entryWord": "xikin (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "oreja, oído",
+  "definitionDialect": "Spanish",
+  "additional_text": "nla (199114105) (19927/2345) cfr ajmejen-säk-xikin,",
+  "examples": [
+    {
+      "example_maya": "Aʼ-laʼ yan tiʼij nuk-uch u-xikin, jach nuk-uch u-xikin",
+      "example_spa": "Este tiene orejas grandes",
+      "dialect": null
+    },
+    {
+      "example_maya": "k-u-tzʼäl-bʼaj u-xikin",
+      "example_spa": "su oreja tiembla",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ tup-ej chʼuy-aʼan t-u-xikin ix-chʼup-ej",
+      "example_spa": "El arete está colgado en la oreja de la mujer",
+      "dialect": null
+    }
+  ],
+  "uuid": "a15b87b2-48de-411a-b7fa-9a5b2160d838"
+}

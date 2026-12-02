@@ -1,0 +1,29 @@
+{
+  "entryWord": "chumuk-kʼin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mediodía",
+  "definitionDialect": "es",
+  "additional_text": "cptnla, fradv (prep n1) (19927/1310a) (19932/214) rz CHUʼM (1)",
+  "examples": [
+    {
+      "example_maya": "Koʼox-eʼex ti jan-al, ya chum-uk=kʼin",
+      "example_spa": "Vamos a comer, ya es mediodía",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ kaʼ kʼoch-ok chum-uk=kʼin-ej jk-a-pʼät-ik a-meyaj",
+      "example_spa": "Cuando llegue mediodía, dejas de trabajar",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ chum-uk=kʼin-ej jach chok-oj",
+      "example_spa": "El mediodía es muy caliente",
+      "dialect": null
+    }
+  ],
+  "uuid": "7c58067b-a6a6-4b0d-8da0-d1ced27b5f4f"
+}

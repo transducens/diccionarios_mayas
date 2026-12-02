@@ -1,0 +1,39 @@
+{
+  "entryWord": "waʼyeʼ (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aquí",
+  "definitionDialect": "",
+  "additional_text": "adv var waʼyej cfr way -ej; toj waʼyeʼ",
+  "examples": [
+    {
+      "example_maya": "waʼyeʼ yan-en",
+      "example_spa": "aquí estoy",
+      "dialect": null
+    },
+    {
+      "example_maya": "waʼyeʼ käj-l-aj-oʼon, waʼyeʼ käj-aʼan-oʼon",
+      "example_spa": "Aquí vivimos nosotros, aquí estamos viviendo",
+      "dialect": null
+    },
+    {
+      "example_maya": "t-u-men, waʼyeʼ t-inw-otoch-ej, bʼel u-kaʼaj ti kʼoch-ol",
+      "example_spa": "porque aquí en mi casa va a llegar (199165-6)",
+      "dialect": null
+    },
+    {
+      "example_maya": "yan-aj-ij bʼin kaʼ=tu(ul) winik waʼyeʼ t-aʼ kaj-ej",
+      "example_spa": "hubo dos hombres aquí en el pueblo (1991132-3)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Käj-aʼan-en waʼyeʼ, t-u-kaj-il San Bʼeniitoj",
+      "example_spa": "Vivo aquí en el pueblo de San Benito (1991203-4)",
+      "dialect": null
+    }
+  ],
+  "uuid": "416d76d0-45da-46ae-a050-b24d79eec9c9"
+}

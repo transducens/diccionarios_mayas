@@ -1,0 +1,24 @@
+{
+  "entryWord": "Sikʼuʼ (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "La Trinidad",
+  "definitionDialect": "",
+  "additional_text": "topo",
+  "examples": [
+    {
+      "example_maya": "Bʼin-oʼon tulakal t-aʼ noj bʼej k-u-bʼel tak Sikʼuʼ-ej",
+      "example_spa": "Fuimos por todo el camino ancho que va hasta La Trinidad (1991112-3)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ajaa way inw-en-sä-m-aj-ooʼ way t-u-paay-il Sikʼuʼ-ej",
+      "example_spa": "Ayá, aquí los he bajado",
+      "dialect": null
+    }
+  ],
+  "uuid": "495c601a-07d6-4374-a572-3fbd4f1c7ebe"
+}

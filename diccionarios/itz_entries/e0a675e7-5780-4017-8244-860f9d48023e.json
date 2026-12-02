@@ -1,0 +1,19 @@
+{
+  "entryWord": "tʼupil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "menor (de un grupo)",
+  "definitionDialect": "es",
+  "additional_text": "n3e (19932/425)",
+  "examples": [
+    {
+      "example_maya": "Aj-Paabʼloj u-tʼup-il inw-itzʼin-ooʼ",
+      "example_spa": "Pablo es el menor de mis hermanos",
+      "dialect": null
+    }
+  ],
+  "uuid": "e0a675e7-5780-4017-8244-860f9d48023e"
+}

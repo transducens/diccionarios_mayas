@@ -1,0 +1,19 @@
+{
+  "entryWord": "-man (3c)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pasada",
+  "definitionDialect": "Español",
+  "additional_text": "cln",
+  "examples": [
+    {
+      "example_maya": "jum=man bʼon",
+      "example_spa": "una pasada, una capa de pintura",
+      "dialect": null
+    }
+  ],
+  "uuid": "f7d376cf-c34d-4b90-9d3e-44c3d58a2f61"
+}

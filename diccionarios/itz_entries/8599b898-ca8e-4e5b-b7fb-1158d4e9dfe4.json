@@ -1,0 +1,19 @@
+{
+  "entryWord": "tiʼij jum-pʼeel kʼin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "para un día",
+  "definitionDialect": "Spanish",
+  "additional_text": "fradv (prep frn[num & cln n1]) rz JUN- (1)",
+  "examples": [
+    {
+      "example_maya": "Yan ten meyaj chen tiʼij jum=pʼe(el) kʼin",
+      "example_spa": "Tengo trabajo sólo para un día",
+      "dialect": null
+    }
+  ],
+  "uuid": "8599b898-ca8e-4e5b-b7fb-1158d4e9dfe4"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼumul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hundirse, bajarse",
+  "definitionDialect": "general",
+  "additional_text": "vi cfr tzʼumkʼaJal, tzʼumtal",
+  "examples": [
+    {
+      "example_maya": "Maʼ tzʼum-uk u-jan-al",
+      "example_spa": "No se me ha bajado la comida",
+      "dialect": null
+    }
+  ],
+  "uuid": "a1de0299-0d3f-436c-8504-9d0def9aff02"
+}

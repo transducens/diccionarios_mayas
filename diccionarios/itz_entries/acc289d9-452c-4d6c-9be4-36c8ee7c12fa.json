@@ -1,0 +1,24 @@
+{
+  "entryWord": "cheʼejtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "reirse de",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt cfr säk-cheʼejtik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-cheʼej-t-ik aʼ pekʼ-ej",
+      "example_spa": "Está riéndose del perro",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaʼax k-a-cheʼej-t-ik?",
+      "example_spa": "¿De que te estás riendo?",
+      "dialect": null
+    }
+  ],
+  "uuid": "acc289d9-452c-4d6c-9be4-36c8ee7c12fa"
+}

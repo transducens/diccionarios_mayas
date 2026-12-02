@@ -1,0 +1,24 @@
+{
+  "entryWord": "tulakal (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "todo",
+  "definitionDialect": "general",
+  "additional_text": "pro cfr tiʼij tulakal",
+  "examples": [
+    {
+      "example_maya": "Tulakal jokʼ-ij ten maʼloʼ",
+      "example_spa": "Todo me salió bien",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-jan-t-aj tulakal",
+      "example_spa": "Comí todo",
+      "dialect": null
+    }
+  ],
+  "uuid": "f4449470-e679-4685-9e4d-57754d4bd75c"
+}

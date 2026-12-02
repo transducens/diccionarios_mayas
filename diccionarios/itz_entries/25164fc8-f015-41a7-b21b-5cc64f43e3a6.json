@@ -1,0 +1,29 @@
+{
+  "entryWord": "ʼoop (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "anona, palo anona Árbol cultivado y silvestre Fruta es comestible, menos ixchʼejun (anona silvestre) Se usa la majagua para mecapales y mecates",
+  "definitionDialect": "es",
+  "additional_text": "nla Annonaceae Annona spp lcs, ap (19799/ 2873) (19926/1117) cfr ixchʼejun, ixʼanoniiyoj; ajchäk ʼoop, ajkʼän ʼoop, ajsäk ʼoop, chäk ʼoop, chʼejun ʼoop, ixchäk ʼoop, ixchʼejun ʼoop, ixʼoop chʼejun, kʼän ʼoop, oopil kʼaax, säk oop",
+  "examples": [
+    {
+      "example_maya": "u-cheʼ-il ʼoop",
+      "example_spa": "palo de anona",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ tan-in-jan-t-ik mix jaʼas mix ʼoop",
+      "example_spa": "No como plátano ni anona",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ ʼoop-ej tan-u-chin-il u-kʼabʼ et-el u-ʼal-il uy-ich",
+      "example_spa": "La anona se esta agachando las rama por el peso de las frutas",
+      "dialect": null
+    }
+  ],
+  "uuid": "25164fc8-f015-41a7-b21b-5cc64f43e3a6"
+}

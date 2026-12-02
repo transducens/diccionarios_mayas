@@ -1,0 +1,29 @@
+{
+  "entryWord": "sarten (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sartén",
+  "definitionDialect": "",
+  "additional_text": "nla (19927/ 2254) (19912390) (199123283-84) sarten > sarteen (op)",
+  "examples": [
+    {
+      "example_maya": "Aʼ sarten-ej pech-aʼan y-okʼ aʼ meesaj-ej",
+      "example_spa": "La sartén está puesta sobre la mesa",
+      "dialect": null
+    },
+    {
+      "example_maya": "k-u-bʼet-ik-ooʼ u-sarteen-ooʼ",
+      "example_spa": "hacen sus sartenes",
+      "dialect": null
+    },
+    {
+      "example_maya": "yan u-sarteen-ooʼ tuʼux k-u-tzʼik-ooʼ,",
+      "example_spa": "tienen sus sartenes donde lo ponen",
+      "dialect": null
+    }
+  ],
+  "uuid": "e38fb4ea-9dc4-4aed-a364-256f0e2ebbc1"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "tzʼool (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "huicoy Cucurbitaceae Cucurbita mixta Guía cultivada Tiene fruta como calabaza",
+  "definitionDialect": "general",
+  "additional_text": "nla atr",
+  "examples": [
+    {
+      "example_maya": "T-a-ta-s-aj tzʼool?",
+      "example_spa": "¿Trajiste huicoy?",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kaʼaj in-män-äʼ tzʼool",
+      "example_spa": "Voy a comprar huicoy",
+      "dialect": null
+    }
+  ],
+  "uuid": "4a42c0ab-607a-483a-bbc4-d140f4b9c9a9"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "xobʼ",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "agalla",
+  "definitionDialect": "Spanish",
+  "additional_text": "nla (1a)",
+  "examples": [
+    {
+      "example_maya": "u-xobʼ aʼ käy-ej",
+      "example_spa": "la agalla del pescado",
+      "dialect": "Itza'/Spanish"
+    }
+  ],
+  "uuid": "81788d2d-40ce-4de3-99cf-bfeb689d53f5"
+}

@@ -1,0 +1,44 @@
+{
+  "entryWord": "yaabʼ (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mucho, muchos",
+  "definitionDialect": "general",
+  "additional_text": "pro, cuant",
+  "examples": [
+    {
+      "example_maya": "Tzʼaj ten yaabʼ",
+      "example_spa": "¡Dame muchos, más!",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kʼaʼt-ij yaabʼ",
+      "example_spa": "Quiero bastante",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach yaabʼ k-a-ta-s-ik ten",
+      "example_spa": "Es demasiado lo que me estás trayendo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ in-kʼaʼt-ij yaabʼ",
+      "example_spa": "No quiero tanto, mucho",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik-ooʼ-ej yaabʼ-ooʼ",
+      "example_spa": "Los hombres son bastantes",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yaabʼ in-wakax",
+      "example_spa": "Tengo muchos ganados",
+      "dialect": null
+    }
+  ],
+  "uuid": "f3c4a4b4-454d-4e11-b33f-978578b67292"
+}

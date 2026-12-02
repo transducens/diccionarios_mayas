@@ -1,0 +1,24 @@
+{
+  "entryWord": "tzʼuʼuy (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "duro (madera), fuerte y flexible",
+  "definitionDialect": "",
+  "additional_text": "radj cfr tzʼuʼtzʼuʼuy; tzʼuʼuy-tzʼuʼuy",
+  "examples": [
+    {
+      "example_maya": "Jach tzʼuʼuy aʼ cheʼ-ej",
+      "example_spa": "Está muy fuerte y flexible la madera",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik-ej tzʼuʼuy",
+      "example_spa": "El hombre es fuerte, cuerudo",
+      "dialect": null
+    }
+  ],
+  "uuid": "4d9c5ef1-11af-4219-b706-5947bbffcb4b"
+}

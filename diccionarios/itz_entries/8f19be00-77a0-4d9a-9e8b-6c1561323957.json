@@ -1,0 +1,29 @@
+{
+  "entryWord": "maʼ -iʼij",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "no",
+  "definitionDialect": "",
+  "additional_text": "neg enf (1991270) (19933/113) cfr maʼ bʼayiʼij, maʼ laʼaytiʼij, maʼ laʼiʼij",
+  "examples": [
+    {
+      "example_maya": "Maʼ laʼ-iʼij",
+      "example_spa": "No es él, ese",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ-laʼ-ej maʼ maʼloʼ bʼaʼax-iʼij",
+      "example_spa": "Esto no es buena cosa",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-tech-ej maʼ kiw-etʼok-ech-iʼij",
+      "example_spa": "Tú no eres nuestro compañero, amigo",
+      "dialect": null
+    }
+  ],
+  "uuid": "8f19be00-77a0-4d9a-9e8b-6c1561323957"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "chäktal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "enrojecerse, colorearse, ponerse colorado",
+  "definitionDialect": "",
+  "additional_text": "vinco rz CHÄK (1) cfr chäk (1a)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-chäk-tal aʼ muyal-ej",
+      "example_spa": "Se está poniendo roja la nube",
+      "dialect": null
+    },
+    {
+      "example_maya": "Uy-ich aʼ cheʼ-ej chäk-aj-ij i tuʼ-aj-ij Maʼ ti-ki-tun-t-aj",
+      "example_spa": "La fruta del palo se puso rojo y se pudrió No lo aprobamos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-kuchij u-chäk-tal Lubʼ-ij bʼät i laj box-aj-ij",
+      "example_spa": "Estaba poniéndose rojo Cayó granizo y todo se puso negro",
+      "dialect": null
+    }
+  ],
+  "uuid": "fe1627eb-b887-4c24-a600-f193131f3d89"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼaattik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pedirlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt kʼaattik > kʼaatik > kʼatik (op) Vocal puede acortarse en formas con la base transitiva vars kʼatik, kʼaatik cfr kʼatik paay ff, toj-kʼatik",
+  "examples": [
+    {
+      "example_maya": "Aj-Juan-ej tan-u-kʼaat-t-ik ten jun=tuul pekʼ",
+      "example_spa": "Juan me está pidiendo un perro",
+      "dialect": null
+    }
+  ],
+  "uuid": "5d9b46ef-37e6-44d1-926e-b80dade2bd77"
+}

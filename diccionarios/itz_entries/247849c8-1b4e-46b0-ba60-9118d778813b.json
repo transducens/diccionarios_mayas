@@ -1,0 +1,19 @@
+{
+  "entryWord": "pʼuʼpʼuʼuttal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ponerse chiboludo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vinco (19927/2710) rz PʼUT (1)",
+  "examples": [
+    {
+      "example_maya": "U-pach in-kʼekʼen-ej tan-u-pʼuʼ-pʼuʼut-tal",
+      "example_spa": "El lomo de mi coche está poniéndose chiboludo",
+      "dialect": null
+    }
+  ],
+  "uuid": "247849c8-1b4e-46b0-ba60-9118d778813b"
+}

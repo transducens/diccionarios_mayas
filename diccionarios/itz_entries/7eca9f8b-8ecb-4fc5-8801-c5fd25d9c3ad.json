@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaayoj (1a)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cayo, Belize",
+  "definitionDialect": "Español",
+  "additional_text": "np",
+  "examples": [
+    {
+      "example_maya": "Bʼel in-kaʼaj ti Kaayoj",
+      "example_spa": "Voy al Cayo",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "7eca9f8b-8ecb-4fc5-8801-c5fd25d9c3ad"
+}

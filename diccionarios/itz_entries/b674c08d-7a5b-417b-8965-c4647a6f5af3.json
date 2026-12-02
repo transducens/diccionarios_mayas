@@ -1,0 +1,19 @@
+{
+  "entryWord": "sätzʼbʼäl",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estirarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "pasl",
+  "examples": [
+    {
+      "example_maya": "Sätzʼ-bʼ-ij, bʼa-laʼ ya maʼ kiʼ",
+      "example_spa": "Lo estiraron, ahora no sirve",
+      "dialect": null
+    }
+  ],
+  "uuid": "b674c08d-7a5b-417b-8965-c4647a6f5af3"
+}

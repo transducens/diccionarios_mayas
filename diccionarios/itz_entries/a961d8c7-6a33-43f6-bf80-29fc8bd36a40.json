@@ -1,0 +1,29 @@
+{
+  "entryWord": "jutul (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "derrumbarse, caerse",
+  "definitionDialect": "general",
+  "additional_text": "vi (19932/328) rz JUT (1) cfr jutkaJal sin jubʼul (a)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-jut-ul aʼ witz-ej",
+      "example_spa": "Se está derumbando el cerro",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-jut-ul uy-ich aʼ jaʼas-ej, jach takʼ",
+      "example_spa": "Está cayendo la fruta del plátano, está muy maduro",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-witz aj-Paabloj tan-u-jut-ul",
+      "example_spa": "El cerro de Pablo, se está derrumbando",
+      "dialect": null
+    }
+  ],
+  "uuid": "a961d8c7-6a33-43f6-bf80-29fc8bd36a40"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "tʼubʼsik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ahondarlo, agravarlo, hacerlo grave",
+  "definitionDialect": "es",
+  "additional_text": "caus1 cfr tʼubʼkuntik, tʼubʼalkuntik",
+  "examples": [
+    {
+      "example_maya": "Aʼ jaʼ-ej t-u-tʼubʼ-s-aj u-kʼoj-aʼan-il",
+      "example_spa": "La lluvia le agravó su enfermedad",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tʼubʼ-es u-chʼak-al-il u-taan aʼ cheʼ-ej!",
+      "example_spa": "¡Ahondá el corte del frente del palo!",
+      "dialect": null
+    }
+  ],
+  "uuid": "cc1dd774-c8ef-4356-a877-38425fb42f01"
+}

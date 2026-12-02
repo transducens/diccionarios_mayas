@@ -1,0 +1,19 @@
+{
+  "entryWord": "wejkʼetak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "regoso, se riega mucho",
+  "definitionDialect": "es",
+  "additional_text": "adj3 sin wewejkij",
+  "examples": [
+    {
+      "example_maya": "Maʼ a-jach-tul-ik aʼ kostal-ej t-u-men aʼ ixiʼim-ej jach wej-kʼ-etak",
+      "example_spa": "No llenes mucho el saco porque el maíz es muy regoso",
+      "dialect": null
+    }
+  ],
+  "uuid": "cbaef46b-2c87-4a4b-9797-2a4805819882"
+}

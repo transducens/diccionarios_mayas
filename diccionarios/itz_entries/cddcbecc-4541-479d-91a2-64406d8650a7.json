@@ -1,0 +1,19 @@
+{
+  "entryWord": "tätäkkij",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pegado",
+  "definitionDialect": "es",
+  "additional_text": "adj2 rz TÄK (1)",
+  "examples": [
+    {
+      "example_maya": "Maʼ patal im-man t-u-men jach tä-täk-kij aʼ cheʼ t-aʼ bʼej-ej",
+      "example_spa": "No puedo pasar porque el palo está muy pegad al camino (haciéndolo intransitable)",
+      "dialect": null
+    }
+  ],
+  "uuid": "cddcbecc-4541-479d-91a2-64406d8650a7"
+}

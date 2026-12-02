@@ -1,0 +1,19 @@
+{
+  "entryWord": "chäk-chäk",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "muy rojo",
+  "definitionDialect": "es",
+  "additional_text": "cptadj (redup) rz CHÄK (1) cfr chäk (la), chäk-chäktal",
+  "examples": [
+    {
+      "example_maya": "Tal-es ten chäk-chäk",
+      "example_spa": "Tráemelo bien rojo",
+      "dialect": null
+    }
+  ],
+  "uuid": "9bef85ba-6072-4e48-aef9-680140e671c6"
+}

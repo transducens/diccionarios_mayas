@@ -1,0 +1,19 @@
+{
+  "entryWord": "et-käjtal",
+  "entryWordDialect": "b",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "vecino",
+  "definitionDialect": "",
+  "additional_text": "cptnag (posd) (prep & vp) rz KÄJ (1) cfr ajʼet-käjtal, ixʼet-käjtal, käjtal (a)",
+  "examples": [
+    {
+      "example_maya": "Inw-et=käj-tal, natzʼ ki-bʼaj-il",
+      "example_spa": "Mi vecino, estamos (vivimos) cerca",
+      "dialect": null
+    }
+  ],
+  "uuid": "389f9e54-640a-4427-8812-aeb1258e6d9e"
+}

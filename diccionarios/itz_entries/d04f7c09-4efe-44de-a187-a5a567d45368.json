@@ -1,0 +1,24 @@
+{
+  "entryWord": "famiilyaj",
+  "entryWordDialect": null,
+  "altEntryWord": "FAMIILYAJ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "familia, pariente",
+  "definitionDialect": "Spanish",
+  "additional_text": "N (Esp familia) nla sin et-chʼibʼal, et-kʼikʼel",
+  "examples": [
+    {
+      "example_maya": "Waʼyeʼ chʼij-een in-ʼabʼweelaj, in-ʼabʼweeloj in-naʼ, in-tat, in-tiiyaj-ooʼ tulakal in-famiilyaj-ooʼ wayeʼ-il-ooʼ",
+      "example_spa": "Aquí crecí, (mi) abuela, mi abuelo, mi mama, mi papa, mis tías, toda mi familia, son de aquí (19912324-29)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼoon ma(a)k yan ich a-famiilyaj?",
+      "example_spa": "¿Cuántas personas hay en su familia? (19932/320)",
+      "dialect": null
+    }
+  ],
+  "uuid": "d04f7c09-4efe-44de-a187-a5a567d45368"
+}

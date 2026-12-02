@@ -1,0 +1,34 @@
+{
+  "entryWord": "-al",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "participio intransitivo",
+  "definitionDialect": "",
+  "additional_text": "PART3 (2)",
+  "examples": [
+    {
+      "example_maya": "cheʼ tzʼop-al ich lukʼ",
+      "example_spa": "palo sembrado en el lodo (19927/2280)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Uy-it aʼ bʼaʼay-ej takʼ-al ti luʼum, u-taabʼ-ej lech-aʼan",
+      "example_spa": "El matate tiene el fondo pegado al suelo y el cordón está colgado, trabado (19927/2281)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ kʼaap-ej t-u-kal ix-chʼup kʼaʼl-al",
+      "example_spa": "El collar en el cuello de la mujer está trabado (19927/231)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach nay-al uy-ool",
+      "example_spa": "Está muy quieto (19927/1731)",
+      "dialect": null
+    }
+  ],
+  "uuid": "233761ba-aff0-4ec1-bfff-6da37cb4f368"
+}

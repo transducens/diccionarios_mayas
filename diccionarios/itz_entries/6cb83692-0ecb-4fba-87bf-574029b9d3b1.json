@@ -1,0 +1,39 @@
+{
+  "entryWord": "utak (2)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "viene, viniendo, va a venir",
+  "definitionDialect": "Español",
+  "additional_text": "adv, auxasp rz TAL (1) cfr tal (1a), tak (2)",
+  "examples": [
+    {
+      "example_maya": "Utak mak-ooʼ",
+      "example_spa": "Vienen gentes",
+      "dialect": null
+    },
+    {
+      "example_maya": "Utak-ech wa maʼ?",
+      "example_spa": "Are going to come or not?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Utak seebʼ",
+      "example_spa": "Viene pronto (19932/977)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Utak u-bʼet-ej uy-otoch",
+      "example_spa": "Viene a hacer su casa (19932/ 2150)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Utak-en seebʼ t-aw-otoch",
+      "example_spa": "Voy a venir pronto a tu casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "6cb83692-0ecb-4fba-87bf-574029b9d3b1"
+}

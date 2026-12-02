@@ -1,0 +1,24 @@
+{
+  "entryWord": "liʼlitzʼkij",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "liso, resbaloso, pulido",
+  "definitionDialect": "",
+  "additional_text": "adj2 (1992197-99) rz LITZʼ (1) sin litzʼkʼitak",
+  "examples": [
+    {
+      "example_maya": "Aʼ bej-ooʼ-ej jach liʼ-litzʼ-kij(-tak)",
+      "example_spa": "Los caminos están muy resbalosos",
+      "dialect": null
+    },
+    {
+      "example_maya": "I aʼ cheʼ-ej liʼ-litzʼ-kij, t-u-men chʼul",
+      "example_spa": "Y el palo estaba liso porque estaba mojado",
+      "dialect": null
+    }
+  ],
+  "uuid": "004ee3aa-9151-4ac4-af92-326a471681e8"
+}

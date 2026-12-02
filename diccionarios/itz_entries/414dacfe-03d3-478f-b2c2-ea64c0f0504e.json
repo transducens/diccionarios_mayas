@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼaʼ chiʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "saliva, escupida",
+  "definitionDialect": "Spanish",
+  "additional_text": "frnposd (nlb of n1) rz CHIʼ (1) cfr kʼaʼ uchiʼ sin tuuʼ (la)",
+  "examples": [
+    {
+      "example_maya": "U-kaʼ aʼ chiʼ-ej jo-jol-kij",
+      "example_spa": "La saliva es resbalosa",
+      "dialect": null
+    }
+  ],
+  "uuid": "414dacfe-03d3-478f-b2c2-ea64c0f0504e"
+}

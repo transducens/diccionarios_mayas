@@ -1,0 +1,19 @@
+{
+  "entryWord": "yan kʼin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hay días, a veces",
+  "definitionDialect": "es",
+  "additional_text": "fradv (exist n1) rz YAAN (1)",
+  "examples": [
+    {
+      "example_maya": "Yan kʼin k-u-tal i yan kʼin maʼ tun-tal",
+      "example_spa": "Hay días que viene y días que no viene",
+      "dialect": null
+    }
+  ],
+  "uuid": "d9c23388-50bc-445b-8bc4-fc739712a7ec"
+}

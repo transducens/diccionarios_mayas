@@ -1,0 +1,29 @@
+{
+  "entryWord": "mum (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tierno",
+  "definitionDialect": "general",
+  "additional_text": "radj cfr mumum; ixmum luunaj, ixmum ʼuj, mum-mum",
+  "examples": [
+    {
+      "example_maya": "k-u-chäk-ik aʼ bʼaʼax-tak mum",
+      "example_spa": "se coce las cosas tiernas (19912135)",
+      "dialect": null
+    },
+    {
+      "example_maya": "jach mum",
+      "example_spa": "está muy tierno (19912428)",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-bʼuʼul bʼox, mum",
+      "example_spa": "Mi frijol negro está tierno (19932/534)",
+      "dialect": null
+    }
+  ],
+  "uuid": "eb81f47d-3f49-44b3-80bf-2fa173778c62"
+}

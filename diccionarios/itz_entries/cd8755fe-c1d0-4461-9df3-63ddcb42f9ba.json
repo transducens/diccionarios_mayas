@@ -1,0 +1,24 @@
+{
+  "entryWord": "ʼeskweelaj",
+  "entryWordDialect": "1a",
+  "altEntryWord": "ʼESKWEELAJ",
+  "altEntryWordDialect": "1",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "escuela",
+  "definitionDialect": "",
+  "additional_text": "N (Esp escuela) nla (19912363-66) (19927/2721)",
+  "examples": [
+    {
+      "example_maya": "Yan, kʼu=naj, yan ʼeskweela(j) yan pweestosaludʼ tuʼux k-u-kʼoch-ol kʼoj-aʼan-ooʼ",
+      "example_spa": "Hay iglesia, hay escuela, hay puesto de salud donde llegan enfermos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jun=muuchʼ paal-ooʼ näk-aʼan-ooʼ ich ʼeskweelaj i maʼ tan-u-peek-ooʼ",
+      "example_spa": "Un grupo de niños están sentados adentro de la escuela y no se mueven",
+      "dialect": null
+    }
+  ],
+  "uuid": "cd8755fe-c1d0-4461-9df3-63ddcb42f9ba"
+}

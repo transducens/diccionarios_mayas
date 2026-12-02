@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼikʼ-näkil",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "disentería",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptn2bii/3d (n4 & n1) rz NÄKʼ (1) cfr ixkʼikʼ-näkil, kʼikʼ-näkʼ",
+  "examples": [
+    {
+      "example_maya": "Yan ten kʼikʼ=näkil",
+      "example_spa": "Tengo disentería (19932/461)",
+      "dialect": null
+    }
+  ],
+  "uuid": "89d3bb30-c600-480e-811b-be914c424f57"
+}

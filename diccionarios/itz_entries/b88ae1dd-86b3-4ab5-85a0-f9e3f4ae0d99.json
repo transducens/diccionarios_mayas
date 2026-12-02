@@ -1,0 +1,24 @@
+{
+  "entryWord": "ixkiʼmak-ʼolal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "fiesta, feria, alegría",
+  "definitionDialect": "es",
+  "additional_text": "cptn2bii/6b (adj & n1) (1991920) rz OOL (1) cfr ixkiʼmak-ʼoolal, kiʼmak-ʼool (a)",
+  "examples": [
+    {
+      "example_maya": "In-kaaj im-bet-ej ix-kimak=ʼol-al tiʼku=naj",
+      "example_spa": "Voy hacer fiesta en la igelsia",
+      "dialect": null
+    },
+    {
+      "example_maya": "Laʼaytiʼ uy(-ix)-kiʼmak=ʼol-al aʼ kaj jeʼ-la-ej",
+      "example_spa": "Esa es la fiesta del pueblo éste",
+      "dialect": null
+    }
+  ],
+  "uuid": "b88ae1dd-86b3-4ab5-85a0-f9e3f4ae0d99"
+}

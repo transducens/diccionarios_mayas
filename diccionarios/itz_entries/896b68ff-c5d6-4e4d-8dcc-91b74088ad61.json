@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼopkʼaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hundirse (de repente)",
+  "definitionDialect": "",
+  "additional_text": "vi (celer) (19926/1112) cfr tzʼopol",
+  "examples": [
+    {
+      "example_maya": "Aʼ wakax-ej tan-u-tzʼop-k-aJ-al ich aʼ lukʼ-ej",
+      "example_spa": "El ganado se está hundiendo dentro del lodo",
+      "dialect": null
+    }
+  ],
+  "uuid": "896b68ff-c5d6-4e4d-8dcc-91b74088ad61"
+}

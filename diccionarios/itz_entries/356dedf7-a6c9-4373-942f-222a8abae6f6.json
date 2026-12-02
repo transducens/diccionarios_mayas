@@ -1,0 +1,24 @@
+{
+  "entryWord": "xanaʼ (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "zapatos",
+  "definitionDialect": "",
+  "additional_text": "nla cfr ajmaʼ-xanaʼ, ajmen-xanaʼ, jupik uxanaʼ, taan uxanaʼ, taan xanaʼ",
+  "examples": [
+    {
+      "example_maya": "T-in-ta-s-aj aʼ xanaʼ-ej y-okʼ a-jup-ik t-aw-ok",
+      "example_spa": "Trajé los zapatos para que te los pongas en los pies (197912/126)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ tan-in-käx-t-ik in-xanaʼ t-u-men jach ekʼ=jochʼ-eʼen",
+      "example_spa": "No encuentro mis zapatos porque está muy oscuro (19927/261)",
+      "dialect": null
+    }
+  ],
+  "uuid": "356dedf7-a6c9-4373-942f-222a8abae6f6"
+}

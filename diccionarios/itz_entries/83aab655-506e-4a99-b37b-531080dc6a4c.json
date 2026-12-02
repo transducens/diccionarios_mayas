@@ -1,0 +1,34 @@
+{
+  "entryWord": "kʼaan (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cuerda, pita larga, hamaca",
+  "definitionDialect": "",
+  "additional_text": "nla cfr ichak kʼaan, kabʼkʼaan, xetʼel kʼaan",
+  "examples": [
+    {
+      "example_maya": "kaan tiïj pis",
+      "example_spa": "cuerda para medir",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-xit-ik aʼkʼaan-ej",
+      "example_spa": "Tiende la hamaca",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼ bʼin-een ti chi-tal t-in-kaan",
+      "example_spa": "y fui a acostarme en mi hamaca (199110109)",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-käx-bʼ-äl aʼ kʼaan-ej, ti jum=pe cheʼ",
+      "example_spa": "Amarran la hamaca a un palo (199122247-248)",
+      "dialect": null
+    }
+  ],
+  "uuid": "83aab655-506e-4a99-b37b-531080dc6a4c"
+}

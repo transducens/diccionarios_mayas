@@ -1,0 +1,24 @@
+{
+  "entryWord": "saabʼadʼoj (la)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sábado",
+  "definitionDialect": "Spanish",
+  "additional_text": "np (nlc) (19932/2239) (19933/259)",
+  "examples": [
+    {
+      "example_maya": "In-ten-kʼoch-een bʼiyeernes i saabʼadʼoj uch-ij aʼ kin-s-aj-ej",
+      "example_spa": "Yo llegué viernes y sábado cuando sucedió la matanza",
+      "dialect": null
+    },
+    {
+      "example_maya": "Saabʼadʼoj u-kʼin in-kʼabʼaʼ K-im-pakʼ-t-ik kaʼ tak-ech ti okʼot",
+      "example_spa": "Sábado es mi cumpleaños Espero que vengas a bailar",
+      "dialect": null
+    }
+  ],
+  "uuid": "85a858dd-0f3f-49c2-9ea0-0c4af0ca410d"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "tʼäjik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "gotearlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr sin chʼajik",
+  "examples": [
+    {
+      "example_maya": "Tʼäj-äʼ aʼ tzʼak t-inw-ich-ej",
+      "example_spa": "Gotea la medicina en mi ojo",
+      "dialect": null
+    }
+  ],
+  "uuid": "9ab949b2-867e-4af0-8772-f6cb28338155"
+}

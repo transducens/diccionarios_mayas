@@ -1,0 +1,24 @@
+{
+  "entryWord": "tak",
+  "entryWordDialect": null,
+  "altEntryWord": "talak",
+  "altEntryWordDialect": null,
+  "altEntryWord2": "tak",
+  "altEntryWordDialect2": "obl",
+  "definition": "que venga",
+  "definitionDialect": "general",
+  "additional_text": "vir (EID) (199115189-91) (197910/2220) rz TAL (1) cfr tal (1a), utak",
+  "examples": [
+    {
+      "example_maya": "Ya yan, ʼox=pʼe mes xik-ech, ti tzʼon i maʼ tak-ech",
+      "example_spa": "Ya tienes tres meses que fuiste a tirar y no has venido",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kʼaʼt-ij kaʼ tak-ech",
+      "example_spa": "Quiero que vengas",
+      "dialect": null
+    }
+  ],
+  "uuid": "c395941a-cb58-4e61-8d8b-170c5bbff6ab"
+}

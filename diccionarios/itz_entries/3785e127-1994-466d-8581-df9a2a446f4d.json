@@ -1,0 +1,19 @@
+{
+  "entryWord": "jal-sumtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "persogarlo, cambiarlo de lugar",
+  "definitionDialect": "",
+  "additional_text": "cptvt (ap & n1) rz SUM (1) sin jel-sumtik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-jal=sum-t-ik u-tzimin",
+      "example_spa": "Está persogando su bestia",
+      "dialect": null
+    }
+  ],
+  "uuid": "3785e127-1994-466d-8581-df9a2a446f4d"
+}

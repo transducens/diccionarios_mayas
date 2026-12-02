@@ -1,0 +1,19 @@
+{
+  "entryWord": "tul-chʼintik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "empujarlo",
+  "definitionDialect": "general",
+  "additional_text": "vt tul-chʼin > tul-chʼiin (op, esp / __#) rz CHʼIN (1) sin len-chʼintik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tul=chʼi(i)n-t-ik aʼ tun-ich-ej",
+      "example_spa": "Está empujando la piedra",
+      "dialect": null
+    }
+  ],
+  "uuid": "4f291270-4f6c-4af7-9624-41f31e74ae9e"
+}

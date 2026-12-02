@@ -1,0 +1,29 @@
+{
+  "entryWord": "lox (1a)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pegar, pelear",
+  "definitionDialect": "Spanish",
+  "additional_text": "ap (19932/2271) (19932/2272) cfr ajlox, ixlox, loox; tzaj-lox, tzay-loxtik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-lox-ooʼ",
+      "example_spa": "Están pegando, peleando",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Bʼaay-loʼ lox-n-aj-een",
+      "example_spa": "Así pegué",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Maʼ lox-n-ak-en",
+      "example_spa": "No he pegado",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "d970a7db-94fc-49dc-9288-22af9bfef1b9"
+}

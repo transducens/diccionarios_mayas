@@ -1,0 +1,24 @@
+{
+  "entryWord": "käjtal (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "vivienda, vida",
+  "definitionDialect": "",
+  "additional_text": "nvp sin kuxtal (b)",
+  "examples": [
+    {
+      "example_maya": "u-käj-tal aʼwinik-ej",
+      "example_spa": "la vivienda, vida del hombre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan u-xok-il u-käj-tal aʼ winik-ej",
+      "example_spa": "Están leyendo la vida, conducta del hombre (19932/1116)",
+      "dialect": null
+    }
+  ],
+  "uuid": "f5209247-df81-4323-846d-d4e011391ec6"
+}

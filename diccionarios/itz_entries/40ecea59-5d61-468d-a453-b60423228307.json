@@ -1,0 +1,19 @@
+{
+  "entryWord": "käs-pachtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "molerlo la segunda vez",
+  "definitionDialect": "",
+  "additional_text": "cptvt (adv & n1) rz PACH (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-käs=pach-t-ik u-säkan",
+      "example_spa": "Está moliendo su masa por segunda vez",
+      "dialect": null
+    }
+  ],
+  "uuid": "40ecea59-5d61-468d-a453-b60423228307"
+}

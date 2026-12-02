@@ -1,0 +1,24 @@
+{
+  "entryWord": "emel uluunaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "menstruar, tener la regla, bajar su luna",
+  "definitionDialect": "",
+  "additional_text": "frvi (vir nval) rz EM (1), LUUNAJ (1)",
+  "examples": [
+    {
+      "example_maya": "Em-ij u-luunaj",
+      "example_spa": "Bajó su luna, menstruó",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-uy-em-el in-luunaj",
+      "example_spa": "Estoy menstruando",
+      "dialect": null
+    }
+  ],
+  "uuid": "077d0af0-d669-45fa-8542-a734487a9331"
+}

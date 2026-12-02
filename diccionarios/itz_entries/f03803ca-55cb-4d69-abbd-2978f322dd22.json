@@ -1,0 +1,24 @@
+{
+  "entryWord": "ajMaayaj",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Maya",
+  "definitionDialect": "Spanish",
+  "additional_text": "nadj2ciib rz MAAYAJ (1)",
+  "examples": [
+    {
+      "example_maya": "aʼ luʼum-ooʼ jeʼ-loʼ, käj-aʼan, nuk-uch winik-ooʼ jach uch-ij, aj-Maayaj-ooʼ",
+      "example_spa": "En esas tierras, vivían grandes hombres hace mucho tiempo, los Mayas (1992314-16)",
+      "dialect": null
+    },
+    {
+      "example_maya": "aʼ uch-ij-ej, Tayasal, tuʼux yan, ruuinaj-ooʼ tuʼux yan, kaj-tal-il-tak, aj-Maayaj-ooʼ kux-l-aj-ooʼ-iʼij",
+      "example_spa": "Anteriormente fue Tayasal, donde habian ruinas, donde había pueblo también de los Mayas que vivieron allí (1992388-91)",
+      "dialect": null
+    }
+  ],
+  "uuid": "f03803ca-55cb-4d69-abbd-2978f322dd22"
+}

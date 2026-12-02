@@ -1,0 +1,19 @@
+{
+  "entryWord": "kinsäj-pekʼ",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "matar perro",
+  "definitionDialect": "general",
+  "additional_text": "cptap (ap2 & n1) (19807/2429) rcs KIM (1), PEKʼ (1) cfr kinsaj (a), kinsäj-pekʼnajaan",
+  "examples": [
+    {
+      "example_maya": "K-im-pak-t-ik maʼkin-s-äj=pekʼ-n-ak-ech",
+      "example_spa": "Espero que no hayas matado perro",
+      "dialect": null
+    }
+  ],
+  "uuid": "603080a0-1645-4abd-b498-5dbb03157ac6"
+}

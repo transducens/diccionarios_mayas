@@ -1,0 +1,24 @@
+{
+  "entryWord": "kajil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pueblo de",
+  "definitionDialect": "es",
+  "additional_text": "n3a (199222-3) (19933/236) rz KAJ (1) cfr kaj (la)",
+  "examples": [
+    {
+      "example_maya": "Aʼ kin kaʼ jokʼ-een t-u-noj kaj-il Gwatemaalaj-ej",
+      "example_spa": "El día que salí a la ciudad de Guatemala",
+      "dialect": "itz"
+    },
+    {
+      "example_maya": "U-kaj-il San ʼAndres-ej jokʼ-een-iij t-u-men jach uy-oj-el-ooʼ ok-ol u-yum-il",
+      "example_spa": "Del pueblo de San Andrés, me salí porque la gente mucho saben robar",
+      "dialect": "itz"
+    }
+  ],
+  "uuid": "6526c252-ce40-4eb4-b256-6461d524d949"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "täkkʼätak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "trastabillándose, dando trastumbos",
+  "definitionDialect": "es",
+  "additional_text": "adj3 rz TÄK (1) cfr takkʼatak",
+  "examples": [
+    {
+      "example_maya": "Täk-kʼ-ätak-en",
+      "example_spa": "Estoy trastabillándome",
+      "dialect": null
+    },
+    {
+      "example_maya": "Täk-kʼ-ätak u-tal aʼ winik-ej",
+      "example_spa": "Se viene trastabillando el hombre The man is coming stumbling",
+      "dialect": null
+    }
+  ],
+  "uuid": "8f40df1e-54c8-43dd-9077-866cb91cc1e9"
+}

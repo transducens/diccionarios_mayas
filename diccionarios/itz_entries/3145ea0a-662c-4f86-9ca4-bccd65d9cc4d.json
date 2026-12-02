@@ -1,0 +1,19 @@
+{
+  "entryWord": "xuxil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "avispero, montón de avispas",
+  "definitionDialect": "es",
+  "additional_text": "n3a, n3b rz XUX (1)",
+  "examples": [
+    {
+      "example_maya": "Uy-otoch aʼ xux-ej nojoch, chen maʼan u-xux-il",
+      "example_spa": "El panal es grande pero no tiene avispero",
+      "dialect": null
+    }
+  ],
+  "uuid": "3145ea0a-662c-4f86-9ca4-bccd65d9cc4d"
+}

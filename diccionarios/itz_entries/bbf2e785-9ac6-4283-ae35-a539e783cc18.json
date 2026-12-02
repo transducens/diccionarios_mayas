@@ -1,0 +1,19 @@
+{
+  "entryWord": "primabʼeeraj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "primavera Tiempo cuando empiezan las lluvias: fin de mayo, junio, julio",
+  "definitionDialect": "Spanish",
+  "additional_text": "nla",
+  "examples": [
+    {
+      "example_maya": "Tan-u-pul-ik u-leʼ aʼ cheʼ-ooʼ-ej t-u-men kʼoch-ij primabʼeeraj",
+      "example_spa": "Están botando todas las hojas de los árboles porque llegó la primavera",
+      "dialect": null
+    }
+  ],
+  "uuid": "bbf2e785-9ac6-4283-ae35-a539e783cc18"
+}

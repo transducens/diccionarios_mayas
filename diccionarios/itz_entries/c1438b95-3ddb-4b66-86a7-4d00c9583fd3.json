@@ -1,0 +1,19 @@
+{
+  "entryWord": "nasyonal (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "nacional",
+  "definitionDialect": "es",
+  "additional_text": "radj",
+  "examples": [
+    {
+      "example_maya": "in-ten-ej aj-meyaj-il-en Paarkej Nasyonal Tikʼal",
+      "example_spa": "yo soy trabajador del parque nacional Tikal (19922186-87)",
+      "dialect": "itza"
+    }
+  ],
+  "uuid": "c1438b95-3ddb-4b66-86a7-4d00c9583fd3"
+}

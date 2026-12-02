@@ -1,0 +1,24 @@
+{
+  "entryWord": "siis-ʼool",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "fresco",
+  "definitionDialect": "Español",
+  "additional_text": "cptadj (adj & n1) rz OOL (1)",
+  "examples": [
+    {
+      "example_maya": "u-taʼnaj-ooʼ k-u-bʼet-ik- ooʼ-ej, puuroj xaʼan porke k-uy-aʼl-ik-ooʼ-ej jach bʼin mas siis=ʼool",
+      "example_spa": "sus casas que hacen son de puro guano, porque dicen que es mucho más fresco, dicen (19912372-75)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach siis=ʼool aʼ kʼin-ej",
+      "example_spa": "Está fresco el día",
+      "dialect": null
+    }
+  ],
+  "uuid": "1ea9e89f-5644-4d52-8f47-da3b1104fdb4"
+}

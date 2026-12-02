@@ -1,0 +1,29 @@
+{
+  "entryWord": "lek (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tol Lagenaria siceraria Guía cultivada Se usa para cargar agua o guardar tortillas",
+  "definitionDialect": "general",
+  "additional_text": "nla atr",
+  "examples": [
+    {
+      "example_maya": "Aʼ lek-ej tul et-el waj",
+      "example_spa": "El tol está lleno de tortillas",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ich aʼ lek-ej yan waj chokoj",
+      "example_spa": "Adentro del tol hay tortilla caliente (19927/2282)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ taasaj-ej pix-aʼan et-el aʼ lek-ej",
+      "example_spa": "La taza está tapada con el tol (19927/2294)",
+      "dialect": null
+    }
+  ],
+  "uuid": "db2ee77a-771b-4579-94cf-943211d3f9f5"
+}

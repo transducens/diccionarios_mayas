@@ -1,0 +1,19 @@
+{
+  "entryWord": "kuch-pach",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cargar en la espalda sin mecapal",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptap (ap & n1) kuch=pach > kuchpaach / __# (op) cfr kuch (1a) var kuch-paach",
+  "examples": [
+    {
+      "example_maya": "Tan-in-kuch=pach",
+      "example_spa": "Estoy cargando sin mecapal",
+      "dialect": null
+    }
+  ],
+  "uuid": "0c355d37-e979-4b00-977f-74d6775005d5"
+}

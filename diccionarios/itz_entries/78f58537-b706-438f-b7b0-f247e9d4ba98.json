@@ -1,0 +1,19 @@
+{
+  "entryWord": "piikpaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "soplarse",
+  "definitionDialect": "",
+  "additional_text": "pas2 rz PIIK (1)",
+  "examples": [
+    {
+      "example_maya": "Aʼ kʼaakʼ-ej tan-u-piik-p-aJ-al y-okʼ u-lok aʼ kum-ej",
+      "example_spa": "El fuego lo están soplando para que hierva la olla",
+      "dialect": null
+    }
+  ],
+  "uuid": "78f58537-b706-438f-b7b0-f247e9d4ba98"
+}

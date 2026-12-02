@@ -1,0 +1,19 @@
+{
+  "entryWord": "jaabil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "año de",
+  "definitionDialect": "es",
+  "additional_text": "n3a",
+  "examples": [
+    {
+      "example_maya": "Käj-aʼan-en waʼyej t-u-jaab-il 1980",
+      "example_spa": "He vivido aquí desde el año de 1980 (19933/23)",
+      "dialect": null
+    }
+  ],
+  "uuid": "790efb6c-d5f1-46cf-90da-152140d0e5b7"
+}

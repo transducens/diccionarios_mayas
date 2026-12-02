@@ -1,0 +1,19 @@
+{
+  "entryWord": "pitzʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "torcerse (hilo), empujarse (canoa)",
+  "definitionDialect": "general",
+  "additional_text": "vi cfr pitzʼkʼaJal",
+  "examples": [
+    {
+      "example_maya": "Tan-u-pitzʼ-il aʼ tämän-ej",
+      "example_spa": "Están torciendo el hilo de algodón",
+      "dialect": null
+    }
+  ],
+  "uuid": "93c80d19-4f36-4a24-af9d-bf94953cc1a6"
+}

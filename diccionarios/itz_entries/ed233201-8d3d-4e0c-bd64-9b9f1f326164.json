@@ -1,0 +1,44 @@
+{
+  "entryWord": "tiyeempoj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tiempo",
+  "definitionDialect": "",
+  "additional_text": "nla (19912124-26) (199124121) (199124132) (199124439-40) cfr kʼin (1a)",
+  "examples": [
+    {
+      "example_maya": "Bʼix k-a-man-s-ik aʼ tiyeempoj-ej?",
+      "example_spa": "¿Cómo pasas el tiempo?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ tiyeempoj-ej (/aʼ kʼin-ej) tan-u-siis-tal",
+      "example_spa": "El tiempo se está poniendo frío",
+      "dialect": null
+    },
+    {
+      "example_maya": "t-u-men aʼ kʼin-ooʼ jeʼ-loʼ-ej u-kʼabʼaʼ-ej tiyeempoj kaniikulaj",
+      "example_spa": "porque esos días se llaman tiempo de canícula",
+      "dialect": null
+    },
+    {
+      "example_maya": "(t-aʼ) tiyeempo bʼa-jeʼ-laʼ-ej maʼ toj",
+      "example_spa": "hace un año en este tiempo, no",
+      "dialect": null
+    },
+    {
+      "example_maya": "Lubʼ-ij aʼ jaʼ kon tiyeempoj-ej",
+      "example_spa": "Cayó el agua con tiempo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan mak, t-aʼ tiyeempoj-ooʼ jeʼ-loʼ kaʼ tal-ooʼ-ej",
+      "example_spa": "Hay gentes en aquellos tiempos que vinieron",
+      "dialect": null
+    }
+  ],
+  "uuid": "ed233201-8d3d-4e0c-bd64-9b9f1f326164"
+}

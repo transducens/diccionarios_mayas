@@ -1,0 +1,19 @@
+{
+  "entryWord": "las-seeys",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "a las seis",
+  "definitionDialect": "",
+  "additional_text": "cptadv (prt & num) (199122154-57)",
+  "examples": [
+    {
+      "example_maya": "k-u-tal-el-ooʼ ich kʼaax-ej las=seeys, las=siiyete(j) akʼäʼ, tan-u-kʼoch-ol-00ʼ",
+      "example_spa": "vienen del monte a las seis, a las siete de la noche están llegando",
+      "dialect": null
+    }
+  ],
+  "uuid": "87e1e212-7e8b-4113-8e78-a88751ea7217"
+}

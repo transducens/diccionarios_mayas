@@ -1,0 +1,34 @@
+{
+  "entryWord": "no-xiʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "grande",
+  "definitionDialect": "Español",
+  "additional_text": "cptadj (adj & adj) noj=xibʼ > noxiʼ (op) Puede refirir a macho o hembra o cosas Sólo precede sustantivo No requiere clasificadores nominales rcs NOJ (1), XIBʼ (1) cfr noj-xibʼ, ajno-xiʼ sin nojoch",
+  "examples": [
+    {
+      "example_maya": "t-uy-il-aj-00ʼ jun=tuul no=xiʼ ix-chʼup",
+      "example_spa": "vieron una gran mujer (1991323)",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-uy-il-ik-ooʼ-ej jun=tuul no=xiʼ aj-koj",
+      "example_spa": "Veían un gran león (19911364)",
+      "dialect": null
+    },
+    {
+      "example_maya": "aj-no=xiʼ koj",
+      "example_spa": "el gran león",
+      "dialect": null
+    },
+    {
+      "example_maya": "aʼ no=xiʼ tun-ich-ej",
+      "example_spa": "la gran piedra",
+      "dialect": null
+    }
+  ],
+  "uuid": "b4c51a7a-f4d0-4b57-850c-e762195f8afb"
+}

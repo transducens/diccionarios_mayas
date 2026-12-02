@@ -1,0 +1,24 @@
+{
+  "entryWord": "tzʼakil (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "en la curación",
+  "definitionDialect": "",
+  "additional_text": "gerl",
+  "examples": [
+    {
+      "example_maya": "Tan u-tzʼak-il",
+      "example_spa": "Están en la curación (19927/2864)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-aj-ij u-tzʼak-il",
+      "example_spa": "Estaban en la curación (19927/2864)",
+      "dialect": null
+    }
+  ],
+  "uuid": "598f00a1-e113-4d05-8e70-978096c878b4"
+}

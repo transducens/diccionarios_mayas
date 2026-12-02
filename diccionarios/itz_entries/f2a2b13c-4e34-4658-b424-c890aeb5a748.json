@@ -1,0 +1,19 @@
+{
+  "entryWord": "paantik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "excavarse",
+  "definitionDialect": "Español",
+  "additional_text": "vr rz PAAN (1)",
+  "examples": [
+    {
+      "example_maya": "Aʼ luʼum-ej tan-u-pa(a)n-t-ik u-bʼaj tuʼux k-u-lubʼ-ul aʼ jaʼ-ej",
+      "example_spa": "La tierra está excavándose donde cae el agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "f2a2b13c-4e34-4658-b424-c890aeb5a748"
+}

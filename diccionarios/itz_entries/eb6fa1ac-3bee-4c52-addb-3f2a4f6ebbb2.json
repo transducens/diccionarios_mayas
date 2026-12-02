@@ -1,0 +1,24 @@
+{
+  "entryWord": "ya-kuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estimarlo, contemplarlo, cuidarlo",
+  "definitionDialect": "",
+  "additional_text": "caus2 Sólo sentido positivo de contemplarlo rcs YAJ (3), KUN (2) cfr yaj-kuntik",
+  "examples": [
+    {
+      "example_maya": "Tan-in-ya(j)-kun-t-ik aʼ paal jeʼ-laʼ",
+      "example_spa": "Estoy estimando mucho a este niño",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-nokʼ-ej tan-in-ya(j)-kun-t-ik y-okʼ maʼ u-jat-äl ten",
+      "example_spa": "Estoy cuidando mi ropa para que no se me rompa",
+      "dialect": null
+    }
+  ],
+  "uuid": "eb6fa1ac-3bee-4c52-addb-3f2a4f6ebbb2"
+}

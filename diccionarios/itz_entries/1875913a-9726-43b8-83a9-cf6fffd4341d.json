@@ -1,0 +1,24 @@
+{
+  "entryWord": "noj-kaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ciudad, pueblo grande",
+  "definitionDialect": "",
+  "additional_text": "frn2dii (adj n1) Generalmente sin clasificador nominal rz KAJ (1)",
+  "examples": [
+    {
+      "example_maya": "Aʼ-kaʼ kʼoch-ooʼ ti jum=pʼe noj=kaj-ej, t-u-käx-t-aj-ooʼ jun=ku(ul) moʼnok naj",
+      "example_spa": "Cuando llegaron a una ciudad, buscaron una pequeña casa (199117173-74)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼ laj=wej(-00ʼ) aʼ poolis ooʼ ich aʼ noj=kaj-ej",
+      "example_spa": "Entonces regaron la policia adentro de la ciudad (199117229)",
+      "dialect": null
+    }
+  ],
+  "uuid": "1875913a-9726-43b8-83a9-cf6fffd4341d"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼakʼas-naay",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "soñar malos sueños",
+  "definitionDialect": "es",
+  "additional_text": "cptvact (adv[redup] & vact) (19804/ 412) rz KAS (1)",
+  "examples": [
+    {
+      "example_maya": "Aʼ-kaʼ ti wen-een-ej kap-een ti kʼa-kʼas=naay",
+      "example_spa": "Cuando dormí, empecé a soñar malos sueños",
+      "dialect": null
+    }
+  ],
+  "uuid": "96bbd80e-5841-4315-b8e8-f6d5af3a49a2"
+}

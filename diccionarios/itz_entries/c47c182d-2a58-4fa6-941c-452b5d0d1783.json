@@ -1,0 +1,24 @@
+{
+  "entryWord": "chuj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tecomate",
+  "definitionDialect": "Spanish",
+  "additional_text": "nla Crescentia spp Ics",
+  "examples": [
+    {
+      "example_maya": "Aʼ chuj-ej k-u-bʼi-s-ik yaabʼ jaʼ",
+      "example_spa": "El tecomate lleva bastante agua",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-ʼakʼ-il chuj",
+      "example_spa": "guía de tecomate Guía cultivada",
+      "dialect": null
+    }
+  ],
+  "uuid": "c47c182d-2a58-4fa6-941c-452b5d0d1783"
+}

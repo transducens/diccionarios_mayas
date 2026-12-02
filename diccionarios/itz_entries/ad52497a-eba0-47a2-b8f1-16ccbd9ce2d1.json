@@ -1,0 +1,24 @@
+{
+  "entryWord": "xup (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "gasto",
+  "definitionDialect": "es",
+  "additional_text": "nva4",
+  "examples": [
+    {
+      "example_maya": "Aʼ xup-ej jach noj-och t-inw-otoch",
+      "example_spa": "El gasto es muy grande en mi casa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ xup t-inw-otoch-ej jach noj-och",
+      "example_spa": "El gasto de mi casa es muy grande",
+      "dialect": null
+    }
+  ],
+  "uuid": "ad52497a-eba0-47a2-b8f1-16ccbd9ce2d1"
+}

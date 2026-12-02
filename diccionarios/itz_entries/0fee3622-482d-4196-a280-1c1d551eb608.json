@@ -1,0 +1,34 @@
+{
+  "entryWord": "may (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "casco, pata, pezuña",
+  "definitionDialect": "",
+  "additional_text": "nla (19911624-25) (19911647-49) (19926/1210) cfr ajʼekʼ-may, ʼekʼ-may",
+  "examples": [
+    {
+      "example_maya": "Aʼ may t-in-jan-t-aj jatzʼ=kaʼ-ej jach kiʼ",
+      "example_spa": "La pezuña que comí temprano estaba muy sabrosa",
+      "dialect": null
+    },
+    {
+      "example_maya": "maʼ a-bʼel a-jan-t-ej uy-ok tuʼux yan u-may-ej",
+      "example_spa": "no vayas a comer las patas donde tiene sus cascos",
+      "dialect": null
+    },
+    {
+      "example_maya": "I teʼ in-chʼuy-kin-m-aj yokʼ u-kʼaakʼ inw-ätan, u-may-tak aʼ keej-ej",
+      "example_spa": "Y allí lo he colgado sobre el fuego de mi esposa, los cascos del venado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chen u-may-tak pʼat-i(j) ten",
+      "example_spa": "Sólo las pezuñas me quedaron",
+      "dialect": null
+    }
+  ],
+  "uuid": "0fee3622-482d-4196-a280-1c1d551eb608"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "molik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "juntarse, congregarse",
+  "definitionDialect": "",
+  "additional_text": "vr (1991952 53) rz MOL (1)",
+  "examples": [
+    {
+      "example_maya": "T-u-mol-aj u-bʼaj-ooʼ ti kʼu=naj",
+      "example_spa": "Se juntaron en la iglesia",
+      "dialect": null
+    },
+    {
+      "example_maya": "I ki-mol-ik ki-bʼaj aʼ kʼin bʼel=ki-kaʼa(j) ki-chun-uʼ ki-meyaj-ej",
+      "example_spa": "Y nos juntamos el día que vamos a empezar nuestro trabajo",
+      "dialect": null
+    }
+  ],
+  "uuid": "cf9242fb-0d88-48be-b76d-c55314ffdde6"
+}

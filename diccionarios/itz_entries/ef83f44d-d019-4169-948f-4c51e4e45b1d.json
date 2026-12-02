@@ -1,0 +1,24 @@
+{
+  "entryWord": "chukbʼul",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "alcanzarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "pas1 rz CHUK (1)",
+  "examples": [
+    {
+      "example_maya": "Maʼ tan-in-waʼ-tal t-u-men tan-in-chuk-bʼ-ul",
+      "example_spa": "No me paro porque me están alcanzando",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ näl-ej tan-u-chuk-bʼ-ul men aʼ tzimin-ej",
+      "example_spa": "La mazorca, lo está alcanzando la bestia (19926/ 1814)",
+      "dialect": null
+    }
+  ],
+  "uuid": "ef83f44d-d019-4169-948f-4c51e4e45b1d"
+}

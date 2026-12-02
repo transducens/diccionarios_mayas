@@ -1,0 +1,24 @@
+{
+  "entryWord": "chaʼanbʼäl",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mirarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "pas1",
+  "examples": [
+    {
+      "example_maya": "K-u-chaʼan-bʼ-äl jel-aʼan",
+      "example_spa": "Se mira diferente",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Chaʼan-bʼ-ij",
+      "example_spa": "Lo miraron",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "a508094c-9eec-422d-bd15-aa053b9feb85"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "pekʼaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sentado aplastado",
+  "definitionDialect": "",
+  "additional_text": "part1",
+  "examples": [
+    {
+      "example_maya": "Pekʼ-aʼan-ech teʼ-loʼ i maʼ pat-al a-pek-s-ik a-bʼaj",
+      "example_spa": "Estás sentado aplastado, alli y no puedes moverte (haragán)",
+      "dialect": null
+    }
+  ],
+  "uuid": "aa6415cb-817c-43d3-9066-ef27ce461564"
+}

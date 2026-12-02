@@ -1,0 +1,39 @@
+{
+  "entryWord": "pachil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "atrás de, detrás de",
+  "definitionDialect": "es",
+  "additional_text": "prep, adv (19926/116) cfr pach (1b), tupach",
+  "examples": [
+    {
+      "example_maya": "Pach-il aʼ naj-ej yan jun=tul aj-kax kim-en",
+      "example_spa": "Atrás de la casa está una gallina muerta",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-bʼel pach-il",
+      "example_spa": "Va detrás",
+      "dialect": null
+    },
+    {
+      "example_maya": "pach-il yan",
+      "example_spa": "detrás está",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaʼax u-kaʼaj k-a-pʼat-äl pach-il?",
+      "example_spa": "¿Por qué te quedas atrás?",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-chuk-aj i t-in-pʼät-aj pach-il",
+      "example_spa": "Lo alcancé y lo dejé atrás",
+      "dialect": null
+    }
+  ],
+  "uuid": "06a70ec2-a252-40e9-8f62-b43adf728323"
+}

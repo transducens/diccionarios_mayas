@@ -1,0 +1,24 @@
+{
+  "entryWord": "inteʼex",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ustedes, a ustedes",
+  "definitionDialect": "general",
+  "additional_text": "prol (ENF-2PLprol) (19932/158) (19932/2280) No aparece como proOl cfr teʼex (a)",
+  "examples": [
+    {
+      "example_maya": "In-teʼex t-aw-il-aj-eʼex-ooʼ",
+      "example_spa": "Ustedes vieron a ellos",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-teʼex kʼäl-eʼex aʼ naj-ooʼ-ej!",
+      "example_spa": "¡Ustedes cierren las casas!",
+      "dialect": null
+    }
+  ],
+  "uuid": "6f548615-d65a-4d6b-bb2b-78e987034750"
+}

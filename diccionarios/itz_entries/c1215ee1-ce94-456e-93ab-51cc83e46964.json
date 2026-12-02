@@ -1,0 +1,24 @@
+{
+  "entryWord": "xaakʼtik",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "revolverlo, revoltearlo, registrarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt Vocal puede acortarse en formas con la base transitiva var xakʼtik cfr xaʼxakʼtik, xaakʼkuntik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-xakʼ-t-ik in-juʼum-00ʼ",
+      "example_spa": "Está revolteando mis papeles",
+      "dialect": null
+    },
+    {
+      "example_maya": "Xakʼ-t-ej!",
+      "example_spa": "¡Registralo!",
+      "dialect": null
+    }
+  ],
+  "uuid": "c1215ee1-ce94-456e-93ab-51cc83e46964"
+}

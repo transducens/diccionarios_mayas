@@ -1,0 +1,19 @@
+{
+  "entryWord": "siybʼil",
+  "entryWordDialect": "itza",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "regalarlo",
+  "definitionDialect": "es",
+  "additional_text": "(a) pasl siybʼil > sibʼil (obl) var sibʼil (a) cfr siʼbil (a)",
+  "examples": [
+    {
+      "example_maya": "Kaʼ kʼoch-een t-uy-otoch aj-Jwan-ej, si(y)-bʼ-ij ten jan-al i jan-al-n-aj-een",
+      "example_spa": "Cuando llegué a la casa de Juan, me regalaron comida y comí",
+      "dialect": null
+    }
+  ],
+  "uuid": "c1cf7369-d705-4463-9b8b-d85aadb0c5fa"
+}

@@ -1,0 +1,39 @@
+{
+  "entryWord": "kʼäjaʼan tiïj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estar recordado",
+  "definitionDialect": "Spanish",
+  "additional_text": "frest (part1 proOI) La vocal de la raíz está reducida rz KAJ (1)",
+  "examples": [
+    {
+      "example_maya": "käj-aʼan tiij",
+      "example_spa": "recordarlo a él, él se acuerda",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach käj-aʼan ten kuchij",
+      "example_spa": "Yo me acordaba mucho antes (pero ahora no)",
+      "dialect": null
+    },
+    {
+      "example_maya": "I laʼayt(i) aʼ-loʼ käj-aʼan ten-ej",
+      "example_spa": "Y es eso lo que recuerdo (199115221-22)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Laj=käj-aan ten tak bʼa-laj",
+      "example_spa": "De todo me recuerdo ahora (199123321)",
+      "dialect": null
+    },
+    {
+      "example_maya": "jach käj-aʼan dʼyoos uy-äknal-ooʼ",
+      "example_spa": "se recuerdan ellos mucho de Dios (199123348)",
+      "dialect": null
+    }
+  ],
+  "uuid": "780cd85b-7c68-411d-9fce-af577a5e323c"
+}

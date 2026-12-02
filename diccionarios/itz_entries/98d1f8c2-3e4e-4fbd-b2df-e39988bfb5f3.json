@@ -1,0 +1,19 @@
+{
+  "entryWord": "naaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mamá",
+  "definitionDialect": "Español",
+  "additional_text": "nla Vocal prolongada Se usa en discurso directo con mujeres de menor edad rz NAʼ (1) cfr naʼ (la)",
+  "examples": [
+    {
+      "example_maya": "Teʼyoos naaʼ",
+      "example_spa": "Buenos días mamá",
+      "dialect": null
+    }
+  ],
+  "uuid": "98d1f8c2-3e4e-4fbd-b2df-e39988bfb5f3"
+}

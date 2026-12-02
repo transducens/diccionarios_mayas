@@ -1,0 +1,19 @@
+{
+  "entryWord": "sojkuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "secarlo, ponerlo liviano",
+  "definitionDialect": "Español",
+  "additional_text": "caus2",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej tan- u-laj=soj-kin-t-ik u-bʼuʼul-ej",
+      "example_spa": "El hombre está secando todo su frijol",
+      "dialect": null
+    }
+  ],
+  "uuid": "25a27d88-6b3c-4346-b616-132d26e141c3"
+}

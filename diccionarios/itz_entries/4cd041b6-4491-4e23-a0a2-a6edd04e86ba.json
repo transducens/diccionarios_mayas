@@ -1,0 +1,34 @@
+{
+  "entryWord": "xäman (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "el norte",
+  "definitionDialect": "es",
+  "additional_text": "nadj, n2aii (19932/1757) (19932/1758) cfr ajxäman; ikʼal ajxäman, ikʼil ajxäman, tojil ajxäman, tojil xäman",
+  "examples": [
+    {
+      "example_maya": "Tuʼux pʼat-al toʼon xäman?",
+      "example_spa": "¿Dónde nos queda el norte?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Xen y-okʼ xäman!",
+      "example_spa": "¡Andáte sobre el norte!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼin-een y-okʼ xäman ich a-kol",
+      "example_spa": "Fui sobre el norte en tu milpa",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-a-kol-ej, bʼin-een y-okʼ xäman",
+      "example_spa": "De tu milpa, fui sobre el norte",
+      "dialect": null
+    }
+  ],
+  "uuid": "4cd041b6-4491-4e23-a0a2-a6edd04e86ba"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "-al",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "nominal",
+  "definitionDialect": "",
+  "additional_text": "NOM (n6), POS (3a) cfr tiʼaʼal (a)",
+  "examples": [
+    {
+      "example_maya": "kaʼn-al yan",
+      "example_spa": "arriba está (19927/2229)",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-kʼewel-al bʼalum",
+      "example_spa": "Cuero de tigre (19932/163)",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-muuchʼ-al aʼ sus-ej muʼ-muchʼ-kij",
+      "example_spa": "Los montones de arena están juntos (19927/2653)",
+      "dialect": null
+    }
+  ],
+  "uuid": "6a560a7e-878f-4c91-a5e4-fbd7c8d1f883"
+}

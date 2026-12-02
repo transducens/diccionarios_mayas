@@ -1,0 +1,19 @@
+{
+  "entryWord": "maax ichil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "¿quién entre (un grupo)?",
+  "definitionDialect": "",
+  "additional_text": "frinter (inter prep) rz ICH (1) cfr maax -iliʼij",
+  "examples": [
+    {
+      "example_maya": "Ma(a)x ich-il-eʼex tak a-bʼel-eʼex",
+      "example_spa": "¿Quién entre ustedes quiere ir?",
+      "dialect": null
+    }
+  ],
+  "uuid": "657f361c-f1cd-4b47-a7b7-1238423612ec"
+}

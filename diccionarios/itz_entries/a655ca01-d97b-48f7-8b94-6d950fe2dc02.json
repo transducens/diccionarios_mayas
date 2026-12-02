@@ -1,0 +1,29 @@
+{
+  "entryWord": "tʼulik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "llenarlo (objeto de boca pequeña)",
+  "definitionDialect": "general",
+  "additional_text": "vtr (199123287-88) (19932/1110a)",
+  "examples": [
+    {
+      "example_maya": "k-u-jopʼ-ol u-tʼul-uʼ-ooʼ",
+      "example_spa": "comienzan a llenarlo",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-tʼul-aj et-el kʼabʼ u-chuj et-el luch",
+      "example_spa": "Llenó de miel su tecomate con jícara",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-tʼul-ik aʼ pʼuul-ej",
+      "example_spa": "Está llenando el cántaro",
+      "dialect": null
+    }
+  ],
+  "uuid": "a655ca01-d97b-48f7-8b94-6d950fe2dc02"
+}

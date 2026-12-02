@@ -1,0 +1,19 @@
+{
+  "entryWord": "-pul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tirada",
+  "definitionDialect": "",
+  "additional_text": "(1c) cln (19932/345) cfr -puul (c)",
+  "examples": [
+    {
+      "example_maya": "Pul-uʼ jum=pul wa kaʼ=pul aʼ jookʼ-ej",
+      "example_spa": "Tira una o dos veces tu anzuelo",
+      "dialect": null
+    }
+  ],
+  "uuid": "8129a4c0-c9fa-4588-890b-c3a832a1cf53"
+}

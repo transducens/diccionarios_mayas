@@ -1,0 +1,24 @@
+{
+  "entryWord": "kompaadrej (la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "compadre",
+  "definitionDialect": "es",
+  "additional_text": "nla cfr kommaadrej, madʼriinaj, padriinoj; Tunichil Kompaadʼrejooʼ",
+  "examples": [
+    {
+      "example_maya": "Bʼaʼax ki-bʼel ki-tzik-bʼal-t-ej tiij kompaadrej?",
+      "example_spa": "¿Qué vamos a platicarle a él, compadre?",
+      "dialect": "(1991.24.1)"
+    },
+    {
+      "example_maya": "k-u-bel t-u-pachʼ tatzʼ ich u-kol im-kompaadʼrej ʼAbraʼam",
+      "example_spa": "va atrás, recto en la milpa de mi compadre Abraham",
+      "dialect": "(1991.24.291-92)"
+    }
+  ],
+  "uuid": "f083d62f-7f8a-4d3d-82c9-3050256f3df9"
+}

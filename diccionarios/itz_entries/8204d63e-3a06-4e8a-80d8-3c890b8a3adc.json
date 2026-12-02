@@ -1,0 +1,39 @@
+{
+  "entryWord": "kaʼ-",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "otra vez, repetitivo",
+  "definitionDialect": "es",
+  "additional_text": "(2b) REPET cfr jel- (1c); ka-päkik, kaʼ-sut (a) ff, kaʼ-ʼalik",
+  "examples": [
+    {
+      "example_maya": "Kaʼ kaʼ=tak-ech-ej, koʼon waʼyeʼ",
+      "example_spa": "La próxima vez que vengás, ven aquí",
+      "dialect": null
+    },
+    {
+      "example_maya": "I kaʼ kaʼ=waʼ-l-aj-een in-ka-il-aʼ",
+      "example_spa": "Y entonces volví a pararme a volver a verlo (1991260-61)",
+      "dialect": null
+    },
+    {
+      "example_maya": "I aʼ winik-ej t-u-kaʼ=tzʼon-aj",
+      "example_spa": "Y el hombre volvió a tirarlo (19911530-31)",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼ t-u-kaʼ=butʼ-aj u-tzʼon-ej",
+      "example_spa": "entonces volvió a cargar su escopeta (19911693)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Uch-ak maʼu-kaʼ=kʼaʼam-tal",
+      "example_spa": "Talvez no arrecia otra vez (19912478)",
+      "dialect": null
+    }
+  ],
+  "uuid": "8204d63e-3a06-4e8a-80d8-3c890b8a3adc"
+}

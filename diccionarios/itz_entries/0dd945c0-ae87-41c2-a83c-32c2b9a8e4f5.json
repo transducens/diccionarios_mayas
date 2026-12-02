@@ -1,0 +1,24 @@
+{
+  "entryWord": "kʼax (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "gasa, bozal, amarre",
+  "definitionDialect": "Spanish",
+  "additional_text": "nva4 (19923107-09) rz KÄX (1) cfr ajʼakil-kax, akil kʼax, akil-kʼax, jichʼ-kʼax, kʼaxil niʼ",
+  "examples": [
+    {
+      "example_maya": "Aʼkʼax-ej jach jepʼ",
+      "example_spa": "El amarre está muy apretado",
+      "dialect": null
+    },
+    {
+      "example_maya": "i kʼaʼam u-kuk-ul-il aʼ jaʼ-ej t-u-poʼoy-kin-t-aj aʼ kʼax t-u-bet-aj-ooʼ et-e(l) akʼ",
+      "example_spa": "y recio estaban las olas del agua, se aflojó el amarre que hicieron con bejuco",
+      "dialect": null
+    }
+  ],
+  "uuid": "0dd945c0-ae87-41c2-a83c-32c2b9a8e4f5"
+}

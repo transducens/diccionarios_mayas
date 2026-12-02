@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼabʼaxtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "medio jugarlo",
+  "definitionDialect": "general",
+  "additional_text": "vt (redup) (19932/862) rz BʼAX (1) cfr bʼaxtik",
+  "examples": [
+    {
+      "example_maya": "K-u-bʼa-bʼax-t-ik",
+      "example_spa": "Lo medio juega",
+      "dialect": null
+    }
+  ],
+  "uuid": "6e9bd666-cc55-4fd2-ae78-ff081be8a0de"
+}

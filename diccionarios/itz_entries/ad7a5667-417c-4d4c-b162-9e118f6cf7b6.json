@@ -1,0 +1,19 @@
+{
+  "entryWord": "ilaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "¡mira!, jue!",
+  "definitionDialect": "es",
+  "additional_text": "vtr (ETD, ETIMP) Forma imperativo o dependiente irregular de ilik (3), ʼverloʼ",
+  "examples": [
+    {
+      "example_maya": "Il-aʼ maʼloʼ!",
+      "example_spa": "¡Velo bien!",
+      "dialect": "itza'"
+    }
+  ],
+  "uuid": "ad7a5667-417c-4d4c-b162-9e118f6cf7b6"
+}

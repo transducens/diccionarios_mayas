@@ -1,0 +1,24 @@
+{
+  "entryWord": "wentesik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "adormecerlo",
+  "definitionDialect": "es",
+  "additional_text": "caus2c, vtlb (19799/2722)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-wen-t-es-ik im-paal",
+      "example_spa": "Está adormeciendo mi hijo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tantoj in-wen-t-es-ik",
+      "example_spa": "Acabo de adormecerlo",
+      "dialect": null
+    }
+  ],
+  "uuid": "d714f08a-fa95-4ee6-aeab-4ca2bfefca9e"
+}

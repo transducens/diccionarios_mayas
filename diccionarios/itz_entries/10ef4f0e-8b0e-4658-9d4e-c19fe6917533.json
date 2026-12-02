@@ -1,0 +1,24 @@
+{
+  "entryWord": "tojkintik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "enderezarlo, alinearlo, surcarlo",
+  "definitionDialect": "",
+  "additional_text": "caus2 rz TOJ (3) sin tätzʼik",
+  "examples": [
+    {
+      "example_maya": "T-in-toj-kin-t-aj-ooʼ",
+      "example_spa": "Los enderecé",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-in-toj-kin-t-ik im-pakʼ",
+      "example_spa": "Estoy surcando mi siembra",
+      "dialect": null
+    }
+  ],
+  "uuid": "10ef4f0e-8b0e-4658-9d4e-c19fe6917533"
+}

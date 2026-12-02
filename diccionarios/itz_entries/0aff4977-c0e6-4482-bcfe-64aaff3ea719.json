@@ -1,0 +1,24 @@
+{
+  "entryWord": "paaytik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "prestarlo, pedirlo prestado, recibirlo prestado",
+  "definitionDialect": "",
+  "additional_text": "vt ʼpas2, ʼvr Vocal puede acortarse en formas con la base transitiva Para evitar dudas sobre quien está pidiendo o recibiendo, puede usar las frases tzʼik paay, ʼdar prestamoʼ, у kʼatik paay, ʼpedir prestamoʼ cfr kʼatik paay, tzʼik paay",
+  "examples": [
+    {
+      "example_maya": "Pay-t-ej ten kaʼ=pʼee(l) ta=kʼin",
+      "example_spa": "Préstame dos reales",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-paay-t-ik ixiʼim t-aj-Juan",
+      "example_spa": "Está prestando maíz a Juan, está pidiendo maíz prestado a Juan",
+      "dialect": null
+    }
+  ],
+  "uuid": "0aff4977-c0e6-4482-bcfe-64aaff3ea719"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "wätzʼik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "doblarlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr cfr watzʼkʼesik",
+  "examples": [
+    {
+      "example_maya": "Tan-in-wätzʼ-ik in-kol",
+      "example_spa": "Estoy doblando mi milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "b66b73e7-6673-48bb-9a99-4d899ee42b46"
+}

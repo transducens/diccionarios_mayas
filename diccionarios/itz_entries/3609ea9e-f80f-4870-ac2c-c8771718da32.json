@@ -1,0 +1,19 @@
+{
+  "entryWord": "kän-pʼeel",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": "käm-pʼeel",
+  "altEntryWordDialect": "Itzaʼ",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cuatro días",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptnum (num & cln) rz KÄN (1) cfr yan kän-pʼeel kin",
+  "examples": [
+    {
+      "example_maya": "Yan kän=pʼe kin jan-ak-en",
+      "example_spa": "Hace cuatro días que comí",
+      "dialect": null
+    }
+  ],
+  "uuid": "3609ea9e-f80f-4870-ac2c-c8771718da32"
+}

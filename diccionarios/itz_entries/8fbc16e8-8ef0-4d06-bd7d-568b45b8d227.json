@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼiitzʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rellenarlo",
+  "definitionDialect": "general",
+  "additional_text": "vt ʼvr Vocal puede acortarse en formas con base transitiva var tzʼitzʼtik",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej tan-u-tzʼiitzʼ-t-ik maʼloʼ u-chem",
+      "example_spa": "El hombre está rellanando bien su canoa",
+      "dialect": null
+    }
+  ],
+  "uuid": "8fbc16e8-8ef0-4d06-bd7d-568b45b8d227"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "kʼuxuk",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "doloroso",
+  "definitionDialect": "",
+  "additional_text": "adj1b (19932/256) cfr kʼukʼuxuk; kuxuk-kuxuk",
+  "examples": [
+    {
+      "example_maya": "Jach kʼux-uk inw-ok",
+      "example_spa": "Muy doloroso mi canilla, pie",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kʼux-uk u-naʼin-koj",
+      "example_spa": "Me duelen las muelas",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kʼux-uk kaʼ=taach u-kabʼ aʼ winik-ej",
+      "example_spa": "Tiene dolor los dos brazos del hombre",
+      "dialect": null
+    }
+  ],
+  "uuid": "fdff1e30-44d1-4680-a8fa-47fe897e6e61"
+}

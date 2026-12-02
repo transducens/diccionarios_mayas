@@ -1,0 +1,34 @@
+{
+  "entryWord": "Kikilnak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "temblando",
+  "definitionDialect": "",
+  "additional_text": "part4 rz KIL (3)",
+  "examples": [
+    {
+      "example_maya": "Il-aʼ, ki-kil-nak",
+      "example_spa": "El ve que, está temblando",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-bʼel ki-kil-nak",
+      "example_spa": "El va temblando",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-Jwan-ej san-samal ki-kil-nak",
+      "example_spa": "Juan, todos los días está tembloroso",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ki-kil-nak aʼ noj naj-ej",
+      "example_spa": "Está temblando el edificio",
+      "dialect": null
+    }
+  ],
+  "uuid": "b396b8f6-940e-49ea-bd6d-4ddf541757d1"
+}

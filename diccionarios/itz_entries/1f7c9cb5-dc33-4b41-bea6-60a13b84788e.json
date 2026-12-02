@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼatik ukʼabʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pedir la mano El novio o su representantes pide(n) a los padres la mano de la novia",
+  "definitionDialect": "Spanish",
+  "additional_text": "frvt (vt n1b) rcs KʼAAT (1), KABʼ (2) cfr kʼaattik, kʼabʼ (2a)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-kat(-t)-ik u-kʼabʼ",
+      "example_spa": "Está pidiendo la mano",
+      "dialect": null
+    }
+  ],
+  "uuid": "1f7c9cb5-dc33-4b41-bea6-60a13b84788e"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "tup (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "arete",
+  "definitionDialect": "Español",
+  "additional_text": "nla",
+  "examples": [
+    {
+      "example_maya": "Aʼ tup-ej chʼuy-aʼan t-u-xikin ix-chʼup-ej",
+      "example_spa": "El arete está colgado en la oreja de la mujer (19927/2345)",
+      "dialect": null
+    }
+  ],
+  "uuid": "d115b667-2eec-4c29-98de-54b2817feef5"
+}

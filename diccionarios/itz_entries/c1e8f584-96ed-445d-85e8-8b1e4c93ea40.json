@@ -1,0 +1,19 @@
+{
+  "entryWord": "kilkainkil",
+  "entryWordDialect": "itza",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sudando mucho, ha sudado mucho",
+  "definitionDialect": "es",
+  "additional_text": "adj4e (19932/15/50)",
+  "examples": [
+    {
+      "example_maya": "Jach kil-kaʼ-inkil aʼ winik-ej",
+      "example_spa": "Suda mucho el hombre",
+      "dialect": "itza"
+    }
+  ],
+  "uuid": "c1e8f584-96ed-445d-85e8-8b1e4c93ea40"
+}

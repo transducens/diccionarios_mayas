@@ -1,0 +1,19 @@
+{
+  "entryWord": "jaran-chʼäktik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cortarlo por mitad, mal cortarlo",
+  "definitionDialect": "",
+  "additional_text": "cptvt (X & T) (19932/1668) rz CHʼÄK (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-jaran=chak-t-ik",
+      "example_spa": "Está cortándolo por mitad, mal cortandolo",
+      "dialect": null
+    }
+  ],
+  "uuid": "23f11e87-cbea-4ef8-8f96-8d0b5067dd9f"
+}

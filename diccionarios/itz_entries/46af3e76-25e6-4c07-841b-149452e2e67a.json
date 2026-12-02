@@ -1,0 +1,44 @@
+{
+  "entryWord": "keʼel (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "frío",
+  "definitionDialect": "",
+  "additional_text": "nlc cfr keʼelil",
+  "examples": [
+    {
+      "example_maya": "Tan-in-tzäl-bʼaj et-el keʼel",
+      "example_spa": "Estoy temblando de frío",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-bʼet-ik keʼel",
+      "example_spa": "Está haciendo frío",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan ten keʼel",
+      "example_spa": "Waʼyeʼ t-u-jaj-il jach ʼal aʼkeʼel-ej Aquí de veras es muy pesado el frío (19922120)",
+      "dialect": null
+    },
+    {
+      "example_maya": "maʼt-in-jach=ʼuʼy-ik wa jach yaj aʼkeʼel-ej",
+      "example_spa": "no siento mucho si está muy duro el frío (19922134-135)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ t-inw-uy-aj keʼel",
+      "example_spa": "No sentí frío (19922109)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kil u-bet-ik jaʼ-e(j) et-e(l) akä-e(j), k-u-bʼet-ik keʼel",
+      "example_spa": "Cuando hace lluvia por la noche, hace frío (19799/ 2761)",
+      "dialect": null
+    }
+  ],
+  "uuid": "46af3e76-25e6-4c07-841b-149452e2e67a"
+}

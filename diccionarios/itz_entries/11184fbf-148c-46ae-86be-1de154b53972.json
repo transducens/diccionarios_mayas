@@ -1,0 +1,24 @@
+{
+  "entryWord": "labʼ (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "viejo (usualmente de cosas), no sirve",
+  "definitionDialect": "general",
+  "additional_text": "radj Esta forma tiene que aparecer después del sustantivo modificado, labʼ o läʼ puede aparecer antes del sustantivo modificado var läʼ cfr läläʼ, lalabʼ; läʼ-läʼ, labʼ-labʼ sin ʼuchbʼen",
+  "examples": [
+    {
+      "example_maya": "inw-otoch-ej jach labʼ",
+      "example_spa": "mi casa está muy vieja",
+      "dialect": null
+    },
+    {
+      "example_maya": "aʼ bʼaat labʼ-ej",
+      "example_spa": "la hacha vieja",
+      "dialect": null
+    }
+  ],
+  "uuid": "11184fbf-148c-46ae-86be-1de154b53972"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "wächʼkʼätak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "desatoso (del amarre)",
+  "definitionDialect": "",
+  "additional_text": "adj3 cfr wachʼkʼatak",
+  "examples": [
+    {
+      "example_maya": "Aʼ kax-ej jach wächʼ-kʼ-ätak",
+      "example_spa": "El amarre es muy desatoso, se suelta mucho",
+      "dialect": null
+    }
+  ],
+  "uuid": "759f67a5-cfaa-4c9f-ab6a-18da04c647c3"
+}

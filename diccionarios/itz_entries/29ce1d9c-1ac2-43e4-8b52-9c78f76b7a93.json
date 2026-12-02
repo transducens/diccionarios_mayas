@@ -1,0 +1,19 @@
+{
+  "entryWord": "pʼäpʼäl-chiʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "saborearlo, probarlo, insultarlo en secreto",
+  "definitionDialect": "Español",
+  "additional_text": "cptvt (vact & n1) pʼä-pʼ-äl=chiʼ-t-ik > pʼäpʼchiʼtik (op) rz CHIʼ (1) var pʼäpʼ-chiʼtik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-pʼäpʼäl=chiʼ-t-ik u-kʼaʼ u-jan-al",
+      "example_spa": "El está saboreando su caldo de comida",
+      "dialect": null
+    }
+  ],
+  "uuid": "29ce1d9c-1ac2-43e4-8b52-9c78f76b7a93"
+}

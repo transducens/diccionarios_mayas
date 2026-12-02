@@ -1,0 +1,34 @@
+{
+  "entryWord": "jomkʼaJal",
+  "entryWordDialect": null,
+  "altEntryWord": "jonkaJal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hacerse hoyo (de golpe), desplomarse",
+  "definitionDialect": "es",
+  "additional_text": "vi (celer) (19926/ 1134) (19927/ 2829) (19927/127) jomkaJal > jonkaJal (op) rz JOM (2) cfr jomol",
+  "examples": [
+    {
+      "example_maya": "Jom-kʼ-aj-ij in-kum-ej",
+      "example_spa": "Se fue el fondo de mi olla",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼnaj-ej tan-u-jon-k-aJ-al u-joʼol et-el aʼ ikʼ t-u-bet-aj-ej",
+      "example_spa": "La casa se está desplomando el techo por el viento que hizo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jon-k-aj-ij aʼjol-ej",
+      "example_spa": "Se derrumbó el hoyo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-jon-k-aJ-al u-joʼol inw-otoch",
+      "example_spa": "Está desplomándose el techo de mi casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "62bbced9-96e9-4b7a-9b3d-5956f8a9e9b2"
+}

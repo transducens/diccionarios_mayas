@@ -1,0 +1,19 @@
+{
+  "entryWord": "jil-tzimin",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "jalar bestias",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptvact (vact & n1) (19807/2451f) rz JIIL (1) cfr jiil (1b)",
+  "examples": [
+    {
+      "example_maya": "Jil=tzimin-n-aj-een",
+      "example_spa": "He jalado bestias",
+      "dialect": null
+    }
+  ],
+  "uuid": "4e3e692d-d4af-4e67-898b-5748c5a15f1b"
+}

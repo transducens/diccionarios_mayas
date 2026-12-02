@@ -1,0 +1,34 @@
+{
+  "entryWord": "xaʼay (la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "horqueta, cruce",
+  "definitionDialect": "",
+  "additional_text": "nval cfr ajxaʼay-bʼej, xaʼay-bʼej",
+  "examples": [
+    {
+      "example_maya": "u-xaʼay aʼ bʼej-ej",
+      "example_spa": "la horqueta del camino",
+      "dialect": null
+    },
+    {
+      "example_maya": "Y-okʼ (/ich) u-xaʼay aʼ cheʼ-ooʼ-ej, teʼ k-u-man u-ʼalaambʼrej-il aʼ kʼaakʼ-ej",
+      "example_spa": "Sobre (/dentro de) las horquetas allí pasan el alambre de la luz (19927/1718)",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-lech-kun-t-aj t-u-xaʼay jum=pʼe moʼnok cheʼ",
+      "example_spa": "Lo dejé colgado en una horqueta de un palito (19927/135)",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-xaʼay-ej k-u-bʼel y-okʼ a-dʼereechaj",
+      "example_spa": "la horqueta va sobre tu derecha (19927/139)",
+      "dialect": null
+    }
+  ],
+  "uuid": "710f058e-c019-4ff1-9f22-cf49ff27cc56"
+}

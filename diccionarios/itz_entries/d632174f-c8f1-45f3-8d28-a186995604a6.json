@@ -1,0 +1,29 @@
+{
+  "entryWord": "kiʼmak uyool",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estar alegre, estar contento, estar chistoso, estar cómico",
+  "definitionDialect": "",
+  "additional_text": "frest (adj n1b) (19922192-93) (197912/630bc) rz OOL (1) cfr jach kiʼmak uyool",
+  "examples": [
+    {
+      "example_maya": "Jach kim-ak aw-ool?",
+      "example_spa": "¿Estás bien alegre?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Mentäk-ej waʼyeʼ yan-en-ej i jach kiʼmak in-wool",
+      "example_spa": "Por eso estoy aquí, y estoy muy contento",
+      "dialect": null
+    },
+    {
+      "example_maya": "I ki-pakʼ-t-ik kaʼ ki-man-es kiʼ-mak kiw-ool, maʼ u-yan-tal kʼoj-aʼan ich kiw-etʼok-ooʼ",
+      "example_spa": "Y esperamos que lo pasemos contentos y no haiga enfermos entre nuestros compañeros",
+      "dialect": null
+    }
+  ],
+  "uuid": "d632174f-c8f1-45f3-8d28-a186995604a6"
+}

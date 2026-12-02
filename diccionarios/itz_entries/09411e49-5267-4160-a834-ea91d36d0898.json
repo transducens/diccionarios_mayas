@@ -1,0 +1,34 @@
+{
+  "entryWord": "ket (1b)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "parejo, a nivel, plano",
+  "definitionDialect": "Español",
+  "additional_text": "adj, adv cfr ajket-tʼanooʼ sin jäyäk",
+  "examples": [
+    {
+      "example_maya": "Xotʼ-oʼ ten aʼ cheʼ-ej i ket et u-laak-ej",
+      "example_spa": "Córtame el palo y a la medida del otro",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Pät-äʼ ket et u-laak-ej!",
+      "example_spa": "¡Pónlo, déjalo junto con el otro!",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Aʼ wakax jeʼ-laj ket et u-laak-ej",
+      "example_spa": "El ganado este está junto con el otro (puede ser parejo en tamaño)",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "ket u-chiʼ aʼ päk-ej",
+      "example_spa": "está parejo la orilla de la pared",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "09411e49-5267-4160-a834-ea91d36d0898"
+}

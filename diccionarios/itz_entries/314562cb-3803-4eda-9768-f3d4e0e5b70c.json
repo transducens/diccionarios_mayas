@@ -1,0 +1,24 @@
+{
+  "entryWord": "taan (3a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "frente, frente del cuerpo",
+  "definitionDialect": "Spanish",
+  "additional_text": "nla (19927/2214) cfr äk-taan ff, ajpix-taan, ajʼäk-taan, ajʼuk-taan, chul-taan, ixchul-taan, ixʼäk-taan, ixʼuk-taan, pix-taan, taan chem ff, uk-taan (a) ff",
+  "examples": [
+    {
+      "example_maya": "u-taan inw-otoch",
+      "example_spa": "el frente de mi casa",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-taan aʼ cheʼ-ej",
+      "example_spa": "el frente del palo (puede ser un lado labrado)",
+      "dialect": null
+    }
+  ],
+  "uuid": "314562cb-3803-4eda-9768-f3d4e0e5b70c"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "chich",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "duro, rápido",
+  "definitionDialect": "",
+  "additional_text": "(1b) advasp sin seeb (1b)",
+  "examples": [
+    {
+      "example_maya": "Chich u-bʼet-ik",
+      "example_spa": "Lo está haciendo duro, rápido",
+      "dialect": "1993.2/9.38"
+    },
+    {
+      "example_maya": "Chich-aj-ij u-bʼet-ik",
+      "example_spa": "Tuvo que hacerlo duro, rápido",
+      "dialect": "1993.2/9.39"
+    }
+  ],
+  "uuid": "7f705ca0-b8b5-4b3d-b366-d0fcb5b820c7"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼaʼ-teʼbʼel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "remarlo",
+  "definitionDialect": "es",
+  "additional_text": "pas1 rcs BʼAʼ- (1), -TEʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-bʼaʼ=teʼ-bʼ-el aj-ʼal chem-ej",
+      "example_spa": "Están remando la canoa pesada",
+      "dialect": null
+    }
+  ],
+  "uuid": "6710a6bc-a3fd-4403-838f-79a2fd8e85ac"
+}

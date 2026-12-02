@@ -1,0 +1,24 @@
+{
+  "entryWord": "yaʼax",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "verde, azul, no maduro",
+  "definitionDialect": "es",
+  "additional_text": "(1a) radj (197912/611) cfr saarkoj (la), yaʼyaʼax, yaʼaxil; ajyaʼax ʼabʼäl ff, ixnokʼolil ajyaʼax-kach, ixyaʼax-cheʼ, ixyaʼax-ʼich chʼup, yaʼax abʼäl ff, yaʼax-ʼeleʼen, yaʼax-yaʼax",
+  "examples": [
+    {
+      "example_maya": "Aʼ jaʼas-ej jach yaʼax",
+      "example_spa": "El plátano es muy verde",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ naj jeʼ-laj yaʼax",
+      "example_spa": "Esta casa es verde",
+      "dialect": null
+    }
+  ],
+  "uuid": "0aaaf200-0e6b-4259-b3fb-2f1edda53408"
+}

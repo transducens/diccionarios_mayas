@@ -1,0 +1,29 @@
+{
+  "entryWord": "uy- (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "él, ella",
+  "definitionDialect": "",
+  "additional_text": "3A- uy- > y- (op) Forma prevocálica var y- (a) cfr u- (a) (19927/282) (19927/2860) (19932/2100)",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej t-u-bʼet-aj uy-okʼ-ol aʼ paal-ej",
+      "example_spa": "El hombre hizo llorar al niño",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-Jwan-ej yaabʼ bʼaʼax t-u-kän-aj Bʼal-aj maʼ uy-ojel mix=bʼaʼal Tulakal tan-u-tubʼ-s-ik",
+      "example_spa": "Juan aprendió muchas cosas Ahora no sabe nada Todo está olvidando",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-uy-okʼ-ol aj-mis",
+      "example_spa": "Está llorando el gato",
+      "dialect": null
+    }
+  ],
+  "uuid": "15d76b2b-0199-4f71-a9a2-5acd9daa583f"
+}

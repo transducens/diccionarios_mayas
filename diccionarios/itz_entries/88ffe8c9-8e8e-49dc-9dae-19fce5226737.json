@@ -1,0 +1,34 @@
+{
+  "entryWord": "kʼekʼen (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cerdo, coche, coche de pueblo",
+  "definitionDialect": "general",
+  "additional_text": "nla Sus scrofa atr (19912087) (199124356-58) (199124362-63) (199124377-78) Dos tipos antiguos: ajkwin y kʼekʼen (común) cfr ajkwin, ajberaakoj, ixlech; ajkinsäj-kʼekʼen, ajkinsaj-kʼekʼen, ajmach-kʼekʼen, ajmäch-kʼekʼen, ajil-kʼekʼen, ajʼulbʼaj-kʼekʼen, al kʼekʼen, gineeyoj-kʼekʼen, il-kʼekʼen, ixgineeyoj-kʼekʼen, ixʼulbʼaj-kʼekʼen, kinsäj-kʼekʼen, kinsäj-kʼekʼennajaʼan, mach-kʼekʼen, mäch-kʼekʼen, män-kʼekʼen sin ajpʼex",
+  "examples": [
+    {
+      "example_maya": "i k-u-tzʼa-bʼ-äl u-bʼäkʼ-e(l) kʼekʼen",
+      "example_spa": "y le echan carne de coche",
+      "dialect": null
+    },
+    {
+      "example_maya": "aʼ kʼekʼen wal t-aʼ mak-ooʼ t-aʼ Nwee(bʼa) tak ich in-kol koch-ooʼ ti jan-al-ej",
+      "example_spa": "los coches, creo de la gente de La Nueva hasta dentro de mi milpa llegaron a comer",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ kʼekʼen k-u-man chen ti bʼej-ej tiij fulaanaj-ooʼ",
+      "example_spa": "Los coches que andan sólo en el camino son de unos fulanos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼ kʼoch-ooʼ jum=pak-ej, komo ʼoocho(j) kʼekʼen ich-il",
+      "example_spa": "Entonces llegaron una vez, como ocho coches adentro",
+      "dialect": null
+    }
+  ],
+  "uuid": "88ffe8c9-8e8e-49dc-9dae-19fce5226737"
+}

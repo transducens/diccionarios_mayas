@@ -1,0 +1,34 @@
+{
+  "entryWord": "kaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "que",
+  "definitionDialect": "es",
+  "additional_text": "(3b) SUB",
+  "examples": [
+    {
+      "example_maya": "kaʼ xiïk ti chi(L)-tal",
+      "example_spa": "que se vaya a acostar",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-kʼaʼt-ij kaʼ in-jokʼ-es",
+      "example_spa": "quiere que yo lo saque (199113)",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼin-jokʼ-es tiïj",
+      "example_spa": "que yo se la saque (199119)",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kʼaʼt-ij kaʼtak-ech",
+      "example_spa": "Quiero que vengas (197910/2220)",
+      "dialect": null
+    }
+  ],
+  "uuid": "e8dadd48-5fc1-4907-a708-3bf988fc4700"
+}

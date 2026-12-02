@@ -1,0 +1,19 @@
+{
+  "entryWord": "ächʼkʼaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "destriparse, aplastarse",
+  "definitionDialect": "",
+  "additional_text": "vi (celer) cfr achʼkʼaJal",
+  "examples": [
+    {
+      "example_maya": "Tan-u-ʼächʼ- kʼ-ad-al aʼ naj-ej",
+      "example_spa": "Está aplastándose la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "353dbd4e-3d30-4fab-9a95-eaa8bbbaa3d1"
+}

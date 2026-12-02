@@ -1,0 +1,24 @@
+{
+  "entryWord": "ajchochok-ʼich",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "enamorado",
+  "definitionDialect": "",
+  "additional_text": "cptnadj2ciib (adj & n1), cptadj rz CHOK (2)",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej jach aj-cho-chok=ʼich",
+      "example_spa": "El hombre es muy enamorado",
+      "dialect": null
+    },
+    {
+      "example_maya": "aj-cho-chok=ʼich winik",
+      "example_spa": "el hombre enamorado",
+      "dialect": null
+    }
+  ],
+  "uuid": "530f9b91-ed52-47b5-aca4-48c17a02102f"
+}

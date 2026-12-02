@@ -1,0 +1,19 @@
+{
+  "entryWord": "muchil jaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sapo de lago",
+  "definitionDialect": "",
+  "additional_text": "frnposd (n3a of n1) rcs JA (1), MUCH (2) cfr much (2a)",
+  "examples": [
+    {
+      "example_maya": "U-much-il aʼ jaʼ-ej k-u-kin-s-aj",
+      "example_spa": "El sapo de lago mata (es venenoso)",
+      "dialect": null
+    }
+  ],
+  "uuid": "0c2d4ec7-fa07-4bf6-8edb-d01df6010d44"
+}

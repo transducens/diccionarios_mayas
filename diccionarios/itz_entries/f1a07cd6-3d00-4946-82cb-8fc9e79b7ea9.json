@@ -1,0 +1,19 @@
+{
+  "entryWord": "wachʼkʼajaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "suelto",
+  "definitionDialect": "Spanish",
+  "additional_text": "partla rz WÄCHʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Wachʼ-kʼ-aj-aʼan aʼ tzimin-ej kaʼ sas-aj-ij",
+      "example_spa": "Ya estaba suelto el caballo cuando amaneció (19926/178)",
+      "dialect": null
+    }
+  ],
+  "uuid": "f1a07cd6-3d00-4946-82cb-8fc9e79b7ea9"
+}

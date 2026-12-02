@@ -1,0 +1,29 @@
+{
+  "entryWord": "masil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "lo demás, más de eso",
+  "definitionDialect": "",
+  "additional_text": "n3d rz MAS (1) cfr mas (1a)",
+  "examples": [
+    {
+      "example_maya": "Tzʼaj-ten u-mas-il-ej!",
+      "example_spa": "Dame lo demás",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaʼax u-mas-il?",
+      "example_spa": "¿Qué más hay?",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-mas-il-ej, je-bʼaʼax-ak-ej",
+      "example_spa": "lo demás, cualquier cosa",
+      "dialect": null
+    }
+  ],
+  "uuid": "02c6ccf8-f4ae-4a88-b7c6-10e295353908"
+}

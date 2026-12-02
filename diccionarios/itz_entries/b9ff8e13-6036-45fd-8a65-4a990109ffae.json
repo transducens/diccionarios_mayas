@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼebʼ-bʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "medio abrirse",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptap (ap & REFL) rz KEBʼ (1) cfr kʼebʼ (1a)",
+  "examples": [
+    {
+      "example_maya": "Kʼe(e)bʼ=bʼaj-n- aj-ij u-jol aʼ naj-ej",
+      "example_spa": "La puerta de la casa se medio abrió solo",
+      "dialect": null
+    }
+  ],
+  "uuid": "b9ff8e13-6036-45fd-8a65-4a990109ffae"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "jepkʼaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "apretarse (de golpe)",
+  "definitionDialect": "es",
+  "additional_text": "vi (celer) (19927/129) cfr jepʼel",
+  "examples": [
+    {
+      "example_maya": "Tan-u-jep-kʼ-aJ-al u-jol aʼ naj-ej",
+      "example_spa": "Se está apretando la puerta de la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "c78e5920-7bf1-489d-b916-6bb23f3679c8"
+}

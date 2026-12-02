@@ -1,0 +1,19 @@
+{
+  "entryWord": "ʼargooyaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "argolla",
+  "definitionDialect": "es",
+  "additional_text": "(1a) nla (19927/2246)",
+  "examples": [
+    {
+      "example_maya": "T-u-kal u-kʼabʼ-ej yan jum=pʼe ʼargooyaj",
+      "example_spa": "En el brazo tiene una argolla",
+      "dialect": null
+    }
+  ],
+  "uuid": "6bf0cb10-dfe3-474d-8a67-fd5d20232029"
+}

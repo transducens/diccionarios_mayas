@@ -1,0 +1,54 @@
+{
+  "entryWord": "kʼämik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aprobarlo, quererlo, consentirlo, apreciarlo, amarlo, aceptarlo, recibirlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr rz KÄM (1) cfr katij (1a)",
+  "examples": [
+    {
+      "example_maya": "Aj-Josej-ej maʼ t-u-käm-aj kaʼ xiʼ-ik u-paal t-aʼ kimak-ol-al-il-ej",
+      "example_spa": "José no aprobó, no quisó que vaya su hijo a la fiesta",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach k-u-käm-ik",
+      "example_spa": "Lo consiente, quiere mucho",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-in-käm-ik-ech",
+      "example_spa": "Te aprecio, amo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Käm-ä!",
+      "example_spa": "¡Acéptalo!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Al-ej tiìj kaʼu-käm-ä!",
+      "example_spa": "¡Dile que lo acepte, quiera!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ tan-u-kʼäm-ik",
+      "example_spa": "No está queriéndolo (está rechazándolo)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan in-käm-ik aʼ mak-ooʼk-u-tal-ooʼ-ej",
+      "example_spa": "Tengo que recibir las gentes que vienen",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-käm-aj u-ʼereensiyaj",
+      "example_spa": "Recibió su herencia",
+      "dialect": null
+    }
+  ],
+  "uuid": "613410d7-52ed-4d15-acba-6d36b8617a1f"
+}

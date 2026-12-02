@@ -1,0 +1,24 @@
+{
+  "entryWord": "liil (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "agitar, sacudir",
+  "definitionDialect": "",
+  "additional_text": "vact cfr ajliil, ixliil",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej, tan-u-liil",
+      "example_spa": "El hombre está agitando, sacudiendo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Liil-n-aj-ij",
+      "example_spa": "Sacudió",
+      "dialect": null
+    }
+  ],
+  "uuid": "49e2085e-78b0-409b-b472-586bbfaffd47"
+}

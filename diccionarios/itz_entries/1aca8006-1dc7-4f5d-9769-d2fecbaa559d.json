@@ -1,0 +1,19 @@
+{
+  "entryWord": "tʼanil (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "en la hablada",
+  "definitionDialect": "Spanish",
+  "additional_text": "ger (19932/1114) rz TʼÄN (1)",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej tan u-tʼan-il",
+      "example_spa": "El hombre, están hablando de él, están en la hablada de él",
+      "dialect": null
+    }
+  ],
+  "uuid": "1aca8006-1dc7-4f5d-9769-d2fecbaa559d"
+}

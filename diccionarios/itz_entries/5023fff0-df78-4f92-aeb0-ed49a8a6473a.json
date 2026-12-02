@@ -1,0 +1,19 @@
+{
+  "entryWord": "säk-cheʼej (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sonreírse",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptvact (adj & vact) cfr cheʼej (1b); ajsäk-cheʼej",
+  "examples": [
+    {
+      "example_maya": "Tan-u-säk=cheʼej aʼ winik-ej",
+      "example_spa": "Está sonriéndose el hombre",
+      "dialect": null
+    }
+  ],
+  "uuid": "5023fff0-df78-4f92-aeb0-ed49a8a6473a"
+}

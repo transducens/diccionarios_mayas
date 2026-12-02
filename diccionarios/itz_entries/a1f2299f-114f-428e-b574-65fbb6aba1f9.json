@@ -1,0 +1,24 @@
+{
+  "entryWord": "chun-cheʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tronco de palo, padre de familia",
+  "definitionDialect": "es",
+  "additional_text": "cptn3e, 3a (n1 & n1) rz CHEʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Aj-Juan-ej u-chun=cheʼ-il u-paal-00ʼ",
+      "example_spa": "Juan es el tronco de los niños, de la familia",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ kʼuukʼ-ej, pol-ok u-chun-che-il",
+      "example_spa": "El retoño, es grueso su tronco",
+      "dialect": null
+    }
+  ],
+  "uuid": "a1f2299f-114f-428e-b574-65fbb6aba1f9"
+}

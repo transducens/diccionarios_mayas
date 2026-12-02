@@ -1,0 +1,19 @@
+{
+  "entryWord": "melon (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "melón",
+  "definitionDialect": "general",
+  "additional_text": "nla Cucurbitaceae Cucumis melo atr, lcs Guía cultivada",
+  "examples": [
+    {
+      "example_maya": "k-u-päkʼ-ik mak bʼuʼul, kʼuum, sandʼiiyaj, melón",
+      "example_spa": "siembra uno frijol, ayote (calabaza), sandía, melón (19912056-57)",
+      "dialect": null
+    }
+  ],
+  "uuid": "1d8e570c-2445-4d0b-b98d-bf76a98cd5ff"
+}

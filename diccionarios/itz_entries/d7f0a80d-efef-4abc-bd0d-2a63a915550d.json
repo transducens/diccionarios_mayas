@@ -1,0 +1,19 @@
+{
+  "entryWord": "yax-chunik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "comenzar primero",
+  "definitionDialect": "es",
+  "additional_text": "cptvt (adv & T) rz CHUN (1)",
+  "examples": [
+    {
+      "example_maya": "Aj-Jwan-ej k-u-yax=chun-ik aʼ meyaj-ej",
+      "example_spa": "Juan comienza primero el trabajo",
+      "dialect": null
+    }
+  ],
+  "uuid": "d7f0a80d-efef-4abc-bd0d-2a63a915550d"
+}

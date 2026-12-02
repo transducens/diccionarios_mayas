@@ -1,0 +1,29 @@
+{
+  "entryWord": "saaktal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tener miedo",
+  "definitionDialect": "es",
+  "additional_text": "vinco (19911832-34) rz SAAK (2)",
+  "examples": [
+    {
+      "example_maya": "K-u-bʼet-ik mak u-saak-tal",
+      "example_spa": "Uno hace que tenga miedo",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-im-bʼet-ik u-saak-tal",
+      "example_spa": "Hago que tenga miedo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼ t-uy-aʼl-aj aʼ noj-och winik-ej, aj-waay-ej, ke maʼ u-saak-tal mix=maak",
+      "example_spa": "Entonces dijo el señor, el brujo, que no tenga miedo nadie",
+      "dialect": null
+    }
+  ],
+  "uuid": "c05f6d71-9688-4d3e-8cf7-b6fd342e123d"
+}

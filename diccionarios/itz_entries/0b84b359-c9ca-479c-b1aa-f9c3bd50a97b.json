@@ -1,0 +1,29 @@
+{
+  "entryWord": "nuutʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estrecho, angosto, cerrado",
+  "definitionDialect": "Spanish",
+  "additional_text": "(1c) adj (19911428-31) (19927/ 278b) (19932/1767) var nutʼ cfr nuʼnuutʼ; nuutʼ-nuutʼ sin nuupʼ (b)",
+  "examples": [
+    {
+      "example_maya": "I aʼ chʼeʼem-ej, bʼel in-k(aʼaj)-im-bʼet-ej kooch aʼ jol tuʼux k-u-bʼel ti ok-ol-ej i nuutʼ pach-il",
+      "example_spa": "Y la cueva, voy a hacerlo ancha la boca donde va a entrar y angosto atrás",
+      "dialect": null
+    },
+    {
+      "example_maya": "Αʼ chem-ej jach nuutʼ",
+      "example_spa": "La canoa es muy angosta",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-yaam aʼ xaʼay-ej jach nuutʼ",
+      "example_spa": "La abra de la horqueta está muy estrecho",
+      "dialect": null
+    }
+  ],
+  "uuid": "0b84b359-c9ca-479c-b1aa-f9c3bd50a97b"
+}

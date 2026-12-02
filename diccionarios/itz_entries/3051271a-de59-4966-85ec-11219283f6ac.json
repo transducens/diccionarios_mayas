@@ -1,0 +1,29 @@
+{
+  "entryWord": "bʼaʼay (la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "matate, red de cargar",
+  "definitionDialect": "es",
+  "additional_text": "nla sin champaʼ (la)",
+  "examples": [
+    {
+      "example_maya": "Aʼ bʼaʼay-ej tan-u-tepʼ-el",
+      "example_spa": "La red se está reventando",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼi-sä-bʼil ich aʼ bʼaʼay-ej y-okʼ maʼ u-xutʼ-ul uy-ikʼ",
+      "example_spa": "Hay que llevarlo dentro del matate para que no se ahogue (19927/1614)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ich aʼ bʼaʼay y-okʼ aʼ meesaj-ej, teʼ yan in-jux-iʼij",
+      "example_spa": "Adentro del matate que está sobre la mesa, allí está mi mollejón (19927/1615)",
+      "dialect": null
+    }
+  ],
+  "uuid": "3051271a-de59-4966-85ec-11219283f6ac"
+}

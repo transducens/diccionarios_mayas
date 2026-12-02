@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzay-pach",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "siguir atrás, perseguir",
+  "definitionDialect": "es",
+  "additional_text": "cptap (ap & N) (19932/1658) tzay-pach > tzay-paach (op, esp / __#) rcs TZÄY (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tzay=pa(a)ch",
+      "example_spa": "Anda siguiéndolo",
+      "dialect": null
+    }
+  ],
+  "uuid": "d8c89ffe-ca53-462e-8e1a-1d2636db5a20"
+}

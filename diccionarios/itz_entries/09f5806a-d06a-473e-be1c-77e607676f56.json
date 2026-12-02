@@ -1,0 +1,24 @@
+{
+  "entryWord": "yaxil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "primero",
+  "definitionDialect": "es",
+  "additional_text": "(a) n3d, n3e",
+  "examples": [
+    {
+      "example_maya": "Tzʼaj ten aʼ juʼum t-in-tzʼaj tech, aʼ yax-il-ej",
+      "example_spa": "Dame el papel que te di, el primero",
+      "dialect": null
+    },
+    {
+      "example_maya": "Laʼaytiʼ aʼ yax-il-ej",
+      "example_spa": "Él es el primero",
+      "dialect": null
+    }
+  ],
+  "uuid": "09f5806a-d06a-473e-be1c-77e607676f56"
+}

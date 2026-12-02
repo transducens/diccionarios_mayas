@@ -1,0 +1,19 @@
+{
+  "entryWord": "tichʼik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pasarlo",
+  "definitionDialect": "Español",
+  "additional_text": "vtr",
+  "examples": [
+    {
+      "example_maya": "Tichʼ-iʼ ten aʼ juʼum-ej",
+      "example_spa": "Pásame el papel",
+      "dialect": null
+    }
+  ],
+  "uuid": "c1ddd641-308d-4d15-b54a-e7aea5582d34"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼorbʼolkintik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ponerlo aguado",
+  "definitionDialect": "Spanish",
+  "additional_text": "caus2",
+  "examples": [
+    {
+      "example_maya": "Aʼ jaʼ-ej tan-u-bʼorbʼol-kin-t-ik aʼ luʼum-ej",
+      "example_spa": "El agua está poniendo aguada la tierra",
+      "dialect": null
+    }
+  ],
+  "uuid": "f2d93db5-63a2-405f-b826-ce532a0ebc73"
+}

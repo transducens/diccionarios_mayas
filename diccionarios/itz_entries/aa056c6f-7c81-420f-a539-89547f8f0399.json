@@ -1,0 +1,24 @@
+{
+  "entryWord": "tzʼoʼkol ubʼel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "casarse (lit, terminar su ida)",
+  "definitionDialect": "general",
+  "additional_text": "frvi (vi nvi) (199117183-184) (19933/341) rz BEL (1)",
+  "examples": [
+    {
+      "example_maya": "k-u-tzʼik tiʼij kaʼ tzʼoʼok-ok u-bʼel y-et-el",
+      "example_spa": "se la da a él para que se case con ella",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-Josej-ej, tiʼ-aʼal u-pat-al u-tzʼoʼk-ol u-bʼel-ej, yan-aj-ij u-laj-kon-ik tulakal u-wakax-ooʼ",
+      "example_spa": "José, para poderse casar, tuvo que vender todas sus vacas",
+      "dialect": null
+    }
+  ],
+  "uuid": "aa056c6f-7c81-420f-a539-89547f8f0399"
+}

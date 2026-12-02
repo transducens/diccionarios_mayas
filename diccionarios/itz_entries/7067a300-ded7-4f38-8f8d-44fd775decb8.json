@@ -1,0 +1,24 @@
+{
+  "entryWord": "wowolnak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "redondo, redondeando",
+  "definitionDialect": "",
+  "additional_text": "part4 (19932/874) (19932/876) rz WOL (1)",
+  "examples": [
+    {
+      "example_maya": "Ya wo-wol-nak u-nekʼ aʼ tutz-ej",
+      "example_spa": "Ya está redonda la semilla del corozo",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kʼaʼt-ij wo-wol-nak",
+      "example_spa": "Lo quiero redondo",
+      "dialect": null
+    }
+  ],
+  "uuid": "7067a300-ded7-4f38-8f8d-44fd775decb8"
+}

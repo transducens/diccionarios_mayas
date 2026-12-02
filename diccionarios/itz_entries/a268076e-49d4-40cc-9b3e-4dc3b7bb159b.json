@@ -1,0 +1,24 @@
+{
+  "entryWord": "intiʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mío",
+  "definitionDialect": "general",
+  "additional_text": "pos pro (197912/429) (197911/298) rz TIʼ (2) cfr intiʼaʼal",
+  "examples": [
+    {
+      "example_maya": "Aʼ tzimin jeʼ-la bʼay in-ti-ʼal-ej",
+      "example_spa": "El caballo este parece el mío",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ chem-e(j) noj-och jeʼ-bʼix in-ti-ʼal-e(j)",
+      "example_spa": "La canoa es grande como la mía",
+      "dialect": null
+    }
+  ],
+  "uuid": "a268076e-49d4-40cc-9b3e-4dc3b7bb159b"
+}

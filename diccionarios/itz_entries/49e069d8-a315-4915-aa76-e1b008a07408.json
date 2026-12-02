@@ -1,0 +1,34 @@
+{
+  "entryWord": "chiiklej (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "chicle",
+  "definitionDialect": "es",
+  "additional_text": "nla sin chaʼ (1a)",
+  "examples": [
+    {
+      "example_maya": "U-meyaj-il aʼ chiiklej-ej k-u-bʼel mak, yaabʼ winik-ooʼ, u-meyaj-t-ooʼ",
+      "example_spa": "El trabajo de chicle, se va gente, muchos hombres a trabajarlo (19912211-14)",
+      "dialect": null
+    },
+    {
+      "example_maya": "I aʼ winik-ooʼ jeʼ-laʼ, k-u-bʼel u-meyaj-t-ooʼ aʼ chiiklej-ej, u-kʼabʼaʼ-ooʼ-ej, chikleero(j)",
+      "example_spa": "Y estos hombres, que van a trabajar el chicle se llaman chicleros (19912268-71)",
+      "dialect": null
+    },
+    {
+      "example_maya": "I komo ich kʼaax-ej yan soona(j), u-kʼabʼaʼ soona(j) chikleeraj tuʼux k-u-meyaj-bʼ-äl aʼ chiiklej-ej",
+      "example_spa": "Y como en la montaña hay zonas, que se llaman zonas chicleras donde se trabaja el chicle (199122136-39)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ chiiklej-ej k-u-laj=mol-bʼ-ol",
+      "example_spa": "El chicle, se recogen todo (199122277-78)",
+      "dialect": null
+    }
+  ],
+  "uuid": "49e069d8-a315-4915-aa76-e1b008a07408"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "naʼatil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ideas de",
+  "definitionDialect": "Spanish",
+  "additional_text": "n3a, n3c",
+  "examples": [
+    {
+      "example_maya": "Pat-al a-bʼet-ik-eʼex aʼ meyaj-ej? Yan teʼex u-naʼat-il?",
+      "example_spa": "¿Pueden hacer el trabajo? ¿Tienen ustedes las ideas?",
+      "dialect": null
+    }
+  ],
+  "uuid": "3a25e3d6-1c3b-44a0-8e43-9442baf3df40"
+}

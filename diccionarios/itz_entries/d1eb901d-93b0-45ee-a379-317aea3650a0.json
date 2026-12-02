@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼabʼaaylaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "así es de tamaño (haciendo señal con la mano)",
+  "definitionDialect": "general",
+  "additional_text": "adv (redup) Para indicar la altura de animales se pone la mano en posición horizontal y se mide de la orilla arriba de la mano al suelo Para personas se pone la mano en posición vertical y se mide de las puntas de los dedos al suelo Para plantas se usa las dos señales o con la mano planta abajo rz BʼAAY (1), LAʼ (1) ʼbʼabʼaayloʼ cfr bʼaayloʼ",
+  "examples": [
+    {
+      "example_maya": "Bʼa-bʼaay-laʼ u-noj-och-il",
+      "example_spa": "Así es de grande",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼa-bʼaay-laʼ u-mejen-il",
+      "example_spa": "Así son de pequeños",
+      "dialect": null
+    }
+  ],
+  "uuid": "d1eb901d-93b0-45ee-a379-317aea3650a0"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼas-menaʼanil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mal hecho (de brujería), mala construcción",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptn3d (adv & part1) rz MEEN (1) cfr menaʼan",
+  "examples": [
+    {
+      "example_maya": "Aʼyaj-il yan t-uy-ok aj-Josej-ej kas-men-aʼan-il",
+      "example_spa": "La herida que tiene José en el pie es un mal hecho",
+      "dialect": null
+    }
+  ],
+  "uuid": "9f2ad37c-1432-40fd-b1ee-323cf22df333"
+}

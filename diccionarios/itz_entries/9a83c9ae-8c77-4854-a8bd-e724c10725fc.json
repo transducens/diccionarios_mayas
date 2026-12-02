@@ -1,0 +1,19 @@
+{
+  "entryWord": "maʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "negativo",
+  "definitionDialect": "",
+  "additional_text": "n3d rz MA (1)",
+  "examples": [
+    {
+      "example_maya": "Bʼel in-kaʼa(j) inw-aʼl-ej u-maʼ-il",
+      "example_spa": "Voy a decir él no (19932/2531)",
+      "dialect": null
+    }
+  ],
+  "uuid": "9a83c9ae-8c77-4854-a8bd-e724c10725fc"
+}

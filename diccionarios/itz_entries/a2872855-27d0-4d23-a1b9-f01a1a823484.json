@@ -1,0 +1,19 @@
+{
+  "entryWord": "chulik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "recibirlo (agua)",
+  "definitionDialect": "es",
+  "additional_text": "vtr cfr chulkʼesik, chuultik",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej tan-u-chul-ik jaʼ",
+      "example_spa": "El hombre está recibiendo agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "a2872855-27d0-4d23-a1b9-f01a1a823484"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼaʼax utʼan tiʼij",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "no le importa",
+  "definitionDialect": "",
+  "additional_text": "frinter (interpro nlb proOI) rz TʼÄN (1) cfr tʼan (b)",
+  "examples": [
+    {
+      "example_maya": "Laʼaytiʼ maʼ tun-tan-l-ik aʼ paal-ej Bʼaʼax u-tʼan tiʼij",
+      "example_spa": "Él no está cuidando al niño No le importa",
+      "dialect": null
+    }
+  ],
+  "uuid": "c09bacb7-ff9f-450d-b59e-84e65e74a639"
+}

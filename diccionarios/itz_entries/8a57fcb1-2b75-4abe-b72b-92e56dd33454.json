@@ -1,0 +1,19 @@
+{
+  "entryWord": "jelik uyootzʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cambiar de piel",
+  "definitionDialect": "",
+  "additional_text": "frvt (vtr n1b) rcs JEL (1), OOTZʼ (1) sin jelik usool",
+  "examples": [
+    {
+      "example_maya": "Tan-u-jel-ik uy-ootzʼ aʼ kan-ej",
+      "example_spa": "La culebra está cambiando de pellejo",
+      "dialect": null
+    }
+  ],
+  "uuid": "8a57fcb1-2b75-4abe-b72b-92e56dd33454"
+}

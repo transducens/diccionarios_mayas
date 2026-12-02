@@ -1,0 +1,24 @@
+{
+  "entryWord": "-teen (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "vez",
+  "definitionDialect": "Español",
+  "additional_text": "cln cfr -tuun (1); tukaʼ-teen",
+  "examples": [
+    {
+      "example_maya": "Jun=teen bʼin-ij",
+      "example_spa": "Una vez fue",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼ=teen t-uy-il-aj",
+      "example_spa": "Dos veces lo vio",
+      "dialect": null
+    }
+  ],
+  "uuid": "afb87072-8326-494b-b435-5a935e74d8fd"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "pechʼkʼaJal",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aplastarse (de golpe)",
+  "definitionDialect": "Spanish",
+  "additional_text": "vi (celer) cfr pechel",
+  "examples": [
+    {
+      "example_maya": "Aʼ kaʼ t-uy-il-aj-ej, tan-u-pechʼ-kʼ-aJ-al et aʼ luʼum-ej",
+      "example_spa": "Cuando él se dió cuenta, lo estaba aplastando la tierra (19927/2830)",
+      "dialect": null
+    }
+  ],
+  "uuid": "1a12b5df-3284-4dc4-977c-3aa1530a039c"
+}

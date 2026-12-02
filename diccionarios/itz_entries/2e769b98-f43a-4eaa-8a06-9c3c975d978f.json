@@ -1,0 +1,19 @@
+{
+  "entryWord": "jitik",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tejerlo (henequén), trenzarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr",
+  "examples": [
+    {
+      "example_maya": "Tan-in-jitʼ-ik aʼ kij-ej",
+      "example_spa": "Estoy trenzando el henequén",
+      "dialect": null
+    }
+  ],
+  "uuid": "2e769b98-f43a-4eaa-8a06-9c3c975d978f"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "kuch (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "bulto, carga, tercio, tanate",
+  "definitionDialect": "Spanish",
+  "additional_text": "nla (19912245-47) (19926/1815) cfr -kuuch (1b), kuuchal, kuuchil (1)",
+  "examples": [
+    {
+      "example_maya": "K-u-tal aʼ tzimin je-laj yaabʼu-kuch",
+      "example_spa": "Viene esta bestia con mucha carga",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan xan winik-ooʼ, k-u-meyaj-t-ik-ooʼ, k-u-tzik-ooʼu-kuch",
+      "example_spa": "Hay también hombres que las trabajan, les ponen su carga",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan ki-joch-ik aʼ näl-ej t-u-men maʼ chuk-p-aJ-ak aʼkuch-ej",
+      "example_spa": "Tenemos que tapiscar el maíz porque no se ha acompletado, ajustado la carga",
+      "dialect": null
+    }
+  ],
+  "uuid": "1c66b2d9-8f80-4299-9b9a-9a07b239e632"
+}

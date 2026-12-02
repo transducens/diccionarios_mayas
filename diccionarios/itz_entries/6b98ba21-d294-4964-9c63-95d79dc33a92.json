@@ -1,0 +1,19 @@
+{
+  "entryWord": "luup",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sacada (de líquido con jícara), cazo",
+  "definitionDialect": "general",
+  "additional_text": "nva4 rz LUP (1) cfr luch (1a), lup (1b)",
+  "examples": [
+    {
+      "example_maya": "u-luup aʼ jaʼ-ej",
+      "example_spa": "el guacal de agua, la sacada de agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "6b98ba21-d294-4964-9c63-95d79dc33a92"
+}

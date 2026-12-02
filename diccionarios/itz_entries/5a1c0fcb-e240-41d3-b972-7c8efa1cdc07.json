@@ -1,0 +1,19 @@
+{
+  "entryWord": "nej jaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cola de la lluvia",
+  "definitionDialect": "Español",
+  "additional_text": "frnposd (n1b of n1) rz JAʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Chen u-nej aʼ jaʼ man-ij waʼyeʼ",
+      "example_spa": "Sólo la cola de la lluvia pasó aquí",
+      "dialect": null
+    }
+  ],
+  "uuid": "5a1c0fcb-e240-41d3-b972-7c8efa1cdc07"
+}

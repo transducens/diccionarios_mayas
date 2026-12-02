@@ -1,0 +1,19 @@
+{
+  "entryWord": "moochtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "podarlo",
+  "definitionDialect": "",
+  "additional_text": "vt Vocal larga en todas las formas cfr moochkintik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-mooch-t-ik u-kʼabʼ aʼ cheʼ-ej",
+      "example_spa": "Está podando las ramas del palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "64b213c4-f9b8-4949-8769-53ff1db686cf"
+}

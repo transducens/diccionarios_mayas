@@ -1,0 +1,19 @@
+{
+  "entryWord": "säkältik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "zurcirlo (con aguja)",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt rz ʼvr cfr säklik",
+  "examples": [
+    {
+      "example_maya": "Ix-chʼup-ej tan-u-säkäl-t-ik u-meedʼiyas uy-icham",
+      "example_spa": "La mujer está zurciendo los calcetines de su marido",
+      "dialect": null
+    }
+  ],
+  "uuid": "76bf1570-3c54-45be-aff3-81dd98a37d70"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "rason",
+  "entryWordDialect": null,
+  "altEntryWord": "rasoon",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "razón, motivo",
+  "definitionDialect": "Español",
+  "additional_text": "(1a) n1a rason > rasoon (op)",
+  "examples": [
+    {
+      "example_maya": "Yan raso(o)n tiʼij",
+      "example_spa": "Tiene razón",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼan (u-)raso(o)n tiʼij",
+      "example_spa": "No tiene razón",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan u-rason ooʼ",
+      "example_spa": "Tienen sus razones",
+      "dialect": null
+    }
+  ],
+  "uuid": "b809a384-56c2-4075-80ae-7c50d0ff2c7a"
+}

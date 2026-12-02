@@ -1,0 +1,19 @@
+{
+  "entryWord": "mochal",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "encogido",
+  "definitionDialect": "Spanish",
+  "additional_text": "part3",
+  "examples": [
+    {
+      "example_maya": "Moch-al in-kʼabʼ",
+      "example_spa": "Mi mano está encogida",
+      "dialect": null
+    }
+  ],
+  "uuid": "d1819eef-2818-4f78-b434-c65fd8d6efd4"
+}

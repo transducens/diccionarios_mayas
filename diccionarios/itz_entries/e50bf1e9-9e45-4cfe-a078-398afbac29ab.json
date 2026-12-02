@@ -1,0 +1,19 @@
+{
+  "entryWord": "-l (3)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "nominal",
+  "definitionDialect": "general",
+  "additional_text": "NOM (nva2b) -Vl suf En formas de ut3 derivado de nua2b cfr -ol (2), -ul (2)",
+  "examples": [
+    {
+      "example_maya": "T-in-tuk-l-aj ke laʼaytiʼ i maʼ lay-iʼij",
+      "example_spa": "Pensé que era él y no era",
+      "dialect": null
+    }
+  ],
+  "uuid": "e50bf1e9-9e45-4cfe-a078-398afbac29ab"
+}

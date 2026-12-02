@@ -1,0 +1,24 @@
+{
+  "entryWord": "muuchʼ (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "montón, amontonada",
+  "definitionDialect": "es",
+  "additional_text": "nval cfr muchʼ (1b); muchʼ-kʼääʼ (a), muchʼ-kʼäʼ (a) sin muul (1a)",
+  "examples": [
+    {
+      "example_maya": "Aʼ sus-ej ya noj-och-aj-ij u-muuchʼ",
+      "example_spa": "La arena, ya se agrandó el montón",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ muuchʼ-ej ya maʼan, ya bʼin-ij",
+      "example_spa": "El montón ya no está, ya se fue (19932/267e)",
+      "dialect": null
+    }
+  ],
+  "uuid": "b9b6cfae-fdfc-439a-819e-7eb969593ca8"
+}

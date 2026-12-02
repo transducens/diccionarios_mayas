@@ -1,0 +1,24 @@
+{
+  "entryWord": "jobʼon (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hueco",
+  "definitionDialect": "",
+  "additional_text": "radj ʼadj(redup) cfr jobʼon-jobʼon",
+  "examples": [
+    {
+      "example_maya": "Aʼ cheʼ jeʼ-loʼ-ej yan u-jol, jobʼon",
+      "example_spa": "El árbol tiene un hoyo, está hueco (19911313)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bo-bʼoj-n-ak u-jum aj-jobʼon che-ej",
+      "example_spa": "Suena a tambor el palo hueco (19932/2382)",
+      "dialect": null
+    }
+  ],
+  "uuid": "5cc75612-cb69-4a5e-96b8-e0a2979c4951"
+}

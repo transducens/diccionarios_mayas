@@ -1,0 +1,19 @@
+{
+  "entryWord": "wäy (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pelar",
+  "definitionDialect": "es",
+  "additional_text": "ap Forma única cfr ajwäy, ixwäy",
+  "examples": [
+    {
+      "example_maya": "Tan-u-wäy aʼ kʼu=taʼan-ej",
+      "example_spa": "La cal está pelando",
+      "dialect": null
+    }
+  ],
+  "uuid": "46dff41f-9738-450a-8320-619bc2561cf1"
+}

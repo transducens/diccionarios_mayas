@@ -1,0 +1,19 @@
+{
+  "entryWord": "jelem (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mal molido (de maíz), pozoludo",
+  "definitionDialect": "",
+  "additional_text": "adj adj(redup) En lugar de reduplicación parcial se usa käs jelem cfr jelem-jelem",
+  "examples": [
+    {
+      "example_maya": "Aʼ säkan-ej jach jelem u-jokʼ-ol",
+      "example_spa": "La masa está saliendo muy quebrada",
+      "dialect": null
+    }
+  ],
+  "uuid": "0a93b39c-7f38-473a-a86b-f4d22aff541a"
+}

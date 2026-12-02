@@ -1,0 +1,19 @@
+{
+  "entryWord": "kabʼej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pasado mañana",
+  "definitionDialect": "Spanish",
+  "additional_text": "(1a) adv cfr samal-kabʼej",
+  "examples": [
+    {
+      "example_maya": "Kabej ki-bel ti tzon",
+      "example_spa": "Pasado mañana vamos a tirar (19805/2925)",
+      "dialect": null
+    }
+  ],
+  "uuid": "b2878b7b-f7d5-4035-ae63-d4c4dcb95abf"
+}

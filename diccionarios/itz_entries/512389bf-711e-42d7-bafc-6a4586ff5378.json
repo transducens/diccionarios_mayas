@@ -1,0 +1,44 @@
+{
+  "entryWord": "ojeltik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "saberlo",
+  "definitionDialect": "",
+  "additional_text": "vt (19912424-25)",
+  "examples": [
+    {
+      "example_maya": "Tulakal bʼaʼax u-kʼaʼt-ij uy-ojel-t-ej",
+      "example_spa": "Todo quiere saber",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tuʼux t-aw-oje(l)-t-aj ke kim=ij aj-Jwan-ej",
+      "example_spa": "En donde lo supiste que murió Juan",
+      "dialect": null
+    },
+    {
+      "example_maya": "Wa in-ten t-inw-oje(l)-t-aj kuch-ij-ej, maʼ tan-in-tal-ej",
+      "example_spa": "Si yo lo hubiera sabido antes, no vengo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Wa maʼ tan-inw-ojel-t-ik kuchij-ej, t-in-jan-t-aj-ej",
+      "example_spa": "Si no lo hubiera sabido, lo hubiera comido",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ uy-ojel-t-ej",
+      "example_spa": "No lo ha sabido",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pwes, Dʼiyoos uy-ojel-t-ik-ej u-likʼ-il t-u-kaʼ-yeʼ",
+      "example_spa": "Pues, Dios sabe si se levanta otra vez",
+      "dialect": null
+    }
+  ],
+  "uuid": "512389bf-711e-42d7-bafc-6a4586ff5378"
+}

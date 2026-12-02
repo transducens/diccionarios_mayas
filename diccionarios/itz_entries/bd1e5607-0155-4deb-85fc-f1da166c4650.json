@@ -1,0 +1,44 @@
+{
+  "entryWord": "aʼloʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ése, ésa, eso, aquél, aquélla, aquello, demostrativo distal",
+  "definitionDialect": "general",
+  "additional_text": "pro Contraccion de aʼjeʼloʼ rcs Aʼ (1), -LOʼ (1) vars aʼloj, laʼloʼ cfr aʼjeʼloʼ",
+  "examples": [
+    {
+      "example_maya": "Laʼayt(iʼ) aʼ-loʼ u-kʼaʼt-ij aʼ mak-ooʼ-ej",
+      "example_spa": "Eso es lo que quieren las gentes (1991941)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ-loʼ tulakal ʼaanyo(j) bʼay-loʼ",
+      "example_spa": "Eso todos los años es así (19912436)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ-loʼ si maʼloʼ",
+      "example_spa": "Eso si es bueno (199124238)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Αʼ-loʼ maʼ teʼ yan-iʼi(j)",
+      "example_spa": "Eso no está allí (197911/3140d)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik aʼ-loʼ(ej) t-uy-il-aj",
+      "example_spa": "El hombre ese lo vio (197912/838)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ in-kʼaʼt-ij aʼ-loʼ-e(j), in-kʼaʼt-ij aʼ yan tak teʼ-loʼ-e(j)",
+      "example_spa": "No quiero ése, sino aquél que está allá (19804/131)",
+      "dialect": null
+    }
+  ],
+  "uuid": "bd1e5607-0155-4deb-85fc-f1da166c4650"
+}

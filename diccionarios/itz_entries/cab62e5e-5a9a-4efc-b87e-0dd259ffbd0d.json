@@ -1,0 +1,19 @@
+{
+  "entryWord": "-loj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "deíctico distal",
+  "definitionDialect": "",
+  "additional_text": "DIST (1992180) rz -LOʼ (1) cfr -loʼ (la)",
+  "examples": [
+    {
+      "example_maya": "I joʼm-ij aʼ kim-il jeʼ-loj",
+      "example_spa": "Y terminó esa muerte",
+      "dialect": null
+    }
+  ],
+  "uuid": "cab62e5e-5a9a-4efc-b87e-0dd259ffbd0d"
+}

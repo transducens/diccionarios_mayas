@@ -1,0 +1,19 @@
+{
+  "entryWord": "mekaatej (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mecate, cuerda (25 varas quadradas)",
+  "definitionDialect": "general",
+  "additional_text": "nla Nombrado porque usan mecate para medir terrenos sins pʼis (1b), tareeyaj (1a), tzʼaak (1a)",
+  "examples": [
+    {
+      "example_maya": "jum=pʼe mekaatej",
+      "example_spa": "un mecate",
+      "dialect": null
+    }
+  ],
+  "uuid": "3f90ea11-46f1-436d-8ae2-40f01b0d97b6"
+}

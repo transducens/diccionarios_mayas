@@ -1,0 +1,19 @@
+{
+  "entryWord": "NAAL",
+  "entryWordDialect": null,
+  "altEntryWord": "naal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ganancia, salario",
+  "definitionDialect": "Español",
+  "additional_text": "(1) N ganancia Vocal larga en todas formas cfr ajnaal, ixnaal (la) nval",
+  "examples": [
+    {
+      "example_maya": "u-naal in-ta=kʼin",
+      "example_spa": "la ganancia de mi dinero",
+      "dialect": null
+    }
+  ],
+  "uuid": "cfd9c9d5-4291-4633-a827-fe91d90b7460"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "xuppaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "gastarse",
+  "definitionDialect": "es",
+  "additional_text": "pas2 cfr xuppajaʼan",
+  "examples": [
+    {
+      "example_maya": "Tan-u-xup-p-aJ-al u-sweelaj-il in-xanaʼ",
+      "example_spa": "Se está gastando la suela de mi zapato",
+      "dialect": null
+    },
+    {
+      "example_maya": "xup-p-aj-ij",
+      "example_spa": "se gastó",
+      "dialect": null
+    }
+  ],
+  "uuid": "492a5221-03c8-493e-940c-8c4c740ec924"
+}

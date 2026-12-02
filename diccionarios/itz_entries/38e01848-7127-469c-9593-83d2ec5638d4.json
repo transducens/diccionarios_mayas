@@ -1,0 +1,39 @@
+{
+  "entryWord": "kajäl (2)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "principiarse, comenzarse",
+  "definitionDialect": "es",
+  "additional_text": "vir, auxasp (19932/933) (19933/29) kajäl > kaal (op); kaj-al > kaal (op); kajäk > kaak (op) rz KAJ (2) cfr kaal (2a), kaak (1); uchij-kaJak sin kapäl",
+  "examples": [
+    {
+      "example_maya": "Tantoj u-kaj-äl u-tal",
+      "example_spa": "Acaba de comenzar a venir",
+      "dialect": "itz"
+    },
+    {
+      "example_maya": "Jolej-ij kaj-ij u-tal",
+      "example_spa": "Ayer comenzó a venir",
+      "dialect": "itz"
+    },
+    {
+      "example_maya": "K-u-kaj-äl u-meyaj",
+      "example_spa": "Comienza su trabajo",
+      "dialect": "itz"
+    },
+    {
+      "example_maya": "Kaj-i(j) in-meyaj-t-ik",
+      "example_spa": "Comencé a trabajarlo",
+      "dialect": "itz"
+    },
+    {
+      "example_maya": "Tzok-ij u-man kin kaj-äk u-meyaj i maʼan mix=bʼaʼal tiij",
+      "example_spa": "Ya tiene tiempo que principió su trabajo y no tiene nada",
+      "dialect": "itz"
+    }
+  ],
+  "uuid": "38e01848-7127-469c-9593-83d2ec5638d4"
+}

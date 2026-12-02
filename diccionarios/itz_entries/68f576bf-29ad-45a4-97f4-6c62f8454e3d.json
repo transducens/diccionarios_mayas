@@ -1,0 +1,19 @@
+{
+  "entryWord": "xej ij taʼ",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "vómito y diarrea, colerín",
+  "definitionDialect": "Spanish",
+  "additional_text": "frn (n1 conj n1) rz XEJ (1)",
+  "examples": [
+    {
+      "example_maya": "Xej ij taʼ t-u-kin-s-aj",
+      "example_spa": "Vómito y diarrea lo mató",
+      "dialect": null
+    }
+  ],
+  "uuid": "68f576bf-29ad-45a4-97f4-6c62f8454e3d"
+}

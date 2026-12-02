@@ -1,0 +1,19 @@
+{
+  "entryWord": "ilmajaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ha estado en curación, ha sido tratado",
+  "definitionDialect": "es",
+  "additional_text": "part1",
+  "examples": [
+    {
+      "example_maya": "ʼilmaj-aʼan-en",
+      "example_spa": "he estado en curación",
+      "dialect": "itza'"
+    }
+  ],
+  "uuid": "72232071-e6b2-4c69-b09b-eb03210daf23"
+}

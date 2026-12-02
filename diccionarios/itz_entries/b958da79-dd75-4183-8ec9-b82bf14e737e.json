@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzeʼej (la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "astilla, astillada",
+  "definitionDialect": "es",
+  "additional_text": "nla, nval",
+  "examples": [
+    {
+      "example_maya": "Yaabʼ u-tzeʼej aʼ cheʼ-ej",
+      "example_spa": "El palo tiene muchas astillas",
+      "dialect": null
+    }
+  ],
+  "uuid": "b958da79-dd75-4183-8ec9-b82bf14e737e"
+}

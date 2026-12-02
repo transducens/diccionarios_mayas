@@ -1,0 +1,19 @@
+{
+  "entryWord": "wäwälnaktal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hondearse",
+  "definitionDialect": "es",
+  "additional_text": "vinco rz WÄL (1) cfr wälbʼaj",
+  "examples": [
+    {
+      "example_maya": "Tan-u-wä-wäl-n-ak-tal a nokʼ-ej",
+      "example_spa": "La ropa se está hondeando",
+      "dialect": null
+    }
+  ],
+  "uuid": "e96bff77-9ddb-4a3a-ad5c-bd4ea7f04e81"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "chojol",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "colgarse (esp frutas)",
+  "definitionDialect": "es",
+  "additional_text": "vi cfr chʼojkʼaJal",
+  "examples": [
+    {
+      "example_maya": "Aʼ cheʼ-ej, tan-u-choj-ol uy-ich",
+      "example_spa": "Al palo se le está colgando la fruta",
+      "dialect": null
+    }
+  ],
+  "uuid": "b1ef538c-64ba-4e27-867f-c37364444113"
+}

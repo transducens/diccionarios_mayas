@@ -1,0 +1,34 @@
+{
+  "entryWord": "lox (1b)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "bofetada, pleito, pelea, golpe",
+  "definitionDialect": "Spanish",
+  "additional_text": "nva4 (197912/316b) (197912/316c)",
+  "examples": [
+    {
+      "example_maya": "Aʼ lox-ej, xan-aj-ij",
+      "example_spa": "El pleito dilató",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Laʼaylik k-u-käx-t-ik lox",
+      "example_spa": "Siempre está buscando pleito",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "jum=pak lox",
+      "example_spa": "una bofetada, un pleito",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "kaʼ=pu(u)l lox",
+      "example_spa": "dos bofetadas",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "e784d208-1e1e-42ca-bc99-bce7e5e49abe"
+}

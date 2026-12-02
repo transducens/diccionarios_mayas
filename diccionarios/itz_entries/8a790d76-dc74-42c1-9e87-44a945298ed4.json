@@ -1,0 +1,19 @@
+{
+  "entryWord": "kuuch-lech",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "gancho, trabador",
+  "definitionDialect": "Español",
+  "additional_text": "cptnla (n1 & T) rcs KUUCH (2), LECH (2)",
+  "examples": [
+    {
+      "example_maya": "aʼ kuuch-lech-ej",
+      "example_spa": "el gancho",
+      "dialect": null
+    }
+  ],
+  "uuid": "8a790d76-dc74-42c1-9e87-44a945298ed4"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "jichik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "apretarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr (19927/ 2811) rz JICHʼ (2) cfr jichkuntik",
+  "examples": [
+    {
+      "example_maya": "Aʼwinik t-u-jich-aj u-kal-ej pʼot-al uy-ich",
+      "example_spa": "El hombre que se ahorcó tiene salidos los ojos",
+      "dialect": null
+    }
+  ],
+  "uuid": "85b1b3a9-804d-4fc4-8466-df3c2f587627"
+}

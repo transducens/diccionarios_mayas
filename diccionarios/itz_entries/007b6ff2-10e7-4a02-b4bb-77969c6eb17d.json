@@ -1,0 +1,19 @@
+{
+  "entryWord": "chʼibʼil uleʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "vena de hoja",
+  "definitionDialect": "Spanish",
+  "additional_text": "frnposd (n3a of n1b) rcs CHIBʼ (2), LEʼ (2)",
+  "examples": [
+    {
+      "example_maya": "u-chʼibʼ-il u-leʼ aʼ tukʼ-ej",
+      "example_spa": "vena de hoja del cocoyol",
+      "dialect": null
+    }
+  ],
+  "uuid": "007b6ff2-10e7-4a02-b4bb-77969c6eb17d"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "joloʼoch (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tusa, cáscara de maíz",
+  "definitionDialect": "es",
+  "additional_text": "nla (199120127-30)",
+  "examples": [
+    {
+      "example_maya": "Yan im-pul-ik tulakal aʼ joloʼoch-ej",
+      "example_spa": "Tengo que tirar toda la tusa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ nuk-uch näl jach maloʼ ii maʼan u-jol=xux-il, maʼ jat-al u-niʼ tak aʼ joloʼoch-ej, tulis",
+      "example_spa": "El maíz grande es muy bueno, no tiene picado, no está rota la punta hasta la tusa, entera",
+      "dialect": null
+    }
+  ],
+  "uuid": "fcfc7ce0-1b4c-482e-82e0-9333610b5dbb"
+}

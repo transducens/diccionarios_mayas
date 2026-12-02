@@ -1,0 +1,29 @@
+{
+  "entryWord": "chʼiil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "crecerse",
+  "definitionDialect": "",
+  "additional_text": "vir (1991721-22) (1991181) (19912061-62) rz CHʼIJ (1) cfr chʼiJil (a)",
+  "examples": [
+    {
+      "example_maya": "Koʼox kik-il-aʼ wa u-chʼi(J)-il-00ʼ",
+      "example_spa": "Vamos a ver si crecen",
+      "dialect": null
+    },
+    {
+      "example_maya": "Uch-ij, tan-in-chʼi(J)-il",
+      "example_spa": "Antes, cuando estaba yo creciendo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kil u-jokʼ-ol tulakal aʼ ixiʼim-ej k-u-kap-äl ti chʼi(J)-il",
+      "example_spa": "Cuando sale todo el maíz, comienza a crecer",
+      "dialect": null
+    }
+  ],
+  "uuid": "49492330-38d7-4a1c-8b81-370b4b02d082"
+}

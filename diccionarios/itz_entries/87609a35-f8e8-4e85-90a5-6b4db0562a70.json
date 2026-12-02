@@ -1,0 +1,24 @@
+{
+  "entryWord": "kiitil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "en la raspada, en la regada",
+  "definitionDialect": "Spanish",
+  "additional_text": "gerl rz KIT (1) cfr kitil (b)",
+  "examples": [
+    {
+      "example_maya": "Tan u-ki(i)t-il",
+      "example_spa": "Están en la raspada",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan in-kì(i)t-il",
+      "example_spa": "Están en mi restregada",
+      "dialect": null
+    }
+  ],
+  "uuid": "87609a35-f8e8-4e85-90a5-6b4db0562a70"
+}

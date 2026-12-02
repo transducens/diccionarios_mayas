@@ -1,0 +1,19 @@
+{
+  "entryWord": "pech-poltik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "chaflanarlo, aplanarlo",
+  "definitionDialect": "",
+  "additional_text": "cptvt (P & N) rcs PECH (3), POOL (1) cfr pooltik",
+  "examples": [
+    {
+      "example_maya": "Yan in- pech=pol-t-ik aʼ cheʼ-ej y-okʼ uy-okʼ-ol t-aʼ jet-al-il-ej",
+      "example_spa": "Tengo que aplanar el palo para que entre en la abertura",
+      "dialect": null
+    }
+  ],
+  "uuid": "1eb2f2a3-60e2-4de8-9719-0e999b1dc834"
+}

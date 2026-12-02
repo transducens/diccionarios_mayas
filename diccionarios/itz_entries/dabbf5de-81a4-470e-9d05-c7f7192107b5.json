@@ -1,0 +1,19 @@
+{
+  "entryWord": "maaytik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "colarlo, cernirlo",
+  "definitionDialect": "",
+  "additional_text": "vt Vocal puede acortarse en formas con la base transitiva rz MAAY (1) var maytik",
+  "examples": [
+    {
+      "example_maya": "Tan-in-ma(a)y-t-ik aʼ luʼum-ej",
+      "example_spa": "Estoy cerniendo la tierra",
+      "dialect": null
+    }
+  ],
+  "uuid": "dabbf5de-81a4-470e-9d05-c7f7192107b5"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "-ik (2)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "enfoque",
+  "definitionDialect": "Spanish",
+  "additional_text": "ENF (19932/235) (19932/2455) (19932/2457) var -k (2) cfr ikil (1), -ilik (1), -kil (1)",
+  "examples": [
+    {
+      "example_maya": "Maʼ sam-ik u-bʼel",
+      "example_spa": "Hace un ratito que se fue",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaay-loʼ bʼin-ik-oʼon",
+      "example_spa": "Así nos fuimos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaay-loʼ wen-ik-e(e)n",
+      "example_spa": "Así he dormido, dormí",
+      "dialect": null
+    }
+  ],
+  "uuid": "a158198d-c0ff-4109-b9ab-33610ecbc1a6"
+}

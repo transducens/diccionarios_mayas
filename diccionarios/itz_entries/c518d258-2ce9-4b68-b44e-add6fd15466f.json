@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼos (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "remojar",
+  "definitionDialect": "Spanish",
+  "additional_text": "ap cfr ajbʼos, bʼoos, ixbʼos",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej tan-u-bʼos ti jaʼ",
+      "example_spa": "El hombre se está refrescando en el agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "c518d258-2ce9-4b68-b44e-add6fd15466f"
+}

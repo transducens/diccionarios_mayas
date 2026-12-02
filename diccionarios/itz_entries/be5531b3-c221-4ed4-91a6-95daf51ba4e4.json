@@ -1,0 +1,19 @@
+{
+  "entryWord": "chaʼ-tzimin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "soltar bestia",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptap (ap & n1) rz CHAʼ (2) cfr ajchaʼ-tzimin",
+  "examples": [
+    {
+      "example_maya": "Bʼin-ij ti chaʼ=tzimin",
+      "example_spa": "Se fue a soltar a las bestias",
+      "dialect": null
+    }
+  ],
+  "uuid": "be5531b3-c221-4ed4-91a6-95daf51ba4e4"
+}

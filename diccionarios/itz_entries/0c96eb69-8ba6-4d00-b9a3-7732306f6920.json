@@ -1,0 +1,29 @@
+{
+  "entryWord": "yulbʼaj (2)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "resbalarse",
+  "definitionDialect": "",
+  "additional_text": "vaf yuulbʼaj > yulbʼaj (op) rz YUUL (2) cfr yuulbʼaj",
+  "examples": [
+    {
+      "example_maya": "Tan-u-yul-bʼaj inw-ok",
+      "example_spa": "Se me está resbalando mi pie",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach k-u-yul-bʼaj inw-ok",
+      "example_spa": "Mucho se resbala mi pie",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yul-bʼaj-n-aj-ij uy-ok",
+      "example_spa": "Se resbaló su pie",
+      "dialect": null
+    }
+  ],
+  "uuid": "0c96eb69-8ba6-4d00-b9a3-7732306f6920"
+}

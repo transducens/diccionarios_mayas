@@ -1,0 +1,29 @@
+{
+  "entryWord": "jal-kʼäʼ (c)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "suelto",
+  "definitionDialect": "",
+  "additional_text": "cptadv (ap? & n1) (199124271-72)",
+  "examples": [
+    {
+      "example_maya": "Aʼ tzim-in jeʼ-loʼ tun-man jal=käʼ",
+      "example_spa": "La bestia esa anda suelta",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chen u-tus i maʼan mix u-sum-il, jal=käʼu-man-äl",
+      "example_spa": "Sólo miente y no tiene ni mecate, anda suelto",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jal=käʼ-tak u-man aʼ wakax-ooʼ-ej",
+      "example_spa": "Todas las vacas andan sueltas",
+      "dialect": null
+    }
+  ],
+  "uuid": "ec737918-c1e3-49fd-97ee-f80759778bf5"
+}

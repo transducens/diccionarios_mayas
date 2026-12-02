@@ -1,0 +1,34 @@
+{
+  "entryWord": "xaʼan (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "palma de guano, guano",
+  "definitionDialect": "",
+  "additional_text": "nla Arecaceae Sabal mexicana, S morrisiana ap cfr xaʼan (1b), tasiistej (1a); ajbʼäyäl-xaʼan, ajbʼon-xaʼan, ajnoj-chun xaʼan, ajpiikʼ-xaʼan, ajton-xaʼan, bʼäyäl-xaʼan, bʼon-xaʼan, kʼoʼ xaʼan, näkʼ xaʼan, noj-chun xaʼan, ton-xaʼan, tʼon kʼoʼ xaʼan",
+  "examples": [
+    {
+      "example_maya": "t-u-chʼäk-bʼ-äl xaʼan",
+      "example_spa": "para cortar guano (19912117)",
+      "dialect": null
+    },
+    {
+      "example_maya": "k-u-topʼ-ol uy-ix-nokʼ-ol-il aʼ xaʼan-ej",
+      "example_spa": "nace el gusano del guano (19912151)",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-chʼäk-ik-ooʼ xaʼan",
+      "example_spa": "Cortan guano (19912280)",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-tanaj-ooʼ k-u-bʼet-ik-ooʼ-ej puuroj xaʼan porke k-uy-aʼl-ik-ooʼ-ej jach bʼin mas siis=ʼool",
+      "example_spa": "sus casas que hacen son de puro guano, porque dicen que es mucho más fresco, dicen (19912372-75) Palma Crecen en planadas, orillas de bajos",
+      "dialect": null
+    }
+  ],
+  "uuid": "72e58ccc-293a-4308-b364-ae1cbaffe502"
+}

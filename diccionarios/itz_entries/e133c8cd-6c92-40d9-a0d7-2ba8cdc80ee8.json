@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼool",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "caldo espeso",
+  "definitionDialect": "Spanish",
+  "additional_text": "(2a) n1a Ej, con masa, harina, makal",
+  "examples": [
+    {
+      "example_maya": "u-kool bi käy",
+      "example_spa": "el caldo espeso de pescado",
+      "dialect": null
+    }
+  ],
+  "uuid": "e133c8cd-6c92-40d9-a0d7-2ba8cdc80ee8"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "las-dʼiiyes",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "a las diez",
+  "definitionDialect": "",
+  "additional_text": "cptadv (prt & num)",
+  "examples": [
+    {
+      "example_maya": "In-kʼaʼt-ij kaʼ tak-ech las=dʼiiyes",
+      "example_spa": "Quiero que vengas a las diez",
+      "dialect": null
+    }
+  ],
+  "uuid": "1f9bde0b-8cf7-46c6-a409-efb1f335af0c"
+}

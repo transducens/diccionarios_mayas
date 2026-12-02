@@ -1,0 +1,19 @@
+{
+  "entryWord": "manäl (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pasada",
+  "definitionDialect": "Español",
+  "additional_text": "nvi cfr man (3b)",
+  "examples": [
+    {
+      "example_maya": "U-man-äl aʼ winik-ej tan-u-tzʼik in-tuk-ul",
+      "example_spa": "La pasada del hombre, me está dando que pensar",
+      "dialect": null
+    }
+  ],
+  "uuid": "d34f840e-e079-482c-9ef3-49f7cdd95176"
+}

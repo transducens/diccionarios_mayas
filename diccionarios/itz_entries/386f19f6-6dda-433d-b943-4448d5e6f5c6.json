@@ -1,0 +1,19 @@
+{
+  "entryWord": "yuumbʼul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mecerlo",
+  "definitionDialect": "general",
+  "additional_text": "pas1",
+  "examples": [
+    {
+      "example_maya": "Aʼ cheʼ-ej k-u-yum-bʼ-ul men aʼ ikʼ-ej",
+      "example_spa": "El árbol se mece por el viento (19926/1124)",
+      "dialect": null
+    }
+  ],
+  "uuid": "386f19f6-6dda-433d-b943-4448d5e6f5c6"
+}

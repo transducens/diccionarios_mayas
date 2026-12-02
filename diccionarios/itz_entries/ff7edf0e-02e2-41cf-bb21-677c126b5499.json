@@ -1,0 +1,24 @@
+{
+  "entryWord": "laakʼ tzʼeek",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "otro poco",
+  "definitionDialect": "es",
+  "additional_text": "frn (n1b cuant) (19927/277)",
+  "examples": [
+    {
+      "example_maya": "Tzʼaj ten u-laakʼ tzʼeek (bʼuʼul)",
+      "example_spa": "Dame otro poco (de frijol)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tutzʼ-uʼ ten u laakʼ tzʼeek",
+      "example_spa": "Empújamelo otro poco (de palo)",
+      "dialect": null
+    }
+  ],
+  "uuid": "ff7edf0e-02e2-41cf-bb21-677c126b5499"
+}

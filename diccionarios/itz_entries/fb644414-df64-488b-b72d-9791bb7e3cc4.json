@@ -1,0 +1,34 @@
+{
+  "entryWord": "kʼabʼeet tiïj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "faltarse, necesitar",
+  "definitionDialect": "",
+  "additional_text": "frest (adj proOI) (19912231-37) cfr bʼaʼax kabeet tiij",
+  "examples": [
+    {
+      "example_maya": "A: Maʼ kabʼeet teʼex aʼ-xämäch je-la?",
+      "example_spa": "A: ¿No les hace falta este comal?",
+      "dialect": null
+    },
+    {
+      "example_maya": "B: Maʼ, bʼen-es!",
+      "example_spa": "B: No, ¡llévalo!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kabeet ten",
+      "example_spa": "Lo necesito",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-bi-s-äbʼ-äl tulakal aʼ bʼaʼax kabeet-ooʼ tiij-ej, nokʼ, xanaʼ, jan-al, tzʼak, tulakal aʼ bʼaʼax kabeet tiïj mak ich kʼaax-ej",
+      "example_spa": "Les llevan todas las cosas que ellos necesitan, ropa, zapatos, comida, medicina, todas las cosas que necesita la gente en la montaña",
+      "dialect": null
+    }
+  ],
+  "uuid": "fb644414-df64-488b-b72d-9791bb7e3cc4"
+}

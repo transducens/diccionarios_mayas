@@ -1,0 +1,19 @@
+{
+  "entryWord": "loxbʼol",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pegarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "pas1 (19806/1540)",
+  "examples": [
+    {
+      "example_maya": "Aʼ lox-bʼ-ij akʼäʼ-äj-ij(-ej) laʼaytiʼ aʼ winik jeʼ-loj",
+      "example_spa": "El que le pegaron anoche, es ése hombre",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "897e1744-8a5b-4a4b-b4f7-5a197f97bb7e"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "xooytik",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "desecharlo, desviarse a un lado de",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt Vocal puede acortarse en base transitiva var xoytik",
+  "examples": [
+    {
+      "example_maya": "T-in-xooy-t-aj aʼ cheʼ-ej",
+      "example_spa": "Deseché el palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "b5cc7085-53f4-4d29-875a-c12ea6536e3d"
+}

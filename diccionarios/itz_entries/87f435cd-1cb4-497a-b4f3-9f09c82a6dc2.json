@@ -1,0 +1,19 @@
+{
+  "entryWord": "sotʼotʼ (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pulmón",
+  "definitionDialect": "Español",
+  "additional_text": "nla cfr taabʼ sotʼotʼ, taabʼ usotʼotʼ sin bʼoj (1a)",
+  "examples": [
+    {
+      "example_maya": "In-sotʼotʼ-ej yaj",
+      "example_spa": "Mi pulmón duele",
+      "dialect": null
+    }
+  ],
+  "uuid": "87f435cd-1cb4-497a-b4f3-9f09c82a6dc2"
+}

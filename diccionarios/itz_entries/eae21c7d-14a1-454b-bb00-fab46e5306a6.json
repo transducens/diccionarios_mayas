@@ -1,0 +1,39 @@
+{
+  "entryWord": "kaʼkaʼat",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "más tarde, en futuro",
+  "definitionDialect": "es",
+  "additional_text": "adv (redup) Sólo aparece en forma reduplicada rz KAʼAT (1)",
+  "examples": [
+    {
+      "example_maya": "Kaʼ-kaʼat in-tal",
+      "example_spa": "Más tarde vengo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Koʼox ti xiʼmal ka-kaat",
+      "example_spa": "Vamos a pasear más tarde",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan ki-much-tal kaʼ-kaʼat",
+      "example_spa": "Tenemos que reunirnos esta tarde",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chak u-tal ka-kaʼat",
+      "example_spa": "Tal vez viene más tarde (19799/112b)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Mas ka-kaʼat im-bʼel",
+      "example_spa": "Más tarde voy (19805/2632)",
+      "dialect": null
+    }
+  ],
+  "uuid": "eae21c7d-14a1-454b-bb00-fab46e5306a6"
+}

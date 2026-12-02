@@ -1,0 +1,19 @@
+{
+  "entryWord": "näkik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "toparse, acercarse",
+  "definitionDialect": "general",
+  "additional_text": "vr",
+  "examples": [
+    {
+      "example_maya": "Aʼ paal-ej k-u-näk-ik u-bʼaj t-aʼ cheʼ-ej",
+      "example_spa": "El niño se pega en el palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "f705cd09-4d48-489c-bb97-6509292b1a0a"
+}

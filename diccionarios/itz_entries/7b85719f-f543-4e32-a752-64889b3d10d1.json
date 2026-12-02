@@ -1,0 +1,29 @@
+{
+  "entryWord": "ti (2)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "a, en, de",
+  "definitionDialect": "Español",
+  "additional_text": "prep, SUB (19927/221) (19927/228) (19927/ 1770) rz TIʼ (2) cfr tiʼ (2a), tiʼ (2b)",
+  "examples": [
+    {
+      "example_maya": "In-kaʼaj t-aw-et-el ti Peten",
+      "example_spa": "Voy contigo a Flores",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kaʼaj ti pʼat-äl t-aw-äknal",
+      "example_spa": "Voy a quedarme contigo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jokʼ-een ket et-el aj-Josej ti tzʼon",
+      "example_spa": "Salimos a tirar juntos con José",
+      "dialect": null
+    }
+  ],
+  "uuid": "7b85719f-f543-4e32-a752-64889b3d10d1"
+}

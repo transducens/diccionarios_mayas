@@ -1,0 +1,24 @@
+{
+  "entryWord": "ʼokootej (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ocote Palo silvestre Madera para construcción (no horcones) Se usa para encender fuego",
+  "definitionDialect": "es",
+  "additional_text": "nla cfr ajchäk ʼokootej, ajsäk ʼokootej, chäk ʼokootej, säk ʼokootej",
+  "examples": [
+    {
+      "example_maya": "K-a-ta-s-ik ʼokootej tiʼij ki-tʼäbʼ-ik kʼaakʼ",
+      "example_spa": "Traes ocote para que prendamos fuego",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chuj-ij u-kʼabʼ et-el ʼokootej",
+      "example_spa": "Se le quemó la mano con ocote",
+      "dialect": null
+    }
+  ],
+  "uuid": "da6720a4-254e-4b2f-91b0-384518607851"
+}

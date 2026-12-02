@@ -1,0 +1,44 @@
+{
+  "entryWord": "emel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "irse abajo, bajarse",
+  "definitionDialect": "",
+  "additional_text": "vir (199122133-35) (199122223-24) rz EM (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-inw-em-el t-aʼ witz-ej",
+      "example_spa": "Estoy bajando del cerro",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ em-ek u-jan-al",
+      "example_spa": "No ha bajado su comida (la llenura)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-uy-em-el uy-ok=jaʼ",
+      "example_spa": "Está bajando el río",
+      "dialect": null
+    },
+    {
+      "example_maya": "I joʼm-ol u-meyaj-t-ik-ooʼ aʼ cheʼ-ej k-uy-em-el, i k-u-käx-t-ik u-laakʼ",
+      "example_spa": "Y terminan de trabajar el palo, se bajan, y buscan otro",
+      "dialect": null
+    },
+    {
+      "example_maya": "I bʼay-loʼ ʼaasta(j) u-joʼm-ol aʼ temporaadʼaj-ej k-uy-em-el aʼ winik-ooʼ ich kʼaax-ej",
+      "example_spa": "Y así hasta que se termina la temporada, se bajan los hombres de la montaña",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-inw-em-el y-okʼ tzimin",
+      "example_spa": "Estoy bajando del caballo",
+      "dialect": null
+    }
+  ],
+  "uuid": "d2c114b0-ebf9-482a-8efa-4705c32fc7a6"
+}

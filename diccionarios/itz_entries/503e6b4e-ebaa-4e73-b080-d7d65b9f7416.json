@@ -1,0 +1,24 @@
+{
+  "entryWord": "tzʼik usiʼpil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "darle su castigo, culparlo, acusarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "frvt (vtr nval) rcs TZʼAJ (1), SIʼPIL (1) cfr tzʼik (2)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tzʼik in-siʼp-il",
+      "example_spa": "Me está culpando, me está dando el castigo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-in-tzʼik u-siʼp-il",
+      "example_spa": "Le estoy culpando",
+      "dialect": null
+    }
+  ],
+  "uuid": "503e6b4e-ebaa-4e73-b080-d7d65b9f7416"
+}

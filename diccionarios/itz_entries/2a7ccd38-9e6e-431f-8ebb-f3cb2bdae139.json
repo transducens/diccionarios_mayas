@@ -1,0 +1,39 @@
+{
+  "entryWord": "patal (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "poder, capaz",
+  "definitionDialect": "",
+  "additional_text": "adj4b? ʼadj(redup) cfr patal-patal",
+  "examples": [
+    {
+      "example_maya": "jach pat-al",
+      "example_spa": "si puede, tiene poder, es muy capaz",
+      "dialect": null
+    },
+    {
+      "example_maya": "jach pat-al-en, yan in-mukʼ",
+      "example_spa": "mucho puedo, tengo fuerza",
+      "dialect": null
+    },
+    {
+      "example_maya": "Winik maʼ pat-al y maʼ uy-ojel mix=bʼaʼal",
+      "example_spa": "Hombre que no puede y no sabe nada",
+      "dialect": null
+    },
+    {
+      "example_maya": "tulakal pat-al",
+      "example_spa": "todo se puede",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach pat-al aʼ winik-ej",
+      "example_spa": "El hombre puede muy bien",
+      "dialect": null
+    }
+  ],
+  "uuid": "2a7ccd38-9e6e-431f-8ebb-f3cb2bdae139"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "tʼälaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "asentada (sobre otra cosa)",
+  "definitionDialect": "Spanish",
+  "additional_text": "part1",
+  "examples": [
+    {
+      "example_maya": "Aʼ kamut-ej tʼäl-aʼan y-okʼ aʼ meesaj-ej",
+      "example_spa": "El camote está asentado sobre la mesa (19927/2252)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ juʼum-ej tʼäl-aʼan y-okʼ aʼ meesaj-ej",
+      "example_spa": "El libro está puesto sobre la mesa (19927/2737)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ cheʼ-ej tʼäl-aʼan y-okʼ aʼ tun-ich-ej",
+      "example_spa": "El palo está puesto sobre la piedra (19927/2738)",
+      "dialect": null
+    }
+  ],
+  "uuid": "f13d6022-e349-4a7c-942d-c73b34a8e7eb"
+}

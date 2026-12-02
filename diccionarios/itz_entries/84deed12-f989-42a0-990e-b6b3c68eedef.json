@@ -1,0 +1,19 @@
+{
+  "entryWord": "tox (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "regar",
+  "definitionDialect": "Spanish",
+  "additional_text": "ap cfr ajtox, ixtox, toox",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tox aʼ jaʼ-ej",
+      "example_spa": "Está regando el agua (de lluvia fuerte)",
+      "dialect": null
+    }
+  ],
+  "uuid": "84deed12-f989-42a0-990e-b6b3c68eedef"
+}

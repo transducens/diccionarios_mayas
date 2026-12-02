@@ -1,0 +1,19 @@
+{
+  "entryWord": "jälbil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "enfriado (líquido)",
+  "definitionDialect": "Spanish",
+  "additional_text": "part2 rz JÄL (1)",
+  "examples": [
+    {
+      "example_maya": "U-kʼatij jäl-bil aʼ ukʼ-ul-ej",
+      "example_spa": "Quiere enfriado la bebida",
+      "dialect": null
+    }
+  ],
+  "uuid": "9d7b7502-73d5-444a-89f3-7265dcc46229"
+}

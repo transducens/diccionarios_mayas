@@ -1,0 +1,24 @@
+{
+  "entryWord": "-paak (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "paquete, estiva",
+  "definitionDialect": "",
+  "additional_text": "cln Vocal larga rz PÄK (1) cfr -tzʼaap (b)",
+  "examples": [
+    {
+      "example_maya": "jum=paak juʼum",
+      "example_spa": "una estiba, un paquete de papel",
+      "dialect": null
+    },
+    {
+      "example_maya": "jum=paak nokʼ",
+      "example_spa": "una estiba, un paquete de ropa",
+      "dialect": null
+    }
+  ],
+  "uuid": "306cb25e-fffc-4dcf-bfad-50a7bb3f311d"
+}

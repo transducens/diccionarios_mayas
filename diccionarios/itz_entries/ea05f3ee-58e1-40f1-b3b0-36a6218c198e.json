@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼolkʼotak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pelable",
+  "definitionDialect": "es",
+  "additional_text": "adj3 sin tzʼotzʼolkij",
+  "examples": [
+    {
+      "example_maya": "Jach tzʼol-kʼ-otak u-pach aʼ tzimin-ej",
+      "example_spa": "Es muy pelable el lomo de la bestia",
+      "dialect": null
+    }
+  ],
+  "uuid": "ea05f3ee-58e1-40f1-b3b0-36a6218c198e"
+}

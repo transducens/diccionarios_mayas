@@ -1,0 +1,34 @@
+{
+  "entryWord": "tumen",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "porque, por eso, puesto que",
+  "definitionDialect": "Español",
+  "additional_text": "conj, nr (prep-3A-nva) tumen > men (op) rcs TIʼ (2), MEEN (1) cfr men (c) sin poorkej (1a)",
+  "examples": [
+    {
+      "example_maya": "Tal-een t-u-men t-u-tʼän-aj-en-ooʼ",
+      "example_spa": "Vine porque me llamaron",
+      "dialect": null
+    },
+    {
+      "example_maya": "t-u-men yan jun=tuul im-paal kʼoj-aʼan",
+      "example_spa": "porque tengo un hijo enfermo (1991115)",
+      "dialect": null
+    },
+    {
+      "example_maya": "t-u-men maʼ tan-ki-bʼel ti meyaj",
+      "example_spa": "Por eso no vamos a trabajar (1991621)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼn-aʼan ix-chʼup-ej bʼay käl-aʼan-ej, t-u-men uch-ij tun muk-aʼan ich aʼ muk-nal-ej",
+      "example_spa": "Está cansada la mujer, como que está bola, porque hace mucho tiempo que estaba enterrada dentro de la tumba (199117116-18)",
+      "dialect": null
+    }
+  ],
+  "uuid": "720efc6f-43a5-4da6-a81c-fcd0d8130833"
+}

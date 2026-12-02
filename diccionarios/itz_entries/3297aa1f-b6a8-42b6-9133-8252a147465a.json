@@ -1,0 +1,24 @@
+{
+  "entryWord": "litzʼkʼaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ponerse resbaloso, resbalarse",
+  "definitionDialect": "",
+  "additional_text": "vi (celer) (19927/1728) cfr litzʼbʼaj",
+  "examples": [
+    {
+      "example_maya": "Tan-u-litzʼ-kʼ-aJ-al aʼ bʼej-ej",
+      "example_spa": "Está poniéndose resbaloso el camino",
+      "dialect": null
+    },
+    {
+      "example_maya": "Litzʼ-kʼ-aj-een t-aʼ bʼej-ej",
+      "example_spa": "Me resbalé en el camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "3297aa1f-b6a8-42b6-9133-8252a147465a"
+}

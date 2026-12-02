@@ -1,0 +1,34 @@
+{
+  "entryWord": "okolbʼol",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "robarlo",
+  "definitionDialect": "es",
+  "additional_text": "pas1 (19932/338) (19932/2314) rz OK (3)",
+  "examples": [
+    {
+      "example_maya": "Ok-ol-bʼ-ij in-wakax",
+      "example_spa": "Mi vaca me lo robaron",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ok-ol-bʼ-ij u-ta=kʼin aj-Jwan",
+      "example_spa": "Le robaron su dinero a Juan",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ xetʼ-el t-a-pʼät-aj-ej, ya ok-ol-bʼ-ij",
+      "example_spa": "El pedazo que dejaste, ya lo robaron",
+      "dialect": null
+    },
+    {
+      "example_maya": "A-kʼaʼa(j) ti ok-ol-bʼ-ol",
+      "example_spa": "Te van a robar",
+      "dialect": null
+    }
+  ],
+  "uuid": "fc71e14b-09c3-49b1-9883-60a5e860b1de"
+}

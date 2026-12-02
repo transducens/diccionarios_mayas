@@ -1,0 +1,24 @@
+{
+  "entryWord": "kinsik ubʼaj",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "matarse",
+  "definitionDialect": "general",
+  "additional_text": "vr (19807/71a) (19926/187) rz KIM (1)",
+  "examples": [
+    {
+      "example_maya": "Laʼaytiʼ t-u-kin-s(-aj) u-baj",
+      "example_spa": "El se mató",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-kin-s-aj u-baj-ooʼ",
+      "example_spa": "Ellos se mataron",
+      "dialect": null
+    }
+  ],
+  "uuid": "be2fc2ea-662a-46b0-9d94-a7a9c6496ce1"
+}

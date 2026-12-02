@@ -1,0 +1,19 @@
+{
+  "entryWord": "tamil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hondura, profundidad, lo hondo",
+  "definitionDialect": "Español",
+  "additional_text": "n3d (1991523) rz TAM (1) cfr tam (la)",
+  "examples": [
+    {
+      "example_maya": "u-tam-il tuʼux k-u-ʼäk-tal aʼ jaʼ-ej",
+      "example_spa": "lo hondo donde se empoza el agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "293c3dfa-d795-4f8c-aa5a-aeb2cdd2ce49"
+}

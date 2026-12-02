@@ -1,0 +1,19 @@
+{
+  "entryWord": "lapʼ-kojtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "agarrarlo con los dientes",
+  "definitionDialect": "",
+  "additional_text": "cptvt (X & n1) (19933/415) rz KOJ (2a)",
+  "examples": [
+    {
+      "example_maya": "Aʼ pekʼ-ej tan-u-lapʼ=koj-t-ik",
+      "example_spa": "El perro está agarrándolo con los dientes",
+      "dialect": null
+    }
+  ],
+  "uuid": "efbb2c06-e45c-480b-a780-8a625e3de3dc"
+}

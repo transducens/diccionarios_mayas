@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼotoy (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pelado, calvo",
+  "definitionDialect": "Spanish",
+  "additional_text": "radj cfr ajbʼotoy-pol",
+  "examples": [
+    {
+      "example_maya": "aj-bʼotoy winik",
+      "example_spa": "el hombre calvo",
+      "dialect": null
+    },
+    {
+      "example_maya": "aʼ winik-ej, bʼotoy u-pol",
+      "example_spa": "El hombre está pelado de su cabeza",
+      "dialect": null
+    }
+  ],
+  "uuid": "bec79f32-1157-499f-ab81-4abc410e8aa4"
+}

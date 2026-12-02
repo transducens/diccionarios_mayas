@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼombʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pintado",
+  "definitionDialect": "general",
+  "additional_text": "part2 rz BʼON (2) cfr bʼonbʼil",
+  "examples": [
+    {
+      "example_maya": "bʼom-bʼ-il et-el säbʼäk",
+      "example_spa": "pintado con tizne",
+      "dialect": null
+    }
+  ],
+  "uuid": "2fd7222f-cd5e-4422-b241-1227b8c0561a"
+}

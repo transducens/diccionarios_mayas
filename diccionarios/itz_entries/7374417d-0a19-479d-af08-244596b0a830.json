@@ -1,0 +1,34 @@
+{
+  "entryWord": "näkaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sentado, topado",
+  "definitionDialect": "Spanish",
+  "additional_text": "part1 (19805/2926a) (19927/1712)",
+  "examples": [
+    {
+      "example_maya": "näkaʼan ti kʼan=cheʼ",
+      "example_spa": "sentado en silla",
+      "dialect": null
+    },
+    {
+      "example_maya": "näk-aʼan ti luʼum",
+      "example_spa": "sentado en el suelo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ paal näk-aʼan natzʼ kan aʼ jaʼas-e(j), tan-u-jan-t-ik bʼay-loʼ je-bʼix aw-il-ik-e(j)",
+      "example_spa": "El niño sentado cerca de los plátanos, lo está comiendo así como lo ves",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ xak-ej näk-aʼan ti luʼum",
+      "example_spa": "La canasta está sobre el suelo",
+      "dialect": null
+    }
+  ],
+  "uuid": "7374417d-0a19-479d-af08-244596b0a830"
+}

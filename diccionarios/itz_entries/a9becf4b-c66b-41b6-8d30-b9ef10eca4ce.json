@@ -1,0 +1,24 @@
+{
+  "entryWord": "koolbʼaj (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aflojarse, aflojar (algo)",
+  "definitionDialect": "",
+  "additional_text": "vaf cfr ajkoolbaj, ixkoolbʼaj, kooltal, koolkʼaJal",
+  "examples": [
+    {
+      "example_maya": "Aʼ cheʼ-ej tan-u-kool-baj",
+      "example_spa": "El poste se está aflojando",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik-ej tan-u-kool-baj",
+      "example_spa": "El hombre está aflojándo (algo)",
+      "dialect": null
+    }
+  ],
+  "uuid": "a9becf4b-c66b-41b6-8d30-b9ef10eca4ce"
+}

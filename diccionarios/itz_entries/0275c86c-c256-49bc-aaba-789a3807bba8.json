@@ -1,0 +1,29 @@
+{
+  "entryWord": "naachil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "lejos",
+  "definitionDialect": "Español",
+  "additional_text": "(b) adj4a, adv (199123317-18)",
+  "examples": [
+    {
+      "example_maya": "Jach naach(-il) yan-en t-in-kaal",
+      "example_spa": "Estoy muy lejos de mi pueblo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-Jwan-ej, bʼal-aj käj-aʼan mas naach-il",
+      "example_spa": "Juan, ahora vive más lejos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Naach-i(l) k-u-tal mak-ej tan-uy-ubʼ-ik u-bʼok aʼ kibʼ k-uy-el-el-ej",
+      "example_spa": "De lejos viene gente, se sienten su olor de la vela que quema",
+      "dialect": null
+    }
+  ],
+  "uuid": "0275c86c-c256-49bc-aaba-789a3807bba8"
+}

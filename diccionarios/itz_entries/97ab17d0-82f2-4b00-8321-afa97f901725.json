@@ -1,0 +1,24 @@
+{
+  "entryWord": "Sikʼuʼ",
+  "entryWordDialect": "itza",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "La Trinidad",
+  "definitionDialect": "es",
+  "additional_text": "(1a) topo Playa Era estacionamiento de chicleros Vea mapa",
+  "examples": [
+    {
+      "example_maya": "Bʼin-oʼon tulakal t-aʼ noj bʼej k-u-bʼel tak Sikʼuʼ-ej",
+      "example_spa": "Fuimos por todo el camino ancho que va hasta La Trinidad",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ajaa way inw-en-sä-m-aj-ooʼ way t-u-paay-il Sikʼuʼ-ej",
+      "example_spa": "Ayá, aquí los he bajado aquí en la playa de La Trinidad",
+      "dialect": null
+    }
+  ],
+  "uuid": "97ab17d0-82f2-4b00-8321-afa97f901725"
+}

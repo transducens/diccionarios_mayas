@@ -1,0 +1,44 @@
+{
+  "entryWord": "maax",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "quien, a quien",
+  "definitionDialect": "",
+  "additional_text": "(1b) rel pro (199117194-95) (199123178-79) (199124360-61) maax > max (op) var max (2b) cfr jeʼmaxakej, maaxiʼij (b)",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik aʼ ma(a)x tal-ij- ej",
+      "example_spa": "El hombre, él que vino",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik (ma(a)x) tal-ij jatzʼ=kaʼ-ej t-uy-aʼl-aj ke tak u-tʼan t-aw-et-el",
+      "example_spa": "El hombre que vino temprano dijo que quiere hablar contigo",
+      "dialect": null
+    },
+    {
+      "example_maya": "aʼ winik (ma(a)x) tal-ij-ej",
+      "example_spa": "el hombre que vino",
+      "dialect": null
+    },
+    {
+      "example_maya": "i aʼ ma(a)x k(aʼ)-u-kux-kin-t-ej-ej k-u-tzʼa-bʼ-äl uy-ätan-t-ej",
+      "example_spa": "y quien la reviva, se la entregan para su esposa",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-jokʼ-ol yum-il maax t-u-kʼaʼt-aj-ej",
+      "example_spa": "Sale el dueño quien lo pidió",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼ t-in-kʼat-aj tiʼij u-yum-il-ooʼ ma(a)x t-aʼ kʼekʼen-ooʼ",
+      "example_spa": "Entonces pregunté a los dueños de quienes son los coches",
+      "dialect": null
+    }
+  ],
+  "uuid": "b015d487-f366-408c-a24e-99ecbf5ac374"
+}

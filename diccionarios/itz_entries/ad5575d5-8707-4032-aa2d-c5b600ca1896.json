@@ -1,0 +1,19 @@
+{
+  "entryWord": "säk-pik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "fustán, fondo",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptnla (adj & n1) cfr pik (1a)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-poʼ-bʼ-ol aʼ säk=pik-ej",
+      "example_spa": "Están lavando los fustanes",
+      "dialect": null
+    }
+  ],
+  "uuid": "ad5575d5-8707-4032-aa2d-c5b600ca1896"
+}

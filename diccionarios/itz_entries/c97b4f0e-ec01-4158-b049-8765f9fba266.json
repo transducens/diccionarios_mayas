@@ -1,0 +1,19 @@
+{
+  "entryWord": "tawetel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "contigo",
+  "definitionDialect": "es",
+  "additional_text": "nr (prep-2A-prep) (19911712) rcs TIʼ (2), ET (1) cfr etel, tuyetel",
+  "examples": [
+    {
+      "example_maya": "bʼel in-kaʼa(j) ti muk-bʼ-ul ket t-aw-et-el",
+      "example_spa": "me van a enterrar juntos contigo",
+      "dialect": null
+    }
+  ],
+  "uuid": "c97b4f0e-ec01-4158-b049-8765f9fba266"
+}

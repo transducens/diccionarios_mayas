@@ -1,0 +1,24 @@
+{
+  "entryWord": "Pech",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Peche (apellido)",
+  "definitionDialect": "",
+  "additional_text": "(1a) np",
+  "examples": [
+    {
+      "example_maya": "Aj-Pech-ej maʼ u-kʼaʼt-ij meyaj",
+      "example_spa": "Peche no quiere trabajar",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-Pech-ooʼ käj-aʼan-ooʼ San Migeel",
+      "example_spa": "Los Peches viven en San Miguel",
+      "dialect": null
+    }
+  ],
+  "uuid": "f499eec9-bee9-417d-945c-c34e2c3a6c1f"
+}

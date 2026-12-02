@@ -1,0 +1,24 @@
+{
+  "entryWord": "tzaʼaysik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pegarle (tiro, piedra)",
+  "definitionDialect": "",
+  "additional_text": "caus1 ʼvr rz TZAʼY (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tzaʼay-s-ik u-tzʼon",
+      "example_spa": "Está pegando sus tiros",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-tzaʼay-s-aj u-tzʼon t-aʼ bʼaʼal-cheʼ-ej",
+      "example_spa": "Le pegó el tiro al animal",
+      "dialect": null
+    }
+  ],
+  "uuid": "9d03775a-ce81-41a5-ba47-9e52a161a76d"
+}

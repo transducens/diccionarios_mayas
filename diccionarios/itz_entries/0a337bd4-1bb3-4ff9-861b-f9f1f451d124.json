@@ -1,0 +1,19 @@
+{
+  "entryWord": "wach",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mejicano",
+  "definitionDialect": "Spanish",
+  "additional_text": "adj (1a) cfr ajwach, ixwach",
+  "examples": [
+    {
+      "example_maya": "Tuʼux bʼin-ij aʼ winik wach-ej?",
+      "example_spa": "¿Dónde fue el hombre mejicano?",
+      "dialect": null
+    }
+  ],
+  "uuid": "0a337bd4-1bb3-4ff9-861b-f9f1f451d124"
+}

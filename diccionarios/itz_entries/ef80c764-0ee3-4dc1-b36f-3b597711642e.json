@@ -1,0 +1,19 @@
+{
+  "entryWord": "tupʼik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "reventarlo",
+  "definitionDialect": "Español",
+  "additional_text": "vtr cfr tupʼkʼesik, tupʼsik",
+  "examples": [
+    {
+      "example_maya": "Aʼ paal-ej tan-u-tupʼ-ik u-muchiilaj-il aʼ ikʼ-ej",
+      "example_spa": "El niño está reventando las bolsas de aire",
+      "dialect": null
+    }
+  ],
+  "uuid": "ef80c764-0ee3-4dc1-b36f-3b597711642e"
+}

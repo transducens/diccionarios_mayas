@@ -1,0 +1,19 @@
+{
+  "entryWord": "chon-chon-kij",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "bien cargado (de racimos de fruta)",
+  "definitionDialect": "Spanish",
+  "additional_text": "adj2cpd (redup) *part4;chomchomkij - chonchonkij rt CHOM (1)",
+  "examples": [
+    {
+      "example_maya": "Chon-chon-kij uy-ich aʼ cheʼ-ej",
+      "example_spa": "Está bien cargado el palo de frutas",
+      "dialect": null
+    }
+  ],
+  "uuid": "1e27a871-9be0-4545-88ec-9d447e6feeef"
+}

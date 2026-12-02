@@ -1,0 +1,19 @@
+{
+  "entryWord": "tätkuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "espesarlo",
+  "definitionDialect": "es",
+  "additional_text": "caus2 rz TÄT (1)",
+  "examples": [
+    {
+      "example_maya": "Ix-nukʼ-ej tan-u-tät-kun-t-ik uy-ukʼ-ul aʼ chämach-ej",
+      "example_spa": "La vieja está espesando la bebida del viejo",
+      "dialect": null
+    }
+  ],
+  "uuid": "ce923949-92dd-4728-a840-daef8d0ac9b0"
+}

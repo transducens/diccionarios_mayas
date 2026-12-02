@@ -1,0 +1,24 @@
+{
+  "entryWord": "ajchi-kʼin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "poniente, occidente",
+  "definitionDialect": "",
+  "additional_text": "cptnadj2aii (P & n1) (19911934-35) (19927/1311) rz CHIL (1) cfr chi-kʼin, tojil ajchi-kʼin",
+  "examples": [
+    {
+      "example_maya": "tuʼux k-u-bʼel aʼ kin-ej u-kʼabʼaʼ aj-chi=kʼin",
+      "example_spa": "donde va el sol se llama aj chikʼin (poniente)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Y y-okʼ aj-chi=kʼin-ej k-uy-ok-ol aʼ kʼin-ej",
+      "example_spa": "Y sobre el poniente se pone el sol",
+      "dialect": null
+    }
+  ],
+  "uuid": "f55f8898-d9ef-4e45-8df0-55a5b6f6cc63"
+}

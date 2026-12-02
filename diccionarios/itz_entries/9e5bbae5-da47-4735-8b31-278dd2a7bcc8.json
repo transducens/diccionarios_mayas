@@ -1,0 +1,34 @@
+{
+  "entryWord": "eʼtesik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "señalarlo, indicarlo, asomarlo, mostrarlo",
+  "definitionDialect": "general",
+  "additional_text": "caus1 (19927/1311) rz Eʼ (4) cfr eʼsik, yeʼik",
+  "examples": [
+    {
+      "example_maya": "Eʼ-t-es!",
+      "example_spa": "¡Señalálo!",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-uy-eʼ-t-es-aj",
+      "example_spa": "Lo mostró",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-kaʼaj uy-eʼ-t-es",
+      "example_spa": "Va a mostrarlo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ akʼ k-uy-eʼ-t-es-ik tuʼux k-u-jokʼ-ol aʼ kʼin-ej la(ʼa)ytiʼ aʼ k-u-bʼäkʼ-ik u-chun aʼ cheʼ-ooʼ-ej",
+      "example_spa": "El bejuco que muestra la direción donde sale el sol es el que se enreda en el tronco de los palos",
+      "dialect": null
+    }
+  ],
+  "uuid": "9e5bbae5-da47-4735-8b31-278dd2a7bcc8"
+}

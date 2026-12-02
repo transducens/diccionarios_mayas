@@ -1,0 +1,34 @@
+{
+  "entryWord": "-tuus (c)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "grupo, tonga, montón",
+  "definitionDialect": "Spanish",
+  "additional_text": "cln rz TUS (3)",
+  "examples": [
+    {
+      "example_maya": "jun=tuus mak",
+      "example_spa": "un grupo de gente",
+      "dialect": null
+    },
+    {
+      "example_maya": "ju-jun=tuus mak",
+      "example_spa": "varios grupos de personas",
+      "dialect": null
+    },
+    {
+      "example_maya": "ju-jun=tuus cheʼ",
+      "example_spa": "varias tongas de madera",
+      "dialect": null
+    },
+    {
+      "example_maya": "ju-jun=tuus tun-ich",
+      "example_spa": "varios montones de piedra",
+      "dialect": null
+    }
+  ],
+  "uuid": "1e065db7-2de2-4639-add5-b10c3849461c"
+}

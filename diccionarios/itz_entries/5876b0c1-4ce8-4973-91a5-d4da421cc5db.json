@@ -1,0 +1,29 @@
+{
+  "entryWord": "meyajbʼäl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "trabajarlo",
+  "definitionDialect": "",
+  "additional_text": "pas1",
+  "examples": [
+    {
+      "example_maya": "Bʼel in-kaʼaj in-tzik-bʼa(l)-t-ej bʼix u-meyaj-bʼ-äl, kol",
+      "example_spa": "Voy a platicar como se trabaja la milpa (1991205-6)",
+      "dialect": null
+    },
+    {
+      "example_maya": "I komo ich kʼaax-ej yan soona(j), u-kʼabʼaʼ soona(j) chikleeraj tuʼux k-u-meyaj-bʼ-äl aʼ chiiklej-ej",
+      "example_spa": "Y como en la montaña hay zonas, se llaman zonas chicleras donde se trabajan el chicle (199122136-39)",
+      "dialect": null
+    },
+    {
+      "example_maya": "I yan u-meyaj-bʼ-äl ʼaasta(j) u-jokʼ-ol u-tzʼok aʼ kintal-ej",
+      "example_spa": "Y se tiene que trabajar hasta que salga el último quintal (199122197-98)",
+      "dialect": null
+    }
+  ],
+  "uuid": "5876b0c1-4ce8-4973-91a5-d4da421cc5db"
+}

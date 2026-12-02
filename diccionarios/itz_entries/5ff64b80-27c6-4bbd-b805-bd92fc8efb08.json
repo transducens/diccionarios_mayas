@@ -1,0 +1,24 @@
+{
+  "entryWord": "nukuch-makooʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "gente adulta, antepasados",
+  "definitionDialect": "Español",
+  "additional_text": "cptn2dii (adj n1[pl]) rz MAAK (1) cfr mak (2) sin nukuch-yuntzilooʼ",
+  "examples": [
+    {
+      "example_maya": "Joʼlej-ij tal-ooʼ chen nuk-uch mak-ooʼ",
+      "example_spa": "Ayer vino sólo gente adulta",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-uy-il-bʼ-il u-meyaj aʼ nuk-uch mak-ooʼ",
+      "example_spa": "Miran los trabajos de los antepasados",
+      "dialect": null
+    }
+  ],
+  "uuid": "5ff64b80-27c6-4bbd-b805-bd92fc8efb08"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "toʼomtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "punzarlo con espina",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej tan-u-toʼom-t-ik uy-ätan",
+      "example_spa": "El hombre está punzando a su mujer",
+      "dialect": null
+    }
+  ],
+  "uuid": "bdfe32d8-c0c1-4ca8-be51-8d081bb7abf5"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼaʼ-teʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "remada",
+  "definitionDialect": "es",
+  "additional_text": "n3a, n3c rcs BʼAʼ- (1), -TEʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Josej, koʼox Remaatej, chen baʼax-iʼij jach naach u-bʼaʼ=teʼ-il",
+      "example_spa": "José, vamos a Remate, sólo que es muy larga la remada (para remar)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Im-bʼaʼ=teʼ-il-ej t-u-kaʼan-s-aj aʼ paal-ooʼ-ej tuʼux t-u-ta-s-aj-en-ooʼ",
+      "example_spa": "Mi remada cansó a los niños donde me trajeron",
+      "dialect": null
+    }
+  ],
+  "uuid": "131f8beb-f4d3-45cf-9dd0-d702c235eba2"
+}

@@ -1,0 +1,39 @@
+{
+  "entryWord": "moy (2a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rincón, esquina, culata",
+  "definitionDialect": "",
+  "additional_text": "nla (19927/ 139) (19927/2218) cfr näkʼ naj",
+  "examples": [
+    {
+      "example_maya": "u-moy aʼ naj-ej",
+      "example_spa": "la esquina de la casa, la culata de la casa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ moy-ej jach chawak",
+      "example_spa": "La esquina está muy larga",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-moy inw-otoch-ej, teʼ k-u- jokʼ-ol im-bʼen-il k-u-bʼel tatzʼ tak t-in-kol",
+      "example_spa": "En la esquina de mi casa allí sale mi camino que va recto a mi milpa",
+      "dialect": null
+    },
+    {
+      "example_maya": "A: Tuʼux t-u-bʼet-aj uy-otoch aj-Jwan-ej?",
+      "example_spa": "A: ¿Dónde hizo la casa Juan?",
+      "dialect": null
+    },
+    {
+      "example_maya": "B: Aj-Jwan-ej t-u-bʼet-aj uy-otoch t-u- tzeel u-moy inw-otoch",
+      "example_spa": "B: Juan hizo su casa a un lado de la culata de mi casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "969cd4e7-26c4-4d0c-aa02-ee3283415a0d"
+}

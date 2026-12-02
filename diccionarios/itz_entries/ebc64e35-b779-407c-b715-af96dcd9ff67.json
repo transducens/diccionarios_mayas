@@ -1,0 +1,24 @@
+{
+  "entryWord": "sukʼiin (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ayuno",
+  "definitionDialect": "",
+  "additional_text": "nval rz SUKʼIN (1) cfr sukʼin (1a)",
+  "examples": [
+    {
+      "example_maya": "U-sukʼiin aʼ winik-ej chaw-ak",
+      "example_spa": "El ayuno del hombre es largo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-men-bʼ-el u-sukʼiin aʼ winik-ej",
+      "example_spa": "Están haciendo que ayune el hombre",
+      "dialect": null
+    }
+  ],
+  "uuid": "ebc64e35-b779-407c-b715-af96dcd9ff67"
+}

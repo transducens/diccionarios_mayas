@@ -1,0 +1,24 @@
+{
+  "entryWord": "kʼubʼentik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "recomendarlo, encargarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt (1991129) Vocal puede acortarse en formas con la base transitiva rz KUBʼ (1) cfr kʼubeentik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-kubʼ-(e)en-t-ik",
+      "example_spa": "Está encargándolo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chen jach t-u-kʼubʼ-(e)en-t-aj ten",
+      "example_spa": "Mucho me lo recomendó",
+      "dialect": null
+    }
+  ],
+  "uuid": "b2ce48b6-b7c1-4310-8aad-6b50ef86882d"
+}

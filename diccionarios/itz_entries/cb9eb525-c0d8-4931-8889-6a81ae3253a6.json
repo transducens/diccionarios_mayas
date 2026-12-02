@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼubʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "entregar",
+  "definitionDialect": "Spanish",
+  "additional_text": "(1a) ap cfr ajkʼubʼ ixkʼubʼ, kʼuubʼ; kʼubʼ-nokʼ",
+  "examples": [
+    {
+      "example_maya": "Yan in-kʼubʼ",
+      "example_spa": "Tengo que entregar",
+      "dialect": null
+    }
+  ],
+  "uuid": "cb9eb525-c0d8-4931-8889-6a81ae3253a6"
+}

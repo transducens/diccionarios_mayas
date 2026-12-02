@@ -1,0 +1,24 @@
+{
+  "entryWord": "jilik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "enhilarlo, enhebrarlo, ensartarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr (19927/2727) ʼvr rz JIL (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-jil-ik et-el puutzʼu-kaap",
+      "example_spa": "Está enhilando su collar con aguja",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-jil-ik u-käy",
+      "example_spa": "Está ensartando su pescado",
+      "dialect": null
+    }
+  ],
+  "uuid": "a8a1130c-8c4b-475d-a9c1-533febe8f272"
+}

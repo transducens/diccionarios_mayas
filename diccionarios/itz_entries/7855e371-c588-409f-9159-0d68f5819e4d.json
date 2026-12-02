@@ -1,0 +1,19 @@
+{
+  "entryWord": "xoʼom (1a)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cuña",
+  "definitionDialect": "Spanish",
+  "additional_text": "nval (19911057-58)",
+  "examples": [
+    {
+      "example_maya": "Aʼ kaʼ joʼm-ij in-tzʼik u-xoʼom tak aʼ noj cheʼ-ej",
+      "example_spa": "Cuando terminé de poner las cuñas al palo grande",
+      "dialect": null
+    }
+  ],
+  "uuid": "7855e371-c588-409f-9159-0d68f5819e4d"
+}

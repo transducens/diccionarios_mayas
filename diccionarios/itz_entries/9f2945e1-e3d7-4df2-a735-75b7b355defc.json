@@ -1,0 +1,19 @@
+{
+  "entryWord": "jomol",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ahoyarse",
+  "definitionDialect": "es",
+  "additional_text": "vi (19926/1135) rz JOM (2) cfr jomkaJal",
+  "examples": [
+    {
+      "example_maya": "Tan-u-jom-ol u-joʼol aʼ naj-ej",
+      "example_spa": "El techo de la casa está deshondando",
+      "dialect": null
+    }
+  ],
+  "uuid": "9f2945e1-e3d7-4df2-a735-75b7b355defc"
+}

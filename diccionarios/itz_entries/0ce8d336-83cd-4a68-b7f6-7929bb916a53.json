@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼik suʼtal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "dar vergüenza, avergonzarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "frvt (vtr nvp) rcs TZʼAJ (1), SUʼ (1) cfr tzʼik (2)",
+  "examples": [
+    {
+      "example_maya": "K-u-tzʼik suʼ-tal toʼon aʼ bʼaʼax k-u-bʼet-ik ix-Mariiyaj",
+      "example_spa": "Nos da vergüenza lo que está haciendo la María",
+      "dialect": null
+    }
+  ],
+  "uuid": "0ce8d336-83cd-4a68-b7f6-7929bb916a53"
+}

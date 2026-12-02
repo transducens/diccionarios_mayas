@@ -1,0 +1,29 @@
+{
+  "entryWord": "pataltal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "poderse, hacerse capaz",
+  "definitionDialect": "",
+  "additional_text": "vinco pat-al-aj-ij > pat-aj-ij (op) No aparece en status dependiente cfr patal (c)",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej yan u- pat-al-tal et-el aʼ kuch-ej",
+      "example_spa": "El hombre tiene que poder con la carga",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pat(-al)-aj-ij u-ta-s-ik",
+      "example_spa": "Pudo traerlo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Wa k-u-patal-tal- ej, jeʼ im-bʼel-ej",
+      "example_spa": "Si es que se puede, sí me voy",
+      "dialect": null
+    }
+  ],
+  "uuid": "5e580a29-d575-431c-a288-d4565621783a"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "cheechil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "bulla",
+  "definitionDialect": "Spanish",
+  "additional_text": "n3d",
+  "examples": [
+    {
+      "example_maya": "u-cheech-il aʼ paal-ej",
+      "example_spa": "la bulla del niño",
+      "dialect": null
+    }
+  ],
+  "uuid": "c5784b5c-d788-471e-8792-f5ba0ba8ca3c"
+}

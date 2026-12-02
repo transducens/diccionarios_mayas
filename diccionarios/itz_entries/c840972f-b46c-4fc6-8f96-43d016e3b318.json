@@ -1,0 +1,19 @@
+{
+  "entryWord": "uxal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "bajado",
+  "definitionDialect": "",
+  "additional_text": "part3",
+  "examples": [
+    {
+      "example_maya": "Laj ux-al uy-ich aʼ cheʼ-ej",
+      "example_spa": "Está todo bajada la fruta del palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "c840972f-b46c-4fc6-8f96-43d016e3b318"
+}

@@ -1,0 +1,54 @@
+{
+  "entryWord": "yutzil (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "bonito, chulo, guapo",
+  "definitionDialect": "general",
+  "additional_text": "radj ʼadj(redup) cfr yutzil-yutzil sin kichʼpan (1a)",
+  "examples": [
+    {
+      "example_maya": "ix-yutzil chʼup, ix-chʼup yutzil",
+      "example_spa": "la mujer chula",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ix-Mariiyaj jach ix-yutzil chʼup",
+      "example_spa": "María es muy bonita mujer",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach yutzil paal aj-Josej",
+      "example_spa": "Muy chulo, niño, es José",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach yutzil aʼ winik jeʼ-loʼ",
+      "example_spa": "Muy chulo es el hombre ese",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik yutzil-ej tal-ij",
+      "example_spa": "El hombre bonito vino",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-yutzil winik-ej tal-ij waʼyeʼ",
+      "example_spa": "El hombre bonito vino aquí",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-yutzil wakax t-u-män-aj aj-Jwan-ej kim-ij",
+      "example_spa": "El bonito ganado que compró Juan murió",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ wakax yutzil t-u-män-aj aj-Jwan-ej kim-ij",
+      "example_spa": "El ganado bonito que Juan compró murió",
+      "dialect": null
+    }
+  ],
+  "uuid": "616e4ce5-c378-454f-b1e1-b937e5fc99ef"
+}

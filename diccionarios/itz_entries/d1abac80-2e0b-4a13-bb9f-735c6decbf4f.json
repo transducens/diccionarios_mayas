@@ -1,0 +1,49 @@
+{
+  "entryWord": "ubʼik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "oírlo, sentirlo, escucharlo (tercera persona)",
+  "definitionDialect": "",
+  "additional_text": "vtr? Sólo en construcciones transitivas activas de tercera persona cfr uʼyik",
+  "examples": [
+    {
+      "example_maya": "Tan-uy-ubʼ-ik u-bʼok",
+      "example_spa": "Está sintiendo su olor",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-uy-ubʼ-aj u-jum",
+      "example_spa": "Oyó su sonido",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-kaʼaj uy-ubʼ-ij",
+      "example_spa": "Va a oírlo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-uy-ubʼ-ik aʼ keʼel-ej",
+      "example_spa": "Está sintiendo el frío",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ kiʼ k-uy-ubʼ-ik-ooʼ",
+      "example_spa": "No lo sienten bueno (19912378)",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼ t-uy-ubʼ-aj-ooʼ u-jum u-likʼ-il aʼ kʼäm=bʼäl-ej",
+      "example_spa": "cuando oyeron el sonido de vuelo del faisán (19911338)",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼ kap-ooʼ ti okʼ-ol, et-el u-kiʼ-il uy-ubʼ-ik-ooʼ-ej",
+      "example_spa": "entonces comenzaron a llorar con la alegría que sentían (199115173-74)",
+      "dialect": null
+    }
+  ],
+  "uuid": "d1abac80-2e0b-4a13-bb9f-735c6decbf4f"
+}

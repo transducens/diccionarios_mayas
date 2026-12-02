@@ -1,0 +1,24 @@
+{
+  "entryWord": "kʼukʼumil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "plumero, plumaje",
+  "definitionDialect": "Spanish",
+  "additional_text": "n3b, n3d cfr lukʼsik ukʼukʼumil",
+  "examples": [
+    {
+      "example_maya": "u-kʼukʼum-il ix-bʼach",
+      "example_spa": "el plumage de la chachalaca",
+      "dialect": null
+    },
+    {
+      "example_maya": "aʼkʼukʼum-il t-inw-il aj-ej",
+      "example_spa": "el plumero, lugar de plumas que ví",
+      "dialect": null
+    }
+  ],
+  "uuid": "103fe059-71ac-4c1e-bb12-cafdae59c277"
+}

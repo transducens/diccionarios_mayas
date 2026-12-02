@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼisil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "agujero",
+  "definitionDialect": "",
+  "additional_text": "n3d rz BʼIS (1)",
+  "examples": [
+    {
+      "example_maya": "Yan u-bʼis-il in-kum-ej",
+      "example_spa": "Tiene agujero mi olla",
+      "dialect": null
+    },
+    {
+      "example_maya": "aʼ bʼis-il-ej",
+      "example_spa": "el agujero",
+      "dialect": null
+    }
+  ],
+  "uuid": "04070121-edeb-47ba-bb4d-283d3431c094"
+}

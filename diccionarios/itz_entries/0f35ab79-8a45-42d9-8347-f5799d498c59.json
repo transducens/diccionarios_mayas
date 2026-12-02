@@ -1,0 +1,19 @@
+{
+  "entryWord": "paardʼoj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pardo",
+  "definitionDialect": "Español",
+  "additional_text": "radj ʼadj(redup) cfr paardʼoj-paardʼoj",
+  "examples": [
+    {
+      "example_maya": "In-tzimin-ej paardʼoj uy-ich",
+      "example_spa": "Mi bestia tiene sus ojos pardos",
+      "dialect": null
+    }
+  ],
+  "uuid": "0f35ab79-8a45-42d9-8347-f5799d498c59"
+}

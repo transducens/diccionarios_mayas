@@ -1,0 +1,24 @@
+{
+  "entryWord": "maʼax (2a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "delicado, llorón",
+  "definitionDialect": "",
+  "additional_text": "radj cfr ajmaʼax (2), maʼmaʼax; maʼax-maʼax",
+  "examples": [
+    {
+      "example_maya": "Jach maʼax-ech!",
+      "example_spa": "¡Qué llorón estas!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ a-bʼax-äl et aʼ paal-ej t-u-men jach maʼax",
+      "example_spa": "No jueges con el niño porque es muy delicado",
+      "dialect": null
+    }
+  ],
+  "uuid": "552f9ff5-8606-4e5a-bda8-72455693f704"
+}

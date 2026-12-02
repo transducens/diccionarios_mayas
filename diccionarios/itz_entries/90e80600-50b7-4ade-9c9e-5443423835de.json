@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzeel (la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "chispa grande, astilla ordinaria",
+  "definitionDialect": "es",
+  "additional_text": "nla (199110106) cfr seʼes (1a)",
+  "examples": [
+    {
+      "example_maya": "tuʼux t-u-xotʼ-aj-een tak u-tzeel aʼ cheʼ",
+      "example_spa": "donde me cortó hasta las astillas del palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "90e80600-50b7-4ade-9c9e-5443423835de"
+}

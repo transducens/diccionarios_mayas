@@ -1,0 +1,29 @@
+{
+  "entryWord": "ixchuʼchum",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "carbunco, nacido Más grande que graanoj",
+  "definitionDialect": "Spanish",
+  "additional_text": "n2bii (19804/428c) rz CHUʼCHUM (1) cfr chuʼchum (1a), graanoj (1a)",
+  "examples": [
+    {
+      "example_maya": "Ix-chuʼchum-ej tan-u-takʼ",
+      "example_spa": "El carbunco está madurando",
+      "dialect": null
+    },
+    {
+      "example_maya": "tul et-el ix-chuʼchum",
+      "example_spa": "lleno de nacidos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Y-okʼ in-bʼäkʼ-el tan-u-jokʼ-ol ix-chuʼchum (/ix-us=ʼaam)",
+      "example_spa": "Sobre mi cuerpo está saliendo nacidos (/ salpullido)",
+      "dialect": null
+    }
+  ],
+  "uuid": "ab608db9-d81b-4267-99b1-bb03e37be21e"
+}

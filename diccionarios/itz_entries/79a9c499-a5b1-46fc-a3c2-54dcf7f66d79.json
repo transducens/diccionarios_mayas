@@ -1,0 +1,24 @@
+{
+  "entryWord": "kinsäjnajaʼan",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ha sido matador, ha matado",
+  "definitionDialect": "general",
+  "additional_text": "part1b (19807/2433b) (19808/91) rz KIM (1) cfr kinsaj (a), kinsajnajaʼan",
+  "examples": [
+    {
+      "example_maya": "K-im-pakʼ-t-ik ke kin-s-aj-n-aj-aʼan-ech",
+      "example_spa": "Espero que hayas sido matador",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-ten xan-ej kin-s-aj-n-aj-aʼan-en uch-ij, maʼ koʼoj aʼ bʼaʼal=cheʼ-ooʼ-ej",
+      "example_spa": "Yo también he sido matador hace tiempo, no estaban caros los animales",
+      "dialect": null
+    }
+  ],
+  "uuid": "79a9c499-a5b1-46fc-a3c2-54dcf7f66d79"
+}

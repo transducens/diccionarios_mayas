@@ -1,0 +1,19 @@
+{
+  "entryWord": "jepbil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "apretado",
+  "definitionDialect": "es",
+  "additional_text": "part2",
+  "examples": [
+    {
+      "example_maya": "Aʼ-kaʼ mäch-bʼ-een-ej, kʼäx-b-een jep-bil-en maloʼ",
+      "example_spa": "Cuando me agarraron, me amarraron y fui bien apretado",
+      "dialect": null
+    }
+  ],
+  "uuid": "86ef97e1-14a4-406d-ad9b-e678d7477f2b"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "xichʼel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "nervio, tendón, vena, cartílago",
+  "definitionDialect": "Spanish",
+  "additional_text": "n4 cfr xichʼ (1a) sin jichʼel",
+  "examples": [
+    {
+      "example_maya": "Jach kʼoj-aʼan u-xichʼ-el",
+      "example_spa": "Está muy enfermo de los nervios",
+      "dialect": null
+    }
+  ],
+  "uuid": "06b1a7f2-6120-4d77-9844-421bad025702"
+}

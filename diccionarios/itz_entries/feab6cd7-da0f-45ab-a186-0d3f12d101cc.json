@@ -1,0 +1,19 @@
+{
+  "entryWord": "chʼaʼbʼäl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cogerlo, agarrarlo",
+  "definitionDialect": "es",
+  "additional_text": "pas1 rz CHAʼ (1)",
+  "examples": [
+    {
+      "example_maya": "tuʼux k-u-chʼaʼ-bʼ-äl jaʼ",
+      "example_spa": "llenadero, donde se coge el agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "feab6cd7-da0f-45ab-a186-0d3f12d101cc"
+}

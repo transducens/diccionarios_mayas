@@ -1,0 +1,19 @@
+{
+  "entryWord": "chʼäkaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cortado",
+  "definitionDialect": "es",
+  "additional_text": "part1 (19932/2243) cfr mooch-chʼäkaʼan",
+  "examples": [
+    {
+      "example_maya": "Aʼ cheʼ-ej ya chʼäk-aʼan-il-ik kaʼ kʼoch-oʼon",
+      "example_spa": "La madera ya estaba cortada cuando llegamos",
+      "dialect": null
+    }
+  ],
+  "uuid": "fade3c00-61ff-4e2e-a00e-2363a1e4dbd5"
+}

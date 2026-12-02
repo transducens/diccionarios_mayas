@@ -1,0 +1,34 @@
+{
+  "entryWord": "kʼat-xottik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cruzarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptvt (ap & ap) (19927/138) rcs KʼÄТ (1), ХОТ (1)",
+  "examples": [
+    {
+      "example_maya": "In-kaʼaj in-kat=xot-t-ej aʼjaʼ-ej",
+      "example_spa": "Voy a cruzar el lago",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kat=xot-t-ej!",
+      "example_spa": "¡Crúzalo!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Laʼaytiʼ t-u-kat=xot-t-aj uy-ok aʼ jaʼ-ej, tan-u-xot=jaʼ",
+      "example_spa": "El atravesó el río nadando",
+      "dialect": null
+    },
+    {
+      "example_maya": "A-kaʼa(j) a-kat=xot-t-ej u-laakʼ bʼej",
+      "example_spa": "Vas a cruzar otro camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "bcae735d-4579-4255-af3b-238d15620122"
+}

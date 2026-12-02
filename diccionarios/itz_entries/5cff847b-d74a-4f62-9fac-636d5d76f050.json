@@ -1,0 +1,19 @@
+{
+  "entryWord": "tʼosik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "inflarlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr sins pʼosik, tʼesik",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej joʼm-ij u-tʼos-ik u-näkʼ uy-ätan",
+      "example_spa": "El hombre ya le infló la barriga de su mujer",
+      "dialect": null
+    }
+  ],
+  "uuid": "5cff847b-d74a-4f62-9fac-636d5d76f050"
+}

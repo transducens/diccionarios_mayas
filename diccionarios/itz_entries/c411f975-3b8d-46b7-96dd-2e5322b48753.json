@@ -1,0 +1,19 @@
+{
+  "entryWord": "pitzʼik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "torcer (hilo), empujar (canoa) Refiere a un movimiento resbaloso, largo, recto",
+  "definitionDialect": "general",
+  "additional_text": "vtr cfr pitzʼkʼesik sin tzʼipik",
+  "examples": [
+    {
+      "example_maya": "Jil-t-ej aʼ cheʼ-ej t-u-men aʼ ikʼ-ej tan-u-pitzʼ-ik t-u-chiʼ aʼ jaʼ-ej",
+      "example_spa": "Jalá tu palo porque el viento lo está empujando de la playa",
+      "dialect": null
+    }
+  ],
+  "uuid": "c411f975-3b8d-46b7-96dd-2e5322b48753"
+}

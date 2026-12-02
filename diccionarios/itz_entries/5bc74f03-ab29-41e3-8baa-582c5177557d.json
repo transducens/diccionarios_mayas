@@ -1,0 +1,19 @@
+{
+  "entryWord": "ukʼulbʼeʼen",
+  "entryWordDialect": null,
+  "altEntryWord": "ukʼbʼeʼen",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "bebible",
+  "definitionDialect": "Spanish",
+  "additional_text": "adj4c (19932/442) rz UKʼ (2) var ukʼbʼeʼen",
+  "examples": [
+    {
+      "example_maya": "U-jaʼ-il aʼ akʼ-ej ukʼ-ul-bʼ-eʼen",
+      "example_spa": "El agua del bejuco es bebible",
+      "dialect": null
+    }
+  ],
+  "uuid": "5bc74f03-ab29-41e3-8baa-582c5177557d"
+}

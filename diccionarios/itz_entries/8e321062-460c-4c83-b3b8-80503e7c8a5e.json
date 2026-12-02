@@ -1,0 +1,19 @@
+{
+  "entryWord": "kopaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "enrollado",
+  "definitionDialect": "es",
+  "additional_text": "partl",
+  "examples": [
+    {
+      "example_maya": "Aʼ sum-ej kop-aʼan y-okʼ aʼ meesaj-ej",
+      "example_spa": "El lazo está enrollado sobre la mesa",
+      "dialect": "(1992.7/"
+    }
+  ],
+  "uuid": "8e321062-460c-4c83-b3b8-80503e7c8a5e"
+}

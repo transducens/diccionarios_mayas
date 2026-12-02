@@ -1,0 +1,24 @@
+{
+  "entryWord": "pʼiʼixil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "despertarse",
+  "definitionDialect": "",
+  "additional_text": "vi (19807/510) rz PʼIX (1) cfr pʼiʼtesik",
+  "examples": [
+    {
+      "example_maya": "Wa k-in-pʼiʼix-il-ej k-in-bʼel i wa ma(j), maʼ",
+      "example_spa": "Si me despierto voy, y si no, no",
+      "dialect": null
+    },
+    {
+      "example_maya": "pʼiʼix-een",
+      "example_spa": "me desperté",
+      "dialect": null
+    }
+  ],
+  "uuid": "9b861fc8-ad87-4267-b15f-b3b83e56283a"
+}

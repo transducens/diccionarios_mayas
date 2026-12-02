@@ -1,0 +1,34 @@
+{
+  "entryWord": "känik",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aprenderlo, estudiarlo Su sentido central es aprenderlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr ʼpas2, ʼvr Se usa kämbʼal en el ap cfr kämbʼal (b) sin kämbʼaltik",
+  "examples": [
+    {
+      "example_maya": "laʼayti-ej tan-u-kän-ik, Maayaj Itzaj",
+      "example_spa": "él está aprendiendo Maya Itzaj (19922150)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Teʼ-lo ti-ki-kän-aj",
+      "example_spa": "Allá lo aprendimos (19799/272)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Uch-ij t-in-kän-aj xok",
+      "example_spa": "Hace mucho tiempo aprendí a leer (19932/999)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Mix bì=kin k-a-bʼel a-kän-äʼ",
+      "example_spa": "Nunca lo vas a aprender (19932/2518)",
+      "dialect": null
+    }
+  ],
+  "uuid": "9bc66fe8-4d78-4333-ae59-14c17542f5ff"
+}

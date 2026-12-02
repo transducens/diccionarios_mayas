@@ -1,0 +1,24 @@
+{
+  "entryWord": "ʼabʼiyon",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "avión",
+  "definitionDialect": "Spanish",
+  "additional_text": "(1a) nla ʼabʼiyon > abʼiyoon (op) cfr ʼabʼiyoon",
+  "examples": [
+    {
+      "example_maya": "Kuch-bʼil aʼ kʼoj-aʼan-ej ʼaastaj u-kʼoch-ol tuʼux, ya pat-al uy-ok-ol ich kaarroj wa pat-al uy-ok-ol ich ʼabʼiyon",
+      "example_spa": "Viene cargado el enfermo hasta llegar donde ya puede entrar en carro, o puede entrar en avión (199122255-258)",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "t-u-men, ich aʼ ʼabʼiyoon-ej yan jun=tuul ix-chʼup-al, k-u-meyaj, ich ʼabʼiyon-ej",
+      "example_spa": "porque adentro del avión, había una señorita que trabajaba dentro del avión (1992230-32)",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "efd98a8e-887d-430e-abb3-c8d85857821d"
+}

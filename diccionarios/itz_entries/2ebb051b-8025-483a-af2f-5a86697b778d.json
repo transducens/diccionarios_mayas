@@ -1,0 +1,19 @@
+{
+  "entryWord": "tubʼaakʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "alrededor, la vuelta, en la vuelta",
+  "definitionDialect": "",
+  "additional_text": "prep, nr rcs TIʼ (2), BʼAAKʼ (1) sin tujaal",
+  "examples": [
+    {
+      "example_maya": "T-u-bʼaakʼ aʼ jaʼ-ej jach yan kan",
+      "example_spa": "En la vuelta, alrededor del lago hay mucha culebra",
+      "dialect": null
+    }
+  ],
+  "uuid": "2ebb051b-8025-483a-af2f-5a86697b778d"
+}

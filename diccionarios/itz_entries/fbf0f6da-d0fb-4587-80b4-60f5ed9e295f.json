@@ -1,0 +1,19 @@
+{
+  "entryWord": "okʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "llorarlo",
+  "definitionDialect": "es",
+  "additional_text": "vt (19927/281) rz OKʼ (2) cfr okʼoltik",
+  "examples": [
+    {
+      "example_maya": "Ix-chʼup=ej tan-uy-okʼ(ol)-t-ik u-paal kim-ij-ej",
+      "example_spa": "La mujer está llorando a su hijo que murió",
+      "dialect": null
+    }
+  ],
+  "uuid": "fbf0f6da-d0fb-4587-80b4-60f5ed9e295f"
+}

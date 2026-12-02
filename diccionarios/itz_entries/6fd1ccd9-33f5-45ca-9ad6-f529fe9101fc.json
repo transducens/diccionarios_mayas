@@ -1,0 +1,29 @@
+{
+  "entryWord": "A-",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tú, usted",
+  "definitionDialect": "Spanish",
+  "additional_text": "(la) 2A Marcador de persona Forma preconsonantal Sujeto transitivo en todos status, sujeto intransitivo en status incompletivo var aw- (a) cfr tan- (b)",
+  "examples": [
+    {
+      "example_maya": "Jach kiʼ t-aw-ich a-tutzʼ-tal t-aʼ kʼaan-ej",
+      "example_spa": "Te gusta mucho estar acostada en la hamaca (19927/ 2264)",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Aʼ-kaʼ chun kʼin-ak-ej, k-a-bʼi-s-ik aʼ tzimin-ej",
+      "example_spa": "Cuando amanezca, te llevas la bestia (19932/416)",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Yan a-joch-ik u-kuch ox=tu tzimin",
+      "example_spa": "Tienes que tapizcar la carga de tres bestias (igual a seis bultos) (19932/254)",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "6fd1ccd9-33f5-45ca-9ad6-f529fe9101fc"
+}

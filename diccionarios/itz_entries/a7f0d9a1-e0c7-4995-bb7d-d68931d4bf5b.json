@@ -1,0 +1,19 @@
+{
+  "entryWord": "tulaakʼ kaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "forastero, de otro pueblo",
+  "definitionDialect": "general",
+  "additional_text": "frprep (prep n1) rcs TIʼ (2), LAAKʼ (1), KAJ (1)",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej t-u-laakʼ kaj",
+      "example_spa": "El hombre es de otro pueblo",
+      "dialect": null
+    }
+  ],
+  "uuid": "a7f0d9a1-e0c7-4995-bb7d-d68931d4bf5b"
+}

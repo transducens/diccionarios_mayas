@@ -1,0 +1,24 @@
+{
+  "entryWord": "chawakil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "lo largo",
+  "definitionDialect": "",
+  "additional_text": "n3d (19911038-39) (1992370-75) cfr tuchawakil",
+  "examples": [
+    {
+      "example_maya": "T-im-pʼis-aj u-chawak-il i t-im-pʼis-aj u-pol-ok-il",
+      "example_spa": "Medí lo largo y medí lo grueso",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-pol-t-aj-ooʼ maʼloʼ, t-u-tzʼaj-ooʼ je-bʼix u-bʼäkʼ-el aʼ tzimin-ej, u-kaʼn-al-il, u-noj-och-il, u-chawak-il",
+      "example_spa": "Lo labraron bien, le dieron la forma del cuerpo del caballo, la altura, el tamaño, y lo largo",
+      "dialect": null
+    }
+  ],
+  "uuid": "feb6c7bf-f23d-4978-8476-e331c3e43dcc"
+}

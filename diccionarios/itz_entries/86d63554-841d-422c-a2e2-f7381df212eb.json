@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼosik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "remojarse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vr",
+  "examples": [
+    {
+      "example_maya": "Tan-u-bʼos-ik u-bʼaj ti jaʼ",
+      "example_spa": "Está remojándose en el agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "86d63554-841d-422c-a2e2-f7381df212eb"
+}

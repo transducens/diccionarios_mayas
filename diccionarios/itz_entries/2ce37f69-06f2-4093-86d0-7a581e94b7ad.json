@@ -1,0 +1,34 @@
+{
+  "entryWord": "yanil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estar",
+  "definitionDialect": "",
+  "additional_text": "exist (foc) (19927/1738) (19932/2430) rz YAAN (1) cfr yaan (la); bʼix yanilech, ket-yanil, maʼloʼ-yanil",
+  "examples": [
+    {
+      "example_maya": "Jun=muuchʼ yan(-il)-00ʼ",
+      "example_spa": "Están en un grupo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼix yan(-il)-00ʼ?",
+      "example_spa": "¿Cómo están?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ bʼaat et-el aʼ miis-ej natzʼ yan-il-ooʼ",
+      "example_spa": "La hacha y la escoba están cerca una de la otra",
+      "dialect": null
+    },
+    {
+      "example_maya": "Äk=taan-bʼaj yan-il-00ʼ",
+      "example_spa": "Frente a frente están (antes y durante el eclipse)",
+      "dialect": null
+    }
+  ],
+  "uuid": "2ce37f69-06f2-4093-86d0-7a581e94b7ad"
+}

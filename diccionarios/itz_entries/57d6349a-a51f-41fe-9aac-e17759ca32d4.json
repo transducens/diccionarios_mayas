@@ -1,0 +1,19 @@
+{
+  "entryWord": "jomkʼesik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "desplomarlo, derrumbarlo",
+  "definitionDialect": "es",
+  "additional_text": "caus1 (celer) (19926/1136) rz JOM (2) cfr jomik",
+  "examples": [
+    {
+      "example_maya": "Aʼikʼ-ej tan-u-jon-k-es-ik u-joʼol aʼnaj-ej",
+      "example_spa": "El viento está desplomando el techo de la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "57d6349a-a51f-41fe-9aac-e17759ca32d4"
+}

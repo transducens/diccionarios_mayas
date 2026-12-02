@@ -1,0 +1,29 @@
+{
+  "entryWord": "kʼämbʼeʼen",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "preferido, deseado, querido, apreciado",
+  "definitionDialect": "es",
+  "additional_text": "adj4c rz KÄM (1) cfr ajkämbʼeʼen, ixkämbʼeʼen",
+  "examples": [
+    {
+      "example_maya": "Aj-Josej-ej k-u-tzik-bal-t-ik ke jach käm-bʼeʼen men ix-Mariiya(j)",
+      "example_spa": "José platica que es muy querido por María",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼkʼäm-bʼeʼen (mix=tuʼux)",
+      "example_spa": "No es apreciado en ningún lado",
+      "dialect": null
+    },
+    {
+      "example_maya": "in-käm-bʼeʼen paal",
+      "example_spa": "mi querido hijo",
+      "dialect": null
+    }
+  ],
+  "uuid": "e4e60575-ed6c-461b-b76c-08aea3448ad3"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "kosiinaj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cocina",
+  "definitionDialect": "",
+  "additional_text": "nla (19911632-33) (19912384-87) (19926/1217)",
+  "examples": [
+    {
+      "example_maya": "t(iìj)-a-chʼuy-kin-t-ik-al a-bʼaʼax-tak, ich a-kosiinaj-ej",
+      "example_spa": "para colgar tus cosas en la cocina",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼi[i]n aʼ nuk-uch kolel-ooʼ uch-ij-ej maʼ tan-u-män-ik-ooʼu-nuʼuk-ul u-traastoj-00ʼ, t-u-kosiina(j)",
+      "example_spa": "Dicen que las señoras grandes de antes no compraban sus cosas de cocina; sus trastes de la cocina",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-may-tak chʼuy-b-ij ich aʼ kosiinaj-e(j)",
+      "example_spa": "Los cascos lo colgaron dentro de la cocina",
+      "dialect": null
+    }
+  ],
+  "uuid": "5a7c4bdb-6dae-4a26-b2ef-bbfec8522b1a"
+}

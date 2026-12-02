@@ -1,0 +1,29 @@
+{
+  "entryWord": "kʼaʼoolal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "conocimiento, conocido",
+  "definitionDialect": "es",
+  "additional_text": "n6a (19932/1860) kʼaʼoolal > kʼaʼolal (op) var kʼaʼolal",
+  "examples": [
+    {
+      "example_maya": "Jach yan u-kʼaʼo(o)l-al",
+      "example_spa": "Tiene mucho conocimiento",
+      "dialect": "itza"
+    },
+    {
+      "example_maya": "A-kʼaʼo(o)l-al tal-ij u-kux-t-eech",
+      "example_spa": "Tu conocido te vino a buscar",
+      "dialect": "itza"
+    },
+    {
+      "example_maya": "Il-bʼ-ij in-kʼaʼo(o)l-al",
+      "example_spa": "Vieron mi conocido",
+      "dialect": "itza"
+    }
+  ],
+  "uuid": "155879c6-38fb-4506-ad99-40e68cfe3652"
+}

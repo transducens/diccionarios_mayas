@@ -1,0 +1,29 @@
+{
+  "entryWord": "motz (2a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "enojado, odioso",
+  "definitionDialect": "",
+  "additional_text": "radj cfr momotz; motz-motz",
+  "examples": [
+    {
+      "example_maya": "Motz-en",
+      "example_spa": "Estoy enojado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Motz t-inw-etel",
+      "example_spa": "Está enojado conmigo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-Tomas-ej jach motz-en tiʼij t-u-men maʼ t-u-bʼoʼ-t-aj in-meyaj",
+      "example_spa": "Tomás, le tengo mucho odio porque no pagó mi trabajo",
+      "dialect": null
+    }
+  ],
+  "uuid": "e6323526-2633-466a-9424-949d7fe1650b"
+}

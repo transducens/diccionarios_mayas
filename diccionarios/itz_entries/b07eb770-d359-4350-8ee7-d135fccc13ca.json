@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼoʼoykintik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sombrearlo",
+  "definitionDialect": "",
+  "additional_text": "caus2 cfr bʼoʼoytik",
+  "examples": [
+    {
+      "example_maya": "Tan-im-bʼoʼoy(-kin)-t-ik in-kʼekʼen",
+      "example_spa": "Estoy sombreando mi cerdo",
+      "dialect": null
+    }
+  ],
+  "uuid": "b07eb770-d359-4350-8ee7-d135fccc13ca"
+}

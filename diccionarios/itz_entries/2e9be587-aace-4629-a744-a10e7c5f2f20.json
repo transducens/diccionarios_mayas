@@ -1,0 +1,19 @@
+{
+  "entryWord": "käxänbʼil",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": "käxbil",
+  "altEntryWordDialect": "Itzaʼ",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "buscado, encontrado",
+  "definitionDialect": "Spanish",
+  "additional_text": "part2 käx-än-bil > käxämbil (op)",
+  "examples": [
+    {
+      "example_maya": "Tun-man käx(-äm)-bil aʼ winik ʼok-ol-n-aj-ij-ej",
+      "example_spa": "Andan buscando el hombre que robó (19807/315)",
+      "dialect": null
+    }
+  ],
+  "uuid": "2e9be587-aace-4629-a744-a10e7c5f2f20"
+}

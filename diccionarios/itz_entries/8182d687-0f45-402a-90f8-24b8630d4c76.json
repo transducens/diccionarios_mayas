@@ -1,0 +1,34 @@
+{
+  "entryWord": "yaʼlaʼ (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "resto, sobra",
+  "definitionDialect": "general",
+  "additional_text": "nla",
+  "examples": [
+    {
+      "example_maya": "Aʼ yaʼlaʼ-ej maʼ kiʼ",
+      "example_spa": "El resto no sirve",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pʼat-ij ten u-yaʼlaʼ",
+      "example_spa": "Me quedó una sobra",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-kon-aj in-wakax-ooʼ i u-yaʼlaʼ pʼat-ij ten-ej, laj kim-ooʼ",
+      "example_spa": "Vendí mis ganados y el resto que me quedó todos murieron",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-yaʼlaʼ in-jan-al-ej t-im-pul-aj t-u-men päj-aj-ij ten",
+      "example_spa": "El resto de mi comida lo tiré porque se me agrió",
+      "dialect": null
+    }
+  ],
+  "uuid": "8182d687-0f45-402a-90f8-24b8630d4c76"
+}

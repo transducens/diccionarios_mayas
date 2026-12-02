@@ -1,0 +1,19 @@
+{
+  "entryWord": "pixal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cubierta",
+  "definitionDialect": "",
+  "additional_text": "part3",
+  "examples": [
+    {
+      "example_maya": "Pix-al uy-ich aʼ luunaj-ej",
+      "example_spa": "Está cubierta la claridad de la luna (eclipse) (19932/2428)",
+      "dialect": null
+    }
+  ],
+  "uuid": "41195ec0-894e-4ca1-b491-19cdf1627d60"
+}

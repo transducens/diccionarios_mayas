@@ -1,0 +1,19 @@
+{
+  "entryWord": "kikaʼ-tuulil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "nosotros dos",
+  "definitionDialect": "",
+  "additional_text": "cptnum, cptn3e (1PLA-num & cln) rcs KAʼ- (2), -TUUL (2) cfr kaʼ-tuul",
+  "examples": [
+    {
+      "example_maya": "ki-kaʼ=tu(u)l-il ki-kʼaʼt-ij meyaj",
+      "example_spa": "Nosotros dos queremos trabajo",
+      "dialect": null
+    }
+  ],
+  "uuid": "7f9e9959-728b-4e28-be07-b136a75ea3b7"
+}

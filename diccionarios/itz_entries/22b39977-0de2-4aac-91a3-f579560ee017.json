@@ -1,0 +1,19 @@
+{
+  "entryWord": "saakil",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "reflejo",
+  "definitionDialect": "Spanish",
+  "additional_text": "(1) n3a rz SAAK (1) var sakil",
+  "examples": [
+    {
+      "example_maya": "Aʼ-loʼ u-sa(a)k-il len-lem",
+      "example_spa": "Eso fue reflejo del relámpago (19932/489)",
+      "dialect": null
+    }
+  ],
+  "uuid": "22b39977-0de2-4aac-91a3-f579560ee017"
+}

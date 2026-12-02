@@ -1,0 +1,24 @@
+{
+  "entryWord": "xetʼel (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "quebrarse en pedazos",
+  "definitionDialect": "Spanish",
+  "additional_text": "vi cfr xetʼbʼaj, xetʼkʼaJal sin paʼäl",
+  "examples": [
+    {
+      "example_maya": "Jach k-u-xetʼ-el",
+      "example_spa": "Mucho se quiebra",
+      "dialect": null
+    },
+    {
+      "example_maya": "Laj=xetʼ-ij tiʼij",
+      "example_spa": "Todo se le quebró",
+      "dialect": null
+    }
+  ],
+  "uuid": "00c2c715-7831-40be-9f10-683259f923fa"
+}

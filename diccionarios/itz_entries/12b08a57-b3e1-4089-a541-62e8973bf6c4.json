@@ -1,0 +1,19 @@
+{
+  "entryWord": "menbʼel upaal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hacerle hijo, embarazarse",
+  "definitionDialect": "general",
+  "additional_text": "frvi (pas1 nlb) (lit hacerle su hijo) rcs MEEN (1), PAAL (1)",
+  "examples": [
+    {
+      "example_maya": "Ix-chʼup-ej, tan-u-men-bʼ-el u-paal",
+      "example_spa": "La mujer, la están embarazando",
+      "dialect": null
+    }
+  ],
+  "uuid": "12b08a57-b3e1-4089-a541-62e8973bf6c4"
+}

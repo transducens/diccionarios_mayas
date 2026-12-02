@@ -1,0 +1,19 @@
+{
+  "entryWord": "juchik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "acalambrarlo, dar calambre",
+  "definitionDialect": "",
+  "additional_text": "vtr cfr juchkʼesik sin jechik",
+  "examples": [
+    {
+      "example_maya": "Aʼ yaj-il-ej tan-u-juch-ik uy-al inw-ok",
+      "example_spa": "El dolor me da calambre en los dedos de mi pie",
+      "dialect": null
+    }
+  ],
+  "uuid": "3bcb595a-6a2d-49d0-8d10-1b8818966348"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "maax tiʼij",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "¿a quién?, ¿de quién?, ¿para quién?",
+  "definitionDialect": "",
+  "additional_text": "frinter (inter proOI)",
+  "examples": [
+    {
+      "example_maya": "Aʼ pekʼ jeʼ-laʼ ma(a)x tiʼij?",
+      "example_spa": "Este perro, ¿de quién es?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ma(a)x tiʼij aʼ naj jeʼ-laʼ?",
+      "example_spa": "¿De quién es esta casa?",
+      "dialect": null
+    }
+  ],
+  "uuid": "5bd8cdbb-b05b-4b90-bda2-ba1b1a886dc8"
+}

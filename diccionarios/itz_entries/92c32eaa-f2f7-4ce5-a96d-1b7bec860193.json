@@ -1,0 +1,19 @@
+{
+  "entryWord": "ʼechʼkuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sentarlo con las piernas abiertas",
+  "definitionDialect": "",
+  "additional_text": "caus2 ʼpas2",
+  "examples": [
+    {
+      "example_maya": "K-u-ʼechʼ-kun-t-ik aʼ paal-ej",
+      "example_spa": "Siente al niño con las piernas abiertas",
+      "dialect": null
+    }
+  ],
+  "uuid": "92c32eaa-f2f7-4ce5-a96d-1b7bec860193"
+}

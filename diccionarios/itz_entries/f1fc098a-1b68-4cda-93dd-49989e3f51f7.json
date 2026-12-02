@@ -1,0 +1,19 @@
+{
+  "entryWord": "itzlaʼankil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cargado con resina, ha sido cargado con resina",
+  "definitionDialect": "general",
+  "additional_text": "part1c rz ITZ (1)",
+  "examples": [
+    {
+      "example_maya": "Yan yaʼ jach itz-l-aʼan-kil",
+      "example_spa": "Hay chicozapote muy cargado de resina",
+      "dialect": null
+    }
+  ],
+  "uuid": "f1fc098a-1b68-4cda-93dd-49989e3f51f7"
+}

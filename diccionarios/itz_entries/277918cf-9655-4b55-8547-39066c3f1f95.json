@@ -1,0 +1,29 @@
+{
+  "entryWord": "koop (c)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rollo",
+  "definitionDialect": "Spanish",
+  "additional_text": "cln (19927/1628) (19927/2351) rz KOP (1)",
+  "examples": [
+    {
+      "example_maya": "jun=koop nokʼ",
+      "example_spa": "un rollo de tela",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-mäch-m-aj jun=koop sum",
+      "example_spa": "Tengo agarrado un rollo de lazo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jun=koop sum much-aʼan y-okʼ jum=pʼe chun",
+      "example_spa": "Un rollo de lazo está amontonado sobre un tronco",
+      "dialect": null
+    }
+  ],
+  "uuid": "277918cf-9655-4b55-8547-39066c3f1f95"
+}

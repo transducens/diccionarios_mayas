@@ -1,0 +1,19 @@
+{
+  "entryWord": "maax etel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "¿con quién?",
+  "definitionDialect": "",
+  "additional_text": "frinter (inter prep) rz ET (1)",
+  "examples": [
+    {
+      "example_maya": "Ma(a)x et-el bʼin- ij aj-Josej ti meyaj-ej?",
+      "example_spa": "¿Con quién se fue José a trabajar?",
+      "dialect": null
+    }
+  ],
+  "uuid": "a4d564eb-7d01-4b90-92aa-862d8cd9db6a"
+}

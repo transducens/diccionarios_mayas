@@ -1,0 +1,39 @@
+{
+  "entryWord": "xiʼlal",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "varón, macho (de gente)",
+  "definitionDialect": "Spanish",
+  "additional_text": "n6b (a) Esp de niños rz XIBʼ (1) cfr xiʼ (1)",
+  "examples": [
+    {
+      "example_maya": "A: Aj-Jwan-ej kim-ij bʼin u-paal",
+      "example_spa": "A: Juan, dicen que murió su hijo",
+      "dialect": "Itza'/Spanish"
+    },
+    {
+      "example_maya": "B: Max ich-il-ooʼ-iʼij?",
+      "example_spa": "B: ¿Quién entre ellos?",
+      "dialect": "Itza'/Spanish"
+    },
+    {
+      "example_maya": "A: Aʼ xiʼ-l-al-ej",
+      "example_spa": "A: El varón",
+      "dialect": "Itza'/Spanish"
+    },
+    {
+      "example_maya": "Ix-Mariiyaj-ej chen xiʼ-l-al u-paal Tan-kuch-ij-u-tzʼibʼ-ol-t-ik kaʼax jun=tuul u-chʼup-al i maʼ yan-aj-ij Chen xiʼ-l-al t-u-paal-in-t-aj",
+      "example_spa": "María, sólo varones son sus hijos Estaba deseando aunque sea una hembra y no tuvo Sólo varones parió",
+      "dialect": "Itza'/Spanish"
+    },
+    {
+      "example_maya": "jun=tuul xiʼ-l-al",
+      "example_spa": "un varón",
+      "dialect": "Itza'/Spanish"
+    }
+  ],
+  "uuid": "96dcd4ff-7991-45bc-b1cc-0ef0727c9e28"
+}

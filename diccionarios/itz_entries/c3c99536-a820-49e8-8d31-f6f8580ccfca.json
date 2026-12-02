@@ -1,0 +1,19 @@
+{
+  "entryWord": "tʼubʼul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "empeorarse, ahondarse, agravarse",
+  "definitionDialect": "es",
+  "additional_text": "vir ʼvi(celer)",
+  "examples": [
+    {
+      "example_maya": "Jach tʼubʼ-ij u-kʼoj-aʼan-il",
+      "example_spa": "Se empeoró su enfermedad",
+      "dialect": null
+    }
+  ],
+  "uuid": "c3c99536-a820-49e8-8d31-f6f8580ccfca"
+}

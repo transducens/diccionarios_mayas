@@ -1,0 +1,29 @@
+{
+  "entryWord": "-ech",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tú, te",
+  "definitionDialect": "general",
+  "additional_text": "2SGB S en estativas, estatus dependiente; O en todos los estatus cfr -eech",
+  "examples": [
+    {
+      "example_maya": "Sam-al jatzʼ=kaʼ im-pakʼ-t-ik-ech",
+      "example_spa": "Mañana temprano te espero (19932/218)",
+      "dialect": null
+    },
+    {
+      "example_maya": "A: Teʼyoos noolaj A: Buenas tardes abuela B: Max-ech- iʼij? B:",
+      "example_spa": "¿Quién eres tú? (la señora no le reconoce) (19932/244,45)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼik-i(j) xik-ech ti jaʼ Näk-l-en kabʼ- al",
+      "example_spa": "Puedes irte al agua Siéntate abajo (19932/ 975)",
+      "dialect": null
+    }
+  ],
+  "uuid": "c55e8e11-0152-4234-83cc-10237b59d2c0"
+}

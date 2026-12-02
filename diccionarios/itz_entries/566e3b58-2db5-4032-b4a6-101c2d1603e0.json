@@ -1,0 +1,29 @@
+{
+  "entryWord": "yum (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "don",
+  "definitionDialect": "",
+  "additional_text": "HON (19911485) (19911487-88) (19926/105) yum > yun (op) var yun cfr yum, yuntzil",
+  "examples": [
+    {
+      "example_maya": "Aʼ-loʼ u-naʼat Yum ʼAyim",
+      "example_spa": "Eso es su idea de don Lagarto",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼ t-uy-il-aj aʼ Yun Tʼuʼul-ej teʼ chil-aʼan-iʼij",
+      "example_spa": "cuando vio a don Conejo allí acostado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kan yun Jwan",
+      "example_spa": "Con don Juan",
+      "dialect": null
+    }
+  ],
+  "uuid": "566e3b58-2db5-4032-b4a6-101c2d1603e0"
+}

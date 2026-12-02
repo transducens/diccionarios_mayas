@@ -1,0 +1,19 @@
+{
+  "entryWord": "pʼichil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "salir, brotarse, nacer (de plantas), asomarse",
+  "definitionDialect": "",
+  "additional_text": "vir, vi cfr pʼichkʼaJal",
+  "examples": [
+    {
+      "example_maya": "Tan-u-pʼich-il u-pol",
+      "example_spa": "Está asomando la cabeza (del niño)",
+      "dialect": null
+    }
+  ],
+  "uuid": "4a328ddd-8f3d-42ee-8763-7318f428bded"
+}

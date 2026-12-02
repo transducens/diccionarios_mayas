@@ -1,0 +1,19 @@
+{
+  "entryWord": "chin-chin-pol",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "de cabeza",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptadv (P & P & n1) (19932/1650) rz CHIN (3) sin leʼ-leʼ-kal",
+  "examples": [
+    {
+      "example_maya": "K-u-lubʼ-ul chin=chin=pol ti jaʼ",
+      "example_spa": "Cae de cabeza al agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "62b5c318-205e-4f5e-a116-b608f4b57dfa"
+}

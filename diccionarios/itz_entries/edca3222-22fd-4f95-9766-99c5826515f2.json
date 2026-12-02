@@ -1,0 +1,19 @@
+{
+  "entryWord": "wälaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tendido",
+  "definitionDialect": "es",
+  "additional_text": "part1 (19927/2269) rz WÄL (1)",
+  "examples": [
+    {
+      "example_maya": "Aʼ nokʼ-ej wäl-aʼan y-okʼ aʼ meesaj-ej",
+      "example_spa": "La tela está tendida sobre la mesa",
+      "dialect": null
+    }
+  ],
+  "uuid": "edca3222-22fd-4f95-9766-99c5826515f2"
+}

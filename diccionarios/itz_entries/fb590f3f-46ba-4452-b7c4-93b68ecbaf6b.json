@@ -1,0 +1,19 @@
+{
+  "entryWord": "chojik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "colgarlo (esp frutas)",
+  "definitionDialect": "es",
+  "additional_text": "vtr cfr chojkʼesik",
+  "examples": [
+    {
+      "example_maya": "Aʼ cheʼ-ej tan-u-choj-ik uy-ich",
+      "example_spa": "El palo está colgando su fruta",
+      "dialect": null
+    }
+  ],
+  "uuid": "fb590f3f-46ba-4452-b7c4-93b68ecbaf6b"
+}

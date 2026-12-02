@@ -1,0 +1,29 @@
+{
+  "entryWord": "tus (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mentir",
+  "definitionDialect": "Español",
+  "additional_text": "vact Forma única cfr ajtus (1), ixtus (1)",
+  "examples": [
+    {
+      "example_maya": "U-tʼan aʼ-winik-ej maʼ kiʼ, k-u-tus",
+      "example_spa": "La palabra del hombre no es buena, el miente",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼi=kʼin wal u-joʼm-ol a-tus?",
+      "example_spa": "¿Cuándo acabarás de mentir?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach aw-ojel tus",
+      "example_spa": "Mucho sabes mentir",
+      "dialect": null
+    }
+  ],
+  "uuid": "b662e4c4-fa13-42eb-ae7a-950c143667ca"
+}

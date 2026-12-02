@@ -1,0 +1,19 @@
+{
+  "entryWord": "tziilil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pieza de algo plano",
+  "definitionDialect": "es",
+  "additional_text": "n3a No se usa forma simple del sustantivo",
+  "examples": [
+    {
+      "example_maya": "U-tziil-il aʼ nokʼ ta-sä-bʼ-ij-ej, jach mejen",
+      "example_spa": "Las piezas de ropa que trajeron son muy pequeñas",
+      "dialect": null
+    }
+  ],
+  "uuid": "fbcc0704-7a70-4b67-bdc0-9fb20991b6ae"
+}

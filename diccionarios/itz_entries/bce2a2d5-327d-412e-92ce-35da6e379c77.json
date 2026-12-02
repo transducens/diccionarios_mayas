@@ -1,0 +1,19 @@
+{
+  "entryWord": "pʼoʼaʼan",
+  "entryWordDialect": "itza",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "lavado",
+  "definitionDialect": "es",
+  "additional_text": "part1",
+  "examples": [
+    {
+      "example_maya": "Jach pʼoʼ-aʼan u-nokʼ",
+      "example_spa": "Muy lavada, limpia está su ropa",
+      "dialect": null
+    }
+  ],
+  "uuid": "bce2a2d5-327d-412e-92ce-35da6e379c77"
+}

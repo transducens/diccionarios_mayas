@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼukik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "podrirlo (yerbas)",
+  "definitionDialect": "general",
+  "additional_text": "vtr",
+  "examples": [
+    {
+      "example_maya": "Aʼ jaʼ-ej tan-u-tzʼuk-ik u-ta aʼ paak-ej",
+      "example_spa": "El agua está pudriendo la basura del chapeo",
+      "dialect": null
+    }
+  ],
+  "uuid": "50d90942-a1e6-40a8-a6e7-0bacf545f31d"
+}

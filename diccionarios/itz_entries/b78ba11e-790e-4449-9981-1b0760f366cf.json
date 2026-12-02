@@ -1,0 +1,19 @@
+{
+  "entryWord": "mus-ʼikʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "suspirarlo",
+  "definitionDialect": "general",
+  "additional_text": "cptvt (N & n1) muus=ʼikʼ > musʼikʼ > musʼiikʼ (op, esp / _#) No se usa formas pasivas, participiales rcs MUUS (1), IKʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Aj-Jwan-ej u-kaʼa(j) ti kim-il T-in-tzʼaj in-kʼabʼ t-u-niʼ i ju-jum=pak u-mus=ʼikʼ-t-ik",
+      "example_spa": "Juan va a morir Le puse mi mano en la nariz y de vez en cuando respira",
+      "dialect": null
+    }
+  ],
+  "uuid": "b78ba11e-790e-4449-9981-1b0760f366cf"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "kaʼ-sutik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "regresarlo otra vez",
+  "definitionDialect": "",
+  "additional_text": "cptvt (REPET & vtr) rcs KA- (2), SUT (2)",
+  "examples": [
+    {
+      "example_maya": "T-in-kaʼ=sut-aj in-nokʼ",
+      "example_spa": "Regresé mi ropa otra vez",
+      "dialect": null
+    }
+  ],
+  "uuid": "06a9f15b-761e-461b-8cab-2f938e1c16e5"
+}

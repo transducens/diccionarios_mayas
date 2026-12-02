@@ -1,0 +1,19 @@
+{
+  "entryWord": "chikuntik ubʼaj",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "acostarse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vr (19926/168) rz CHIL (1) cfr chilkuntik ubʼaj",
+  "examples": [
+    {
+      "example_maya": "Tan-u-chi-kun-t-ik u-bʼaj",
+      "example_spa": "Está acostándose",
+      "dialect": null
+    }
+  ],
+  "uuid": "8f1efb2d-afce-4932-b2fb-daa8c19a662c"
+}

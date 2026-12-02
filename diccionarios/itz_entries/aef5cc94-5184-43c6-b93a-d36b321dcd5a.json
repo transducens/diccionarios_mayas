@@ -1,0 +1,19 @@
+{
+  "entryWord": "mison (1a)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "remolino de viento",
+  "definitionDialect": "Spanish",
+  "additional_text": "nla",
+  "examples": [
+    {
+      "example_maya": "u-mison aʼ jaʼ k-u-tal-ej",
+      "example_spa": "el remolino de la lluvia que viene",
+      "dialect": null
+    }
+  ],
+  "uuid": "aef5cc94-5184-43c6-b93a-d36b321dcd5a"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "koʼon",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "¡uente!",
+  "definitionDialect": "",
+  "additional_text": "vi (imp) (1992267-68) (197912/326) Irregular cfr tal (1a) sin koten",
+  "examples": [
+    {
+      "example_maya": "Koʼon a-wan-t-een, a-kʼaʼt-ij?",
+      "example_spa": "¡Vente a ayudarme! ¿por favor (quieres)?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Koʼon! Koʼt-en waʼyej!",
+      "example_spa": "¡Ven! ¡Ven aquí!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Koʼon ti jan-al!",
+      "example_spa": "¡Ven a comer!",
+      "dialect": null
+    }
+  ],
+  "uuid": "f339f079-22b4-4e95-8b0f-789fe90514c5"
+}

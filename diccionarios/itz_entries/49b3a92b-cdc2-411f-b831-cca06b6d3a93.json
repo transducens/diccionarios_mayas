@@ -1,0 +1,29 @@
+{
+  "entryWord": "tzʼopik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hundirlo, atorarlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr (19921110-11) cfr tzʼopkʼesik sin tzʼäpik (b)",
+  "examples": [
+    {
+      "example_maya": "Tan-in-tzʼop-ik inw-ok",
+      "example_spa": "Estoy atorando mi pie",
+      "dialect": null
+    },
+    {
+      "example_maya": "Waʼyeʼ t-u-tzʼop-aj uy-ok",
+      "example_spa": "Aquí se estampó su pie (dejó su huella)",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-pʼaʼ-aj u-tʼaʼ aʼ winik tuʼux t-u-tzʼop-aj u-yej u-koj-ej",
+      "example_spa": "Le abrió la frente del hombre donde le hundió el filo de su diente",
+      "dialect": null
+    }
+  ],
+  "uuid": "49b3a92b-cdc2-411f-b831-cca06b6d3a93"
+}

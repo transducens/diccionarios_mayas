@@ -1,0 +1,24 @@
+{
+  "entryWord": "toj (3a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "recto, franco, sincero",
+  "definitionDialect": "",
+  "additional_text": "radj, adv cfr totoj; kʼabʼ-toj, toj-toj sin tatzʼ (b)",
+  "examples": [
+    {
+      "example_maya": "winik jach toj, jach sas-il u-tʼan",
+      "example_spa": "un hombre muy recto, muy claro sus palabras",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ tzik-bʼal ti-ki-bʼet-aj-ej jach toj",
+      "example_spa": "La plática que hicimos fue muy clara",
+      "dialect": null
+    }
+  ],
+  "uuid": "1a9ecfcd-5c8a-48b2-b285-94075331756e"
+}

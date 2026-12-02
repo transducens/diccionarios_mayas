@@ -1,0 +1,24 @@
+{
+  "entryWord": "jobʼonil (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "entrañas, vientre",
+  "definitionDialect": "",
+  "additional_text": "n3b/n3d",
+  "examples": [
+    {
+      "example_maya": "Kux-uk in-jobʼon-il",
+      "example_spa": "Tengo dolor en mis entrañas",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-jobʼon-il aʼ winik-ej",
+      "example_spa": "el vientre del hombre (19932/163)",
+      "dialect": null
+    }
+  ],
+  "uuid": "3e3a08db-0bd8-413b-9718-db3de7000159"
+}

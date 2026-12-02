@@ -1,0 +1,19 @@
+{
+  "entryWord": "miisbʼil",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "barrerlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "pasl rz MIIS (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-miis-bʼ-il aʼ naj-ej",
+      "example_spa": "Están barriendo la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "4ed863e9-5d24-4800-bc5c-a700a10db68b"
+}

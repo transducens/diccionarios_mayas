@@ -1,0 +1,19 @@
+{
+  "entryWord": "kaʼnalkuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "elevarlo, ensalzarlo, hacerlo alto, alzarlo",
+  "definitionDialect": "es",
+  "additional_text": "caus2 ʼpas2 rz KAAN (3)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-kaʼn-al-kun-t-ik u-kabʼaʼ",
+      "example_spa": "Está ensalzando su nombre",
+      "dialect": null
+    }
+  ],
+  "uuid": "da31c2d4-41b3-4901-abd7-07fe4c3c35d7"
+}

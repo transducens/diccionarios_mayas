@@ -1,0 +1,24 @@
+{
+  "entryWord": "kʼewelil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "piel de, cuero de",
+  "definitionDialect": "general",
+  "additional_text": "n3a (19911398) cfr kʼewelal",
+  "examples": [
+    {
+      "example_maya": "u-kʼewel-il aʼ bʼaʼal=cheʼ-ej",
+      "example_spa": "la piel del animal",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼ t-u-lukʼ-s-aj-ooʼ u-kʼewel-il aʼ bʼaal=cheʼ-ej",
+      "example_spa": "Entonces le quitaron el cuero al animal",
+      "dialect": null
+    }
+  ],
+  "uuid": "cd311c77-2bd5-4766-815c-e355276ec67d"
+}

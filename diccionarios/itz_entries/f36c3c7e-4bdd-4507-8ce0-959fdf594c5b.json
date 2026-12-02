@@ -1,0 +1,19 @@
+{
+  "entryWord": "marchaartik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "marcharlo",
+  "definitionDialect": "",
+  "additional_text": "vt",
+  "examples": [
+    {
+      "example_maya": "Yan u-marchaar-t-ik tulakal aʼ bʼej-ej",
+      "example_spa": "Tiene que ir marchando en todo el camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "f36c3c7e-4bdd-4507-8ce0-959fdf594c5b"
+}

@@ -1,0 +1,39 @@
+{
+  "entryWord": "-oʼon",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "nosotros (exclusivo)",
+  "definitionDialect": "Spanish",
+  "additional_text": "1PLB S en estativos, estatus completivo y estatus dependiente; o en todos los estatus cfr ki- (a)",
+  "examples": [
+    {
+      "example_maya": "Tulakal-oʼon sukuʼun i itzʼin ki-bʼaj-il",
+      "example_spa": "Todos nosotros somos hermanos y hermanitos (19932/21)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Meyaj-n-aj-oʼon jum=bʼul kʼin",
+      "example_spa": "Trabajamos todo el día (de sol a sol) (19932/358)",
+      "dialect": null
+    },
+    {
+      "example_maya": "ox=tuul-il-ik-oʼon",
+      "example_spa": "sólo somos tres (19932/451)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Laʼaytiʼ-ooʼ t-uy-il-aj-oʼon(-ooʼ)",
+      "example_spa": "Ellos nos vieron (19932/159)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ toj xik-oʼon",
+      "example_spa": "Todavía no nos hemos ido (19932/2114)",
+      "dialect": null
+    }
+  ],
+  "uuid": "ed899f53-7645-4d23-9694-688466aa78ee"
+}

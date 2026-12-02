@@ -1,0 +1,24 @@
+{
+  "entryWord": "piʼ (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "culito, nalga (de niño)",
+  "definitionDialect": "",
+  "additional_text": "nla",
+  "examples": [
+    {
+      "example_maya": "Xäk-l-en, in-kaʼaj in-chooʼ a-piʼ",
+      "example_spa": "Agáchate te voy a limpiar tu culito",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-choʼ-aj u-piʼ aʼ neneʼ",
+      "example_spa": "Limpié el culito del nene",
+      "dialect": null
+    }
+  ],
+  "uuid": "d53d88ec-06ca-4593-b79a-8d0ce7c37c3f"
+}

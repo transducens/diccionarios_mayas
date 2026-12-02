@@ -1,0 +1,19 @@
+{
+  "entryWord": "xetʼik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "romperlo en pedazos, quebrarlo, despedazarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr cfr xetʼkʼesik",
+  "examples": [
+    {
+      "example_maya": "T-u-laj=xetʼ-aj",
+      "example_spa": "Lo quebró todo",
+      "dialect": null
+    }
+  ],
+  "uuid": "7250add6-2170-4434-8e92-e554db2e28c4"
+}

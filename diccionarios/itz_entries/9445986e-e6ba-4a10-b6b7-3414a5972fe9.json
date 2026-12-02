@@ -1,0 +1,19 @@
+{
+  "entryWord": "mochol",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "encogerse, dar calambre",
+  "definitionDialect": "es",
+  "additional_text": "(a) vi cfr mochkʼaJal",
+  "examples": [
+    {
+      "example_maya": "Tan-u-moch-ol in-kʼabʼ",
+      "example_spa": "Se me está encogiendo la mano, tengo calambre en la mano",
+      "dialect": null
+    }
+  ],
+  "uuid": "9445986e-e6ba-4a10-b6b7-3414a5972fe9"
+}

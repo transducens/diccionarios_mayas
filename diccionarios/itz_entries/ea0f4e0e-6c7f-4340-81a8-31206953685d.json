@@ -1,0 +1,19 @@
+{
+  "entryWord": "tʼaʼtʼaraʼat (1c)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "brincar, bailar de lado",
+  "definitionDialect": "Spanish",
+  "additional_text": "vact cfr ʼaʼtʼaraʼatbʼaj",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej tan-u-tʼaʼtʼaraʼat ich aʼ okʼot-ej",
+      "example_spa": "Maʼ uy-ojel okʼ-ot El hombre está brincando en el baile No sabe bailar",
+      "dialect": null
+    }
+  ],
+  "uuid": "ea0f4e0e-6c7f-4340-81a8-31206953685d"
+}

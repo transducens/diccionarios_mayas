@@ -1,0 +1,19 @@
+{
+  "entryWord": "yax kʼinil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "primer día de",
+  "definitionDialect": "es",
+  "additional_text": "frn3a (adj n1) rz KʼIN (1) cfr kʼin (1a) sin primeeroj (1a)",
+  "examples": [
+    {
+      "example_maya": "u-yax kʼin-il nobʼiyeembʼrej",
+      "example_spa": "el primer día de noviembre",
+      "dialect": null
+    }
+  ],
+  "uuid": "77747ee7-6d61-4df6-baea-5512200a13e8"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼoʼostik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cortarle pelo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt",
+  "examples": [
+    {
+      "example_maya": "Tan-u-kʼoʼos-t-ik u-tzoʼotz-el (u-)pol",
+      "example_spa": "Está cortando su pelo",
+      "dialect": null
+    }
+  ],
+  "uuid": "a648aab4-3512-4e7b-9d52-10c822f3e937"
+}

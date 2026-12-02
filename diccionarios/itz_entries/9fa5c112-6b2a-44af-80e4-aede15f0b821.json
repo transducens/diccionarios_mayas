@@ -1,0 +1,24 @@
+{
+  "entryWord": "chokʼik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "meterlo (parte de uno mismo)",
+  "definitionDialect": "es",
+  "additional_text": "rtv (19911290-91) (199124 348) cf chokʼkʼesik",
+  "examples": [
+    {
+      "example_maya": "Chokʼ-oʼ a-kʼabʼ, t-u-kaʼ=pʼel-il",
+      "example_spa": "Mete tus manos, las dos",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼt-u-chokʼ-aj kaʼ=taach u-kʼabʼ-(iʼ)ij",
+      "example_spa": "meta su cabeza, se fue",
+      "dialect": null
+    }
+  ],
+  "uuid": "9fa5c112-6b2a-44af-80e4-aede15f0b821"
+}

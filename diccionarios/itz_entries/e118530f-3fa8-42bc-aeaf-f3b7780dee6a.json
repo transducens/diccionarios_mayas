@@ -1,0 +1,24 @@
+{
+  "entryWord": "alam",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "abajo",
+  "definitionDialect": "",
+  "additional_text": "nr (1a) cfr yalam; ajchäk-ʼalam, ajkʼän-ʼalam, chäk-ʼalam, kʼän-ʼalam",
+  "examples": [
+    {
+      "example_maya": "Aʼ kʼan=cheʼ-ej yan t-inw-alam",
+      "example_spa": "El asiento está debajo de mi",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-inw-alam yan jun=tu(u)l kan",
+      "example_spa": "Bajo de mí hay una culebra (19932/1763)",
+      "dialect": null
+    }
+  ],
+  "uuid": "e118530f-3fa8-42bc-aeaf-f3b7780dee6a"
+}

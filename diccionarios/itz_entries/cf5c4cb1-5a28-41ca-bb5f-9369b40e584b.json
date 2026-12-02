@@ -1,0 +1,19 @@
+{
+  "entryWord": "nukuchkinaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "agrandado, ha sido agrandado",
+  "definitionDialect": "Español",
+  "additional_text": "partla",
+  "examples": [
+    {
+      "example_maya": "Aʼ naj-ooʼ-ej, bʼa-laj ya nuk-uch-kin-aʼan-ooʼ",
+      "example_spa": "Las casas ahora ya están (han sido) agrandadas",
+      "dialect": null
+    }
+  ],
+  "uuid": "cf5c4cb1-5a28-41ca-bb5f-9369b40e584b"
+}

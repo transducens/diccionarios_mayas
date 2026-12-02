@@ -1,0 +1,19 @@
+{
+  "entryWord": "chokot",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "loco, alocado",
+  "definitionDialect": "es",
+  "additional_text": "adj lf *adj(redup) rt CHOK (2) cf ajchokot paal, ajchokot-wenel, chokot-chokot, ixchokot-wenel",
+  "examples": [
+    {
+      "example_maya": "Aʼ paal-ej jach chok-ot",
+      "example_spa": "El niño es muy loco",
+      "dialect": null
+    }
+  ],
+  "uuid": "7f347399-2034-414f-bf2f-fd593962c463"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "supʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "maraña, maleza",
+  "definitionDialect": "",
+  "additional_text": "n3b, n3d",
+  "examples": [
+    {
+      "example_maya": "Maʼ noj-och u-supʼ-il Taan-il-ej jan-il",
+      "example_spa": "No es grande lo cerrado, adelante está limpio",
+      "dialect": null
+    },
+    {
+      "example_maya": "jun=wool supʼ-il",
+      "example_spa": "un matorral, una isla de monte tupido",
+      "dialect": null
+    }
+  ],
+  "uuid": "2c78f216-13c3-43d3-9805-48c41f9c9ece"
+}

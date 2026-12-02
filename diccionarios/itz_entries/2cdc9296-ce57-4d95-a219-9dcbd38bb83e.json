@@ -1,0 +1,19 @@
+{
+  "entryWord": "soʼoy (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "gallinero",
+  "definitionDialect": "Español",
+  "additional_text": "nla (19806/1622)",
+  "examples": [
+    {
+      "example_maya": "Ok-ij aʼ bʼalum u-kim-es in-wix- kax ich in-soʼoy",
+      "example_spa": "Entró el tigre a matar mi gallina adentro de mi gallinero",
+      "dialect": null
+    }
+  ],
+  "uuid": "2cdc9296-ce57-4d95-a219-9dcbd38bb83e"
+}

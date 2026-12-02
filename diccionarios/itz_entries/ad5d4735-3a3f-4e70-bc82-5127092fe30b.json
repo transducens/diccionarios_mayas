@@ -1,0 +1,44 @@
+{
+  "entryWord": "bʼekʼech (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "fino, delgado, sencillo",
+  "definitionDialect": "",
+  "additional_text": "adj (19807/916) ʼadj(redup) cfr ajbʼekʼech-cheʼ, bʼekʼech-bʼekʼech",
+  "examples": [
+    {
+      "example_maya": "Bʼekʼ-ech-ech",
+      "example_spa": "Eres delgado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼekʼ-ech wab in u-jum",
+      "example_spa": "Que delgado; fino es su sonido",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼekʼ-ech wabʼin aʼ winik-ej",
+      "example_spa": "Que delgado es el hombre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼekʼ-ech u-niʼ aʼ cheʼ-ej",
+      "example_spa": "Es puntudo el palo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bek-ech u-niʼ aʼ paal-ej",
+      "example_spa": "La nariz del niño está delgada",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik bʼek-ech-ej t-u-jätz-aj uy-ätan",
+      "example_spa": "El hombre delgado cuereó a su mujer",
+      "dialect": null
+    }
+  ],
+  "uuid": "ad5d4735-3a3f-4e70-bc82-5127092fe30b"
+}

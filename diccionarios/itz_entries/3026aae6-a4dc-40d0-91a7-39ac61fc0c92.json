@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼubʼeentik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "recomendarse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vr",
+  "examples": [
+    {
+      "example_maya": "T-u-kubʼ-een-t-aj u-bʼaj ti Dʼyos",
+      "example_spa": "Se recomendó a Dios",
+      "dialect": null
+    }
+  ],
+  "uuid": "3026aae6-a4dc-40d0-91a7-39ac61fc0c92"
+}

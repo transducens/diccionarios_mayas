@@ -1,0 +1,44 @@
+{
+  "entryWord": "naʼat (la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "idea, pensamiento, conciencia, memoria",
+  "definitionDialect": "Spanish",
+  "additional_text": "nval cfr chokoj unaʼat, kuxaʼan unaʼat, sasil unaʼat, satal unaʼat, satäl unaʼat, seebʼ unaʼat",
+  "examples": [
+    {
+      "example_maya": "Maʼan a-naʼat",
+      "example_spa": "No tienes ideas, eres torpe",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach maʼ kiʼ u-naʼat",
+      "example_spa": "No es bueno su pensamiento",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik jeʼ-loʼ jach yan u-naʼat Jach seebʼ Jach uy-ojel tiʼij jach utz, wa tiʼij men=kʼas-il",
+      "example_spa": "El hombre ese tiene mucha idea, es muy lijero Sabe mucho para hacer bien o para hacer maldad",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ-loʼ in-tech aw-ojel wa a-kʼaʼt-i(j) a-bet-ej A-loʼ a-naʼat",
+      "example_spa": "Eso, tú sabes si quieres hacerlo Eso es tu idea",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼan wabʼin u-naʼat",
+      "example_spa": "No tiene ideas (es estúpido)",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-uy-ok-ol ten in-naʼat ke tak im-bʼel",
+      "example_spa": "Me entra la idea que quiero irme",
+      "dialect": null
+    }
+  ],
+  "uuid": "f44f62da-0924-4740-b846-d1e0ed376918"
+}

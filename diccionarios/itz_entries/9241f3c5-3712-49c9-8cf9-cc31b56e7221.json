@@ -1,0 +1,29 @@
+{
+  "entryWord": "ich (1f)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cuando, antes de",
+  "definitionDialect": "",
+  "additional_text": "SUB (19807/197) (19807/2633f) (19932/2120) Con verbos intransitivos para indicar pasado",
+  "examples": [
+    {
+      "example_maya": "Tzʼoʼk-ij in-kin-s-ik ich in-tal",
+      "example_spa": "Ya lo había matado cuando vine",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼix ich a-tal?",
+      "example_spa": "¿Cómo veniste, has venido?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jet seebʼ ich a-tal",
+      "example_spa": "Muy rápido viniste",
+      "dialect": null
+    }
+  ],
+  "uuid": "9241f3c5-3712-49c9-8cf9-cc31b56e7221"
+}

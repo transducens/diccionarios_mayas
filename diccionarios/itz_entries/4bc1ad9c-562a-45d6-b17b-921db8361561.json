@@ -1,0 +1,19 @@
+{
+  "entryWord": "tak teʼloʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hasta allá",
+  "definitionDialect": "general",
+  "additional_text": "fradv (prep loc) (197910/115) rcs TAK (5), TEʼ- (3), -LOʼ (1)",
+  "examples": [
+    {
+      "example_maya": "T-inw-il-aj aʼ kol jeʼ-loʼ tak teʼ-loʼ",
+      "example_spa": "Ví esa milpa hasta allá",
+      "dialect": null
+    }
+  ],
+  "uuid": "4bc1ad9c-562a-45d6-b17b-921db8361561"
+}

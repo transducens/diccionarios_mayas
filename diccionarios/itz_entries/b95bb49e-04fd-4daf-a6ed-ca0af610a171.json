@@ -1,0 +1,24 @@
+{
+  "entryWord": "lej (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mecate, lazo, gaza, trampa de mecate",
+  "definitionDialect": "es",
+  "additional_text": "nla (19932/162) cfr traampaj (1a)",
+  "examples": [
+    {
+      "example_maya": "Tzʼa-bʼ-ij lej tuʼux k-u-man aʼ keej-ej",
+      "example_spa": "Pusieron trampa donde pasa el venado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach maʼloʼ u-lej",
+      "example_spa": "Muy bueno su lazo, gaza",
+      "dialect": null
+    }
+  ],
+  "uuid": "b95bb49e-04fd-4daf-a6ed-ca0af610a171"
+}

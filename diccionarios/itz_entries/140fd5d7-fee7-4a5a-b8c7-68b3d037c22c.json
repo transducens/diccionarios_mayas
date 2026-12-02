@@ -1,0 +1,24 @@
+{
+  "entryWord": "tulakal jaabʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "todos los años",
+  "definitionDialect": "general",
+  "additional_text": "fradv (adj n1)",
+  "examples": [
+    {
+      "example_maya": "Tulakal jaabʼ t-u-bʼet-aj",
+      "example_spa": "Todos los años lo hizo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tulakal jaabʼ k-u-bʼet-ik jaʼ",
+      "example_spa": "Todos los años hace lluvia",
+      "dialect": null
+    }
+  ],
+  "uuid": "140fd5d7-fee7-4a5a-b8c7-68b3d037c22c"
+}

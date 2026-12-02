@@ -1,0 +1,19 @@
+{
+  "entryWord": "tʼätʼäjkij",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "lustrado",
+  "definitionDialect": "Spanish",
+  "additional_text": "adj2 rz TʼÄJ (1)",
+  "examples": [
+    {
+      "example_maya": "Aʼ bʼej-ej tʼä-tʼäj-kij tuʼux k-u-sen-man mak",
+      "example_spa": "El camino está bien lustrado donde tanto pasa gente",
+      "dialect": null
+    }
+  ],
+  "uuid": "6744a9d2-4f1f-4bc6-bb1a-b95501abb38d"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "menaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hecho",
+  "definitionDialect": "general",
+  "additional_text": "part1 rz MEEN (1) cfr jel-menaʼan, ket-menaʼan, kʼas-menaʼan, kʼas-menaʼanil",
+  "examples": [
+    {
+      "example_maya": "bʼaʼax toj men-aʼan",
+      "example_spa": "cosa bien hecha",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ naj jeʼ-laj toj men-aʼan(-il)",
+      "example_spa": "La casa esta está bien hecha (197912/66)",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-lak t-in-män-aj-ej jach yutzil Men-aʼan bʼi lukʼ",
+      "example_spa": "El cajete que compré está bonito Es hecho de barro (19927/2610)",
+      "dialect": null
+    }
+  ],
+  "uuid": "1655e388-39b2-4623-bde2-6a3a20a0fbbb"
+}

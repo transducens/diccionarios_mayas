@@ -1,0 +1,19 @@
+{
+  "entryWord": "tak-cheʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "tak-cheeʼ",
+  "altEntryWordDialect": "op",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "palanquear",
+  "definitionDialect": "general",
+  "additional_text": "cptap (ap & n1) rcs TÄK (1), CHEʼ (1) cfr tak (3); ajtak-cheʼ sin kaʼan-cheʼ (b)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tak=cheeʼ",
+      "example_spa": "Está palanqueando",
+      "dialect": null
+    }
+  ],
+  "uuid": "1e2a95d0-81f8-4d12-a098-6da4d1b7ff8c"
+}

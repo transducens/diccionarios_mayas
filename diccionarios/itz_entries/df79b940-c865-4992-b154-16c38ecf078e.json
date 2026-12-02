@@ -1,0 +1,34 @@
+{
+  "entryWord": "tunich",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "piedra",
+  "definitionDialect": "Español",
+  "additional_text": "n7 rz TUN (3) cfr ajchichich tunich, ajchʼochʼ-tunich, ajpechek tunich, chichich tunich, chʼin-tunich, chʼin-tunichtik, chʼochʼ-tunich, noj tunich, no-xiʼ tunich, Säk-tunich, xixil tunich",
+  "examples": [
+    {
+      "example_maya": "tun-ich tiʼij u-nutzʼ-bʼ-ul kʼaakʼ",
+      "example_spa": "piedra para hacer fuego (pedernal)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik-ej näk-l-aj-ij y-okʼ jun=kuul tun-ich",
+      "example_spa": "El hombre se sentó sobre una piedra (199117126-27)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Wa a-kʼaʼt-ij-ej k-in-ta-s-ik tech jun=kuul tun-ich",
+      "example_spa": "Si quieres, te traigo una piedra (199117153-5)",
+      "dialect": null
+    },
+    {
+      "example_maya": "yan ki-bʼet-ik, jun=tuul tzimin, u-jel-in-t-ej kaʼax bʼi-tun-ich",
+      "example_spa": "tenemos que hacer un caballo para reponerlo, aunque sea de piedra (1992361-64)",
+      "dialect": null
+    }
+  ],
+  "uuid": "df79b940-c865-4992-b154-16c38ecf078e"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "wekel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "regarse (líquido o grano)",
+  "definitionDialect": "es",
+  "additional_text": "vi cfr wekkʼaJal",
+  "examples": [
+    {
+      "example_maya": "Tan-u-wek-el aʼ jaʼ t-aʼ kum-ej",
+      "example_spa": "Se está regando el agua de la olla",
+      "dialect": null
+    }
+  ],
+  "uuid": "b47bac90-d566-4abd-94b9-86f09519722a"
+}

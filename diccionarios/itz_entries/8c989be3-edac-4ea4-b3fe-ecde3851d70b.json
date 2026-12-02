@@ -1,0 +1,19 @@
+{
+  "entryWord": "et-kaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "paisano",
+  "definitionDialect": "",
+  "additional_text": "cptn1b (prep & n6) et-kaJ-al > etkaal rz KAJ (1) cfr kaJal (1b); et-kaal",
+  "examples": [
+    {
+      "example_maya": "Aj-Jwan-ej inw-et-kaJ-al",
+      "example_spa": "Juan es mi paisano",
+      "dialect": null
+    }
+  ],
+  "uuid": "8c989be3-edac-4ea4-b3fe-ecde3851d70b"
+}

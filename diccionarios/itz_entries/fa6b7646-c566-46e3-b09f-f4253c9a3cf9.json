@@ -1,0 +1,19 @@
+{
+  "entryWord": "tättal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "espesarse, cuajarse",
+  "definitionDialect": "es",
+  "additional_text": "vinco rz TÄT (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tät-tal in-säkän=saʼ",
+      "example_spa": "Se está espesando mi atole",
+      "dialect": null
+    }
+  ],
+  "uuid": "fa6b7646-c566-46e3-b09f-f4253c9a3cf9"
+}

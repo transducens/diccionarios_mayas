@@ -1,0 +1,49 @@
+{
+  "entryWord": "ʼakʼäʼ-ʼusastal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "madrugada (2:00-3:00 de la madrugada)",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptadv, cptn1 (n1 & ninco) rz SAS- (1) cfr sastal (b)",
+  "examples": [
+    {
+      "example_maya": "Ki-kaʼaj ti jokʼ-ol ʼakʼäʼ=ʼu-sas-tal",
+      "example_spa": "Saldremos de madrugada",
+      "dialect": null
+    },
+    {
+      "example_maya": "Koʼox ti likʼ-il ʼakʼäʼ=ʼu-sas-tal",
+      "example_spa": "Vamos a madrugar",
+      "dialect": null
+    },
+    {
+      "example_maya": "ya ʼakʼäʼ=ʼu-sas-tal",
+      "example_spa": "Ya es de madrugada (1991290)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan u-likʼ-il-00ʼ ʼakʼäʼ=ʼu-sas-tal",
+      "example_spa": "Tienen que leventarse en la madrugada (199122147)",
+      "dialect": null
+    },
+    {
+      "example_maya": "k-u-jokʼ-ol-ooʼ-ej ʼakʼäʼ=ʼu-sas-tal",
+      "example_spa": "Cuando salen es de madrugada (199122151-152)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Akʼäʼ=ʼu-sas-tal, wa et-e(l) ʼakʼäʼ, jokʼ-i(j) ich aʼ jaʼ-ej",
+      "example_spa": "De madrugada, o en la noche, salió en el agua (19921155-157)",
+      "dialect": null
+    },
+    {
+      "example_maya": "aʼ ʼakʼäʼ=u-sas-tal kaʼ putzʼ-ij ixMariiyaj",
+      "example_spa": "La madrugada que se huyó María",
+      "dialect": null
+    }
+  ],
+  "uuid": "7ec4682e-b3ad-4aec-8860-8eea982a8cd7"
+}

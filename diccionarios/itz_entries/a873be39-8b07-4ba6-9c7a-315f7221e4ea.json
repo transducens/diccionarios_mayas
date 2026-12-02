@@ -1,0 +1,19 @@
+{
+  "entryWord": "nuktal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "envejecer (de mujer)",
+  "definitionDialect": "Español",
+  "additional_text": "vinco cfr ixnuktal",
+  "examples": [
+    {
+      "example_maya": "Waʼyeʼ, nukuch=winik-aj-ooʼ waʼy(eʼ) nuk-aj-ooʼ",
+      "example_spa": "Aquí se envejecieron los señores, aquí se envejecieron las mujeres",
+      "dialect": null
+    }
+  ],
+  "uuid": "a873be39-8b07-4ba6-9c7a-315f7221e4ea"
+}

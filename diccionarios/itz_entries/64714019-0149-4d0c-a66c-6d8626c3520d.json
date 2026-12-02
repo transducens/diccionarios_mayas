@@ -1,0 +1,29 @@
+{
+  "entryWord": "tus (1c)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "falso, mentiroso",
+  "definitionDialect": "general",
+  "additional_text": "adj No usan formas reduplicadas cfr ajtus (1), ixtus (1), tusil; ajtus-kiyep, ixtus-pel, tus-kiyep (a), tus-kiyep (b)",
+  "examples": [
+    {
+      "example_maya": "Maʼ tus-iʼij Jach jaj",
+      "example_spa": "No es falso, es muy cierto",
+      "dialect": null
+    },
+    {
+      "example_maya": "aʼ-loj tus,",
+      "example_spa": "eso es falso",
+      "dialect": null
+    },
+    {
+      "example_maya": "aj-tus tʼan",
+      "example_spa": "la palabra falsa",
+      "dialect": null
+    }
+  ],
+  "uuid": "64714019-0149-4d0c-a66c-6d8626c3520d"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "memejen",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "algo pequeño",
+  "definitionDialect": "general",
+  "additional_text": "adj (redup) rz MEJEN (1) cfr mejen (1a)",
+  "examples": [
+    {
+      "example_maya": "Aʼ käy t-a-ta-s-aj-ej, kʼäs me-mejen",
+      "example_spa": "El pescado que trajiste es algo pequeño",
+      "dialect": null
+    }
+  ],
+  "uuid": "3e6799d0-df40-4e2a-b2f6-7f8db0a26b42"
+}

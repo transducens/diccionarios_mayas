@@ -1,0 +1,19 @@
+{
+  "entryWord": "pootzʼbʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ponerse aguado",
+  "definitionDialect": "Spanish",
+  "additional_text": "vaf cfr pootzʼtal",
+  "examples": [
+    {
+      "example_maya": "Tan-u-pootzʼ-bʼaj aʼ yaj-il-ej",
+      "example_spa": "Está poniéndose aguada la herida",
+      "dialect": null
+    }
+  ],
+  "uuid": "ef47b787-bca3-4bf9-8ed9-bdd3f1fce097"
+}

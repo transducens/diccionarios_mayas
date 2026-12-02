@@ -1,0 +1,29 @@
+{
+  "entryWord": "makan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tapanco, troje",
+  "definitionDialect": "general",
+  "additional_text": "nla (199120120) (199120121-23) (199120134-35)",
+  "examples": [
+    {
+      "example_maya": "K-u-bʼet-ik mak u-makan",
+      "example_spa": "Hace uno su troje",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ makan-ej, tus-bʼi(l)=cheʼ tuʼux k-u-bʼel u-likʼ-es mak aʼ ixiʼim-ej",
+      "example_spa": "La troje es de palos juntados, donde uno va a guardar el maíz",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan u-tus-ik mak aʼ nuk-uch näl jeʼ-loʼ-ej y-okʼ aʼ makan bʼi cheʼ",
+      "example_spa": "Uno tiene que entrojar esas mazorcas grandes sobre la troje de madera",
+      "dialect": null
+    }
+  ],
+  "uuid": "605d2845-50c9-4bf9-b21a-02c600b3dd8e"
+}

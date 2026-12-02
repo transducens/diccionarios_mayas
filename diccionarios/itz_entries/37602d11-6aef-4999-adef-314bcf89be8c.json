@@ -1,0 +1,34 @@
+{
+  "entryWord": "tämän (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "algodón, mata de algodón",
+  "definitionDialect": "",
+  "additional_text": "nla Malvaceae Gossypium hirsutum, atr (19911849-50) (199123289-91) Mata cultivada cfr ajtämän-kʼukʼum, bʼox-tämän, chäk-tämän, ixbʼox-tämän, ixchäk-tämän, ixkʼän-tämän, ixtämän-nokʼol, kʼän-tämän, nekʼ tämän, pitzʼ-tämän",
+  "examples": [
+    {
+      "example_maya": "tämän t-u-cheʼ-il",
+      "example_spa": "algodón en la mata",
+      "dialect": null
+    },
+    {
+      "example_maya": "tämän pitzʼ-aʼan",
+      "example_spa": "algodón ya hecho",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ kʼuch jeʼ-loʼ-ej laʼaytiʼ aʼ k-u-bʼet-ik aʼ chämach-ooʼ uch-ij et-el tämän",
+      "example_spa": "El hilo ése es el que hacían la gente de antes con algodón",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-aʼ tämän-ej, k-u-kun-tal, (u-)foormaj jum=pʼe kibʼ polok",
+      "example_spa": "(Forrando en el hilo de) algodón, se queda su forma de una vela gruesa",
+      "dialect": null
+    }
+  ],
+  "uuid": "37602d11-6aef-4999-adef-314bcf89be8c"
+}

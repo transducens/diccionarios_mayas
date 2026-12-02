@@ -1,0 +1,24 @@
+{
+  "entryWord": "ajxiʼ-paal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "patojo, varón",
+  "definitionDialect": "general",
+  "additional_text": "cptn2ciia (adj1 & n1) (19806/51) (19932/526) rz XIBʼ (1) cfr ajxibʼ-paal, xiʼ-paal",
+  "examples": [
+    {
+      "example_maya": "Max k-u-yil-ik aj-xiʼ=paal-ej?",
+      "example_spa": "¿Quién ve al muchacho?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-xiʼ=paal jeʼ-loj, laʼaytiʼ u-mas kaʼnal-il ke u-laakʼ-ooʼ-ej",
+      "example_spa": "Ese muchacho es el más alto que los otros",
+      "dialect": null
+    }
+  ],
+  "uuid": "cf52d5f2-a4f0-4e37-8cd4-2f6fee14ea10"
+}

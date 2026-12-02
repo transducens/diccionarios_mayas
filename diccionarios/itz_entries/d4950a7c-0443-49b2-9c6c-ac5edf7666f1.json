@@ -1,0 +1,19 @@
+{
+  "entryWord": "päkkuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "reclinarlo",
+  "definitionDialect": "",
+  "additional_text": "caus2 ʼpas2 cfr päkik",
+  "examples": [
+    {
+      "example_maya": "Ix-chʼup-ej t-u-päk-kun-t-aj ix-kax",
+      "example_spa": "La mujer echó su gallina (con huevos)",
+      "dialect": null
+    }
+  ],
+  "uuid": "d4950a7c-0443-49b2-9c6c-ac5edf7666f1"
+}

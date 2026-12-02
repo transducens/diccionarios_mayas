@@ -1,0 +1,29 @@
+{
+  "entryWord": "kʼeyem (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "atol",
+  "definitionDialect": "general",
+  "additional_text": "nla (19911922) (19911944-45) (19932/2285) sin säkän-saʼ",
+  "examples": [
+    {
+      "example_maya": "I k-u-men-t-ik-ooʼ jum=pʼe kum, kʼeyem",
+      "example_spa": "Y hacen una olla de atole",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ kʼeyem-ej, k-u-pul-ik-ooʼ xan ti ikʼ",
+      "example_spa": "El atol, lo tiran también al viento",
+      "dialect": null
+    },
+    {
+      "example_maya": "Juchʼ-uʼten aʼ kʼeyem-ej!",
+      "example_spa": "¡Móleme la masa para atol!",
+      "dialect": null
+    }
+  ],
+  "uuid": "08a334b9-9909-4546-aeb2-99f2bebc0746"
+}

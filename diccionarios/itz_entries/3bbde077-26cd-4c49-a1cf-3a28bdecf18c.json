@@ -1,0 +1,29 @@
+{
+  "entryWord": "ete",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "con",
+  "definitionDialect": "",
+  "additional_text": "prep, nr (19911084-85) (19911462-63) (199124424) rz ET (1) etel > ete (op) cfr etel",
+  "examples": [
+    {
+      "example_maya": "u-motz aʼ cheʼ-ej t-u-jil-t-aj et-e tulakal u-mukʼ",
+      "example_spa": "la raíz del árbol lo jaló con toda su fuerza",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼ t-uy-il-a(j) bʼin u-bʼaj aʼ ʼoch-ej et-e jun=tuul noj-och winik u-kʼabʼaʼ ʼAyim",
+      "example_spa": "entonces se encontraron al zorro con un gran hombre que se llama Lagarto",
+      "dialect": null
+    },
+    {
+      "example_maya": "Et-e jaʼ-ej yan tulakal bʼaʼax",
+      "example_spa": "Con agua hay todas las cosas",
+      "dialect": null
+    }
+  ],
+  "uuid": "3bbde077-26cd-4c49-a1cf-3a28bdecf18c"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "it",
+  "entryWordDialect": "1a",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "nalga, fondo",
+  "definitionDialect": "general",
+  "additional_text": "nla (1991326) (19923118) cfr ajmoʼnok-ʼit, ajnojoch-ʼit, ajnoj-ʼit, bʼakel it, bʼakel uyit, bʼis-ʼit, chiʼ it, it laapis ff, moʼol it, moʼol uyit, moʼolal it, moʼolal uyit, pʼiʼ-ʼit, pʼuʼuk it, pʼuʼuk uyit, tas-ʼit, yaj ubʼakel uyit",
+  "examples": [
+    {
+      "example_maya": "uy-it in-kum",
+      "example_spa": "el fondo de mi olla",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-lubʼ-ul tak t-u-bʼak-el uy-it",
+      "example_spa": "Cae hasta su nalga",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼin-ij t-uy-it jaʼ",
+      "example_spa": "Se fue al fondo del agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "abbd70bf-5fd7-48ee-9c03-5b744253131c"
+}

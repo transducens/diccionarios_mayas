@@ -1,0 +1,34 @@
+{
+  "entryWord": "leʼ (2a)",
+  "entryWordDialect": null,
+  "altEntryWord": "leeʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hoja",
+  "definitionDialect": "Spanish",
+  "additional_text": "nla leʼ > leeʼ (op) var leeʼ cfr ajleʼ-sebʼooyaj, chʼibʼil uleʼ, leʼ-sebʼooyaj",
+  "examples": [
+    {
+      "example_maya": "K-u-laj=jan-t-ik u-leʼ",
+      "example_spa": "Come todas las hojas (19912152)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Αʼ ‘oox-ej jum=pʼe cheʼ ke laʼaytiʼ u-leʼ aʼ cheʼ-ej, laʼaytiʼ u-jan-al aʼ tzimin-ooʼ-ej",
+      "example_spa": "El ramón es un palo, que ellos las hojas del palo es la comida de las mulas (19912256-58)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ leʼ-ej täkʼ-aʼan t-u-cheʼ-il",
+      "example_spa": "La hoja está pegada al palo (19927/2241)",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-leʼ aʼ juʼum-ej jil-aʼan tiʼij jum=pʼe ʼalaambʼrej",
+      "example_spa": "Las hojas del papel están ensartadas en un alambre (19927/234)",
+      "dialect": null
+    }
+  ],
+  "uuid": "2ca8095e-5724-45ab-874d-c578ddf84f54"
+}

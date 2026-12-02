@@ -1,0 +1,24 @@
+{
+  "entryWord": "ikʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "viento",
+  "definitionDialect": "Spanish",
+  "additional_text": "n6b (19932/232) cfr ixchäk-ʼikʼal, kʼojaʼanil pus-ikʼal, pus-ikʼal, siitʼ pus-ikʼal, tiim pus-ikʼal",
+  "examples": [
+    {
+      "example_maya": "Uy-ikʼ-al aʼ jaʼ-ej, kʼaʼam u-tal",
+      "example_spa": "El viento de la nube viene recio",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ ikʼ-al k-u-jum-ej jach siis",
+      "example_spa": "El viento que suena es muy frío",
+      "dialect": null
+    }
+  ],
+  "uuid": "b22210ec-4a21-466b-9882-ab8c8e6fe6d6"
+}

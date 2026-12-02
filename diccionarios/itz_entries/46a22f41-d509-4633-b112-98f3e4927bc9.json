@@ -1,0 +1,24 @@
+{
+  "entryWord": "pʼosol",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "inflarse, esponjarse",
+  "definitionDialect": "",
+  "additional_text": "vi (19927/284) cfr pʼosbʼaj, pʼoskʼaJal, pʼosoktal, pʼostal",
+  "examples": [
+    {
+      "example_maya": "Tan-u-pʼos-ol u-näkʼ",
+      "example_spa": "Se está esponjando su barriga",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-pʼos-ol u-pach aʼ winik-ej",
+      "example_spa": "Está abultando la espalda del hombre",
+      "dialect": null
+    }
+  ],
+  "uuid": "46a22f41-d509-4633-b112-98f3e4927bc9"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "laaminaj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "lámina",
+  "definitionDialect": "es",
+  "additional_text": "nla (19912376-77) (19912379-81)",
+  "examples": [
+    {
+      "example_maya": "Laʼ laaminaj-ej, jach chokoj",
+      "example_spa": "La lámina es muy caliente",
+      "dialect": null
+    },
+    {
+      "example_maya": "Peero(j) bʼe-jeʼ laʼ-ej, kaasiʼ laʼ naj-ooʼ-ej puuro(j) laaminaj u-tanaj aʼ mak-ooʼ",
+      "example_spa": "Pero ahora, casi, las casas, pura lámina es la casa de la gente",
+      "dialect": null
+    }
+  ],
+  "uuid": "2cfadc2b-c38f-49d8-a65a-590425da69b7"
+}

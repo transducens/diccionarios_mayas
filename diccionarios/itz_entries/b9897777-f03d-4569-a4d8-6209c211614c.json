@@ -1,0 +1,24 @@
+{
+  "entryWord": "ixchochok-ʼich",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "enamorada",
+  "definitionDialect": "es",
+  "additional_text": "cptnadj2ciib (adj & n1), cptadj rcs CHOK (2)",
+  "examples": [
+    {
+      "example_maya": "Ix-chʼup-ej jach ix-cho-chok=ʼich",
+      "example_spa": "La mujer es muy enamorada",
+      "dialect": null
+    },
+    {
+      "example_maya": "ix-cho-chok=ʼich chʼup",
+      "example_spa": "la mujer enamorada",
+      "dialect": null
+    }
+  ],
+  "uuid": "b9897777-f03d-4569-a4d8-6209c211614c"
+}

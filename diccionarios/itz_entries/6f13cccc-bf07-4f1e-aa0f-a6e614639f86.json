@@ -1,0 +1,19 @@
+{
+  "entryWord": "-luch (1b)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "jícara",
+  "definitionDialect": "Spanish",
+  "additional_text": "cln luch > luuch (op) También, jum=pʼeel luch jaʼ cfr -luuch (1), -luup (c); jun-luch",
+  "examples": [
+    {
+      "example_maya": "jun=luch jaʼ",
+      "example_spa": "una jícara de agua (19932/276)",
+      "dialect": null
+    }
+  ],
+  "uuid": "6f13cccc-bf07-4f1e-aa0f-a6e614639f86"
+}

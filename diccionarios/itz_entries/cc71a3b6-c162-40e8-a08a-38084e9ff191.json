@@ -1,0 +1,24 @@
+{
+  "entryWord": "chämachtal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "envejecerse (de hombre)",
+  "definitionDialect": "",
+  "additional_text": "vinco (19927/ 2275)",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej hach seeb chämach-aj-ij",
+      "example_spa": "El hombre muy pronto se envejeció",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik-ej tan-u-pʼus-uk-tal u-pach t-u-men tan-u-chämach-tal",
+      "example_spa": "Al hombre se le está jorobando la espalda, porque ya se está envejeciendo",
+      "dialect": null
+    }
+  ],
+  "uuid": "cc71a3b6-c162-40e8-a08a-38084e9ff191"
+}

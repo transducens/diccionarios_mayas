@@ -1,0 +1,29 @@
+{
+  "entryWord": "tʼaj (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "gota",
+  "definitionDialect": "Spanish",
+  "additional_text": "nva4 rz TÄJ (1) sin chʼaj (1b)",
+  "examples": [
+    {
+      "example_maya": "U-tʼaj aʼ jaʼ-ej tan-u-jol-ik aʼ tun-ich-ej",
+      "example_spa": "La gota de agua está haciendo hoyo en la piedra (19932/ 264d)",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-tʼaj aʼ jaʼ-ej, joʼm-ij u-lubʼ-ul",
+      "example_spa": "La gota de agua terminó de caer (19932/342)",
+      "dialect": null
+    },
+    {
+      "example_maya": "jum=pʼe tʼaj u-jaʼ-il kookoj",
+      "example_spa": "una gota de agua de coco (19933/423)",
+      "dialect": null
+    }
+  ],
+  "uuid": "99aa4a35-3c06-4a81-aad0-db9dd70530a9"
+}

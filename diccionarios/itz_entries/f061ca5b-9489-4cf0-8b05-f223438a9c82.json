@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzay-pachtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "andar siguiéndolo, perseguirlo",
+  "definitionDialect": "es",
+  "additional_text": "cptvt (ap & n1) (19932/1657) rcs TZÄY (1), PACH (1)",
+  "examples": [
+    {
+      "example_maya": "Im-paal-ej tan-u-tzay=pach-t-ik ix-Mariiyaj",
+      "example_spa": "Mi hijo anda siguiendo a María",
+      "dialect": null
+    }
+  ],
+  "uuid": "f061ca5b-9489-4cf0-8b05-f223438a9c82"
+}

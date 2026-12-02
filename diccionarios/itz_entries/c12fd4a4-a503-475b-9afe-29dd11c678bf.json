@@ -1,0 +1,19 @@
+{
+  "entryWord": "loʼil",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "maldad, desgracia, herida, daño",
+  "definitionDialect": "Spanish",
+  "additional_text": "n3d rz LOBʼ (1) cfr lobʼil (1a)",
+  "examples": [
+    {
+      "example_maya": "Uch-ij loʼ-il t-aj-Josej",
+      "example_spa": "Sucedió desgracia a José",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "c12fd4a4-a503-475b-9afe-29dd11c678bf"
+}

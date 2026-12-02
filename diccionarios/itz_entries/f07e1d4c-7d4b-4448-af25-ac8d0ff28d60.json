@@ -1,0 +1,39 @@
+{
+  "entryWord": "men",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "por",
+  "definitionDialect": "Español",
+  "additional_text": "(b) prep (19911873) (19803/192) (19805/3013) (19807/1933) Objeto de preposición tiene que ser sustantivo, no pronombre rz MEEN (1)",
+  "examples": [
+    {
+      "example_maya": "Men-bʼ-ij men aʼ winik-ej",
+      "example_spa": "Fue hecho por el hombre",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-takʼ-äl et-el aʼ kʼuch tzʼaj-aʼan men aʼ chämach-ej",
+      "example_spa": "Se pega con el hilo puesto por el señor",
+      "dialect": null
+    },
+    {
+      "example_maya": "Y-okʼ aʼ witz-ej, teʼ il-bʼ-ij aʼ bʼalum men aʼ winik-ej",
+      "example_spa": "Arriba del cerro, allí fue visto el tigre por el hombre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaʼax pʼek-il-(iʼij) aʼ chi-bʼ-ij men kan-ej?",
+      "example_spa": "¿Cuál de los perros fue moridido por la culebra?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ bʼalum k-u-kin-s-ik aj-koj-ej tzʼon-bʼ-ij men aʼ winik-ej",
+      "example_spa": "El tigre que mata al león fue tirado por el hombre",
+      "dialect": null
+    }
+  ],
+  "uuid": "f07e1d4c-7d4b-4448-af25-ac8d0ff28d60"
+}

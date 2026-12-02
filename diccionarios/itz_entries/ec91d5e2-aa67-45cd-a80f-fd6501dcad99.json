@@ -1,0 +1,19 @@
+{
+  "entryWord": "kweentojil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cuento de",
+  "definitionDialect": "Español",
+  "additional_text": "n3a (19921196-97)",
+  "examples": [
+    {
+      "example_maya": "Laʼaytiʼu-moʼnok, kweentoj-il, aʼbʼaʼax uch-ij, Tikal-ej",
+      "example_spa": "Ese es el pequeño cuento de lo que pasó en Tikal",
+      "dialect": null
+    }
+  ],
+  "uuid": "ec91d5e2-aa67-45cd-a80f-fd6501dcad99"
+}

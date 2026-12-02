@@ -1,0 +1,34 @@
+{
+  "entryWord": "-p",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pasivo sin agente",
+  "definitionDialect": "es",
+  "additional_text": "PAS2 (19927/2223) (19927/2819) (19932/292) (19927/2886)",
+  "examples": [
+    {
+      "example_maya": "Aʼ bʼaat sat-al-ej ich-il in-toʼon yan u-chik-p-aJ-al",
+      "example_spa": "La hacha perdida entre nosotros tiene que aparecer",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kʼaʼt-ij kaʼ paʼ-p-aJ-ak",
+      "example_spa": "Quiero que sea quebrado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ chuk-p-aJ-a-k u-kuch aʼ kamiyoon-ej",
+      "example_spa": "No se ha completado la carga del camión",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-xul-p-aJ-al aʼ meyaj t-aj-Jwan ej",
+      "example_spa": "Está terminándose el trabajo para Juan",
+      "dialect": null
+    }
+  ],
+  "uuid": "a224a80b-b206-48a6-88c5-79b9cba9cb16"
+}

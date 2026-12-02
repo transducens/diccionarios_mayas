@@ -1,0 +1,19 @@
+{
+  "entryWord": "kajsik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "comenzarse, principiarse",
+  "definitionDialect": "es",
+  "additional_text": "vr rz KAJ (2)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-kaj-s-ik u-baj aʼmeyaj-ej",
+      "example_spa": "Está principiándose el trabajo",
+      "dialect": "itz"
+    }
+  ],
+  "uuid": "0e76152d-9c77-449e-a2de-11a04b59e215"
+}

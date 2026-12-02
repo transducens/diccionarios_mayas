@@ -1,0 +1,19 @@
+{
+  "entryWord": "nak (2a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "topar",
+  "definitionDialect": "Español",
+  "additional_text": "ap cfr näk (1a)",
+  "examples": [
+    {
+      "example_maya": "Aʼ jaʼ-ej tan-u-nak t-aʼ kot-ej",
+      "example_spa": "El agua está topando al cerco",
+      "dialect": null
+    }
+  ],
+  "uuid": "c791caab-02bf-4140-8e95-31dd96b4db7b"
+}

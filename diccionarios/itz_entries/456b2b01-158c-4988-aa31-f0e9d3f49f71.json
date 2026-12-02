@@ -1,0 +1,24 @@
+{
+  "entryWord": "ʼol",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "nominal",
+  "definitionDialect": "general",
+  "additional_text": "(1b) NOM, POS nominal cfr -1 (2)",
+  "examples": [
+    {
+      "example_maya": "u-xotʼ-ol cheʼ",
+      "example_spa": "un pedazo de palo (19932/260b)",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-kon-bʼ-ol aʼ naj-ej",
+      "example_spa": "la venta de la casa (19932/813)",
+      "dialect": null
+    }
+  ],
+  "uuid": "456b2b01-158c-4988-aa31-f0e9d3f49f71"
+}

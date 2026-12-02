@@ -1,0 +1,24 @@
+{
+  "entryWord": "-luubʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "legua",
+  "definitionDialect": "Spanish",
+  "additional_text": "(1b) cln",
+  "examples": [
+    {
+      "example_maya": "T-u-xiʼma(l)-t-aj-ooʼ jun=luubʼ",
+      "example_spa": "Caminaron una legua (19911320)",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-xiʼma(l)-t-aj-00ʼ kaʼ=luubʼ, maʼ toj sas-ak",
+      "example_spa": "Anduvieron dos leguas, no había amanecido (19804/422)",
+      "dialect": null
+    }
+  ],
+  "uuid": "09848ed4-a6e9-459d-af60-cda86cf1cca9"
+}

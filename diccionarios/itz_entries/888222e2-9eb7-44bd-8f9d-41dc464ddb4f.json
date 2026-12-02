@@ -1,0 +1,24 @@
+{
+  "entryWord": "täktal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pegarse, unirse",
+  "definitionDialect": "es",
+  "additional_text": "vp rz TÄK (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-täk-tal aʼ winik t-aʼ päkʼ-ej",
+      "example_spa": "El hombre está pegándose a la pared",
+      "dialect": null
+    },
+    {
+      "example_maya": "Täk-l-aj-ij",
+      "example_spa": "Se pegó",
+      "dialect": null
+    }
+  ],
+  "uuid": "888222e2-9eb7-44bd-8f9d-41dc464ddb4f"
+}

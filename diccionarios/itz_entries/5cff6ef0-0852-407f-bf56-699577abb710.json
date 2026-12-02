@@ -1,0 +1,24 @@
+{
+  "entryWord": "waʼkuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pararlo, ponerlo de pie",
+  "definitionDialect": "",
+  "additional_text": "caus2",
+  "examples": [
+    {
+      "example_maya": "Tan-in-waʼ-kun-t-ik im-paal",
+      "example_spa": "Estoy poniendo de pie a mi hijo",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-meyaj-t-ik-ooʼ kaʼ=pʼe kʼin, t-u-waʼ-kun-t-ik-al-00ʼ u-moʼn-ok otoch-ooʼ",
+      "example_spa": "Trabajan dos días para parar sus pequeñas casas (19912282-83)",
+      "dialect": null
+    }
+  ],
+  "uuid": "5cff6ef0-0852-407f-bf56-699577abb710"
+}

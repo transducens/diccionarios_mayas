@@ -1,0 +1,34 @@
+{
+  "entryWord": "tamaal (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tamal",
+  "definitionDialect": "Español",
+  "additional_text": "n2bii (199123328-29) cfr ixtamaal",
+  "examples": [
+    {
+      "example_maya": "aʼ tamaal-ej",
+      "example_spa": "el tamal",
+      "dialect": null
+    },
+    {
+      "example_maya": "tamaal et-el bʼäkʼ",
+      "example_spa": "tamal con carne",
+      "dialect": null
+    },
+    {
+      "example_maya": "tamaal chen säkan",
+      "example_spa": "tamal sólo de masa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Teʼ, k-u-bʼel-s-äbʼ-äl uy-oʼoch bʼooyoj, u-tamaal",
+      "example_spa": "Allí le llevan su ración de bollo, su tamal",
+      "dialect": null
+    }
+  ],
+  "uuid": "0b681d5c-d91c-41e4-b3d8-3af6f31aa280"
+}

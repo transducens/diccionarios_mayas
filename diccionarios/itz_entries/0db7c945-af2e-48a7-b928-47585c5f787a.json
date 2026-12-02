@@ -1,0 +1,19 @@
+{
+  "entryWord": "niiktik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sacudirlo",
+  "definitionDialect": "",
+  "additional_text": "vt Vocal puede acortarse en formas con la base transitiva var niktik sin liiltik",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej nakʼ-ij t-u-cheʼ-il aʼ maangoj-ej i tan-u-niik-t-ik",
+      "example_spa": "El hombre subió en el palo de mango y está sacudiéndolo",
+      "dialect": null
+    }
+  ],
+  "uuid": "0db7c945-af2e-48a7-b928-47585c5f787a"
+}

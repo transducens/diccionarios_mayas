@@ -1,0 +1,19 @@
+{
+  "entryWord": "täkaʼbʼäl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mandarlo",
+  "definitionDialect": "es",
+  "additional_text": "pasl (19933/170) rz TÄKAʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Aʼ juʼum-ej täkaʼ-bʼ-ij i maʼ kʼoch-ij",
+      "example_spa": "La carta la mandaron y no llegó",
+      "dialect": null
+    }
+  ],
+  "uuid": "632d05d7-36d9-4bfe-8d6e-f47c96c65648"
+}

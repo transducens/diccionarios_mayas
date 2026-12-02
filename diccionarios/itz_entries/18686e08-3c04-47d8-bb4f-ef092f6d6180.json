@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼejiigaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "vejiga",
+  "definitionDialect": "",
+  "additional_text": "(la) nla",
+  "examples": [
+    {
+      "example_maya": "Aʼ bʼejiigaj-ej us-aʼan i kʼäx-aʼan t-aʼ cheʼ-ej",
+      "example_spa": "La vejiga está inflada y amarrada en el palo (19927/2323)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ paal-ej tan-u-pʼos-ik aʼ bʼejiigaj",
+      "example_spa": "El niño está inflando la bejiga (19927/285)",
+      "dialect": null
+    }
+  ],
+  "uuid": "18686e08-3c04-47d8-bb4f-ef092f6d6180"
+}

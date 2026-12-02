@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼawl",
+  "entryWordDialect": null,
+  "altEntryWord": "(la)",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "baúl",
+  "definitionDialect": "",
+  "additional_text": "nla",
+  "examples": [
+    {
+      "example_maya": "Yan nokʼ ich aʼ bʼawl-ej",
+      "example_spa": "Hay ropa dentro del baúl (19927/2284)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ nokʼ-ejkʼäl-aʼan ich aʼ bʼawl-ej",
+      "example_spa": "La ropa está encerrada adentro del baúl (19927/2285)",
+      "dialect": null
+    }
+  ],
+  "uuid": "e7e2c45a-60cc-4899-9fb7-47993295a8e3"
+}

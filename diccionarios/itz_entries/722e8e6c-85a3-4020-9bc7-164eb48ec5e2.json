@@ -1,0 +1,34 @@
+{
+  "entryWord": "tulik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "llenarlo, inundarlo",
+  "definitionDialect": "general",
+  "additional_text": "vtr (19911845) (1992194-95) rz TUL (1) cfr tulkintik",
+  "examples": [
+    {
+      "example_maya": "Aʼ jaʼ-ej t-u-tul-aj inw-otoch",
+      "example_spa": "El agua llenó mi casa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tul-uʼ maʼloʼ ʼaastaj kaʼ wek-ek!",
+      "example_spa": "¡Llenálo bien hasta que se riege!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼ t-u-tul-aj et-e(l) jaʼ",
+      "example_spa": "Entonces lo llenó con agua",
+      "dialect": null
+    },
+    {
+      "example_maya": "I nakʼ-ij aʼ noj-och winik-ej u-tul-uʼ u-kum",
+      "example_spa": "Y el señor subió a llenar su olla",
+      "dialect": null
+    }
+  ],
+  "uuid": "722e8e6c-85a3-4020-9bc7-164eb48ec5e2"
+}

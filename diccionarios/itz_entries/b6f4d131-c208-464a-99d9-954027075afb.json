@@ -1,0 +1,34 @@
+{
+  "entryWord": "paajtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "fingirlo, anunciarlo",
+  "definitionDialect": "",
+  "additional_text": "vt (199114107) (197910/2232) (19804/613) Vocal puede acortarse en formas con la base transitiva ʼpas2 var pajtik",
+  "examples": [
+    {
+      "example_maya": "Tan-a-pa(a)j-t-ik ke kʼoj-aʼan-ech",
+      "example_spa": "Estás fingiendo que estás enfermo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tech-ej chen tan-a-pa(a)j-tik a-kim-en-il",
+      "example_spa": "Tú, sólo estás haciéndote el muerto",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan im-pa(a)j-t-ik in-wen-el",
+      "example_spa": "Me tengo que fingir el sueño",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pa(a)j-t-ej a-kʼoj-aʼan-il",
+      "example_spa": "Finge que estás enfermo",
+      "dialect": null
+    }
+  ],
+  "uuid": "b6f4d131-c208-464a-99d9-954027075afb"
+}

@@ -1,0 +1,34 @@
+{
+  "entryWord": "jiiltik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "jalarlo",
+  "definitionDialect": "",
+  "additional_text": "vt Vocal puede acortarse en formas con la base transitiva rz JIIL (1) var jiltik cfr pipis-jiltik",
+  "examples": [
+    {
+      "example_maya": "Ji(i)l-t-een!",
+      "example_spa": "¡Jalame!",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-ji(i)l-t-aj ti luʼum",
+      "example_spa": "Lo jaló por el suelo (arrastró)",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-motz aʼ cheʼ-ej t-u-ji(i)l-t-aj et-e(l) tulakal u-mukʼ",
+      "example_spa": "la raíz del árbol lo jaló con toda su fuerza (19911084-85)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ji(i)l-t-ej aʼ chem-ej, bʼay tan-u-bʼel-ej",
+      "example_spa": "Jalá la canoa, parece que se está yendo (la canoa) (19807/ 748)",
+      "dialect": null
+    }
+  ],
+  "uuid": "a0dade5f-f3a4-4631-b676-61fdf712aa81"
+}

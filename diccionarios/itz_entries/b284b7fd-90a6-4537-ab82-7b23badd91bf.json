@@ -1,0 +1,29 @@
+{
+  "entryWord": "kuukʼ (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "retoñar, renacer",
+  "definitionDialect": "",
+  "additional_text": "vact1 (19932/1554) cfr ajkʼuukʼ, ixkʼuukʼ",
+  "examples": [
+    {
+      "example_maya": "Kuukʼ-n-aj-ij tuʼum-bʼen",
+      "example_spa": "Retoñó de nuevo",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-kaʼaj ti kuukʼ",
+      "example_spa": "Va a rotoñar",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-kuukʼ aʼ cheʼ-ej",
+      "example_spa": "Está retoñando el palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "b284b7fd-90a6-4537-ab82-7b23badd91bf"
+}

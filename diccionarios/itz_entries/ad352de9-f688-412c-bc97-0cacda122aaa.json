@@ -1,0 +1,34 @@
+{
+  "entryWord": "ʼox-",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tres",
+  "definitionDialect": "",
+  "additional_text": "(1a) num cfr ich ʼox-pʼeel kʼin, ʼoʼox-pʼeel, ʼoʼox-tuul, yan ʼox-pʼeel kʼin sin tres (1a)",
+  "examples": [
+    {
+      "example_maya": "‘Ox=tuul wa kän=pʼeel wakax",
+      "example_spa": "Tres o cuatro ganados",
+      "dialect": null
+    },
+    {
+      "example_maya": "li t-u-käx-t-aj ox=saap kʼuch",
+      "example_spa": "Y buscó tres brazadas de hilo (19911848)",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-men-t-ik mak kaʼ=pʼe ʼakʼaʼ, oo, ox=pʼe ʼakʼäʼ ke yan-u-wen-el mak ti bʼej",
+      "example_spa": "Hace uno dos noches o tres noches tiene que dormir uno en el camino (19912260-63)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kim-i-ten ox=tuul kʼeʼkʼen",
+      "example_spa": "Se me murieron tres de mis coches (19803/14a)",
+      "dialect": null
+    }
+  ],
+  "uuid": "ad352de9-f688-412c-bc97-0cacda122aaa"
+}

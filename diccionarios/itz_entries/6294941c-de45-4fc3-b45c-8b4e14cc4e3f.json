@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼechik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cantearlo, torcerlo (ej, palo)",
+  "definitionDialect": "general",
+  "additional_text": "vtr cfr kʼechekkuntik, kʼechkuntik, kechkʼesik",
+  "examples": [
+    {
+      "example_maya": "Tan-in-kʼech-ik aʼ cheʼ-ej",
+      "example_spa": "Estoy torciendo el palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "6294941c-de45-4fc3-b45c-8b4e14cc4e3f"
+}

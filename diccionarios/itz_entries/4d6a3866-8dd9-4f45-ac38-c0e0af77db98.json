@@ -1,0 +1,29 @@
+{
+  "entryWord": "ki- (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "nosotros",
+  "definitionDialect": "",
+  "additional_text": "1PLA Forma preconsonantal Sujeto transitivo en todos estatus, sujeto intransitivo en estatus incompletivo cfr kiw- (a), -oʼon, ti- (1)",
+  "examples": [
+    {
+      "example_maya": "pat-al ki-jokʼ-s-ik",
+      "example_spa": "podemos sacarlo (1991121)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ cheʼ jeʼ-laʼ maʼ tan-ki-bʼel ki-käx-äʼ t-u-men jach k-u-kach-k-aJ-al",
+      "example_spa": "Este palo no lo vamos a amarrar porque mucho se quiebra (19927/2627)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chen (u-)xibʼal ki-ta-s-ik",
+      "example_spa": "Sólo machos (de pescado) traemos (19932/226)",
+      "dialect": null
+    }
+  ],
+  "uuid": "4d6a3866-8dd9-4f45-ac38-c0e0af77db98"
+}

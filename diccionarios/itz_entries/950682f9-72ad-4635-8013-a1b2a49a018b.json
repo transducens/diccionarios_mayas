@@ -1,0 +1,19 @@
+{
+  "entryWord": "permiisoj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "permiso",
+  "definitionDialect": "",
+  "additional_text": "nla (1a) (19922190-91)",
+  "examples": [
+    {
+      "example_maya": "laʼaytiʼ t-u-kʼat-aj ten kaʼ=pʼe mes, permiisoj tiʼaʼ(al) kaʼ pat-ak in-tal-el waʼyej",
+      "example_spa": "él me pidió dos meses de permiso para que yo pueda venir aquí",
+      "dialect": null
+    }
+  ],
+  "uuid": "950682f9-72ad-4635-8013-a1b2a49a018b"
+}

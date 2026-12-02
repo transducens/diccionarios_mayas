@@ -1,0 +1,29 @@
+{
+  "entryWord": "-tzil (1)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "honorífico (de un grupo)",
+  "definitionDialect": "Spanish",
+  "additional_text": "HON Ocurre con hermano mayor (sukuʼun) y hermano menor (itzʼin) cfr -intzil",
+  "examples": [
+    {
+      "example_maya": "in-sukuʼun-tzil",
+      "example_spa": "mi hermano mayor",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Max ich-il-eʼex sukuʼun-tzil?",
+      "example_spa": "¿Quién entre ustedes es el hermano mayor?",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Kaʼ tiʼ xäk-l-aj-ij aʼ itzʼin-tzil-ej",
+      "example_spa": "Entonces se agachó el hermanito (199113103)",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "6bc53b47-e5aa-4d4d-9987-500331f229e7"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "säk-niʼis",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "saknis (lit, tierra blanca)",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptn2aii (adj & X) cfr ajsäk-niʼis",
+  "examples": [
+    {
+      "example_maya": "Puro säk=niʼis aʼ luʼum-ej",
+      "example_spa": "Puro saknis es la tierra",
+      "dialect": null
+    }
+  ],
+  "uuid": "46549075-ee6d-4274-b41b-98ee732dfb57"
+}

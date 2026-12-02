@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼik paartej tiʼij",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "dar parte a las autoridades, poner la demanda a las autoridades",
+  "definitionDialect": "Spanish",
+  "additional_text": "frvt (vtr n1 proOI) rcs TZʼAJ (1) cfr tiʼij (1c), tzʼik (2)",
+  "examples": [
+    {
+      "example_maya": "Tan-in-tzʼik tech paartej Yan jun=tuul käl-aʼan tan-u-kʼeʼy-ik-en",
+      "example_spa": "Te estoy dando parte Hay un borracho que está insultándome",
+      "dialect": null
+    }
+  ],
+  "uuid": "33bf2189-ffc5-442f-b3d4-7cb9fd16a424"
+}

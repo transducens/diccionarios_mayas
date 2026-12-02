@@ -1,0 +1,19 @@
+{
+  "entryWord": "chiʼchiʼbʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "molestar, molestarse",
+  "definitionDialect": "es",
+  "additional_text": "vaf rz CHIʼ (4) cfr ajchiʼchiʼbʼaj",
+  "examples": [
+    {
+      "example_maya": "Jach tan-a-chiʼ-chiʼ-bʼaj",
+      "example_spa": "Estás molestando mucho",
+      "dialect": null
+    }
+  ],
+  "uuid": "694f8fa5-207b-44fd-b715-308197966513"
+}

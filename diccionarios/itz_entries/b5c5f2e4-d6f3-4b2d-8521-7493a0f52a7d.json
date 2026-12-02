@@ -1,0 +1,19 @@
+{
+  "entryWord": "konbʼol (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "venta",
+  "definitionDialect": "es",
+  "additional_text": "nvi cfr konol (b)",
+  "examples": [
+    {
+      "example_maya": "u-kon-bʼ-ol aʼ naj-ej",
+      "example_spa": "la venta de la casa",
+      "dialect": "(1993.2/8.13)"
+    }
+  ],
+  "uuid": "b5c5f2e4-d6f3-4b2d-8521-7493a0f52a7d"
+}

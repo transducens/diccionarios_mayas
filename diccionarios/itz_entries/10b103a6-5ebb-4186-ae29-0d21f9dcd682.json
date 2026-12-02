@@ -1,0 +1,34 @@
+{
+  "entryWord": "bʼaakʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "vuelta, círculo",
+  "definitionDialect": "",
+  "additional_text": "(1a) nval cfr tubʼaakʼ",
+  "examples": [
+    {
+      "example_maya": "Tan-u-xiʼmal t-u-bʼaakʼ aʼ riiyoj",
+      "example_spa": "Está caminando por toda la orilla del río",
+      "dialect": null
+    },
+    {
+      "example_maya": "tulakal, t-u-bʼaakʼ aʼ kol-ej,",
+      "example_spa": "por toda la vuelta de la milpa (1991210)",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼ kap-een in-tichʼ=kʼakʼ-t-ej tulakal u-bʼaakʼ",
+      "example_spa": "entonces comencé a alumbrar toda la vuelta (1991214)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Joʼm-ij in-laj=man t-u-bʼaakʼ tulakal aʼ kol-ej",
+      "example_spa": "Terminé de andar por toda la orilla de la milpa (1991242)",
+      "dialect": null
+    }
+  ],
+  "uuid": "10b103a6-5ebb-4186-ae29-0d21f9dcd682"
+}

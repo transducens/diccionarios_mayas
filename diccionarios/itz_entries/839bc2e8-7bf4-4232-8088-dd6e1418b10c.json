@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼälik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "desaparecerse, esconderse",
+  "definitionDialect": "general",
+  "additional_text": "vr",
+  "examples": [
+    {
+      "example_maya": "Aj-waay-ej tan-u-bʼäl-ik u-bʼaj",
+      "example_spa": "El brujo se está desapareciendo",
+      "dialect": null
+    }
+  ],
+  "uuid": "839bc2e8-7bf4-4232-8088-dd6e1418b10c"
+}

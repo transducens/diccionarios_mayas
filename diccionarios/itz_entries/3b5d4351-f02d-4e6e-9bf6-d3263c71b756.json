@@ -1,0 +1,24 @@
+{
+  "entryWord": "tʼän-bʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "llamarse, hablarse",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptap (ap & REFL)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tʼän-bʼaj-ooʼ",
+      "example_spa": "Están llamándose, hablándose",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-tʼän-bʼaj ich-il-ooʼ",
+      "example_spa": "Están hablándose entre ellos (19926/184)",
+      "dialect": null
+    }
+  ],
+  "uuid": "3b5d4351-f02d-4e6e-9bf6-d3263c71b756"
+}

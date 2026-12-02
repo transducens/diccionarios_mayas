@@ -1,0 +1,19 @@
+{
+  "entryWord": "-etak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "adjetivo",
+  "definitionDialect": "Spanish",
+  "additional_text": "ADJ (adj3) -Vtak suf Deriva adjetivos de bases celeritivas",
+  "examples": [
+    {
+      "example_maya": "Aʼ sogiiyaj-ej letzʼ-kʼ-etak u-tun-ich-il",
+      "example_spa": "La soguía está bien brillosa su piedra (19927/2326)",
+      "dialect": null
+    }
+  ],
+  "uuid": "d767a363-eec1-4fed-ad61-be3fefed2671"
+}

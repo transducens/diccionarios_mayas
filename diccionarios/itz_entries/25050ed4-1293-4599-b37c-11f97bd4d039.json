@@ -1,0 +1,34 @@
+{
+  "entryWord": "kʼaʼamtal",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "arreciarse (ej, lluvia o aire)",
+  "definitionDialect": "Spanish",
+  "additional_text": "vinco",
+  "examples": [
+    {
+      "example_maya": "Jolej-ij man-ij ikʼ, kʼaʼam-aj-ij aʼ ik-ej",
+      "example_spa": "Ayer pasó viento, arreció el viento (19912414-15)",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Kaʼam-aj-ij aʼ jaʼ-ej kaʼam-aj-ij aʼ ik-ej kaʼ kʼoch-een sam-ij jatzʼ=ka-ej",
+      "example_spa": "Se arreció el agua, se arreció el viento cuando llegué hoy en la mañana (19912417-19)",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "jach k-u-kaam-tal aʼ ikʼ-ej",
+      "example_spa": "mucho arrecia el viento (19912439)",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Koʼox ki-pak-t-ej kaʼ kʼaʼam-ak aʼ ik-ej i ki-bʼel",
+      "example_spa": "Vamos a esperar que arrecie el viento y nos vamos (19932/486)",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "25050ed4-1293-4599-b37c-11f97bd4d039"
+}

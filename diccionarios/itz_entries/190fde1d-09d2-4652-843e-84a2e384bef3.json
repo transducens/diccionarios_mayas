@@ -1,0 +1,39 @@
+{
+  "entryWord": "jetuʼuxakej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "dondequiera",
+  "definitionDialect": "",
+  "additional_text": "pro -ej (2b) puede aparecer al fin de la frase: je-tuʼux-ak -ej rcs JEʼ- (1), TUUX (1) cfr -ej (2b)",
+  "examples": [
+    {
+      "example_maya": "T-u-men maʼ je-tuux-ak pat-al u-päk-ik mak aʼ ixiim-ej",
+      "example_spa": "Porque no en cualquier lugar puede uno sembrar maíz (19912022)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼa-je-laʼ tan aʼja-ej je-tuʼux-ak, yan jan-al",
+      "example_spa": "Ahora que está lloviendo dondequiera hay comida (199124220-21)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Je-tuʼux-ak-ej k-uy-ok-ol",
+      "example_spa": "A dondequiera entra (199124248)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼay=ʼooraj-ej je-tuʼux-ak-ej jach yaabʼ mak",
+      "example_spa": "Ahora, a dondequiera hay mucha gente (199124460)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Je-tuux-ak a-kat-ij-ej",
+      "example_spa": "Adonde quieras",
+      "dialect": null
+    }
+  ],
+  "uuid": "190fde1d-09d2-4652-843e-84a2e384bef3"
+}

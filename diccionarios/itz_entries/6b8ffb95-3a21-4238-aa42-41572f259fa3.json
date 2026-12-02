@@ -1,0 +1,19 @@
+{
+  "entryWord": "Saantaj ʼEleenaj",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Santa Elena",
+  "definitionDialect": "Spanish",
+  "additional_text": "(la) np Vea mapa",
+  "examples": [
+    {
+      "example_maya": "Kaʼ kʼoch-ol Sa(a)nta(j) ʼEleenaj-ej",
+      "example_spa": "Cuando llegues a Santa Elena (19927/139)",
+      "dialect": null
+    }
+  ],
+  "uuid": "6b8ffb95-3a21-4238-aa42-41572f259fa3"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "xojil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "picadura, agujeros",
+  "definitionDialect": "es",
+  "additional_text": "n3b, n3d sin jol-xuxil",
+  "examples": [
+    {
+      "example_maya": "Aʼ cheʼ-ej maʼ kiʼ, yan u-xoj-il",
+      "example_spa": "La madera no sirve, tiene agujeros",
+      "dialect": null
+    }
+  ],
+  "uuid": "3debfff1-22cc-4b41-8435-15fb2af14f6c"
+}

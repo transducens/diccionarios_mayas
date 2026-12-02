@@ -1,0 +1,19 @@
+{
+  "entryWord": "jum-paay",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "separado, solo, aparte",
+  "definitionDialect": "",
+  "additional_text": "cptadj, cptadv (Num & X) rcs JUN- (1), -PAAY (1)",
+  "examples": [
+    {
+      "example_maya": "Im-paal-ej k-u-man jum=paay t-aj-Josej",
+      "example_spa": "Mi hijo anda separado de José",
+      "dialect": null
+    }
+  ],
+  "uuid": "8699b842-97b8-4a40-a0eb-cf4238813ce9"
+}

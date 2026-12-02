@@ -1,0 +1,29 @@
+{
+  "entryWord": "kʼajsik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "recordarlo, acordarlo",
+  "definitionDialect": "es",
+  "additional_text": "(199123203-06) (199123216-18) kaj-s-ik > kʼasik (op) rz KAJ (1) var kʼasik",
+  "examples": [
+    {
+      "example_maya": "Tan-in-kʼa(j)-s-ik-ech",
+      "example_spa": "Me acuerdo de ti",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pwes jeʼ-loʼ jach uch-ij i tak ba-la-ej, k-u-kʼa(j)-s-ik aʼ mak-ooʼ, u-bʼet-ik-00ʼ",
+      "example_spa": "Pues eso es muy de antes, y hasta ahora, se recuerda la gente, lo hacen",
+      "dialect": null
+    },
+    {
+      "example_maya": "Peero(j), komo aʼ mak t-u-chaʼan-t-aj-ej t-(u)y-il-aj-ej k-u-kaj-s-ik",
+      "example_spa": "Pero, como la gente que lo miraron, lo vieron, lo recuerdan",
+      "dialect": null
+    }
+  ],
+  "uuid": "3b2416d1-47ba-4a85-b109-42b93ad8654f"
+}

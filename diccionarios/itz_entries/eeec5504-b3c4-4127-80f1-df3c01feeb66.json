@@ -1,0 +1,24 @@
+{
+  "entryWord": "xaʼxaakʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "revuelto, desordenado",
+  "definitionDialect": "es",
+  "additional_text": "adj4f No tiene sentido, de intensidad media rz XAAKʼ (1) cfr xaʼxakʼtik, xaʼxaakʼkij, xaakʼ (1d); ajxaʼxaakʼ-pol, ixxaʼxaakʼ-pol, xa xaakʼ-pol",
+  "examples": [
+    {
+      "example_maya": "U-tuk-ul inw-ätan ij in-tiʼ-aʼal-ej jach xaʼ-xaakʼ",
+      "example_spa": "Los pensamientos de mi esposa y los míos están muy revueltos, no caminan de acuerdo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ix-chʼup-ej chik-aʼan ke sakan t-u-men k-u-man aʼ kʼin-ej et-el u-pol xaʼ-xaakʼ",
+      "example_spa": "La mujer se mira que es haragana porque pasa el día con el pelo alborotado",
+      "dialect": null
+    }
+  ],
+  "uuid": "eeec5504-b3c4-4127-80f1-df3c01feeb66"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "-äl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "nominal",
+  "definitionDialect": "Español",
+  "additional_text": "(2) NOM/INTR (nva2) Variante inacentuado de -al (3b), sufijo derivacional de nua2b cfr -al (3b)",
+  "examples": [
+    {
+      "example_maya": "aj-kʼän ʼayim, aj-jan-ä(l)=mak",
+      "example_spa": "el cocodrilo amarillo, el comelón de gente (1992110-11)",
+      "dialect": null
+    }
+  ],
+  "uuid": "60a25540-47c4-4eee-9624-c487fd637f7d"
+}

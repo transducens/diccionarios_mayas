@@ -1,0 +1,39 @@
+{
+  "entryWord": "yachʼäl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aplastarse, arrugarse, disolverse",
+  "definitionDialect": "",
+  "additional_text": "vi rz YACHʼ (1) cfr yachʼkʼaJal, yächʼbʼaj, yaachʼtal sin achʼäl",
+  "examples": [
+    {
+      "example_maya": "Tan-u-yachʼ-äl",
+      "example_spa": "Se está aplastando, arrugando",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yachʼ-i(j) ten",
+      "example_spa": "Se me aplastó",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kʼaʼt-ij kaʼ yachʼ-äk",
+      "example_spa": "Quiero que se aplaste",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-yachʼ-äl in-juʼum-ej, in-nokʼ-ej",
+      "example_spa": "Está arrugándose mi papel, mi ropa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yachʼ-ij in-juʼum-ej",
+      "example_spa": "Se arrugó mi papel",
+      "dialect": null
+    }
+  ],
+  "uuid": "2436f791-5e36-4aa5-b689-ff99346c7516"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "meyajtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "trabajarlo",
+  "definitionDialect": "",
+  "additional_text": "vt",
+  "examples": [
+    {
+      "example_maya": "In-kaʼaj in-meyaj-t-ej aʼ mes jeʼ-laʼ t-u-men u-mes-i(l) jaʼ, jach maʼloʼ",
+      "example_spa": "Voy a trabajar este mes porque el mes de lluvia es muy bueno",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-meyaj-t-ik tzimin",
+      "example_spa": "Trabaja bestias (es arriero)",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kaʼaj in-meyaj-t-ej in-luʼum t-aʼ mes jeʼ-laʼ",
+      "example_spa": "Voy a trabajar mi tierra en este mes",
+      "dialect": null
+    }
+  ],
+  "uuid": "bff0959d-0791-4ffe-badb-443463408a6f"
+}

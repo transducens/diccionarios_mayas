@@ -1,0 +1,29 @@
+{
+  "entryWord": "täkik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "conectarlo, apoyarlo, ponerlo junto, hacerle contacto, chocarlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr rz TÄK (1) cfr takkʼesik, täkkuntik",
+  "examples": [
+    {
+      "example_maya": "Tan-in-täk-ik in-ʼalaambʼrej",
+      "example_spa": "Estoy conectando mi alambre",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kaʼaj in-täk-äʼ in-ʼalaambʼrej y-okʼ u-yan-tal kʼaakʼ ich inw-otoch",
+      "example_spa": "Voy a conectar mi alambre para que halla luz entre mi casa",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-täk-aj in-kuch t-aʼ cheʼ-ej",
+      "example_spa": "Apoyé mi carga en el palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "62dbaa9a-e9d2-486a-ac32-38a017c92c06"
+}

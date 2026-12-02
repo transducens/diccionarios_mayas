@@ -1,0 +1,19 @@
+{
+  "entryWord": "kiintik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hacerlo sabroso",
+  "definitionDialect": "",
+  "additional_text": "vt2 rz KIʼ (1) cfr kikuntik, kitesik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-kiʼ-in-t-ik aʼ jan-al-ej",
+      "example_spa": "Está haciendo sabrosa la comida",
+      "dialect": null
+    }
+  ],
+  "uuid": "ecea21bd-2111-4ab2-a612-3813cc789635"
+}

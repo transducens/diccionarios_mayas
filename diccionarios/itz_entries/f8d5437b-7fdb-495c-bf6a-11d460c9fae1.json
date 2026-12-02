@@ -1,0 +1,24 @@
+{
+  "entryWord": "mäkik uchiʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "callarse",
+  "definitionDialect": "",
+  "additional_text": "frvt (vtr & n1b) rcs MÄK (1), CHIʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Mäk-äʼ a-chiʼ!",
+      "example_spa": "¡Cállate la boca! ¡Cierra tu boca!",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-mäk-aj u-chiʼ",
+      "example_spa": "Se cerró su boca, quedó callado",
+      "dialect": null
+    }
+  ],
+  "uuid": "f8d5437b-7fdb-495c-bf6a-11d460c9fae1"
+}

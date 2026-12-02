@@ -1,0 +1,24 @@
+{
+  "entryWord": "muʼmuchʼkij",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "amontonado, chiboludo",
+  "definitionDialect": "",
+  "additional_text": "adj2 (19927/2652) (19927/2653) rz MUUCHʼ (1) cfr muʼmuuchʼkij",
+  "examples": [
+    {
+      "example_maya": "Muʼ-mu(u)chʼ-kij aʼ sus-ooʼ muchʼ-aʼan-ej",
+      "example_spa": "Están juntos los montones de arena",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-muuchʼ-al aʼ sus-ej muʼ-mu(u)chʼ-kij",
+      "example_spa": "Los montones de arena están juntos",
+      "dialect": null
+    }
+  ],
+  "uuid": "e6223054-d9e9-4d2e-9468-6918936cc1a2"
+}

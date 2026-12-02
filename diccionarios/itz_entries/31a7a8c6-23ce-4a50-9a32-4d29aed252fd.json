@@ -1,0 +1,19 @@
+{
+  "entryWord": "pikit-kʼäʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mecer los brazos",
+  "definitionDialect": "general",
+  "additional_text": "cptvact (vact & nla) (19932/1664) rz PIIK (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-bʼel tan-u-pikit=kʼäʼ",
+      "example_spa": "Va meciendo los brazos (sin llevar nada)",
+      "dialect": null
+    }
+  ],
+  "uuid": "31a7a8c6-23ce-4a50-9a32-4d29aed252fd"
+}

@@ -1,0 +1,39 @@
+{
+  "entryWord": "mächik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "agarrarlo, tocarlo, capearlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr (1991238) (1991520) (19911062-64) (1992162-63) cfr pʼipʼis-mächtik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-mäch-ik y-okʼ uy-ok-l-ik",
+      "example_spa": "Está agarrándolo para robarlo",
+      "dialect": null
+    },
+    {
+      "example_maya": "I maʼ pat-aj-ij in-mäch-ik",
+      "example_spa": "Y no pude agarrarlo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kil u-mäch-ik mak aʼ bʼej-ej",
+      "example_spa": "Cuando agarra uno el camino",
+      "dialect": null
+    },
+    {
+      "example_maya": "yan jum=pʼeel u-motz u-mäch-m-aj t-u-chun",
+      "example_spa": "(el palo) tiene una raíz que lo agarra en el tronco",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ pat-al-aj-ij u-jokʼ-s-ik-ooʼ t-u-men aʼ ʼayim-ej u-mäch-m-aj maʼloʼ",
+      "example_spa": "No pudieron sacarlo porque el lagarto lo tenía bien agarrado",
+      "dialect": null
+    }
+  ],
+  "uuid": "47821c7d-0e21-4c53-b4fb-d1a943636ec5"
+}

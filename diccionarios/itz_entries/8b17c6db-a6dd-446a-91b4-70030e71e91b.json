@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼäpik (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "amontonarlo, apilarlo, estibarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr sin tusik",
+  "examples": [
+    {
+      "example_maya": "Tzʼäp-äʼ aʼ cheʼ-ej",
+      "example_spa": "¡Apila los palos!",
+      "dialect": null
+    }
+  ],
+  "uuid": "8b17c6db-a6dd-446a-91b4-70030e71e91b"
+}

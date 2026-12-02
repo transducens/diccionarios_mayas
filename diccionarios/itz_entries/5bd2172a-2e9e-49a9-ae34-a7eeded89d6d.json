@@ -1,0 +1,19 @@
+{
+  "entryWord": "pʼuy-chʼäktik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cortarlo en pedazos, picotearlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptvt (T & T) rz CHʼÄK (1) cfr pʼupʼuy-chʼäktik, pʼuy-pʼuy-chʼäktik",
+  "examples": [
+    {
+      "example_maya": "T-u-pʼuy-chʼäk-t-aj aʼ pok=cheʼ-ej",
+      "example_spa": "Picoteó las yerbas en pedacitos",
+      "dialect": null
+    }
+  ],
+  "uuid": "5bd2172a-2e9e-49a9-ae34-a7eeded89d6d"
+}

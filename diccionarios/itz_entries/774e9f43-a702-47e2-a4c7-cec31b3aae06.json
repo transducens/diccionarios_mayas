@@ -1,0 +1,19 @@
+{
+  "entryWord": "jun-tul-kʼoochtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "subirlo sobre el hombro",
+  "definitionDialect": "es",
+  "additional_text": "cptvt (Num & adj & N) rz KOOCH (1) cfr tul-kʼoochtik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-jun=tul=kʼooch-t-ik aʼsiʼ-ej",
+      "example_spa": "Está subiéndolo sobre su hombro la leña",
+      "dialect": null
+    }
+  ],
+  "uuid": "774e9f43-a702-47e2-a4c7-cec31b3aae06"
+}

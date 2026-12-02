@@ -1,0 +1,24 @@
+{
+  "entryWord": "jobʼon (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hueco",
+  "definitionDialect": "",
+  "additional_text": "nla cfr jobʼonil (a), jobʼonil (b)",
+  "examples": [
+    {
+      "example_maya": "K-u-chaʼan-t-ik-ooʼ kan-al tuʼux k-uy-il-ik-ooʼk-u-jokʼ-ol u-yum-il aʼ kabʼt-u-jobʼon aʼ cheʼ-ej",
+      "example_spa": "Ven arriba, donde ven salir las abejas del hueco del palo (199123241-44)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ cheʼ-ej noj-och u-jobʼon(-il)",
+      "example_spa": "El palo tiene grande su hueco",
+      "dialect": null
+    }
+  ],
+  "uuid": "0e5d2934-4a58-4066-9ff6-8b8ca849184c"
+}

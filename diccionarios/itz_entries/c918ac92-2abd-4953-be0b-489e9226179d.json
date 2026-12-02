@@ -1,0 +1,19 @@
+{
+  "entryWord": "xul (1a)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "terminar",
+  "definitionDialect": "Spanish",
+  "additional_text": "ap cfr ajxul, ixxul, xuul",
+  "examples": [
+    {
+      "example_maya": "Tan-u-xul aʼ bʼej-ej",
+      "example_spa": "Se está terminando el camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "c918ac92-2abd-4953-be0b-489e9226179d"
+}

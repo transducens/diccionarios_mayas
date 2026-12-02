@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼälik bʼoton",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "abotonarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "frvt (vtr & n1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-käl-ik u-bʼoton",
+      "example_spa": "Está abotonándolo",
+      "dialect": null
+    }
+  ],
+  "uuid": "76250730-8334-4573-baa3-73952fa5abed"
+}

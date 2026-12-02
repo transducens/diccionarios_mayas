@@ -1,0 +1,29 @@
+{
+  "entryWord": "xoobʼ (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "silbar, silbar para llamar",
+  "definitionDialect": "Español",
+  "additional_text": "vact cfr xuxuubʼ (1b), ajxoobʼ, ixxoobʼ",
+  "examples": [
+    {
+      "example_maya": "Aʼ keej-ej bʼin-ij tan-u-xoobʼ",
+      "example_spa": "El venado se fue silbando (19927/1213d)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-xoobʼ tzimin=cheʼ",
+      "example_spa": "Está silbando un danto (19932/ 2101)",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-kaʼa(j) ti xoobʼ",
+      "example_spa": "Va a silbar (19932/312)",
+      "dialect": null
+    }
+  ],
+  "uuid": "4a76df05-7604-4168-8ac7-a1a2d227694a"
+}

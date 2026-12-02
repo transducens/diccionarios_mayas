@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼaak (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cuerda, mecate, tarea",
+  "definitionDialect": "Spanish",
+  "additional_text": "nla 25 varas cuadradas sin mekaatej (1b)",
+  "examples": [
+    {
+      "example_maya": "u-tzʼaak luʼum aj-Josej-ej",
+      "example_spa": "la cuerda de tierra de José (19932/2c)",
+      "dialect": null
+    }
+  ],
+  "uuid": "3cb2daa4-35b3-41d6-b8b0-06c69b234598"
+}

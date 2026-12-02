@@ -1,0 +1,24 @@
+{
+  "entryWord": "chiʼchiʼnaktal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "molestarse",
+  "definitionDialect": "es",
+  "additional_text": "vinco rz CHIʼ (4)",
+  "examples": [
+    {
+      "example_maya": "Tan-in-chiʼ-chiʼ-nak-tal",
+      "example_spa": "Me estoy molestando",
+      "dialect": null
+    },
+    {
+      "example_maya": "chiʼchiʼ-nak-aj-ij",
+      "example_spa": "se molestó",
+      "dialect": null
+    }
+  ],
+  "uuid": "beb03ea0-eb64-4a33-b61f-9b4b0e9a8c60"
+}

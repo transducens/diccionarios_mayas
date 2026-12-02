@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼakʼas-tʼänaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mal hablado",
+  "definitionDialect": "es",
+  "additional_text": "part1 rcs KʼAS (1), ΤÄΝ (1)",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej ka-kʼas=tän-aʼan men ix-chʼup-ej",
+      "example_spa": "El hombre está malhablado por la mujer",
+      "dialect": null
+    }
+  ],
+  "uuid": "94eed7e4-239f-4e82-bade-7eb69242be0c"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "näykʼaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "agacharse, cantearse de lado",
+  "definitionDialect": "es",
+  "additional_text": "vi (celer) cfr naykʼaJal",
+  "examples": [
+    {
+      "example_maya": "Aʼ naj-ej tan-u-näy-k-aJ-al",
+      "example_spa": "La casa está agachándose (19926/119c)",
+      "dialect": null
+    }
+  ],
+  "uuid": "e918a3e0-8869-45f1-8c95-b75a288d16d4"
+}

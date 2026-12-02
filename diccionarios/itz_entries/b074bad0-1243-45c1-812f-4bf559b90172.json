@@ -1,0 +1,24 @@
+{
+  "entryWord": "supʼ (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tupido",
+  "definitionDialect": "",
+  "additional_text": "radj cfr suʼsupʼ; supʼ-supʼ",
+  "examples": [
+    {
+      "example_maya": "Jach supʼ aʼ bʼej-ej",
+      "example_spa": "Está muy tupido el camino",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tulakal aʼ kʼaax tuʼux mas supʼ-ej",
+      "example_spa": "Por todo el monte donde está más tupido (1991234)",
+      "dialect": null
+    }
+  ],
+  "uuid": "b074bad0-1243-45c1-812f-4bf559b90172"
+}

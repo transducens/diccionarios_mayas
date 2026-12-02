@@ -1,0 +1,19 @@
+{
+  "entryWord": "seeys",
+  "entryWordDialect": "itza",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "seis",
+  "definitionDialect": "es",
+  "additional_text": "(1a) num cfr las-seeys sin waak- (1a)",
+  "examples": [
+    {
+      "example_maya": "Aʼ meyaj jeʼ-laʼ-ej, k-u-xan-tal seeys aastaj siiyetej mes u-kʼäl-m-aj u-bʼaj aʼ winik-ooʼ ich kʼaax-ej",
+      "example_spa": "El trabajo este, dilata seis hasta siete meses Los hombres se meten en la montaña",
+      "dialect": null
+    }
+  ],
+  "uuid": "ab02ea53-f2e3-4d01-8cf5-eeb6228b0536"
+}

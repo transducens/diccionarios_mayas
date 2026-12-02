@@ -1,0 +1,19 @@
+{
+  "entryWord": "kuchiiyoj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cuchillo",
+  "definitionDialect": "Spanish",
+  "additional_text": "nla (19932/917)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-xoʼ-xoʼotʼ-ik aʼ meesaj-ej et-el kuchiiyoj",
+      "example_spa": "Está haciendo cortaditas a la mesa con el cuchillo",
+      "dialect": null
+    }
+  ],
+  "uuid": "0e5c7811-f575-4743-b54e-4ccfa17dd5ca"
+}

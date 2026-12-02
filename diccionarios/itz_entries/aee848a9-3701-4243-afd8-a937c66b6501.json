@@ -1,0 +1,24 @@
+{
+  "entryWord": "loxpajal",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pegarse",
+  "definitionDialect": "Spanish",
+  "additional_text": "pas2",
+  "examples": [
+    {
+      "example_maya": "Pat-al u-lox-p-aJ-al",
+      "example_spa": "Puede pegarse",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Lox-p-aj-ij",
+      "example_spa": "Fue pegado",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "aee848a9-3701-4243-afd8-a937c66b6501"
+}

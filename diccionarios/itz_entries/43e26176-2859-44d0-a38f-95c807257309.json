@@ -1,0 +1,24 @@
+{
+  "entryWord": "jäyäk",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "extendido, cuadrado, plano",
+  "definitionDialect": "es",
+  "additional_text": "adj1b sin ket (1b)",
+  "examples": [
+    {
+      "example_maya": "T-im-pis-aj tuʼux k-im-bʼel im-bʼet-ej inw-otoch i pʼat-ij jäy-äk",
+      "example_spa": "Medí donde voy a hacer mi casa, y quedó plano, cuadrado",
+      "dialect": null
+    },
+    {
+      "example_maya": "aj-jäy-äk tun-ich",
+      "example_spa": "piedra plana",
+      "dialect": null
+    }
+  ],
+  "uuid": "43e26176-2859-44d0-a38f-95c807257309"
+}

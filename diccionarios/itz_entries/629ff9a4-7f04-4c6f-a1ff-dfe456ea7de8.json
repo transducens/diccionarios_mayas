@@ -1,0 +1,19 @@
+{
+  "entryWord": "motʼok",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "encogido",
+  "definitionDialect": "",
+  "additional_text": "adj1b",
+  "examples": [
+    {
+      "example_maya": "Aj-kax-ej kʼoj-aʼan, k-u-xiʼmal jach motʼ-ok",
+      "example_spa": "La gallina está enferma, camina toda encogida",
+      "dialect": null
+    }
+  ],
+  "uuid": "629ff9a4-7f04-4c6f-a1ff-dfe456ea7de8"
+}

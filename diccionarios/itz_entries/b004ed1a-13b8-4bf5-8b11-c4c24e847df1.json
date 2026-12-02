@@ -1,0 +1,19 @@
+{
+  "entryWord": "kuuch nekʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "semillero (lit, lugar de semilla)",
+  "definitionDialect": "es",
+  "additional_text": "frnposd (n1b of n1) cfr Kuuch nekil",
+  "examples": [
+    {
+      "example_maya": "u-kuuch aʼ nek-ej",
+      "example_spa": "el semillero, lugar de las semillas",
+      "dialect": null
+    }
+  ],
+  "uuid": "b004ed1a-13b8-4bf5-8b11-c4c24e847df1"
+}

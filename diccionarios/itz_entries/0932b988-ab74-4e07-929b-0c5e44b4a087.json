@@ -1,0 +1,24 @@
+{
+  "entryWord": "sastal kaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "amanecer",
+  "definitionDialect": "",
+  "additional_text": "frvi (vinco n1) (19911213-14) (199123333-34) rcs SAS (1), KABʼ (2) cfr kaʼ (4) sin sas-kaʼtal",
+  "examples": [
+    {
+      "example_maya": "Kaʼ sas-aj-ij kaʼ-ej, t-u-laakʼ u-kʼin-il-ej",
+      "example_spa": "Y amaneció el próximo día",
+      "dialect": null
+    },
+    {
+      "example_maya": "ʼastaʼ las trees las=kwaatroj tun-sas-tal kabʼ-ej",
+      "example_spa": "Hasta las tres o las cuatro, se está amaneciendo",
+      "dialect": null
+    }
+  ],
+  "uuid": "0932b988-ab74-4e07-929b-0c5e44b4a087"
+}

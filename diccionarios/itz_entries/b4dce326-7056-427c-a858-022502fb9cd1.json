@@ -1,0 +1,24 @@
+{
+  "entryWord": "pʼuruʼusbʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rebuznar, burbujear",
+  "definitionDialect": "Spanish",
+  "additional_text": "vaf (onom) ʼcaus2",
+  "examples": [
+    {
+      "example_maya": "Tan-u-pʼuruʼus-bʼaj aʼ jaʼ-ej",
+      "example_spa": "Está burbujeando el agua",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pʼuruʼus-bʼaj-n-aj-ij (u-niʼ) aʼ tzimin-ej",
+      "example_spa": "La bestia rebuznó",
+      "dialect": null
+    }
+  ],
+  "uuid": "b4dce326-7056-427c-a858-022502fb9cd1"
+}

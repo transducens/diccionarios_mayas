@@ -1,0 +1,29 @@
+{
+  "entryWord": "-taachil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pierna de, pedazo grande de carne de",
+  "definitionDialect": "es",
+  "additional_text": "cln/n3a -taachil > tachil (op)",
+  "examples": [
+    {
+      "example_maya": "T-u-kaʼ=taach-il in-kʼabʼ chuj-ij ten",
+      "example_spa": "Los dos brazos se me quemaron",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-wakax-ej yaj u-kaʼ=ta(a)ch-il uy-ok",
+      "example_spa": "Mi vaca le duele las dos patas (19932/255)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ pekʼ-ej t-u-bʼi-s-aj u-jun=taach-il aʼ bʼäkʼ-ej",
+      "example_spa": "El perro se llevó una pieza de la carne (19932/331)",
+      "dialect": null
+    }
+  ],
+  "uuid": "dae78146-b475-42e6-bb6f-0de0353cfbcc"
+}

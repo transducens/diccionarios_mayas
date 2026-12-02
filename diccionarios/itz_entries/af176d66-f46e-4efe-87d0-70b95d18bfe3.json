@@ -1,0 +1,24 @@
+{
+  "entryWord": "yäj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sazón",
+  "definitionDialect": "general",
+  "additional_text": "radj cfr takʼ (1c), yäyäj, ajyäj luunaj; yäj-yäj",
+  "examples": [
+    {
+      "example_maya": "aʼ jaʼas-ej jach yäj",
+      "example_spa": "el plátano está bien sazón",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-xot-ik-ooʼ kwaandʼoj yäj-ej",
+      "example_spa": "Los cortan cuando está sazón (19912397-98)",
+      "dialect": null
+    }
+  ],
+  "uuid": "af176d66-f46e-4efe-87d0-70b95d18bfe3"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "xokik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "contarlo, leerlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr",
+  "examples": [
+    {
+      "example_maya": "Bʼaʼax tan-a-xok-ik?",
+      "example_spa": "¿Qué estás contando, leyendo?",
+      "dialect": null
+    }
+  ],
+  "uuid": "0c87606c-c86d-45c2-8091-3563b45f799a"
+}

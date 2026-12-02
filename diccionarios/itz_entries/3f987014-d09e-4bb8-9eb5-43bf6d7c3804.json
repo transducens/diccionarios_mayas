@@ -1,0 +1,29 @@
+{
+  "entryWord": "tʼänik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "llamarse, hablarse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vr cfr ket-tʼänik ubʼajooʼ",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tʼän-ik u-bʼaj-ooʼ",
+      "example_spa": "Están llamándose, hablándose (19926/185)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-tän-ik u-bʼaj ich-il-00ʼ",
+      "example_spa": "Están hablando entre ellos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-in-tʼän-ik im-bʼaj",
+      "example_spa": "Me estoy hablando (solo) (19926/ 188)",
+      "dialect": null
+    }
+  ],
+  "uuid": "3f987014-d09e-4bb8-9eb5-43bf6d7c3804"
+}

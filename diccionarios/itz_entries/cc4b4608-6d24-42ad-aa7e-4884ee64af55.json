@@ -1,0 +1,24 @@
+{
+  "entryWord": "kombol",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "venderlo",
+  "definitionDialect": "es",
+  "additional_text": "pasl rz KON (2) cfr konbʼol (a)",
+  "examples": [
+    {
+      "example_maya": "Kaʼ laj-kom-b-ij men yum-il",
+      "example_spa": "Entonces todo lo vendió por el dueño",
+      "dialect": "(1991.24.384)"
+    },
+    {
+      "example_maya": "K-im-bʼel San ʼAndres tiij inw-il-ik aʼ tzimin k-u-kom-bʼ-ol-ej",
+      "example_spa": "Voy a San Andrés para ver la bestia que están vendiendo",
+      "dialect": "(1980.8/3.42b)"
+    }
+  ],
+  "uuid": "cc4b4608-6d24-42ad-aa7e-4884ee64af55"
+}

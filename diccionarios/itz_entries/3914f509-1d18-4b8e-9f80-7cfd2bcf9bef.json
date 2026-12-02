@@ -1,0 +1,19 @@
+{
+  "entryWord": "saantojil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "santo de",
+  "definitionDialect": "es",
+  "additional_text": "n3a, n3c (1991921-22)",
+  "examples": [
+    {
+      "example_maya": "u-kʼabʼaʼ u-saantoj-il-ej San Josej",
+      "example_spa": "se llama su santo, San José",
+      "dialect": null
+    }
+  ],
+  "uuid": "3914f509-1d18-4b8e-9f80-7cfd2bcf9bef"
+}

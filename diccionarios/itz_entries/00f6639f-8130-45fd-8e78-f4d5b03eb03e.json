@@ -1,0 +1,44 @@
+{
+  "entryWord": "tzʼiik (2a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "bravo, delicado, valiente, severo, celoso",
+  "definitionDialect": "general",
+  "additional_text": "radj (19912180-81) cfr tzʼitzʼiik; jach tzʼiik uyool, tzʼiik-tzʼiik",
+  "examples": [
+    {
+      "example_maya": "Yan kʼin k-u-sas-tal tzʼiik-en Tak im-pekʼ saak ten",
+      "example_spa": "Hay días que amanezco bravo Hasta mi perro me tiene miedo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach tzʼiik aʼ winik-ej",
+      "example_spa": "El hombre es muy bravo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach tzʼiik uy-ich pero laʼaytiʼ-ej jach maʼloʼ winik, jach kiʼ u-pus=ikʼ-al",
+      "example_spa": "Su cara es muy brava, pero él es muy buen hombre, su corazón es muy bueno",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach seebʼ u-naʼat Tzʼiik Maʼ tan-u-paakʼ Aʼ bʼaʼax k-uy-aʼl-ik-ej, yan u-men-bʼ-el",
+      "example_spa": "Es muy rápida su idea Es bravo No espera Lo que él dice, se tiene que hacer",
+      "dialect": null
+    },
+    {
+      "example_maya": "aj-tzʼiik winik",
+      "example_spa": "hombre bravo",
+      "dialect": null
+    },
+    {
+      "example_maya": "k-u-tal-el uy-alkäʼ-t-ooʼ mak, tzʼiik-ooʼ",
+      "example_spa": "vienen a correrlo a uno, están bravos",
+      "dialect": null
+    }
+  ],
+  "uuid": "00f6639f-8130-45fd-8e78-f4d5b03eb03e"
+}

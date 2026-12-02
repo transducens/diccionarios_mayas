@@ -1,0 +1,19 @@
+{
+  "entryWord": "tiʼij kaʼ-pʼeel kʼin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "para dos días",
+  "definitionDialect": "Spanish",
+  "additional_text": "fradv (prep nohr[num & cln n1]) rz KAʼ (2)",
+  "examples": [
+    {
+      "example_maya": "Yan ten meyaj tiʼij kaʼ=pʼe kʼin",
+      "example_spa": "Tengo trabajo para dos días",
+      "dialect": null
+    }
+  ],
+  "uuid": "386f2f05-0881-4111-bc01-c9ac65d294cd"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "lukʼkintik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ensuciarlo",
+  "definitionDialect": "es",
+  "additional_text": "caus2 rz LUKʼ (2)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-lukʼ-kin-t-ik u-nokʼ",
+      "example_spa": "Está ensuciando su ropa",
+      "dialect": null
+    }
+  ],
+  "uuid": "3a4b9271-a493-46e4-afa5-5c78993ea594"
+}

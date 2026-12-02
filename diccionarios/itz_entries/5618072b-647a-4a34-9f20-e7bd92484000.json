@@ -1,0 +1,24 @@
+{
+  "entryWord": "-il",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "posesivo benefactivo",
+  "definitionDialect": "",
+  "additional_text": "(1c) POS (n3c)",
+  "examples": [
+    {
+      "example_maya": "In-ten bʼin-een t-im-bʼen-il",
+      "example_spa": "Yo fui en mi camino (19927/1770)",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-im-bʼet-aj u-juʼum-il aj-Josej",
+      "example_spa": "Hice la papelería de José",
+      "dialect": null
+    }
+  ],
+  "uuid": "5618072b-647a-4a34-9f20-e7bd92484000"
+}

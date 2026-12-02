@@ -1,0 +1,19 @@
+{
+  "entryWord": "miismoj (1a)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mismo",
+  "definitionDialect": "Spanish",
+  "additional_text": "adj",
+  "examples": [
+    {
+      "example_maya": "laʼayt(iʼ) aʼ miismoj kʼin jeʼ-loʼ",
+      "example_spa": "era ese el mismo día (199115204)",
+      "dialect": null
+    }
+  ],
+  "uuid": "84d01ad2-ca78-4f4a-ab3f-7701f36d14e7"
+}

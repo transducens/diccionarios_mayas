@@ -1,0 +1,29 @@
+{
+  "entryWord": "loʼloʼoch",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "culebreado",
+  "definitionDialect": "",
+  "additional_text": "adj4f (redup), adv (redup) Inserción glotal en la raíz rz LOCH (1) cfr loch (1c)",
+  "examples": [
+    {
+      "example_maya": "Aʼ riiyoj-ej loʼ-loʼoch (k-)u-bʼel",
+      "example_spa": "El río, va todo culebreado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ cheʼ-ej, jach loʼ-loʼoch",
+      "example_spa": "El palo está muy torcido",
+      "dialect": null
+    },
+    {
+      "example_maya": "Uy-ok aʼ jaʼ-ej jach loʼ-loʼoch",
+      "example_spa": "El río da muchas vueltas",
+      "dialect": null
+    }
+  ],
+  "uuid": "3fdff4dd-f798-4ce8-9312-720a65199638"
+}

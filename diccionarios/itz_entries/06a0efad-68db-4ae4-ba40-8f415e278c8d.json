@@ -1,0 +1,29 @@
+{
+  "entryWord": "chumuk (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "en medio, centro, mitad Centro de cosa plana o de superficie",
+  "definitionDialect": "es",
+  "additional_text": "n5b rz CHUʼM (1) cfr chumukil; dʼeesdʼej bʼajeʼlaʼ tuchumuk mes, taan-chumuk sin tzʼuʼ (la)",
+  "examples": [
+    {
+      "example_maya": "Tuʼux chum-uk?",
+      "example_spa": "¿Dónde es centro?",
+      "dialect": null
+    },
+    {
+      "example_maya": "t-u-chum-uk aʼ kaj-ej",
+      "example_spa": "al centro del pueblo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chum-uk aʼ luʼum-ej tzʼabʼ-ij t-aj-Jwan",
+      "example_spa": "La mitad de la tierra se lo dieron a Juan",
+      "dialect": null
+    }
+  ],
+  "uuid": "06a0efad-68db-4ae4-ba40-8f415e278c8d"
+}

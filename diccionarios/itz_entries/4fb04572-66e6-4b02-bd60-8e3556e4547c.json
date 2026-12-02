@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzinik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "agacharlo, ponerlo con la cabeza agachada",
+  "definitionDialect": "es",
+  "additional_text": "vtr sins chinik, lochik",
+  "examples": [
+    {
+      "example_maya": "Tzin-iʼ u-kʼabʼ aʼ cheʼ-ej y-okʼ u-pat-al in-chuk-ik",
+      "example_spa": "Agachá la rama del palo para que yo lo pueda alcanzar cfr tzinkuntik, tzinkʼesik",
+      "dialect": null
+    }
+  ],
+  "uuid": "4fb04572-66e6-4b02-bd60-8e3556e4547c"
+}

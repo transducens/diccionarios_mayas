@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼaakʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rodearlo, circularlo Vocal puede acortarse en formas con la base transitiva",
+  "definitionDialect": "",
+  "additional_text": "vt",
+  "examples": [
+    {
+      "example_maya": "I teʼ t-uy-il-aj yaabʼ keej, k-u-man u-bʼaakʼ-t-ooʼ aʼ winik-ej",
+      "example_spa": "Y allí vio muchos venados, que pasan rodeando al hombre (19911586- 87)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaakʼ-t-ej tulakal u-jaal aʼ witz-ej",
+      "example_spa": "Dale la vuelta a todo el cerro (19927/134)",
+      "dialect": null
+    }
+  ],
+  "uuid": "1bf801e6-9fa7-4b9e-ad7f-9e75ce47351f"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "kootzʼ (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "enrollada, rollo",
+  "definitionDialect": "Spanish",
+  "additional_text": "nval sin koop (b), rooyoj (1a)",
+  "examples": [
+    {
+      "example_maya": "u-kootzʼ aʼ-winik-ej",
+      "example_spa": "la enrollada del hombre",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-kootzʼ aʼ kʼuch-ej",
+      "example_spa": "el rollo de hilo",
+      "dialect": null
+    }
+  ],
+  "uuid": "3bb1b1ba-1d09-46bc-b31f-5986262e05ce"
+}

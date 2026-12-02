@@ -1,0 +1,24 @@
+{
+  "entryWord": "kʼaʼas-chiil",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "galguería, frutas, dulces",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptn3d (X & n1) rz CHIʼ (1) cfr pach kʼaʼas-chiil, kaʼ kʼaʼas-chiʼil",
+  "examples": [
+    {
+      "example_maya": "In-tech-ej maʼ a-kʼaʼt-ij a-jan-t-ej waj Chen kʼaʼas=chiʼ-il a-kat-ij",
+      "example_spa": "Tu no quieres comer tortilla Sólo galguería quieres",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Aʼkʼaʼas=chiʼ-il-ej jach kiʼ t-u-chiʼim-paal",
+      "example_spa": "Mi niño mucho le gusta la galguería",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "08d82293-04b9-4ea9-b2d3-b54374e24b9e"
+}

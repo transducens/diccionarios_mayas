@@ -1,0 +1,24 @@
+{
+  "entryWord": "paankʼaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "derrumbarse, desplomarse, deshondarse",
+  "definitionDialect": "Español",
+  "additional_text": "vi (celer) No es usual que raíz de nua tiene forma celeritiva rz PAAN (1) var pankʼaJal",
+  "examples": [
+    {
+      "example_maya": "Pa(a)n-k-aj-ij aʼ jol-ej",
+      "example_spa": "Se desfondó, se derrumbó el hoyo (19927/2827)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pa(a)n-kʼ-aj-een t-aʼ jol-ej",
+      "example_spa": "Me derrumbé en el hoyo (19927/2828)",
+      "dialect": null
+    }
+  ],
+  "uuid": "7f9839cf-8eab-4a49-be96-c38dafe4e6b0"
+}

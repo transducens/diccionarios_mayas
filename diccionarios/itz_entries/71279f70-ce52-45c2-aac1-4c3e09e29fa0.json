@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼuuj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mitad",
+  "definitionDialect": "",
+  "additional_text": "(b) cln (19933/46) (19933/48) rz BʼUJ (2)",
+  "examples": [
+    {
+      "example_maya": "jun=bʼuuj ʼoop",
+      "example_spa": "una mitad de anona",
+      "dialect": null
+    },
+    {
+      "example_maya": "jun=bʼuuj sandʼiiyaj",
+      "example_spa": "Una mitad de sandía",
+      "dialect": null
+    }
+  ],
+  "uuid": "71279f70-ce52-45c2-aac1-4c3e09e29fa0"
+}

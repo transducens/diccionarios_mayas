@@ -1,0 +1,34 @@
+{
+  "entryWord": "näkʼ (la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "barriga, falda, estómago, abdomen",
+  "definitionDialect": "general",
+  "additional_text": "nla (1991524) (199110104-05) (199113128) (19927/1614b) cfr ajjepʼ-näkʼ, ajnoj-näkʼ, chun näk ixkʼikʼ-näkʼil, ixkʼux-näkʼil, ixyaj-näkʼil, juʼ-näkʼ, kʼäx-näkʼ, kʼikʼ-näkʼ, kʼikʼ-näkʼil, kʼux-näkʼil, nojoch unäkʼ, okʼol unäkʼ, pak-näkʼ, paatzʼ unäkʼ, pus-ikʼal sin paansaj (1a)",
+  "examples": [
+    {
+      "example_maya": "aasta(j) u-kʼoch-ol mak, t-u-näkʼ aʼ witz-ooʼ-ej",
+      "example_spa": "hasta llegar uno al pie de los cerros",
+      "dialect": null
+    },
+    {
+      "example_maya": "tulakal in-näkʼ ij in-tzem-ej, tun-chul-bʼaj u-kʼikʼ-el",
+      "example_spa": "todo mi barriga y mi pecho, está escurriendo su sangre",
+      "dialect": null
+    },
+    {
+      "example_maya": "ya maʼ t-in-mukʼ=yaj-t-ik in-näk¹",
+      "example_spa": "ya no aguanto mi estómago",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ich aʼ bʼaʼay chʼuy-aʼan näkʼ aʼ päkʼ-ej, teʼ yan-iʼij",
+      "example_spa": "En el matate que está colgado pegado a la pared, allí está",
+      "dialect": null
+    }
+  ],
+  "uuid": "8dad434d-f4a0-4085-91c2-eae95bab0120"
+}

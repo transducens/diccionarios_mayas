@@ -1,0 +1,29 @@
+{
+  "entryWord": "jum-bʼuy",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "desaparecido por su altura, cubierto",
+  "definitionDialect": "",
+  "additional_text": "cptadj (X & T) rz JUM- (2)",
+  "examples": [
+    {
+      "example_maya": "Ya nuk-uch, jum=bʼuy chun che-ej k-u-kap-äl mak u-paak-t-ej",
+      "example_spa": "Ya es grande, a nivel del tronco del palo, comienza uno a limpiarlo (19912063-64)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ya jum=buy mak-ooʼ ich aʼ kol-ej",
+      "example_spa": "Ya las personas desaparecen dentro de la milpa (por su altura)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jum-buy-en ich jaʼ",
+      "example_spa": "Estoy cubierto con el agua, el agua está a mi altura",
+      "dialect": null
+    }
+  ],
+  "uuid": "52360a0c-98ca-4c30-80c7-5302de9074a8"
+}

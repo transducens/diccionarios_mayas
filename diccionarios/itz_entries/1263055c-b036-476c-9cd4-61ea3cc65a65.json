@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼij",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mazorca tostada",
+  "definitionDialect": "Spanish",
+  "additional_text": "(1a) nla Recogida después de quemar la tierra Se usa para hacer atole con miel",
+  "examples": [
+    {
+      "example_maya": "Joʼm-ij in-took i t-in-mol-aj yaabʼ tzʼij ich in-kol",
+      "example_spa": "Terminé de quemar y recogí bastantes mazorcas tostadas entre mi milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "1263055c-b036-476c-9cd4-61ea3cc65a65"
+}

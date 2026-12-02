@@ -1,0 +1,19 @@
+{
+  "entryWord": "xaʼaykuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hacerlo que tenga horqueta, hacerle cruce",
+  "definitionDialect": "es",
+  "additional_text": "caus2 cfr xaʼaytik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-xaʼay-kun-t-ik aʼ bʼej-ej",
+      "example_spa": "Está horqueteando el camino, haciendo cruce en el camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "a578da3c-6757-4acf-8a94-e736690f5b2b"
+}

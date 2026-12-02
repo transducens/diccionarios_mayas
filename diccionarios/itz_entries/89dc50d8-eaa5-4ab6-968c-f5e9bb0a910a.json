@@ -1,0 +1,39 @@
+{
+  "entryWord": "janal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "comida",
+  "definitionDialect": "",
+  "additional_text": "n5c, nva2b (19911584-85) (199122187) rz JAN (2) cfr ajbaxäl-janal, ajbʼax-janal, bʼaʼal janal, ixmen-janal, janal bʼaʼal-cheʼ, janal wakax, jail janal, kʼaʼ janal, kaläl ujanal, tuun-janal, tzʼaj-janal sin oʼoch (1a)",
+  "examples": [
+    {
+      "example_maya": "jan-al men-aʼan",
+      "example_spa": "comida hecha, platillo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tza(j) ten jan-al im-bʼen-es, tzʼa(j) ten jum=pak jan-al-iliʼ",
+      "example_spa": "Dame comida para llevar, dame comida para un tiempo nada más",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-xuʼp-ul aʼ jan-al-ej, tan-u-joʼm-ol aʼ jan-al-ej",
+      "example_spa": "Se está terminando la comida",
+      "dialect": null
+    },
+    {
+      "example_maya": "waʼan aʼ chämach-ej tun-tzik u-jan-al u-bʼaal=che-ooʼ",
+      "example_spa": "está parado el viejito dando su comida a los animales",
+      "dialect": null
+    },
+    {
+      "example_maya": "Laʼaytiʼ-ooʼyan u-bet-ik-ooʼu-jan-al-ooʼ",
+      "example_spa": "Ellos tienen que hacer sus comidas",
+      "dialect": null
+    }
+  ],
+  "uuid": "89dc50d8-eaa5-4ab6-968c-f5e9bb0a910a"
+}

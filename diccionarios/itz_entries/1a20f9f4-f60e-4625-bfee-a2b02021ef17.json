@@ -1,0 +1,29 @@
+{
+  "entryWord": "pooltik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "labrarlo",
+  "definitionDialect": "es",
+  "additional_text": "vt (19911285) (1992369) Vocal puede acortarse en formas con la base transitiva rz POOL (1) var poltik cfr pech-poltik",
+  "examples": [
+    {
+      "example_maya": "Tan-in-po(o)l-t-ik ʼokom",
+      "example_spa": "Estoy labrando horcón",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼ t-u-po(o)l-t(-aj) u-niʼ",
+      "example_spa": "Y le sacó su punta",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼ kap-ij u-po(o)l-t-ooʼ aʼ tun-ich-ej",
+      "example_spa": "y comenzaron a labrar la piedra",
+      "dialect": null
+    }
+  ],
+  "uuid": "1a20f9f4-f60e-4625-bfee-a2b02021ef17"
+}

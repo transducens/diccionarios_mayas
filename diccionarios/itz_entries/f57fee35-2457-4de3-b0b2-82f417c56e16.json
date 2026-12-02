@@ -1,0 +1,19 @@
+{
+  "entryWord": "pʼeʼel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "picarse, abrirse",
+  "definitionDialect": "",
+  "additional_text": "vi cfr peʼkʼaJal",
+  "examples": [
+    {
+      "example_maya": "Et-el u-yäj-il aʼ jaʼas-ej tan-u-laj=pʼeʼ-el",
+      "example_spa": "De sazón que están los plátanos, se están abriendo todos",
+      "dialect": null
+    }
+  ],
+  "uuid": "f57fee35-2457-4de3-b0b2-82f417c56e16"
+}

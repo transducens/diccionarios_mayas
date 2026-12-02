@@ -1,0 +1,19 @@
+{
+  "entryWord": "put (2b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "acarreo",
+  "definitionDialect": "",
+  "additional_text": "nva4",
+  "examples": [
+    {
+      "example_maya": "u-put aʼ winik-ej",
+      "example_spa": "el acarreo del hombre (que hizo el hombre)",
+      "dialect": null
+    }
+  ],
+  "uuid": "d1e1065d-a8ba-43ba-b309-870296309f26"
+}

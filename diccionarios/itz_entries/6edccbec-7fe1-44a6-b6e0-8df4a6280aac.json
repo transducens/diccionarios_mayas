@@ -1,0 +1,24 @@
+{
+  "entryWord": "lebʼekil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "barranco, lo barrancoso",
+  "definitionDialect": "es",
+  "additional_text": "n3d",
+  "examples": [
+    {
+      "example_maya": "T-u-chun aʼ witz-ej maʼan tuʼux u-man mak Jach chen lebʼ-ek-il",
+      "example_spa": "Al tronco del cerro no hay donde pasar Es muy barrancoso",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-lebʼ-ek-il aʼ luʼum-ej",
+      "example_spa": "la quebrada de la tierra",
+      "dialect": null
+    }
+  ],
+  "uuid": "6edccbec-7fe1-44a6-b6e0-8df4a6280aac"
+}

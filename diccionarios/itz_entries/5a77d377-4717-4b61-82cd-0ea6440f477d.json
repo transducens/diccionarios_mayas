@@ -1,0 +1,24 @@
+{
+  "entryWord": "tzikbʼal (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "plática, conferencia",
+  "definitionDialect": "",
+  "additional_text": "nva5 (19922170-71) rz TZIIK (1) sin tʼan (b)",
+  "examples": [
+    {
+      "example_maya": "Aʼ tzik-bʼal-ej jach y-utz-il",
+      "example_spa": "La plática está muy bonita",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-ten-ej t-inw-aʼl-aj, chen tzik-bʼal(-il)",
+      "example_spa": "Yo, dije, sólo es plática",
+      "dialect": null
+    }
+  ],
+  "uuid": "5a77d377-4717-4b61-82cd-0ea6440f477d"
+}

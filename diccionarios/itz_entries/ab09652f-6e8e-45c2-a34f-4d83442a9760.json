@@ -1,0 +1,29 @@
+{
+  "entryWord": "käxaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "amarrado",
+  "definitionDialect": "",
+  "additional_text": "part1 (19911662-64) (199124268-69) (197912/131) cfr mooch-käxaʼan, wol-käxaʼan",
+  "examples": [
+    {
+      "example_maya": "I mentäk-ej, käx-aʼan uy-ok aʼ keej, y-okʼ aʼkʼaak-ej",
+      "example_spa": "Y por eso está amarrado la pata del venado sobre el fuego",
+      "dialect": null
+    },
+    {
+      "example_maya": "“Aaa (pak-t-ej) k-im-bel inw-il-aʼ tuʼux käx-aʼan t-im-men” kii(j)",
+      "example_spa": "“Ah, espérame, me voy a ver donde lo tengo amarrado,” dijo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Xiʼman-en tulakal ich aʼ kot-e(j) ʼa(a)sta(j) kʼoch-ol tuʼux käx-aʼanil",
+      "example_spa": "Ánde por todo el cerco hasta llegar donde está amarrado",
+      "dialect": null
+    }
+  ],
+  "uuid": "ab09652f-6e8e-45c2-a34f-4d83442a9760"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼeeltik",
+  "entryWordDialect": "itza",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tostarlo",
+  "definitionDialect": "es",
+  "additional_text": "vt Vocal puede acortarse en formas con la base transitiva var kʼeltik cfr kʼelsik",
+  "examples": [
+    {
+      "example_maya": "Tan-in-kʼeel-t-ik in-waj",
+      "example_spa": "Estoy tostando mi tortilla",
+      "dialect": "itza"
+    }
+  ],
+  "uuid": "4a4f5eed-a597-4f12-b699-1170ac274b40"
+}

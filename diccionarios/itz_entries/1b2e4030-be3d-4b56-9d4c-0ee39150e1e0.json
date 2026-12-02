@@ -1,0 +1,44 @@
+{
+  "entryWord": "wolok",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "redondo, rollizo (palo)",
+  "definitionDialect": "",
+  "additional_text": "adj1b cfr ajwolok-cheʼ, ajwolok-cheʼ bʼuʼul, ixwolok-cheʼ sins wolis, wowolkij",
+  "examples": [
+    {
+      "example_maya": "Aʼ bʼoolaj wol-ok-eʼ jokʼ-ij u-ʼikʼ-al",
+      "example_spa": "La pelota redonda, se le salió el aire",
+      "dialect": null
+    },
+    {
+      "example_maya": "Wol-ok im-plaatoj",
+      "example_spa": "Redondo es mi plato",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ a-bʼel a-paaʼ aʼ tun-ich-ej, in-kʼaʼt-ij wol-ok (/wol-is)",
+      "example_spa": "No vayas a quebrar la piedra, porque lo quiero redondo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Wol-ok-ech et-el a-pol-ok-il",
+      "example_spa": "Estás redondo con tu gordura",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jun=kuul wol-ok tun-ich",
+      "example_spa": "una piedra redonda",
+      "dialect": null
+    },
+    {
+      "example_maya": "aʼ wol-ok tun-ich-ej, aj-wol-ok tunich-ej",
+      "example_spa": "la piedra redonda",
+      "dialect": null
+    }
+  ],
+  "uuid": "1b2e4030-be3d-4b56-9d4c-0ee39150e1e0"
+}

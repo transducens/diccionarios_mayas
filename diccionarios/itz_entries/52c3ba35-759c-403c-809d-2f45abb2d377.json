@@ -1,0 +1,24 @@
+{
+  "entryWord": "jupʼ-bʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "punzarse",
+  "definitionDialect": "es",
+  "additional_text": "cptap (apla & REFL) (19926/1617) (19926/1618) cfr jupʼ (1a); jupik ubʼaj",
+  "examples": [
+    {
+      "example_maya": "Tan-u-jupʼ=bʼaj aʼ paal-ej",
+      "example_spa": "Está punzándose el niño (a sí mismo o a otro)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ-laʼ jach k-u-jupʼ=bʼaj",
+      "example_spa": "Este mucho se punza",
+      "dialect": null
+    }
+  ],
+  "uuid": "52c3ba35-759c-403c-809d-2f45abb2d377"
+}

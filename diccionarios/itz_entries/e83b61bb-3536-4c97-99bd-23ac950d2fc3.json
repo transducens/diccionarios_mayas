@@ -1,0 +1,19 @@
+{
+  "entryWord": "kuklik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "revolcarlo, rodarlo",
+  "definitionDialect": "Esp",
+  "additional_text": "vt3",
+  "examples": [
+    {
+      "example_maya": "Yan-aj-ij in-kuk-l-ik aʼ tun-ich-ej",
+      "example_spa": "Tuve que rodar la piedra",
+      "dialect": null
+    }
+  ],
+  "uuid": "e83b61bb-3536-4c97-99bd-23ac950d2fc3"
+}

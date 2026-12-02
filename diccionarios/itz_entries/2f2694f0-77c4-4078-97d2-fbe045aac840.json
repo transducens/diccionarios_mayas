@@ -1,0 +1,19 @@
+{
+  "entryWord": "jankʼaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "romperse (tela), rasgarse",
+  "definitionDialect": "es",
+  "additional_text": "vi (celer) (19927/126) rz JÄN (1)",
+  "examples": [
+    {
+      "example_maya": "Jan-k-aj-ij u-chuy-al in-koton",
+      "example_spa": "Se reventó la costura de mi camisa",
+      "dialect": null
+    }
+  ],
+  "uuid": "2f2694f0-77c4-4078-97d2-fbe045aac840"
+}

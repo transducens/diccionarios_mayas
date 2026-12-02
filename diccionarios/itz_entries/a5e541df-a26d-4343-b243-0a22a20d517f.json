@@ -1,0 +1,29 @@
+{
+  "entryWord": "tzʼopol",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hundirse (en aguado, suampo), atorarse",
+  "definitionDialect": "",
+  "additional_text": "vi (199158) cfr tzʼopkʼaJal; laj-tzʼopol",
+  "examples": [
+    {
+      "example_maya": "Tzʼop-een ich aʼ lukʼ-ej",
+      "example_spa": "Me atoré dentro del lodo",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-tzʼop-ol inw-ok",
+      "example_spa": "Se hunde mi pie",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-laj=tzʼop-ol ich aʼ lukʼ-ej",
+      "example_spa": "Se sume todo dentro el lodo",
+      "dialect": null
+    }
+  ],
+  "uuid": "a5e541df-a26d-4343-b243-0a22a20d517f"
+}

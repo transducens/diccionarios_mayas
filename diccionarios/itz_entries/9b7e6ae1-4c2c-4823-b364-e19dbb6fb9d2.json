@@ -1,0 +1,19 @@
+{
+  "entryWord": "jäpaʼan uchiʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "abierta la boca",
+  "definitionDialect": "Spanish",
+  "additional_text": "frest (part1 n1b) rz CHIʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Aʼ paal-ej, jäp-aʼan u-chiʼ",
+      "example_spa": "El niño, tiene su boca abierta",
+      "dialect": null
+    }
+  ],
+  "uuid": "9b7e6ae1-4c2c-4823-b364-e19dbb6fb9d2"
+}

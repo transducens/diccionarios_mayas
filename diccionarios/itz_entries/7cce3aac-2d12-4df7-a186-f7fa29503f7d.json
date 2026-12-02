@@ -1,0 +1,29 @@
+{
+  "entryWord": "tzʼamäl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hundirse (en líquido)",
+  "definitionDialect": "general",
+  "additional_text": "vi rz TZʼÄM (1) cfr tzʼämbʼaj, tzʼämtal, tzʼamkʼaJal",
+  "examples": [
+    {
+      "example_maya": "Y-okʼ jaʼ yan-en, maʼ t-in-tzʼam-äl",
+      "example_spa": "Sobre el agua estoy y no me hundo",
+      "dialect": null
+    },
+    {
+      "example_maya": "maʼ pat-aj-ij u-sa al-t-ik-ooʼ yan-aj-ij u-tzʼam-äl aʼ tzimin-ej",
+      "example_spa": "no pudieron salvarlo, tuvo que hundirse el caballo (19923116-17)",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-aʼ kaj tuʼux kux-l-aj-een-ej tzʼam-ij",
+      "example_spa": "Él pueblo donde viví, se hundió (19806/1212)",
+      "dialect": null
+    }
+  ],
+  "uuid": "7cce3aac-2d12-4df7-a186-f7fa29503f7d"
+}

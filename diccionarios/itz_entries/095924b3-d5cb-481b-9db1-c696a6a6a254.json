@@ -1,0 +1,24 @@
+{
+  "entryWord": "keʼelil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "frío de malaria",
+  "definitionDialect": "",
+  "additional_text": "n3a cfr keʼel (1b); chokwil i keʼelil",
+  "examples": [
+    {
+      "example_maya": "Yan ten u-keʼel-il paludiismoj",
+      "example_spa": "Tengo el frío de paludismo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼkeʼel-il-ej k-u-kin-s-ik mak",
+      "example_spa": "Los fríos de paludismo mata gente",
+      "dialect": null
+    }
+  ],
+  "uuid": "095924b3-d5cb-481b-9db1-c696a6a6a254"
+}

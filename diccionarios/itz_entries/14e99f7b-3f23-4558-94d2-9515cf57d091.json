@@ -1,0 +1,34 @@
+{
+  "entryWord": "-sä",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "causativo",
+  "definitionDialect": "Spanish",
+  "additional_text": "CAUS1 esä > sä / VC C Aparece antes de los marcadores del perfecto y el pasivo cfr -es, -esä, -s",
+  "examples": [
+    {
+      "example_maya": "Tan-u-sikʼ-sä-bʼ-äl uy-ool",
+      "example_spa": "Están enfadándolo (19927/2848)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Miiyaj yan-aj-ij u-nuʼuk-ul Men-t-äk-ej kin-sä-bʼ-ij",
+      "example_spa": "Tal vez tuvo su motivo, razón Por eso lo mataron (19932/28)",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-tzʼaap-al aʼ cheʼ-ej, bʼi-sä-bʼ-ij",
+      "example_spa": "La estiba de palos se lo llevaron (19932/47)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ya winik-ej kim-en ich u-jokʼ-sä-bʼ-äl",
+      "example_spa": "Ya el hombre estaba muerto cuando lo sacaron (1992171)",
+      "dialect": null
+    }
+  ],
+  "uuid": "14e99f7b-3f23-4558-94d2-9515cf57d091"
+}

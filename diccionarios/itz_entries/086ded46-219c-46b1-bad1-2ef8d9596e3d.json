@@ -1,0 +1,34 @@
+{
+  "entryWord": "aj-",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "clasificador nominal masculino, el, un",
+  "definitionDialect": "Spanish",
+  "additional_text": "(1a) MASC var äj- (2)",
+  "examples": [
+    {
+      "example_maya": "Jokʼ-een ket et-el aj-Josej ti tzʼon Aj-Josej t-u-chʼaʼ-aj u-laakʼ bʼej In-ten bʼin-een t-im-bʼen-il Aj-Josej-ej tzʼon-n-aj-ij In-ten-ej maʼ t-inw-il-aj mix=bʼaʼal",
+      "example_spa": "Salimos a tirar juntos con José José agarró otro camino Yo, fui en mi camino José tiró Yo no vi nada (19927/1770)",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Aj-tʼuʼul-ej kʼäl-aʼan ich kajon",
+      "example_spa": "El conejo está encerrado adentro del cajón (19927/239)",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Aj-men=kʼas i aj-tzʼäk=yaj",
+      "example_spa": "Es hacedor de daño y es curandero (es brujo) (19927/2650)",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Aj-Paabloj-ej aj-Peten-il",
+      "example_spa": "Don Pablo es de Flores (19932/121)",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "086ded46-219c-46b1-bad1-2ef8d9596e3d"
+}

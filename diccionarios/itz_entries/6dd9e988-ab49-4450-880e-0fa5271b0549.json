@@ -1,0 +1,19 @@
+{
+  "entryWord": "oomtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hervir cosa ya hecha",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt cfr oomtesik",
+  "examples": [
+    {
+      "example_maya": "Ix-chʼup-ej tan-uy-oom-t-ik u-jan-al",
+      "example_spa": "La mujer está hirviendo su comida",
+      "dialect": null
+    }
+  ],
+  "uuid": "6dd9e988-ab49-4450-880e-0fa5271b0549"
+}

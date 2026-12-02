@@ -1,0 +1,19 @@
+{
+  "entryWord": "-is",
+  "entryWordDialect": "1",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "adjetivo",
+  "definitionDialect": "general",
+  "additional_text": "ADJ (adj4) (19927/2719)",
+  "examples": [
+    {
+      "example_maya": "Wol-is kop-aʼan-il aʼ sum-ej",
+      "example_spa": "El lazo está enrollado redondo",
+      "dialect": null
+    }
+  ],
+  "uuid": "3a49d4e1-e455-454a-bc98-2f9bd3b3e190"
+}

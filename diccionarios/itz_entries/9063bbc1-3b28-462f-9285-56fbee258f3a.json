@@ -1,0 +1,19 @@
+{
+  "entryWord": "jäläl (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "carrizo delgado Mata silvestre Crece en macayas Se usa para flautas y cuetes",
+  "definitionDialect": "Spanish",
+  "additional_text": "nla",
+  "examples": [
+    {
+      "example_maya": "Aʼ jäläl-ej jach toj",
+      "example_spa": "El carrizo es muy recto",
+      "dialect": null
+    }
+  ],
+  "uuid": "9063bbc1-3b28-462f-9285-56fbee258f3a"
+}

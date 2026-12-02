@@ -1,0 +1,19 @@
+{
+  "entryWord": "jukkintik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "botarlo",
+  "definitionDialect": "general",
+  "additional_text": "caus2",
+  "examples": [
+    {
+      "example_maya": "Tan-in-juk-kin-t-ik in-wakax-ej",
+      "example_spa": "Estoy tirando mi vaca",
+      "dialect": null
+    }
+  ],
+  "uuid": "ee9f4dcb-bbf5-4d0e-8016-968ef82bb366"
+}

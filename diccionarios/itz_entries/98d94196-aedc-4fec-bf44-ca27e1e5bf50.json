@@ -1,0 +1,24 @@
+{
+  "entryWord": "-el (1)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "nominal",
+  "definitionDialect": "",
+  "additional_text": "NOM (n5c) (19927/2245) (19927/2346) -Vl suf Probablamente igual a -el (2) EII",
+  "examples": [
+    {
+      "example_maya": "Aʼ kajon-ej kʼäx-aʼan chum-uk et-el sum",
+      "example_spa": "El cajón está amarrado en medio, por la mitad con el lazo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ bʼoteeyaj-ej mäk-aʼan et-el u-xet-el bʼäkäl",
+      "example_spa": "La botella está tapada con un pedazo de olote",
+      "dialect": null
+    }
+  ],
+  "uuid": "98d94196-aedc-4fec-bf44-ca27e1e5bf50"
+}

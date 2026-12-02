@@ -1,0 +1,19 @@
+{
+  "entryWord": "tätzʼik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "enderezarlo, estirarlo, plancharlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr cfr tatzʼkuntik sins planchaartik, tojkintik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tätzʼ-ik u-nokʼ",
+      "example_spa": "Está planchando su ropa",
+      "dialect": null
+    }
+  ],
+  "uuid": "b62ea9cd-e326-444a-bb29-25741b0944e5"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "-tul-kʼooch (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "carga sobre el hombro",
+  "definitionDialect": "general",
+  "additional_text": "cptcln (adv & nval)",
+  "examples": [
+    {
+      "example_maya": "Tal-es ten jun=tul=kʼooch siʼ",
+      "example_spa": "Tráeme una carga de leña en el hombro",
+      "dialect": null
+    }
+  ],
+  "uuid": "a94cab89-cfeb-40ca-8e91-717bf5e1407b"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "nokoytal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "nublarse",
+  "definitionDialect": "es",
+  "additional_text": "vinco",
+  "examples": [
+    {
+      "example_maya": "Tan-u-nokoy-tal aʼ kʼin-ej",
+      "example_spa": "Se está nublando el sol, el día",
+      "dialect": null
+    }
+  ],
+  "uuid": "e2bb7394-ad82-42b1-bb34-1c98b42e0859"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "sool (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cáscara, broza",
+  "definitionDialect": "Español",
+  "additional_text": "nla, nval cfr jelik usool",
+  "examples": [
+    {
+      "example_maya": "u-sool aʼ naraanjaj",
+      "example_spa": "la cáscara de la naranja",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ sool-ej jach tikin",
+      "example_spa": "La cáscara está muy seca",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-sool tʼotʼ",
+      "example_spa": "cáscara de caracol",
+      "dialect": null
+    }
+  ],
+  "uuid": "b06192e7-ac0b-435c-915f-f6e0426fded3"
+}

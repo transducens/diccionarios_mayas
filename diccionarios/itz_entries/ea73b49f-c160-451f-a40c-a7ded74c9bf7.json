@@ -1,0 +1,34 @@
+{
+  "entryWord": "kuuchil (2)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "lugar de",
+  "definitionDialect": "Español",
+  "additional_text": "n3a, n3b (1991226) rz KUUCH (2) cfr tukuuchil",
+  "examples": [
+    {
+      "example_maya": "maʼan t-u-kuuch-il",
+      "example_spa": "no está en su lugar",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-kuuch(-il) inw-otoch-ej bin-ij ti jaʼ",
+      "example_spa": "El lugar de mi casa se fue al agua",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kʼan-cheʼ maʼan t-u-kuuch(-il) tuʼux t-in-pät-aj",
+      "example_spa": "Mi asiento no está en el lugar donde lo dejé",
+      "dialect": null
+    },
+    {
+      "example_maya": "Waʼyeʼ maʼ u-kuuch-il tuʼux pat-al ki-bʼet-ik",
+      "example_spa": "Aquí no es el lugar donde podemos hacerlo",
+      "dialect": null
+    }
+  ],
+  "uuid": "ea73b49f-c160-451f-a40c-a7ded74c9bf7"
+}

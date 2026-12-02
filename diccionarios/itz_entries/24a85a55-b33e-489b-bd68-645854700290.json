@@ -1,0 +1,19 @@
+{
+  "entryWord": "maʼloʼajaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ha sido bueno",
+  "definitionDialect": "es",
+  "additional_text": "part1 maʼloʼ-aj-aʼan > maʼloʼaʼan (op) Forma rara var maʼloʼaʼan cfr maʼloʼtal",
+  "examples": [
+    {
+      "example_maya": "Bʼaʼax u-kaʼaj maʼ bʼi-sä-bʼ-ij aj-Jwan si aj-Jwan-ej maʼloʼ-(aj)-aʼan?",
+      "example_spa": "¿Por qué no se llevaron a Juan si Juan ha sido bueno?",
+      "dialect": null
+    }
+  ],
+  "uuid": "24a85a55-b33e-489b-bd68-645854700290"
+}

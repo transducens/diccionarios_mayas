@@ -1,0 +1,19 @@
+{
+  "entryWord": "seebʼ-janal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "comer rápido",
+  "definitionDialect": "",
+  "additional_text": "cptvact (adv & vact) rz JAN (2) cfr janal (2b); janal seebʼ",
+  "examples": [
+    {
+      "example_maya": "Tan-u-seebʼ=jan-al t-u-men ya bʼel u-kaʼaj",
+      "example_spa": "Está comiendo ligero porque ya se va",
+      "dialect": null
+    }
+  ],
+  "uuid": "3f9e80c5-7fa1-4f47-b498-dabe9598022e"
+}

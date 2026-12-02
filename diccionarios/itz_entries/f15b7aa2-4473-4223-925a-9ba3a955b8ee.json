@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼutzʼ-tzʼutzʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "muy descriado",
+  "definitionDialect": "general",
+  "additional_text": "cptadj (redup) cfr tzʼutzʼ (la)",
+  "examples": [
+    {
+      "example_maya": "Aʼ paal-ej tzʼutzʼ-tzʼutzʼ, mentäk-ej maʼ tan-u-xiʼmal",
+      "example_spa": "El niño está muy descriado, por eso no camina",
+      "dialect": null
+    }
+  ],
+  "uuid": "f15b7aa2-4473-4223-925a-9ba3a955b8ee"
+}

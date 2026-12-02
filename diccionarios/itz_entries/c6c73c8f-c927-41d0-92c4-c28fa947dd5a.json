@@ -1,0 +1,29 @@
+{
+  "entryWord": "kʼaʼnaabʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mar",
+  "definitionDialect": "es",
+  "additional_text": "cptn (X & n1) (19922100-02) (197912/1812) (19932/122) rcs KʼABʼ- (1), NAABʼ (2) cfr kʼaʼ- (1); chiʼ kʼaʼ-naabʼ, jaal kʼaʼ-naabʼ, kʼabʼ-naabʼ",
+  "examples": [
+    {
+      "example_maya": "In-ten-ej tan-kuch-ij-in-tzibʼ=ol-t-ik in-kʼaʼol-t-ik aʼkʼaʼ=naabʼ tuʼux, man-een y-okʼ-ol-ej",
+      "example_spa": "Yo estaba deseando a conocer el mar donde pasé por encima",
+      "dialect": "itza"
+    },
+    {
+      "example_maya": "Bʼin-een t-u-chiʼ aʼ kʼaʼ=naabʼ-ej i yutzil wabʼin u-jaʼ-il",
+      "example_spa": "Fui a la orilla del mar y que bonito es su agua",
+      "dialect": "itza"
+    },
+    {
+      "example_maya": "U-chʼiichʼ-il kʼaʼ=naabʼ",
+      "example_spa": "pájaros del mar",
+      "dialect": "itza"
+    }
+  ],
+  "uuid": "c6c73c8f-c927-41d0-92c4-c28fa947dd5a"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "yan uʼoorajil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tener su hora, tener su rato, a veces",
+  "definitionDialect": "",
+  "additional_text": "fradv (exist n3) rcs YAAN (1), ʼOORAJ (1)",
+  "examples": [
+    {
+      "example_maya": "Yan u-ʼooraj-il kil-u-kʼoch-ol",
+      "example_spa": "Tiene su hora, momento cuando llega",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan u-ʼooraj-il u-tal",
+      "example_spa": "Tiene su momento de venir",
+      "dialect": null
+    }
+  ],
+  "uuid": "e61fd3e5-117c-4a40-a6d9-32a480766609"
+}

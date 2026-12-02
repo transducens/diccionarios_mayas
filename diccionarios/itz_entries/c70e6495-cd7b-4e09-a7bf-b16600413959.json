@@ -1,0 +1,19 @@
+{
+  "entryWord": "mach (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "agarre",
+  "definitionDialect": "Español",
+  "additional_text": "nva4 rz MÄCH (1) cfr machil (a)",
+  "examples": [
+    {
+      "example_maya": "U-mach aʼ winik-ej kʼeʼen-tzil",
+      "example_spa": "El agarre del hombre es peligroso",
+      "dialect": null
+    }
+  ],
+  "uuid": "c70e6495-cd7b-4e09-a7bf-b16600413959"
+}

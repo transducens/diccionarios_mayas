@@ -1,0 +1,19 @@
+{
+  "entryWord": "saʼsakʼ-kaltik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "darle picazón en la garganta",
+  "definitionDialect": "",
+  "additional_text": "cptvt (adj[redup] & n1) rcs SAKʼ (1), KAL (1) cfr saʼsakʼ-kalkuntik",
+  "examples": [
+    {
+      "example_maya": "Aʼ seʼen-ej k-u-saʼ-sakʼ-kal-t-ik aʼ winik-ej",
+      "example_spa": "La tos, produce mucha picazón en la garganta del hombre",
+      "dialect": null
+    }
+  ],
+  "uuid": "6192271b-945b-4711-af9b-5756ddc6aa8d"
+}

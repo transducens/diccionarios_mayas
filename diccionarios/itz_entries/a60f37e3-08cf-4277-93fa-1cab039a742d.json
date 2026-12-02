@@ -1,0 +1,29 @@
+{
+  "entryWord": "bʼay",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "parecer, como",
+  "definitionDialect": "",
+  "additional_text": "adv",
+  "examples": [
+    {
+      "example_maya": "Bʼay yan ox=tuul u-wakax",
+      "example_spa": "Parece que tiene tres ganados",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ paal jeʼ-laʼ jach bʼay uy-ich u-sukuʼun-ej",
+      "example_spa": "El niño éste, mucho se parece a la cara de su hermano",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach bʼay",
+      "example_spa": "Es muy parecido",
+      "dialect": null
+    }
+  ],
+  "uuid": "a60f37e3-08cf-4277-93fa-1cab039a742d"
+}

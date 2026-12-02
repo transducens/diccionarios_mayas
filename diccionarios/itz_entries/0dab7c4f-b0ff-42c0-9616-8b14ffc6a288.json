@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼetzʼeʼtak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "poco a poco",
+  "definitionDialect": "general",
+  "additional_text": "adv (redup) rz TZʼEEK (1) cfr tzʼetzʼeektak",
+  "examples": [
+    {
+      "example_maya": "Maʼloʼ chan=bʼel tan-u-chʼiJ-il tzʼe-tzʼeʼ-tak",
+      "example_spa": "Bueno, despacio está creciendo poco a poco (199124352)",
+      "dialect": null
+    }
+  ],
+  "uuid": "0dab7c4f-b0ff-42c0-9616-8b14ffc6a288"
+}

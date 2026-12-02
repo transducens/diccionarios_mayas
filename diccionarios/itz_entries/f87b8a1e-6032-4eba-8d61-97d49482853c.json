@@ -1,0 +1,34 @@
+{
+  "entryWord": "mukʼ (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "fuerza, poder",
+  "definitionDialect": "",
+  "additional_text": "nla cfr bʼetik mukʼ, chun umukʼ uyok, chʼaʼik umukʼ, chʼaʼ-mukʼtik, chʼaʼ-mukʼtik ubʼaj, chʼiʼik umukʼ, lubʼul umukʼ, lukʼsik umukʼ, lukʼul umukʼ, pʼipʼis-mukʼ-chukʼtik, pʼipʼis-mukʼtik, pʼis-mukʼtik, tzʼik umukʼ, yan umukʼ",
+  "examples": [
+    {
+      "example_maya": "Maʼan u-mukʼ",
+      "example_spa": "No tiene fuerza",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach yan u-mukʼ uy-ool",
+      "example_spa": "Tiene mucha fuerza su espíritu, cuerpo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ u-chʼaaʼ u-mukʼ",
+      "example_spa": "No ha cogido su fuerza",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach yan u-mukʼ aʼ ikʼ-ej",
+      "example_spa": "Tiene mucha fuerza el viento",
+      "dialect": null
+    }
+  ],
+  "uuid": "f87b8a1e-6032-4eba-8d61-97d49482853c"
+}

@@ -1,0 +1,39 @@
+{
+  "entryWord": "jebix",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "así como, tal como, como",
+  "definitionDialect": "es",
+  "additional_text": "adv (1991716-18) (199123219-20) rcs JEʼ- (1), BIX (1) cfr bix (1b)",
+  "examples": [
+    {
+      "example_maya": "Xen a-män-äʼ ten u-laakʼ xanaʼ je-bix aʼ-la",
+      "example_spa": "Vete a comprarme otro zapato como este",
+      "dialect": null
+    },
+    {
+      "example_maya": "Je-bix aʼ-lo",
+      "example_spa": "Tal como ese",
+      "dialect": null
+    },
+    {
+      "example_maya": "A-nok-ej je-bix in-tiʼaʼal-ej",
+      "example_spa": "Tu ropa es como la mía",
+      "dialect": null
+    },
+    {
+      "example_maya": "i miiya(j) uy-al-oo-ej je-u-jok-ol-ooʼxan maloʼ je-bix u-na-ej",
+      "example_spa": "y tal vez su cría pueden salir también buenos como su marná",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yaa, uy-ich mak-ej maʼje-bix aʼ uch-ij-ej",
+      "example_spa": "Ya la vista de uno no es como antes",
+      "dialect": null
+    }
+  ],
+  "uuid": "5461ea42-29d6-4714-85fb-45700f53e109"
+}

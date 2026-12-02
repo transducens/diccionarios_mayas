@@ -1,0 +1,24 @@
+{
+  "entryWord": "toʼol",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "envolverse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vi ʼvi(celer) rz TOʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Toʼ-ij",
+      "example_spa": "Se envolvió",
+      "dialect": null
+    },
+    {
+      "example_maya": "tan-u-toʼ-ol",
+      "example_spa": "se está envolviendo",
+      "dialect": null
+    }
+  ],
+  "uuid": "97448945-106a-49b5-8ff6-dd2a3cb1ce00"
+}

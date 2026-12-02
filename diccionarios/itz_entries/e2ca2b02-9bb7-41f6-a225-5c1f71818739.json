@@ -1,0 +1,24 @@
+{
+  "entryWord": "xaʼxaakʼkij",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "enredado, desordenado",
+  "definitionDialect": "es",
+  "additional_text": "adj2 (redup) (19932/867) (19932/868) xaʼ-xaakʼ-kij > xaʼxakʼkij (op) rz XAAKʼ (1) cfr xaʼxaakʼ",
+  "examples": [
+    {
+      "example_maya": "Xaʼ-xakʼ-ki(j) wabʼin a-joʼol",
+      "example_spa": "Muy enredado está tu pelo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Хaʼ-xakʼ-ki(j) wabʼin ich aw-otoch",
+      "example_spa": "Todo está desordenado dentro tu casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "e2ca2b02-9bb7-41f6-a225-5c1f71818739"
+}

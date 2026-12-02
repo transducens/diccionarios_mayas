@@ -1,0 +1,24 @@
+{
+  "entryWord": "loʼloʼochik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "culebrearse, torcerse",
+  "definitionDialect": "",
+  "additional_text": "vr rz LOCH (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-loʼ-loʼoch-ik u-bʼaj",
+      "example_spa": "Está culebreándose",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ teek-ej chij-ij T-u-laj=loʼ-loʼoch-aj u-bʼaj",
+      "example_spa": "La planta creció Todo se torció",
+      "dialect": null
+    }
+  ],
+  "uuid": "4940c148-9caa-4938-9f22-06c2c53dbd8d"
+}

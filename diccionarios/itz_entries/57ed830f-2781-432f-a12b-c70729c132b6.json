@@ -1,0 +1,19 @@
+{
+  "entryWord": "jäjkuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ponerlo boca arriba",
+  "definitionDialect": "Spanish",
+  "additional_text": "caus2 rz JÄW (1) cfr jäwkuntik",
+  "examples": [
+    {
+      "example_maya": "T-u-jäj-kun-t-aj aʼ kum-ej",
+      "example_spa": "Puso la olla boca arriba",
+      "dialect": null
+    }
+  ],
+  "uuid": "57ed830f-2781-432f-a12b-c70729c132b6"
+}

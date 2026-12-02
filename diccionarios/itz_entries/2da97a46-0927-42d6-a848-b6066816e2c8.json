@@ -1,0 +1,29 @@
+{
+  "entryWord": "kʼastal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "malearse, hacerse mal",
+  "definitionDialect": "Spanish",
+  "additional_text": "vinco (19912480) (197910/425a) (19933/337) rz KʼAS (1)",
+  "examples": [
+    {
+      "example_maya": "K-u-laj=kʼas-tal-ej",
+      "example_spa": "Todo se pone mal, feo",
+      "dialect": null
+    },
+    {
+      "example_maya": "K(il)-in-jan-al-ej k-u-kʼas-tal in-näkʼ",
+      "example_spa": "Cuando como, se pone mal mi estómago",
+      "dialect": null
+    },
+    {
+      "example_maya": "Il-bil jun=tuul etʼok kʼoj-aʼan, k-u-kʼas-tal uy-ool mak",
+      "example_spa": "Ver a un amigo enfermo, se siente uno triste",
+      "dialect": null
+    }
+  ],
+  "uuid": "2da97a46-0927-42d6-a848-b6066816e2c8"
+}

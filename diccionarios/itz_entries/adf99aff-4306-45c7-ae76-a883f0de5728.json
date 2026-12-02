@@ -1,0 +1,19 @@
+{
+  "entryWord": "chikun-bʼaj",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "acostar (a otro)",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptap (ap & REFL) (19926/167) rz CHIL (1) cfr chilkunbʼaj",
+  "examples": [
+    {
+      "example_maya": "Tan-u-chi-kun-bʼaj",
+      "example_spa": "Está acostando a otro",
+      "dialect": null
+    }
+  ],
+  "uuid": "adf99aff-4306-45c7-ae76-a883f0de5728"
+}

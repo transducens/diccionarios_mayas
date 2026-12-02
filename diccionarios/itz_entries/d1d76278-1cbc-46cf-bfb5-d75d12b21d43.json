@@ -1,0 +1,19 @@
+{
+  "entryWord": "ok-jaʼ (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "bautizar, bautizarse",
+  "definitionDialect": "es",
+  "additional_text": "vact (I & n1) ok=jaʼ > okjaaʼ (op, esp / __#) rz JAʼ (1) var ok-jaaʼ (b) cfr ajʼok-jaʼ",
+  "examples": [
+    {
+      "example_maya": "Ok=jaʼ-n-aj-ij aʼ paadʼrej-ej",
+      "example_spa": "Bautizó el padre, se bautizó el padre",
+      "dialect": null
+    }
+  ],
+  "uuid": "d1d76278-1cbc-46cf-bfb5-d75d12b21d43"
+}

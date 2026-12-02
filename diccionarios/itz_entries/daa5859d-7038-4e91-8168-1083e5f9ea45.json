@@ -1,0 +1,24 @@
+{
+  "entryWord": "tus (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mentira",
+  "definitionDialect": "Español",
+  "additional_text": "nla, nvalb",
+  "examples": [
+    {
+      "example_maya": "aʼ tus-ej maʼ kiʼ",
+      "example_spa": "la mentira no sirve",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chen u-tus i maʼan mix u-sum-il, jal=kʼäʼ u-man-äl",
+      "example_spa": "Sólo su mentira y no tiene ni su mecate, suelto anda (199124271-72)",
+      "dialect": null
+    }
+  ],
+  "uuid": "daa5859d-7038-4e91-8168-1083e5f9ea45"
+}

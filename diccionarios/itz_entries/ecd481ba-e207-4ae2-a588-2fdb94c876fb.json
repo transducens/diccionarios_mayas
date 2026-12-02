@@ -1,0 +1,19 @@
+{
+  "entryWord": "len-lenkij",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pesado",
+  "definitionDialect": "Spanish",
+  "additional_text": "adj2 ʼpart4, ʼvaf rz LEN (1)",
+  "examples": [
+    {
+      "example_maya": "Maʼ pat-al in-xiʼmal chich t-u-men len-len-kij u-ʼal-il in-kuch",
+      "example_spa": "No puedo caminar ligero porque es bien pesada mi carga",
+      "dialect": null
+    }
+  ],
+  "uuid": "ecd481ba-e207-4ae2-a588-2fdb94c876fb"
+}

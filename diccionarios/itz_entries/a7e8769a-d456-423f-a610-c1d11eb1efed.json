@@ -1,0 +1,29 @@
+{
+  "entryWord": "yajtal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "empeorarse, agravarse, ponerse mal, ponerse doloroso",
+  "definitionDialect": "",
+  "additional_text": "vinco (19933/184) Sólo sentido negativo de adolorarse",
+  "examples": [
+    {
+      "example_maya": "Tan-u-yaj-tal u-kʼoj-aʼan-il",
+      "example_spa": "Está empeorando su enfermedad",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaʼax tan-u-yaj-tal tiʼij?",
+      "example_spa": "¿Qué le está doliendo?",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-kim-il ix-chʼup-ej, jach yaj-aj-ij",
+      "example_spa": "La muerte de la mujer fue muy dolorosa",
+      "dialect": null
+    }
+  ],
+  "uuid": "a7e8769a-d456-423f-a610-c1d11eb1efed"
+}

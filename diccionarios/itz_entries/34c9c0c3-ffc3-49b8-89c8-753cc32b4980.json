@@ -1,0 +1,24 @@
+{
+  "entryWord": "tooltik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "valorarlo",
+  "definitionDialect": "",
+  "additional_text": "vt Vocal larga",
+  "examples": [
+    {
+      "example_maya": "Aʼ juʼum-ej tan-u-tool-t-ik dʼiyes ketzal i miiyaj u-kaʼaj u-tool-t-ej kiinsej",
+      "example_spa": "El libro cuesta diez quetzales y creo que va a costar quince",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-tool-t-ik kaʼ=pʼe ta=kʼin",
+      "example_spa": "Vale dos reales",
+      "dialect": null
+    }
+  ],
+  "uuid": "34c9c0c3-ffc3-49b8-89c8-753cc32b4980"
+}

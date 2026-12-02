@@ -1,0 +1,19 @@
+{
+  "entryWord": "potik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "agujerearlo, perforarlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr cfr potkʼesik sin bʼiʼchichkuntik",
+  "examples": [
+    {
+      "example_maya": "Yan in-laj=pot-ik uy-it aʼ luch-ej tiʼij im-biʼchich",
+      "example_spa": "Tengo que hacerle agujeros a todo el fondo de la jícara para mi colador",
+      "dialect": null
+    }
+  ],
+  "uuid": "e4823360-0a35-42ae-83db-6fb2840f9c20"
+}

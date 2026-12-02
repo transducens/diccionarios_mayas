@@ -1,0 +1,19 @@
+{
+  "entryWord": "konaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "vendido",
+  "definitionDialect": "es",
+  "additional_text": "part1",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik t-uy-il-aj aʼ tzimin kon-aʼan-ej",
+      "example_spa": "El hombre vió el caballo que está vendido",
+      "dialect": "(1980.4/3.5)"
+    }
+  ],
+  "uuid": "5964b907-5037-4772-ab9d-071826ab691a"
+}

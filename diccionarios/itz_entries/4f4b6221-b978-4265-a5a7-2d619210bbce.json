@@ -1,0 +1,19 @@
+{
+  "entryWord": "peestejil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "peste de",
+  "definitionDialect": "",
+  "additional_text": "n3a",
+  "examples": [
+    {
+      "example_maya": "Tan=bʼin-ʼu-tal u-peestej-il kʼa-kʼas kʼoj-aʼan-il",
+      "example_spa": "Dicen que está viniendo una peste de malas enfermedades",
+      "dialect": null
+    }
+  ],
+  "uuid": "4f4b6221-b978-4265-a5a7-2d619210bbce"
+}

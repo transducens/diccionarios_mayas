@@ -1,0 +1,19 @@
+{
+  "entryWord": "toxik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "regarlo, echar líquido",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr cfr toxkʼesik sins täxik, wekik",
+  "examples": [
+    {
+      "example_maya": "T-u-tox-aj aʼ jaʼ y-okʼ aʼ pekʼ-ej",
+      "example_spa": "Regó el agua sobre el perro",
+      "dialect": null
+    }
+  ],
+  "uuid": "6749360a-fa23-481c-8d19-2f480b83622f"
+}

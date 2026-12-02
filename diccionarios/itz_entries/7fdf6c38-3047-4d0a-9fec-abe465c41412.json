@@ -1,0 +1,19 @@
+{
+  "entryWord": "janäl-bäkʼnajaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ha sido comelón de carne",
+  "definitionDialect": "",
+  "additional_text": "partlb (19807/2441a) rcs JAN (2), BʼÄKʼ (1) cfr janal (2b)",
+  "examples": [
+    {
+      "example_maya": "Jan-ä(l)=bäk-n-aj-aʼan-en",
+      "example_spa": "He sido comelón de carne",
+      "dialect": null
+    }
+  ],
+  "uuid": "7fdf6c38-3047-4d0a-9fec-abe465c41412"
+}

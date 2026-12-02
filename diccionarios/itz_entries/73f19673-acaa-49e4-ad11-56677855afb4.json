@@ -1,0 +1,19 @@
+{
+  "entryWord": "ʼox-tuul ixMariiyajooʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Las Tres Marías (tres estrellas)",
+  "definitionDialect": "",
+  "additional_text": "frnlc (num-ncl np) rcs -TUUL (2), MARIIYAJ (1) cfr ‘ox-tuulil ixMariiyajooʼ",
+  "examples": [
+    {
+      "example_maya": "Ti kaʼan yan aʼ ox=tuul ix-Mariiyaj-ooʼ",
+      "example_spa": "En el cielo están Las Tres Marías",
+      "dialect": null
+    }
+  ],
+  "uuid": "73f19673-acaa-49e4-ad11-56677855afb4"
+}

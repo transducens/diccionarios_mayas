@@ -1,0 +1,24 @@
+{
+  "entryWord": "ʼichʼiʼ (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "asqueroso, sentir asco, dar asco",
+  "definitionDialect": "Spanish",
+  "additional_text": "radj cfr ajʼichʼiʼ, ixʼichʼiʼ, ʼiʼichʼiʼ; ʼichʼiʼ-ʼichʼiʼ",
+  "examples": [
+    {
+      "example_maya": "ʼIchʼiʼ- en (tiʼij)",
+      "example_spa": "(Le) tengo asco (a él)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ichʼiʼ aʼ winik-ej",
+      "example_spa": "El hombre tiene asco",
+      "dialect": null
+    }
+  ],
+  "uuid": "8fe86db0-75a0-4ed3-aa19-f393626a72de"
+}

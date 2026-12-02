@@ -1,0 +1,29 @@
+{
+  "entryWord": "jiil (2b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "linea, surco",
+  "definitionDialect": "",
+  "additional_text": "cln rz JIL (1)",
+  "examples": [
+    {
+      "example_maya": "jun=jiil winik",
+      "example_spa": "una linea de gente",
+      "dialect": null
+    },
+    {
+      "example_maya": "jun=jiil päk-aal",
+      "example_spa": "un surco de siembras",
+      "dialect": null
+    },
+    {
+      "example_maya": "jun=jiil bäkʼ",
+      "example_spa": "un tasajo de carne",
+      "dialect": null
+    }
+  ],
+  "uuid": "eedf48a8-fbea-4535-9ee8-91bfd74e8929"
+}

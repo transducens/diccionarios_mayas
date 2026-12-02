@@ -1,0 +1,29 @@
+{
+  "entryWord": "xokil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "lectura",
+  "definitionDialect": "es",
+  "additional_text": "gerl (19932/1115e) (19932/1116) (19932/141b)",
+  "examples": [
+    {
+      "example_maya": "Tan u-xok-il aʼ juʼum-ej",
+      "example_spa": "Están en la lectura del papel oficial",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan u-xok-il u-käj-tal aʼ winik-ej",
+      "example_spa": "Están en la lectura de la vida, conducta del hombre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan u-xok-il in-juʼum-ej",
+      "example_spa": "Están en la lectura de mi papel",
+      "dialect": null
+    }
+  ],
+  "uuid": "82db7830-fd3c-4653-a0f1-20e9b8b681e8"
+}

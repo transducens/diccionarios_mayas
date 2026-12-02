@@ -1,0 +1,19 @@
+{
+  "entryWord": "men-lobʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "daño hecho",
+  "definitionDialect": "general",
+  "additional_text": "cptnva (nva & n3d) rcs MEEN (1), LOBʼ (1) cfr meen (1b)",
+  "examples": [
+    {
+      "example_maya": "U-men-lobʼ(-il) aj-waay-ej tan-u-pakʼ-äl ten",
+      "example_spa": "El daño que hace el brujo se me está pegando",
+      "dialect": null
+    }
+  ],
+  "uuid": "1e7115b6-0f35-4acc-8de3-7fd74cd52a68"
+}

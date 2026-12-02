@@ -1,0 +1,24 @@
+{
+  "entryWord": "chʼibʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "linaje, familia",
+  "definitionDialect": "Spanish",
+  "additional_text": "n6b rz CHʼIBʼ (2) cfr et-chʼibʼal, et-kʼik el sin raasaj (1a)",
+  "examples": [
+    {
+      "example_maya": "Aʼ chʼibʼ-al tuʼux tal-oʼon-ej",
+      "example_spa": "El linaje de donde venimos",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-chʼibʼ-al tal-ij ich aʼ nuk-uch winik-ooʼ-ej",
+      "example_spa": "Mi descendencia proviene de los antepasados",
+      "dialect": null
+    }
+  ],
+  "uuid": "1f53b066-15d4-4086-903d-4871b8f69aa9"
+}

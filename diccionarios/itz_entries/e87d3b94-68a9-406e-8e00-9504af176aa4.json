@@ -1,0 +1,19 @@
+{
+  "entryWord": "mix mix",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ni  ni",
+  "definitionDialect": "Spanish",
+  "additional_text": "negs",
+  "examples": [
+    {
+      "example_maya": "mix bʼuʼul mix ixiʼim",
+      "example_spa": "ni frijol ni maíz",
+      "dialect": null
+    }
+  ],
+  "uuid": "e87d3b94-68a9-406e-8e00-9504af176aa4"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "taasaj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "taza",
+  "definitionDialect": "",
+  "additional_text": "nla (19927/1742) (19927/2294) cfr xetʼel taasaj",
+  "examples": [
+    {
+      "example_maya": "Aʼ laapis-ej takʼ-al t-aʼ taasaj-ej",
+      "example_spa": "El lápiz está pegado a la taza",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ taasaj-ej pix-aʼan et-el aʼ lek-ej",
+      "example_spa": "La taza está tapada con el tol",
+      "dialect": null
+    }
+  ],
+  "uuid": "ea5a3dec-5d43-47d6-8cfb-528bb08bb15a"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "ajkʼaʼam-jaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aguacero, agua recio",
+  "definitionDialect": "",
+  "additional_text": "cptn2dii (adj & n1) Más común con aj- rz JAʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Lubʼ-ij aj-kʼaʼam=jaʼ joʼlej-ij",
+      "example_spa": "Cayó el aguacero ayer",
+      "dialect": null
+    },
+    {
+      "example_maya": "Lubʼ-ij jum=pʼeel (aj-)kʼaʼam=jaʼ",
+      "example_spa": "Cayó un aguacero fuerte",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-kʼaʼam=jaʼ-ej t-u-chʼul-aj-en U-siis-il-ej tan-u-kʼoch-ol tak t-im-bʼak-el",
+      "example_spa": "El aguacero me mojó El frío está llegando hasta mis huesos",
+      "dialect": null
+    }
+  ],
+  "uuid": "55cbd2af-3cc9-4257-b001-b758c8368ea6"
+}

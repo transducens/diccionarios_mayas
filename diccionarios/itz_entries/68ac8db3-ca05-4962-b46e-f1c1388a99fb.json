@@ -1,0 +1,19 @@
+{
+  "entryWord": "luunaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "regla, menstruación La luna causa la regla (como es el resultado de sexo) La vida de la mujer tiene tres etapas: la primera con la luna, la segunda con el hombre, y la tercera con el niño",
+  "definitionDialect": "general",
+  "additional_text": "nval cfr emel uluunaj",
+  "examples": [
+    {
+      "example_maya": "Em-ij u-luunaj",
+      "example_spa": "Le bajó su regla, su menstruación",
+      "dialect": null
+    }
+  ],
+  "uuid": "68ac8db3-ca05-4962-b46e-f1c1388a99fb"
+}

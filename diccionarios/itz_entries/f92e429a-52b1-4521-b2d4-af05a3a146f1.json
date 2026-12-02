@@ -1,0 +1,19 @@
+{
+  "entryWord": "natzʼkuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "arrimarlo, acercarlo",
+  "definitionDialect": "es",
+  "additional_text": "caus1 cfr nätzʼik, natzʼesik",
+  "examples": [
+    {
+      "example_maya": "T-u-natzʼ-kun-t-aj",
+      "example_spa": "Lo arrimó",
+      "dialect": "itza"
+    }
+  ],
+  "uuid": "f92e429a-52b1-4521-b2d4-af05a3a146f1"
+}

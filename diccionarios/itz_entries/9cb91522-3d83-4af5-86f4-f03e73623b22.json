@@ -1,0 +1,19 @@
+{
+  "entryWord": "chaʼanbʼeʼen",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "perseguido, buscado para verlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "adj4c (19932/520)",
+  "examples": [
+    {
+      "example_maya": "Aʼ tzimin-ej jach chaʼan-bʼeʼen",
+      "example_spa": "La bestia es muy perseguida, buscada para verla",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "9cb91522-3d83-4af5-86f4-f03e73623b22"
+}

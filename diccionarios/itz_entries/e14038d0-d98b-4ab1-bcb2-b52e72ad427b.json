@@ -1,0 +1,19 @@
+{
+  "entryWord": "choj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "colgar",
+  "definitionDialect": "es",
+  "additional_text": "ap cfr ajchoj, chooj, ixchoj",
+  "examples": [
+    {
+      "example_maya": "Tan-u-choj aʼ bʼuʼul-ej",
+      "example_spa": "Está colgando el frijol",
+      "dialect": null
+    }
+  ],
+  "uuid": "e14038d0-d98b-4ab1-bcb2-b52e72ad427b"
+}

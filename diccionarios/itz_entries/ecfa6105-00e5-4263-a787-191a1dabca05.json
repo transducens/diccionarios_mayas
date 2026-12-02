@@ -1,0 +1,19 @@
+{
+  "entryWord": "natzʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cercanía, lo cerca",
+  "definitionDialect": "es",
+  "additional_text": "n3d",
+  "examples": [
+    {
+      "example_maya": "Maʼ kiʼ t-inw-ich u-natzʼ-il aʼ naj-ej",
+      "example_spa": "No me gusta lo cerca de la casa",
+      "dialect": "itza"
+    }
+  ],
+  "uuid": "ecfa6105-00e5-4263-a787-191a1dabca05"
+}

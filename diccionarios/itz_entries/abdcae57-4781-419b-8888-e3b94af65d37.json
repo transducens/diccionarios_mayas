@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼonil (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pintada",
+  "definitionDialect": "Spanish",
+  "additional_text": "n3d",
+  "examples": [
+    {
+      "example_maya": "Aʼ nokʼ-ej jach pos Et-el jum=pʼeel bʼon-il k-u-kaʼ=yutzil-tal",
+      "example_spa": "La ropa está muy desteñida Con una pintada queda bonita",
+      "dialect": null
+    }
+  ],
+  "uuid": "abdcae57-4781-419b-8888-e3b94af65d37"
+}

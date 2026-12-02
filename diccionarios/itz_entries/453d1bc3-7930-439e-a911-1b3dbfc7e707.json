@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼabʼamaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "se ha llamado, lo ha usado de nombre",
+  "definitionDialect": "Español",
+  "additional_text": "vprf",
+  "examples": [
+    {
+      "example_maya": "Aʼ-laʼu-kʼabʼaʼ-m-aj aj-Josej i ba-laʼ u-kabaʼ aj-Peedʼroj",
+      "example_spa": "Este se ha llamado José y ahora su nombre es Pedro",
+      "dialect": null
+    }
+  ],
+  "uuid": "453d1bc3-7930-439e-a911-1b3dbfc7e707"
+}

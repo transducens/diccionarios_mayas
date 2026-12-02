@@ -1,0 +1,19 @@
+{
+  "entryWord": "kinsäj-kʼekʼennajaʼan",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ha sido matador de coches",
+  "definitionDialect": "general",
+  "additional_text": "part1b (19807/2421) rcs KIM (1), ΚΕΚΈΝ (1) cfr kinsaj (a), kinsajnajaʼan; kinsaj-kʼeken",
+  "examples": [
+    {
+      "example_maya": "kin-s-ä(j)=kʼeken-(n-)aj-aʼan-en",
+      "example_spa": "He sido matador de coches (oficio)",
+      "dialect": null
+    }
+  ],
+  "uuid": "bc8551c6-d944-4e21-b40a-f4ebe7760c34"
+}

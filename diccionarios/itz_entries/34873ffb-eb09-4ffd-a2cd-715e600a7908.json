@@ -1,0 +1,19 @@
+{
+  "entryWord": "jux (la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mollejón, piedra de afilar, piedra de amolar",
+  "definitionDialect": "general",
+  "additional_text": "nla (19927/1615)",
+  "examples": [
+    {
+      "example_maya": "Ich aʼ bʼaʼay y-okʼ aʼ meesaj-ej, teʼ yan in-jux-iij",
+      "example_spa": "Adentro del matate que está sobre la mesa, allí está mi mollejón",
+      "dialect": null
+    }
+  ],
+  "uuid": "34873ffb-eb09-4ffd-a2cd-715e600a7908"
+}

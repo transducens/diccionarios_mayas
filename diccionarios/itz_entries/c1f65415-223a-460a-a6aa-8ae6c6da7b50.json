@@ -1,0 +1,24 @@
+{
+  "entryWord": "chʼechʼejkij",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "lleno (de sacos, cajas)",
+  "definitionDialect": "",
+  "additional_text": "adj2 rz CHʼEEJ (1) cfr chʼechʼeejkij",
+  "examples": [
+    {
+      "example_maya": "Chʼe-chʼej-kij aʼ bʼaʼay-ej",
+      "example_spa": "Está bien lleno la red",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chʼe-chʼej-kij et-el mak aʼ kʼu=naj-ej",
+      "example_spa": "Está bien llena de gente la iglesia",
+      "dialect": null
+    }
+  ],
+  "uuid": "c1f65415-223a-460a-a6aa-8ae6c6da7b50"
+}

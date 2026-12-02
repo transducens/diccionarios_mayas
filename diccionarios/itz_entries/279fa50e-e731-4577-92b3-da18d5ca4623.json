@@ -1,0 +1,29 @@
+{
+  "entryWord": "kaʼax",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aunque, aunque sea, tal vez",
+  "definitionDialect": "es",
+  "additional_text": "(1a) adv I aʼ tuux k-u-kim-il-ej, kaʼax kim-en-ej yan u-jok-s-äb-äl tak t-uy-otoch (199122266-68)",
+  "examples": [
+    {
+      "example_maya": "In-kaʼaj kaʼax ich jaʼ",
+      "example_spa": "Voy, aunque sea dentro del agua",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼax maʼan ten u-laakʼ pero bʼen-es!",
+      "example_spa": "Aunque no tengo otro, pero ¡llévalo!",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-im-pak-t-aj-ech i maʼ tal-eech Kaʼax maʼ tal-eech, a meyaj je-la-ej a-ti-aʼal",
+      "example_spa": "Te esperé y no viniste Aunque no viniste el trabajo este es tuyo, para ti",
+      "dialect": null
+    }
+  ],
+  "uuid": "279fa50e-e731-4577-92b3-da18d5ca4623"
+}

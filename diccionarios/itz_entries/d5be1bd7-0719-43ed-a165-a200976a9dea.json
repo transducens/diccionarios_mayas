@@ -1,0 +1,39 @@
+{
+  "entryWord": "ixchʼup (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mujer, hembra",
+  "definitionDialect": "Spanish",
+  "additional_text": "n2cia (1991327) (1991331-32) (19912089) (199122218-21) rz CHʼUP (1) cfr ixchokoj chʼup, ixkʼakʼas-chʼup, ixsäk chʼup, ixsaʼsakʼ chʼup, ixyaʼax-ʼich chʼup, ixʼaʼal-chʼup, ixʼokʼol-chʼup",
+  "examples": [
+    {
+      "example_maya": "uy-al in-wakax-ej, ix-chʼup",
+      "example_spa": "La cría de mi vaca es una hembra",
+      "dialect": null
+    },
+    {
+      "example_maya": "li joʼm-ij u-man ix-chʼup-ej",
+      "example_spa": "Y terminó de pasar la mujer",
+      "dialect": null
+    },
+    {
+      "example_maya": "aʼ-kaʼ, (t-u-)chemaʼ-t-aj-ooʼ, uy-il-aʼ-ooʼ u-ʼix-chʼup-ej",
+      "example_spa": "cuando espiaron a ver a la mujer",
+      "dialect": null
+    },
+    {
+      "example_maya": "i aʼ-loʼ u-meyaj ix-chʼup",
+      "example_spa": "y eso es trabajo de mujer",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tulakal u-tzʼok aʼ kʼin, k-u-joʼm-ol aʼ mes-ej, k-u-kʼoch-ol ix-chʼup, u-chʼaaʼ u-ta-kʼin",
+      "example_spa": "Todos los últimos días que terminan el mes, llega la mujer a recoger su dinero",
+      "dialect": null
+    }
+  ],
+  "uuid": "d5be1bd7-0719-43ed-a165-a200976a9dea"
+}

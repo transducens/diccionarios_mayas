@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼutzʼkintik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ahumarlo, ennegrecerlo",
+  "definitionDialect": "es",
+  "additional_text": "caus2 cfr bʼutzʼsik, bʼuutzʼtik",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej tan-u-bʼutzʼ-kin-t-ik u-nokʼ",
+      "example_spa": "El hombre está ahumando su ropa",
+      "dialect": null
+    }
+  ],
+  "uuid": "dafcc3a2-c547-47dc-a8f0-17d51dad8bdd"
+}

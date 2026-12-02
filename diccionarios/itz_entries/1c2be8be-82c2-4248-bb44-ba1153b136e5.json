@@ -1,0 +1,24 @@
+{
+  "entryWord": "jelik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "vestirse, cambiarse (de ropa)",
+  "definitionDialect": "",
+  "additional_text": "vr rz JEL (1)",
+  "examples": [
+    {
+      "example_maya": "Bix a-jel-ik a-bʼaj?",
+      "example_spa": "¿Cómo te vistes? (19932/2275)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-in-jel-ik im-baj",
+      "example_spa": "Me estoy cambiando (de ropa)",
+      "dialect": null
+    }
+  ],
+  "uuid": "1c2be8be-82c2-4248-bb44-ba1153b136e5"
+}

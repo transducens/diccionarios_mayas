@@ -1,0 +1,19 @@
+{
+  "entryWord": "ii",
+  "entryWordDialect": "itza",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "y, entonces",
+  "definitionDialect": "es",
+  "additional_text": "conj (1992317) Puede alargarse paralingüísticamente rz IJ (2) cfr ij (2a), iij",
+  "examples": [
+    {
+      "example_maya": "li, t-u-pät-a(j) bin u-tzimin aʼ winik-ej",
+      "example_spa": "Y el hombre dejó su caballo, dicen",
+      "dialect": "itza"
+    }
+  ],
+  "uuid": "0207f26d-a4c1-4661-88e9-f1b86d1f12c5"
+}

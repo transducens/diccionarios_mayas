@@ -1,0 +1,19 @@
+{
+  "entryWord": "yaläl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "extenderse",
+  "definitionDialect": "es",
+  "additional_text": "vi ʼvi(celer) rz YÄL (1) cfr yälbʼaj",
+  "examples": [
+    {
+      "example_maya": "Aʼ jaʼ-ej tan-u-yal-äl tak t-u-jol inw-otoch",
+      "example_spa": "El agua está extendiéndose hasta la puerta de mi casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "76a80344-8b9c-413d-b2ab-901569d56d80"
+}

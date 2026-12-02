@@ -1,0 +1,19 @@
+{
+  "entryWord": "ambʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ayudado",
+  "definitionDialect": "Español",
+  "additional_text": "part2 rz AAN (1) cfr anbʼil, antik",
+  "examples": [
+    {
+      "example_maya": "U-kʼaʼt-ij am-bʼil y-okʼ u-likʼ-il",
+      "example_spa": "Necesita ayudarlo para que se levante",
+      "dialect": null
+    }
+  ],
+  "uuid": "196d768a-a126-417c-997b-bda319815a4f"
+}

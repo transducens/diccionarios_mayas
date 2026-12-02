@@ -1,0 +1,29 @@
+{
+  "entryWord": "yum (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "padre",
+  "definitionDialect": "",
+  "additional_text": "nla No se usa en discurso directo sin tat (1a)",
+  "examples": [
+    {
+      "example_maya": "u-yum aj-Jwan-ej jach ʼayikʼal",
+      "example_spa": "El papa de Juan es muy rico",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-Jwan-ej yum",
+      "example_spa": "Juan es padre",
+      "dialect": null
+    },
+    {
+      "example_maya": "aʼ yum-ej",
+      "example_spa": "El padre",
+      "dialect": null
+    }
+  ],
+  "uuid": "37ffebf8-1aaa-4cce-bcb5-09551b25c121"
+}

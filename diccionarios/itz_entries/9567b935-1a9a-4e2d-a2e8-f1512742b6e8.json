@@ -1,0 +1,19 @@
+{
+  "entryWord": "nepʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "morder (ej, uñas)",
+  "definitionDialect": "Español",
+  "additional_text": "vt rz NEEPʼ (1) cfr neepʼtik",
+  "examples": [
+    {
+      "example_maya": "Aʼ paal-ej jach k-u-ne(e)pʼ-t-ik uy-ichʼak",
+      "example_spa": "El niño mucho muerde sus uñas",
+      "dialect": null
+    }
+  ],
+  "uuid": "9567b935-1a9a-4e2d-a2e8-f1512742b6e8"
+}

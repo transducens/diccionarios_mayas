@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼulul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "magullarse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vi ʼvi(celer)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-kʼul-ul im-pach",
+      "example_spa": "Mi espalda está magullándose",
+      "dialect": null
+    }
+  ],
+  "uuid": "83ea3e99-6688-4d01-abaa-cb1a422b07bf"
+}

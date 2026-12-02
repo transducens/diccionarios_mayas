@@ -1,0 +1,39 @@
+{
+  "entryWord": "paay-chiʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rezo, devoción, oración, rosario",
+  "definitionDialect": "",
+  "additional_text": "(a) cptnva (nval & n1) (199168-9) (199123136-38) (199123161-63) (199123309-11) rcs PAAY (4), CHI (1)",
+  "examples": [
+    {
+      "example_maya": "T-a-kaʼan-s-aj aʼ paay=chiʼ tiʼij a-paal-ej?",
+      "example_spa": "¿Le enseñaste la doctrina a tú hijo?",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-naʼ ij inw-ätan-ej, yan u-men-t-ik-ooʼ paay=chiʼ",
+      "example_spa": "Mi madre y mi esposa tienen que hacer rezos My mother and my wife have to make devotions",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan paay=chiʼ, k-u-men-bʼ-el miisaj, tulakal",
+      "example_spa": "Hay rezos, se hace misa, todo",
+      "dialect": null
+    },
+    {
+      "example_maya": "k-u-jokʼ-s-ik-ooʼ ti prosesiyoon jum=pʼe akʼabʼ aʼ paay=chiʼ-ooʼ ti kaayej-ej",
+      "example_spa": "lo sacan en procesión una noche, los rezos están en la calle",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ kibʼ-ej, k-u-tʼäbʼ-ik-ooʼ, tan-(u)y-uch-ul paay=chiʼ",
+      "example_spa": "La vela, (cuando) lo prenden hacen rezo",
+      "dialect": null
+    }
+  ],
+  "uuid": "5a40c9d6-42e0-4d07-b81d-e0bafff8f626"
+}

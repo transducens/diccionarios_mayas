@@ -1,0 +1,19 @@
+{
+  "entryWord": "naykʼatak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "meciéndose",
+  "definitionDialect": "Spanish",
+  "additional_text": "adj3 var näykätak sin nänäykij",
+  "examples": [
+    {
+      "example_maya": "Nay-kʼ-atak aʼ naj-ej, ya u-kaʼaj ti lubʼ-ul",
+      "example_spa": "Se mece la casa, ya se va a caer",
+      "dialect": null
+    }
+  ],
+  "uuid": "87e586d3-bb7b-435c-baba-ff63d2c5221b"
+}

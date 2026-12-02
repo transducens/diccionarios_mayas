@@ -1,0 +1,34 @@
+{
+  "entryWord": "sum (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "lazo, mecate",
+  "definitionDialect": "",
+  "additional_text": "nla cfr ajbʼakʼ-sum, ajbʼäkʼ-sum, ajbʼaakʼ-sum, ajkop-sum, ajkoop-sum, ajmen-sum, bʼäkʼ-sum, chʼot-sum, ixkop-sum, jal-sum ff, jel-sum ff, kop-sum, koop-sum, tzok-sum, wachʼ-sum, wächʼ-sum sin mekaatej (1a)",
+  "examples": [
+    {
+      "example_maya": "Aʼ sum, jeʼ-loʼ-eʼ, sum polok",
+      "example_spa": "El lazo ese, es lazo grueso (199122117-18)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chen u-tus i maʼan mix u-sum-il, jal=kʼäʼ u-man-äl",
+      "example_spa": "Sólo es mentiras y no tiene ni mecate, suelto anda (199124271-272)",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-tzʼaj aʼ sum-ej tiʼij u-kin-s-ik(-al)-00ʼ",
+      "example_spa": "Di el lazo para que lo maten (19807/232)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Αʼ wakax-ej chil-aʼan y-okʼ aʼ sum-ej",
+      "example_spa": "El ganado está echado sobre el lazo (19927/164)",
+      "dialect": null
+    }
+  ],
+  "uuid": "62dda9d8-3a3e-43ab-b6a3-dd2016d45e28"
+}

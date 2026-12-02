@@ -1,0 +1,19 @@
+{
+  "entryWord": "taan uyok",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "planta de su pie",
+  "definitionDialect": "Spanish",
+  "additional_text": "frnposd (n1b of nlb) rcs TAAN (3), OK (4) cfr taan ok",
+  "examples": [
+    {
+      "example_maya": "u-taan(-il) inw-ok",
+      "example_spa": "la planta de mi pie",
+      "dialect": null
+    }
+  ],
+  "uuid": "82b7a7b6-787f-4de8-950c-1c73ea8c1086"
+}

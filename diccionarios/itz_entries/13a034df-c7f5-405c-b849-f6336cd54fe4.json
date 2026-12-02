@@ -1,0 +1,19 @@
+{
+  "entryWord": "yan usuʼtal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tener vergüenza",
+  "definitionDialect": "",
+  "additional_text": "frest (exist nvp) rcs YAAN (1), SUʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej maʼ tun-tal t-u-men yan u-suʼtal",
+      "example_spa": "El hombre no viene porque tiene vergüenza",
+      "dialect": null
+    }
+  ],
+  "uuid": "13a034df-c7f5-405c-b849-f6336cd54fe4"
+}

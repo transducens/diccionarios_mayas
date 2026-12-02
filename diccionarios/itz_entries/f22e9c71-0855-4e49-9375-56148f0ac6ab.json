@@ -1,0 +1,34 @@
+{
+  "entryWord": "tak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hasta tuʼux, tak tuʼux donde, hasta donde",
+  "definitionDialect": "general",
+  "additional_text": "prep (1991266-67) (19912102) (1991412-14) (19911773) cfr tak bʼaje laj, tak teʼloʼ sin aastaj (1a)",
+  "examples": [
+    {
+      "example_maya": "I tak inw-akʼ siis=pomeen-aj-ij",
+      "example_spa": "Y hasta mi lengua, se entumió",
+      "dialect": null
+    },
+    {
+      "example_maya": "i aʼ kʼin jeʼ-loʼ-ej tak bʼa-jeʼ-laʼ-ej",
+      "example_spa": "y desde ese día hasta ahora",
+      "dialect": null
+    },
+    {
+      "example_maya": "Laʼayti-ooʼ-ej käj-aʼan-ooʼ tak Chal u-bʼen-il Poptun",
+      "example_spa": "Ellos viven hasta el Chal, en el camino de Poptún",
+      "dialect": null
+    },
+    {
+      "example_maya": "k-u-man-s-ik t-u-pol tak t-u-ni uy-al uy-ok",
+      "example_spa": "lo pasa por la cabeza hasta la punta de los dedos del pie",
+      "dialect": null
+    }
+  ],
+  "uuid": "f22e9c71-0855-4e49-9375-56148f0ac6ab"
+}

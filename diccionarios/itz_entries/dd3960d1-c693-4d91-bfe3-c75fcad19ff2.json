@@ -1,0 +1,24 @@
+{
+  "entryWord": "nokoy (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "nublado, oscuro",
+  "definitionDialect": "es",
+  "additional_text": "radj cfr nonokoy; nokoy-nokoy sin bʼuʼbʼutzʼ",
+  "examples": [
+    {
+      "example_maya": "Nokoy aʼ kʼin-ej",
+      "example_spa": "El día, sol está nublado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Nokoy u-sak aʼ kʼin-ej",
+      "example_spa": "Está nublado la luz del sol",
+      "dialect": null
+    }
+  ],
+  "uuid": "dd3960d1-c693-4d91-bfe3-c75fcad19ff2"
+}

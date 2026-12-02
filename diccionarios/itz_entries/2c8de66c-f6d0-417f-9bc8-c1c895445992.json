@@ -1,0 +1,24 @@
+{
+  "entryWord": "kimen (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "muerto",
+  "definitionDialect": "",
+  "additional_text": "adj4c (19911794-95) Jach kim-en aʼ pekʼ-ej Está bien muerto el perro ʼadj(redup) cfr ixkimen-icham, kimen-kimen",
+  "examples": [
+    {
+      "example_maya": "Lub-ij kim-en et-el jum=pak tzʼon",
+      "example_spa": "Cayó muerto de un balazo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Si tech-ej kim-en-ech, waʼye muk-aʼan ki-baj",
+      "example_spa": "Si tú estás muerta aquí estamos sepultados",
+      "dialect": null
+    }
+  ],
+  "uuid": "2c8de66c-f6d0-417f-9bc8-c1c895445992"
+}

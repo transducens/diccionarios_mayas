@@ -1,0 +1,19 @@
+{
+  "entryWord": "chulbʼaj (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "caída (de chorro)",
+  "definitionDialect": "es",
+  "additional_text": "nvaf cfr chul (1b), chuul (1a)",
+  "examples": [
+    {
+      "example_maya": "u-chul-bʼaj aʼ jaʼ-ej",
+      "example_spa": "la caída del chorro de agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "e67c7a9e-bc43-4e7d-82e8-5eef11759651"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "juukʼ (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "gatear",
+  "definitionDialect": "general",
+  "additional_text": "vact cfr ajjuukʼ, ixjuukʼ",
+  "examples": [
+    {
+      "example_maya": "Juuk-n-en!",
+      "example_spa": "¡Gatea!",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kat-ij kaʼ juukʼ-n-ak-ech",
+      "example_spa": "Quiero que gatees",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-bʼet-ik u-juukʼ",
+      "example_spa": "Está haciendo que gatee",
+      "dialect": null
+    }
+  ],
+  "uuid": "a9f14d6b-db07-4152-914c-3523b6e9a52b"
+}

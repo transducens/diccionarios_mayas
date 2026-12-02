@@ -1,0 +1,19 @@
+{
+  "entryWord": "tamtal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ahondarse",
+  "definitionDialect": "Español",
+  "additional_text": "vinco rz TAM (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tam-tal aʼ jaʼ-ej",
+      "example_spa": "Se está ahondando el agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "627c004e-a49a-4a9b-bacb-9abfb5dc4339"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "kuxtalil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "existencia",
+  "definitionDialect": "es",
+  "additional_text": "n3d",
+  "examples": [
+    {
+      "example_maya": "K-u-tut-l-ik u-kux-tal-il",
+      "example_spa": "Sigue, continúa su existencia",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-in-tʼutʼ-l-ik in-kux-tal-il",
+      "example_spa": "Estoy siguiendo mi existencia, vida",
+      "dialect": null
+    }
+  ],
+  "uuid": "47d85720-41df-499e-ab56-db289501df1e"
+}

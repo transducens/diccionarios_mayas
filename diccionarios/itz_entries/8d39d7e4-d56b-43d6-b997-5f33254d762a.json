@@ -1,0 +1,19 @@
+{
+  "entryWord": "ya-kunaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estimado, contemplado",
+  "definitionDialect": "",
+  "additional_text": "part1 rcs YAJ (3), KUN (2) cfr yaj-kunaʼan",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej jach ya-kun-aʼan",
+      "example_spa": "El hombre es muy estimado",
+      "dialect": null
+    }
+  ],
+  "uuid": "8d39d7e4-d56b-43d6-b997-5f33254d762a"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "uustik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "inflarlo, soplarlo, ventilarlo",
+  "definitionDialect": "general",
+  "additional_text": "vt Vocal puede acortarse en formas con la base transitiva var ustik cfr usuttik",
+  "examples": [
+    {
+      "example_maya": "U-kaʼaj uy-us-t-ej",
+      "example_spa": "Va a soplarlo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-uy-us-t-ik uy-ixiʼim",
+      "example_spa": "Está ventilando su maíz",
+      "dialect": null
+    }
+  ],
+  "uuid": "501c325c-48ae-4674-aad6-bb55244b5807"
+}

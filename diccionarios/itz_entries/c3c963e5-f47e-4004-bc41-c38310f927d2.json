@@ -1,0 +1,29 @@
+{
+  "entryWord": "katoolikoj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "católico",
+  "definitionDialect": "Esp",
+  "additional_text": "(1a) adj (199123132-134)",
+  "examples": [
+    {
+      "example_maya": "Peero(j), yan xan mak-ooʼ, kaasi(j) taan-kooch-ej, peero(j) katoolikoj",
+      "example_spa": "Pero también hay gente, casi la mitad, pero católico",
+      "dialect": null
+    },
+    {
+      "example_maya": "aj-katoolikoj winik-ej",
+      "example_spa": "el hombre católico",
+      "dialect": null
+    },
+    {
+      "example_maya": "ix-katoolikoj chʼup-ej",
+      "example_spa": "la mujer católico",
+      "dialect": null
+    }
+  ],
+  "uuid": "c3c963e5-f47e-4004-bc41-c38310f927d2"
+}

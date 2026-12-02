@@ -1,0 +1,24 @@
+{
+  "entryWord": "tzʼajaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "dado, puesto",
+  "definitionDialect": "",
+  "additional_text": "part1",
+  "examples": [
+    {
+      "example_maya": "K-u-takʼ-äl et-el aʼ kʼuch tzʼaj-aʼan men aʼ chämach-ej",
+      "example_spa": "Se pega con el hilo puesto por el señor (19911873)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ kum-ej tzʼaj-aʼan natzʼ t-aʼ kʼaakʼ-ej",
+      "example_spa": "La olla está puesta cerca del fuego (19927/169)",
+      "dialect": null
+    }
+  ],
+  "uuid": "9e7e947b-160f-42e8-ad25-35af186e7415"
+}

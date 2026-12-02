@@ -1,0 +1,29 @@
+{
+  "entryWord": "-ok (2)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "irrealis, estatus intransitivo dependiente",
+  "definitionDialect": "",
+  "additional_text": "IRREAL, EID (19927/2834) (19932/2164) (19933/16) -Vk suf",
+  "examples": [
+    {
+      "example_maya": "In-kʼaʼt-ij kaʼ pochʼ-bʼ-ok inw-otoch",
+      "example_spa": "Quiero que desbaraten mi casa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan ox=pʼe kʼin kʼoch-ok-en waʼyej",
+      "example_spa": "Tengo tres días que llegué aquí",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ tzʼoʼk-ok im-bʼet-ik",
+      "example_spa": "No he terminado de hacerlo",
+      "dialect": null
+    }
+  ],
+  "uuid": "f019fa92-da04-464a-81ed-430385c66eb3"
+}

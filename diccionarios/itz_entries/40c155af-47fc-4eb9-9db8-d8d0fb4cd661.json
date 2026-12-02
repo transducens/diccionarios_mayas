@@ -1,0 +1,19 @@
+{
+  "entryWord": "kiʼtesäjaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hecho sabroso",
+  "definitionDialect": "",
+  "additional_text": "part1 kitesäjaʼan > kiʼsäjaʼan (op) rz KIʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Kiʼ-t-es-äj-aʼan aʼ janal-ej",
+      "example_spa": "Está sabrosa la comida",
+      "dialect": null
+    }
+  ],
+  "uuid": "40c155af-47fc-4eb9-9db8-d8d0fb4cd661"
+}

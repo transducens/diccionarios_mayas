@@ -1,0 +1,19 @@
+{
+  "entryWord": "jebʼkʼetak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "abre y cierra",
+  "definitionDialect": "es",
+  "additional_text": "adj3 cfr jebʼkʼetak",
+  "examples": [
+    {
+      "example_maya": "U-jol aʼ naj-ej jebʼ-kʼ-etak",
+      "example_spa": "La puerta de la casa abre y cierra",
+      "dialect": null
+    }
+  ],
+  "uuid": "b903e991-c1ba-4996-be76-1abfeb35658d"
+}

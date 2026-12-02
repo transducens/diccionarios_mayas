@@ -1,0 +1,19 @@
+{
+  "entryWord": "pixil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cubrirse",
+  "definitionDialect": "",
+  "additional_text": "vi ʼvi(celer) rz PIX (1)",
+  "examples": [
+    {
+      "example_maya": "Kaʼ man-oʼon-ej tan-u-pix-il aʼ kuch-ooʼ-ej",
+      "example_spa": "Cuando pasamos, estaban tapando las cargas",
+      "dialect": null
+    }
+  ],
+  "uuid": "ac2e7262-f480-4676-b1cd-a4bd6411e3ed"
+}

@@ -1,0 +1,39 @@
+{
+  "entryWord": "jokʼol (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "salir",
+  "definitionDialect": "",
+  "additional_text": "vir (19911612) (199123241-44) cfr ajjokʼol, ixjokʼol",
+  "examples": [
+    {
+      "example_maya": "Ki-kaʼaj kiw-il-aʼ bʼix ki-bʼel ti jokʼ-ol et-el aj-Josej",
+      "example_spa": "Vamos a ver como vamos a salir con José",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jok-een tiʼ okʼ-ot",
+      "example_spa": "Salí a bailar",
+      "dialect": null
+    },
+    {
+      "example_maya": "Laʼaytiʼ jokʼ-ij jol-ej",
+      "example_spa": "El salió ayer",
+      "dialect": null
+    },
+    {
+      "example_maya": "k-in-jokʼ-ol ti tzʼon",
+      "example_spa": "salgo a tirar",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-chaʼan-t-ik-ooʼ kanal tuʼux k-uy-il-ik-ooʼ k-u-jokʼ-ol u-yum-il aʼ kabʼ t-u-jobʼon aʼ cheʼ-ej",
+      "example_spa": "Ven arriba, donde ven salir las abejas del hueco del palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "4827f648-677a-4a64-9c06-78e54dceaf55"
+}

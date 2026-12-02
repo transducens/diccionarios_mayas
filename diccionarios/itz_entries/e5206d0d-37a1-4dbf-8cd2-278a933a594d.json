@@ -1,0 +1,19 @@
+{
+  "entryWord": "mix toj",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "todavía no",
+  "definitionDialect": "Spanish",
+  "additional_text": "fradv (neg adv) rz TOJ (1) sin maʼ toj",
+  "examples": [
+    {
+      "example_maya": "Mix toj joʼm-ok u-meyaj",
+      "example_spa": "Todavía no ha terminado su trabajo",
+      "dialect": null
+    }
+  ],
+  "uuid": "e5206d0d-37a1-4dbf-8cd2-278a933a594d"
+}

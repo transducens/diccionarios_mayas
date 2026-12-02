@@ -1,0 +1,24 @@
+{
+  "entryWord": "juntesik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "unirlo, reunirlo, unificarlo",
+  "definitionDialect": "es",
+  "additional_text": "vtlb rz JUN (1)",
+  "examples": [
+    {
+      "example_maya": "Bʼel in-kaaj in-jun-t-es aʼ mak-oo-ej t-u-men jach xak=pul-ooʼ y-okʼ poliitikaj",
+      "example_spa": "Voy a reunir la gente porque están muy revueltas, fregadas por la política",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-in-jun-t-es-ik(-00)",
+      "example_spa": "Los reuno",
+      "dialect": null
+    }
+  ],
+  "uuid": "d49ac2ea-b039-40e7-a596-6569119d66f7"
+}

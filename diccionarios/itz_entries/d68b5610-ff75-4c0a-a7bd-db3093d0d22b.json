@@ -1,0 +1,24 @@
+{
+  "entryWord": "mukʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "fuerza de",
+  "definitionDialect": "general",
+  "additional_text": "n3a, n3c",
+  "examples": [
+    {
+      "example_maya": "Yan ki-tzʼik u-mukʼ-il aʼ naj-ej",
+      "example_spa": "Tenemos que reforzar la casa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼet-ej u-mukʼil a-jan-al, kaʼax tzʼeʼ-tzʼe(e)k-tak",
+      "example_spa": "Haga el esfuerzo de comer, aunque sea poquito a poquito (19932/2368)",
+      "dialect": null
+    }
+  ],
+  "uuid": "d68b5610-ff75-4c0a-a7bd-db3093d0d22b"
+}

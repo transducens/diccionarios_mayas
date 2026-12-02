@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼaʼ uchiʼ",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "su saliva",
+  "definitionDialect": "Spanish",
+  "additional_text": "frnposd (n1b of n1b) rz CHIʼ (1) cfr kʼaʼ chiʼ",
+  "examples": [
+    {
+      "example_maya": "U-kaʼ u-chi-ej jach tät",
+      "example_spa": "Su saliva es muy espesa",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "313270ec-5fad-4b41-a46d-4808d1b03400"
+}

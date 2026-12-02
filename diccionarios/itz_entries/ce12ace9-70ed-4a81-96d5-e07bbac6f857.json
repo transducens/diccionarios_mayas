@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼoʼolmajaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ha sido pagado, ha sido pagador",
+  "definitionDialect": "",
+  "additional_text": "part1b cfr bʼoʼolnajaʼan",
+  "examples": [
+    {
+      "example_maya": "bʼoʼol-m-aj-aʼan-en",
+      "example_spa": "he sido pagado o he sido pagador (19807/31g)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼoʼol-m-aj-aʼan-en t-u-men aʼ tzʼul-ej",
+      "example_spa": "He sido pagado por el rico (19807/411)",
+      "dialect": null
+    }
+  ],
+  "uuid": "ce12ace9-70ed-4a81-96d5-e07bbac6f857"
+}

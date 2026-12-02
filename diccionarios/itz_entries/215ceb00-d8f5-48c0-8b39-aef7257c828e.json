@@ -1,0 +1,44 @@
+{
+  "entryWord": "manäl (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pasar",
+  "definitionDialect": "Español",
+  "additional_text": "vir (1991215) (199123364-67) var man (3a) cfr ajmanäl, ixmanäl; ajmanäl-bʼej, manij kʼin",
+  "examples": [
+    {
+      "example_maya": "Tan-u-man-äl y-okʼ-ol",
+      "example_spa": "Está pasando encima",
+      "dialect": null
+    },
+    {
+      "example_maya": "Man-ij y-okʼ-ol tulakal Maʼan u-tzik",
+      "example_spa": "Pasó encima de todo No tiene respeto",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼi-kʼin u-man-äl aʼ chokoj-ej?",
+      "example_spa": "¿Cuándo pasará el calor?",
+      "dialect": null
+    },
+    {
+      "example_maya": "aʼ tuʼux k-in-bʼel t-in-man(-äl)-ej",
+      "example_spa": "donde yo voy pasando",
+      "dialect": null
+    },
+    {
+      "example_maya": "I ʼaastaj u-joʼm-ol u-men-bʼ-el aʼ miisa(j) laʼ mak-ooʼ k-u-man-äl, uy-utzʼ-in-t-ooʼ aʼ kalabʼeera(j) ʼaanimas yan t-aʼ meesaj-ej",
+      "example_spa": "Y hasta que terminen de hacer la misa, la gente pasan a besar la calavera de ánimas que está en la mesa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-Jwan-ej kʼux-uk u-tzem Bʼa-laj man-ij t-u-pach u-kʼux-uk-il",
+      "example_spa": "A Juan le dolía el pecho Ahora le paso a la espalda el dolor",
+      "dialect": null
+    }
+  ],
+  "uuid": "215ceb00-d8f5-48c0-8b39-aef7257c828e"
+}

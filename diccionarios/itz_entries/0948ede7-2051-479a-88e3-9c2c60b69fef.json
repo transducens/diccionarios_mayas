@@ -1,0 +1,29 @@
+{
+  "entryWord": "jebik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "abrirlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr (199115139-41) rz JEB (1) cfr jebkesik; käs-jebik",
+  "examples": [
+    {
+      "example_maya": "Jeb-eʼ u-jol naj!",
+      "example_spa": "¡Abre la puerta!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Baax=u-kaaj maʼt-a-jeb-aj u-jol naj?",
+      "example_spa": "¿Porqué no abriste la puerta?",
+      "dialect": null
+    },
+    {
+      "example_maya": "A(a)sta(j) inw-al-ik tech ke k-a-jebʼ-eʼ aw-ich-ej k-a-jeb-ik",
+      "example_spa": "Hasta que te diga que abrás tus ojos los abres",
+      "dialect": null
+    }
+  ],
+  "uuid": "0948ede7-2051-479a-88e3-9c2c60b69fef"
+}

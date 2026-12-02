@@ -1,0 +1,24 @@
+{
+  "entryWord": "ʼorasiyon",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "oración",
+  "definitionDialect": "",
+  "additional_text": "(1a) nla (19912346-52) ʼorasiyon > ʼorasiyoon (op); ʼorasiyon > ‘orasyon (op)",
+  "examples": [
+    {
+      "example_maya": "Aʼ ʼorasiyon-ej k-u-pääy",
+      "example_spa": "La oración llama",
+      "dialect": null
+    },
+    {
+      "example_maya": "Mas chen nuk-uch koʼlel y-ojel-ooʼ et-el puuroj tzʼak, puuro(j) pok=cheʼ, et-el u-ʼorasiyon-ooʼ, k-u-bʼet-ik-ooʼ, ti kʼoj-aʼan",
+      "example_spa": "Sólo grandes mujeres sabían (curar) con pura medicina, puras hierbas, con sus oraciones que hacían a los enfermos",
+      "dialect": null
+    }
+  ],
+  "uuid": "a3915136-278b-4d44-a3d6-687a2b61459f"
+}

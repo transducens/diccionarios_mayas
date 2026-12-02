@@ -1,0 +1,24 @@
+{
+  "entryWord": "säyik",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "descomponerlo (huesos)",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr",
+  "examples": [
+    {
+      "example_maya": "Aʼ paal tuʼux lubʼ-ij t-aʼ tzimin-ej, t-u-säy-aj u-kʼabʼ",
+      "example_spa": "El niño donde cayó de la bestia, descompuso su mano",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ paal-ej tan-u-säy-ik u-kʼabʼ uy-etʼok",
+      "example_spa": "El niño le descompone el brazo a su compañero",
+      "dialect": null
+    }
+  ],
+  "uuid": "68f97130-e678-47c6-90e4-1f5df26e6f04"
+}

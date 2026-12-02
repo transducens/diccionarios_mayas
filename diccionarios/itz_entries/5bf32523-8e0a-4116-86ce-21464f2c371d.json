@@ -1,0 +1,19 @@
+{
+  "entryWord": "chokoj upol",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tener la cabeza caliente, estar pensativo estar lleno de problemas",
+  "definitionDialect": "es",
+  "additional_text": "stphr (adj & nlb) rts CHOK (2), POL (1) cf chokoj",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej, jach chokoj u-pol t-u-men jach yaabʼ u-pʼax",
+      "example_spa": "El hombre tiene muy caliente la cabeza porque tiene mucha deuda",
+      "dialect": null
+    }
+  ],
+  "uuid": "5bf32523-8e0a-4116-86ce-21464f2c371d"
+}

@@ -1,0 +1,39 @@
+{
+  "entryWord": "uchak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tal vez, quizás",
+  "definitionDialect": "",
+  "additional_text": "adv, advasp Derivación no es seguro cfr chak (1a)",
+  "examples": [
+    {
+      "example_maya": "Uch-ak im-bʼel",
+      "example_spa": "Tal vez vaya",
+      "dialect": null
+    },
+    {
+      "example_maya": "Uch-ak, pat-al kik-il-ik, bʼaʼal=cheʼ-iʼij",
+      "example_spa": "Tal vez podemos ver animales allí (19911132)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Uch-ak u-maʼloʼ-tal",
+      "example_spa": "Tal vez se compone (19912423)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Uch-ak maʼ u-kaʼ=kʼaʼam-tal",
+      "example_spa": "Tal vez no se arrecia otra vez (19912478)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pero bʼa-laj, uch-ak u-bʼet-ik yax=kʼin",
+      "example_spa": "Pero ahora, tal vez hace verano (199124114)",
+      "dialect": null
+    }
+  ],
+  "uuid": "80691361-e38c-437d-b087-6be4780e6a51"
+}

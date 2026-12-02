@@ -1,0 +1,19 @@
+{
+  "entryWord": "tutuskij",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estibado",
+  "definitionDialect": "Spanish",
+  "additional_text": "adj2 ʼpart4 rz TUS (3)",
+  "examples": [
+    {
+      "example_maya": "Tu-tus-kij u-tun-ich-il aʼ witz-ej",
+      "example_spa": "Está estibada el pedregal del cerro",
+      "dialect": null
+    }
+  ],
+  "uuid": "4bab380c-e04d-4529-b4d8-f34713990d19"
+}

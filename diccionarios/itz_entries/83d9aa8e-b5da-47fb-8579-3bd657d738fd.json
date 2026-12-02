@@ -1,0 +1,24 @@
+{
+  "entryWord": "täkʼtal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pegarse",
+  "definitionDialect": "",
+  "additional_text": "vp rz TÄKʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Täkʼ-l-aj-ij aʼ winik t-aʼ päkʼ-ej",
+      "example_spa": "Se pegó el hombre a la pared",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ a-täkʼ-tal t-u-leʼ aʼ xaʼan-ej t-u-men yan xux-iʼij",
+      "example_spa": "No te pegués en la hoja del guano porque hay avispa allí",
+      "dialect": null
+    }
+  ],
+  "uuid": "83d9aa8e-b5da-47fb-8579-3bd657d738fd"
+}

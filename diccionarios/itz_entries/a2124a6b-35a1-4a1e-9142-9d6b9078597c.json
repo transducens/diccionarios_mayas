@@ -1,0 +1,24 @@
+{
+  "entryWord": "mengwaantej (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "menguante",
+  "definitionDialect": "general",
+  "additional_text": "nla (ocho días despues de la luna llena) El mejor tiempo para trabajos agrícolas y trabajos de construcción cfr kwaarto-mengwaantej",
+  "examples": [
+    {
+      "example_maya": "Aʼ luunaj tan-u-bʼe-t-ik mengwaantej",
+      "example_spa": "La luna está haciendo menguante",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-mengwaantej aʼ luunaj",
+      "example_spa": "la menguante de la luna",
+      "dialect": null
+    }
+  ],
+  "uuid": "a2124a6b-35a1-4a1e-9142-9d6b9078597c"
+}

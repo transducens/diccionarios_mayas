@@ -1,0 +1,24 @@
+{
+  "entryWord": "lukʼil",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "lodo de, basura de",
+  "definitionDialect": "Spanish",
+  "additional_text": "n3a rz LUKʼ (2) cfr lukʼ (2a)",
+  "examples": [
+    {
+      "example_maya": "Aʼ bʼej-ej yan u-lukʼ-il",
+      "example_spa": "El camino tiene lodo",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-chiʼ aʼ jaʼ-ej, jach (yan) u-lukʼ-il",
+      "example_spa": "La orilla del lago tiene mucho lodo",
+      "dialect": null
+    }
+  ],
+  "uuid": "68b576a2-97bb-42d5-8c9e-14f65e07b9a1"
+}

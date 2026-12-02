@@ -1,0 +1,44 @@
+{
+  "entryWord": "mix-maak",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "nadie, ninguno",
+  "definitionDialect": "Spanish",
+  "additional_text": "neg pro (neg & n1) rz MAAK (1)",
+  "examples": [
+    {
+      "example_maya": "Mix=maak uy-ojel u-ʼooraj-il aʼ kim-il-ej",
+      "example_spa": "Ninguno sabe la hora de la muerte",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼan mix=maak",
+      "example_spa": "No había nadie (1991254)",
+      "dialect": null
+    },
+    {
+      "example_maya": "mix=maak uy-ojel",
+      "example_spa": "nadie lo sabe (1991830)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Mix=maak t-uy-il-aj u-chʼäk-bʼ-äl aʼ cheʼ-ej",
+      "example_spa": "Nadie vio la cortada de la madera (1991831-32)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼ t-uy-aʼl-aj aʼ noj-och winik-ej, aj-waay-ej, ke maʼ u-saak-tal mix=maak",
+      "example_spa": "Entonces dijo el señor, el brujo, que no tenga miedo nadie (19911832-34)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Mix=maak t-uy-il-aj, mix=maak uy-oj-el tuʼux bʼin-ij aʼ winik-e(j)",
+      "example_spa": "Nadie lo vio, nadie sabe donde fue el hombre (19921150-52)",
+      "dialect": null
+    }
+  ],
+  "uuid": "a26197cb-106d-4567-b63f-ea46bbacbddf"
+}

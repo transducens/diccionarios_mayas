@@ -1,0 +1,24 @@
+{
+  "entryWord": "tabʼäl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "caer en anzuelo o trampa",
+  "definitionDialect": "general",
+  "additional_text": "vir ʼvi(celer)",
+  "examples": [
+    {
+      "example_maya": "Tabʼ-ij aʼ käy-ej",
+      "example_spa": "Cayó en el anzuelo el pescado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tabʼ-ij t-aʼ lej-ej",
+      "example_spa": "Cayó en la trampa",
+      "dialect": null
+    }
+  ],
+  "uuid": "4b54de01-8271-4c50-ab7e-c24e0261bee6"
+}

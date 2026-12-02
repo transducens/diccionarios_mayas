@@ -1,0 +1,19 @@
+{
+  "entryWord": "älik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tender (sobre el piso)",
+  "definitionDialect": "",
+  "additional_text": "vtr",
+  "examples": [
+    {
+      "example_maya": "Tan-inw-äl-ik u-luʼum-il ich inw-otoch",
+      "example_spa": "Estoy tendiendo el piso de mi casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "b1904a58-ab28-4884-aa90-7d2f9a34e679"
+}

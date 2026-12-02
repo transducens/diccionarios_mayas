@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼabʼ pax",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "baqueta de marimba",
+  "definitionDialect": "Español",
+  "additional_text": "frnposd (nlb of nva4) rz PÄX (1)",
+  "examples": [
+    {
+      "example_maya": "u-kabʼaʼ pax-ej",
+      "example_spa": "baquetas de marimba",
+      "dialect": null
+    }
+  ],
+  "uuid": "f01965c0-9351-458c-86a6-c912b2479b6e"
+}

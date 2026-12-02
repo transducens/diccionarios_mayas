@@ -1,0 +1,29 @@
+{
+  "entryWord": "kʼätän-kaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "atravesado, perpendicular",
+  "definitionDialect": "",
+  "additional_text": "cptadj (adj & N) rz KABʼ (2) cfr kaʼ (4), kʼätaʼan",
+  "examples": [
+    {
+      "example_maya": "Laj ʼooraj kät-än=kaʼt-aʼ bʼej-ej",
+      "example_spa": "A cada rato se cruza la calle",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼche-ej kät-än=kaʼt-aʼbej-ej",
+      "example_spa": "El palo está atravesado en la calle",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kiʼ t-aw-ich a-man kät-än=kaʼ ich kaj",
+      "example_spa": "Te gusta andar atravesando calles entre el pueblo (regaño)",
+      "dialect": null
+    }
+  ],
+  "uuid": "44e701d8-ee1c-4e3c-b5c4-9511a20c3646"
+}

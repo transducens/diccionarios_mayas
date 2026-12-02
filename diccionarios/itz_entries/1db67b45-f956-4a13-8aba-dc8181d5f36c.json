@@ -1,0 +1,24 @@
+{
+  "entryWord": "wenel (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sueño",
+  "definitionDialect": "es",
+  "additional_text": "nvi, nva2b (19932/85)",
+  "examples": [
+    {
+      "example_maya": "Lukʼ-ij in-wen-el, paʼ-ij in-wen-el",
+      "example_spa": "Se me quitó el sueño",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ wen-el-ej jach kiʼ",
+      "example_spa": "El dormir es muy sabroso",
+      "dialect": null
+    }
+  ],
+  "uuid": "1db67b45-f956-4a13-8aba-dc8181d5f36c"
+}

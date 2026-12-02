@@ -1,0 +1,19 @@
+{
+  "entryWord": "yan etel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hay con eso, basta, es suficiente",
+  "definitionDialect": "es",
+  "additional_text": "frest (exist nr) rcs YAAN (1) ET (1) cfr yan yetel",
+  "examples": [
+    {
+      "example_maya": "Yan et-el aʼ-loʼ t-a-tzʼon-aj-ej",
+      "example_spa": "Hay con eso que tiraste",
+      "dialect": null
+    }
+  ],
+  "uuid": "432a21f8-634b-42da-b8f4-25b4acb76459"
+}

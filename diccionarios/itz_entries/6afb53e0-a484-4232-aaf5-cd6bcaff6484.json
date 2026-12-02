@@ -1,0 +1,34 @@
+{
+  "entryWord": "mumil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "lo tierno",
+  "definitionDialect": "general",
+  "additional_text": "n3b, n3d",
+  "examples": [
+    {
+      "example_maya": "u-mum-il",
+      "example_spa": "lo tierno",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-mum-il pok=cheʼ",
+      "example_spa": "legumbres, hojas tiernas para comer",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ix-nokʼol jeʼ-loj, laʼaytiʼ k-u-kap-äl u-jan-t-ej bʼin, u-chiiʼ, u-mum-il uy-ok aʼ keej-ej",
+      "example_spa": "El gusano ese, el comienza a comerlo, dicen, a morder lo tierno de la pata del venado (19911656-58)",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kuʼum-ej yaabʼ u-mum-il t-in-kol",
+      "example_spa": "Mis ayotes, hay muchos tiernos en mi milpa (19808/62)",
+      "dialect": null
+    }
+  ],
+  "uuid": "6afb53e0-a484-4232-aaf5-cd6bcaff6484"
+}

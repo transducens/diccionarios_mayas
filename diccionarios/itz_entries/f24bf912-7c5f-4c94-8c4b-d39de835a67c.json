@@ -1,0 +1,29 @@
+{
+  "entryWord": "kajtalil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aldea, caserío, rancho, vivienda, finca, hogar",
+  "definitionDialect": "es",
+  "additional_text": "n3d (1991223-6) (1992388-91) rz KAJ (1) cfr kaj (1a); et-kajtalil",
+  "examples": [
+    {
+      "example_maya": "Aʼ kaj-tal-il jeʼ-loj, laj kim-ij u-yum-il",
+      "example_spa": "En el pueblo ese, murieron todos los dueños, habitantes",
+      "dialect": "itz"
+    },
+    {
+      "example_maya": "Waʼyej käj-aʼan-oʼon, ti jum=pʼe moʼnok kaj-tal-il u-kʼabʼaʼ, Ix-Luʼ",
+      "example_spa": "Aquí estamos viviendo en una pequeña aldea que se llama IxLu",
+      "dialect": "itz"
+    },
+    {
+      "example_maya": "aʼ uch-ij-ej, Tayasal, tuʼux yan, ruinaj-ooʼ tuʼux yan, kaj-tal-il-tak, aj-Maayaj-00 kux-l-aj-ooʼ-iʼij",
+      "example_spa": "anteriormente fue Tayasal, donde hay ruinas, donde habían viviendas, de los Mayas que vivieron allí",
+      "dialect": "itz"
+    }
+  ],
+  "uuid": "f24bf912-7c5f-4c94-8c4b-d39de835a67c"
+}

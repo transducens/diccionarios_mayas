@@ -1,0 +1,19 @@
+{
+  "entryWord": "temtal",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "empozarse tuʼux k-u-tem-tal jaʼ donde se encharca aqua, charca",
+  "definitionDialect": "Español",
+  "additional_text": "vp rz TEM (1) cfr tembʼaj, temel",
+  "examples": [
+    {
+      "example_maya": "tem-l-aj-ij",
+      "example_spa": "se empozó",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "1278ae67-2552-4789-bfdf-3d218ed301b0"
+}

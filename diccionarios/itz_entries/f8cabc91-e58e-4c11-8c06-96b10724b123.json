@@ -1,0 +1,19 @@
+{
+  "entryWord": "teʼlo",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "allá",
+  "definitionDialect": "Español",
+  "additional_text": "adv (19927/2225) rcs TEʼ (3), -LOʼ (1) cfr teʼloʼ",
+  "examples": [
+    {
+      "example_maya": "Teʼ-lo waʼan jun=teek cheʼ",
+      "example_spa": "Allí está parado un palo",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "f8cabc91-e58e-4c11-8c06-96b10724b123"
+}

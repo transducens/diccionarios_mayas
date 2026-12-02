@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼikik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rasurar",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr rz TZʼIK (1) sin resuraartik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tzʼik-ik u-meʼex",
+      "example_spa": "Está rasurando su barba",
+      "dialect": null
+    }
+  ],
+  "uuid": "6e9b6596-7aa1-43d3-9ffe-9a3e514e1463"
+}

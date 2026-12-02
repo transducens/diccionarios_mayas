@@ -1,0 +1,29 @@
+{
+  "entryWord": "-e (2)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estatus transitivo dependiente, estatus transitivo imperativo",
+  "definitionDialect": "",
+  "additional_text": "ETD, ETIMP (19932/2280) (19932/ 2368) (19933/213) cfr -ej (1a), -ej (1b)",
+  "examples": [
+    {
+      "example_maya": "Tzʼiibʼ-t-e(j) aʼ juʼum-ej!",
+      "example_spa": "¡Escriba la carta!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼet-e(j) u-mukʼ-il a-jan-al, kaʼax tzʼeʼ-tzʼe(e)k-tak",
+      "example_spa": "Haga el esfuerzo de comer, aunque sea poquito a poquito",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼl-e(j) ten aʼ-kaʼ u-bʼet-ej-ej",
+      "example_spa": "Dímelo cuando lo haga",
+      "dialect": null
+    }
+  ],
+  "uuid": "3f662427-b350-41f9-86b9-e98035d0ee22"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "wa-bʼaʼax",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "algo, alguno, alguna cosa, pronombre indefinido",
+  "definitionDialect": "Spanish",
+  "additional_text": "pro (prt & pro) rz WAJ (2) cfr wa-max",
+  "examples": [
+    {
+      "example_maya": "Yan ki-bʼet-ik wa=bʼaʼax",
+      "example_spa": "Tenemos que hacer algo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tal-es wa=bʼaʼax ti jan-bʼ-äl!",
+      "example_spa": "¡Trae cualquiera cosa para comer! (19932/2543)",
+      "dialect": null
+    }
+  ],
+  "uuid": "89911ae2-6d7d-4b2c-b569-d7dda9222d77"
+}

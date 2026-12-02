@@ -1,0 +1,19 @@
+{
+  "entryWord": "xiʼxiʼiltal",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sentir escalofrío",
+  "definitionDialect": "Spanish",
+  "additional_text": "vinco rz XIʼIL (1) cfr xiʼxiʼilbʼaj (a), xiʼxiʼil-keʼel (b), xiʼxiʼil-keʼeltal",
+  "examples": [
+    {
+      "example_maya": "Kaʼ sas-aj-ij-ej maʼ kiʼ inw-ool K-u-xiʼ-xiʼil-tal im-pach",
+      "example_spa": "Cuando amaneció, no me sentía bién Sentía escalofrío en mi espalda",
+      "dialect": "Itza'/Spanish"
+    }
+  ],
+  "uuid": "edc2cc54-2c34-4e18-a6eb-986e5c39fee1"
+}

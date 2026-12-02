@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chal-tunaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Chaltunaj, Lago Petén Itzá",
+  "definitionDialect": "",
+  "additional_text": "np (1992319-20) Su etimología puede ser Chal=tun=naj (Chaltun & casa) o Chal=tun=jaʼ (Chaltun & agua)",
+  "examples": [
+    {
+      "example_maya": "kʼoch-ij t-u-jaal aʼ noj jaʼ, aʼ noj jaʼ-i(l) Chal-tun-(j)aj",
+      "example_spa": "llegó a la orilla de la laguna, la laguna de Chaltunah",
+      "dialect": null
+    }
+  ],
+  "uuid": "9455edf9-8eeb-484d-af25-75269910274f"
+}

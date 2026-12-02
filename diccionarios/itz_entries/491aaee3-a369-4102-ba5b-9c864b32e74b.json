@@ -1,0 +1,19 @@
+{
+  "entryWord": "miisil",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "en la barrida, barrida",
+  "definitionDialect": "Spanish",
+  "additional_text": "ger rz MIIS (1)",
+  "examples": [
+    {
+      "example_maya": "Tan u-miis-il inw-otoch",
+      "example_spa": "Están en (el trabajo de) la barrida de mi casa (19927/2656)",
+      "dialect": null
+    }
+  ],
+  "uuid": "491aaee3-a369-4102-ba5b-9c864b32e74b"
+}

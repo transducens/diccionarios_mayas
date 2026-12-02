@@ -1,0 +1,24 @@
+{
+  "entryWord": "uknal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "con (alguien), estar presente con",
+  "definitionDialect": "",
+  "additional_text": "nr, n7b (19911477) (19932/22105) cfr äknal, etel",
+  "examples": [
+    {
+      "example_maya": "I aʼ-kaʼ natzʼ-äk t-aw-uk-nal-ej",
+      "example_spa": "Y cuando se acerque contigo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Meyaj-n-en t-inw-uk-nal",
+      "example_spa": "Trabaja conmigo",
+      "dialect": null
+    }
+  ],
+  "uuid": "57ebd483-8fac-4955-9fc8-962963a54676"
+}

@@ -1,0 +1,64 @@
+{
+  "entryWord": "maʼloʼ (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "bueno, bien, digno, justo, fiel, amable, grato, fácil, útil",
+  "definitionDialect": "es",
+  "additional_text": "adj, adv (197910/14) (19932/4107) maʼloʼ > maʼlooʼ (op) Históricamente maʼ=lobʼ > maʼloʼ vars maʼaʼloʼ, maʼlooʼ cfr LOBʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Aj-Josej-ej jach maʼloʼ tiʼij ix-Mariiya(j)",
+      "example_spa": "José es muy bueno para María",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ maʼloʼ",
+      "example_spa": "No es bueno (es infiel)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ-laj jach maʼloʼ",
+      "example_spa": "Este es muy bueno",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼloʼ uy-aʼl-ik",
+      "example_spa": "Lo dice, pronuncia bien",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼloʼ u-meyaj-il",
+      "example_spa": "Es fácil trabajarlo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼloʼ yan-il",
+      "example_spa": "Está bién",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼloʼ-en (/Maʼloʼ yan-en)",
+      "example_spa": "Estoy bien",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼloʼ, kʼabʼeet",
+      "example_spa": "Bueno, sirve, hace falta",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ maʼloʼ waʼyeʼ-iʼij",
+      "example_spa": "No es bueno aquí",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼloʼ-tak-ooʼ",
+      "example_spa": "Están buenos todos",
+      "dialect": null
+    }
+  ],
+  "uuid": "3f373d9f-f71c-4139-8ad8-f92137172229"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "kuuch xotʼal tuʼpal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cicatriz (lit, lugar cortado borrado)",
+  "definitionDialect": "Español",
+  "additional_text": "frn (n1 part3 part3) rcs XOTʼ (1), TUP (2) cfr tuʼpal xotʼalil",
+  "examples": [
+    {
+      "example_maya": "in-kuuch xotʼ-al tup-al",
+      "example_spa": "mi cicatriz",
+      "dialect": null
+    }
+  ],
+  "uuid": "68c5a674-3157-4c57-b82d-946d6cbc5306"
+}

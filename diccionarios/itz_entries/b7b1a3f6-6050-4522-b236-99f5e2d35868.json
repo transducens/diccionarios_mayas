@@ -1,0 +1,19 @@
+{
+  "entryWord": "tziitzaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pringado",
+  "definitionDialect": "es",
+  "additional_text": "part1",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej tziitzʼ-aʼan et-el kʼikʼ",
+      "example_spa": "El hombre está pringado con sangre",
+      "dialect": null
+    }
+  ],
+  "uuid": "b7b1a3f6-6050-4522-b236-99f5e2d35868"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "yaxkuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "adelantarlo",
+  "definitionDialect": "es",
+  "additional_text": "caus2",
+  "examples": [
+    {
+      "example_maya": "Tan-u-yax-kun-t-ik u-meyaj",
+      "example_spa": "Está adelantado su trabajo",
+      "dialect": null
+    }
+  ],
+  "uuid": "280f00b4-ecd2-42ad-aa76-7f62d2703460"
+}

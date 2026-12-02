@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼäkʼbʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "enredarse",
+  "definitionDialect": "es",
+  "additional_text": "vaf",
+  "examples": [
+    {
+      "example_maya": "Aʼ akʼ-ej tan-u-bʼäkʼ-bʼaj",
+      "example_spa": "El bejuco está enredándose (19932/2378)",
+      "dialect": null
+    }
+  ],
+  "uuid": "d4982755-a0d4-4440-90fe-007915f1687b"
+}

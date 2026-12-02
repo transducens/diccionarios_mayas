@@ -1,0 +1,34 @@
+{
+  "entryWord": "mukʼ-yajtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aguantarlo, sufrirlo",
+  "definitionDialect": "general",
+  "additional_text": "cptvt (N & n1) ʼpas2 rz YAJ (3)",
+  "examples": [
+    {
+      "example_maya": "ya ma t-in-mukʼ=yaj-t-ik in-näkʼ",
+      "example_spa": "ya no puedo aguantar mi estomago (199113128)",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-mukʼ=yaj-t-aj tulakal aʼ noj yax=kʼin jeʼ-laʼ man-ij-ej",
+      "example_spa": "Aguanté todo este gran verano que pasó (199124192)",
+      "dialect": null
+    },
+    {
+      "example_maya": "maʼ suk in-mukʼ=yaj-t-ik keʼel",
+      "example_spa": "no tengo costumbre de aguantar frío (19922113)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan im-mäkʼ=yaj-t-ik in-wen-el",
+      "example_spa": "Tengo que aguantar mi sueño (197910/2233)",
+      "dialect": null
+    }
+  ],
+  "uuid": "5160cdff-53ff-4370-bac6-bcaac02b00b0"
+}

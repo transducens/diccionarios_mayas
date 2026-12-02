@@ -1,0 +1,34 @@
+{
+  "entryWord": "pʼis (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "romana, medida, cuerda de tierra",
+  "definitionDialect": "",
+  "additional_text": "nva4 (199122335-36) (19911226-28) (19926/129) cfr pʼiis (b); cheʼil pʼis, cheʼil upʼis, kʼaanil pʼis sins mekaatej (1b), tareeyaj (1a)",
+  "examples": [
+    {
+      "example_maya": "li, yan u-pʼis-ooʼ tuʼux k-u-pʼis-ik-00ʼ bʼoon u-ʼal-il",
+      "example_spa": "Y tienen sus romanas donde pesan cuánto es su peso",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-kuuch aʼ pʼis",
+      "example_spa": "el lugar de la medida (la balanza)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ-laʼ maʼloʼ, tikin, jach t-u-pʼis, jun=tuul meekʼ u-chun",
+      "example_spa": "Este es bueno, seco, muy a su medida, una brazada de tronco",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tak tuʼux kʼoch-ij aʼ pʼis-ej?",
+      "example_spa": "¿Hasta dónde llegó la medida?",
+      "dialect": null
+    }
+  ],
+  "uuid": "c475f9f8-26a3-4fc8-bb05-c4197fb370cc"
+}

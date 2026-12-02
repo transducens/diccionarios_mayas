@@ -1,0 +1,29 @@
+{
+  "entryWord": "chʼanäl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sanarse",
+  "definitionDialect": "",
+  "additional_text": "vir (199122241-42) (19799/2734)",
+  "examples": [
+    {
+      "example_maya": "I wa maʼ tun-chʼan-al-ej, yan u-ta-sä-bʼ-äl y-okʼ tzimin",
+      "example_spa": "Y si no sana tienen que traerlo sobre bestia",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chʼan-ij aʼ yaj-il-ej",
+      "example_spa": "Sanó la herida",
+      "dialect": null
+    },
+    {
+      "example_maya": "Wa k-a-bʼel tiʼ kaj-ej, jeʼ-wal=a-chʼan-äl-e(j)",
+      "example_spa": "Si vas al pueblo, tal vez te curas",
+      "dialect": null
+    }
+  ],
+  "uuid": "b1c05956-3c5a-4c4a-b04a-dd1e0f00a2a9"
+}

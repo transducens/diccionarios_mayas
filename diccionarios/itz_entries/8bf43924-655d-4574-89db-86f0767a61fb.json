@@ -1,0 +1,44 @@
+{
+  "entryWord": "naʼ (la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "madre",
+  "definitionDialect": "Spanish",
+  "additional_text": "nla (1991319-20) (199168-9) (197912/1915h) cfr naʼintzil, naaʼ; ajmaʼ-naʼ, ajpuutzʼ-naʼ, ixmaʼ-naʼ, ixnuk-naʼ, naʼ-koj, nuk-naʼ",
+  "examples": [
+    {
+      "example_maya": "u-sukuʼun u-naʼ",
+      "example_spa": "el hermano mayor de su madre",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-jebʼ-aj-ooʼ u-jol aʼ naj-ej et-el in-naʼ",
+      "example_spa": "Abrieron la puerta de la casa con mi mamá",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-naʼ ij inw-ätan-ej, yan u-men-t-ik-00ʼ paay=chiʼ",
+      "example_spa": "Mi madre y mi esposa tienen que hacer rezos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ inw-ojel max in-naʼ",
+      "example_spa": "No sé quien es mi mamá",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ix-Mariiyaj-ej na",
+      "example_spa": "María es madre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ naʼ-ej maʼ bʼin-ij",
+      "example_spa": "La madre no fue",
+      "dialect": null
+    }
+  ],
+  "uuid": "8bf43924-655d-4574-89db-86f0767a61fb"
+}

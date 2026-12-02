@@ -1,0 +1,19 @@
+{
+  "entryWord": "jol-naj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "puerta de casa, entrada de casa, ventana",
+  "definitionDialect": "es",
+  "additional_text": "cptn (n1 & n1) rz JOL (2) cfr ajkänan-jol-naj, jol naj",
+  "examples": [
+    {
+      "example_maya": "aʼ jol=naj-ej",
+      "example_spa": "la puerta",
+      "dialect": null
+    }
+  ],
+  "uuid": "8509e9b8-03d9-417a-98fb-5905961b86cf"
+}

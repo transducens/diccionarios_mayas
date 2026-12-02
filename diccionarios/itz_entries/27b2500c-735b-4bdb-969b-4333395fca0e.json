@@ -1,0 +1,34 @@
+{
+  "entryWord": "kaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cuando, entonces, ya",
+  "definitionDialect": "es",
+  "additional_text": "(3a) adv Generalmente ocurre con el sufijo -ej (2a) frase-final cfr akaʼ -ej, -ej (2a); akaʼ-tiʼ -ej, kaʼ sasak, kaʼ-tiʼ -ej",
+  "examples": [
+    {
+      "example_maya": "Kaʼ joʼm-ok in-meyaj jeʼlaj, baʼax u-laakʼ k-im-bel im-bet-ej?",
+      "example_spa": "Cuando termine este trabajo, ¿qué otro voy hacer?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼkʼoch-een",
+      "example_spa": "Cuando llegué (199127)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ-kaʼt-inw-il-aj",
+      "example_spa": "Cuando lo vi (1991239)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chen aʼ-kaʼ t-inw-uy-aj-ej",
+      "example_spa": "Sólo cuando lo óyi (1991247)",
+      "dialect": null
+    }
+  ],
+  "uuid": "27b2500c-735b-4bdb-969b-4333395fca0e"
+}

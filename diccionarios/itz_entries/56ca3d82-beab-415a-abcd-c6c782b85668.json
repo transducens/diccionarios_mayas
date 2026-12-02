@@ -1,0 +1,24 @@
+{
+  "entryWord": "chʼuuktik (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cuidarlo para cazarlo, espiarlo, vigilarlo",
+  "definitionDialect": "",
+  "additional_text": "vt Vocal puede acortarse en formas con la base transitiva rz CHʼUUK (2) var chʼuktik",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej t-u-chʼu(u)k-t-aj uy-ätan",
+      "example_spa": "El hombre vigiló a su esposa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan bʼaʼax k-u-chʼuuk-t-ik",
+      "example_spa": "Hay algo que vigila",
+      "dialect": null
+    }
+  ],
+  "uuid": "56ca3d82-beab-415a-abcd-c6c782b85668"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "janäl-waj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "comer tortilla",
+  "definitionDialect": "es",
+  "additional_text": "cptvact (vact & n1) (197910/ 2235a) rcs JAN (2), WAJ (1) cfr janal (2b)",
+  "examples": [
+    {
+      "example_maya": "K-inw-il-ik laaytiʼk-u-jan-äl=waj",
+      "example_spa": "Veo que él come tortillas",
+      "dialect": null
+    }
+  ],
+  "uuid": "86c569a2-107e-4ebf-8016-28cebf78aaf2"
+}

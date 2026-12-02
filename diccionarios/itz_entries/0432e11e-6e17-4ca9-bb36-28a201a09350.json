@@ -1,0 +1,19 @@
+{
+  "entryWord": "näkkuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sentarlo",
+  "definitionDialect": "general",
+  "additional_text": "caus2 (19927/2837) sin kulkintik",
+  "examples": [
+    {
+      "example_maya": "Näk-kun-t-ej chan=bʼel a-kuch-ej y-okʼ maʼ u-puchʼ-ul aʼ jaʼas-ej",
+      "example_spa": "Asienta despacio tu carga para que no se golpée el plátano",
+      "dialect": null
+    }
+  ],
+  "uuid": "0432e11e-6e17-4ca9-bb36-28a201a09350"
+}

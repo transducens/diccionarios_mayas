@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼeʼentzilkuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ponerlo peligroso, ponerlo agresivo",
+  "definitionDialect": "general",
+  "additional_text": "casu2",
+  "examples": [
+    {
+      "example_maya": "Pät-äʼ a-bʼax-äl et aʼ paal-ej t-u-men tan-a-kʼeʼen-tzil-kʼun-t-ik",
+      "example_spa": "Dejá de jugar con el niño porque lo estás poniendo peligroso, agresivo",
+      "dialect": null
+    }
+  ],
+  "uuid": "3b0c7af1-1f14-4b14-a600-c5450e745a8b"
+}

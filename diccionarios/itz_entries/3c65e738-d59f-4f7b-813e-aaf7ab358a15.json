@@ -1,0 +1,19 @@
+{
+  "entryWord": "jijichkijtal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cargarse (de fruta)",
+  "definitionDialect": "Spanish",
+  "additional_text": "vinco ʼcaus2 rz JICH (1) cfr jichbaj",
+  "examples": [
+    {
+      "example_maya": "Tan-u-ji-jich-kij-tal aʼ cheʼ-ej",
+      "example_spa": "Está cargándose de fruta el palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "3c65e738-d59f-4f7b-813e-aaf7ab358a15"
+}

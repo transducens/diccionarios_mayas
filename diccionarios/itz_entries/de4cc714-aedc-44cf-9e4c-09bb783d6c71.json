@@ -1,0 +1,39 @@
+{
+  "entryWord": "xetʼel (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "su tramo, pedazo",
+  "definitionDialect": "Spanish",
+  "additional_text": "n5c (19911051-52) cfr xetʼel bʼäkʼ ff",
+  "examples": [
+    {
+      "example_maya": "Tzʼaj ten u-xetʼ-el a-luʼum t-in-meyaj!",
+      "example_spa": "¡Dame un pedazo de tu tierra para que yo trabaje!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Lukʼ-es u-xetʼ-el!",
+      "example_spa": "¡Quítale un pedazo!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Si(y)-iʼ ten u-xetʼ-el a-nokʼ-ej t-u-men jach kiʼ t-inw-ich!",
+      "example_spa": "¡Dame un pedazo de tu ropa porque me gusta mucho!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼ t-in-chʼäk-aj kaʼ=pʼeel u-xetʼ-el cheʼ-ej, kaʼ t-im-päkʼ-aj",
+      "example_spa": "Entonces corté dos pedazos de palo y los sembré",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ xetʼ-el-ej maʼ kiʼ",
+      "example_spa": "El pedazo no sirve",
+      "dialect": null
+    }
+  ],
+  "uuid": "de4cc714-aedc-44cf-9e4c-09bb783d6c71"
+}

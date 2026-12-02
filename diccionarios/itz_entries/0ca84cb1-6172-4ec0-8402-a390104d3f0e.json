@@ -1,0 +1,34 @@
+{
+  "entryWord": "chawak (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "largo",
+  "definitionDialect": "",
+  "additional_text": "adj1b (1991325) cfr tuchawakil; ajchawak kʼuum, ajchawak-kal kʼuum, tzoʼotzel chawak tzimin",
+  "examples": [
+    {
+      "example_maya": "Chawak toj u-bʼel ki-kʼoch-ol",
+      "example_spa": "Está larga todavía la distancia para llegar",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik jeʼ-laʼ jach chawak uy-ool",
+      "example_spa": "Este hombre tiene mucha paciencia",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chawak u-tzoʼotz-el u-pol",
+      "example_spa": "Largo es el pelo de su cabeza",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ix-chʼup-ej chawak u-pik",
+      "example_spa": "La mujer tiene larga su nagua",
+      "dialect": null
+    }
+  ],
+  "uuid": "0ca84cb1-6172-4ec0-8402-a390104d3f0e"
+}

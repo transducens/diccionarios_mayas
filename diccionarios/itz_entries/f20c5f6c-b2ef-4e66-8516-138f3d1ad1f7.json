@@ -1,0 +1,24 @@
+{
+  "entryWord": "tämän-kʼukʼum",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pluma fina (como algodón), lanudo",
+  "definitionDialect": "es",
+  "additional_text": "cptn2dii (n1 & n1) cfr ajtämän-kʼukʼum",
+  "examples": [
+    {
+      "example_maya": "Aj-kax jeʼ-laʼ jach yan u-tämän=kʼukʼum(-il)",
+      "example_spa": "Esta gallina tiene mucha pluma fina",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-kin-s-aj jun=tuul paatoj i jach xan-aj-ij ich in-lukʼ-s-ik u-kʼukʼum-il t-u-men jach yaabʼ u-tämän=kʼukʼum y-alam u-kʼukʼum-al nuk-uch",
+      "example_spa": "Maté un pato y mucho dilaté en quitarle las plumas porque tenía mucha lana debajo de las plumas grandes",
+      "dialect": null
+    }
+  ],
+  "uuid": "f20c5f6c-b2ef-4e66-8516-138f3d1ad1f7"
+}

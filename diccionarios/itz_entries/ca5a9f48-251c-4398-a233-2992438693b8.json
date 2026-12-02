@@ -1,0 +1,29 @@
+{
+  "entryWord": "utakʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "maduro, lo maduro",
+  "definitionDialect": "Español",
+  "additional_text": "adj4, nadj ʼadj(redup), ʼvinco rz TAKʼ (1) cfr takʼ (1c); utakʼ-ʼutakʼ",
+  "examples": [
+    {
+      "example_maya": "Jach u-takʼ aʼ jaʼas-ej",
+      "example_spa": "Está muy maduro el plátano",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tzʼaj ten u-takʼ-ej",
+      "example_spa": "Dame lo maduro",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ jaʼas jeʼ-laʼ ya u-takʼ",
+      "example_spa": "El plátano este ya está maduro",
+      "dialect": null
+    }
+  ],
+  "uuid": "ca5a9f48-251c-4398-a233-2992438693b8"
+}

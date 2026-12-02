@@ -1,0 +1,19 @@
+{
+  "entryWord": "sojbʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "secarse (de hojas)",
+  "definitionDialect": "Español",
+  "additional_text": "vaf ʼcaus2 cfr sojtal",
+  "examples": [
+    {
+      "example_maya": "Tan-u-soj-bʼaj u-leʼ aʼ cheʼ- ej",
+      "example_spa": "Está secándose la hoja del palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "602fd737-be06-436f-af23-607f4d0cf984"
+}

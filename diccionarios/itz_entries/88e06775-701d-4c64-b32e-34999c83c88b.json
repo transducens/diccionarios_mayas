@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzetzelnak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ladeándose, torcido",
+  "definitionDialect": "es",
+  "additional_text": "part4 rz TZEL (1) cfr tzeʼtzeʼelnak",
+  "examples": [
+    {
+      "example_maya": "Tze-tzel-nak wabʼin u-xiʼm-al aʼ winik-ej!",
+      "example_spa": "¡Qué torcido camina el hombre!",
+      "dialect": null
+    }
+  ],
+  "uuid": "88e06775-701d-4c64-b32e-34999c83c88b"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "paay-chiʼ (b)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rezar",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptvact (vact & n1) rcs PAAY (4), CHIʼ (1) cfr ajpaay-chiʼ",
+  "examples": [
+    {
+      "example_maya": "K-u-jokʼ-ol, noj-och kolel ti paay=chiʼ",
+      "example_spa": "Salen grandes señoras a rezar (199123172-73)",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-jopʼ-ol ti reesoj aʼ mak-ooʼ-ej, ti paay=chiʼ",
+      "example_spa": "La gente empiezan a rezar, a rezar (199123188-89)",
+      "dialect": null
+    }
+  ],
+  "uuid": "ab3e0880-9710-4480-8bce-0181ea10accc"
+}

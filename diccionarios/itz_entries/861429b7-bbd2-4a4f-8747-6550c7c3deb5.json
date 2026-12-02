@@ -1,0 +1,34 @@
+{
+  "entryWord": "maʼ-kiʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "porquería, cosa que no sirve",
+  "definitionDialect": "",
+  "additional_text": "cptn3d/3b (neg & adj) rz KIʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Xotʼ-oʼ aʼ bʼäkʼ-ej i lukʼ-es u-maʼ=kiʼ-il",
+      "example_spa": "Corta la carne y le quitas lo que no sirve",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach yaabʼ u-maʼ=kiʼ-il",
+      "example_spa": "Tiene mucho que no sirve",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼan u-maʼ=kiʼ-il",
+      "example_spa": "No tiene nada malo",
+      "dialect": null
+    },
+    {
+      "example_maya": "aʼ maʼ=kiʼ-il-ej",
+      "example_spa": "la porquería, lo que no sirve",
+      "dialect": null
+    }
+  ],
+  "uuid": "861429b7-bbd2-4a4f-8747-6550c7c3deb5"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "kachkʼaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "quebrarse (de golpe)",
+  "definitionDialect": "es",
+  "additional_text": "vi (celer) (19927/2627) var kächkʼaJal rz KÄCH (1) cfr kachäl",
+  "examples": [
+    {
+      "example_maya": "Aʼ cheʼ jeʼ-laʼ maʼ tan-ki-bʼel ki-käx-äʼ t-u-men jach k-u-kach-kʼ-aJ-al",
+      "example_spa": "Este palo no lo vamos a amarrar porque mucho se quiebra",
+      "dialect": "itz"
+    }
+  ],
+  "uuid": "d33f420c-b502-4931-bd08-87aca62c0aac"
+}

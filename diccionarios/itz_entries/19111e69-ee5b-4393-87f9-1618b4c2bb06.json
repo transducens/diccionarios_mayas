@@ -1,0 +1,19 @@
+{
+  "entryWord": "tepʼik (1)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "envolverlo, cubrirlo",
+  "definitionDialect": "Español",
+  "additional_text": "vtr rz TEPʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-in-tepʼ-ik im-paal-ej",
+      "example_spa": "Estoy cubriendo a mi hijo",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "19111e69-ee5b-4393-87f9-1618b4c2bb06"
+}

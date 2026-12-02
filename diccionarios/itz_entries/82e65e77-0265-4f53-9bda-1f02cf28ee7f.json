@@ -1,0 +1,19 @@
+{
+  "entryWord": "toʼik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "envolverse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vr",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej k-u-toʼ-ik u-bʼaj et-el u-bʼuuk",
+      "example_spa": "El hombre se envuelve con su sábana",
+      "dialect": null
+    }
+  ],
+  "uuid": "82e65e77-0265-4f53-9bda-1f02cf28ee7f"
+}

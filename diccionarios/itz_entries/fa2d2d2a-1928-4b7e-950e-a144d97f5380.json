@@ -1,0 +1,19 @@
+{
+  "entryWord": "tʼal-joʼoltik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ponerle la almohada bajo de la cabeza, suspender la cabeza de",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptvt (P & n1) rcs TʼÄL (1), JOʼOL (1) cfr kʼan-joʼoltik",
+  "examples": [
+    {
+      "example_maya": "T-u-tʼal-joʼol-t-aj uy-ätan",
+      "example_spa": "Puso la almohada bajo de la cabeza de su esposa",
+      "dialect": null
+    }
+  ],
+  "uuid": "fa2d2d2a-1928-4b7e-950e-a144d97f5380"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼuʼlul uniʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ahogarse en agua",
+  "definitionDialect": "",
+  "additional_text": "frvi (vi nlb) rcs BʼUL (2), NIʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Bʼuʼl-i(j) u-niʼ t-uy-ok jaʼ",
+      "example_spa": "Se ahogó en el río",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tantoj u-bʼuʼl-ul u-niʼ",
+      "example_spa": "Acaba de ahogarse",
+      "dialect": null
+    }
+  ],
+  "uuid": "ba81b5b1-eda5-4730-a6c9-a994c63a3f0a"
+}

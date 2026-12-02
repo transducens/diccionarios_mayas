@@ -1,0 +1,24 @@
+{
+  "entryWord": "chojkʼotak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "colgando, goteado",
+  "definitionDialect": "es",
+  "additional_text": "adj3",
+  "examples": [
+    {
+      "example_maya": "Choj-kʼ-otak uy-ich aʼ cheʼ-ej",
+      "example_spa": "Colgando está la fruta del palo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Choj-kʼ-otak u-tal aʼ jaʼ-ej",
+      "example_spa": "La lluvia viene cayendo gota por gota",
+      "dialect": null
+    }
+  ],
+  "uuid": "b99d3055-2e26-4825-b22b-76657bd5f7b3"
+}

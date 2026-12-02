@@ -1,0 +1,19 @@
+{
+  "entryWord": "chʼaʼik umukʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "fortalecerse, coger fuerza",
+  "definitionDialect": "es",
+  "additional_text": "frvt (vtr & n1b) rcs CHʼAʼ (1), MUKʼ (1) cfr chʼiʼik umukʼ",
+  "examples": [
+    {
+      "example_maya": "T-u-chʼaʼ-aj u-mukʼ",
+      "example_spa": "Cogió su fuerza",
+      "dialect": null
+    }
+  ],
+  "uuid": "8c28c0f2-d9a0-41ee-9f53-2db650ad637b"
+}

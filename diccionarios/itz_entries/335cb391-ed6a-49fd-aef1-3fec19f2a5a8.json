@@ -1,0 +1,19 @@
+{
+  "entryWord": "-il",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "adjetivo Deriva adjetivos de sustantivos en palabras compuestas",
+  "definitionDialect": "es",
+  "additional_text": "(2) ADJ (adj4a) Tiene relación a -il (1b)",
+  "examples": [
+    {
+      "example_maya": "ix-kol-il=bʼuʼul",
+      "example_spa": "frijol de guía, frijol de milpa",
+      "dialect": "itza'"
+    }
+  ],
+  "uuid": "335cb391-ed6a-49fd-aef1-3fec19f2a5a8"
+}

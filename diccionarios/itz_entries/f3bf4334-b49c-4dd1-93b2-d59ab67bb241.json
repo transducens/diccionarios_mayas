@@ -1,0 +1,34 @@
+{
+  "entryWord": "-teek (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mata",
+  "definitionDialect": "Español",
+  "additional_text": "cln (19911958) cfr jun-teek",
+  "examples": [
+    {
+      "example_maya": "jun=teek",
+      "example_spa": "una mata",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-motz jun=teek cheʼ",
+      "example_spa": "raíz de un palo, de una planta",
+      "dialect": null
+    },
+    {
+      "example_maya": "mix jun=teek k-u-bʼel ti luʼum-iʼ(ij)",
+      "example_spa": "ni una mata va al suelo allí",
+      "dialect": null
+    },
+    {
+      "example_maya": "Waʼyej jokʼ-ij ox=teek tutz",
+      "example_spa": "Aquí nació tres matas de coroszo",
+      "dialect": null
+    }
+  ],
+  "uuid": "f3bf4334-b49c-4dd1-93b2-d59ab67bb241"
+}

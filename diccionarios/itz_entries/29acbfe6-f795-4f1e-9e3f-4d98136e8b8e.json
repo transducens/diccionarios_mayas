@@ -1,0 +1,19 @@
+{
+  "entryWord": "yätzʼik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "exprimirlo (sólido), apretarlo, aplastarlo,",
+  "definitionDialect": "general",
+  "additional_text": "vtr cfr yatzʼkʼesik sins ächʼik, yächʼik",
+  "examples": [
+    {
+      "example_maya": "Yätzʼ-äʼ u-kʼabʼ aʼ winik-ej!",
+      "example_spa": "¡Apretá la mano del hombre!",
+      "dialect": null
+    }
+  ],
+  "uuid": "29acbfe6-f795-4f1e-9e3f-4d98136e8b8e"
+}

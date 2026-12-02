@@ -1,0 +1,19 @@
+{
+  "entryWord": "mansik ubʼaj",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cambiarse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vr rz MAN (3)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-man-s-ik u-bʼaj t-u-laakʼ naj",
+      "example_spa": "Está cambiándose a otra casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "9a605de0-bac4-4ca6-8f2a-329a9cb0808c"
+}

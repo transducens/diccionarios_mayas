@@ -1,0 +1,19 @@
+{
+  "entryWord": "ʼal-ʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "muy pesado",
+  "definitionDialect": "es",
+  "additional_text": "cptadj (redup) (19807/97) rz ʼAL (4) cfr ʼal (4a)",
+  "examples": [
+    {
+      "example_maya": "T-in-män-aj jum=pʼeel aj-ʼal-ʼal chem",
+      "example_spa": "Compré una canoa pesada",
+      "dialect": null
+    }
+  ],
+  "uuid": "766fe1f4-9498-4d7d-8ff6-4b25e763bf64"
+}

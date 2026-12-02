@@ -1,0 +1,19 @@
+{
+  "entryWord": "naykʼaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "agacharse, cantearse de lado, caerse de lado",
+  "definitionDialect": "Spanish",
+  "additional_text": "vi (celer) (19926/119c) Cantearse de lado (naykʼaJal) contrasta con caerse de cabeza (lebʼkʼaJal) rz NÄY (1), NAY (1) var näykʼaJal cfr lebʼkʼaJal, nayäl",
+  "examples": [
+    {
+      "example_maya": "Aʼ naj-ej tan-u-näy-k-aJ-al",
+      "example_spa": "La casa está agachándose",
+      "dialect": null
+    }
+  ],
+  "uuid": "62b537f9-b41a-4ff9-83f0-8ada8973d377"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "febʼreeroj",
+  "entryWordDialect": null,
+  "altEntryWord": "FEBʼREEROJ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "febrero",
+  "definitionDialect": "Spanish",
+  "additional_text": "N (Esp febrero) np",
+  "examples": [
+    {
+      "example_maya": "li, k-u-chuʼum-p-aJ-al u-meyaj-il ti juulyo(j), i k-u-joʼm-ol, ʼaasta(j) chum-uk u-mes-i(l) febreero(j)",
+      "example_spa": "Y se da principio al trabajo en julio y termina hasta el medio mes de febrero (199122273-76)",
+      "dialect": null
+    },
+    {
+      "example_maya": "t-u-tzʼok u-mes-i(l) febʼreero(j), yan in-kaʼ-sut t-inw-otoch",
+      "example_spa": "al fin del mes de febrero, tengo que regresar a mi casa (19922195-96)",
+      "dialect": null
+    }
+  ],
+  "uuid": "cd3dca2b-bd08-40b5-b64f-143a07aa4816"
+}

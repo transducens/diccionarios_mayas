@@ -1,0 +1,24 @@
+{
+  "entryWord": "Maayaj Itzaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "idioma Maya Itzáj",
+  "definitionDialect": "",
+  "additional_text": "frn (np np)",
+  "examples": [
+    {
+      "example_maya": "K-in-tʼan Maayaj Itzaj",
+      "example_spa": "Hablo Maya Itzaj",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ Maayaj Itzaj-ej jach yutzil tʼan",
+      "example_spa": "Maya Itzáj es un idioma muy bonito El cierre glotal de ʼItzaj generalmente no se escribe",
+      "dialect": null
+    }
+  ],
+  "uuid": "003fa3a8-a87b-46d9-8845-d8f8a095550e"
+}

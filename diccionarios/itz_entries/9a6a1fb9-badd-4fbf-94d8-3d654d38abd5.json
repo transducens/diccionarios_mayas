@@ -1,0 +1,19 @@
+{
+  "entryWord": "chi-chaan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pequeño (de personas y animales)",
+  "definitionDialect": "",
+  "additional_text": "cptadj (X & A?) chi(n)=chan > chi(n)chaan (op) rcs CHIN (1), CHAN (1) cfr chi-chaan, chin-chan",
+  "examples": [
+    {
+      "example_maya": "u-chi-chan priimaj u-tat",
+      "example_spa": "la prima menor del padre",
+      "dialect": null
+    }
+  ],
+  "uuid": "9a6a1fb9-badd-4fbf-94d8-3d654d38abd5"
+}

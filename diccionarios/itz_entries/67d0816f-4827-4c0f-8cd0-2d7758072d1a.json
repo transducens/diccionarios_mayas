@@ -1,0 +1,19 @@
+{
+  "entryWord": "petex-kaʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "partes limpias de",
+  "definitionDialect": "",
+  "additional_text": "cptn3a (x & n1) rcs PEET (1), KABʼ (2) cfr kaʼ (4)",
+  "examples": [
+    {
+      "example_maya": "u-pet-ex=kaʼ-il aʼ kol-ej",
+      "example_spa": "las partes limpias de la milpa, lo limpio de la milpa dentro de la montaña",
+      "dialect": null
+    }
+  ],
+  "uuid": "67d0816f-4827-4c0f-8cd0-2d7758072d1a"
+}

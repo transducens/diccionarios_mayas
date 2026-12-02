@@ -1,0 +1,34 @@
+{
+  "entryWord": "oʼlal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "por parte de",
+  "definitionDialect": "",
+  "additional_text": "nr, n6a okʼolal > oʼlal (op) rz OKʼ (1) cfr okʼolal, tuyoʼlal",
+  "examples": [
+    {
+      "example_maya": "t-aw-oʼ-l-al",
+      "example_spa": "por tu parte",
+      "dialect": null
+    },
+    {
+      "example_maya": "t-uy-oʼ-l-al",
+      "example_spa": "por su parte",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-aw-oʼl-al tal-een",
+      "example_spa": "Por tí vine, por tu culpa vine",
+      "dialect": null
+    },
+    {
+      "example_maya": "Xen t-inw-oʼl-al!",
+      "example_spa": "¡Vete en mi lugar! (19932/22101)",
+      "dialect": null
+    }
+  ],
+  "uuid": "9a11215b-fe80-4bfd-8521-1add1720e1a2"
+}

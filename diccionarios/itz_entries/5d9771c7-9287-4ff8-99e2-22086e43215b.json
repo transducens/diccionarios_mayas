@@ -1,0 +1,24 @@
+{
+  "entryWord": "Roosaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rosa (hombre y mujer)",
+  "definitionDialect": "",
+  "additional_text": "(1a) np cfr ixRoosaj",
+  "examples": [
+    {
+      "example_maya": "ix-Roosaj",
+      "example_spa": "la (doña) Rosa",
+      "dialect": null
+    },
+    {
+      "example_maya": "aj-Roosaj",
+      "example_spa": "Rosa",
+      "dialect": null
+    }
+  ],
+  "uuid": "5d9771c7-9287-4ff8-99e2-22086e43215b"
+}

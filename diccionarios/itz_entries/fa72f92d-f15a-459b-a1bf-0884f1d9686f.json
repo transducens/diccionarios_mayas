@@ -1,0 +1,19 @@
+{
+  "entryWord": "nätʼik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "apretarlo, prensarlo",
+  "definitionDialect": "general",
+  "additional_text": "vtr",
+  "examples": [
+    {
+      "example_maya": "Likʼ-es aʼ cheʼ-ej t-u-men tan-u-nätʼ-ik in-kʼabʼ",
+      "example_spa": "Levanta el palo porque me está prensando la mano",
+      "dialect": null
+    }
+  ],
+  "uuid": "fa72f92d-f15a-459b-a1bf-0884f1d9686f"
+}

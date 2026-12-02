@@ -1,0 +1,24 @@
+{
+  "entryWord": "ʼox-pʼeel jaabʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "el año antepasado, hace tres años",
+  "definitionDialect": "",
+  "additional_text": "frn, fradv (num & cln n1) cfr ʼox-pʼeel jaabʼil",
+  "examples": [
+    {
+      "example_maya": "Ox=pʼe jaabʼ kim-ik im-paal",
+      "example_spa": "Hace tres años que murió mi niño",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ich ʼox-pʼeel jaabʼ in-kaʼaj in-män-äʼ inw-otoch",
+      "example_spa": "Dentro de tres años voy a comprar mi casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "a18bc204-596b-4198-b3b6-39ab2b8bc351"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "taataj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "papá",
+  "definitionDialect": "",
+  "additional_text": "nla En discurso directo Se usa con cariño a hombres menores o niños var taat cfr tat (1a)",
+  "examples": [
+    {
+      "example_maya": "A: Teʼyoos in-noj-och=tat",
+      "example_spa": "A: Buenos días abuelito",
+      "dialect": null
+    },
+    {
+      "example_maya": "B: Waʼyeʼ yan-en-ej taataj",
+      "example_spa": "B: Aquí está su hijo, papá",
+      "dialect": null
+    }
+  ],
+  "uuid": "1a1df01a-7a01-49e5-bbbc-d09564ac63e8"
+}

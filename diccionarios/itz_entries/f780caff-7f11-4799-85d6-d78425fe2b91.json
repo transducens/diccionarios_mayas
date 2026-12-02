@@ -1,0 +1,19 @@
+{
+  "entryWord": "jebʼaʼankil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ya abierto",
+  "definitionDialect": "es",
+  "additional_text": "partlc",
+  "examples": [
+    {
+      "example_maya": "Aʼ-kaʼ kʼoch-een t-inw-otoch-ej u-jol inw-otoch-ej ya jebʼ-aʼan-k-il",
+      "example_spa": "Cuando llegué a mi casa, la puerta de mi casa ya estaba abierta",
+      "dialect": null
+    }
+  ],
+  "uuid": "f780caff-7f11-4799-85d6-d78425fe2b91"
+}

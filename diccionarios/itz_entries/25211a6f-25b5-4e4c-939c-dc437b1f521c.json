@@ -1,0 +1,29 @@
+{
+  "entryWord": "yokʼolal (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "para qué",
+  "definitionDialect": "esp",
+  "additional_text": "SUB y-okʼ-ol-al > yoʼlal (op) rz OKʼ (1) var yoʼlal (b) cfr okʼolal, yokʼ (c), yokʼol (c)",
+  "examples": [
+    {
+      "example_maya": "K-a-chʼuy-kin-t-ik y-okʼ kʼaakʼ, y-okʼ-ol-al u-tikin-tal",
+      "example_spa": "Lo colgás sobre el fuego para que se seque (19911628-29)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Y-okʼ-ol-al a-chʼan-äl-ej, t-in-ta-s-aj-ech t-inw-otoch",
+      "example_spa": "Para que sanes, te traje a mi casa (19932/1761)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼin-een t-inw-otoch y-okʼ-ol(-al) in-jan-t-ik",
+      "example_spa": "Fui a mi casa para comerlo (19933/334)",
+      "dialect": null
+    }
+  ],
+  "uuid": "25211a6f-25b5-4e4c-939c-dc437b1f521c"
+}

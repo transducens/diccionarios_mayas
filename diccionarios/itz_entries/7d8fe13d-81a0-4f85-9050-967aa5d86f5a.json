@@ -1,0 +1,24 @@
+{
+  "entryWord": "ixkosineeraj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cocinera",
+  "definitionDialect": "es",
+  "additional_text": "n2cia (199122163-64) rz KOSINEERAJ (1)",
+  "examples": [
+    {
+      "example_maya": "Aʼ ʼayikʼal-ej k-u-käx-t-ik ix-chup-ej aʼ-loʼu-kabʼaʼ ix-kosineeraj",
+      "example_spa": "El rico busca la mujer, esa se llama cocinera",
+      "dialect": null
+    },
+    {
+      "example_maya": "in(w-ix-)kosineeraj",
+      "example_spa": "mi cocinera",
+      "dialect": null
+    }
+  ],
+  "uuid": "7d8fe13d-81a0-4f85-9050-967aa5d86f5a"
+}

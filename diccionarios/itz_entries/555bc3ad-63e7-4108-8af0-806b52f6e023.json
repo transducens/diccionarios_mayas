@@ -1,0 +1,24 @@
+{
+  "entryWord": "tuunaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "emborracharse por varias días",
+  "definitionDialect": "es",
+  "additional_text": "(1b) vact",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tuunaj",
+      "example_spa": "Está emborachándose",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tulakal aʼ semaanaj k-u-tuunaj",
+      "example_spa": "Toda la semana se emboracha",
+      "dialect": null
+    }
+  ],
+  "uuid": "555bc3ad-63e7-4108-8af0-806b52f6e023"
+}

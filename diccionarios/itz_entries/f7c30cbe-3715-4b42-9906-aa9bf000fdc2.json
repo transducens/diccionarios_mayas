@@ -1,0 +1,34 @@
+{
+  "entryWord": "ajkax",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pollo, gallina",
+  "definitionDialect": "",
+  "additional_text": "n2di (Gallus gallus) (atr) rz KAX (1) cfr ixkax, ixkʼokʼech, ixpäkʼ, ixpooyaj, kax (1a); ajbʼox kax, ajchäk kax, ajkʼän kax, ajkʼaʼay-kax, ajmejen kax, ajsäk kax, ixchʼichʼ kax, ixnuk-kax, ixpäkʼ-kax, janäl-kax, janäl-ʼajkax, kinsäj-kax, kinsäj-ʼajkax, nuk-kax, tuch ajkax",
+  "examples": [
+    {
+      "example_maya": "Ya tan-u-kʼay aj-kax",
+      "example_spa": "Ya estaban cantando los gallos (1991291)",
+      "dialect": null
+    },
+    {
+      "example_maya": "teʼ k-u-kin-s-ik-ooʼ aj-kax, wa maʼ aj-kax-iʼij-ej kutz",
+      "example_spa": "allí mataban gallina, si no es gallina, es pavo (19911920-21)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik yan t-aʼ naj-ej t-u-kin-s-aj aj-kax-ej",
+      "example_spa": "El hombre que está en la casa mató la gallina (19799/2869)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Wej-eʼ aʼ ixiʼim-ej y-okʼ u-tal aj-kax",
+      "example_spa": "Rega el maíz para que venga la gallina (197910/295)",
+      "dialect": null
+    }
+  ],
+  "uuid": "f7c30cbe-3715-4b42-9906-aa9bf000fdc2"
+}

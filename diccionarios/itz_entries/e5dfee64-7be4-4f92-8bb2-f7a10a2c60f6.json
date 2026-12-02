@@ -1,0 +1,19 @@
+{
+  "entryWord": "chujkʼaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "quemarse (de golpe)",
+  "definitionDialect": "Spanish",
+  "additional_text": "vi (celer) rz CHUJ (2)",
+  "examples": [
+    {
+      "example_maya": "Chuj-kʼ-aj-ij aʼ kʼaax-ej",
+      "example_spa": "Se quemó de golpe la montaña",
+      "dialect": null
+    }
+  ],
+  "uuid": "e5dfee64-7be4-4f92-8bb2-f7a10a2c60f6"
+}

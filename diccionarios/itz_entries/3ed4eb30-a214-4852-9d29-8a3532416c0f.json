@@ -1,0 +1,19 @@
+{
+  "entryWord": "jäbīk",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "desatizarlo (fuego), apagarlo (fuego)",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr",
+  "examples": [
+    {
+      "example_maya": "T-u-jäb-aj aʼkʼaakʼ-ej",
+      "example_spa": "Desatizó el fuego",
+      "dialect": null
+    }
+  ],
+  "uuid": "3ed4eb30-a214-4852-9d29-8a3532416c0f"
+}

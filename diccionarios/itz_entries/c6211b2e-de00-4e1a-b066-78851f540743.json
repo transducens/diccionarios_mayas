@@ -1,0 +1,29 @@
+{
+  "entryWord": "tubʼalaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "atrás de (protección de)",
+  "definitionDialect": "",
+  "additional_text": "nr (prep-3A-part1) rcs TIʼ (2), BʼÄL (1) cfr bʼalaʼan",
+  "examples": [
+    {
+      "example_maya": "Koʼox ki-muk-uʼ ki-bʼaj t-u-bʼal-aʼan aʼ witz-ej",
+      "example_spa": "Vamos a escondernos atrás del cerro",
+      "dialect": null
+    },
+    {
+      "example_maya": "Koʼox t-u-bʼal-aʼan aʼ cheʼ-ej y-okʼ maʼ ki-chuʼl-ul",
+      "example_spa": "Vamos atrás del palo para que no nos mojemos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ nokʼ-ej xitʼ-iʼ t-u-bʼal-aʼan aʼ ikʼ-ej",
+      "example_spa": "La tela, extendela como protección al viento",
+      "dialect": null
+    }
+  ],
+  "uuid": "c6211b2e-de00-4e1a-b066-78851f540743"
+}

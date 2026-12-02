@@ -1,0 +1,29 @@
+{
+  "entryWord": "sut puutzʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "volverse enemigo",
+  "definitionDialect": "es",
+  "additional_text": "frvi (ap n3) rz PUUTZʼ (1) sin bʼetik ubʼaj puutzʼil",
+  "examples": [
+    {
+      "example_maya": "Tan-u-sut puutzʼ-il",
+      "example_spa": "Se está volviendo enemigo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Sut-n-aj-een puutzʼ-il",
+      "example_spa": "Me volví enemigo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Sut-n-aj-oʼon puutzʼ-il",
+      "example_spa": "Nos volvimos enemigos",
+      "dialect": null
+    }
+  ],
+  "uuid": "6842c9ae-4aec-4917-868b-d0540d5f0313"
+}

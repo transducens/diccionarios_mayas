@@ -1,0 +1,19 @@
+{
+  "entryWord": "saakbʼesik",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "asustarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "caus1 (19932/1485) rz SAAK (2) sin saakkuntik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-saak-bʼ-es-ik",
+      "example_spa": "Está asustándolo",
+      "dialect": null
+    }
+  ],
+  "uuid": "497b6054-efcf-4824-982f-aaddbd0a6e35"
+}

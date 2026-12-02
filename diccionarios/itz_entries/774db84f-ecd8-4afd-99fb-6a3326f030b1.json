@@ -1,0 +1,19 @@
+{
+  "entryWord": "xiʼmaltik ubʼaj",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pasearse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vr",
+  "examples": [
+    {
+      "example_maya": "Tan-u-xiʼmal-t-ik u-bʼaj",
+      "example_spa": "Está paseándose",
+      "dialect": "Itza'/Spanish"
+    }
+  ],
+  "uuid": "774db84f-ecd8-4afd-99fb-6a3326f030b1"
+}

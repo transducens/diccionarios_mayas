@@ -1,0 +1,19 @@
+{
+  "entryWord": "xiʼmal-ʼok",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "caminar a pie",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptvact (vact & n1) (b) rz OK (4)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-xiʼmal-ʼok ix-chʼup-ej",
+      "example_spa": "La mujer está caminando a pie",
+      "dialect": "Itza'/Spanish"
+    }
+  ],
+  "uuid": "a4216161-1266-4ca3-92f5-12e7e4f83f18"
+}

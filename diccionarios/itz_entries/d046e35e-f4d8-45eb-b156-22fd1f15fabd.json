@@ -1,0 +1,19 @@
+{
+  "entryWord": "jol-cheʼ (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "con hilos encontrados (madera)",
+  "definitionDialect": "es",
+  "additional_text": "cptadj (N & n1) rcs JOOL (1), CHEʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Aʼ taablaj maʼ tan-u-litzʼ-bʼaj t-u-men jol=cheʼ",
+      "example_spa": "La tabla no se alisa porque tiene los hilos encontrados",
+      "dialect": null
+    }
+  ],
+  "uuid": "d046e35e-f4d8-45eb-b156-22fd1f15fabd"
+}

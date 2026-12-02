@@ -1,0 +1,24 @@
+{
+  "entryWord": "kʼaʼooltik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "conocerse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vr, vr (recip)",
+  "examples": [
+    {
+      "example_maya": "ti-ki-kʼaʼol-t-aj ki-bʼaj t-in-kaj-al",
+      "example_spa": "nos conocimos en mi pueblo (19922146)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan in-kʼaʼol-t-ik im-bʼaj",
+      "example_spa": "Tengo que conocerme (mi carácter) Plural es recíproco",
+      "dialect": null
+    }
+  ],
+  "uuid": "2959632e-3cbc-46a6-b89f-e3c461ace113"
+}

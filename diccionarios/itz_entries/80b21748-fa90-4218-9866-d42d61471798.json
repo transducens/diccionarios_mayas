@@ -1,0 +1,24 @@
+{
+  "entryWord": "ʼabʼiyoon",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "avión",
+  "definitionDialect": "Spanish",
+  "additional_text": "(1a) nla ʼabʼiyon > ʼabʼiyoon (op) cfr abʼiyon (1a)",
+  "examples": [
+    {
+      "example_maya": "t-inw-il-aj aʼ noj ʼabʼiyoon",
+      "example_spa": "vi el gran avión (199227)",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Aʼ ʼabʼiyoon-ej tan-u-po-pok=xiik jach naach ti kaʼan",
+      "example_spa": "El avión está volando muy lejos del cielo (19927/1739)",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "80b21748-fa90-4218-9866-d42d61471798"
+}

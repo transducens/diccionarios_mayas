@@ -1,0 +1,19 @@
+{
+  "entryWord": "peeksäjaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "movido, ha sido movido",
+  "definitionDialect": "",
+  "additional_text": "part1 rz PEEK (1) cfr peekaʼan",
+  "examples": [
+    {
+      "example_maya": "Aʼ okom-ej yan kiw-utz-kin-t-ik t-u-men peek-s-äj-aʼan",
+      "example_spa": "El horcón tenemos que componerlo porque ya está movido",
+      "dialect": null
+    }
+  ],
+  "uuid": "72c93adb-232f-4a36-9eda-66d67c75c43f"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "muknal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "enterramiento, sepultura, sepulcro, tumba",
+  "definitionDialect": "",
+  "additional_text": "n7b",
+  "examples": [
+    {
+      "example_maya": "tuʼux yan aʼ muk-nal aʼ kim-en-00ʼ ʼuch=bʼen-ooʼ",
+      "example_spa": "donde están las tumbas de los muertos antiguos (19911140)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Mäch-bʼ-ij-ej, kaʼ ok-s-äbʼ-ij xan ich aʼ muk-nal tuʼux bʼin-ij uy-ätan-ej",
+      "example_spa": "Lo agarraron, y lo metieron también en la tumba donde se fue su mujer (19911736-39)",
+      "dialect": null
+    },
+    {
+      "example_maya": "I aʼ winik-ej, teʼ yan ich aʼ muk-nal ket et uy-ätan-ej",
+      "example_spa": "Y el hombre, allí está dentro de la tumba juntos con su mujer (19911744-45)",
+      "dialect": null
+    }
+  ],
+  "uuid": "1ecbbc56-e9fd-412d-b434-28ff98447b05"
+}

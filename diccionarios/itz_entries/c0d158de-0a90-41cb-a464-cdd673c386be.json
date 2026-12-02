@@ -1,0 +1,19 @@
+{
+  "entryWord": "jepʼel (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "lo apretado",
+  "definitionDialect": "es",
+  "additional_text": "nvi",
+  "examples": [
+    {
+      "example_maya": "U-jepʼ-el aʼ moʼok-ej jach chich, maʼ pat-al u-wachʼ-äl",
+      "example_spa": "Lo apretado del nudo es muy duro no se puede soltar",
+      "dialect": null
+    }
+  ],
+  "uuid": "c0d158de-0a90-41cb-a464-cdd673c386be"
+}

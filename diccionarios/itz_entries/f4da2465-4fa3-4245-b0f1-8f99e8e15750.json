@@ -1,0 +1,19 @@
+{
+  "entryWord": "xuxuubʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "silbarlo (canción)",
+  "definitionDialect": "es",
+  "additional_text": "vt cfr xoobʼtik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-xuxuubʼ-t-ik aʼ kʼay-ej",
+      "example_spa": "Está silbando la canción",
+      "dialect": null
+    }
+  ],
+  "uuid": "f4da2465-4fa3-4245-b0f1-8f99e8e15750"
+}

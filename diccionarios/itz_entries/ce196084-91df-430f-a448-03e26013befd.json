@@ -1,0 +1,34 @@
+{
+  "entryWord": "tulakal kʼin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "todos los días, de día en día",
+  "definitionDialect": "general",
+  "additional_text": "fradv (adv n1) (1991155) (19911726-29) (19911747-48) (199122112-14) cfr tulakal kʼinooʼ",
+  "examples": [
+    {
+      "example_maya": "Tulakal kʼin k-u-jokʼ-ol",
+      "example_spa": "Todos los días sale",
+      "dialect": null
+    },
+    {
+      "example_maya": "Α΄ winik-ej kux-l-aj-00ʼ, i k-u-tzik-bʼal-ooʼ tulakal kʼin, et-el uy-ätan",
+      "example_spa": "El hombre, vivieron, y platicaban todos los días (él) con su esposa",
+      "dialect": null
+    },
+    {
+      "example_maya": "k-uy-il-ik tulakal kʼin, k-uy-il-ik uy-ich uy-ätan",
+      "example_spa": "Ve, todos los días (acariciaba) la cara de su mujer",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tulakal kʼin aʼ muchiilaj-ooʼ jeʼ-loʼ, yan u-täkʼ-ik mak t-u-chun aʼ cheʼ-ooʼ-ej",
+      "example_spa": "Todos los días, esas bolsas, tiene que pegarlas uno al tronco de los árboles",
+      "dialect": null
+    }
+  ],
+  "uuid": "ce196084-91df-430f-a448-03e26013befd"
+}

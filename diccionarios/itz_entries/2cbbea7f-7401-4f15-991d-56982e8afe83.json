@@ -1,0 +1,29 @@
+{
+  "entryWord": "-s",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "causativo",
+  "definitionDialect": "",
+  "additional_text": "CAUS1 (19927/2659) (19927/ 289) (19927/ 2841) esä > s / VC __ V cfr -es, -esä, sä",
+  "examples": [
+    {
+      "example_maya": "Tan-u-nay-s-ik uy-ool aʼ paal-ej",
+      "example_spa": "Está entreteniendo al niño",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-pot-s-ik aʼ jaʼ-ej",
+      "example_spa": "Está haciendo que salga, nazca el agua",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-in-saʼat-s-ik",
+      "example_spa": "Estoy perdonándolo",
+      "dialect": null
+    }
+  ],
+  "uuid": "2cbbea7f-7401-4f15-991d-56982e8afe83"
+}

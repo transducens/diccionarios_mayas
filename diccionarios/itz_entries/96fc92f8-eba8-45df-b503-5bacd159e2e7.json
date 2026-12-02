@@ -1,0 +1,29 @@
+{
+  "entryWord": "yaxil (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "primero",
+  "definitionDialect": "",
+  "additional_text": "adj4a, adv Adjetivo siempre sucede el sustantivo cfr yax (1a), yax (1b)",
+  "examples": [
+    {
+      "example_maya": "Kʼoch-ij yax-il",
+      "example_spa": "Llegó primero",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-Jwan i aj-Josej tzʼa-bʼ-ooʼ ti alkaʼ I aj-Jwan kʼoch-ij yax-il",
+      "example_spa": "Juan y José los pusieron a correr Y Juan llegó primero",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-paal yax-il aj-Jwan-ej",
+      "example_spa": "el primer hijo de Juan",
+      "dialect": null
+    }
+  ],
+  "uuid": "96fc92f8-eba8-45df-b503-5bacd159e2e7"
+}

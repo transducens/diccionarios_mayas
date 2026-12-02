@@ -1,0 +1,39 @@
+{
+  "entryWord": "likʼsik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "guardarlo, almacenarlo, levantarlo, cosecharlo (levantar la cosecha)",
+  "definitionDialect": "",
+  "additional_text": "caus1",
+  "examples": [
+    {
+      "example_maya": "Tan-u-likʼ-s-ik u-ʼixiʼim",
+      "example_spa": "Está guardando su maíz",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-ki-likʼ-s-ik uy-ich ki-päkʼ-aal",
+      "example_spa": "Estamos cosechando la fruta de nuestras siembras",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-in-likʼ-s-ik in-ta-kʼin",
+      "example_spa": "Estoy guardando mi dinero",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-likʼ-s-aj uy-otoch",
+      "example_spa": "Levantó su casa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Likʼ-es aʼ bʼaʼax-tak yan y-okʼ aʼ meesaj",
+      "example_spa": "Levanta todas las cosas que están sobre la mesa",
+      "dialect": null
+    }
+  ],
+  "uuid": "4e8d37b4-bed4-40ee-8306-4d8cdf4b108b"
+}

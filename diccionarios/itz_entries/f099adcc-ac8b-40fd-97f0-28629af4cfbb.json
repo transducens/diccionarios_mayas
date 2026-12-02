@@ -1,0 +1,34 @@
+{
+  "entryWord": "chokwil (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "fiebre, calentura",
+  "definitionDialect": "es",
+  "additional_text": "avn5 (199116152) chok-oj-il - chokwil rt CHOK (2) cf -il (ld)",
+  "examples": [
+    {
+      "example_maya": "Yan chok-w-il tiʼij",
+      "example_spa": "Tiene calentura",
+      "dialect": null
+    },
+    {
+      "example_maya": "Eʼ-el-n-ak et-el chok-w-il",
+      "example_spa": "Está quemando con calentura",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan ten chok-w-il",
+      "example_spa": "estoy con calentura",
+      "dialect": null
+    },
+    {
+      "example_maya": "ich u-sat-al-il uy-ool et aʼ chok-w-il",
+      "example_spa": "en la pérdida de su sentido con las calenturas",
+      "dialect": null
+    }
+  ],
+  "uuid": "f099adcc-ac8b-40fd-97f0-28629af4cfbb"
+}

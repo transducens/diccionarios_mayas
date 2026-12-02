@@ -1,0 +1,29 @@
+{
+  "entryWord": "‘oxejij",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hace tres días",
+  "definitionDialect": "",
+  "additional_text": "adv cfr joʼlejij, kabʼejij",
+  "examples": [
+    {
+      "example_maya": "ʼOx-ej-ij tal-een",
+      "example_spa": "Vine hace tres días",
+      "dialect": null
+    },
+    {
+      "example_maya": "ʼOx-ej-ij tak",
+      "example_spa": "Hace tres días que vino (19932/237)",
+      "dialect": null
+    },
+    {
+      "example_maya": "ʼOx-ej-ij tal-ij",
+      "example_spa": "Vino hace tres días",
+      "dialect": null
+    }
+  ],
+  "uuid": "ebb3425b-bc56-47c7-8a66-2dcf8b8ba29a"
+}

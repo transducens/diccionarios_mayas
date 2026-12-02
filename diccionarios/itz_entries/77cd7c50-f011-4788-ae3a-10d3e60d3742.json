@@ -1,0 +1,19 @@
+{
+  "entryWord": "alintik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "parirlo",
+  "definitionDialect": "",
+  "additional_text": "vt",
+  "examples": [
+    {
+      "example_maya": "Tan-uy-al-in-t-ik aʼ k-u-man-s-ik ich u-näkʼ-ej",
+      "example_spa": "Está pariendo lo que carga en su estómago Tan-",
+      "dialect": null
+    }
+  ],
+  "uuid": "77cd7c50-f011-4788-ae3a-10d3e60d3742"
+}

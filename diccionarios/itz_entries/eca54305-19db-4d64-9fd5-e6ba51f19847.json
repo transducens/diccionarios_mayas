@@ -1,0 +1,29 @@
+{
+  "entryWord": "nojochil kaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "alcalde, jefe, autoridad del peublo",
+  "definitionDialect": "",
+  "additional_text": "frnposd (n3a/n3e of n1) rz KAJ (1)",
+  "examples": [
+    {
+      "example_maya": "u-nojoch-il kaj",
+      "example_spa": "el grande, alcalde del pueblo",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-nojoch-il-00ʼ kaj bin-ooʼ ti Peten",
+      "example_spa": "Los alcaldes fueron a Flores",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-nojoch-il aʼ kaj-ej tzik-bʼeʼen",
+      "example_spa": "El alcalde del pueblo es digno de respeto (19932/441)",
+      "dialect": null
+    }
+  ],
+  "uuid": "eca54305-19db-4d64-9fd5-e6ba51f19847"
+}

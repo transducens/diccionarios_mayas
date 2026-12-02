@@ -1,0 +1,34 @@
+{
+  "entryWord": "kaʼnalil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "altura",
+  "definitionDialect": "es",
+  "additional_text": "n3d rz KAʼAN (3)",
+  "examples": [
+    {
+      "example_maya": "Jach kiʼ t-inw-ich u-kan-al-il inw-otoch-ej",
+      "example_spa": "Mucho me gusta la altura de mi casa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaʼax kaʼn-al-il yan wal t-aʼ witz jeʼ-la?",
+      "example_spa": "¿Qué altura tendrá este cerro?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kʼoch-ij u-kaʼnal-il",
+      "example_spa": "Llegó hasta lo alto (199124148)",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-pol-t-aj-ooʼ maloʼ, t-u-bʼet-aj-ooʼ je-bix u-bʼäk-el aʼ tzimin-ej, u-kaʼn-al-il, u-noj-och-il, u-chawak-il",
+      "example_spa": "Lo labraron bien, lo hicieron en la forma del cuerpo del caballo, la altura, el tamaño, y lo largo (1992370-75)",
+      "dialect": null
+    }
+  ],
+  "uuid": "2ce6947e-b414-4339-ace1-b271c2ae5d44"
+}

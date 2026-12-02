@@ -1,0 +1,19 @@
+{
+  "entryWord": "ʼek",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "panal redondo de avispa",
+  "definitionDialect": "Spanish",
+  "additional_text": "(4a) nla cfr ajʼek xux, ek xux",
+  "examples": [
+    {
+      "example_maya": "Uy-otoch a xux-ej ek",
+      "example_spa": "La casa de la avispa es panal ek (redonda grande)",
+      "dialect": null
+    }
+  ],
+  "uuid": "76ea9afc-3ab8-4b95-9729-bf1f575e2a5e"
+}

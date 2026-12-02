@@ -1,0 +1,19 @@
+{
+  "entryWord": "okal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "entrado, metido",
+  "definitionDialect": "",
+  "additional_text": "part3",
+  "examples": [
+    {
+      "example_maya": "Aj-mis-ej ok-al ich naj",
+      "example_spa": "El gato está metido en la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "4eb11315-7ce6-4d86-b044-697a243475a9"
+}

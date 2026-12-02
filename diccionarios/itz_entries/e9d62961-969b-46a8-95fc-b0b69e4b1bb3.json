@@ -1,0 +1,49 @@
+{
+  "entryWord": "kaj (la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pueblo, poblado",
+  "definitionDialect": "es",
+  "additional_text": "nla (199133) (1991335-36) (19911276-77) (1991203-4) (199122258-60) cfr kajtal, kajtalil; abʼäl kaj, ajman-kajil, ajmään kajil, ajtan-xel-kajil, ajtan-xeel-kajil, ajtaan-kajil, bʼaʼal-cheʼil kaj, et-kajil, et-kajtalil, ixtopʼ-kaj, kutzil kaj, kʼekʼenil kaj, luum kaj, moʼnok kaj, noj-kaj, nojochil kaj, paatojil kaj, tan-xeel-kajil, Taan-kaj, topʼ-kaj, tulaakʼ kaj",
+  "examples": [
+    {
+      "example_maya": "Aʼ-laʼ kaj",
+      "example_spa": "Este es un pueblo",
+      "dialect": "itz"
+    },
+    {
+      "example_maya": "Kʼoch-oʼon natzʼ tiʼ kaj",
+      "example_spa": "Llegamos cerca del pueblo",
+      "dialect": "itz"
+    },
+    {
+      "example_maya": "I pʼat-een ich kaj",
+      "example_spa": "Y me quedé dentro del pueblo",
+      "dialect": "itz"
+    },
+    {
+      "example_maya": "ke ix-chup-ej bin-ij tulakal, t-aʼbej k-u-bʼel ich kaj-ej",
+      "example_spa": "que la mujer fue por todo el camino que va al pueblo",
+      "dialect": "itz"
+    },
+    {
+      "example_maya": "Ten-e(j) yan in-wakax, natzʼ jaal kaj",
+      "example_spa": "Tengo mi ganado, cerca de la orilla del pueblo",
+      "dialect": "itz"
+    },
+    {
+      "example_maya": "Käj-aʼan-en waʼyeʼ, t-u-kaj-il San Bʼeniitoj",
+      "example_spa": "Vivo aquí en el pueblo de San Benito",
+      "dialect": "itz"
+    },
+    {
+      "example_maya": "wa pat-al uy-ok-ol ich abiyon y-ok-ol u-kʼoch-ol tak t-aʼ kaj-ej",
+      "example_spa": "o puede entrar en avión para llegar hasta al pueblo",
+      "dialect": "itz"
+    }
+  ],
+  "uuid": "e9d62961-969b-46a8-95fc-b0b69e4b1bb3"
+}

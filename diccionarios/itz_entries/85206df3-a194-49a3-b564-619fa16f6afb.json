@@ -1,0 +1,19 @@
+{
+  "entryWord": "lelemnak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "brilloso (ej, agua)",
+  "definitionDialect": "es",
+  "additional_text": "part4 rz LEM (1)",
+  "examples": [
+    {
+      "example_maya": "Le-lem-nak aʼ jaʼ-ej",
+      "example_spa": "El agua está brillosa",
+      "dialect": null
+    }
+  ],
+  "uuid": "85206df3-a194-49a3-b564-619fa16f6afb"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzokik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "reventarlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr sin kotzik, tepʼik (2), tʼäkik",
+  "examples": [
+    {
+      "example_maya": "Tan-in-tzok-ik aʼ sum-ej",
+      "example_spa": "Estoy reventando el mecate cfr tzokkʼesik",
+      "dialect": null
+    }
+  ],
+  "uuid": "6951efbe-690a-4d05-ad9d-c0b2d2241b48"
+}

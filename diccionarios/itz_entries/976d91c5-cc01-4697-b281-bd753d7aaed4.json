@@ -1,0 +1,19 @@
+{
+  "entryWord": "joch-jaʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tirarle agua",
+  "definitionDialect": "",
+  "additional_text": "cptvt (vtr & n1) (19932/294) rz JAʼ (1) cfr joch (1a); ajjoch-jaʼ",
+  "examples": [
+    {
+      "example_maya": "Tan-u-joch=ja-t-ik aʼluʼum-ej",
+      "example_spa": "Está tirándole el agua al suelo",
+      "dialect": null
+    }
+  ],
+  "uuid": "976d91c5-cc01-4697-b281-bd753d7aaed4"
+}

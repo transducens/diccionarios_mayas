@@ -1,0 +1,29 @@
+{
+  "entryWord": "joʼmaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "terminado, después, ya había",
+  "definitionDialect": "es",
+  "additional_text": "part1 (advasp) (1992134) (19808/717)",
+  "examples": [
+    {
+      "example_maya": "Joʼm-aʼan u-koch-ol aj-Josej kaʼ kʼoch-ij aj-Jwan",
+      "example_spa": "Ya había llegado José cuando llegó Juan",
+      "dialect": null
+    },
+    {
+      "example_maya": "Joʼm-aʼan u-jokʼ-s-ik tzʼeek käy",
+      "example_spa": "Ya había sacado algo de pescado",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-im-pak-t-ik ke joʼm-aʼan a-jan-al",
+      "example_spa": "Espero que hayas terminado de comer, hayas comido",
+      "dialect": null
+    }
+  ],
+  "uuid": "04786273-c7e4-4e59-9c80-2e5da98ea502"
+}

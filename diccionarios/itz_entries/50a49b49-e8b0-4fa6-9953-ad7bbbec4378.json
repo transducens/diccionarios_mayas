@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼäs-chʼulul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "medio mojarse",
+  "definitionDialect": "",
+  "additional_text": "cptvi (adv & vi) rz CHUL (1)",
+  "examples": [
+    {
+      "example_maya": "K-in-tal ti meyaj-ej, k-u-käs=chʼul-ul im-pol et-el aʼ yeebʼk-u-lub-ul-ej",
+      "example_spa": "Cuando vengo a trabajar, se me humedece la cabeza con la neblina que cae",
+      "dialect": null
+    }
+  ],
+  "uuid": "50a49b49-e8b0-4fa6-9953-ad7bbbec4378"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼiyotoopoj Itzaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Biotopo Itzaj",
+  "definitionDialect": "Español",
+  "additional_text": "np (19933/108) cfr Bʼiyoosfera Itzaj",
+  "examples": [
+    {
+      "example_maya": "Yan ox=tuul u-yum-il kʼaax tiʼij aʼ bʼiyotoopoj Itzaj",
+      "example_spa": "Hay tres dueños del bosque del biotopo Itzaj",
+      "dialect": null
+    }
+  ],
+  "uuid": "32a64b41-b90f-4d74-b7a1-7e7cabccbdbe"
+}

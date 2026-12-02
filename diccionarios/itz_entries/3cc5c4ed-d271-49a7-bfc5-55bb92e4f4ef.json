@@ -1,0 +1,19 @@
+{
+  "entryWord": "ilaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "visto",
+  "definitionDialect": "es",
+  "additional_text": "part1",
+  "examples": [
+    {
+      "example_maya": "ʼil-aʼan-en (t-u-)men aʼ winik-ej",
+      "example_spa": "Estoy visto por el hombre",
+      "dialect": "itza'"
+    }
+  ],
+  "uuid": "3cc5c4ed-d271-49a7-bfc5-55bb92e4f4ef"
+}

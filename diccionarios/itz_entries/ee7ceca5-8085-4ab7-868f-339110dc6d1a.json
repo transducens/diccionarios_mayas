@@ -1,0 +1,19 @@
+{
+  "entryWord": "pechʼik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aplastarlo",
+  "definitionDialect": "",
+  "additional_text": "vtr cfr pechʼkʼesik",
+  "examples": [
+    {
+      "example_maya": "Tan-in-pechʼ-ik uy-ok aʼ paal et aʼ cheʼ tuʼux näk-aʼan-en-ej",
+      "example_spa": "Le estoy aplastando el pie del niño con el palo donde estoy sentado",
+      "dialect": null
+    }
+  ],
+  "uuid": "ee7ceca5-8085-4ab7-868f-339110dc6d1a"
+}

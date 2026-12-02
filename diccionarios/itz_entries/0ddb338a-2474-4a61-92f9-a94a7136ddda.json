@@ -1,0 +1,19 @@
+{
+  "entryWord": "janalmaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "lo ha usado como comida, lo ha comido",
+  "definitionDialect": "",
+  "additional_text": "vprf rz JAN (2) cfr janmaj",
+  "examples": [
+    {
+      "example_maya": "In-jan-al-maj aʼtzimin=cheʼ-ej",
+      "example_spa": "Lo he comido, he usado como comida el danto",
+      "dialect": null
+    }
+  ],
+  "uuid": "0ddb338a-2474-4a61-92f9-a94a7136ddda"
+}

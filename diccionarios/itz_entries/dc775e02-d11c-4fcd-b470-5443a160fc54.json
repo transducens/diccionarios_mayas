@@ -1,0 +1,34 @@
+{
+  "entryWord": "tzʼoʼkol (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "terminarse",
+  "definitionDialect": "",
+  "additional_text": "vir (199115227-29) (19807/197) ʼvi(celer)",
+  "examples": [
+    {
+      "example_maya": "Tzʼoʼk-ij aʼ bʼej-ej",
+      "example_spa": "Terminó el camino",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tzʼoʼk-ij aʼ jan-al-ej",
+      "example_spa": "Se acabó la comida",
+      "dialect": null
+    },
+    {
+      "example_maya": "y-okʼ aw-uʼy-ik-eʼex bʼix u-tzʼoʼk-ol aʼ winik, aj-jach=yojel tzʼon=keej-ej",
+      "example_spa": "para que oigan ustedes como se terminó el hombre que era muy tirador de venados",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tzʼoʼk-ij in-kin-s-ik ich in-tal",
+      "example_spa": "Terminé de matarlo cuando vine",
+      "dialect": null
+    }
+  ],
+  "uuid": "dc775e02-d11c-4fcd-b470-5443a160fc54"
+}

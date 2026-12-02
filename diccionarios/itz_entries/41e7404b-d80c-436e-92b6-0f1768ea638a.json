@@ -1,0 +1,19 @@
+{
+  "entryWord": "yan pak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hay veces, a veces",
+  "definitionDialect": "es",
+  "additional_text": "fradv (exist n1) rcs YAAN (1), PAK (2)",
+  "examples": [
+    {
+      "example_maya": "Yan pak k-u-tal",
+      "example_spa": "Hay veces que viene",
+      "dialect": null
+    }
+  ],
+  "uuid": "41e7404b-d80c-436e-92b6-0f1768ea638a"
+}

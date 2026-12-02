@@ -1,0 +1,19 @@
+{
+  "entryWord": "tutzeel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "a la par de, al lado de",
+  "definitionDialect": "Spanish",
+  "additional_text": "prep, nr (prep-3A-n1) (19805/2743) rcs TI (2), TZEEL (1)",
+  "examples": [
+    {
+      "example_maya": "T-u-tzeel in-kik-ej inw-ätan-ej mas ix-nuk",
+      "example_spa": "A la par de mi hermana, mi esposa está más vieja",
+      "dialect": null
+    }
+  ],
+  "uuid": "6e01d991-3ff3-44cb-97da-a8a7facb6d51"
+}

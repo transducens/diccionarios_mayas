@@ -1,0 +1,24 @@
+{
+  "entryWord": "pʼaʼ-lemak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "abrir y cerrar",
+  "definitionDialect": "Español",
+  "additional_text": "cptadj (T & P) De boca en los últimos momentos de vida rcs PʼAʼ (1), LEM (1)",
+  "examples": [
+    {
+      "example_maya": "Pʼaʼ=lem-ak u-chiʼ aʼ winik-ej",
+      "example_spa": "Está boqueando el hombre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pʼaʼ=lem-ak uy-ich aʼ paal-ej",
+      "example_spa": "Está parpadeando los ojos el niño",
+      "dialect": null
+    }
+  ],
+  "uuid": "7ece2c9c-b97e-48ed-aaac-36f282395bed"
+}

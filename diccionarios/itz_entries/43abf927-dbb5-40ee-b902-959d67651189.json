@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼupik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cortarlo (con cuchillo o machete, sobado)",
+  "definitionDialect": "",
+  "additional_text": "vtr cfr ses-kʼuptik, seʼes-kuptik, seʼseʼes-kʼuptik",
+  "examples": [
+    {
+      "example_maya": "Kʼup-uʼ ten u-leʼ aʼ jaʼas-ej!",
+      "example_spa": "¡Cortame la hoja del platano!",
+      "dialect": null
+    }
+  ],
+  "uuid": "43abf927-dbb5-40ee-b902-959d67651189"
+}

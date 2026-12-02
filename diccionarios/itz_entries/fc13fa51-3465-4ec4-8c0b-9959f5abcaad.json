@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼorbʼol (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "chiboludo con agua, lleno de agua, fangoso (de tierra)",
+  "definitionDialect": "Spanish",
+  "additional_text": "adj",
+  "examples": [
+    {
+      "example_maya": "Aʼ luʼum-ej bʼorbʼol",
+      "example_spa": "La tierra está lleno de agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "fc13fa51-3465-4ec4-8c0b-9959f5abcaad"
+}

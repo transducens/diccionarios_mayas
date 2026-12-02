@@ -1,0 +1,24 @@
+{
+  "entryWord": "kʼatal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cruzado, atravezado",
+  "definitionDialect": "Spanish",
+  "additional_text": "part3 (19927/2743) rz KÄT (1) cfr ajkʼatal ʼekʼooʼ, katal ʼekʼooʼ, kʼat-pul",
+  "examples": [
+    {
+      "example_maya": "Aʼ cheʼ-ej lub-ij kʼat-al t-aʼbʼej-ej",
+      "example_spa": "El palo cayó atravesado en el camino",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ cheʼ-ej kʼat-al",
+      "example_spa": "El palo está atravesado, horizontal",
+      "dialect": null
+    }
+  ],
+  "uuid": "b1718598-4f46-49cd-96d1-3bf4240ff682"
+}

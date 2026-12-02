@@ -1,0 +1,39 @@
+{
+  "entryWord": "bʼel (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ir, viajar",
+  "definitionDialect": "",
+  "additional_text": "vact cfr ajbʼel, bʼel (1c), ixbʼel, koʼox, koʼoxeʼex; ajtatzʼ-bʼel, ket-bʼel (1), maʼloʼ-bʼel",
+  "examples": [
+    {
+      "example_maya": "Bʼel=ki-kaʼaj pero maʼ tan-ki-bʼel ti man-äl tuʼux yan aʼ kan-ooʼ-ej",
+      "example_spa": "Vamos a ir pero no vamos a pasar donde están las culebras",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ tan-ki-bʼel",
+      "example_spa": "No vamos",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-bʼel tak teʼ-loʼ",
+      "example_spa": "Va hasta allá",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-bʼel i k-u-sut",
+      "example_spa": "Se va y regresa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼel-n-aj-ij i maʼ sut-n-aj-ij",
+      "example_spa": "Se fue y no regresó",
+      "dialect": null
+    }
+  ],
+  "uuid": "ab95c260-16f1-4fdd-a5af-42ae718feaae"
+}

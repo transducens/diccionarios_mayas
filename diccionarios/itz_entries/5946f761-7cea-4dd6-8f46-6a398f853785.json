@@ -1,0 +1,24 @@
+{
+  "entryWord": "tzitz-jaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rociar agua",
+  "definitionDialect": "es",
+  "additional_text": "cptvact (vact & n1) rcs TZIITZ (1), JAʼ (1) cfr tzitzitz-jaʼ (a)",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej tan-u-tzitz=jaʼ",
+      "example_spa": "El hombre está rociando agua",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-tzitz=ja aʼ muyal-ej",
+      "example_spa": "Está pringando agua las nubes",
+      "dialect": null
+    }
+  ],
+  "uuid": "5946f761-7cea-4dd6-8f46-6a398f853785"
+}

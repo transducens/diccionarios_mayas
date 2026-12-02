@@ -1,0 +1,24 @@
+{
+  "entryWord": "pʼuchul (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aporreo",
+  "definitionDialect": "general",
+  "additional_text": "nvi cfr pʼuchil",
+  "examples": [
+    {
+      "example_maya": "u-pʼuch-ul aʼ ixiʼim-ej",
+      "example_spa": "el aporreo con garrote del maíz",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan u-pʼuch-ul aʼ bʼuʼul-ej",
+      "example_spa": "Está en el aporreo del frijol (19927/2812)",
+      "dialect": null
+    }
+  ],
+  "uuid": "93fe80ce-65d9-4d2f-b92e-393157a89432"
+}

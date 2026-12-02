@@ -1,0 +1,24 @@
+{
+  "entryWord": "Maayaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Maya (gente o idioma)",
+  "definitionDialect": "",
+  "additional_text": "(1a) adj cfr ajMaayaj",
+  "examples": [
+    {
+      "example_maya": "Pat-al in-käx-t-ik waʼyeʼ jun=tuul (winik) kaʼ u-naʼt-ej tʼan Maayaj?",
+      "example_spa": "¿Puedo encontrar aquí un intérprete de la lengua Maya?",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-toʼon aj-Maayaj-oʼon",
+      "example_spa": "Nosotros somos Mayas",
+      "dialect": null
+    }
+  ],
+  "uuid": "6d6e6d24-7df1-4f63-907b-83c48e631b90"
+}

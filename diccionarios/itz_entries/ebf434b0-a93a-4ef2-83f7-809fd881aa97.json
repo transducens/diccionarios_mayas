@@ -1,0 +1,19 @@
+{
+  "entryWord": "paartej (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "parte, informe (a autoridades)",
+  "definitionDialect": "Español",
+  "additional_text": "nl cfr tzʼik paartej tiʼij",
+  "examples": [
+    {
+      "example_maya": "T-u-jol inw-otoch-ej yan jun=tuul kim-en Tal-een in-tzʼaj tech paartej",
+      "example_spa": "En la puerta de mi casa hay un muerto Te vine a dar parte",
+      "dialect": null
+    }
+  ],
+  "uuid": "ebf434b0-a93a-4ef2-83f7-809fd881aa97"
+}

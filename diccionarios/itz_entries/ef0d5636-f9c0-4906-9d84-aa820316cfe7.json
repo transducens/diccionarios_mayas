@@ -1,0 +1,29 @@
+{
+  "entryWord": "chichich",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "algo duro, duro",
+  "definitionDialect": "",
+  "additional_text": "adj (redup) rz CHICH (1) cfr chich (1a); ajchichich tunich",
+  "examples": [
+    {
+      "example_maya": "T-in-män-aj aj-chi-chich cheʼ",
+      "example_spa": "Compré palo duro",
+      "dialect": "1980.7/9.4"
+    },
+    {
+      "example_maya": "T-in-chʼäk-aj aj-chi-chich cheʼ tiʼij in-kot",
+      "example_spa": "Corté madera dura para mi cerco",
+      "dialect": "1980.7/9.3"
+    },
+    {
+      "example_maya": "Chi-chich-tak uy-ich-ej",
+      "example_spa": "Están medios duros sus frutas",
+      "dialect": "1993.2/17.35"
+    }
+  ],
+  "uuid": "ef0d5636-f9c0-4906-9d84-aa820316cfe7"
+}

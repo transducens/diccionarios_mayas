@@ -1,0 +1,24 @@
+{
+  "entryWord": "kʼulik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "magullarlo, lastimarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr",
+  "examples": [
+    {
+      "example_maya": "In-kuch-ej tan-u-kʼul-ik im-pach",
+      "example_spa": "Mi carga está lastimando mi espalda",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-xanaʼtan-u-kʼul-ik inw-ok",
+      "example_spa": "Mis zapatos están lastimando mi pie",
+      "dialect": null
+    }
+  ],
+  "uuid": "53f2eb49-b1f7-4891-99ad-7153d3bc8253"
+}

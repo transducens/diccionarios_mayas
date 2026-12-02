@@ -1,0 +1,24 @@
+{
+  "entryWord": "nuutʼ (la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estrechadura",
+  "definitionDialect": "general",
+  "additional_text": "nval",
+  "examples": [
+    {
+      "example_maya": "u-nuutʼ aʼ bʼej-ej",
+      "example_spa": "la estrechadura del camino",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-nuutʼ aʼ xanaʼ-ej t-u-tzʼol-aj inw-ok",
+      "example_spa": "Lo estrecho del zapato me peló el pie",
+      "dialect": null
+    }
+  ],
+  "uuid": "8f544c2b-97e1-48d6-a61d-97bd3859de22"
+}

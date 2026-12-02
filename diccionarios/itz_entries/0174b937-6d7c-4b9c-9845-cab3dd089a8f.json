@@ -1,0 +1,24 @@
+{
+  "entryWord": "ʼooroj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "oro",
+  "definitionDialect": "Spanish",
+  "additional_text": "(la) nla",
+  "examples": [
+    {
+      "example_maya": "aj-tulis ʼooroj",
+      "example_spa": "oro entero",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-tanat ʼooroj",
+      "example_spa": "polvo de oro",
+      "dialect": null
+    }
+  ],
+  "uuid": "0174b937-6d7c-4b9c-9845-cab3dd089a8f"
+}

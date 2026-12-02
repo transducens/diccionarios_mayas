@@ -1,0 +1,19 @@
+{
+  "entryWord": "nestik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "desbastarlo",
+  "definitionDialect": "Español",
+  "additional_text": "vt rz NEES (1) cfr neestik",
+  "examples": [
+    {
+      "example_maya": "U-mak in-galon-ej maʼ kij Yan-in ne(e)s-t-ik y-okʼ u-jepʼ-tal",
+      "example_spa": "La tapa de mi galón no sirve Tengo que desbastarlo para que entre apretado",
+      "dialect": null
+    }
+  ],
+  "uuid": "129be250-e4fb-469b-b8c9-c67896fe587d"
+}

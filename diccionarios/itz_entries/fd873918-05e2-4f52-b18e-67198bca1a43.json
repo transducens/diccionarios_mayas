@@ -1,0 +1,19 @@
+{
+  "entryWord": "winik-ej ti-tich-kij",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "El hombre está tieso, paralítico",
+  "definitionDialect": "Spanish",
+  "additional_text": "rz TICH (1)",
+  "examples": [
+    {
+      "example_maya": "Maʼ pat-al u-xiʼm-al",
+      "example_spa": "No puede caminar",
+      "dialect": null
+    }
+  ],
+  "uuid": "fd873918-05e2-4f52-b18e-67198bca1a43"
+}

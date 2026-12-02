@@ -1,0 +1,39 @@
+{
+  "entryWord": "tal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "venir",
+  "definitionDialect": "Español",
+  "additional_text": "vir cfr ajtal, ixtal, koʼon, koʼoneʼex, koʼten, koʼteneʼex, tak (2); kaʼ-tal, tal tupach",
+  "examples": [
+    {
+      "example_maya": "Tal-ooʼ ju-jun=tuul t-u-tuurnoj-00ʼ",
+      "example_spa": "Vino uno por uno en su turno",
+      "dialect": null
+    },
+    {
+      "example_maya": "Laʼaytiʼ k-u-bʼel ti tal u-bʼen-es",
+      "example_spa": "Él va venir a llevarlo (1991111)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kʼin k-u-man, kʼin k-u-tal",
+      "example_spa": "Días pasan, días vienen (19911740-41)",
+      "dialect": null
+    },
+    {
+      "example_maya": "i wa❜yeʼ k-u-bʼel ti tal jum=pʼeel ʼawtobʼus",
+      "example_spa": "y aquí va a venir un autobús (1992271-72)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tal-een ti Peten",
+      "example_spa": "Vine de Flores (19932/ 1823)",
+      "dialect": null
+    }
+  ],
+  "uuid": "e05844d6-82eb-4a1f-aaac-c56ed31b5691"
+}

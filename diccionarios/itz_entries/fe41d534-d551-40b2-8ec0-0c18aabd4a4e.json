@@ -1,0 +1,24 @@
+{
+  "entryWord": "kʼotbʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cloquear, estar clueca",
+  "definitionDialect": "",
+  "additional_text": "vaf (onom) cfr kʼokʼotbʼaj; siis uyok",
+  "examples": [
+    {
+      "example_maya": "Tan-u-kʼot-bʼaj aj-kax",
+      "example_spa": "Está clueca la gallina",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kʼot-bʼaj-n-aj-ij",
+      "example_spa": "Encluecó",
+      "dialect": null
+    }
+  ],
+  "uuid": "fe41d534-d551-40b2-8ec0-0c18aabd4a4e"
+}

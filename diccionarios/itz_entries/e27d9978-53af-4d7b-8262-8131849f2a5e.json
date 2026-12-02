@@ -1,0 +1,29 @@
+{
+  "entryWord": "kiw-",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "nosotros",
+  "definitionDialect": "",
+  "additional_text": "(a) 1PLA Forma prevocalica cfr ki- (a)",
+  "examples": [
+    {
+      "example_maya": "Aʼ muul ti-kiw-il-aj jolej-ij maʼyan",
+      "example_spa": "El montón que vimos ayer ya no está (19932/265c)",
+      "dialect": null
+    },
+    {
+      "example_maya": "i toʼon-e(j) ti-kiw-al-aj tiij, ke maʼ u-bel",
+      "example_spa": "y nosotros le dijimos que no se vaya (1992119-20)",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-toʼon ti-kiw-il-aj-eʼex",
+      "example_spa": "Nosotros los vimos a ustedes (19932/1512)",
+      "dialect": null
+    }
+  ],
+  "uuid": "e27d9978-53af-4d7b-8262-8131849f2a5e"
+}

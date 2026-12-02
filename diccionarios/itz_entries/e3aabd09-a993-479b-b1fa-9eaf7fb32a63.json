@@ -1,0 +1,24 @@
+{
+  "entryWord": "chuʼuch (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "seno, teta",
+  "definitionDialect": "general",
+  "additional_text": "nla cfr joʼol chuʼuch, joʼol uchuʼuch, kʼaʼ chuʼuch, kʼaʼ chuʼuch xejinaʼan, kʼaʼ uchuʼuch, pol chuʼuch, pol uchuʼuch, yächʼik uchuʼuch sins im (2a), chuchuʼ (1a)",
+  "examples": [
+    {
+      "example_maya": "Aʼ chuʼuch-ej toj waʼan",
+      "example_spa": "La teta está bién parada",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ix-chʼup-ej, tan-u-tzʼik chuʼuch",
+      "example_spa": "La mujer está dando de mamar, dando teta",
+      "dialect": null
+    }
+  ],
+  "uuid": "e3aabd09-a993-479b-b1fa-9eaf7fb32a63"
+}

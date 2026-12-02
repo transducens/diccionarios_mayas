@@ -1,0 +1,19 @@
+{
+  "entryWord": "tutzʼul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "salirse (cosas largas sobre el agua)",
+  "definitionDialect": "Spanish",
+  "additional_text": "vi (19927/ 275) rz TUTZʼ (1) cfr tutzʼbʼaj, tutzʼtal, tutzʼkʼaJal",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tutzʼ-ul aʼ chem-ej",
+      "example_spa": "La canoa está saliéndose",
+      "dialect": null
+    }
+  ],
+  "uuid": "e759602d-2c59-4884-88e3-cc90b0560170"
+}

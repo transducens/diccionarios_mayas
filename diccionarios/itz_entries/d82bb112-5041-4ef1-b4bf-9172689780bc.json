@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼon-bʼoʼonik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pintarlo mal (por partes)",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt (redup) (19932/919) cfr bʼonik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-bʼon=bʼoʼon-ik u-päkʼ-il aʼ kʼu-naj-ej",
+      "example_spa": "Está pintándolo mal (por partes) la pared de la iglesia",
+      "dialect": null
+    }
+  ],
+  "uuid": "d82bb112-5041-4ef1-b4bf-9172689780bc"
+}

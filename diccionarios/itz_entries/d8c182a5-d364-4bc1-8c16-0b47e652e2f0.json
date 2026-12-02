@@ -1,0 +1,24 @@
+{
+  "entryWord": "tzʼäkik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "curarse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vr",
+  "examples": [
+    {
+      "example_maya": "Tzʼok-ij in-tzʼäk-ik im-bʼaj",
+      "example_spa": "Terminé de curarme",
+      "dialect": null
+    },
+    {
+      "example_maya": "i koomoj naach yan mak tiʼij tuʼux yan kaj, tuʼux yan dʼoktor, tuʼux pat-al u-tzʼäk-ik u-bʼaj mak-ej, yan u-tzʼäk-ik u-bʼaj mak et-el aʼ tzʼak k-u-täkäʼ-t-ik aʼ tzʼul-ej",
+      "example_spa": "y como está lejos la persona de donde hay pueblo donde hay doctor donde puede curarse uno, hay que curarse uno con la medicina que manda el patrón (199122234-240)",
+      "dialect": null
+    }
+  ],
+  "uuid": "d8c182a5-d364-4bc1-8c16-0b47e652e2f0"
+}

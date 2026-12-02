@@ -1,0 +1,29 @@
+{
+  "entryWord": "pwes (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pues",
+  "definitionDialect": "Español",
+  "additional_text": "adv",
+  "examples": [
+    {
+      "example_maya": "pwes, kee, bʼel in-kaʼaj inw-il-aʼ",
+      "example_spa": "pues, que me voy a ver (1991113)",
+      "dialect": null
+    },
+    {
+      "example_maya": "pero chen aʼ kʼin ke Dʼiyos k-u-tzʼik ten aʼ bʼaʼal=cheʼ t-in bʼen-il-ej, k-in-tzʼon-ik i aʼ kʼin maʼ-ej pwes, maʼ t-in-tzʼon-ik mix=bʼaʼal",
+      "example_spa": "pero sólo el día que Dios me pone el animal en mi camino lo tiro, y el día que no, pues, no tiro nada (19911613-17)",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-ten-ej t-u-jaj-il-ej koomo(j) maʼ inw-ojel-ej pwes (t)-in-mäch-aj kaʼ t-in-chʼuy-kin-t-aj",
+      "example_spa": "Yo, la verdad, como no sé, pues los agarré, y los colgué (19911640-43)",
+      "dialect": null
+    }
+  ],
+  "uuid": "f3e1cb02-00de-4036-b3a8-77da6902b62a"
+}

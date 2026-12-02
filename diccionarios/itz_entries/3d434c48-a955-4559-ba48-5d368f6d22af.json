@@ -1,0 +1,29 @@
+{
+  "entryWord": "ʼaleman",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "alemán",
+  "definitionDialect": "",
+  "additional_text": "np (1a)",
+  "examples": [
+    {
+      "example_maya": "li, yan-aj-ij u-laakʼ kim-en, jun=tuul, ʼaleman, turiista(j)",
+      "example_spa": "Y hubo otro muerto, un turista alemán (19921123-24)",
+      "dialect": null
+    },
+    {
+      "example_maya": "tumen aʼ ʼaleman-ej, maʼ chik-p-aj-ij, mix bʼi-kʼin chik-p-aj-ij",
+      "example_spa": "porque el alemán, no apareció, nunca apareció (19921138-40)",
+      "dialect": null
+    },
+    {
+      "example_maya": "mix=maak t-uy-ojel-t-aj, tuʼux bʼin-i(j) aʼ ʼaleman-ej",
+      "example_spa": "nadie supo donde fue el alemán (19921178-79)",
+      "dialect": null
+    }
+  ],
+  "uuid": "3d434c48-a955-4559-ba48-5d368f6d22af"
+}

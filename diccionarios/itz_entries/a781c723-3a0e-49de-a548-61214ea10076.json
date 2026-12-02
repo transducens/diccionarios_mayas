@@ -1,0 +1,39 @@
+{
+  "entryWord": "tul (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "lleno",
+  "definitionDialect": "general",
+  "additional_text": "radj (199117235-37) (199124184) cfr tutul; ajtul-chʼin, ixtul-chʼin, tul etel graanoj, tul-chʼin (a) ff, tul-kʼooch (a) ff, tul-tuk, tuul-kʼooch, tuul-meekʼ tuul-kʼooch, tuul-meekʼ",
+  "examples": [
+    {
+      "example_maya": "in-kum-ej tul",
+      "example_spa": "mi olla está llena",
+      "dialect": null
+    },
+    {
+      "example_maya": "aj-tul kum",
+      "example_spa": "la olla llena",
+      "dialect": null
+    },
+    {
+      "example_maya": "tul et-el ix-chuʼ-chum",
+      "example_spa": "llena de granos",
+      "dialect": null
+    },
+    {
+      "example_maya": "uy-icham-ej t-u-tzʼaj jum=pʼe noj kum, ti kʼaakʼ tul et-e(!) ʼaseeytej",
+      "example_spa": "su esposo puso una gran olla en el fuego, lleno con aceite",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tul wal aʼ u-jaʼ tuʼux yan-ooʼ?",
+      "example_spa": "¿Tal vez está lleno de agua donde están?",
+      "dialect": null
+    }
+  ],
+  "uuid": "a781c723-3a0e-49de-a548-61214ea10076"
+}

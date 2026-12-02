@@ -1,0 +1,24 @@
+{
+  "entryWord": "pʼupʼusnak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "jorobado, doblado, encorvado",
+  "definitionDialect": "Spanish",
+  "additional_text": "part4 (19927/2817) rz PʼUS (1)",
+  "examples": [
+    {
+      "example_maya": "Pʼu-pʼus-nak u-näkʼ aʼ winik-ej",
+      "example_spa": "Está inflada la barriga del hombre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-xiʼmal pʼu-pʼus-nak",
+      "example_spa": "Está caminando doblado, agachado",
+      "dialect": null
+    }
+  ],
+  "uuid": "2a2e38f5-2db7-41b9-8734-3d99fd8c552f"
+}

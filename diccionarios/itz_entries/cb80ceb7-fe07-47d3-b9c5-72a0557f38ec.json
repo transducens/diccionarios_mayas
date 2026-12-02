@@ -1,0 +1,24 @@
+{
+  "entryWord": "sikil (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pepitoria",
+  "definitionDialect": "",
+  "additional_text": "nla Cucurbitaceae Cucurbita pepo atr Guía cultivada cfr ajnekʼ-sikil, nekʼ-sikil, paʼ-sikil",
+  "examples": [
+    {
+      "example_maya": "T-u-päkʼ-aj-ooʼ bʼin sikil kʼuum tulakal-ej",
+      "example_spa": "Sembraron, dicen, pepitoria, calabaza, todo (199124487)",
+      "dialect": null
+    },
+    {
+      "example_maya": "porke, ten xan t-in-päkʼ-aj tzʼeek sikil",
+      "example_spa": "porque yo también sembré un poco de pepitoria (199124492)",
+      "dialect": null
+    }
+  ],
+  "uuid": "cb80ceb7-fe07-47d3-b9c5-72a0557f38ec"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "päyik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "llamarlo, anunciarlo, encantarlo",
+  "definitionDialect": "",
+  "additional_text": "vtr ʼvi",
+  "examples": [
+    {
+      "example_maya": "Tan-u-päy-ik bʼel-u-kaʼaj ti uch-ul baʼax kʼas",
+      "example_spa": "Está anunciando que algo malo va a suceder",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-waay-ej tan-u-päy-ik ix-chʼup t-aʼ winik-ej",
+      "example_spa": "El brujo está encantando a la mujer para el hombre (para que la mujer quiera al hombre)",
+      "dialect": null
+    }
+  ],
+  "uuid": "2034ad56-8bae-440f-b3a6-239cd16f7fd9"
+}

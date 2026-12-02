@@ -1,0 +1,19 @@
+{
+  "entryWord": "naysäj-ʼool-paal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "entretener niño",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptap (cptap[ap & n1] & n1) rz OOL (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-nay-s-ä(j)=ʼool=paal",
+      "example_spa": "Está entreteniendo al niño, es niñera",
+      "dialect": null
+    }
+  ],
+  "uuid": "ec496adb-f127-44b0-9e70-8e9d4701c285"
+}

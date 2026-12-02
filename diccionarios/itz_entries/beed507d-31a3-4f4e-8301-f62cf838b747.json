@@ -1,0 +1,24 @@
+{
+  "entryWord": "julbʼeʼentik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "resembrarlo, remendarlo (guano)",
+  "definitionDialect": "general",
+  "additional_text": "vt",
+  "examples": [
+    {
+      "example_maya": "Tan-in-jul-bʼeʼen-t-ik u-xaʼan-il inw-otoch",
+      "example_spa": "Estoy remendando el enguane de mi casa",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kaʼaj in-jul-bʼeʼen-t-ej in-kol",
+      "example_spa": "Voy a resembrar mi milpa (19932/515)",
+      "dialect": null
+    }
+  ],
+  "uuid": "beed507d-31a3-4f4e-8301-f62cf838b747"
+}

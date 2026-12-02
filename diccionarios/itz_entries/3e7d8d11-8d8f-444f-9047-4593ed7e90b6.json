@@ -1,0 +1,19 @@
+{
+  "entryWord": "jol niʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ventana de la nariz, fosa nasal",
+  "definitionDialect": "es",
+  "additional_text": "frnposd (n1b of n1) cfr jol uniʼ",
+  "examples": [
+    {
+      "example_maya": "u-jol aʼ niʼ-ej",
+      "example_spa": "la ventana de la nariz",
+      "dialect": null
+    }
+  ],
+  "uuid": "3e7d8d11-8d8f-444f-9047-4593ed7e90b6"
+}

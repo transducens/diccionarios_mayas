@@ -1,0 +1,29 @@
+{
+  "entryWord": "yuulkʼaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "resbalarse",
+  "definitionDialect": "general",
+  "additional_text": "vi (celer) (19927/1727) yuulkʼaJal > yulkʼaJal (op) var yulkʼaJal (2) cfr yuulbʼaj, yuultal",
+  "examples": [
+    {
+      "example_maya": "Tan-u-yu(u)l-kʼ-aJ-al inw-ok",
+      "example_spa": "Mi pie está resbalándose",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-yu(u)l-kʼ-aJ-al aʼ bʼej-ej",
+      "example_spa": "El camino está poniéndose resbaloso",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yu(u)l-kʼ-aj=ij inw-ok",
+      "example_spa": "Se me resbaló mi pie",
+      "dialect": null
+    }
+  ],
+  "uuid": "e048287f-925e-4acf-ae0c-65f8b6b90a89"
+}

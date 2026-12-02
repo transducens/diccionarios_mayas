@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼaaylaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "parece, como este Muchas veces con el marcador de topico (-ej) al fin de la frase",
+  "definitionDialect": "",
+  "additional_text": "adv rz -LAʼ (1) var bʼaylaʼ",
+  "examples": [
+    {
+      "example_maya": "A-kamiisaj-ej bʼa(a)y-laʼ in-tiʼ-aʼal xan-ej",
+      "example_spa": "Tu camisa parece a la mía también (19805/297)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaay-laʼ in-kʼaʼt-ij kaʼ a-bʼet-ej ten",
+      "example_spa": "Así como este quiero que me lo hagas (mostrando el objeto)",
+      "dialect": null
+    }
+  ],
+  "uuid": "ffef30a1-56f7-409c-ba87-36eb348d0db5"
+}

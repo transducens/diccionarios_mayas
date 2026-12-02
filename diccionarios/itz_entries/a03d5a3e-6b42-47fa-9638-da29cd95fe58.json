@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼälmaj ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "se ha escondido",
+  "definitionDialect": "es",
+  "additional_text": "vr",
+  "examples": [
+    {
+      "example_maya": "Jun=tuul paal waʼan u-bʼäl-m-aj u-bʼaj pach jum=pʼe cheʼ i jun=tuul ix-chʼup=paal tan-u-käx-t-ik",
+      "example_spa": "Un niño está parado escondido atrás de un árbol y una niña lo está buscando (19927/2354)",
+      "dialect": "itza"
+    }
+  ],
+  "uuid": "a03d5a3e-6b42-47fa-9638-da29cd95fe58"
+}

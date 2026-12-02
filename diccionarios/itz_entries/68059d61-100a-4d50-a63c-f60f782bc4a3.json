@@ -1,0 +1,29 @@
+{
+  "entryWord": "jal-kʼäʼ (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "suelto",
+  "definitionDialect": "",
+  "additional_text": "cptadj (X & n1) (199124246-47) cfr ajjal-käʼ tzimin",
+  "examples": [
+    {
+      "example_maya": "A-tzimin jal=kä-ej kin-sä-bʼ-ij",
+      "example_spa": "La bestia que andaba suelta la mataron",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-jal=käʼ tzimin-ej, kin-sä-b-ij",
+      "example_spa": "La bestia suelta, la mataron",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chen jal=kä-ej k-u-bʼel u-käx-t-e(j) tuux u-jan-al",
+      "example_spa": "Sólo suelto, va a buscar donde comer",
+      "dialect": null
+    }
+  ],
+  "uuid": "68059d61-100a-4d50-a63c-f60f782bc4a3"
+}

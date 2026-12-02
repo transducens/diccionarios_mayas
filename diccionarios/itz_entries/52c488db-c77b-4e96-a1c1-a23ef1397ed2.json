@@ -1,0 +1,24 @@
+{
+  "entryWord": "chʼeechʼ (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ruidoso, escandaloso (de niños)",
+  "definitionDialect": "",
+  "additional_text": "radj cfr ajchʼeechʼ, chʼeʼchʼeechʼ, ixchʼeechʼ, chʼeechʼ-chʼeechʼ",
+  "examples": [
+    {
+      "example_maya": "Chʼeechʼ-ooʼ wabʼin!",
+      "example_spa": "¡Qué escandalosos (los niños)!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach chʼeech inw-ix-chʼup=paal",
+      "example_spa": "Muy escandalosa es mi hija",
+      "dialect": null
+    }
+  ],
+  "uuid": "52c488db-c77b-4e96-a1c1-a23ef1397ed2"
+}

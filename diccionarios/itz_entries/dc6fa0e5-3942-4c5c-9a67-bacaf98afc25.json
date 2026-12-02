@@ -1,0 +1,24 @@
+{
+  "entryWord": "kʼikʼ-näkʼ",
+  "entryWordDialect": "itza",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "disentería",
+  "definitionDialect": "es",
+  "additional_text": "cptnla (n4 & n1) (19932/461) cfr ixkʼikʼ-näkil, kikʼ-näkil",
+  "examples": [
+    {
+      "example_maya": "Yan ten kikʼ=näkʼ",
+      "example_spa": "Tengo disentería",
+      "dialect": "itza"
+    },
+    {
+      "example_maya": "Aʼkikʼ-näkʼ-ej jach yaj",
+      "example_spa": "La disentería es muy doloroso",
+      "dialect": "itza"
+    }
+  ],
+  "uuid": "dc6fa0e5-3942-4c5c-9a67-bacaf98afc25"
+}

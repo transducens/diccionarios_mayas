@@ -1,0 +1,19 @@
+{
+  "entryWord": "xaʼxakʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "medio registrarlo",
+  "definitionDialect": "es",
+  "additional_text": "vt (redup) (19932/841b) rz XAAKʼ (1) cfr xaakʼtik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-xaʼ-xakʼ-t-ik",
+      "example_spa": "Está medio registrándolo",
+      "dialect": null
+    }
+  ],
+  "uuid": "996c97af-81c2-4449-b054-34cdf967dde2"
+}

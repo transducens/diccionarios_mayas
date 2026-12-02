@@ -1,0 +1,24 @@
+{
+  "entryWord": "maʼak tun",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "jsi pues!, jcomo no!",
+  "definitionDialect": "",
+  "additional_text": "fr excl (neg adv) rcs MA` (1), TUN (2) cfr maʼ tun",
+  "examples": [
+    {
+      "example_maya": "Maʼ-ak tun! Jeʼ-im-bʼet-ik-ej!",
+      "example_spa": "¡Si pues! ¡Lo voy hacer!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ-ak tun, jeʼ-im-bʼel-ej",
+      "example_spa": "¿Cómo no? ¡Sí voy! (19932/2533)",
+      "dialect": null
+    }
+  ],
+  "uuid": "1d51a1f0-95fc-43ed-96a4-6de882d45dc8"
+}

@@ -1,0 +1,44 @@
+{
+  "entryWord": "kʼas",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "malo, feo, malformado, fiera",
+  "definitionDialect": "es",
+  "additional_text": "(1a) radj, adv (199120105-06) (19921205-06) (19932/1870) cfr kʼakʼas; ajkʼas-winik, betik kʼas-ich, jach kʼas uyool, kʼas ubʼoʼoy, kʼas uyool, kʼas-kʼas, kʼas-tʼänik ff, uchul bʼaʼax kʼas tiij",
+  "examples": [
+    {
+      "example_maya": "Kas aʼ paal-ej",
+      "example_spa": "Feo es el niño",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach kas uy-ich",
+      "example_spa": "Muy feo es su cara",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ paal-ej, jach kʼas u-kabʼ",
+      "example_spa": "El niño, muy feo es su mano (un defecto de mano o es robón)",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-men aʼ kol maʼ tan-u-wätz-b-äl-ej, k-u-pʼat-äl jach kas u-ixiim-il",
+      "example_spa": "Porque la milpa que no se dobla, se queda muy feo su maíz",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach yaabʼ ma(a)k tʼan-aj-ij kʼas, t-u-men, kin-s-äbʼ-ij aʼ ʼayim-ej",
+      "example_spa": "Mucha gente habló mal, porque mataron el cocodrilo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach kʼas im-bʼel",
+      "example_spa": "Voy muy mal",
+      "dialect": null
+    }
+  ],
+  "uuid": "9339c648-ef8b-4545-9784-62f5607f2fb3"
+}

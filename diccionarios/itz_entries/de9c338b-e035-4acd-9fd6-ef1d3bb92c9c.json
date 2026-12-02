@@ -1,0 +1,24 @@
+{
+  "entryWord": "yan tuʼux",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hay donde, hay lugar",
+  "definitionDialect": "es",
+  "additional_text": "fradv (exist pro) rz YAAN (1)",
+  "examples": [
+    {
+      "example_maya": "Yan tuʼux a-wen-el-eʼex",
+      "example_spa": "Hay lugar donde pueden dormir",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-inw-et-el-ej yan tuʼux a-meyaj-eʼex",
+      "example_spa": "Conmigo hay lugar donde pueden trabajar",
+      "dialect": null
+    }
+  ],
+  "uuid": "de9c338b-e035-4acd-9fd6-ef1d3bb92c9c"
+}

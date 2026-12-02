@@ -1,0 +1,19 @@
+{
+  "entryWord": "ixSos",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sos Rancho y río cerca de Cantetul, camino de Carmelita",
+  "definitionDialect": "Spanish",
+  "additional_text": "topo rz SOS (1)",
+  "examples": [
+    {
+      "example_maya": "Bin-ij t-ix-Sos",
+      "example_spa": "Se fue al Sos",
+      "dialect": null
+    }
+  ],
+  "uuid": "c7be6369-52a0-4f2f-adfb-f18720774b7a"
+}

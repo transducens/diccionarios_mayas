@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼaʼax etel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "¿con qué?",
+  "definitionDialect": "",
+  "additional_text": "frinter (interpro prep) (19932/1849) rz ET (1) cfr bʼaʼax yetel",
+  "examples": [
+    {
+      "example_maya": "Bʼaʼax (y-)et-el a-kʼaʼt-ij?",
+      "example_spa": "¿Con qué lo quieres?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaʼax et-el t-a-bʼet-aj?",
+      "example_spa": "¿Con qué lo hiciste?",
+      "dialect": null
+    }
+  ],
+  "uuid": "9213e7ef-829a-40e3-a4b1-7a6b2e03ddfa"
+}

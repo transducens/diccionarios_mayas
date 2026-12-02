@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼooʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "flor de banano o plátano",
+  "definitionDialect": "es",
+  "additional_text": "(2a) nla cfr ajkʼän-bʼooʼ, kʼän-bʼooʼ",
+  "examples": [
+    {
+      "example_maya": "U-bʼooʼ aʼ jaʼas-ej tan-u-tich-il",
+      "example_spa": "La flor del plátano está saliendo",
+      "dialect": null
+    }
+  ],
+  "uuid": "d22071df-6640-48f1-9575-4cf9093e6e10"
+}

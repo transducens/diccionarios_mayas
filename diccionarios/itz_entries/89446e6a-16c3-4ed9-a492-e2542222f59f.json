@@ -1,0 +1,24 @@
+{
+  "entryWord": "siʼpiltik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "culparlo, hacerse culpable de",
+  "definitionDialect": "general",
+  "additional_text": "vt",
+  "examples": [
+    {
+      "example_maya": "Tan-u-si pil-t-ik-ech",
+      "example_spa": "Está culpándote",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-siʼpil-t-ik u-siʼpil inw-itzʼin",
+      "example_spa": "Me hago culpable del delito de mi hermanito",
+      "dialect": null
+    }
+  ],
+  "uuid": "89446e6a-16c3-4ed9-a492-e2542222f59f"
+}

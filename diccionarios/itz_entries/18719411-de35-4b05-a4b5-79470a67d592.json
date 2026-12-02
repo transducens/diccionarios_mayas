@@ -1,0 +1,29 @@
+{
+  "entryWord": "tun- (1)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aspecto durativo (tercera persona)",
+  "definitionDialect": "Español",
+  "additional_text": "DUR/3A rz TAAN (1) cfr tan-, tuny-, u- (a)",
+  "examples": [
+    {
+      "example_maya": "waʼan aʼ cham-ach-ej tun-tzʼik u-jan-al u-bʼaʼal=cheʼ-ooʼ",
+      "example_spa": "está parado el viejito dando su comida de los animales (19911584-85)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Teʼ yan-iʼij tun-chul u-kʼikʼ-el",
+      "example_spa": "Allí está escurriendo su sangre (19911593-94)",
+      "dialect": null
+    },
+    {
+      "example_maya": "t-u-men uy-ojel ke laʼaytiʼ u-siʼp-il t-u-jaj-il aʼ tuny-aal-bʼ-ä(l) tiʼij-ej",
+      "example_spa": "porque sabe que es su delito, es cierto lo que le estaban diciendo a él (199115114-16)",
+      "dialect": null
+    }
+  ],
+  "uuid": "18719411-de35-4b05-a4b5-79470a67d592"
+}

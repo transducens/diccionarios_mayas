@@ -1,0 +1,24 @@
+{
+  "entryWord": "jum-paaykuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "separarlo",
+  "definitionDialect": "",
+  "additional_text": "caus2 rcs JUN- (1), -PAAY (1)",
+  "examples": [
+    {
+      "example_maya": "T-in-jum=paay-kun-t-aj",
+      "example_spa": "Lo separé",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jum=paay-kun-t-ej!",
+      "example_spa": "¡Sepáralo!",
+      "dialect": null
+    }
+  ],
+  "uuid": "3479c585-b256-4771-b238-94571f2746cc"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "tukʼkʼaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "quebrarse",
+  "definitionDialect": "general",
+  "additional_text": "vi (celer) (19926/1126) cfr tukʼul",
+  "examples": [
+    {
+      "example_maya": "Aʼ cheʼ-ej tan-u-tukʼ-kʼ-ad-al",
+      "example_spa": "El palo se está quebrando",
+      "dialect": null
+    }
+  ],
+  "uuid": "2c8942fc-fcd0-445b-8729-9bc2ef2fb787"
+}

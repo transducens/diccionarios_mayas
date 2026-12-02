@@ -1,0 +1,19 @@
+{
+  "entryWord": "säpʼik ubʼaj",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "secarse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vr",
+  "examples": [
+    {
+      "example_maya": "Aʼ ki-ʼakʼal-ej tan-u-säpʼ-ik u-bʼaj",
+      "example_spa": "Nuestra aguada está secándose",
+      "dialect": null
+    }
+  ],
+  "uuid": "21d85dd3-138c-4bd4-8f08-a80e6f0ac247"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "tuus (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estiba, montón",
+  "definitionDialect": "Spanish",
+  "additional_text": "nva4 rz TUS (3)",
+  "examples": [
+    {
+      "example_maya": "U-tuus aʼ cheʼ-ej pʼat-ij yutzil",
+      "example_spa": "La estiba de madera quedó bonita",
+      "dialect": null
+    }
+  ],
+  "uuid": "941ceadf-74ca-4503-8b2c-46879fe1225f"
+}

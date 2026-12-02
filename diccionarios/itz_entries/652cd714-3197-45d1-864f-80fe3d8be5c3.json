@@ -1,0 +1,19 @@
+{
+  "entryWord": "krus (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cruz",
+  "definitionDialect": "Spanish",
+  "additional_text": "nla (19911855-56)",
+  "examples": [
+    {
+      "example_maya": "T-u-bʼet-aj jum=pʼe krus et-el aʼkʼuch-ej",
+      "example_spa": "Hizo una cruz con el hilo",
+      "dialect": null
+    }
+  ],
+  "uuid": "652cd714-3197-45d1-864f-80fe3d8be5c3"
+}

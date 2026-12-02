@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼolik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "golpearlo, darle toque",
+  "definitionDialect": "",
+  "additional_text": "vtr cfr kʼolkesik sin puchik",
+  "examples": [
+    {
+      "example_maya": "Aʼtun-ich-ej t-u-kol-aj inw-ok",
+      "example_spa": "La piedra me golpeó el pie",
+      "dialect": null
+    }
+  ],
+  "uuid": "e8ffcc92-e95c-45bd-98de-66667fecb2ea"
+}

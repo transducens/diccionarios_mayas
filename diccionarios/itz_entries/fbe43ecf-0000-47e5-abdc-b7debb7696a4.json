@@ -1,0 +1,44 @@
+{
+  "entryWord": "tzʼik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "darse uno mismo, dedicarse, empeñarse, preocuparse, disponerse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vr rz TZʼAJ (1) cfr tzʼik (2)",
+  "examples": [
+    {
+      "example_maya": "K-u-tzʼik u-bʼaj tiʼij",
+      "example_spa": "Se dedica a ella",
+      "dialect": null
+    },
+    {
+      "example_maya": "Laʼaytiʼ maʼ tan-u-tzʼik u-bʼaj",
+      "example_spa": "Él no se propone (está mal dispuesto)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Laʼaytiʼ t-u-tzʼa(j) ten ubʼaj (/t-u-tzʼaj u-bʼaj ten)",
+      "example_spa": "Él se me entregó",
+      "dialect": null
+    },
+    {
+      "example_maya": "ki-tzʼik ki-bʼaj, ti tzik-bʼal et-el im-bʼal-oo",
+      "example_spa": "nos poníamos a platicar con mis cuñados (1991182-3)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ nuk-uch winik-ooʼ, k-u-tzʼik u-bʼaj-ooʼ tiʼ meyaj (u-)pul-ooʼ, nuk-uch kʼaax",
+      "example_spa": "Los hombres grandes se ponían a trabajar y a talar botar grandes montañas (1991194-5)",
+      "dialect": null
+    },
+    {
+      "example_maya": "I laʼaytiʼ-ooʼ aʼ nuk-uch winik-ooʼ t-u-tzʼaj u-bʼaj-ooʼ u-kän-än-t-ooʼ aʼ tzimin-ej, ya jakʼ-aʼan uy-ool-ooʼ",
+      "example_spa": "Y ellos, los señores, se pusieron a cuidar la bestia; ya estaban asustados (1992352-54)",
+      "dialect": null
+    }
+  ],
+  "uuid": "fbe43ecf-0000-47e5-abdc-b7debb7696a4"
+}

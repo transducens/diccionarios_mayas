@@ -1,0 +1,24 @@
+{
+  "entryWord": "chʼin-tunich",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "apedrear, tirar piedras",
+  "definitionDialect": "",
+  "additional_text": "cptap (ap & n7) (19932/1649) rz TUN (3)",
+  "examples": [
+    {
+      "example_maya": "Koʼox ti chʼin=tun-ich",
+      "example_spa": "Vamos a apedrear",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-chʼin=tun-ich t-u-pol aʼ paal-ooʼ-ej",
+      "example_spa": "Está tirando piedras a la cabeza de los niños",
+      "dialect": null
+    }
+  ],
+  "uuid": "6675e21f-06ed-413c-aa1c-8f77a113cabe"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "muuchʼ-sinik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "montón de hormigas",
+  "definitionDialect": "es",
+  "additional_text": "cptnla (nval & nla)",
+  "examples": [
+    {
+      "example_maya": "Il-aʼ aʼ muuchʼ-sinik jeʼ-loj!",
+      "example_spa": "¡Vé ese montón de hormigas!",
+      "dialect": null
+    }
+  ],
+  "uuid": "d613f037-a154-43a3-a101-5026a5ce0bfb"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "chʼiʼik kʼojaʼanil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "agarrar enfermedad, contagiarse",
+  "definitionDialect": "",
+  "additional_text": "frvt (vtr n3d) rcs CHʼAʼ (1), KʼOJ (2)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-chʼiʼ-ik kʼoj-aʼan-il",
+      "example_spa": "Está contagiándose",
+      "dialect": null
+    }
+  ],
+  "uuid": "d8995f14-4e80-42d7-97e7-d8ba4ca48999"
+}

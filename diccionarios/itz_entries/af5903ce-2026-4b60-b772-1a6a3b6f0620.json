@@ -1,0 +1,19 @@
+{
+  "entryWord": "xetʼel bʼäkʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pedazo de carne",
+  "definitionDialect": "Spanish",
+  "additional_text": "frnposd (n5c of n1) rz BʼÄKʼ (1)",
+  "examples": [
+    {
+      "example_maya": "u-xetʼ-el bʼäkʼ xotʼ-aʼan bʼekʼech",
+      "example_spa": "el pedazo de carne, cortado, delgado, tasajo",
+      "dialect": null
+    }
+  ],
+  "uuid": "af5903ce-2026-4b60-b772-1a6a3b6f0620"
+}

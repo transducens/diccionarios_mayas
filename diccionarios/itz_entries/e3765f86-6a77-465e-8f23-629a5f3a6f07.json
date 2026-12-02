@@ -1,0 +1,24 @@
+{
+  "entryWord": "päx-kampaanaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tocar campanas",
+  "definitionDialect": "",
+  "additional_text": "cptap (ap & n1) päx=kampaanaj-n-aj-een > päx=kampanaj-een (op)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-päx=kampaanaj",
+      "example_spa": "Está tocando campanas",
+      "dialect": null
+    },
+    {
+      "example_maya": "Päx=kampaanaj(-aj) een",
+      "example_spa": "Toqué campanas",
+      "dialect": null
+    }
+  ],
+  "uuid": "e3765f86-6a77-465e-8f23-629a5f3a6f07"
+}

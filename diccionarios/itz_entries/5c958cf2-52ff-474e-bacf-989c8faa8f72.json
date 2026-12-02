@@ -1,0 +1,19 @@
+{
+  "entryWord": "chʼil-jaxtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "torcer henequén Torcerlo con las manos para hacer mecate",
+  "definitionDialect": "",
+  "additional_text": "cptvt (Af & ap) rz JÄX (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-chʼil=jax-t-ik aʼ kij-ej",
+      "example_spa": "Está torciendo el henequén con sus manos",
+      "dialect": null
+    }
+  ],
+  "uuid": "5c958cf2-52ff-474e-bacf-989c8faa8f72"
+}

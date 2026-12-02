@@ -1,0 +1,34 @@
+{
+  "entryWord": "kaʼ-",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "dos",
+  "definitionDialect": "Esp",
+  "additional_text": "(2a) num (1991132-3) (19912260-63) cfr ajka-pe-ich, ich kaʼ-peel kin, ich kaʼ-pʼeel semaanaj, intoʼon kaʼ-tuuloʼon, kaka-pʼeel ff, kaʼ-pʼe-ʼich, kaʼ-pʼeel, kaʼ-tuul, -kaʼ-yeʼ, laj-kaʼ, tiij ka-pʼeel kin, tukaʼ-pach ff sin dʼos (la)",
+  "examples": [
+    {
+      "example_maya": "T-u-kaʼ=pʼeel kin-il aʼ meyaj-ej lukʼ-sä-bʼ-ij ten i tool-b-een",
+      "example_spa": "A los dos días del trabajo me lo quitaron y me echaron",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kʼaʼt-ij (t-)u-kaʼ=pʼeel-il",
+      "example_spa": "Quiero los dos",
+      "dialect": null
+    },
+    {
+      "example_maya": "yan-aj-ij bin kaʼ=tu(ul) winik wayeʼ t-aʼ kaj-ej",
+      "example_spa": "hubo dos hombres aquí en el pueblo",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-men-t-ik mak kaʼ=pʼe(el) ʼakʼaʼ, ʼoo(j), ox=pʼe(el) ʼakʼäʼke yan u-wen-el mak ti bʼej",
+      "example_spa": "Hace uno dos noches o tres noches que tiene que dormir uno en el camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "95599583-f967-4acb-887d-dad193e4d8f7"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "jupaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "metido",
+  "definitionDialect": "es",
+  "additional_text": "part1 (19927/2288) (19927/2289) (19927/2297)",
+  "examples": [
+    {
+      "example_maya": "Aʼ juʼum-ej jup-aʼan ich u-pach",
+      "example_spa": "La carta está metida adentro del sobre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Αʼ laapis-ej jup-aʼan u-niʼ ich aʼ pootej-ej",
+      "example_spa": "El lápiz, está metido la punta dentro de la taza",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-kʼabʼaʼ winik-ej jup-aʼan ich u-pulseeraj-ej",
+      "example_spa": "La mano del hombre está metido dentro de su pulsera",
+      "dialect": null
+    }
+  ],
+  "uuid": "d97ee04d-d352-4562-8014-6f788a19a4a0"
+}

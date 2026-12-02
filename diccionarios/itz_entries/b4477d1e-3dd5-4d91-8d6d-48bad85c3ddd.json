@@ -1,0 +1,19 @@
+{
+  "entryWord": "inaj",
+  "entryWordDialect": "1a",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "¡ten!, ¡toma!",
+  "definitionDialect": "general",
+  "additional_text": "excl (19932/2123)",
+  "examples": [
+    {
+      "example_maya": "Inaj! Kim-es!",
+      "example_spa": "¡Toma! ¡Mátalo!",
+      "dialect": null
+    }
+  ],
+  "uuid": "b4477d1e-3dd5-4d91-8d6d-48bad85c3ddd"
+}

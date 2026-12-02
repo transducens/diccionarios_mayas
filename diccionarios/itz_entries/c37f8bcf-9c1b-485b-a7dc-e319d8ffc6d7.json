@@ -1,0 +1,24 @@
+{
+  "entryWord": "lechkʼaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "colgarse, trabarse",
+  "definitionDialect": "es",
+  "additional_text": "vi (celer) (19927/2635) cfr lechel",
+  "examples": [
+    {
+      "example_maya": "Tan-u-lech-kʼ-aJ-al t-u-kʼabʼ aʼ cheʼ-ej",
+      "example_spa": "Está trabándose en la rama del palo (ej, un palo cortado está trabado en la rama de otro palo)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ tan-u-lubʼ-ul Ya lech-kʼ-aj-ij",
+      "example_spa": "Ya no cae Se trabó",
+      "dialect": null
+    }
+  ],
+  "uuid": "c37f8bcf-9c1b-485b-a7dc-e319d8ffc6d7"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "tulaakʼ pak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "otra vez",
+  "definitionDialect": "general",
+  "additional_text": "frprep (prep n1) rcs TIʼ (2), LAAKʼ (1), РАК (2) cfr laakʼ pak",
+  "examples": [
+    {
+      "example_maya": "T-inw-aʼl-aj tech maʼ a-tal I joʼm-ij a-tal t-u-laakʼ pak",
+      "example_spa": "Te dije que no vengas Y ya acabás de venir otra vez",
+      "dialect": null
+    }
+  ],
+  "uuid": "621f191b-409d-4fce-aa0b-4181d7101dc6"
+}

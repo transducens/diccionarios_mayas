@@ -1,0 +1,34 @@
+{
+  "entryWord": "tukul (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pensamiento, imaginación, pesar",
+  "definitionDialect": "",
+  "additional_text": "nva2b rz TUK (1) cfr ixtupuj",
+  "examples": [
+    {
+      "example_maya": "u-tuk-ul aʼ winik jeʼ-loʼ",
+      "example_spa": "la imaginación, el pensamiento del hombre ese",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼlo t-in-tuk-ul kaʼ u-bʼet-ej",
+      "example_spa": "Está bueno en mi pensamiento que lo haga (19933/251)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-in-tzʼik t-u-tuk-ul kaʼ u-bʼet-ej",
+      "example_spa": "Estoy poniéndolo en su pensamiento que lo haga (19933/256)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan tuk-ul tiʼij",
+      "example_spa": "Tiene pesar Pesar es una enfermedad de niños causado por falta de atención y cariño",
+      "dialect": null
+    }
+  ],
+  "uuid": "fd1795c8-0fab-46b9-a20b-44468718dd16"
+}

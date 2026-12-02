@@ -1,0 +1,19 @@
+{
+  "entryWord": "xaakʼil",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "especias de",
+  "definitionDialect": "Spanish",
+  "additional_text": "n3a cfr xaakʼ (1a)",
+  "examples": [
+    {
+      "example_maya": "u-xaakʼ-il aʼ jan-al-ej",
+      "example_spa": "las especias de la comida",
+      "dialect": null
+    }
+  ],
+  "uuid": "48ac968e-4297-4bc6-b9e1-a9771e9672ce"
+}

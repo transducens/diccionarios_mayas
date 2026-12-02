@@ -1,0 +1,29 @@
+{
+  "entryWord": "oʼoch",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "comida, refacción",
+  "definitionDialect": "",
+  "additional_text": "(1a) nla cfr ajpit-ʼoʼoch sin janal (2a)",
+  "examples": [
+    {
+      "example_maya": "Lubʼ-i(j) ten inw-oʼoch jach kiʼ",
+      "example_spa": "Se me cayó mi comida sabrosa",
+      "dialect": null
+    },
+    {
+      "example_maya": "aʼ oʼoch-ej",
+      "example_spa": "La comida",
+      "dialect": null
+    },
+    {
+      "example_maya": "Teʼ, k-u-bʼel-s-äbʼ-äl uy-oʼoch bʼooyo(j), u-tamal",
+      "example_spa": "Allí lo llevan su ración de bollo, su tamal (199123328-29)",
+      "dialect": null
+    }
+  ],
+  "uuid": "b0394282-7908-44d9-8384-6b844e1cad3c"
+}

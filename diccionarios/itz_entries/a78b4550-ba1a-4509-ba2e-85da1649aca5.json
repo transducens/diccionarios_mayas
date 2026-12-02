@@ -1,0 +1,29 @@
+{
+  "entryWord": "tan-xeel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "de otro lado, en otra parte, opuesto",
+  "definitionDialect": "Español",
+  "additional_text": "cptadj, cptadv, cptprep (N & X) (1992399-101) (19799/ 115a) rcs TAAN (3)",
+  "examples": [
+    {
+      "example_maya": "kaʼ kap-ooʼ ti bʼaʼ=teʼ, u-man-s-ik-al-ooʼ tan=xeel u-chiʼ aʼ-jaʼ",
+      "example_spa": "cuando comenzaron a remar, para pasarlo a la otra orilla del lago",
+      "dialect": null
+    },
+    {
+      "example_maya": "Joʼlej bʼin-een ti jookʼ tan=xeel u-chiʼ aʼ jaʼ-ej",
+      "example_spa": "Ayer fuí a pescar a la otra orilla del agua",
+      "dialect": null
+    },
+    {
+      "example_maya": "Inw=otoch-ej bʼel in-kaʼaj im-bʼet-ej pero tan=xeel",
+      "example_spa": "Voy a hacer mi casa, pero en otra parte",
+      "dialect": null
+    }
+  ],
+  "uuid": "a78b4550-ba1a-4509-ba2e-85da1649aca5"
+}

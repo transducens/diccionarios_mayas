@@ -1,0 +1,24 @@
+{
+  "entryWord": "noj-bʼejtal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hacerse gran camino",
+  "definitionDialect": "",
+  "additional_text": "cpt vinco (adj & n1) rz BʼEJ (1)",
+  "examples": [
+    {
+      "example_maya": "Aʼ-laʼ noj=bʼej-aj-ij",
+      "example_spa": "Este se volvió un gran camino",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ-laʼ tan u-noj=bʼej-tal",
+      "example_spa": "Este está volviéndose un gran camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "3d411725-38b6-4ba2-b0df-349f56bb643b"
+}

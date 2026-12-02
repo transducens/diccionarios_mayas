@@ -1,0 +1,19 @@
+{
+  "entryWord": "kaʼka-pʼeel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "de dos en dos",
+  "definitionDialect": "es",
+  "additional_text": "cptnum (num[redup] & cln) rz KAʼ- (2)",
+  "examples": [
+    {
+      "example_maya": "Bʼen-es kaʼ-kaʼ=pʼeel",
+      "example_spa": "Llevalos de dos en dos",
+      "dialect": null
+    }
+  ],
+  "uuid": "ece47cc8-f9b6-4cdc-ac8a-8c508a108b43"
+}

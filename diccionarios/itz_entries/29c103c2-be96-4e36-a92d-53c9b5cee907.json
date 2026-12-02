@@ -1,0 +1,24 @@
+{
+  "entryWord": "pechaʼan",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "puesto (de cosas, con un lado, plano)",
+  "definitionDialect": "Spanish",
+  "additional_text": "part1 PECH (3) P acostar cfr pechaʼan, pechek ff, pechkuntik, pechtal; ajpechek tunich, ajpechek ukʼ, ixpechek bʼuʼul, pech-poltik, ukʼ pechek rz PECH (3)",
+  "examples": [
+    {
+      "example_maya": "Aʼ sarten-ej pech-aʼan y-okʼ aʼ meesaj-ej",
+      "example_spa": "El sartén está puesto sobre la mesa (19927/2254)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ teleefonoj pech-aʼan y-okʼ aʼ meesaj-ej",
+      "example_spa": "El teléfono está puesto sobre la mesa (19927/2310)",
+      "dialect": null
+    }
+  ],
+  "uuid": "29c103c2-be96-4e36-a92d-53c9b5cee907"
+}

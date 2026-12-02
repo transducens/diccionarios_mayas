@@ -1,0 +1,24 @@
+{
+  "entryWord": "kʼaat (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pregunta, petición",
+  "definitionDialect": "",
+  "additional_text": "nval cfr kʼaatil (a)",
+  "examples": [
+    {
+      "example_maya": "U-kʼaat aj-Jwan-ej wa bin-i(j) aʼwinik-ej",
+      "example_spa": "La pregunta de Juan es si se fue el hombre",
+      "dialect": null
+    },
+    {
+      "example_maya": "A-kaat-ej uy-b-ij",
+      "example_spa": "Tu petición fue oída",
+      "dialect": null
+    }
+  ],
+  "uuid": "63b5bd11-848a-4a9d-9729-62dc1fa10345"
+}

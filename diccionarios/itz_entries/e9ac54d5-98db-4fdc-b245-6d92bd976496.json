@@ -1,0 +1,19 @@
+{
+  "entryWord": "chaach",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cernido, cernidor",
+  "definitionDialect": "",
+  "additional_text": "(1a) nval",
+  "examples": [
+    {
+      "example_maya": "Tuʼux yan u-chaach aʼ winik-ej?",
+      "example_spa": "¿Dónde está el cernido (o cernidor) del hombre?",
+      "dialect": null
+    }
+  ],
+  "uuid": "e9ac54d5-98db-4fdc-b245-6d92bd976496"
+}

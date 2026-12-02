@@ -1,0 +1,19 @@
+{
+  "entryWord": "pʼaʼäl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "abrirse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vi cfr pʼaʼkʼaJal",
+  "examples": [
+    {
+      "example_maya": "Aʼ cheʼ-ej tan-u-pʼaʼ-äl",
+      "example_spa": "El palo está abriendo",
+      "dialect": null
+    }
+  ],
+  "uuid": "dec27910-49dd-4250-a283-531f5a748eae"
+}

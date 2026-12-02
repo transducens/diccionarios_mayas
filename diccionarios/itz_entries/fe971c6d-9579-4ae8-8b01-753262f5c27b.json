@@ -1,0 +1,29 @@
+{
+  "entryWord": "yeʼyeʼ-",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "fingir, amenazar, amagar",
+  "definitionDialect": "",
+  "additional_text": "ap[redup] (197912/317b) (19803/112) cfr yeʼ (2a)",
+  "examples": [
+    {
+      "example_maya": "T-in-yeʼ-yeʼ=kol=cheʼ-t-aj",
+      "example_spa": "Amenazé a darle patadas",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-yeʼ-yeʼ=jan-t-ik",
+      "example_spa": "Estoy fingiendo comerlo",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-yeʼ-yeʼ=lox-t-aj",
+      "example_spa": "Amanazé a pegarle",
+      "dialect": null
+    }
+  ],
+  "uuid": "fe971c6d-9579-4ae8-8b01-753262f5c27b"
+}

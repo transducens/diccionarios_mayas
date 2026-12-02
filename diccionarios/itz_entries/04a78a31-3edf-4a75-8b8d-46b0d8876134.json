@@ -1,0 +1,24 @@
+{
+  "entryWord": "maʼ toj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "todavía (no)",
+  "definitionDialect": "",
+  "additional_text": "fradv (neg adv) rz TOJ (1) sin mix toj",
+  "examples": [
+    {
+      "example_maya": "Maʼ toj kʼoch-ok u-ʼooraj-il ki-bʼel",
+      "example_spa": "Todavía no ha llegado la hora para irnos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ toj a-män-äʼ jan-al",
+      "example_spa": "¿No has comprado comida todavía?",
+      "dialect": null
+    }
+  ],
+  "uuid": "04a78a31-3edf-4a75-8b8d-46b0d8876134"
+}

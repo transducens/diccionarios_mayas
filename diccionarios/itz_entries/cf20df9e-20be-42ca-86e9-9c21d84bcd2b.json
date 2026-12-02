@@ -1,0 +1,19 @@
+{
+  "entryWord": "ʼEspaanyaj",
+  "entryWordDialect": "1a",
+  "altEntryWord": "ʼESPAANYAJ",
+  "altEntryWordDialect": "1",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "España",
+  "definitionDialect": "",
+  "additional_text": "N (Esp España) np (1991237-8)",
+  "examples": [
+    {
+      "example_maya": "Tal-ij jun=tuul noj-och winik ʼEspaanya(j)",
+      "example_spa": "Vino un señor de España",
+      "dialect": null
+    }
+  ],
+  "uuid": "cf20df9e-20be-42ca-86e9-9c21d84bcd2b"
+}

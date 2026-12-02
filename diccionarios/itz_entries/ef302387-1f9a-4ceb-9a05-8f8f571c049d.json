@@ -1,0 +1,19 @@
+{
+  "entryWord": "peeksik unej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "colear, mover la cola",
+  "definitionDialect": "",
+  "additional_text": "frvt rcs PEEK (1), NEJ (1)",
+  "examples": [
+    {
+      "example_maya": "Aj-mis-ej tan-u-pek-s-ik u-nej",
+      "example_spa": "El gato está coleando",
+      "dialect": null
+    }
+  ],
+  "uuid": "ef302387-1f9a-4ceb-9a05-8f8f571c049d"
+}

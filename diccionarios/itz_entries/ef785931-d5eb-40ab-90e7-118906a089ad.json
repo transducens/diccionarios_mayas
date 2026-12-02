@@ -1,0 +1,24 @@
+{
+  "entryWord": "tzʼuʼmen",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "espeso, molido fino (maíz)",
+  "definitionDialect": "",
+  "additional_text": "adj4c cfr tzeʼ (1b), kʼäs-pach (a)",
+  "examples": [
+    {
+      "example_maya": "Juchʼ-n-en kaʼ jokʼ-ok tzʼuʼm-en aʼ säkan-ej",
+      "example_spa": "Mole que salga espesa la masa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach tzʼuʼm-en aʼ säkan-ej",
+      "example_spa": "Está muy espesa la masa Después de la tercera molida",
+      "dialect": null
+    }
+  ],
+  "uuid": "ef785931-d5eb-40ab-90e7-118906a089ad"
+}

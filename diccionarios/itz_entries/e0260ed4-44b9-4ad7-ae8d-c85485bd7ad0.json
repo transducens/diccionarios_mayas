@@ -1,0 +1,34 @@
+{
+  "entryWord": "janil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "claro, limpio",
+  "definitionDialect": "es",
+  "additional_text": "adj4a (19911143) (19912065-66) rz JÄN (1)",
+  "examples": [
+    {
+      "example_maya": "Jan-il wabin aʼ luum jela!",
+      "example_spa": "¡Qué limpia está esta tierra!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ kuuch-ej jach jan-il",
+      "example_spa": "El lugar está muy limpio",
+      "dialect": null
+    },
+    {
+      "example_maya": "komo jan-il tulakal u-bʼaakʼ aʼ witz-ooʼ-ej",
+      "example_spa": "como está limpio toda la vuelta de los cerros",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan u-paak-t-ik mak maloʼy-okʼu-laj=pʼat-äl jan-il",
+      "example_spa": "Tiene uno que limpiarlo bien, para que quede todo limpio",
+      "dialect": null
+    }
+  ],
+  "uuid": "e0260ed4-44b9-4ad7-ae8d-c85485bd7ad0"
+}

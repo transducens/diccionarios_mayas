@@ -1,0 +1,19 @@
+{
+  "entryWord": "maldʼisyoon (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "maldición",
+  "definitionDialect": "Español",
+  "additional_text": "nla",
+  "examples": [
+    {
+      "example_maya": "U-kʼaʼt-ij lubʼ-ul tech u-maldʼisyoon a-naʼ",
+      "example_spa": "Te quiere caer la maldición de tu mama La maldición de la madre va a suceder",
+      "dialect": null
+    }
+  ],
+  "uuid": "8c6f3c4a-b695-4622-91bb-8d2d875098af"
+}

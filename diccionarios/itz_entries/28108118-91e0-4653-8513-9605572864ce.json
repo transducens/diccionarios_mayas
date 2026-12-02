@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼaylaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "parece, como este",
+  "definitionDialect": "",
+  "additional_text": "adv (19805/297) Muchas veces con el marcador de tópico (-ej) al fin de la frase rcs BʼAAY (1), -LAʼ (1) cfr bʼaaylaʼ",
+  "examples": [
+    {
+      "example_maya": "A-kamiisaj-ej bʼa(a)y-laʼ in-tiʼ-aʼal xan-ej",
+      "example_spa": "Tu camisa se parece a la mía también",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aw-otoch aʼ-laj, bʼa(a)y-laʼ in-tiʼ-aʼal xan-ej",
+      "example_spa": "Esta tu casa, se parece la mía también",
+      "dialect": null
+    }
+  ],
+  "uuid": "28108118-91e0-4653-8513-9605572864ce"
+}

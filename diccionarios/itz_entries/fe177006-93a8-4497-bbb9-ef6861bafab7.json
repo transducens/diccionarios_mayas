@@ -1,0 +1,19 @@
+{
+  "entryWord": "yokʼ-bʼak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sobrehueso",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptnla (prep & n1) rz ΟΚʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Aʼ yokʼ-bʼak-ej jokʼ-ij y-okʼ u-piix",
+      "example_spa": "El sobrehueso salió sobre su rodilla",
+      "dialect": null
+    }
+  ],
+  "uuid": "fe177006-93a8-4497-bbb9-ef6861bafab7"
+}

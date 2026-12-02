@@ -1,0 +1,19 @@
+{
+  "entryWord": "sipit-kʼäʼtik",
+  "entryWordDialect": "itza",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sobarse de la mano",
+  "definitionDialect": "es",
+  "additional_text": "cptvt (X & n1) rz KʼÄʼ (1)",
+  "examples": [
+    {
+      "example_maya": "T-in-sipit=kʼäʼ-t-aj aʼ juʼum-ej",
+      "example_spa": "Se me sobó de la mano el papel",
+      "dialect": null
+    }
+  ],
+  "uuid": "713ebceb-b15b-4dd4-ae7f-1d741f5ebe0c"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "bʼakʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "enredado",
+  "definitionDialect": "",
+  "additional_text": "part3 rz BʼÄKʼ (2)",
+  "examples": [
+    {
+      "example_maya": "In-tzimin-ej bʼakʼ-al",
+      "example_spa": "Mi bestia está enredado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ sum-ej bʼakʼ-al t-in-kʼabʼ",
+      "example_spa": "El lazo está enrollado en mi mano (19927/1627)",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kaʼaj in-sut-uʼ y-okʼ u-wachʼ-äl aʼ sum bʼakʼ-al t-uy-ok-ej",
+      "example_spa": "Voy a darle vuelta (a la bestia) para que se suelte el lazo que tiene enredada en la pata (19932/837)",
+      "dialect": null
+    }
+  ],
+  "uuid": "b5b7f83a-0f32-45c0-93c3-d3c533576f63"
+}

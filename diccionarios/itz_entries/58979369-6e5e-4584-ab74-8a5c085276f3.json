@@ -1,0 +1,19 @@
+{
+  "entryWord": "tʼänbʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "llamado, hablado",
+  "definitionDialect": "Spanish",
+  "additional_text": "part2 cfr kʼakʼas-tʼänbʼil",
+  "examples": [
+    {
+      "example_maya": "Bʼaʼax=y-oʼl-al t-a-täkaʼ-t-a(j) tʼäm-bʼil-en?",
+      "example_spa": "¿Para qué me mandaste a llamar? (19932/244)",
+      "dialect": null
+    }
+  ],
+  "uuid": "58979369-6e5e-4584-ab74-8a5c085276f3"
+}

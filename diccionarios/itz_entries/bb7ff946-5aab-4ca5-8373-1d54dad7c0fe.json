@@ -1,0 +1,29 @@
+{
+  "entryWord": "ʼekʼ-jochʼeʼen",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "oscuro de noche",
+  "definitionDialect": "",
+  "additional_text": "cptadj4c (adj & N) (1991350) rcs EEKʼ (1), JOOCHʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Jach ekʼ=jochʼ-eʼen",
+      "example_spa": "Está muy oscuro",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ akʼäʼ-ej ekʼ=jochʼ-eʼen",
+      "example_spa": "La noche está oscura",
+      "dialect": null
+    },
+    {
+      "example_maya": "(aʼ akʼäʼ-ej) ʼekʼ=jochʼ-eʼen, teʼjaw-ij-iʼij (ix-Tabʼay)",
+      "example_spa": "(a noche)estaba oscura, allí desapareció la ixTabay",
+      "dialect": null
+    }
+  ],
+  "uuid": "bb7ff946-5aab-4ca5-8373-1d54dad7c0fe"
+}

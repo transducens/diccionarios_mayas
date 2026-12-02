@@ -1,0 +1,24 @@
+{
+  "entryWord": "ʼeklis",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "eclipse Cuando una mujer está embarazada, si hay eclipse de la luna ella no debe rascar su barriga para que el niño no salga deformado con manchas rojas Por eso, la mujer siempre debe tener una aguja o un gancho en su cinta como protección Un eclipse es un pleito entre el sol y la luna",
+  "definitionDialect": "Spanish",
+  "additional_text": "(1a) nla",
+  "examples": [
+    {
+      "example_maya": "Bʼa-jeʼ-laj kän-än-t-ej a-bʼaj Maʼ a-bel a-mäch-äʼ a-näkʼ t-u-men u-kaʼaj u-bʼet-ej eklis aʼ luunaj-ej",
+      "example_spa": "Hoy cuidate No te vayas a tocar la barriga porque va hacer eclipse la luna",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ paal-ej, jokʼ-ij jach kʼas uy-ich t-u-men aʼ luunaj-ej t-u-letzʼ-t-aj tan-u-bʼe-t-ik eklis",
+      "example_spa": "El niño salió muy feo, deformado de cara porque la luna lo lamió cuando estaba haciendo eclipse",
+      "dialect": null
+    }
+  ],
+  "uuid": "5e7a2941-3d61-4934-b680-6cd2575d4ee3"
+}

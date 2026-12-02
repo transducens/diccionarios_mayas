@@ -1,0 +1,44 @@
+{
+  "entryWord": "yax-kʼin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "verano",
+  "definitionDialect": "es",
+  "additional_text": "cptnla (adj & N) (199124114) (199124124) (199124143-45) Meses de (enero,) febrero, marzo, abril, mayo (junio, julio, agosto, septiembre) cfr yax-kʼinil",
+  "examples": [
+    {
+      "example_maya": "Chen yax-kʼin tan-u-bʼet-ik Maʼ u-kʼaʼt-ij tal-el ja",
+      "example_spa": "Sólo verano está haciendo No quiere venir agua",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ok-ij aʼ yax=kʼin-ej",
+      "example_spa": "Entró el verano",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-uy-ok-ol yax=kʼin",
+      "example_spa": "Ya viene el verano",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pero bʼa-laj, uch-ak u-bʼet-ik yax=kʼin",
+      "example_spa": "Pero ahora, tal vez hace verano",
+      "dialect": null
+    },
+    {
+      "example_maya": "jach tan aʼ yax=kʼin toj-ej",
+      "example_spa": "está haciendo verano todavía",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jum=pʼe jaabʼ-il-ej in-ti-aʼal-ej tan-u-wachʼ-äl, kaʼ ti waʼ-l-aj-ij aʼ yax=kʼin-ej",
+      "example_spa": "El año pasado el mío estaba reventando, cuando paró el verano",
+      "dialect": null
+    }
+  ],
+  "uuid": "3ced9a65-c9a7-4d68-b4e2-53fc04b9486d"
+}

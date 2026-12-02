@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼilik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pelarlo De animales pequeños con pieles delgadas Lo hace con la uña",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr cfr tzʼilkʼesik, tzʼiiltik sins choʼik, pʼeʼestik, tzʼolik",
+  "examples": [
+    {
+      "example_maya": "Ix-chʼup-ej tuʼux k-u-lachʼ-t-ik uy-ok-ej tan-u-tzʼil-ik",
+      "example_spa": "La mujer donde rasca su pie, lo está pelando",
+      "dialect": null
+    }
+  ],
+  "uuid": "6b72b824-a957-4279-b19b-ff92546fd6c1"
+}

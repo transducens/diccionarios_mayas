@@ -1,0 +1,19 @@
+{
+  "entryWord": "ʼichʼiʼbʼeʼen",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "asqueroso, da asco",
+  "definitionDialect": "Spanish",
+  "additional_text": "adj4c",
+  "examples": [
+    {
+      "example_maya": "Yan jun=tuul bʼaʼal=cheʼ ichʼiʼ-bʼeʼen",
+      "example_spa": "Hay un animal que da asco",
+      "dialect": null
+    }
+  ],
+  "uuid": "2e3efba3-a516-4923-8b04-8010363c2586"
+}

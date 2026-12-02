@@ -1,0 +1,29 @@
+{
+  "entryWord": "sakan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "flojo, haragán, vago, tímido, perezoso",
+  "definitionDialect": "",
+  "additional_text": "(1a) adj1 (19806/ 1628) ʼadj(redup) cfr sakan-sakan",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej jach sakan",
+      "example_spa": "El hombre es muy haragán",
+      "dialect": null
+    },
+    {
+      "example_maya": "aj-sakan winik",
+      "example_spa": "el hombre haragán",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-uy-aal-bʼ-äl ke aj-Jwan-ej jach sakan",
+      "example_spa": "Están diciendo que Juan es muy haragán",
+      "dialect": null
+    }
+  ],
+  "uuid": "551a73cd-e077-4dee-a22f-96cc17a3d6ce"
+}

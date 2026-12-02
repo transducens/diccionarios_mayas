@@ -1,0 +1,24 @@
+{
+  "entryWord": "chʼiJil-kʼoʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "arrollar, candelear la milpa",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptvact (vir & n1) (19912069-71)",
+  "examples": [
+    {
+      "example_maya": "K-u-joʼm-ol u-chʼiJ-il=kʼoʼ aʼ kol-ej, k-u-wachʼ-äl u-topʼ",
+      "example_spa": "Cuando termina de candelear la milpa, revienta su flor",
+      "dialect": null
+    },
+    {
+      "example_maya": "ChʼiJ-il=kʼoʼ-n-aj-ij in-kol",
+      "example_spa": "Candeleó mi milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "db2b24ef-9975-4ebe-ae21-a2da48e65b20"
+}

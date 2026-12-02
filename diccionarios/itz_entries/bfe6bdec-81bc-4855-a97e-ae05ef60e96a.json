@@ -1,0 +1,19 @@
+{
+  "entryWord": "-en-",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "reduplicación",
+  "definitionDialect": "",
+  "additional_text": "(4) REDUP",
+  "examples": [
+    {
+      "example_maya": "tzʼaap=en=tzʼaap",
+      "example_spa": "de estiva en estiva",
+      "dialect": null
+    }
+  ],
+  "uuid": "bfe6bdec-81bc-4855-a97e-ae05ef60e96a"
+}

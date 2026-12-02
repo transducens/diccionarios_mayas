@@ -1,0 +1,19 @@
+{
+  "entryWord": "pʼulal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "salido en forma de tubo (ej, humo)",
+  "definitionDialect": "general",
+  "additional_text": "part3",
+  "examples": [
+    {
+      "example_maya": "Pʼul-al aʼ bʼutzʼ-ej",
+      "example_spa": "El humo está salido en forma de tubo",
+      "dialect": null
+    }
+  ],
+  "uuid": "22c41a1c-d741-4e91-944c-0d1b0e7ab162"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "tusil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mentira",
+  "definitionDialect": "Spanish",
+  "additional_text": "(a) n3d (19807/975) rz TUS (1)",
+  "examples": [
+    {
+      "example_maya": "A-tʼan-ej jach tus-il",
+      "example_spa": "Tu palabra, plática es pura mentira",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ tus-il-ej jach kʼas",
+      "example_spa": "La mentira es muy fea",
+      "dialect": null
+    },
+    {
+      "example_maya": "Laʼaytiʼ, aʼ t-uy-aʼl-aj-ej chen tus-il",
+      "example_spa": "Él, lo que dijo es pura mentira",
+      "dialect": null
+    }
+  ],
+  "uuid": "0d956ff8-202a-40ab-b70e-bc2d3f18e417"
+}

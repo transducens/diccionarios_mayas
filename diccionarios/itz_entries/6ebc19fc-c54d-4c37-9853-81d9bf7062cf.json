@@ -1,0 +1,24 @@
+{
+  "entryWord": "pʼeʼestik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pelarlo",
+  "definitionDialect": "",
+  "additional_text": "vt ʼvr De animales grandes cfr tzʼilik, tzʼolik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-pʼeʼes-t-ik aʼ keej-ej",
+      "example_spa": "Está pelando el venado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼ kap-ij u-pʼeʼes-t-ooʼ",
+      "example_spa": "Entonces empezaron a pelarlo (19911397)",
+      "dialect": null
+    }
+  ],
+  "uuid": "6ebc19fc-c54d-4c37-9853-81d9bf7062cf"
+}

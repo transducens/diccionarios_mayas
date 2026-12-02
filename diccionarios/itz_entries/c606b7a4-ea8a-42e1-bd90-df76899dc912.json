@@ -1,0 +1,19 @@
+{
+  "entryWord": "il-bʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mirar, cuidar",
+  "definitionDialect": "es",
+  "additional_text": "cptap (ap & REFL) cfr il (6a)",
+  "examples": [
+    {
+      "example_maya": "Tan-uy-il=bʼaj u-meyaj-il aʼ kol-ej",
+      "example_spa": "Está cuidando los trabajos de la milpa",
+      "dialect": "itza'"
+    }
+  ],
+  "uuid": "c606b7a4-ea8a-42e1-bd90-df76899dc912"
+}

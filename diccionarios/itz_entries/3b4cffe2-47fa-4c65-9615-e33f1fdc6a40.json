@@ -1,0 +1,24 @@
+{
+  "entryWord": "chochok-chiʼ (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mal hablar",
+  "definitionDialect": "es",
+  "additional_text": "cptap (adv & N) rcs CHOK (2), CHI (1) cfr ajchochok-chiʼ, ixchochok-chiʼ sin chochok-tʼan",
+  "examples": [
+    {
+      "example_maya": "Jach cho-chok=chiʼ-n-aj-ij tan-u-chʼiJ-il",
+      "example_spa": "Fue muy malhablado cuando estaba creciendo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-cho-chok=chiʼ aʼ winik-ej",
+      "example_spa": "Está hablando mal el hombre",
+      "dialect": null
+    }
+  ],
+  "uuid": "3b4cffe2-47fa-4c65-9615-e33f1fdc6a40"
+}

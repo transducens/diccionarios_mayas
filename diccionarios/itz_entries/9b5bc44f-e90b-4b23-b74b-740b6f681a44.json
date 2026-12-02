@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼutʼ-kaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "llenar el cielo",
+  "definitionDialect": "es",
+  "additional_text": "cptap (ap & n1) rz KAʼAN (3)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-bʼutʼ=kaʼan aʼ ikʼ-ej",
+      "example_spa": "El viento está llenando el cielo de nubes Señal de lluvia",
+      "dialect": null
+    }
+  ],
+  "uuid": "9b5bc44f-e90b-4b23-b74b-740b6f681a44"
+}

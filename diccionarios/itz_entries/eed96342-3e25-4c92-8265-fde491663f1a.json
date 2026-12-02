@@ -1,0 +1,29 @@
+{
+  "entryWord": "ajton (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "macho",
+  "definitionDialect": "",
+  "additional_text": "nadj2cia (19932/225) rz TON (1) cfr chʼupal",
+  "examples": [
+    {
+      "example_maya": "uy-al in-wakax-ej aj-ton",
+      "example_spa": "La cría de mi vaca es macho",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼoon uy-äj-ton-il?",
+      "example_spa": "¿Cuántos machos hubo (ej, gatos, perros)?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-ton-ej jokʼ-ij",
+      "example_spa": "El macho salió",
+      "dialect": null
+    }
+  ],
+  "uuid": "eed96342-3e25-4c92-8265-fde491663f1a"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "nayäl uyool",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "embelesarse, entretenerse",
+  "definitionDialect": "Spanish",
+  "additional_text": "frvi (vir nlb) rz OOL (1)",
+  "examples": [
+    {
+      "example_maya": "Mejen paal-oo jach k-u-nay-äl uy-ool",
+      "example_spa": "Hijos pequeños mucho se embelesan en ver algo, se entretienen",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik maʼ tan-u-jach=tʼan Jach k-u-nay-äl uy-ool",
+      "example_spa": "El hombre no habla mucho Sólo se embelesa",
+      "dialect": null
+    }
+  ],
+  "uuid": "b5b1bf3f-f1b5-4e18-83b1-ad952ddd2a22"
+}

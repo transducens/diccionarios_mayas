@@ -1,0 +1,24 @@
+{
+  "entryWord": "käy (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cantar, trinar, graznar",
+  "definitionDialect": "",
+  "additional_text": "ap (1991291) (197910/ 2931) cfr ajkäy, ixkäy, kʼay (a)",
+  "examples": [
+    {
+      "example_maya": "Ya tan-u-käy aj-kax",
+      "example_spa": "Ya estaban cantando los gallos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Laʼaytiʼ k-uy-ubʼ-ik in-ten k-in-käy",
+      "example_spa": "El oye que yo canto",
+      "dialect": null
+    }
+  ],
+  "uuid": "77b3d6d0-02a3-4be2-a4f9-a7b587409e55"
+}

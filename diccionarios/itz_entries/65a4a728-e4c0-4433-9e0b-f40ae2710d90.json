@@ -1,0 +1,19 @@
+{
+  "entryWord": "ʼayikʼalil (a)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "riqueza",
+  "definitionDialect": "Spanish",
+  "additional_text": "n3d cfr ayikʼal (la)",
+  "examples": [
+    {
+      "example_maya": "Aʼ ʼayikʼal-il-ej maʼ kiʼ",
+      "example_spa": "La riqueza no sirve",
+      "dialect": null
+    }
+  ],
+  "uuid": "65a4a728-e4c0-4433-9e0b-f40ae2710d90"
+}

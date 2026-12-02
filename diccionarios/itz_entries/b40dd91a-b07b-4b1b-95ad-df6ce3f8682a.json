@@ -1,0 +1,19 @@
+{
+  "entryWord": "jetik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rajarlo (con hacha), quebrarlo (no con cuchillo)",
+  "definitionDialect": "es",
+  "additional_text": "vtr rz JET (3) cfr jetkʼesik sins bʼujik, paik, tajsik, tejik",
+  "examples": [
+    {
+      "example_maya": "Aʼ paal-ej tan-u-jet-ik aʼ put-ej",
+      "example_spa": "El niño está rajando la papaya",
+      "dialect": null
+    }
+  ],
+  "uuid": "b40dd91a-b07b-4b1b-95ad-df6ce3f8682a"
+}

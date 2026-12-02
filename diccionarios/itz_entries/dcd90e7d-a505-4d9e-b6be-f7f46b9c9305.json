@@ -1,0 +1,29 @@
+{
+  "entryWord": "macheetej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "machete",
+  "definitionDialect": "general",
+  "additional_text": "nla (19807/1057) (19927/1756) (19927/1756) cfr ni macheetej, pach macheetej, taan macheetej, yej macheetej sin maskabʼ",
+  "examples": [
+    {
+      "example_maya": "K-in-si(y)-ik tech in-macheete(j) tiʼ-aʼal a-meyaj",
+      "example_spa": "Te regalo mi machete para que trabajes",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-taan macheetej",
+      "example_spa": "lo plano de un macheetej",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-pach macheetej",
+      "example_spa": "el lomo de un macheetej",
+      "dialect": null
+    }
+  ],
+  "uuid": "dcd90e7d-a505-4d9e-b6be-f7f46b9c9305"
+}

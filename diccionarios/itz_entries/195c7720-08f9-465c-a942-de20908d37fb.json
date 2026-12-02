@@ -1,0 +1,24 @@
+{
+  "entryWord": "-tul-meekʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "brazado",
+  "definitionDialect": "general",
+  "additional_text": "cptcln (adj & cln) (19911226-28) rz TUL (1) cfr -meekʼ (1c)",
+  "examples": [
+    {
+      "example_maya": "Aʼ-laʼ maʼloʼ, tikin, jach t-u-pʼis, jun=tul=meekʼ u-chun",
+      "example_spa": "Este es bueno, está seco, muy a la medida, de una brazada de tronco",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-im-bʼi-s-ik kaʼ=tul=meekʼ siʼ",
+      "example_spa": "Estoy llevando dos brazadas de leña",
+      "dialect": null
+    }
+  ],
+  "uuid": "195c7720-08f9-465c-a942-de20908d37fb"
+}

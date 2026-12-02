@@ -1,0 +1,24 @@
+{
+  "entryWord": "meekʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "abrazo, en el abrazo",
+  "definitionDialect": "",
+  "additional_text": "ger",
+  "examples": [
+    {
+      "example_maya": "Tan u-meekʼ-il t-u-kʼin u-kʼabaʼ",
+      "example_spa": "Están en el abrazo de sus cumpleaños",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan in-meekʼ-il t-u-kʼin in-kʼabʼaʼ",
+      "example_spa": "Están en mi abrazo de mis cumpleaños",
+      "dialect": null
+    }
+  ],
+  "uuid": "449c4cc6-3bc1-476b-93bc-b634a951f1bf"
+}

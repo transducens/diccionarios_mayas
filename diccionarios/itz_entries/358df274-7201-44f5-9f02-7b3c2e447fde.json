@@ -1,0 +1,19 @@
+{
+  "entryWord": "woloktal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "redondearse",
+  "definitionDialect": "",
+  "additional_text": "vinco (19932/922) cfr wolbʼaj, wolistal, wolol, woltal",
+  "examples": [
+    {
+      "example_maya": "In-kʼaʼt-ij kaʼ wol-ok-ak",
+      "example_spa": "Quiero que sea, se ponga redondo",
+      "dialect": null
+    }
+  ],
+  "uuid": "358df274-7201-44f5-9f02-7b3c2e447fde"
+}

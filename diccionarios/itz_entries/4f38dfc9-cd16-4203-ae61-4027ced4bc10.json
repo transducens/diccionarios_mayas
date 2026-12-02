@@ -1,0 +1,24 @@
+{
+  "entryWord": "siisil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "frío",
+  "definitionDialect": "general",
+  "additional_text": "n3a, n3d cfr siis (1a)",
+  "examples": [
+    {
+      "example_maya": "Jach yan siis-il",
+      "example_spa": "Hay mucho frío",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-siis-il ʼakʼäʼ-ej tan-u-lubʼ-ul",
+      "example_spa": "El frío de la noche está cayendo",
+      "dialect": null
+    }
+  ],
+  "uuid": "4f38dfc9-cd16-4203-ae61-4027ced4bc10"
+}

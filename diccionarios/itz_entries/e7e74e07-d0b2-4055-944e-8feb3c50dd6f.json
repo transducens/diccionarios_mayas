@@ -1,0 +1,29 @@
+{
+  "entryWord": "janbʼäl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "comerlo",
+  "definitionDialect": "es",
+  "additional_text": "pasl (199124420) (19932/ 2363) (19932/2543) rz JAN (2)",
+  "examples": [
+    {
+      "example_maya": "Aaa maʼan mix=bʼaʼal ti jan-b-äl",
+      "example_spa": "Ah, no hay nada para comer",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bikij jan-b-äk-ech men bʼalum",
+      "example_spa": "Cuidado, puede comerte el tigre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tal-es wa=bʼaʼax ti jan-b-äl!",
+      "example_spa": "¡Tráe cualquier cosa para comer!",
+      "dialect": null
+    }
+  ],
+  "uuid": "e7e74e07-d0b2-4055-944e-8feb3c50dd6f"
+}

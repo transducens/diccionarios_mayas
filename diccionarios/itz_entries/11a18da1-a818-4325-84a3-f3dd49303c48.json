@@ -1,0 +1,29 @@
+{
+  "entryWord": "kuutz (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tabaco",
+  "definitionDialect": "general",
+  "additional_text": "nla Solanaceae Nicotiana tabacum lcs, atr (19932/1457c) Mata cultivada cfr chach-kuutz",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tzʼuutzʼ-t-ik aʼ kuutz-ej",
+      "example_spa": "Está fumando el tabaco",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-xix-il kuutz, kʼuutz tzeʼek-aʼan",
+      "example_spa": "tabaco desmenuzado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-tzʼuutzʼ-bʼ-ul aʼ kuutz t-im-päkʼ-aj-ej",
+      "example_spa": "Están fumando el tabaco que sembré",
+      "dialect": null
+    }
+  ],
+  "uuid": "11a18da1-a818-4325-84a3-f3dd49303c48"
+}

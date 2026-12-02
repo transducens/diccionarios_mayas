@@ -1,0 +1,24 @@
+{
+  "entryWord": "-chaach",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "manojo, puño de hojas",
+  "definitionDialect": "",
+  "additional_text": "(1b) cin (199112111) (19932/1562) cfr chaach-kʼäʼ (b)",
+  "examples": [
+    {
+      "example_maya": "kaʼ t-u-chʼäk-aj jun=chaach uy-al cheʼ",
+      "example_spa": "y cortó un manojo de varitas",
+      "dialect": null
+    },
+    {
+      "example_maya": "jun=chaach suʼuk",
+      "example_spa": "un manojo de zacate",
+      "dialect": null
+    }
+  ],
+  "uuid": "bb572e07-812e-4d4b-a363-791a8f947faf"
+}

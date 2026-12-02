@@ -1,0 +1,24 @@
+{
+  "entryWord": "toj waʼyeʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "recto aquí, recto para acá",
+  "definitionDialect": "",
+  "additional_text": "fradv (adv loc)",
+  "examples": [
+    {
+      "example_maya": "Jokʼ-es toj waʼyeʼ!",
+      "example_spa": "¡Sácalo recto aquí!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tal-es toj waʼyej",
+      "example_spa": "Tráelo recto aquí",
+      "dialect": null
+    }
+  ],
+  "uuid": "2144f3a2-090c-4655-a5dd-0c36cb5a08a8"
+}

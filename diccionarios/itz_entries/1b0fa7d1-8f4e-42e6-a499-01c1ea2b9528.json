@@ -1,0 +1,39 @@
+{
+  "entryWord": "‘oʼtzil (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pobre, triste",
+  "definitionDialect": "Spanish",
+  "additional_text": "adj var ʼotzil cfr ʼoʼotzil; ʼoʼtzil-ʼoʼtzil",
+  "examples": [
+    {
+      "example_maya": "Jach ʼoʼtzil wabʼin uy-ool uy-ich aʼ winik-ej",
+      "example_spa": "Qué pobre, triste está la cara del hombre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ix-ʼoʼtzil chʼup-ej kʼoj-aʼan",
+      "example_spa": "La pobre mujer está enferma",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik jeʼ-laʼ jach ʼoʼtzil",
+      "example_spa": "Este hombre está muy pobre",
+      "dialect": null
+    },
+    {
+      "example_maya": "ʼOʼtzil in-sukuʼun-ej miiya(j) kim-ij",
+      "example_spa": "Pobre mi hermano creo que murió (19911491-92)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pwees, komo(j) mak-ej ʼoʼtzil yan u-meyaj mak et-e(l) bʼaat",
+      "example_spa": "Pues como uno es pobre, uno tiene que trabajar con hacha (19912032-33)",
+      "dialect": null
+    }
+  ],
+  "uuid": "1b0fa7d1-8f4e-42e6-a499-01c1ea2b9528"
+}

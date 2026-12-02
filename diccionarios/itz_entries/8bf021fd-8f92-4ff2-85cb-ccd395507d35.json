@@ -1,0 +1,24 @@
+{
+  "entryWord": "yaʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mollera",
+  "definitionDialect": "es",
+  "additional_text": "(1a) nla",
+  "examples": [
+    {
+      "example_maya": "u-yaʼal aʼ paal-ej",
+      "example_spa": "la mollera del niño",
+      "dialect": null
+    },
+    {
+      "example_maya": "in-yaʼal",
+      "example_spa": "mi mollera",
+      "dialect": null
+    }
+  ],
+  "uuid": "8bf021fd-8f92-4ff2-85cb-ccd395507d35"
+}

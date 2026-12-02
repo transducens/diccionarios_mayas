@@ -1,0 +1,29 @@
+{
+  "entryWord": "yuumtik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mecerse",
+  "definitionDialect": "general",
+  "additional_text": "vr (19927/ 2271) (19926/1123) (19926/1125a) yuum-t-ik u-bʼaj > yuuntik ubʼaj > yuntik ubʼaj (op) var yuuntik ubʼaj cfr yumyuʼuntik ubʼaj",
+  "examples": [
+    {
+      "example_maya": "Aʼ paal-ej tan-u-yu(u)n-t-ik u-bʼaj t-aʼ cheʼ-ej",
+      "example_spa": "El niño se está columpiando del palo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ cheʼ-ej k-u-yu(u)n-t-ik u-bʼaj et-el aʼ ikʼ-ej",
+      "example_spa": "El palo se mece con el viento",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ cheʼ-ej k-u-yu(u)n-t-ik u-bʼaj men aʼ ikʼ-ej",
+      "example_spa": "El palo se mece por el aire",
+      "dialect": null
+    }
+  ],
+  "uuid": "32abe994-6ce9-43f6-9d8f-e107afdd96b4"
+}

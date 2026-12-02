@@ -1,0 +1,19 @@
+{
+  "entryWord": "jol-xux",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "picado",
+  "definitionDialect": "es",
+  "additional_text": "cptadj (N & n1) rz JOL (2)",
+  "examples": [
+    {
+      "example_maya": "U-chʼeʼ-il inw-otoch-ej maʼ kiʼ Ya laj jol=xux",
+      "example_spa": "La madera de mi casa ya no sirve, ya todo está picada",
+      "dialect": null
+    }
+  ],
+  "uuid": "c46e5f23-6ebd-48f6-8509-a28db9c9c891"
+}

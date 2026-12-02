@@ -1,0 +1,29 @@
+{
+  "entryWord": "jool (la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mecapal, majagua",
+  "definitionDialect": "",
+  "additional_text": "nla (19911217) (19932/ 1134) Hecho de majagua o cuero de venado",
+  "examples": [
+    {
+      "example_maya": "t-u-mäch(-aj) u-jool",
+      "example_spa": "agarró su mecapal",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-kuch et-el jool",
+      "example_spa": "Está cargando con mecapal",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-tzil-t-ik u-jool aʼ winik-ej",
+      "example_spa": "Está pelando su majagua para mecapal el hombre",
+      "dialect": null
+    }
+  ],
+  "uuid": "545f9fc3-a49e-487f-9781-4db7f96920f1"
+}

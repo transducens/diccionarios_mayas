@@ -1,0 +1,19 @@
+{
+  "entryWord": "jäxik (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "torcerlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej jach yutzil u-jäx-ik aʼ kij-ej",
+      "example_spa": "El hombre muy bonito tuerce el henequén",
+      "dialect": null
+    }
+  ],
+  "uuid": "f51d0a83-d267-4e30-99d0-493cf7980b1a"
+}

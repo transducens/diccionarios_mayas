@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼäjik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "clavarlo, sembrarlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr cfr yeʼyeʼ-bʼäjik, yeʼyeʼ-bʼäjtik",
+  "examples": [
+    {
+      "example_maya": "Toj=bʼʼäj-äʼ ten in-kʼan=cheʼ-ej y-okʼ maʼ in-lubʼ-ul!",
+      "example_spa": "¡Clava bien mi asiento para que no me caiga!",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-in-bʼäj-ik aʼ chʼeej-ej k-u-jeʼ-p-aJ-al aʼ cheʼ-ej, k-a-jekʼ-ik in-tech",
+      "example_spa": "Cuando meto la cuña, y se abre el trozo, lo abres tú (19911292-94)",
+      "dialect": null
+    }
+  ],
+  "uuid": "6c386879-214f-44e6-95ec-a6096f5bdd16"
+}

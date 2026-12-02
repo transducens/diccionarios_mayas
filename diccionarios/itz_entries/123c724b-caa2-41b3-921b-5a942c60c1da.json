@@ -1,0 +1,29 @@
+{
+  "entryWord": "maxaʼ (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "¿no?, ¿verdad?, ¿cierto?, expectativo",
+  "definitionDialect": "",
+  "additional_text": "prz (199124409) (19932/2547) Indica que uno se espera una respuesta afirmativa",
+  "examples": [
+    {
+      "example_maya": "Maʼloʼ maxaʼ?",
+      "example_spa": "Bueno, ¿verdad que sí, no?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaay-loj maxaʼ?",
+      "example_spa": "¿Así es verdad?",
+      "dialect": null
+    },
+    {
+      "example_maya": "A-kaʼa(j) ti paarke(j), maxaʼ?",
+      "example_spa": "Vas al parque, ¿verdad?",
+      "dialect": null
+    }
+  ],
+  "uuid": "123c724b-caa2-41b3-921b-5a942c60c1da"
+}

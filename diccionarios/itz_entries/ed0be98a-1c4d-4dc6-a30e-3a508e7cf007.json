@@ -1,0 +1,19 @@
+{
+  "entryWord": "nätzʼaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "acercado, arrimado",
+  "definitionDialect": "general",
+  "additional_text": "part1 (19927/168)",
+  "examples": [
+    {
+      "example_maya": "Aʼ kum-ej nätzʼ-aʼan t-aʼ kʼaakʼ-ej",
+      "example_spa": "La olla está arrimado al fuego",
+      "dialect": null
+    }
+  ],
+  "uuid": "ed0be98a-1c4d-4dc6-a30e-3a508e7cf007"
+}

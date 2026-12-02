@@ -1,0 +1,19 @@
+{
+  "entryWord": "tʼäjbʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "gotear, lustrarse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vaf cfr tʼajäl",
+  "examples": [
+    {
+      "example_maya": "Aʼ bʼej-ej tan-u-tʼäj-bʼaj",
+      "example_spa": "El camino esta lustroso",
+      "dialect": null
+    }
+  ],
+  "uuid": "0a874185-d3b0-4f8b-9b56-5fed365ca4e2"
+}

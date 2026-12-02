@@ -1,0 +1,19 @@
+{
+  "entryWord": "lukʼsäjaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "quitado",
+  "definitionDialect": "es",
+  "additional_text": "part1 rz LUKʼ (3)",
+  "examples": [
+    {
+      "example_maya": "T-inw-il-aj jun=tuul aj-kax, lukʼ-s-äj-aʼan u-kʼukʼum-il",
+      "example_spa": "Vi una gallina desplumada",
+      "dialect": null
+    }
+  ],
+  "uuid": "e30f8235-e047-46d6-b2bc-bdf6e3c7139c"
+}

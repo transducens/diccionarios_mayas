@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼoʼolnajaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ha pagado, ha sido pagador",
+  "definitionDialect": "",
+  "additional_text": "part1b cfr bʼoʼolmajaʼan",
+  "examples": [
+    {
+      "example_maya": "In-ten-ej bʼoʼol-n-aj-aʼan-en ti jun=pʼe kol tuʼux yan yaabʼ aj-meyaj-ooʼ",
+      "example_spa": "Yo he sido pagador de una milpa donde hay muchos trabajadores (19807/48)",
+      "dialect": null
+    }
+  ],
+  "uuid": "974bf456-25e7-4e08-bd84-c46abad710ba"
+}

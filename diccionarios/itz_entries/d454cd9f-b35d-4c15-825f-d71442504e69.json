@@ -1,0 +1,24 @@
+{
+  "entryWord": "uus",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "soplar, inflar",
+  "definitionDialect": "general",
+  "additional_text": "vact cfr ajʼuus, ixʼuus, usut (b)",
+  "examples": [
+    {
+      "example_maya": "tan-inw-uus",
+      "example_spa": "Estoy inflando (algo)",
+      "dialect": null
+    },
+    {
+      "example_maya": "uus-n-aj-een",
+      "example_spa": "inflé",
+      "dialect": null
+    }
+  ],
+  "uuid": "d454cd9f-b35d-4c15-825f-d71442504e69"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "tʼäkik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "reventarlo (lazo, cadena)",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr cfr tʼakkʼesik sins kotzik, tepʼik (2), tzokik",
+  "examples": [
+    {
+      "example_maya": "Aʼ tzimin-ej tan-u-tʼäk-ik aʼ sum-ej",
+      "example_spa": "El caballo está reventando el lazo",
+      "dialect": null
+    }
+  ],
+  "uuid": "c6989b8e-f793-4fce-b3ab-c925a0067a95"
+}

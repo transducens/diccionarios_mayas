@@ -1,0 +1,19 @@
+{
+  "entryWord": "xiʼmal ich jaʼ",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "caminar en agua",
+  "definitionDialect": "Spanish",
+  "additional_text": "frvact (vact prep n1) rz JAʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Kiʼ t-uy-ich u-xiʼmal ich jaʼ",
+      "example_spa": "Le gusta caminar adentro del agua",
+      "dialect": "Itza'/Spanish"
+    }
+  ],
+  "uuid": "71db0b26-c88b-4e62-a9c0-b5e7ffbf10d7"
+}

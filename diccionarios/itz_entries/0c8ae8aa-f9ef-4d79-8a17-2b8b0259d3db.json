@@ -1,0 +1,24 @@
+{
+  "entryWord": "tanat (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "polvo, tamo",
+  "definitionDialect": "Español",
+  "additional_text": "nla cfr ajtanat-jaʼ",
+  "examples": [
+    {
+      "example_maya": "u-tanat luʼum",
+      "example_spa": "polvo de tierra",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ bʼej-ej jach yan u-tanat(-il)",
+      "example_spa": "El camino tiene mucho polvo",
+      "dialect": null
+    }
+  ],
+  "uuid": "0c8ae8aa-f9ef-4d79-8a17-2b8b0259d3db"
+}

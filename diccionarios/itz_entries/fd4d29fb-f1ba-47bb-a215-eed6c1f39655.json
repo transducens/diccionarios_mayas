@@ -1,0 +1,29 @@
+{
+  "entryWord": "tzʼiibʼ (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "escribir",
+  "definitionDialect": "general",
+  "additional_text": "vact (1991833) (19922174) (19932/2339) cfr ajtzʼiibʼ, ixtzʼiibʼ",
+  "examples": [
+    {
+      "example_maya": "Bʼa-laj bʼel in-kaʼa ti tzʼiibʼ tiʼij",
+      "example_spa": "Ahora voy a escribirle",
+      "dialect": null
+    },
+    {
+      "example_maya": "taan-il tzʼiibʼ-n-aj-ij ten",
+      "example_spa": "antes me había escrito",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼ tzʼiibʼ-n-ak ten wa(j) u-kʼaʼt-ij!",
+      "example_spa": "¡Qué me escriba si quiere!",
+      "dialect": null
+    }
+  ],
+  "uuid": "fd4d29fb-f1ba-47bb-a215-eed6c1f39655"
+}

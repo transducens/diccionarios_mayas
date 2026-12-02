@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼebʼantik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pecarlo, cometer un pecado",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt",
+  "examples": [
+    {
+      "example_maya": "Kʼaʼax xiik, tan-u-kʼebʼan-t-ik aʼbaʼax t-u-bʼetaj-ej",
+      "example_spa": "Aunque haya ido, está pecando, lo que hizo",
+      "dialect": null
+    }
+  ],
+  "uuid": "2c481dc4-0126-425a-8826-ef7bbdd7412a"
+}

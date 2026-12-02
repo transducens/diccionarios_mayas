@@ -1,0 +1,24 @@
+{
+  "entryWord": "meekʼ (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "abrazo",
+  "definitionDialect": "",
+  "additional_text": "nval (19932/269b) (19932/270c)",
+  "examples": [
+    {
+      "example_maya": "Aʼ meekʼ k-u-bʼet-ik aʼ winik t-aʼ paal-ej, jach jepʼ",
+      "example_spa": "El abrazo que hace el hombre al niño es muy apretado",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-meekʼ ix-Lwiisaj, jach kiʼ",
+      "example_spa": "El abrazo de Luisa es muy sabroso",
+      "dialect": null
+    }
+  ],
+  "uuid": "8f27e1df-ccf3-4b8b-86c3-424f7faf4485"
+}

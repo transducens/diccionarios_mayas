@@ -1,0 +1,19 @@
+{
+  "entryWord": "Achʼsik",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "destriparlo, arrugarlo, ajarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "caus1 rz ACHʼ (1) cfr ächʼik, ächʼsik sin yächʼik, pechʼik",
+  "examples": [
+    {
+      "example_maya": "Tan-uy-achʼ-s-ik aʼ nokʼ-ej",
+      "example_spa": "Está arrugando la ropa",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "a5232071-0955-45ad-804a-8da4d3dc2d58"
+}

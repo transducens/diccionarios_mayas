@@ -1,0 +1,29 @@
+{
+  "entryWord": "kaʼ-tuul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "dos (seres animados)",
+  "definitionDialect": "",
+  "additional_text": "cptnum (num & cln) (19932/1815) (19932/1820) rcs KAʼ- (2), -TUUL (2) cfr kikaʼ-tuulil",
+  "examples": [
+    {
+      "example_maya": "Kaʼ=tuul-oʼon aʼ tal-oʼon-ej",
+      "example_spa": "Somos dos los que venimos",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼ=tuul nuk-uch winik",
+      "example_spa": "dos hombres grandes",
+      "dialect": null
+    },
+    {
+      "example_maya": "in-kaʼ=tuul mejen paal-ooʼ",
+      "example_spa": "mis dos pequeños niños",
+      "dialect": null
+    }
+  ],
+  "uuid": "9c49276b-f8a3-413f-ba70-8343af253374"
+}

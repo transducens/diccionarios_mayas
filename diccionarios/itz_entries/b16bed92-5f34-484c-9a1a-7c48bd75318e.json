@@ -1,0 +1,24 @@
+{
+  "entryWord": "luʼlutʼbʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "temblarse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vaf rz LUUTʼ (1) cfr luʼluutʼbʼaj",
+  "examples": [
+    {
+      "example_maya": "tan-u-luʼ-lu(u)tʼ-bʼaj",
+      "example_spa": "está temblando",
+      "dialect": null
+    },
+    {
+      "example_maya": "luʼ-lu(u)tʼ-bʼaj-n-aj-ij",
+      "example_spa": "tembló",
+      "dialect": null
+    }
+  ],
+  "uuid": "b16bed92-5f34-484c-9a1a-7c48bd75318e"
+}

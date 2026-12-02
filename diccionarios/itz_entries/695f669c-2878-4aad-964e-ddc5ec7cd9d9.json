@@ -1,0 +1,39 @@
+{
+  "entryWord": "tool (2a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "valor, precio",
+  "definitionDialect": "",
+  "additional_text": "nval (19807/297) No se usa vact cfr ajkʼat-tool, bʼoon utool, kʼat-tool",
+  "examples": [
+    {
+      "example_maya": "Yan u-tool",
+      "example_spa": "Tiene valor",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-uy-em-el u-tool",
+      "example_spa": "Está abaratando",
+      "dialect": null
+    },
+    {
+      "example_maya": "Nakʼ-ij u-tool",
+      "example_spa": "Subió su precio",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaʼax moʼn-ok maʼ koʼoj u-tool",
+      "example_spa": "Cosa menor, de poco valor",
+      "dialect": null
+    },
+    {
+      "example_maya": "Sam-al in-tzʼ-ik tech u-tool",
+      "example_spa": "Mañana te doy el precio",
+      "dialect": null
+    }
+  ],
+  "uuid": "695f669c-2878-4aad-964e-ddc5ec7cd9d9"
+}

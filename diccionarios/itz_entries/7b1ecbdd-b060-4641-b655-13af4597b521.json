@@ -1,0 +1,19 @@
+{
+  "entryWord": "-itak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "adjetivo",
+  "definitionDialect": "",
+  "additional_text": "ADJ (adj3) -Vtak suf Deriva adjetivos de bases celeritivas",
+  "examples": [
+    {
+      "example_maya": "Aʼ bʼej-ej litzʼ-kʼ-itak",
+      "example_spa": "El camino es resbaloso (19932/529)",
+      "dialect": null
+    }
+  ],
+  "uuid": "7b1ecbdd-b060-4641-b655-13af4597b521"
+}

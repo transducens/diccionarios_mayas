@@ -1,0 +1,19 @@
+{
+  "entryWord": "litzil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pescarse",
+  "definitionDialect": "",
+  "additional_text": "vi ʼvi(celer)",
+  "examples": [
+    {
+      "example_maya": "Aʼ käy-ej jeʼ-laʼ tan-u-litz-il",
+      "example_spa": "El pescado este se está pescando",
+      "dialect": null
+    }
+  ],
+  "uuid": "49833e8a-c847-47ea-bda2-44f14e9fa48f"
+}

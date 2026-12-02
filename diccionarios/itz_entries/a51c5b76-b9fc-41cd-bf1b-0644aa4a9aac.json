@@ -1,0 +1,19 @@
+{
+  "entryWord": "lichik",
+  "entryWordDialect": "itza",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sacar cosa fina (ej, con punta de aguja)",
+  "definitionDialect": "es-ES",
+  "additional_text": "vtr cfr lichkʼesik sin liichʼtik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-lich-ik u-kʼiʼix-el uy-ok",
+      "example_spa": "Está sacando la espina de su pie",
+      "dialect": "itza"
+    }
+  ],
+  "uuid": "a51c5b76-b9fc-41cd-bf1b-0644aa4a9aac"
+}

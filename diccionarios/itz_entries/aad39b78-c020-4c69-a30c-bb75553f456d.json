@@ -1,0 +1,19 @@
+{
+  "entryWord": "muʼmuʼutbʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "abultarse",
+  "definitionDialect": "es",
+  "additional_text": "vaf rz MUʼUT (1) cfr muʼutbʼaj",
+  "examples": [
+    {
+      "example_maya": "Tan-u-mu-muʼut-bʼaj aʼ luʼum-ej",
+      "example_spa": "La tierra está abultándose",
+      "dialect": null
+    }
+  ],
+  "uuid": "aad39b78-c020-4c69-a30c-bb75553f456d"
+}

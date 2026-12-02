@@ -1,0 +1,24 @@
+{
+  "entryWord": "rey",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rey",
+  "definitionDialect": "Español",
+  "additional_text": "(1a) n1a",
+  "examples": [
+    {
+      "example_maya": "I k-uy-aʼl-ik aʼ rey-ej, ke aʼ winik k(aʼ)-u-kux-tal-kun-t-ej u-paal-ej, k-u-tzʼik tiʼij",
+      "example_spa": "Y dice el rey que el hombre que reviva a su hija, se la da a él (199117181-183)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼ kʼoch-ij kan aʼ rey-ej",
+      "example_spa": "Y llegó con el rey (199117198)",
+      "dialect": null
+    }
+  ],
+  "uuid": "1fae3a79-6c23-45d4-84fe-6ed6dfffad1d"
+}

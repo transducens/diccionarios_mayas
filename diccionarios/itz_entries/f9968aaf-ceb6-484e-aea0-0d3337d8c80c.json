@@ -1,0 +1,24 @@
+{
+  "entryWord": "piston (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pixtón, pistón",
+  "definitionDialect": "general",
+  "additional_text": "nla piston > pistoon (op) Hecho con pozol de chicharón, asiento de manteca",
+  "examples": [
+    {
+      "example_maya": "A piston-ej ya täkʼ-ij",
+      "example_spa": "El pistón ya se coció",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach naʼaj-en Kiʼ aʼ piston t-in-jan-t-aj-ej",
+      "example_spa": "Estoy muy lleno Sabrosa el pixtón que comí",
+      "dialect": null
+    }
+  ],
+  "uuid": "f9968aaf-ceb6-484e-aea0-0d3337d8c80c"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "päy-jaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "anunciar agua",
+  "definitionDialect": "",
+  "additional_text": "cptap (ap & n1) Cuando el tordo se baña, es señal de lluvia El grito de gato del monte o bramido del tigre también es señal de lluvia fuerte, de norte También cuando la raíz del ramón suda es, señal de lluvia fuerte rz JAʼ (1) cfr ajpäy-jaʼ",
+  "examples": [
+    {
+      "example_maya": "Aj-pichʼ-ej tan-u-päy=jaʼ",
+      "example_spa": "El tordo está anunciando agua",
+      "dialect": null
+    },
+    {
+      "example_maya": "Uy-awat aj-chʼumak k-u-päy=jaʼ",
+      "example_spa": "El grito del gato del monte anuncia lluvia",
+      "dialect": null
+    }
+  ],
+  "uuid": "3765527d-3d4b-4b4f-bf0e-d86b7de15c53"
+}

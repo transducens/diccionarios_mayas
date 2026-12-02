@@ -1,0 +1,19 @@
+{
+  "entryWord": "chuʼuch (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mamada",
+  "definitionDialect": "general",
+  "additional_text": "nval",
+  "examples": [
+    {
+      "example_maya": "U-chuʼuch aʼ paal-ej maʼ tan-u-jokʼ-s-ik u-kʼaʼ",
+      "example_spa": "La mamada del niño no está sacando la leche",
+      "dialect": null
+    }
+  ],
+  "uuid": "acfe800f-3c33-4146-a9af-5b606e351ed2"
+}

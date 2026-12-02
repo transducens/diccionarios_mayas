@@ -1,0 +1,24 @@
+{
+  "entryWord": "kʼatik uchiʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "preguntarle, interrogarle (lit, preguntar su boca)",
+  "definitionDialect": "Spanish",
+  "additional_text": "frvt (vt & n1b) (19806/524) rcs KʼAAT (1), CHIʼ (1) cfr kʼaattik; kʼaat-chiʼ",
+  "examples": [
+    {
+      "example_maya": "Tan-in-kʼat(-t)-ik a-chiʼ",
+      "example_spa": "Te estoy preguntando",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kaʼa(j) in-kʼat(-t)-ej u-chiʼ",
+      "example_spa": "Voy a preguntarle",
+      "dialect": null
+    }
+  ],
+  "uuid": "1d47645d-6314-46b2-8d4e-3dd5ed26e2be"
+}

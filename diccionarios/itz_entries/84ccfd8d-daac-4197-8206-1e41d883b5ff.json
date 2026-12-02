@@ -1,0 +1,19 @@
+{
+  "entryWord": "xulpaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "terminarse",
+  "definitionDialect": "es",
+  "additional_text": "pas2 (19927/2886)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-xul-p-aJ-al u-meyaj aj-Jwan-ej",
+      "example_spa": "El trabajo de Juan están terminándolo, parándolo",
+      "dialect": null
+    }
+  ],
+  "uuid": "84ccfd8d-daac-4197-8206-1e41d883b5ff"
+}

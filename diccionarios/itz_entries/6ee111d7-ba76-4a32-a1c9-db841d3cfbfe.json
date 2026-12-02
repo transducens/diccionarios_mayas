@@ -1,0 +1,24 @@
+{
+  "entryWord": "saakʼil jaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "camarón",
+  "definitionDialect": "es",
+  "additional_text": "frnposd (n3a of n1) rz JAʼ (1) cfr ajsaakʼil jaʼ, ajsaakʼil-jaʼ",
+  "examples": [
+    {
+      "example_maya": "Jach yaabʼ u-saakʼ-il aʼ jaʼ kiʼ t-a-chiʼ-ej",
+      "example_spa": "Hay muchos de los camarones que te gustan",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-saakʼ-il aʼ jaʼ-ej jach kiʼ t-in-chiʼ",
+      "example_spa": "El camarón, me gusta mucho",
+      "dialect": null
+    }
+  ],
+  "uuid": "6ee111d7-ba76-4a32-a1c9-db841d3cfbfe"
+}

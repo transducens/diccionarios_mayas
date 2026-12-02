@@ -1,0 +1,19 @@
+{
+  "entryWord": "-kil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "enfoque adverbial, ya hecho, perfecto",
+  "definitionDialect": "",
+  "additional_text": "(1) ENF -ik-il > -kil Sufijo en part1c cfr -ikil (1)",
+  "examples": [
+    {
+      "example_maya": "Ya mäch-aʼan-k-il",
+      "example_spa": "Ya ha sido agarrado",
+      "dialect": null
+    }
+  ],
+  "uuid": "f5852aae-0d74-4567-acc0-462294b113b7"
+}

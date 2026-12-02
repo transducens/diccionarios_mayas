@@ -1,0 +1,19 @@
+{
+  "entryWord": "käxän-tzʼon",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "buscar algo para tirar",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptvact (vact & ap) ʼcptvt cfr käxan (b)",
+  "examples": [
+    {
+      "example_maya": "I laʼayt(i) aʼ kʼin-ooʼ je-laʼ jach maloʼ, tiʼ(ij) aʼ mak-ooʼ k-u-jokʼ-ol-ooʼ ti käx-än=tzʼon ich kʼaax-eʼ",
+      "example_spa": "Y estos son los días muy buenos para las personas que salen a buscar que tirar en el monte (199121106-09)",
+      "dialect": null
+    }
+  ],
+  "uuid": "f34ee706-3b3b-4c2e-b7e5-aa94461aed77"
+}

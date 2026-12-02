@@ -1,0 +1,24 @@
+{
+  "entryWord": "tech (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "te, a tí, a usted",
+  "definitionDialect": "",
+  "additional_text": "2SGproOl (19807/297) tiʼ tech > tech (op) cfr bʼoon jaabʼ yan tech, yaabʼ baʼaxtak tech, yaabʼ tech bʼaʼaxtak",
+  "examples": [
+    {
+      "example_maya": "Sam-al in-tzʼ-ik tech u-tool",
+      "example_spa": "Mañana te doy el dinero (precio)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan tech kʼan=cheʼ?",
+      "example_spa": "¿Tiene usted asiento?",
+      "dialect": null
+    }
+  ],
+  "uuid": "7808a5a4-cd0f-4634-9d2e-cb0b2b243a68"
+}

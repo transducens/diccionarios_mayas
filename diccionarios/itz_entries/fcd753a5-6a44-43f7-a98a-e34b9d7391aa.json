@@ -1,0 +1,19 @@
+{
+  "entryWord": "päyik uyool",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "insistir, inquietar, mente de otro",
+  "definitionDialect": "",
+  "additional_text": "frvt (vtr nlb) rz OOL (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-päy-ik uy-ool ix-chʼup-ej",
+      "example_spa": "Está insistiendo, inquietando a la mujer",
+      "dialect": null
+    }
+  ],
+  "uuid": "fcd753a5-6a44-43f7-a98a-e34b9d7391aa"
+}

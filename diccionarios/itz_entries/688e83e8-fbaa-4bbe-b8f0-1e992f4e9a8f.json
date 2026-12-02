@@ -1,0 +1,19 @@
+{
+  "entryWord": "sikʼ-taʼtik",
+  "entryWordDialect": "itza",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hacer brazeza con la comida, rechazar la comida",
+  "definitionDialect": "es",
+  "additional_text": "cptvt (1 & n1) rz TAʼ (2)",
+  "examples": [
+    {
+      "example_maya": "Aʼ paal-ej maʼ u-kʼaʼt-ij u-jan-al K-u sikʼtaʼ-t-ik",
+      "example_spa": "El niño no quiere su comida La está rechazando",
+      "dialect": null
+    }
+  ],
+  "uuid": "688e83e8-fbaa-4bbe-b8f0-1e992f4e9a8f"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "polis (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "policía",
+  "definitionDialect": "es",
+  "additional_text": "nla",
+  "examples": [
+    {
+      "example_maya": "Kaʼ laj-wej(-ooʼ) aʼ polis-ooʼ ich aʼ noj kaj-ej",
+      "example_spa": "Entonces regaron la policía en la ciudad (199117229)",
+      "dialect": null
+    }
+  ],
+  "uuid": "0bdb212a-55e0-49c9-a592-805ac0c7a174"
+}

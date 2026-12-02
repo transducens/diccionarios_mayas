@@ -1,0 +1,19 @@
+{
+  "entryWord": "säbʼäktal",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tiznarse, mancharse con tizne",
+  "definitionDialect": "Spanish",
+  "additional_text": "vinco",
+  "examples": [
+    {
+      "example_maya": "Tuʼux man-een ich aʼ kol el-al-ej, laj säbʼäk-aj-ij in-nokʼ",
+      "example_spa": "Cuando pasé adentro de la milpa quemada, toda mi ropa se tiznó",
+      "dialect": null
+    }
+  ],
+  "uuid": "a4bc7dd4-3f2b-45d7-944d-e8c67f9eb68e"
+}

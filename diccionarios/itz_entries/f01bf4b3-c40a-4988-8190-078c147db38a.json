@@ -1,0 +1,19 @@
+{
+  "entryWord": "nupʼul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cerrarse",
+  "definitionDialect": "",
+  "additional_text": "vi cfr nupʼkʼaJal, nupʼtal",
+  "examples": [
+    {
+      "example_maya": "Aʼ yaj-il-ej maʼ u-kʼaʼt-ij nupʼ-ul",
+      "example_spa": "La herida no se quiere cerrar",
+      "dialect": null
+    }
+  ],
+  "uuid": "f01bf4b3-c40a-4988-8190-078c147db38a"
+}

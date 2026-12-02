@@ -1,0 +1,29 @@
+{
+  "entryWord": "-oʼoneʼex",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "nosotros todos, primera persona plural inclusiva",
+  "definitionDialect": "Spanish",
+  "additional_text": "1PLB-2PLB S en estativos, estatus completivo y estatus dependiente; o en todos los estatus cfr ki- -eʼex",
+  "examples": [
+    {
+      "example_maya": "U-kaʼaj uy-alkäʼ-t-oʼon-eʼex",
+      "example_spa": "Nos va a corretear a todos (197911/219b)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-kin-s-ik-oʼon-eʼex-ooʼ",
+      "example_spa": "Ellos están matándonos a todos (19808/412b)",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-uy-il-aj-oʼon-eʼex",
+      "example_spa": "Nos vieron a todos (19932/1510)",
+      "dialect": null
+    }
+  ],
+  "uuid": "0abcc209-7f01-4a88-a6cc-a87c3c9aca39"
+}

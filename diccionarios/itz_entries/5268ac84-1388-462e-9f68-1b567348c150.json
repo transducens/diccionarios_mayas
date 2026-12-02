@@ -1,0 +1,24 @@
+{
+  "entryWord": "paʼatbʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "manchado, embarrado",
+  "definitionDialect": "",
+  "additional_text": "part2",
+  "examples": [
+    {
+      "example_maya": "Aʼ nokʼ-ej paʼat-bʼ-il et-el lukʼ",
+      "example_spa": "La ropa ésta, fue manchada con lodo",
+      "dialect": null
+    },
+    {
+      "example_maya": "aj-paʼat bʼil nokʼ",
+      "example_spa": "la ropa manchada",
+      "dialect": null
+    }
+  ],
+  "uuid": "5268ac84-1388-462e-9f68-1b567348c150"
+}

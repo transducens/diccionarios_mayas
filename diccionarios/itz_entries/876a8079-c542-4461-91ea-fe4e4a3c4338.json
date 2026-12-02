@@ -1,0 +1,24 @@
+{
+  "entryWord": "säkän-saʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "atole corriente",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptn3a (n1 & n1) rcs SÄKAN (1), SAʼ (1)",
+  "examples": [
+    {
+      "example_maya": "u-säk-än=saʼ-il ix-kux-u(l)-näl",
+      "example_spa": "atole de maíz tierno",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-säk-än=saʼ-il ox=pak u-chak-al-il;",
+      "example_spa": "atole de tres cocimientos Los tres cocimientos son primero con cal, segundo los granos sobre el comal, y tercero, la masa en agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "876a8079-c542-4461-91ea-fe4e4a3c4338"
+}

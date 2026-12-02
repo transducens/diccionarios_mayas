@@ -1,0 +1,19 @@
+{
+  "entryWord": "lachʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rascarlo",
+  "definitionDialect": "general",
+  "additional_text": "vt rz LAACHʼ (1) cfr laachʼtik",
+  "examples": [
+    {
+      "example_maya": "Tan-in-lachʼ-t-ik inw-ok",
+      "example_spa": "Estoy rascando mi pie",
+      "dialect": null
+    }
+  ],
+  "uuid": "f68da016-2d8a-467a-85ca-45e815c6818a"
+}

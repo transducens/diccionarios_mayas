@@ -1,0 +1,19 @@
+{
+  "entryWord": "dʼeesdʼej (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "desde",
+  "definitionDialect": "Esp",
+  "additional_text": "prep",
+  "examples": [
+    {
+      "example_maya": "Dʼeesdʼej kaʼ bʼin-eech-ej, pʼat-een kʼoj-aʼan-en",
+      "example_spa": "Desde que te fuiste, quedé enfermo",
+      "dialect": null
+    }
+  ],
+  "uuid": "bf5985aa-4ea1-46ec-9be0-2c88726b181b"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "bʼoolsaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "bolsa",
+  "definitionDialect": "",
+  "additional_text": "(1a) nla",
+  "examples": [
+    {
+      "example_maya": "K-a-ta-s-ik tzʼak t-aʼ bʼoolsajej?",
+      "example_spa": "¿Traes medicinas en la bolsa?",
+      "dialect": null
+    },
+    {
+      "example_maya": "k-u-laj=bʼon-ik-ooʼ u-bʼoolsaj-ooʼ waj u-muchiilaj-00ʼ",
+      "example_spa": "pintan todos sus bolsas o sus mochilas (19912296-98)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ich aʼ jaaroj-ej yan jum=pʼe bʼoolsaj kafej",
+      "example_spa": "Adentro del pichel hay una bolsa de café (19927/2290)",
+      "dialect": null
+    }
+  ],
+  "uuid": "202449fa-3c27-435b-b24a-b18879767fad"
+}

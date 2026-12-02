@@ -1,0 +1,24 @@
+{
+  "entryWord": "lalaach",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "algo abierto, muy abierto, separado, ralo",
+  "definitionDialect": "",
+  "additional_text": "adj (redup), adj4f Se usa con intensidad medio y alto rz LAACH (1) cfr laach (1a); laach-laach",
+  "examples": [
+    {
+      "example_maya": "A-chuy-ej jokʼ-ij jach la-laach Maʼ pʼat-ij chʼeʼej",
+      "example_spa": "La puntada de tu costura salió muy abierta No quedó unido",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach la-laach u-meʼex aʼ winik-ej",
+      "example_spa": "La barba del hombre está muy disparejo",
+      "dialect": null
+    }
+  ],
+  "uuid": "ea1ac22b-fac3-430f-84a5-a5128a44faab"
+}

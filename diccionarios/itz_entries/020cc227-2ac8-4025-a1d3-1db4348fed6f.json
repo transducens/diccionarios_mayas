@@ -1,0 +1,19 @@
+{
+  "entryWord": "ʼantropoologoj (la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "antropólogo",
+  "definitionDialect": "Español",
+  "additional_text": "nla",
+  "examples": [
+    {
+      "example_maya": "Aʼ noj-och winik dʼon Charles ʼAndʼres Joflin antropoologo(j), kʼoch-ij",
+      "example_spa": "El señor, don Charles Andrés Hofling, un antropólogo, llegó (19922142-45)",
+      "dialect": null
+    }
+  ],
+  "uuid": "020cc227-2ac8-4025-a1d3-1db4348fed6f"
+}

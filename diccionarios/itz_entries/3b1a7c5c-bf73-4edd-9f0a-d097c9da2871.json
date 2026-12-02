@@ -1,0 +1,44 @@
+{
+  "entryWord": "wenel (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "dormir",
+  "definitionDialect": "es",
+  "additional_text": "vir (1991312-13) (199117145-146) (19912260-63) cfr ajwenel, ixwenel, wenel (c); ajchochok-wenel, ajchokot-wenel, chochok-wenel, chokot-wenel, ixchochok-wenel, ixchokot-wenel, ojel wenel, pʼix-wenel",
+  "examples": [
+    {
+      "example_maya": "Tak in-wen-el",
+      "example_spa": "Tengo sueño",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ya tak a-wen-el, a-kʼaʼt-ij wen-el",
+      "example_spa": "Ya te quieres dormir",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tech wen-eech jach yaabʼ",
+      "example_spa": "Tú dormiste demasiado",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼ pʼat-een t-in-wen-el taan=kaʼ",
+      "example_spa": "entonces me quedé durmiendo afuera",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ pat-al im-bʼel t-u-men inw-icham-ej tan-u-wen-el",
+      "example_spa": "No puedo ir porque mi marido está durmiendo",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-men-t-ik mak kaʼ=pʼe ʼakʼäʼ, oo, ox=pʼe akʼäʼ ke yan u-wen-el mak ti bʼej",
+      "example_spa": "Hace uno dos noches o tres noches, tiene que dormir uno en el camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "3b1a7c5c-bf73-4edd-9f0a-d097c9da2871"
+}

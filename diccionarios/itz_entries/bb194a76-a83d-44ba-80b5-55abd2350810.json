@@ -1,0 +1,24 @@
+{
+  "entryWord": "kaʼan-cheʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "trancarlo",
+  "definitionDialect": "es",
+  "additional_text": "cptvt (n1 & n1) rcs KAAN (3), CHEʼ (1) sin tak-cheʼtik",
+  "examples": [
+    {
+      "example_maya": "Kaʼan=cheʼ-t-ej",
+      "example_spa": "¡Trancalo!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-in-kaʼan=che-t-ik u-jol aʼ naj-ej",
+      "example_spa": "Estoy atrancando la puerta de la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "bb194a76-a83d-44ba-80b5-55abd2350810"
+}

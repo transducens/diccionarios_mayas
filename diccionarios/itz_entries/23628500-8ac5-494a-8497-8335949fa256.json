@@ -1,0 +1,34 @@
+{
+  "entryWord": "ensik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "bajarlo",
+  "definitionDialect": "",
+  "additional_text": "caus1 (197910/41d) (197910/48) rz EM (1) cfr emsik",
+  "examples": [
+    {
+      "example_maya": "Tan-inw-en-s-ik y-okʼ tzimin",
+      "example_spa": "Estoy bajándolo de la bestia",
+      "dialect": null
+    },
+    {
+      "example_maya": "Suk inw-en-s-ik uch-ij",
+      "example_spa": "Tenía costumbre de bajarlo hace tiempo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jun=kul ʼabʼäl tan-inw-en-s-ik",
+      "example_spa": "Un solo jocote estoy bajando",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-inw-en-s-ik uy-ich aʼ cheʼ-ej",
+      "example_spa": "Estoy bajando la fruta del palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "23628500-8ac5-494a-8497-8335949fa256"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "nokaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "embrocado",
+  "definitionDialect": "",
+  "additional_text": "part1",
+  "examples": [
+    {
+      "example_maya": "chil-aʼan nok-aʼan",
+      "example_spa": "acostado embrocado (19927/1633m)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ ixiʼim-ej nok-aʼan aʼ pootej y-okʼ-ol",
+      "example_spa": "El maíz, está el pocillo embrocado encima (19927/1743)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ lak-ej nok-aʼan tan-u-pix-ik aʼ jeʼ-ej",
+      "example_spa": "El cajete está embrocado cubriendo el huevo (19927/2278)",
+      "dialect": null
+    }
+  ],
+  "uuid": "c304db7f-faa9-4e72-90f6-3d998d8e8261"
+}

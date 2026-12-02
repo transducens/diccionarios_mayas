@@ -1,0 +1,19 @@
+{
+  "entryWord": "tʼaʼtʼaraʼat (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "brincando, de lado",
+  "definitionDialect": "Spanish",
+  "additional_text": "adj, adv",
+  "examples": [
+    {
+      "example_maya": "Uy-okʼot aʼ truumpoj-ej tʼaʼtʼaraʼat",
+      "example_spa": "El bailado del trompo mucho brinca (no sirve) No hay formas reduplicadas",
+      "dialect": null
+    }
+  ],
+  "uuid": "0b7933cc-0158-4e41-a014-eab8ab006d81"
+}

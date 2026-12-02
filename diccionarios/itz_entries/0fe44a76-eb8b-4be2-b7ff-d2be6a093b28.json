@@ -1,0 +1,19 @@
+{
+  "entryWord": "jotzīk",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "zafarlo, sacarlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr cfr jotzkesik",
+  "examples": [
+    {
+      "example_maya": "Tan-ki-jotzʼ-ik aʼ ʼokom-ej t-u-men maʼ kiʼ i yan ki-päkʼ-ik u-jel",
+      "example_spa": "Estamos sacando el horcón porque no sirve, y tenemos que sembrar otro en su lugar",
+      "dialect": null
+    }
+  ],
+  "uuid": "0fe44a76-eb8b-4be2-b7ff-d2be6a093b28"
+}

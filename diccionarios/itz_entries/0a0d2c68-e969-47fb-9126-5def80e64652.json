@@ -1,0 +1,24 @@
+{
+  "entryWord": "tʼanil (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "idioma de, noticias",
+  "definitionDialect": "Spanish",
+  "additional_text": "n3a, n3c rz TʼÄN (1)",
+  "examples": [
+    {
+      "example_maya": "Jach yutzil u-tʼan-il Maayaj Itzaj",
+      "example_spa": "Es muy bonito el idioma Maya Itzaj",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jokʼ-ij u-tʼan-il aʼ winik-ej",
+      "example_spa": "Salió noticias del hombre",
+      "dialect": null
+    }
+  ],
+  "uuid": "0a0d2c68-e969-47fb-9126-5def80e64652"
+}

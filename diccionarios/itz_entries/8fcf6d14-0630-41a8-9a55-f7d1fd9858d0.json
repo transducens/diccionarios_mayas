@@ -1,0 +1,24 @@
+{
+  "entryWord": "toj-ʼoolal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "contentamiento, bendición",
+  "definitionDialect": "es",
+  "additional_text": "cptn6b (adj & n1) (199123118-20) (199123347) rcs TOJ (3), OOL (1)",
+  "examples": [
+    {
+      "example_maya": "aʼ nuk-uch koʼlel-ooʼ-ej tulakal-ooʼ-ej k-u-naʼt-ik-ooʼ jach yan u-toj=ʼo(o)l-al kan Dʼyoos",
+      "example_spa": "las grandes señoras, todas entienden, tienen mucho contentamiento con Dios",
+      "dialect": null
+    },
+    {
+      "example_maya": "i jach yan u-(toj)=ʼool-al-ooʼ, men Dʼyoos",
+      "example_spa": "y mucho tienen su bendición por Dios",
+      "dialect": null
+    }
+  ],
+  "uuid": "8fcf6d14-0630-41a8-9a55-f7d1fd9858d0"
+}

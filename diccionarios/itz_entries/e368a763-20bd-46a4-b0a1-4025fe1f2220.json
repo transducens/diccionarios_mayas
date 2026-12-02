@@ -1,0 +1,24 @@
+{
+  "entryWord": "waläl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "extenderse, tenderse, colgarse, mecerse (con aire)",
+  "definitionDialect": "",
+  "additional_text": "vi ʼvi(celer) rz WÄL (1) cfr wälbʼaj, wältal sin ʼayäl",
+  "examples": [
+    {
+      "example_maya": "Tan-u-wal-äl aʼ lukʼ-ej",
+      "example_spa": "Se está extendiendo el lodo",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-kʼabʼ aʼ cheʼ-ej tan-u-wal-äl et aʼ ikʼ-ej",
+      "example_spa": "Las ramas del palo están meciéndose con el aire",
+      "dialect": null
+    }
+  ],
+  "uuid": "e368a763-20bd-46a4-b0a1-4025fe1f2220"
+}

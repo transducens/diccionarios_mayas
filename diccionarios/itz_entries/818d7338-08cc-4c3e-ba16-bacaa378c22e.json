@@ -1,0 +1,24 @@
+{
+  "entryWord": "talaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ha venido, venido",
+  "definitionDialect": "Español",
+  "additional_text": "part1",
+  "examples": [
+    {
+      "example_maya": "Jach tal-aʼan-00ʼ, mak-ooʼ waʼyeʼ, bʼa-laʼ",
+      "example_spa": "Ha venido mucha gente aquí ahora (19912367)",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-bʼet-aj ox=pʼe kʼin, tal-aʼan-en waʼyeʼ",
+      "example_spa": "Hace tres días que he venido aquí (19932/2166)",
+      "dialect": null
+    }
+  ],
+  "uuid": "818d7338-08cc-4c3e-ba16-bacaa378c22e"
+}

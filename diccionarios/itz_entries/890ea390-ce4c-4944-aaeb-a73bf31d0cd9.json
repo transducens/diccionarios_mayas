@@ -1,0 +1,24 @@
+{
+  "entryWord": "kʼubik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "entregarse, preocuparse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vr",
+  "examples": [
+    {
+      "example_maya": "K-u-kubʼ-ik u-bʼaj",
+      "example_spa": "Se preocupa, se entrega",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-kub-aj u-baj",
+      "example_spa": "Se entregó",
+      "dialect": null
+    }
+  ],
+  "uuid": "890ea390-ce4c-4944-aaeb-a73bf31d0cd9"
+}

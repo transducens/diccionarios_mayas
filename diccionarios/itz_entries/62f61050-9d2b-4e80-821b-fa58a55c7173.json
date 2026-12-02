@@ -1,0 +1,24 @@
+{
+  "entryWord": "tzeʼtzeʼel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "de lado",
+  "definitionDialect": "es",
+  "additional_text": "adj4f, adv rz TZEL (1) cfr tze tzeʼelkij",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej, miiyaj käl-aʼan Tze-tzeʼel u-xiʼmal",
+      "example_spa": "El hombre, creo que está bolo Camina de lado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach tzeʼ-tzeʼel u-bʼel aʼ winik-ej",
+      "example_spa": "Muy de lado va el hombre",
+      "dialect": null
+    }
+  ],
+  "uuid": "62f61050-9d2b-4e80-821b-fa58a55c7173"
+}

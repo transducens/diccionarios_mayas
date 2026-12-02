@@ -1,0 +1,19 @@
+{
+  "entryWord": "etel kʼin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "de día",
+  "definitionDialect": "",
+  "additional_text": "fradv (prep n1) rz ET (1)",
+  "examples": [
+    {
+      "example_maya": "Et-el kʼin ok-ij aj-ok-ol t-inw-otoch-ej, maʼ t-u-pakʼ-t-aj akʼäʼ",
+      "example_spa": "De día entró el ladrón en mi casa, no esperó la noche",
+      "dialect": null
+    }
+  ],
+  "uuid": "56d5a940-42ff-4794-bf20-246683f8c7dd"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼuʼlul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hundirse, llenarse",
+  "definitionDialect": "",
+  "additional_text": "vi (19807/1022c) rz BʼUL (2)",
+  "examples": [
+    {
+      "example_maya": "Bʼuʼl-ij aʼ luʼum-ej",
+      "example_spa": "Se hundió la tierra",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼuʼl-ij u-chem",
+      "example_spa": "Se hundió su canoa",
+      "dialect": null
+    }
+  ],
+  "uuid": "6307170d-fc20-4362-860b-c74612461faa"
+}

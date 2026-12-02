@@ -1,0 +1,24 @@
+{
+  "entryWord": "dʼomiingoj (la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "domingo",
+  "definitionDialect": "",
+  "additional_text": "np (nlc) (199121) (19932/ 256) cfr dʼomiingojil",
+  "examples": [
+    {
+      "example_maya": "Jum=pʼe kʼindʼomiingoj",
+      "example_spa": "Un día domingo",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-laakʼ dʼomiingoj in-tal",
+      "example_spa": "El otro domingo vengo",
+      "dialect": null
+    }
+  ],
+  "uuid": "6c12289c-686b-4daa-a9a4-af80b3bd8946"
+}

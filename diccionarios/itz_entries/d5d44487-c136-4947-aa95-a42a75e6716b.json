@@ -1,0 +1,24 @@
+{
+  "entryWord": "pektzil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "noticias",
+  "definitionDialect": "",
+  "additional_text": "n7a rz PEEK (1) cfr kʼat-pektzil",
+  "examples": [
+    {
+      "example_maya": "aʼ pek-tzil jeʼ-laʼ",
+      "example_spa": "estas noticias",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik kim-ij-ej, kʼoch-ij t-uy-otoch chen u-pek-tzil",
+      "example_spa": "El hombre que murió, llegó a su casa sola la noticia",
+      "dialect": null
+    }
+  ],
+  "uuid": "d5d44487-c136-4947-aa95-a42a75e6716b"
+}

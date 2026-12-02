@@ -1,0 +1,24 @@
+{
+  "entryWord": "IxLuʼ (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "IxLu, Río IxLu Río que desemboca en la laguna Sitio Arqueológico Vea mapa",
+  "definitionDialect": "Spanish",
+  "additional_text": "topo rz LUʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Wayej käj-aan-oʼon, ti jum=pʼe mon-ok kaj-tal-il u-kʼabaʼ, Ix-Luʼ",
+      "example_spa": "Aquí estamos viviendo en una pequeña aldea que se llama IxLu (1991223-6)",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kol-ej t-Ix-Luʼyan",
+      "example_spa": "Mi milpa está en IxLuʼ (19927/139)",
+      "dialect": null
+    }
+  ],
+  "uuid": "be95568b-5d13-4d9e-82cb-b0a65a9dbe82"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "sätzʼaʼan",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estirado",
+  "definitionDialect": "Spanish",
+  "additional_text": "part1 (19927/1630), (19927/1633f)",
+  "examples": [
+    {
+      "example_maya": "Ti luʼum sätzʼ-aʼan aʼ sum-ej",
+      "example_spa": "En el suelo está estirado el lazo",
+      "dialect": null
+    },
+    {
+      "example_maya": "näkaʼan, sätzʼ-aʼan uy-ok",
+      "example_spa": "sentado con los pies estirados",
+      "dialect": null
+    }
+  ],
+  "uuid": "397266d8-fd6e-43a8-a202-6464420ea6cf"
+}

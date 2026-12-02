@@ -1,0 +1,19 @@
+{
+  "entryWord": "-el",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "posesivo",
+  "definitionDialect": "Spanish",
+  "additional_text": "(3) POS Con partes del cuerpo (posesión inalienable) (n4)",
+  "examples": [
+    {
+      "example_maya": "kaʼnal u-bʼak-el",
+      "example_spa": "alto de estatura (19932/280)",
+      "dialect": null
+    }
+  ],
+  "uuid": "de2ad2fc-3209-4e84-9aad-5fe7be591363"
+}

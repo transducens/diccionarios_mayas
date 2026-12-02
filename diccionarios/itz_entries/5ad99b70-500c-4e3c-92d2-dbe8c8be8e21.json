@@ -1,0 +1,19 @@
+{
+  "entryWord": "las-dʼoosej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "a las doce",
+  "definitionDialect": "",
+  "additional_text": "cptadv (prt & num) (19927/139)",
+  "examples": [
+    {
+      "example_maya": "las=dʼoosej-ej k-u-jokʼ-ol kamiyoneetaj k-u-bʼel Melchor",
+      "example_spa": "a las doce sale la camioneta que va a Melchor",
+      "dialect": null
+    }
+  ],
+  "uuid": "5ad99b70-500c-4e3c-92d2-dbe8c8be8e21"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "nookʼ",
+  "entryWordDialect": "1b",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "roncar",
+  "definitionDialect": "Español",
+  "additional_text": "vact1 No se usa base transitiva cfr ajnookʼ, ixnookʼ",
+  "examples": [
+    {
+      "example_maya": "Tan-u-nookʼ jach kʼaʼam",
+      "example_spa": "Ronca muy recio",
+      "dialect": null
+    }
+  ],
+  "uuid": "e3835ff2-c702-4658-9a89-b47c92a44902"
+}

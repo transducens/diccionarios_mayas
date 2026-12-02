@@ -1,0 +1,19 @@
+{
+  "entryWord": "saak ixʼuj",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "claridad de la luna, reflejo de la luna",
+  "definitionDialect": "Spanish",
+  "additional_text": "frnposd (nval of n2c) rcs SAAK (1), ʼUJ (1) cfr ixʼuj sin sak luunaj",
+  "examples": [
+    {
+      "example_maya": "u-sa(a)k ʼuj",
+      "example_spa": "reflejo de la luna",
+      "dialect": null
+    }
+  ],
+  "uuid": "4539a788-dbd4-4827-9d15-9428e4e11a0c"
+}

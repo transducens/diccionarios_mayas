@@ -1,0 +1,29 @@
+{
+  "entryWord": "tälik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pegarlo (con palo), agarrarlo, tocarlo",
+  "definitionDialect": "",
+  "additional_text": "vtr (199112112-15) (19932/ 2127) ʼap",
+  "examples": [
+    {
+      "example_maya": "kaʼ jopʼ-i(j) u-täl-ik aʼ noj-och bʼalum-ej tak tuʼux t-u-nak-s(-aj) uy-ool, aʼ winik-ej, u-täl-äʼ",
+      "example_spa": "y empezó a pegarle al gran tigre hasta que se aburrió, el hombre, de pegarle",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ a-täl-ik ten mix=bʼaʼal waʼyej",
+      "example_spa": "No me toques nada aquí",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ a-täl-ik mix a-jan-t-ik",
+      "example_spa": "No lo toques ni lo comas",
+      "dialect": null
+    }
+  ],
+  "uuid": "09e99dd4-876c-4f03-898c-a311ed763480"
+}

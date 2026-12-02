@@ -1,0 +1,34 @@
+{
+  "entryWord": "lubʼul (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "caída",
+  "definitionDialect": "",
+  "additional_text": "nvi",
+  "examples": [
+    {
+      "example_maya": "u-lubʼ-ul aʼ winik-ej",
+      "example_spa": "la caída del hombre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ lubʼ-ul jeʼ-loʼ u-kaʼaj u-tool-t-ej tiʼij",
+      "example_spa": "Esa caída le va a costar (puede ser metáfora)",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-lubʼ-ul uy-ok=jaʼ",
+      "example_spa": "cascada en el río",
+      "dialect": null
+    },
+    {
+      "example_maya": "aʼ-kaʼ t-uy-ubʼ-aj u-lubʼ-ul aʼ winik ti jaʼ-ej",
+      "example_spa": "cuando oyó la caída del hombre en el agua (19921103)",
+      "dialect": null
+    }
+  ],
+  "uuid": "861c404c-2285-4b7c-88d5-b964db9161ef"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "tuuʼtik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "escupirse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vr",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej et-el u-käl-aʼan-il-ej k-u-tuuʼ-t-ik ubʼaj",
+      "example_spa": "El hombre con su borrachera se escupe solo",
+      "dialect": null
+    }
+  ],
+  "uuid": "811b5d26-4c53-4fb7-9a6f-f72d87f38ca8"
+}

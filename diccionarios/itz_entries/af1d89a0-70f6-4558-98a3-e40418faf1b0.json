@@ -1,0 +1,44 @@
+{
+  "entryWord": "yumil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "dueño, vecino, amo",
+  "definitionDialect": "",
+  "additional_text": "n3a (1991271) (19911929) (19912223-24) (199123150-51) rz YUM (1)",
+  "examples": [
+    {
+      "example_maya": "u-yum-il kaj, u-yum-il-ooʼ kaj",
+      "example_spa": "habitantes del pueblo, dueños del pueblo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-Jwan-ej aʼ-kaʼ kim-ik u-naʼ-ej, laʼaytiʼ u-yum-il tulakal aʼ baʼax yan-ooʼ tiʼij-ej",
+      "example_spa": "Juan, cuando se muera su mamá, el va a ser el dueño de todas las cosas que tienen",
+      "dialect": null
+    },
+    {
+      "example_maya": "Miiyaj u-yum-il kʼaax",
+      "example_spa": "Creo que es el dueño del monte",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-tʼän-ik-ooʼ, u-yum-il aʼ ikʼ-ooʼ-ej",
+      "example_spa": "Llaman a los dueños de los vientos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ tzʼul-ej laʼaytiʼ u-yum-il aʼ meyaj-ej",
+      "example_spa": "El rico, él es el dueño del trabajo",
+      "dialect": null
+    },
+    {
+      "example_maya": "k-uy-aʼl-ik-00ʼ k-u-tal aʼ pixan-ooʼ u-sut-in-t-ooʼ u-yum-il aʼ naj-ej",
+      "example_spa": "dicen que vienen las almas a visitar al dueño de la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "af1d89a0-70f6-4558-98a3-e40418faf1b0"
+}

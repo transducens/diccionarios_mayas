@@ -1,0 +1,19 @@
+{
+  "entryWord": "chämachkuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "envejecerlo (de hombre)",
+  "definitionDialect": "",
+  "additional_text": "caus2",
+  "examples": [
+    {
+      "example_maya": "Ix-nuk-ej tan-u-chämach-kun-t-ik uy-icham",
+      "example_spa": "La vieja está envejeciendo a su esposo (quien es más joven)",
+      "dialect": null
+    }
+  ],
+  "uuid": "50d1645c-506b-472c-a4af-c687057f700c"
+}

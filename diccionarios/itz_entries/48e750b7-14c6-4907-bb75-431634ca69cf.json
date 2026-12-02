@@ -1,0 +1,19 @@
+{
+  "entryWord": "aʼkaʼ-tiʼ -ej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cuando (completivo intransitivo)",
+  "definitionDialect": "general",
+  "additional_text": "cptadv (adv & prt) Igual a aʼkaʼ rcs Α΄ (1), ΚΑʼ (3), ΤΙʼ (2) cfr aʼ (1a), -eʼ (1), kaʼ (3a); aʼkaʼ -ej, kaʼ-tiʼ -ej",
+  "examples": [
+    {
+      "example_maya": "Aʼ-kaʼ=tiʼ tal-een-ej, tal-een kʼäs kʼoj-aʼan-en",
+      "example_spa": "Cuando vine, vine algo enfermo",
+      "dialect": null
+    }
+  ],
+  "uuid": "48e750b7-14c6-4907-bb75-431634ca69cf"
+}

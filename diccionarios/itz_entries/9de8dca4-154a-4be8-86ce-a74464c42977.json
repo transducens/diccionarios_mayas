@@ -1,0 +1,19 @@
+{
+  "entryWord": "chuʼpul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "inflamarse, hincharse, infectarse",
+  "definitionDialect": "general",
+  "additional_text": "vi rz CHUP (1) cfr chupul",
+  "examples": [
+    {
+      "example_maya": "Tan-u-chuʼp-ul inw-ok",
+      "example_spa": "Está inflamando mi pie",
+      "dialect": null
+    }
+  ],
+  "uuid": "9de8dca4-154a-4be8-86ce-a74464c42977"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "chʼaʼaytik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "despeinarlo, enredarlo",
+  "definitionDialect": "es",
+  "additional_text": "vt cfr chʼaʼaykuntik",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej, kil u-kal-tal-ej, k-u-laj-chʼaʼay-tik u-pol",
+      "example_spa": "El hombre, cuando se embola, se enreda todo su pelo",
+      "dialect": null
+    }
+  ],
+  "uuid": "5a14e4f5-40e8-48ec-833b-b1ba53e09968"
+}

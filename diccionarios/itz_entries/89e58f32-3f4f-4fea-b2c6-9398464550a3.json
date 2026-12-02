@@ -1,0 +1,49 @@
+{
+  "entryWord": "pulik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tirarlo, brincarlo, botarlo, echarlo, derrumbarlo",
+  "definitionDialect": "",
+  "additional_text": "vtr (199157) (19911927-28) (19912034-35) (199123254) cfr xakʼ-pultik",
+  "examples": [
+    {
+      "example_maya": "Koʼox ki-pul-uʼ",
+      "example_spa": "Vamos a tirarlo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-in-pul-ik aʼ naj jeʼ-laʼ",
+      "example_spa": "Estoy botando esta casa",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-pul-ik mak uy-ok ti xiʼmal",
+      "example_spa": "Bota uno su paso para caminar",
+      "dialect": null
+    },
+    {
+      "example_maya": "k-u-chʼiʼ-ik-ooʼ aʼ jan-al-ej k-u-pul-ik-00ʼ, tulakal t-u-jaal aʼ kol-ej",
+      "example_spa": "agarran la comida, lo tiran todo por las orillas de la milpa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan u-pul-ik mak, tulakal aʼ nuk-uch cheʼ-00ʼ",
+      "example_spa": "Uno tiene que tumbar todos los árboles grandes",
+      "dialect": null
+    },
+    {
+      "example_maya": "k-u-bʼel u-pul-uʼ aʼ cheʼ-ooʼ-ej",
+      "example_spa": "van a tumbar los palos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pul-uʼ ti luʼum!",
+      "example_spa": "¡Tíralo en el suelo!",
+      "dialect": null
+    }
+  ],
+  "uuid": "89e58f32-3f4f-4fea-b2c6-9398464550a3"
+}

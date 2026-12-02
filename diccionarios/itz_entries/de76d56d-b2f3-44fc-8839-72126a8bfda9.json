@@ -1,0 +1,19 @@
+{
+  "entryWord": "aʼjeʼloj",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ése, ésa, eso, aquél, aquélla, aquello, demostrativo distal",
+  "definitionDialect": "Spanish",
+  "additional_text": "pro (19806/1512) rcs Aʼ (1), JEʼ- (1), -LOʼ (1) cfr aʼjeʼloʼ, aʼloj",
+  "examples": [
+    {
+      "example_maya": "Aʼ-jeʼ-loj maʼan u-ta=kʼin",
+      "example_spa": "Aquél no tiene dinero",
+      "dialect": null
+    }
+  ],
+  "uuid": "de76d56d-b2f3-44fc-8839-72126a8bfda9"
+}

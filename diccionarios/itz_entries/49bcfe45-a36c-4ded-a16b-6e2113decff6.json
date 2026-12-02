@@ -1,0 +1,19 @@
+{
+  "entryWord": "kooltal (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aflojada",
+  "definitionDialect": "Spanish",
+  "additional_text": "vincon cfr kool (2b)",
+  "examples": [
+    {
+      "example_maya": "U-kool-tal aʼ cheʼ-ej maʼ kiʼ t-u-men k-u-pʼat-äl näy-kʼ-ätak",
+      "example_spa": "La aflojada del palo no sirve porque queda haciéndose de lado",
+      "dialect": null
+    }
+  ],
+  "uuid": "49bcfe45-a36c-4ded-a16b-6e2113decff6"
+}

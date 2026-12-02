@@ -1,0 +1,19 @@
+{
+  "entryWord": "alkaʼ (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "carrera",
+  "definitionDialect": "Español",
+  "additional_text": "nval cfr alkaʼ jaʼ, alkaʼ muyal",
+  "examples": [
+    {
+      "example_maya": "T-inw-il-aj kaʼ=pʼeel alkaʼ",
+      "example_spa": "Vi dos carreras",
+      "dialect": null
+    }
+  ],
+  "uuid": "1f520802-3acb-4062-a80b-8409bbcc8cae"
+}

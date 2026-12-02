@@ -1,0 +1,39 @@
+{
+  "entryWord": "kil (2a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cuando",
+  "definitionDialect": "",
+  "additional_text": "adv Clitico, puede contraer con el pronombre de juego A Se usa con verbos en estatus incompletivo",
+  "examples": [
+    {
+      "example_maya": "Kil u-mäch-ik mak aʼ bej-ej",
+      "example_spa": "(1991520)",
+      "dialect": null
+    },
+    {
+      "example_maya": "kil-u-wakʼ-äl u-siitʼ aʼ bʼaʼal=cheʼ",
+      "example_spa": "cuando pega el brinco el animal (19911384)",
+      "dialect": null
+    },
+    {
+      "example_maya": "kil u-tal aʼwinik, tun-man u-käx-än-t-ej et u-tzʼon-ej",
+      "example_spa": "cuando viene el hombre que lo anda buscando con su escopeta (19911654-55)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tuny-akan, kil u-kaʼ=ʼok-ol bin",
+      "example_spa": "Está bramando cuando vuelve a entrar, dicen (19911880-81)",
+      "dialect": null
+    },
+    {
+      "example_maya": "K(il)-u-joʼm-ol uy-utz-kin-t-ik uy-otoch-00ʼ tuʼux k-u-bʼel-ooʼ ti käj-tal-ej k-u-chun-ik-ooʼ, u-meyaj-00ʼ",
+      "example_spa": "Cuando terminen de arreglar la casa donde van a vivir, empiezan su trabajo (19912285-87)",
+      "dialect": null
+    }
+  ],
+  "uuid": "7e224c46-6c17-4705-ae00-323a8bc89657"
+}

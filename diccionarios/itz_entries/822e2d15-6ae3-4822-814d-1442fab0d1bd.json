@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼotol",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "golpearse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vi rz BʼOT (1) cfr bʼotkʼaJal",
+  "examples": [
+    {
+      "example_maya": "Man-es ten aʼ cheʼ-ej Kän-än-t-ej maʼ u-bʼot-ol t-aʼ päkʼ-ej",
+      "example_spa": "Pásame el palo Cuida que no se golpee en la pared",
+      "dialect": null
+    }
+  ],
+  "uuid": "822e2d15-6ae3-4822-814d-1442fab0d1bd"
+}

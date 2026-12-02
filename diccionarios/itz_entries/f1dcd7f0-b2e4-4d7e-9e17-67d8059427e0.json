@@ -1,0 +1,19 @@
+{
+  "entryWord": "känan-pekʼ",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": "känän-pekʼ",
+  "altEntryWordDialect": "Itzaʼ",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cuidar perro",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptvact (vact & n1) rz PEKʼ (1) cfr känan (b)",
+  "examples": [
+    {
+      "example_maya": "t-in-kän-an=pekʼ",
+      "example_spa": "estoy cuidando perro (197912/1928d)",
+      "dialect": null
+    }
+  ],
+  "uuid": "f1dcd7f0-b2e4-4d7e-9e17-67d8059427e0"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "tinaajaj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tinaja",
+  "definitionDialect": "",
+  "additional_text": "nla (199123109-11)",
+  "examples": [
+    {
+      "example_maya": "K-u-bʼet-ik-ooʼ nuk-uch jaaroj-ooʼ, nuk-uch tinaajaj nuk-uch pʼuul",
+      "example_spa": "Hacen grandes jarros, grandes tinajas, grandes jarras",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-bʼeet-aj wa u-laakʼ tinaajaj wa kum",
+      "example_spa": "Hizo otra tinaja u olla",
+      "dialect": null
+    }
+  ],
+  "uuid": "63d88cd0-d322-4a71-927b-7f9a2a84de3c"
+}

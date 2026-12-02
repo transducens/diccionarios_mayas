@@ -1,0 +1,19 @@
+{
+  "entryWord": "men-ʼolaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hacer bromas, bromear",
+  "definitionDialect": "Español",
+  "additional_text": "cptvact (vact & n1) ʼolaj sólo aparece en palabras compuestas rz MEEN (1) cfr meen (1b); ajmen-ʼolaj",
+  "examples": [
+    {
+      "example_maya": "Maʼ u-sikʼ-il aw-ool t-u-men in-ten-ej jach kiʼ t-inw-ich in men=ʼolaj",
+      "example_spa": "No te enojes porque a mi me gusta mucho bromear",
+      "dialect": null
+    }
+  ],
+  "uuid": "eebd7646-8f76-480d-a221-12e0daafaac4"
+}

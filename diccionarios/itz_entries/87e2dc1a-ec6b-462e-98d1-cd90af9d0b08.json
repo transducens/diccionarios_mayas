@@ -1,0 +1,29 @@
+{
+  "entryWord": "bʼak",
+  "entryWordDialect": null,
+  "altEntryWord": "(1a)",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hueso, cuerno, empleo (fig)",
+  "definitionDialect": "general",
+  "additional_text": "n4 (19926/1219) cfr bʼakel, kaachoj; ajchäk nik-teʼ-bʼak, ajkʼax-bʼak, ajkʼäx-bʼak, ajmumum-bʼak, ajnik-teʼ-bʼak, ajnol-bʼak, ajpatzʼ-bʼak, ajpaatzʼ-bʼak, ajtäkʼ-bʼak, ajtaʼam-puseʼen nik-teʼ-bʼak, chäk nik-teʼ-bʼak, noy bʼak, taʼam-puseʼen nik-teʼ-bʼak, yokʼ-bʼak",
+  "examples": [
+    {
+      "example_maya": "Aʼ bʼak-ej yan ti luʼum-ej",
+      "example_spa": "El hueso que está en la tierra",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ba-laj yan tech maʼloʼ bʼak",
+      "example_spa": "Ahora tienes buen empleo",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-bʼak aʼ keej-ej jach yutzil tiʼij u-lech-bʼ-el nokʼ-tak wa pʼook-tak",
+      "example_spa": "Los cuernos del venado son muy buenos para colgar ropa o sombreros",
+      "dialect": null
+    }
+  ],
+  "uuid": "87e2dc1a-ec6b-462e-98d1-cd90af9d0b08"
+}

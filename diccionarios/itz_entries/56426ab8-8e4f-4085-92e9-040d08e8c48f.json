@@ -1,0 +1,24 @@
+{
+  "entryWord": "chʼemaaʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "espiarlo",
+  "definitionDialect": "",
+  "additional_text": "vt Vocal puede acortarse en formas con la base transitiva var chʼemaʼtik",
+  "examples": [
+    {
+      "example_maya": "aʼ-kaʼ, (t-u-)chem(a)aʼ-t-aj-ooʼ, uy- il-aʼ-ooʼ uy-ix-chʼup-ej",
+      "example_spa": "cuando espiaron a ver a su mujer (1991331-32)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan mak chen u-kʼoch-ol u-chʼem(a)aʼ-t-ej- ej k-u-lukʼ-ul y-äknal-ooʼ",
+      "example_spa": "Hay gente que sólo llegan a espiarlos, se quitan de ellos (199123353-54)",
+      "dialect": null
+    }
+  ],
+  "uuid": "56426ab8-8e4f-4085-92e9-040d08e8c48f"
+}

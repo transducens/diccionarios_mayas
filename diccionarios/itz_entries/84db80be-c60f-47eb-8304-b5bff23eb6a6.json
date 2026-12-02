@@ -1,0 +1,24 @@
+{
+  "entryWord": "xuxuubʼ (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "chiflar, silbar (canción)",
+  "definitionDialect": "es",
+  "additional_text": "vact cfr xoobʼ (1b), ajxuxuubʼ, ixxuxuubʼ",
+  "examples": [
+    {
+      "example_maya": "K-u-xuxuubʼ-00ʼ",
+      "example_spa": "Chiflan",
+      "dialect": null
+    },
+    {
+      "example_maya": "Xuxuubʼ-n-aj-ooʼ",
+      "example_spa": "Chiflaron",
+      "dialect": null
+    }
+  ],
+  "uuid": "84db80be-c60f-47eb-8304-b5bff23eb6a6"
+}

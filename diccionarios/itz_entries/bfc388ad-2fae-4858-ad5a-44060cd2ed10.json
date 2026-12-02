@@ -1,0 +1,19 @@
+{
+  "entryWord": "ajlochok-pach",
+  "entryWordDialect": "itza",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "jorobado",
+  "definitionDialect": "es",
+  "additional_text": "cptnadj2ciib (adj1b & n1) rz LOCH (1)",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej cham-bʼel u-xiʼmal t-u-men aj-loch-ok=pach",
+      "example_spa": "El hombre camina despacio porque está jorobado",
+      "dialect": "itza"
+    }
+  ],
+  "uuid": "bfc388ad-2fae-4858-ad5a-44060cd2ed10"
+}

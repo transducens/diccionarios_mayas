@@ -1,0 +1,24 @@
+{
+  "entryWord": "tam (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hondo",
+  "definitionDialect": "Español",
+  "additional_text": "adj cfr tatam; tam-tam sin tʼubʼ (1a)",
+  "examples": [
+    {
+      "example_maya": "Maʼ tam",
+      "example_spa": "No es hondo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach tam uy-ok aʼ jaʼ-ej",
+      "example_spa": "El río está muy hondo",
+      "dialect": null
+    }
+  ],
+  "uuid": "19799e88-9aad-4a0b-8c20-e11dee9eb6d7"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "tätäkbʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "trastabillarse, balancearse, tambalearse, hacerse de lado",
+  "definitionDialect": "es",
+  "additional_text": "vaf rz TÄK (1) cfr täkbʼaj sin täkkʼätaktal",
+  "examples": [
+    {
+      "example_maya": "Man-ij y-okʼ aʼ cheʼ-ej i man-ij tan-u-tä-täk-bʼaj",
+      "example_spa": "Pasó sobr el palo y pasó trastabillándose",
+      "dialect": null
+    },
+    {
+      "example_maya": "tä-täk-bʼaj-n-aj-ij",
+      "example_spa": "se hizo de lado",
+      "dialect": null
+    }
+  ],
+  "uuid": "1389ebdd-cdc8-43c8-a2ce-d875cbe3b4d8"
+}

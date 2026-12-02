@@ -1,0 +1,24 @@
+{
+  "entryWord": "ajmaʼ-xok",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "persona sin educación, malcriado",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptnag (neg & nva4)",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik jeʼ-loʼ aj-maʼ=xok, maʼan u-tzik",
+      "example_spa": "El hombre ese es malcriado, no tiene respeto (19932/ 991)",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-tech-ej aj-maʼ=xok-ech, maʼan a-tzik",
+      "example_spa": "Tu eres malcriado, no tienes respeto (19932/992)",
+      "dialect": null
+    }
+  ],
+  "uuid": "2ad7dcb6-d141-4561-bf4a-35b0557fc01f"
+}

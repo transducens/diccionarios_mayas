@@ -1,0 +1,24 @@
+{
+  "entryWord": "chʼuchʼ (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mudo, huraño",
+  "definitionDialect": "",
+  "additional_text": "radj (199116118-20) cfr ajchʼuchʼ, chʼuʼchʼuchʼ, ixchʼuchʼ; chʼuchʼ-chʼuchʼ, kook-chʼuchʼ",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik jach chʼuchʼ Maʼ u-kʼaʼt-ij tʼan",
+      "example_spa": "El hombre es muy mudenco, no quiero hablar",
+      "dialect": null
+    },
+    {
+      "example_maya": "ka tal-ij-ej chʼuchʼ, (k-uy-)ubʼ-ik-ej ya siʼis=pom-eʼen uy-akʼ",
+      "example_spa": "cuando vino, estaba mudo, sentía ya entumida la lengua",
+      "dialect": null
+    }
+  ],
+  "uuid": "adbdb27d-1846-4206-a47b-5f07cd85e0bb"
+}

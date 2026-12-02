@@ -1,0 +1,19 @@
+{
+  "entryWord": "wältal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tenderse, extenderse, colgarse (de mecate)",
+  "definitionDialect": "es",
+  "additional_text": "vp rz WÄL (1) cfr waläl",
+  "examples": [
+    {
+      "example_maya": "Tan-u-wäl-tal aʼ nokʼ-ej",
+      "example_spa": "La ropa está colgándose",
+      "dialect": null
+    }
+  ],
+  "uuid": "16e7276d-95b1-4123-a154-257bb1c195d2"
+}

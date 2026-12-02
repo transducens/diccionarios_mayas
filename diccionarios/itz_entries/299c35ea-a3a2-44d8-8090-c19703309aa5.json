@@ -1,0 +1,24 @@
+{
+  "entryWord": "nutzʼik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "juntarlo (fuego), prenderlo (fuego)",
+  "definitionDialect": "",
+  "additional_text": "vtr ʼvr cfr nutzʼkʼesik sin tʼäbʼik",
+  "examples": [
+    {
+      "example_maya": "K-u-tuʼl-ul-ej k-u-nutzʼ-ik-ooʼ kʼaakʼ",
+      "example_spa": "Cuando se llena (la bolsa), juntan un fuego (199122291-92)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼel in-kaʼaj in-nutzʼ-uʼ aʼ kʼaakʼ-ej bʼik-i(j) tak-ech et-e(l) ‘akʼäʼ",
+      "example_spa": "Voy a juntar el fuego, puedes venir de noche (19807/2910)",
+      "dialect": null
+    }
+  ],
+  "uuid": "299c35ea-a3a2-44d8-8090-c19703309aa5"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "tʼosaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "inflado, levantado",
+  "definitionDialect": "es",
+  "additional_text": "parz",
+  "examples": [
+    {
+      "example_maya": "Tʼos-aʼan u-näkʼ ix-chup-ej",
+      "example_spa": "Está inflada la barriga de la mujer (está embarazada)",
+      "dialect": null
+    }
+  ],
+  "uuid": "83a5720a-6adc-4d27-8dfc-0e186197f138"
+}

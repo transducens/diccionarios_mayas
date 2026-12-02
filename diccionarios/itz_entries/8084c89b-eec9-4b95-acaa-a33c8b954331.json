@@ -1,0 +1,24 @@
+{
+  "entryWord": "-äk",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "irrealis, estatus intransitivo dependiente",
+  "definitionDialect": "",
+  "additional_text": "(1) IRREAL, EID (19927/2843) (19927/ 2850) -Vk suf cfr -ak (2)",
+  "examples": [
+    {
+      "example_maya": "In-kʼaʼt-ij kaʼ satzʼ-äk",
+      "example_spa": "Quiero que se estire",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼ tʼaj-äk",
+      "example_spa": "que gotee",
+      "dialect": null
+    }
+  ],
+  "uuid": "8084c89b-eec9-4b95-acaa-a33c8b954331"
+}

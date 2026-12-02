@@ -1,0 +1,19 @@
+{
+  "entryWord": "piikʼsik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "destrabarlo que cuelgue",
+  "definitionDialect": "",
+  "additional_text": "vtlc ʼap Vocal puede acortarse en formas con la base transitiva",
+  "examples": [
+    {
+      "example_maya": "Aʼ ikʼ-ej tan-u-pi(i)kʼ-s-ik aʼ xaʼan-ej",
+      "example_spa": "El aire está destrabando que cuelgue el guano",
+      "dialect": null
+    }
+  ],
+  "uuid": "32e59087-d0a9-4b03-83ad-a13003106231"
+}

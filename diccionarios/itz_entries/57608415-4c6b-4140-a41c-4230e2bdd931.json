@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼusik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cerrarlo (garganta, nariz)",
+  "definitionDialect": "general",
+  "additional_text": "vtr cfr tzʼuʼuskintik",
+  "examples": [
+    {
+      "example_maya": "Aʼ chokwil-ej tan-u-tzʼus-ik in-kal",
+      "example_spa": "La calentura me está cerrrando la garganta",
+      "dialect": null
+    }
+  ],
+  "uuid": "57608415-4c6b-4140-a41c-4230e2bdd931"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "kʼälik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "encerrarse, abstenerse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vr cfr kʼalsik ubaj",
+  "examples": [
+    {
+      "example_maya": "K-u-käl-ik u-baj",
+      "example_spa": "Se encierra el mismo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ meyaj jeʼ-laʼ-ej, k-u-xan-tal seeys ʼaasta[] siiyete(j), mes u-käl-m-aj u-baj aʼ winik-ooʼich kʼaax-ej",
+      "example_spa": "El trabajo este, dilata seis hasta siete meses, encerrados los hombres en la montaña (199122188-91)",
+      "dialect": null
+    }
+  ],
+  "uuid": "b8428a42-ef2d-4d61-9858-f3c0a7a99d38"
+}

@@ -1,0 +1,34 @@
+{
+  "entryWord": "pakʼ (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "siembra",
+  "definitionDialect": "es",
+  "additional_text": "nva4 rz PÄKʼ (1) cfr pakʼil (b); kuuch pakʼ, kuuch upakʼ",
+  "examples": [
+    {
+      "example_maya": "Maʼ jokʼ-ij aʼ pakʼ-ej",
+      "example_spa": "No salió la siembra",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tikin-aj-ij aʼ nekʼ-ej",
+      "example_spa": "Se secó la semilla",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ pakʼ-ej joʼm-ij",
+      "example_spa": "La siembra (de milpa) terminó",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-kuuch im-pakʼ",
+      "example_spa": "el trasto donde se carga la semilla (lit, lugar de siembra)",
+      "dialect": null
+    }
+  ],
+  "uuid": "91ca3606-8b0c-4218-9ef9-30d71d5c10a4"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "maax -iliʼij",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "¿quién es entre (ellos)?",
+  "definitionDialect": "",
+  "additional_text": "inter enf cfr maax ichil",
+  "examples": [
+    {
+      "example_maya": "Ma(a)x ich- il-iʼij?",
+      "example_spa": "¿Quién es entre ellos?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Max winik-il-iʼij?",
+      "example_spa": "¿Quién de los hombres es?",
+      "dialect": null
+    }
+  ],
+  "uuid": "2f61d1dd-7faf-4267-aacc-0e3c1019553d"
+}

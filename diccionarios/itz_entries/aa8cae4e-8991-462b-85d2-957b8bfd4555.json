@@ -1,0 +1,24 @@
+{
+  "entryWord": "jekik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "trabarlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr cfr jekkesik",
+  "examples": [
+    {
+      "example_maya": "T-u-jek-aj u-nokʼ t-u-xaʼay aʼ che-ej",
+      "example_spa": "Trabó su ropa en el gancho del palo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼpaal-ej t-u-jek-aj inw-ok",
+      "example_spa": "El niño me trabó el pie",
+      "dialect": null
+    }
+  ],
+  "uuid": "aa8cae4e-8991-462b-85d2-957b8bfd4555"
+}

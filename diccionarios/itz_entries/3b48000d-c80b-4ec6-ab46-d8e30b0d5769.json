@@ -1,0 +1,29 @@
+{
+  "entryWord": "jol naj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "puerta de casa, entrada de casa",
+  "definitionDialect": "es",
+  "additional_text": "frnposd (n1b of n1) (1991319) (19911555-56) (1992270) cfr pweertaj (1a); jol-naj, päkaalil ujol naj",
+  "examples": [
+    {
+      "example_maya": "T-u-jebʼ-aj-ooʼ u-jol aʼ naj-ej",
+      "example_spa": "Abrieron la puerta de la casa",
+      "dialect": null
+    },
+    {
+      "example_maya": "i t-u-chun aʼ witz-ej, yan jun=pʼeel noj ak=tun, bʼay u-jol jun=kuul naj-ej",
+      "example_spa": "y al tronco del cerro había una gran cueva, como la puerta de una casa",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-ten k-im-bʼel in-jokʼ-es-eech tak t-u-jol aʼ naj-ej",
+      "example_spa": "Yo te voy a sacar hasta la puerta del edificio",
+      "dialect": null
+    }
+  ],
+  "uuid": "3b48000d-c80b-4ec6-ab46-d8e30b0d5769"
+}

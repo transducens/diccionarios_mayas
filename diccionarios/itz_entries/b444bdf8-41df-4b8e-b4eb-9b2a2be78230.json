@@ -1,0 +1,19 @@
+{
+  "entryWord": "waak-jaabʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "seis años",
+  "definitionDialect": "es",
+  "additional_text": "cptnum (num & cln) (19911774-75)",
+  "examples": [
+    {
+      "example_maya": "Aʼ-loʼ man-ij waak=jaabʼ muk-aʼan-ooʼ, ich aʼ muk-nal-ej",
+      "example_spa": "Eso pasó seis años enterrados en la tumba",
+      "dialect": null
+    }
+  ],
+  "uuid": "b444bdf8-41df-4b8e-b4eb-9b2a2be78230"
+}

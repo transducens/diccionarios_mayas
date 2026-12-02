@@ -1,0 +1,19 @@
+{
+  "entryWord": "naachkunpaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "alejarse",
+  "definitionDialect": "Español",
+  "additional_text": "pas2",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej t-u-pʼät-aj uy-ätan Tan-u-naach-kun-p-aJ-al y-okʼ maʼ u-kaʼ=ʼil-ik",
+      "example_spa": "El hombre dejó a su mujer Están alejándolo para que no vuelva a verla",
+      "dialect": null
+    }
+  ],
+  "uuid": "78ae0e7f-6d9c-497c-ba9b-c631344510b8"
+}

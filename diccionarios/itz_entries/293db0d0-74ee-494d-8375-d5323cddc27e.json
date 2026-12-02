@@ -1,0 +1,19 @@
+{
+  "entryWord": "käxmaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "lo ha amarrado",
+  "definitionDialect": "",
+  "additional_text": "vprf",
+  "examples": [
+    {
+      "example_maya": "Aʼ paal-ej u-käx-m-aj u-xet-el nokʼ t-u-bʼaakʼ u-tʼaʼ",
+      "example_spa": "El niño tiene amarrado un pedazo de tela alrededor de su frente (19927/2348)",
+      "dialect": null
+    }
+  ],
+  "uuid": "293db0d0-74ee-494d-8375-d5323cddc27e"
+}

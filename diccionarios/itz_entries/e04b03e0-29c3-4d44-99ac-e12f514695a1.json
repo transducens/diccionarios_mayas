@@ -1,0 +1,19 @@
+{
+  "entryWord": "ajʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "animal con cría, criandero (macho o en general)",
+  "definitionDialect": "Spanish",
+  "additional_text": "nadj2cib, nag rz AL (5) cfr al (5b), al (5c), ixʼal (a)",
+  "examples": [
+    {
+      "example_maya": "aj-ʼal-oʼon",
+      "example_spa": "somos crianderos",
+      "dialect": null
+    }
+  ],
+  "uuid": "e04b03e0-29c3-4d44-99ac-e12f514695a1"
+}

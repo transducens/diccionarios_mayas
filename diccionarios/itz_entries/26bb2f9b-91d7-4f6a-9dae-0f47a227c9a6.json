@@ -1,0 +1,29 @@
+{
+  "entryWord": "tzokol",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "reventarse",
+  "definitionDialect": "es",
+  "additional_text": "vi (19927/2874) (19932/279d) cfr tzokbʼaj, tzokkʼaJal sins tepʼel, tʼakäl, tʼokol",
+  "examples": [
+    {
+      "example_maya": "Tzok-ij u-kweerdʼaj-il in-gitaarraj",
+      "example_spa": "Reventó la cuerda de mi guitarra",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tzok-ij in-kʼaap",
+      "example_spa": "Se reventó mi soguilla",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ jiil-ej laj tzok-ij",
+      "example_spa": "La ensarta se reventó todo",
+      "dialect": null
+    }
+  ],
+  "uuid": "26bb2f9b-91d7-4f6a-9dae-0f47a227c9a6"
+}

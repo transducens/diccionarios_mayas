@@ -1,0 +1,24 @@
+{
+  "entryWord": "kʼeʼyik",
+  "entryWordDialect": "itza",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "regañarlo, insultarlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr sin tzuʼuktik",
+  "examples": [
+    {
+      "example_maya": "T-u-key-aj",
+      "example_spa": "Lo insultó",
+      "dialect": "itza"
+    },
+    {
+      "example_maya": "u-kaʼaj u-kʼeʼy-eʼ",
+      "example_spa": "va a insultarlo",
+      "dialect": "itza"
+    }
+  ],
+  "uuid": "9d47f460-4603-4978-bc45-2239edc94b9b"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "potzʼik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "zafarlo, soltarlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr",
+  "examples": [
+    {
+      "example_maya": "Aʼ tzimin-ej k-u-potzʼ-ik u-kʼax-al",
+      "example_spa": "La bestia suelta, afloja su amarre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ paal-ej tan-u-potzʼ-ik u-wex",
+      "example_spa": "El niño está zafando su pantalón",
+      "dialect": null
+    }
+  ],
+  "uuid": "5c634b29-7326-44a1-b4b5-ec6370b9c173"
+}

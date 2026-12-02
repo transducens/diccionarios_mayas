@@ -1,0 +1,19 @@
+{
+  "entryWord": "siitʼbʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hincharse",
+  "definitionDialect": "Español",
+  "additional_text": "vaf var sitʼbʼaj",
+  "examples": [
+    {
+      "example_maya": "Tan-u-siitʼ-bʼaj inw-ok",
+      "example_spa": "Mi pie está hinchándose",
+      "dialect": null
+    }
+  ],
+  "uuid": "32d090d3-49ea-4384-aeb1-7ae37df92eeb"
+}

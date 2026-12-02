@@ -1,0 +1,24 @@
+{
+  "entryWord": "juntesäbʼäl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "reunirlo",
+  "definitionDialect": "es",
+  "additional_text": "pas1 rz JUN (1)",
+  "examples": [
+    {
+      "example_maya": "Yan u-jun-t-esä-b-äl",
+      "example_spa": "Tienen que reunirlos",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kʼaʼt-ij kaʼ jun-t-esä-b-äk",
+      "example_spa": "Quiero que los reúnan",
+      "dialect": null
+    }
+  ],
+  "uuid": "00213772-1f35-4895-9f69-a748c1832b38"
+}

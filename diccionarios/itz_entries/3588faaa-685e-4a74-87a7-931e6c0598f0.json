@@ -1,0 +1,29 @@
+{
+  "entryWord": "bʼaʼax yetel",
+  "entryWordDialect": "General",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "con qué",
+  "definitionDialect": "General",
+  "additional_text": "frinter (interpro prep) (19933/241) rz ET (1) cfr bʼaʼax etel",
+  "examples": [
+    {
+      "example_maya": "Bʼaʼax y-et-el a-kʼaʼt-ij aʼ tzimin-ej?",
+      "example_spa": "¿Con qué quieres la bestia (ej, un lazo)?",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-a-jan-t-aj bʼäkʼ Bʼaʼax y-et-el t-a-jan-t-aj?",
+      "example_spa": "Comiste carne ¿Con qué lo comiste?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ bʼaat bʼaʼax y-et-el t-in-chʼäk-aj aʼ cheʼ-ej kach-ij ten",
+      "example_spa": "La hacha con que corté el palo se me quebró",
+      "dialect": null
+    }
+  ],
+  "uuid": "3588faaa-685e-4a74-87a7-931e6c0598f0"
+}

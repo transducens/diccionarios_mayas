@@ -1,0 +1,19 @@
+{
+  "entryWord": "ʼujbʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "desmenuzarse, deshacerse",
+  "definitionDialect": "",
+  "additional_text": "vaf cfr ajʼujbʼaj, ixʼujbʼaj",
+  "examples": [
+    {
+      "example_maya": "Tan-u-ʼuj-bʼaj aʼ luʼum tikin-ej",
+      "example_spa": "Está desmenuzándose la tierra seca",
+      "dialect": null
+    }
+  ],
+  "uuid": "ffae10d6-ba36-4f6a-b921-5d3a6b2e366b"
+}

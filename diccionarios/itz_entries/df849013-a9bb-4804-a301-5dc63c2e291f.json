@@ -1,0 +1,39 @@
+{
+  "entryWord": "bʼaʼax -il",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "¿qué clase de?, ¿cuál es?",
+  "definitionDialect": "",
+  "additional_text": "inter pro (19932/114) cfr bʼaʼax (1b), bʼaʼax -iliʼij, bʼaʼaxiʼij",
+  "examples": [
+    {
+      "example_maya": "Bʼaʼax bʼaʼal=cheʼ-il t-a-tzʼon-aj?",
+      "example_spa": "¿Qué clase de animal tiraste?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaʼax bʼaʼal=cheʼ-il yan t-a-kʼaax-ej?",
+      "example_spa": "¿Qué clase de animales hay en tu terreno?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaʼax cheʼ-il(-tak) yan waʼyeʼ?",
+      "example_spa": "¿Qué clase de madera hay aquí?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaʼax cheʼ-il?",
+      "example_spa": "¿Qué clase de palo es? ¿Cuál palo es?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaʼax cheʼ-il aʼ-laʼ-ej?",
+      "example_spa": "¿Qué clase de árbol es este?",
+      "dialect": null
+    }
+  ],
+  "uuid": "df849013-a9bb-4804-a301-5dc63c2e291f"
+}

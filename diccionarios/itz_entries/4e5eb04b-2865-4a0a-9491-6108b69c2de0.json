@@ -1,0 +1,44 @@
+{
+  "entryWord": "-ilik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sólo, no más",
+  "definitionDialect": "es",
+  "additional_text": "(1) ENF-ENF Sufijo a clasificadores numerales var -iliʼ (1) cfr -ik (2), -ikil (1), -il (5), tantojilik",
+  "examples": [
+    {
+      "example_maya": "jum=pʼeel-il-ik",
+      "example_spa": "uno nada más",
+      "dialect": "itza'"
+    },
+    {
+      "example_maya": "kaʼ=pʼeel-il-ik",
+      "example_spa": "dos no más",
+      "dialect": "itza'"
+    },
+    {
+      "example_maya": "A: Bʼoon paal yan-aj-ij tiʼij-ooʼ? B: Jun=tuul-il-ik (/ Chen jun=tuul)",
+      "example_spa": "A: ¿Cuántos hijos tuvieron? B: Uno sólo (/ Sólo uno)",
+      "dialect": "itza'"
+    },
+    {
+      "example_maya": "A: Bʼoon naj yan tech? B: Jun=kuul-il-ik (/ Jum=pʼeel-il-ik [inw-otoch])",
+      "example_spa": "A: ¿Cuántas casas tienes? B: Uno no más (/ Uno no más [es mi casa])",
+      "dialect": "itza'"
+    },
+    {
+      "example_maya": "jum=pak-il-ik",
+      "example_spa": "en una sóla vez",
+      "dialect": "itza'"
+    },
+    {
+      "example_maya": "Aj-Jwan-ej tal-ij jum=pak-il-ik",
+      "example_spa": "Don Juan vino sólo una vez (no más)",
+      "dialect": "itza'"
+    }
+  ],
+  "uuid": "4e5eb04b-2865-4a0a-9491-6108b69c2de0"
+}

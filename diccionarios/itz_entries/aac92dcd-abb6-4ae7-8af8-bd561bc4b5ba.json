@@ -1,0 +1,19 @@
+{
+  "entryWord": "antaj (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ayudar",
+  "definitionDialect": "Español",
+  "additional_text": "vact rz AAN (1) cfr ajʼantaj, antik, aan (1b), ixʼantaj",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej tan-uy-an-t-aj",
+      "example_spa": "El hombre está ayudando",
+      "dialect": null
+    }
+  ],
+  "uuid": "aac92dcd-abb6-4ae7-8af8-bd561bc4b5ba"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "saak-kiyep",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "miedoso (insulto)",
+  "definitionDialect": "es",
+  "additional_text": "cptadj (adj & n1) rz SAAK (2) cfr ajsaak-kiyep",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik saak-kiyep-ej maʼ bin-ij",
+      "example_spa": "El hombre miedoso no fue",
+      "dialect": null
+    }
+  ],
+  "uuid": "01e32e24-ca86-443b-830b-70f5547a5273"
+}

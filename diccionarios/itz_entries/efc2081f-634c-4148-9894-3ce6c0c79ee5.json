@@ -1,0 +1,29 @@
+{
+  "entryWord": "maax",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "¿quién?",
+  "definitionDialect": "",
+  "additional_text": "(1a) inter pro maax > max (op) var max (2a) cfr maax -iliʼiʼij ff",
+  "examples": [
+    {
+      "example_maya": "Maax aʼ winik tal-ij-ej",
+      "example_spa": "¿Quién es el hombre que vino?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ma(a)x tan-u-kʼay bʼaay-loj?",
+      "example_spa": "¿Quién está cantando así?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ma(a)x uy-ojel?",
+      "example_spa": "¿Quién lo sabe?",
+      "dialect": null
+    }
+  ],
+  "uuid": "efc2081f-634c-4148-9894-3ce6c0c79ee5"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "sojtal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "secarse, ponerse liviano",
+  "definitionDialect": "Español",
+  "additional_text": "vinco cfr sojbʼaj",
+  "examples": [
+    {
+      "example_maya": "Tan-u-soj-tal u-leʼ in-kol-ej i maʼ toj wachʼ-äk",
+      "example_spa": "Se está secando la hoja de mi milpa y no ha reventado la flor todavía",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ya soj-aj-ij u-che-il in kot-ej",
+      "example_spa": "Ya se puso liviano, secó la madera de mi cerco",
+      "dialect": null
+    }
+  ],
+  "uuid": "fcba06d3-0619-4bc2-9bce-7d5e3613f3ce"
+}

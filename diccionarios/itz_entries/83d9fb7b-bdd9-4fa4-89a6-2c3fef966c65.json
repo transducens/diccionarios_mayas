@@ -1,0 +1,19 @@
+{
+  "entryWord": "loxik ubʼaj",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pegarse el mismo, pegarse ellos mismos",
+  "definitionDialect": "Spanish",
+  "additional_text": "vr Recíproco en plural",
+  "examples": [
+    {
+      "example_maya": "Tan-u-lox-ik u-bʼaj-ooʼ",
+      "example_spa": "Están pegándose entre ellos",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "83d9fb7b-bdd9-4fa4-89a6-2c3fef966c65"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "pookaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "asado",
+  "definitionDialect": "es",
+  "additional_text": "part1 cfr pokolaʼan",
+  "examples": [
+    {
+      "example_maya": "Wa wiʼij-ech-ej jan-en Aʼ bʼäkʼ-ej, po(o)k-aʼan",
+      "example_spa": "Si tienes hambre, ¡comé! La carne está asada",
+      "dialect": null
+    },
+    {
+      "example_maya": "bʼäkʼ po(o)k-aʼan",
+      "example_spa": "carne asada",
+      "dialect": null
+    }
+  ],
+  "uuid": "e63434b0-53a4-4363-891a-6313188cc983"
+}

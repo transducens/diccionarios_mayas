@@ -1,0 +1,19 @@
+{
+  "entryWord": "käkän-tuul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "de cuatro en cuatro",
+  "definitionDialect": "",
+  "additional_text": "cptnum (num[redup] & cln) rcs KÄN- (1), -TUUL (2)",
+  "examples": [
+    {
+      "example_maya": "Kä-kän tuul u-bʼel-00ʼ",
+      "example_spa": "De cuatro en cuatro van (19932/251)",
+      "dialect": null
+    }
+  ],
+  "uuid": "5570f7a4-5ff7-4146-aa5f-e36689ec8a4d"
+}

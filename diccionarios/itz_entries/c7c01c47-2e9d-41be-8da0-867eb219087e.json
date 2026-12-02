@@ -1,0 +1,19 @@
+{
+  "entryWord": "nanatzʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "algo cerca",
+  "definitionDialect": "Español",
+  "additional_text": "adj (redup) naʼ-natzʼ > nanatzʼ (op) rz NATZʼ (1) cfr natzʼ (1a)",
+  "examples": [
+    {
+      "example_maya": "Ya kʼäs na-natzʼ-oʼon",
+      "example_spa": "Ya estamos algo cerca",
+      "dialect": null
+    }
+  ],
+  "uuid": "c7c01c47-2e9d-41be-8da0-867eb219087e"
+}

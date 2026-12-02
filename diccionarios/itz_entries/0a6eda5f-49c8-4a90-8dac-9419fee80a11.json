@@ -1,0 +1,24 @@
+{
+  "entryWord": "alakʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "crianza de animales, mascota",
+  "definitionDialect": "",
+  "additional_text": "nlb (1a) Incluye animales silvestres mascotas",
+  "examples": [
+    {
+      "example_maya": "I bʼix u-bʼel aw-alakʼ-ooʼ?",
+      "example_spa": "¿Y cómo están tus animales? (199124167)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan kaʼ-tuul inw-alakʼ",
+      "example_spa": "Tengo dos mascotas",
+      "dialect": null
+    }
+  ],
+  "uuid": "0a6eda5f-49c8-4a90-8dac-9419fee80a11"
+}

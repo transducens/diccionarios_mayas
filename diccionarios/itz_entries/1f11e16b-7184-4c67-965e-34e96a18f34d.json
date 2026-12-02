@@ -1,0 +1,29 @@
+{
+  "entryWord": "-tal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "incoativo",
+  "definitionDialect": "Español",
+  "additional_text": "INCO (Ell)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-letzʼ-kʼ-etak-tal",
+      "example_spa": "Se está poniendo brilloso (19927/2328)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-chä-chäk-tal aʼ topʼ-ej",
+      "example_spa": "Está poniéndose roja la flor (19927/2621)",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-cheʼ-il in-ʼabʼäl-ej tan-u-tikin-tal",
+      "example_spa": "La mata de mi jocote se está secando (19932/162)",
+      "dialect": null
+    }
+  ],
+  "uuid": "1f11e16b-7184-4c67-965e-34e96a18f34d"
+}

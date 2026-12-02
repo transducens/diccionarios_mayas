@@ -1,0 +1,19 @@
+{
+  "entryWord": "topʼbʼajkuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "reventarlo",
+  "definitionDialect": "es",
+  "additional_text": "caus2 ʼvr cfr topʼik",
+  "examples": [
+    {
+      "example_maya": "Chuj-uʼ aʼ tun-ich-ej t-u-men yan ki-topʼ-bʼaj-kun-t-ik",
+      "example_spa": "Quemá la piedra porque tenemos que reventarlo",
+      "dialect": null
+    }
+  ],
+  "uuid": "bc5096f9-4414-4239-88c3-d6e490fe6aa2"
+}

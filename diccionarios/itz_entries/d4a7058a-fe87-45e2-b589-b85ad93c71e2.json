@@ -1,0 +1,34 @@
+{
+  "entryWord": "jupik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "meterlo, ponerlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr (19911445-46) (199117239-40) (197912/126)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-jup-ik uy-al u-kabʼ tiïj",
+      "example_spa": "Le está metiendo su dedo",
+      "dialect": null
+    },
+    {
+      "example_maya": "k-u-jup-ik u-pol-iìj-ej, teʼk-u-bel ti kal-äl-iij",
+      "example_spa": "mete su cabeza allí, allí va a trabarse",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼta-sä-b(-ij) ix-chʼup-ej, kaʼjup-b-ij ich-il",
+      "example_spa": "entonces trajeron a la mujer y la metieron adentro",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-ta-s-aj aʼ xana-ej y-okʼ a-jup-ik t-aw-ok",
+      "example_spa": "Traje los zapatos para que te los metas en el pie",
+      "dialect": null
+    }
+  ],
+  "uuid": "d4a7058a-fe87-45e2-b589-b85ad93c71e2"
+}

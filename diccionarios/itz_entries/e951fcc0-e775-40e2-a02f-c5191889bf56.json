@@ -1,0 +1,24 @@
+{
+  "entryWord": "wächʼik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "desenredarlo, desenvolverlo, soltarlo",
+  "definitionDialect": "",
+  "additional_text": "vtr",
+  "examples": [
+    {
+      "example_maya": "Tan-u-wächʼ-ik in-sum",
+      "example_spa": "Está desenredando mi lazo",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-wächʼ-aj u-tzimin",
+      "example_spa": "Soltó su caballo",
+      "dialect": null
+    }
+  ],
+  "uuid": "e951fcc0-e775-40e2-a02f-c5191889bf56"
+}

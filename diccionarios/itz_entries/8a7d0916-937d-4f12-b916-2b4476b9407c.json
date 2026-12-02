@@ -1,0 +1,24 @@
+{
+  "entryWord": "kotzik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "reventarlo, enrollarlo",
+  "definitionDialect": "",
+  "additional_text": "vtr Enrollar hilo, bejuco, cuerda, lazo fino cfr kotzkʼesik sin tepʼik (2), tʼäkik, tzokik,",
+  "examples": [
+    {
+      "example_maya": "Kotz-oʼ u-xet-el aʼ akʼ-ej t-u-men jach chawak",
+      "example_spa": "Reventá un pedazo del bejuco porque está muy largo",
+      "dialect": null
+    },
+    {
+      "example_maya": "A-sebʼ-il kotz-oʼ aʼ sum-ej t-u-men ya ki-kaʼaj",
+      "example_spa": "Apúrate, enrolla el lazo porque ya nos vamos",
+      "dialect": null
+    }
+  ],
+  "uuid": "8a7d0916-937d-4f12-b916-2b4476b9407c"
+}

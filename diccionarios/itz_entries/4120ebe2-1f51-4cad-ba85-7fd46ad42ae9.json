@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼeʼentziltal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hacerse peligroso",
+  "definitionDialect": "general",
+  "additional_text": "vinco",
+  "examples": [
+    {
+      "example_maya": "Aʼ ikʼ-ej tan-u-kʼeʼen-tzil-tal",
+      "example_spa": "El viento está poniéndose peligroso",
+      "dialect": null
+    }
+  ],
+  "uuid": "4120ebe2-1f51-4cad-ba85-7fd46ad42ae9"
+}

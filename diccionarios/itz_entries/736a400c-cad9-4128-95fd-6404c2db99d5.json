@@ -1,0 +1,24 @@
+{
+  "entryWord": "suk (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "manso, doméstico",
+  "definitionDialect": "",
+  "additional_text": "radj cfr susuk; suk-suk",
+  "examples": [
+    {
+      "example_maya": "Maʼ tan-u-peek tuʼux k-u-waʼ-kun-bʼ-ul Jach suk Jach maʼloʼ",
+      "example_spa": "No se mueve donde lo dejan parado Muy manso, muy bueno",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-män-aj jun=tuul tzimin, jach aj-suk bʼaʼal=cheʼ",
+      "example_spa": "Compré una bestia, es un animal muy manso",
+      "dialect": null
+    }
+  ],
+  "uuid": "736a400c-cad9-4128-95fd-6404c2db99d5"
+}

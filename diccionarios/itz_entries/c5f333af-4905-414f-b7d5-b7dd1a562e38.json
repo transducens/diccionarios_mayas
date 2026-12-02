@@ -1,0 +1,24 @@
+{
+  "entryWord": "laal (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "calado, demasiado calado",
+  "definitionDialect": "es",
+  "additional_text": "radj cfr lalaal; laal-laal",
+  "examples": [
+    {
+      "example_maya": "Jach laal aʼ ʼixiʼim-ej",
+      "example_spa": "Está muy calado el maíz",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach laal aʼ kʼuʼum-ej",
+      "example_spa": "Está muy calado el nixtamal",
+      "dialect": null
+    }
+  ],
+  "uuid": "c5f333af-4905-414f-b7d5-b7dd1a562e38"
+}

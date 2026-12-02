@@ -1,0 +1,24 @@
+{
+  "entryWord": "kʼuyik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "torcerlo, retorcerlo, cantearlo, ladearlo",
+  "definitionDialect": "",
+  "additional_text": "vtr cfr kuybajkuntik, kʼuykʼesik, kʼuyukkintik",
+  "examples": [
+    {
+      "example_maya": "Toj-kin-t-ej aʼ cheʼ a-mäch-m-aj-ej! Maʼa-kuy-ik!",
+      "example_spa": "¡Pone recto el palo que tienes agarrado! ¡No lo tuerzas!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kʼuy-uʼa-nokʼy-okʼ aʼ sum-ej!",
+      "example_spa": "¡Ladea tu ropa sobre el lazo!",
+      "dialect": null
+    }
+  ],
+  "uuid": "71c6b9f1-a668-4de8-bbf8-c2dc1ba58f6e"
+}

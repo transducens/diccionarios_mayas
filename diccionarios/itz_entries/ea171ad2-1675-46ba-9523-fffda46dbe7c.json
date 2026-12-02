@@ -1,0 +1,19 @@
+{
+  "entryWord": "chʼemaʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "espiarlo",
+  "definitionDialect": "",
+  "additional_text": "vt (19932/149b) rz CHʼEMAAʼ (1), cfr chʼemaaʼtik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-chemaʼ-t-ik aʼ paal-ej",
+      "example_spa": "Está espiando al niño",
+      "dialect": null
+    }
+  ],
+  "uuid": "ea171ad2-1675-46ba-9523-fffda46dbe7c"
+}

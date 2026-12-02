@@ -1,0 +1,44 @@
+{
+  "entryWord": "näktal (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sentarse",
+  "definitionDialect": "general",
+  "additional_text": "vp (1991282-83) (19911117) (19911788) (199117121-22) cfr ajnäktal, ixnäktal",
+  "examples": [
+    {
+      "example_maya": "Näk-l-aj-ij ti kʼan=cheʼ",
+      "example_spa": "Se sentó sobre asiento, banco",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ u-kʼaʼt-ij näk-tal",
+      "example_spa": "No se quiere sentar",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼ näk-l-aj-een, im-pakʼ-t-ej",
+      "example_spa": "y me senté a esperarlo",
+      "dialect": null
+    },
+    {
+      "example_maya": "näk-l-aj-oʼon y-okʼ jun=pʼe cheʼ",
+      "example_spa": "nos sentamos sobre un palo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Näk-l-aj-ij uy-ätan-ej",
+      "example_spa": "Se sentó su mujer",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼ näk-l-aj-ooʼ, ti jeʼl el",
+      "example_spa": "Entonces se sentaron a descansar",
+      "dialect": null
+    }
+  ],
+  "uuid": "de73f4f5-4f58-41e3-822f-45c512ac79ed"
+}

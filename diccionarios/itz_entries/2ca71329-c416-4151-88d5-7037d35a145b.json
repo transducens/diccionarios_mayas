@@ -1,0 +1,24 @@
+{
+  "entryWord": "raatoj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rato, tiempo",
+  "definitionDialect": "Español",
+  "additional_text": "(1a) n1a",
+  "examples": [
+    {
+      "example_maya": "Tulakal raatoj (/ʼooraj) k-u-lachʼ-t-ik u-bʼaj",
+      "example_spa": "Todo el tiempo se está rascando",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tʼan-aj ooʼ jum=pʼe maʼloʼ raatoj",
+      "example_spa": "Hablaron un buen rato",
+      "dialect": null
+    }
+  ],
+  "uuid": "2ca71329-c416-4151-88d5-7037d35a145b"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "ajʼokol",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ladrón, ratero, secuestrador",
+  "definitionDialect": "Spanish",
+  "additional_text": "nag (197912/616) (197912/617d) (19807/515d) rz OK (3) cfr okol (2b)",
+  "examples": [
+    {
+      "example_maya": "Aʼ-loʼ k-u-bʼel- ej aj-ʼok-ol",
+      "example_spa": "Ese que va es un ladrón",
+      "dialect": null
+    },
+    {
+      "example_maya": "Α΄ winik jeʼ-lo jun=tuul aj-ʼok-ol",
+      "example_spa": "El hombre ese es un ladrón",
+      "dialect": null
+    },
+    {
+      "example_maya": "Laʼaytiʼ aʼ-loʼ-ej jun=tuul ich aj-ʼok-ol-00ʼ- ej",
+      "example_spa": "Aquél es uno entre los ladrones",
+      "dialect": null
+    }
+  ],
+  "uuid": "27470d5e-0235-4507-b703-947eb919a00e"
+}

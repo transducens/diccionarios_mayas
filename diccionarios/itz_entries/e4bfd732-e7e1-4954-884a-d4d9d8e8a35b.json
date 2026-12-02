@@ -1,0 +1,19 @@
+{
+  "entryWord": "tʼostal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "inflarse",
+  "definitionDialect": "es",
+  "additional_text": "vp cfr tʼosbʼaj, tʼosol",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tʼos-tal u-näkʼ aʼ kim-en-ej",
+      "example_spa": "Se le está inflando el estómago al muerto",
+      "dialect": null
+    }
+  ],
+  "uuid": "e4bfd732-e7e1-4954-884a-d4d9d8e8a35b"
+}

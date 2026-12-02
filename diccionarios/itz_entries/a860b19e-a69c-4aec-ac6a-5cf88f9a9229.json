@@ -1,0 +1,24 @@
+{
+  "entryWord": "kʼechtal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cantearse",
+  "definitionDialect": "general",
+  "additional_text": "vp cfr kʼechbʼaj, kechektal, kʼechel, kʼechkʼaJal",
+  "examples": [
+    {
+      "example_maya": "Kech-l-aj-ij u-kux-tal aʼ winik-ej",
+      "example_spa": "Se torció la vida del hombre (tomó mal camino)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kʼech-l-aj-ij aʼ winik t-aʼ cheʼ-ej",
+      "example_spa": "Se canteó el hombre en el palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "a860b19e-a69c-4aec-ac6a-5cf88f9a9229"
+}

@@ -1,0 +1,39 @@
+{
+  "entryWord": "tulakal (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "todo, todos",
+  "definitionDialect": "general",
+  "additional_text": "cuant, adj vars tulaakal, tuulakal cfr tiʼij tulakal jaabʼ",
+  "examples": [
+    {
+      "example_maya": "Tulakal (mak) y-okʼ-ol=kaʼ ki-kaʼaj ti kim-il",
+      "example_spa": "Toda la gente del mundo vamos a morir",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼoon tulakal?",
+      "example_spa": "¿Cuánto es todo?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼoon u-tool tulakal?",
+      "example_spa": "¿Cuánto es el precio de todo?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan tulakal baʼax ki-kʼaʼt-ij",
+      "example_spa": "Tenemos todas las cosas que queremos",
+      "dialect": null
+    },
+    {
+      "example_maya": "tulakal aʼ yan tech-ej",
+      "example_spa": "todo de lo que tienes",
+      "dialect": null
+    }
+  ],
+  "uuid": "c04590d4-b2b4-4a0c-a40a-55159e154130"
+}

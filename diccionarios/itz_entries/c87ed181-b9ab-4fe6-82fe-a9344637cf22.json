@@ -1,0 +1,34 @@
+{
+  "entryWord": "konik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "venderlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr",
+  "examples": [
+    {
+      "example_maya": "I laʼaytiʼ, k-u-kon-ik yaabʼ bäkʼ",
+      "example_spa": "Y él, vende mucha carne",
+      "dialect": "(1991.15.13-14)"
+    },
+    {
+      "example_maya": "Pwes t-u-laj-kon-aj-ooʼ",
+      "example_spa": "Pues, los vendieron todos",
+      "dialect": "(1991.24.368)"
+    },
+    {
+      "example_maya": "Aʼ winik jeʼ-lo t-u-kon-aj ten ixiʼim",
+      "example_spa": "El hombre me vendió maíz",
+      "dialect": "(1980.5/26.10)"
+    },
+    {
+      "example_maya": "T-in-män-aj kʼekʼen tiʼ-aʼal in-kaʼ=kon-oʼ",
+      "example_spa": "Compré coche para revenderlo",
+      "dialect": "(1980.8/7.15)"
+    }
+  ],
+  "uuid": "c87ed181-b9ab-4fe6-82fe-a9344637cf22"
+}

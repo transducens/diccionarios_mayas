@@ -1,0 +1,19 @@
+{
+  "entryWord": "pʼutul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "achibolarse, hacerse chiboludo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vir ʼvi(celer) cfr pʼutbʼaj, pʼuttal, pʼutuktal",
+  "examples": [
+    {
+      "example_maya": "Pʼut-ij tulakal aʼ bʼej-ej",
+      "example_spa": "Se puso chiboludo todo el camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "c7e8fbc3-dd49-4796-a56f-08f14f0ff90b"
+}

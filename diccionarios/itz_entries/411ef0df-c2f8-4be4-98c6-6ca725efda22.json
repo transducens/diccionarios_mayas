@@ -1,0 +1,24 @@
+{
+  "entryWord": "uy- (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "su",
+  "definitionDialect": "",
+  "additional_text": "3A- (pos) uy > y- (op) Forma prevocálica var y- (b) cfr u- (b) (19927/2317) (19927/2341)",
+  "examples": [
+    {
+      "example_maya": "Aʼ pekʼ-ej näk-aʼan t-u-pach uy-otoch",
+      "example_spa": "El perro está sentado atrás de su casa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Uy-ok ix-chʼup-ej u-tzʼa-m-aj u-xanaʼ",
+      "example_spa": "La mujer tiene puesto el zapato",
+      "dialect": null
+    }
+  ],
+  "uuid": "411ef0df-c2f8-4be4-98c6-6ca725efda22"
+}

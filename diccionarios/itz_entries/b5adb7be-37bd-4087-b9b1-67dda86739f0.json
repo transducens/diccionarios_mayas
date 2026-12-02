@@ -1,0 +1,34 @@
+{
+  "entryWord": "juchʼik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "molerlo",
+  "definitionDialect": "general",
+  "additional_text": "vtr",
+  "examples": [
+    {
+      "example_maya": "Tan-u-juchʼ-ik aʼ ixiʼim-ej",
+      "example_spa": "Está moliendo el maíz",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-juchʼ-ik kʼuʼum",
+      "example_spa": "Está moliendo nixtamal",
+      "dialect": null
+    },
+    {
+      "example_maya": "Juchʼ-uʼ kaʼ jokʼ-ok jelem aʼ kʼuʼum-ej!",
+      "example_spa": "¡Mole que salga quebrado el nixtamal!",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-in-tʼän-ik-ech a-juchʼ-uʼ ixiʼim",
+      "example_spa": "Te llamo a moler maíz (197910/2917a)",
+      "dialect": null
+    }
+  ],
+  "uuid": "b5adb7be-37bd-4087-b9b1-67dda86739f0"
+}

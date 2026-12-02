@@ -1,0 +1,24 @@
+{
+  "entryWord": "pʼilik uyich",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "abrir los ojos Generalmente se usa con sentido metafórico de listura",
+  "definitionDialect": "",
+  "additional_text": "frvt (vtr & n1b) rz ICH (1)",
+  "examples": [
+    {
+      "example_maya": "T-u-pʼil-aj uy-ich",
+      "example_spa": "Abrió sus ojos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-a-pʼil-ik-eʼex uy-ich im-paal",
+      "example_spa": "Ustedes están abriendo los ojos a mi niño",
+      "dialect": null
+    }
+  ],
+  "uuid": "6e35efbb-eda9-4396-a3dc-77c107a91176"
+}

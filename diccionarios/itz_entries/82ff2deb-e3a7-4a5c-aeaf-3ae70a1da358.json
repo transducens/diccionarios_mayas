@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼet-naj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hacer casa",
+  "definitionDialect": "general",
+  "additional_text": "cptap (ap & n1) (19933/1018) cfr ajbʼet-naj",
+  "examples": [
+    {
+      "example_maya": "Aj-Juan-ej tan-u-bʼet=naj",
+      "example_spa": "Juan está haciendo casa",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼ bʼet=naj-n-ak",
+      "example_spa": "que haga casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "82ff2deb-e3a7-4a5c-aeaf-3ae70a1da358"
+}

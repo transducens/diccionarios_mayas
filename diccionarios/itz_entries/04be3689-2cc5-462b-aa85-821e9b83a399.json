@@ -1,0 +1,19 @@
+{
+  "entryWord": "pʼoʼil",
+  "entryWordDialect": "itza",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "lavada",
+  "definitionDialect": "es",
+  "additional_text": "ger1 (19932/1124e)",
+  "examples": [
+    {
+      "example_maya": "Tan u-pʼoʼ-il aʼ nokʼ-ej",
+      "example_spa": "Están en la lavada de la ropa",
+      "dialect": null
+    }
+  ],
+  "uuid": "04be3689-2cc5-462b-aa85-821e9b83a399"
+}

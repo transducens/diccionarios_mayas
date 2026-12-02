@@ -1,0 +1,39 @@
+{
+  "entryWord": "kiʼtal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hacerse bueno, ponerse sabroso",
+  "definitionDialect": "",
+  "additional_text": "vinco (19912335-37) (199117137-39) (19807/171) rz KIʼ (1)",
+  "examples": [
+    {
+      "example_maya": "T-u-bʼet-aj i maʼ kiʼ-aj-ij",
+      "example_spa": "Lo hizo y no sirvió",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kiʼ-aj-ij t-uy-ich-00ʼ-ej, kaʼ kun-aj-ooʼ, ti käj-tal waʼyej",
+      "example_spa": "Les gustó, y se quedaron a vivir aquí",
+      "dialect": null
+    },
+    {
+      "example_maya": "k-uy-il-ik-ooʼ ix-chʼup-ej, jach yutzil, kiʼ-aj-ij t-uy-ich-ooʼ",
+      "example_spa": "ven a la mujer, muy bonita, les gustó",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kiʼ-aj-ij t-uy-ich",
+      "example_spa": "Se enamoró de ella",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bin-een in-kʼaʼ=ool-t-ej Eskipuulas i jach kiʼ-aj-ij t-inw-ich aʼ kaj jeʼ-loj",
+      "example_spa": "Fui a conocer Esquipulas y me gustó mucho el pueblo ese",
+      "dialect": null
+    }
+  ],
+  "uuid": "e07c1206-8c5e-4fc2-95b8-0e8b73f086ed"
+}

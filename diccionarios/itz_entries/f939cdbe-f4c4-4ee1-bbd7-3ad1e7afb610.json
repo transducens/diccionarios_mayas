@@ -1,0 +1,19 @@
+{
+  "entryWord": "leepʼ (la)",
+  "entryWordDialect": "itza",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rasguño, pellizco",
+  "definitionDialect": "es-ES",
+  "additional_text": "nval (19932/1138)",
+  "examples": [
+    {
+      "example_maya": "Aʼ leepʼ-ej, t-u-jaj-il kʼux-uk",
+      "example_spa": "El rasguño, de veras duele",
+      "dialect": "itza"
+    }
+  ],
+  "uuid": "f939cdbe-f4c4-4ee1-bbd7-3ad1e7afb610"
+}

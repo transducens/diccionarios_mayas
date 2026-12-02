@@ -1,0 +1,44 @@
+{
+  "entryWord": "waj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tortilla",
+  "definitionDialect": "Spanish",
+  "additional_text": "nla (1a) cfr",
+  "examples": [
+    {
+      "example_maya": "waj päk-aʼan et-el bʼuʼul",
+      "example_spa": "ticuco, empananadas de frijol, pupusas",
+      "dialect": null
+    },
+    {
+      "example_maya": "chen waj k-u-jan-bʼ-äl ich kʼaax, i ʼariinaj",
+      "example_spa": "sólo tortillas se comen en la montaña y harina (199122182-83)",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼ kap-ooʼ u-tzʼaj-ooʼ waj",
+      "example_spa": "cuando comenzaron a darle tortillas (1992339)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ waj-iʼij aʼ k-in-kʼat-ik-ej",
+      "example_spa": "No son tortillas lo que pido (19799/ 2835)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Koʼox ki-bʼen-es yaabʼ waj ich kol, chak t-u-tzʼon-aj keej a-tat",
+      "example_spa": "Vamos a llevar bastante tortilla a la milpa, tal vez tiró un venado tu papa (19807/1137)",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-bʼaʼal in-waj-ej, jeʼ",
+      "example_spa": "La presa que traigo tiene huevos (19808/64a)",
+      "dialect": null
+    }
+  ],
+  "uuid": "a54d8dee-2c35-4b76-a7c7-d30b5d819d71"
+}

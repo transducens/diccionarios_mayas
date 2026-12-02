@@ -1,0 +1,24 @@
+{
+  "entryWord": "kopik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "enrollarlo",
+  "definitionDialect": "",
+  "additional_text": "vtr (19927/1622)",
+  "examples": [
+    {
+      "example_maya": "Kop-oʼ aʼ sum-ej!",
+      "example_spa": "¡Enrollá el mecate!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ sum-ej maʼ t-u-kop-aj-ooʼ",
+      "example_spa": "El lazo no lo enrollaron",
+      "dialect": null
+    }
+  ],
+  "uuid": "0d1ddd73-b023-4c7b-97bd-9f538e16cec5"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "päkʼächtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tortearlo",
+  "definitionDialect": "",
+  "additional_text": "vt ʼvr",
+  "examples": [
+    {
+      "example_maya": "Tan-u-päkʼ-äch-t-ik u-säkan uy-itzʼin",
+      "example_spa": "Está torteando la masa de su hermanita",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-päkʼäch t-ik waj",
+      "example_spa": "Está torteando tortillas (19932/9/28)",
+      "dialect": null
+    }
+  ],
+  "uuid": "4f8909e3-0aae-4039-879c-7f92d2eeb294"
+}

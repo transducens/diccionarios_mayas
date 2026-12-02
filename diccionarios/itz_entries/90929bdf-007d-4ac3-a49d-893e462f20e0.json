@@ -1,0 +1,29 @@
+{
+  "entryWord": "kaltal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "emborracharse",
+  "definitionDialect": "Esp",
+  "additional_text": "vinco (19804/621) (19927/ 162) (19933/261) rz KAL (2) cfr ajkaltal, kaläl (a), kälaʼantal",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik jeʼ-la sat-al, jach (u)y-ojel kal-tal",
+      "example_spa": "El hombre este está perdido, mucho sabe emborracharse",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-Jwan-ej kil u-kal-tal-ej, tuʼux k-u-näk-tal-ej teʼk-u-pat-äl moch-aan-iij",
+      "example_spa": "Juan cuando se embola, donde se sienta, allí se queda echado",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-tab-s-aj-oʼon ti kal-tal y-et-el",
+      "example_spa": "Nos conquistó que nos emboláramos con él",
+      "dialect": null
+    }
+  ],
+  "uuid": "90929bdf-007d-4ac3-a49d-893e462f20e0"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼaksik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aorrillarlo, echarlo en la orilla",
+  "definitionDialect": "",
+  "additional_text": "caus1 rz ΤΖΑΚ (2)",
+  "examples": [
+    {
+      "example_maya": "Aʼ jaʼ-ej tan-u-tzʼak-s-ik cheʼ",
+      "example_spa": "El agua está aorillando madera",
+      "dialect": null
+    }
+  ],
+  "uuid": "ff35e34d-dc79-4358-b4e5-35fe354dab85"
+}

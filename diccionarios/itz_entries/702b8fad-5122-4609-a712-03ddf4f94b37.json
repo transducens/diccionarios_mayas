@@ -1,0 +1,19 @@
+{
+  "entryWord": "topʼbʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "reventarse, brotarse, florearse",
+  "definitionDialect": "es",
+  "additional_text": "vaf cfr topʼol",
+  "examples": [
+    {
+      "example_maya": "Tan-u-topʼ-bʼaj aʼ tun-ich ti kiʼaakʼ-ej",
+      "example_spa": "Está reventando la piedra que está en el fuego",
+      "dialect": null
+    }
+  ],
+  "uuid": "702b8fad-5122-4609-a712-03ddf4f94b37"
+}

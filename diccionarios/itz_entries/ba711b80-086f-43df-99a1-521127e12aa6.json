@@ -1,0 +1,34 @@
+{
+  "entryWord": "taan-chumuk",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mitad de unidades",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptnla, cuant (N & n5) rcs TAAN (3), CHUʼM (1) sin taan-kooch",
+  "examples": [
+    {
+      "example_maya": "Taan-chum-uk aʼ luʼum-ej tzʼa-bʼ-ij t-aj-Jwan",
+      "example_spa": "La mitad del terreno se lo dieron a Juan",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-jan-t-aj taan=chum-uk aʼ jaʼas-ej",
+      "example_spa": "Comí la mitad del plátano",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ taan=chum-uk-ej kon-bʼ-ij men aj-Jwan",
+      "example_spa": "La mitad lo vendió Juan",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-taan-chum-uk aʼ jaʼas-ej",
+      "example_spa": "la mitad del plátano",
+      "dialect": null
+    }
+  ],
+  "uuid": "ba711b80-086f-43df-99a1-521127e12aa6"
+}

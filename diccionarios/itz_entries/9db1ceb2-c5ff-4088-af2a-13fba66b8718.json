@@ -1,0 +1,24 @@
+{
+  "entryWord": "jaʼ-jaʼal (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "invierno",
+  "definitionDialect": "",
+  "additional_text": "cptn6b (n1 & n1) rz JA (1)",
+  "examples": [
+    {
+      "example_maya": "Ya koch-ij aʼ jaʼ=ja-al-ej",
+      "example_spa": "Ya llegó el invierno",
+      "dialect": null
+    },
+    {
+      "example_maya": "Koch-ij u-mes-il jaʼ=ja-al",
+      "example_spa": "Llegó los meses de invierno Octubre y noviembre son los meros meses de invierno Puede incluir desde mayo hasta el fin de enero",
+      "dialect": null
+    }
+  ],
+  "uuid": "9db1ceb2-c5ff-4088-af2a-13fba66b8718"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼeneenoj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "veneno",
+  "definitionDialect": "general",
+  "additional_text": "nla (19807/299)",
+  "examples": [
+    {
+      "example_maya": "In-kaʼaj in-lukʼ-es aʼ bʼeneenoj waʼyeʼ bʼik-i(j) a-jan-t-ej",
+      "example_spa": "Voy a quitar el veneno de aquí porque puedes comerlo",
+      "dialect": null
+    }
+  ],
+  "uuid": "8d91f118-4924-4bc4-9894-db1ac5e28af3"
+}

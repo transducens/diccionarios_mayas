@@ -1,0 +1,24 @@
+{
+  "entryWord": "sapʼäl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "secarse",
+  "definitionDialect": "",
+  "additional_text": "vi (199124188) (199124195) ʼvi(celer) rz SÄPʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Maʼ tan-u-sapʼ-äl ti yax=kʼin?",
+      "example_spa": "¿No se seca en el verano?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ ti sapʼ-ij",
+      "example_spa": "No se secó",
+      "dialect": null
+    }
+  ],
+  "uuid": "c5e6e668-03c9-4bbe-8230-edec81f422fe"
+}

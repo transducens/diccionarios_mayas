@@ -1,0 +1,19 @@
+{
+  "entryWord": "pʼujik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "alborotarlo, moverlo que se alborote",
+  "definitionDialect": "general",
+  "additional_text": "vtr cfr pʼujkʼesik, pʼujsik",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej t-u-puj-aj aʼ xux-ej",
+      "example_spa": "El hombre alborotó las avispas",
+      "dialect": null
+    }
+  ],
+  "uuid": "be9933ec-0ec4-44a1-945f-2456379fe7e5"
+}

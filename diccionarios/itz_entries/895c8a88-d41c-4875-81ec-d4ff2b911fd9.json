@@ -1,0 +1,19 @@
+{
+  "entryWord": "ʼawtobʼus",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "autobús",
+  "definitionDialect": "Esp",
+  "additional_text": "(1a) nla (1992271-72)",
+  "examples": [
+    {
+      "example_maya": "i waʼyeʼ k-u-bʼel ti tal jum=pʼeel ʼawtobʼus",
+      "example_spa": "y aquí va a venir un autobús",
+      "dialect": null
+    }
+  ],
+  "uuid": "895c8a88-d41c-4875-81ec-d4ff2b911fd9"
+}

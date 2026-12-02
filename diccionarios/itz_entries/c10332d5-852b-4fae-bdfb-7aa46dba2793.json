@@ -1,0 +1,24 @@
+{
+  "entryWord": "ʼasebʼilkuntik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "apurarse",
+  "definitionDialect": "",
+  "additional_text": "vr rz SEEBʼ (1) cfr seebʼkuntik ubʼaj",
+  "examples": [
+    {
+      "example_maya": "Tan-u-ʼa-sebʼ-il-kun-t-ik u-bʼaj t-u-men u-kʼaʼt-ij u-joʼm-es u-meyaj",
+      "example_spa": "Está apurándose porque quiere terminar su trabajo",
+      "dialect": null
+    },
+    {
+      "example_maya": "i wa maʼ tan-ki-ʼa-sebʼil-kun-t-ik ki-bʼaj-ej, jeʼ-uy-ok-ol toʼon kʼin ti bʼej-ej",
+      "example_spa": "Y si no nos apuramos nos puede entrar la noche en el camino (19911351-52)",
+      "dialect": null
+    }
+  ],
+  "uuid": "c10332d5-852b-4fae-bdfb-7aa46dba2793"
+}

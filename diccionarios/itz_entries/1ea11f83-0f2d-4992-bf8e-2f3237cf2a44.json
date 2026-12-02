@@ -1,0 +1,19 @@
+{
+  "entryWord": "chaʼaj (1a)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "asperoso, rasposo",
+  "definitionDialect": "Spanish",
+  "additional_text": "radj cfr chaʼchaʼaj, chaʼaj-chaʼaj",
+  "examples": [
+    {
+      "example_maya": "In-kamiseetaj maʼ kiʼ t-inw-ich t-u-men jach chaʼaj t-im-bʼäkʼ-el",
+      "example_spa": "Mi camiseta no me gusta porque está muy áspera en mi carne, cuerpo, piel",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "1ea11f83-0f2d-4992-bf8e-2f3237cf2a44"
+}

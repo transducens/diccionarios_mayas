@@ -1,0 +1,54 @@
+{
+  "entryWord": "saakil (2)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "miedo",
+  "definitionDialect": "es",
+  "additional_text": "n3d (199115128-29) (1992254-55) rz SAAK (2) cfr pakʼil (b)",
+  "examples": [
+    {
+      "example_maya": "Maʼan saak-il",
+      "example_spa": "No hay miedo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ u-kʼaʼ-ool saak-il",
+      "example_spa": "No conoce miedo",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-aʼ bʼej-ej jach yan saak-il",
+      "example_spa": "En el camino, da mucho miedo",
+      "dialect": null
+    },
+    {
+      "example_maya": "tuʼux yan saak-il",
+      "example_spa": "donde hay miedo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ mak-ooʼ-ej, maʼ tan-u-kʼoch-ol-ooʼ kan aj-Jwan t-u-chʼaʼ-aj-ooʼ saak-il tiʼij",
+      "example_spa": "La gente, ya no llegan con Juan, ya le cogieron miedo",
+      "dialect": null
+    },
+    {
+      "example_maya": "yan im-bʼis-ik im-paal ti petzʼ-bʼ-el y-okʼ u-lukʼ-ul u-saak-il",
+      "example_spa": "Tengo que llevar a mi hijo a curación para que se le quite el miedo",
+      "dialect": null
+    },
+    {
+      "example_maya": "aʼ winik-ej, kaʼ t-u-chʼaʼ-aj saak-il",
+      "example_spa": "el hombre, entonces cogió miedo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ a-saak-il noj-och winik",
+      "example_spa": "No seas miedoso, señor",
+      "dialect": null
+    }
+  ],
+  "uuid": "c31a780d-c4fe-4995-bca0-2cb3b87276ca"
+}

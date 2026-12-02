@@ -1,0 +1,29 @@
+{
+  "entryWord": "kubʼeetaj (la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "balde, cubeta",
+  "definitionDialect": "Spanish",
+  "additional_text": "nla (19927/ 1748) (19927/1749) (19927/2293)",
+  "examples": [
+    {
+      "example_maya": "Aʼ plaatoj-ej ich aʼ kubeetaj yan-ej",
+      "example_spa": "El plato está adentro de la cubeta",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ich aʼ kubeetaj maʼan mix=baal",
+      "example_spa": "Dentro de la cubeta no hay nada",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼixiïm-ej ich kubʼeetaj yan",
+      "example_spa": "El maíz dentro de la cubeta está",
+      "dialect": null
+    }
+  ],
+  "uuid": "3f8749f9-3120-4984-b61f-91fbce27590c"
+}

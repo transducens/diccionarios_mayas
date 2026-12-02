@@ -1,0 +1,19 @@
+{
+  "entryWord": "-ek",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "irrealis, estatus intransitivo dependiente",
+  "definitionDialect": "Spanish",
+  "additional_text": "(3) IRREAL, EID -Vk suf",
+  "examples": [
+    {
+      "example_maya": "Maʼ in-kʼaʼt-ij kaʼ wen-ek-ech-iʼij",
+      "example_spa": "No quiero que duermas allí (19933/153)",
+      "dialect": null
+    }
+  ],
+  "uuid": "1555cab3-6b24-4dbc-bb26-2786840ecdb1"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "tzayäl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "seguir, perseguir",
+  "definitionDialect": "",
+  "additional_text": "vi ʼvi(celer) rz TZÄY (1)",
+  "examples": [
+    {
+      "example_maya": "tzay-een t-u-pach",
+      "example_spa": "seguí atrás (1991232)",
+      "dialect": null
+    },
+    {
+      "example_maya": "I aʼ winik-eʼ kaʼ, tzay-ij t-u-pach, kap-ij u-tʼutʼ-l-ej aʼ tuʼux bʼin(-ij) aʼ keej-ej",
+      "example_spa": "Y el hombre entonces siguió atrás, empezó a seguirlo por la huella por donde fue el venado (199116100-03)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tzay-en t-im-pach!",
+      "example_spa": "¡Sígueme! (1992269)",
+      "dialect": null
+    }
+  ],
+  "uuid": "7544b392-4852-4c47-9115-b241933792e6"
+}

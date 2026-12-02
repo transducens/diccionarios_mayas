@@ -1,0 +1,29 @@
+{
+  "entryWord": "bʼaʼax ʼooraj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "¿a qué horas?, a qué horas",
+  "definitionDialect": "",
+  "additional_text": "frinter, fradv (inter n1) (19932/257)",
+  "examples": [
+    {
+      "example_maya": "Bʼaʼax ʼooraj ki-bʼel?",
+      "example_spa": "¿A qué horas nos vamos?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ t-uy-ojel-t-aj bʼaʼax ʼooraj kaʼ lubʼ-ij",
+      "example_spa": "No supo a qué horas cayó",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaʼax ʼooraj a-tal?",
+      "example_spa": "¿A qué horas vienes?",
+      "dialect": null
+    }
+  ],
+  "uuid": "440c13ad-c1bb-443f-b3d9-81cf4c51ee3d"
+}

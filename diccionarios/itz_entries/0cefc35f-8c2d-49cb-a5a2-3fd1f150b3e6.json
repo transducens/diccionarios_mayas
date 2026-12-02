@@ -1,0 +1,24 @@
+{
+  "entryWord": "pʼuchik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aporrearse",
+  "definitionDialect": "general",
+  "additional_text": "vr",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej tan-u-pʼuch-ik u-bʼaj",
+      "example_spa": "El hombre está aporreándo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Sat-al uy-ool",
+      "example_spa": "Está loco",
+      "dialect": null
+    }
+  ],
+  "uuid": "0cefc35f-8c2d-49cb-a5a2-3fd1f150b3e6"
+}

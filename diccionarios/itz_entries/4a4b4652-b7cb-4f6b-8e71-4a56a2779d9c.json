@@ -1,0 +1,34 @@
+{
+  "entryWord": "tzikbʼaltik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "platicarlo, planearlo, contar cuentos, decirlo",
+  "definitionDialect": "",
+  "additional_text": "vt (1991293) (1991121) (1991185-6) (1991241) ʼpas2 rz TZIIK (1)",
+  "examples": [
+    {
+      "example_maya": "maʼ t-in-tzik-bʼal-t-aj mix=bʼaʼal t-inw-ätan",
+      "example_spa": "no dije nada a mi esposa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jeʼ-laʼ k-im-bʼel in-tzik-bʼal-t-e(j) tech-ej",
+      "example_spa": "Este que voy a contar a usted",
+      "dialect": null
+    },
+    {
+      "example_maya": "I laʼaytiʼ-ooʼ-ej k-u-tzik-bʼal-t-ik ten kee u-tat-ooʼ, k-u-tzik-bʼal-t-ik tiʼij-ooʼ",
+      "example_spa": "Y ellos me placticaban que su padre les contaba a ellos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaʼax ki-bʼel ki-tzik-bʼal-t-ej tiʼij kompaadʼrej?",
+      "example_spa": "¿Qué le vamos a placticar al compadre?",
+      "dialect": null
+    }
+  ],
+  "uuid": "4a4b4652-b7cb-4f6b-8e71-4a56a2779d9c"
+}

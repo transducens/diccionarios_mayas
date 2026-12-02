@@ -1,0 +1,24 @@
+{
+  "entryWord": "mentik paal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hacer hijo",
+  "definitionDialect": "Español",
+  "additional_text": "frvt (vt & n1) rz MEEN (1) cfr men-paal",
+  "examples": [
+    {
+      "example_maya": "T-u-men-t-aj paal t-ix-chʼup-ej",
+      "example_spa": "Le hizo hijo a la mujer",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-men-t-aj u-paal ix-chʼup-ej",
+      "example_spa": "Le hizo su hijo a la mujer",
+      "dialect": null
+    }
+  ],
+  "uuid": "a120a62a-3610-4fc1-91a4-95bd036483c4"
+}

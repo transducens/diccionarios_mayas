@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼutzʼinkil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "volverse humo",
+  "definitionDialect": "es",
+  "additional_text": "adj4e (19932/1548)",
+  "examples": [
+    {
+      "example_maya": "Aʼ kol-ej maʼ tan-u-ʼel-el chen bʼutzʼ-inkil",
+      "example_spa": "La milpa no prende, sólo se vuelve humazón",
+      "dialect": null
+    }
+  ],
+  "uuid": "b101ed8a-3408-4e63-967f-3832923269ec"
+}

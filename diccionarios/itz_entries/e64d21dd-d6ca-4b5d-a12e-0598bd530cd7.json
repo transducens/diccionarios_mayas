@@ -1,0 +1,29 @@
+{
+  "entryWord": "jal-kʼäʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "soltarlo",
+  "definitionDialect": "",
+  "additional_text": "cptvt (ap & n1) (199124273-74) (1992158) (1992170) rz KʼÄʼ (1) sin pitik",
+  "examples": [
+    {
+      "example_maya": "Si maʼan tuʼux u-jan-al mentäk-ej k-u-jal=käʼ-t-ik",
+      "example_spa": "Si no tiene donde comer, por eso lo suelta",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼʼayim-ej, maʼt-u-jal=kä-t-aj",
+      "example_spa": "El lagarto no lo soltó",
+      "dialect": null
+    },
+    {
+      "example_maya": "bʼaay-loʼ pat-aj-ij u-jal=kä-t-ik aʼ winik-ej",
+      "example_spa": "así pudo soltar al hombre",
+      "dialect": null
+    }
+  ],
+  "uuid": "e64d21dd-d6ca-4b5d-a12e-0598bd530cd7"
+}

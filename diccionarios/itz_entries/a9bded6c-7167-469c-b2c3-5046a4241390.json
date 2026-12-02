@@ -1,0 +1,24 @@
+{
+  "entryWord": "nupʼik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cerrarlo, taparlo",
+  "definitionDialect": "",
+  "additional_text": "vtr cfr nupʼkintik, nupʼkʼesik sin mäkik",
+  "examples": [
+    {
+      "example_maya": "Tan-in-nupʼ-ik aʼ jol-ej",
+      "example_spa": "Estoy cerrando, tapando el hoyo",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-nupʼ-aj u-jol aʼ naj-ej",
+      "example_spa": "Cerró la puerta de la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "a9bded6c-7167-469c-b2c3-5046a4241390"
+}

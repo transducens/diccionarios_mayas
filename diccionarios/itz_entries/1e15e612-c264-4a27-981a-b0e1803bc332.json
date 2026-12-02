@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼaʼooltik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "conocerlo, reconocerlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt ʼpas2 Vocal puede acortarse en formas con la base transitiva var kʼaʼoltik",
+  "examples": [
+    {
+      "example_maya": "Bin-een in-kaʼool-t-ej Eskipuulas i jach kiʼ-aj-ij t-inw-ich aʼ kaj jeʼ-loj",
+      "example_spa": "Fui a conocer Esquipulas y me gusta mucho el pueblo ese (19807/171)",
+      "dialect": null
+    }
+  ],
+  "uuid": "1e15e612-c264-4a27-981a-b0e1803bc332"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "meekʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "abrazarlo, cargar en los brazos",
+  "definitionDialect": "",
+  "additional_text": "vt Vocal puede acortarse en formas con la base transitiva var mekʼtik",
+  "examples": [
+    {
+      "example_maya": "Tan-in-me(e)kʼ-t-ik im-pekʼ",
+      "example_spa": "Estoy abrazando mi perro",
+      "dialect": null
+    }
+  ],
+  "uuid": "84a430fb-ddae-4a68-9554-1369df55b732"
+}

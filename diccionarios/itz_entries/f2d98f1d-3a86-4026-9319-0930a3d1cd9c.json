@@ -1,0 +1,24 @@
+{
+  "entryWord": "ʼikil (2a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "chilar",
+  "definitionDialect": "Spanish",
+  "additional_text": "n3b (19932/12a) rz ʼIK (4)",
+  "examples": [
+    {
+      "example_maya": "u-kuuch ik-il",
+      "example_spa": "lugar de chile, plantación de chile, el chilar",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kʼoʼox t-a ʼik-il-ej",
+      "example_spa": "Vamos a tu chilar",
+      "dialect": null
+    }
+  ],
+  "uuid": "f2d98f1d-3a86-4026-9319-0930a3d1cd9c"
+}

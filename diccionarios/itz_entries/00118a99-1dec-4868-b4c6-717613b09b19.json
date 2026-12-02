@@ -1,0 +1,19 @@
+{
+  "entryWord": "tamenil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hígado",
+  "definitionDialect": "Español",
+  "additional_text": "n3a cfr tamen, tamenal",
+  "examples": [
+    {
+      "example_maya": "In-kʼaʼt-ij u-tamen-il aʼ kʼekʼen-ej",
+      "example_spa": "Quiero el hígado del cerdo",
+      "dialect": null
+    }
+  ],
+  "uuid": "00118a99-1dec-4868-b4c6-717613b09b19"
+}

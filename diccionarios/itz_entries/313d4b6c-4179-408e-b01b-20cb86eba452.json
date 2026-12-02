@@ -1,0 +1,19 @@
+{
+  "entryWord": "tant-",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pasado inmediato, acaba de",
+  "definitionDialect": "Español",
+  "additional_text": "INM (advasp) (199124310) Abreviación de tantoj rz TANTOJ (1) cfr tantoj (1a)",
+  "examples": [
+    {
+      "example_maya": "Koomoj tant-uy-ok-ol",
+      "example_spa": "Como acaba de entrar",
+      "dialect": null
+    }
+  ],
+  "uuid": "313d4b6c-4179-408e-b01b-20cb86eba452"
+}

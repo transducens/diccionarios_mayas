@@ -1,0 +1,24 @@
+{
+  "entryWord": "eetzʼ-ʼich (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "espejo, gesto",
+  "definitionDialect": "",
+  "additional_text": "cptnva (N & n1) cfr ich (1b) sin ʼespeejoj (1a)",
+  "examples": [
+    {
+      "example_maya": "aʼ eetzʼ=ich-ej",
+      "example_spa": "el espejo",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-ʼeetzʼ=ʼich aʼ winik-ej",
+      "example_spa": "El gesto del hombre",
+      "dialect": null
+    }
+  ],
+  "uuid": "f1310b76-78d2-4b91-aa82-8aca1bfb0ce1"
+}

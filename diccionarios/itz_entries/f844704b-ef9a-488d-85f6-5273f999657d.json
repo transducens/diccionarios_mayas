@@ -1,0 +1,24 @@
+{
+  "entryWord": "yeejtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "escogerlo, seleccionarlo, espulgarlo",
+  "definitionDialect": "",
+  "additional_text": "vt (199120125-26) (19807/522) Vocal puede acortarse en formas con la base transitiva var yejtik",
+  "examples": [
+    {
+      "example_maya": "kil u-joʼm-ol mak u-joch-ej, yan-u-yej-t-ik mak tulakal aʼ nuk-uch näl",
+      "example_spa": "cuando termina uno de tapiscar su cosecha, uno tiene que escoger todo el maíz grande",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yej-t-ej aʼ kiʼ t-aw-ich-ej",
+      "example_spa": "Escogé lo que te gusta",
+      "dialect": null
+    }
+  ],
+  "uuid": "f844704b-ef9a-488d-85f6-5273f999657d"
+}

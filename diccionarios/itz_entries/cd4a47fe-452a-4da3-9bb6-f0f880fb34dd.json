@@ -1,0 +1,19 @@
+{
+  "entryWord": "pʼäx-ʼixiʼim",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "deber maíz, fiar maíz",
+  "definitionDialect": "",
+  "additional_text": "cptap (ap & n1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-pʼäx=ixiʼim t-aj-Jwan",
+      "example_spa": "Está fiándole, debiendo maíz a Juan",
+      "dialect": null
+    }
+  ],
+  "uuid": "cd4a47fe-452a-4da3-9bb6-f0f880fb34dd"
+}

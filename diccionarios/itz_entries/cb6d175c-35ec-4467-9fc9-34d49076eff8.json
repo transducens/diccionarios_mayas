@@ -1,0 +1,24 @@
+{
+  "entryWord": "pʼittal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rebosarse, colmarse, desparramarse, excederse",
+  "definitionDialect": "",
+  "additional_text": "vinco cfr pʼiittal",
+  "examples": [
+    {
+      "example_maya": "Aʼ kum-ej tan-u-pʼit-tal et-el aʼ ixiʼim-ej",
+      "example_spa": "La olla está rebosandose con el maíz",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pʼit-aj-ij ti luʼum",
+      "example_spa": "Rebosó en el suelo",
+      "dialect": null
+    }
+  ],
+  "uuid": "cb6d175c-35ec-4467-9fc9-34d49076eff8"
+}

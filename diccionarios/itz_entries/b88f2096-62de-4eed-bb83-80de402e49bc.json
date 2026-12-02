@@ -1,0 +1,19 @@
+{
+  "entryWord": "tʼoj (la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sonido (de la hacha cortando)",
+  "definitionDialect": "es",
+  "additional_text": "nla (onom)",
+  "examples": [
+    {
+      "example_maya": "u-jum u-tʼoj u-chʼak",
+      "example_spa": "el sonido del golpe de su corte",
+      "dialect": null
+    }
+  ],
+  "uuid": "b88f2096-62de-4eed-bb83-80de402e49bc"
+}

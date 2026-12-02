@@ -1,0 +1,19 @@
+{
+  "entryWord": "jupik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "punzarlo, inyectarlo, puyarlo",
+  "definitionDialect": "general",
+  "additional_text": "vtr",
+  "examples": [
+    {
+      "example_maya": "Jup-u!",
+      "example_spa": "¡Punzálo!",
+      "dialect": null
+    }
+  ],
+  "uuid": "834d5d87-91d1-40bb-b132-31238100137e"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "kilbʼaj (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "temblarse, tener convulsión, temblar de choques, temblarse de nervios",
+  "definitionDialect": "",
+  "additional_text": "vaf cfr kikilbʼaj (a)",
+  "examples": [
+    {
+      "example_maya": "Aj-Jwan-ej tan-u-kil-baj",
+      "example_spa": "Juan está temblando",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kat-ij kaʼ (ki-)kil-baj-n-ak aʼluum-ej",
+      "example_spa": "Quiero que tiemble la tierra",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-kil-bʼaj et-el keʼel",
+      "example_spa": "Está temblando con frío (19932/1538)",
+      "dialect": null
+    }
+  ],
+  "uuid": "66d98551-e50b-4489-bef8-97316e33686b"
+}

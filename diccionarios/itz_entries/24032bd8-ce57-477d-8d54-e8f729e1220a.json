@@ -1,0 +1,34 @@
+{
+  "entryWord": "maskabʼ (la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "machete",
+  "definitionDialect": "",
+  "additional_text": "nla (19911218) (199122122-27) (19926/1819c) cfr puutzʼ-maskabʼ sin macheetej (1a)",
+  "examples": [
+    {
+      "example_maya": "Uy-ok maskab",
+      "example_spa": "Cabo de machete",
+      "dialect": null
+    },
+    {
+      "example_maya": "t-u-mäch(-aj) u-maskabʼ",
+      "example_spa": "agarró su machete",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-noj maskabʼ-ej, jay, jay bʼay u-yej xileetej y-okʼ-ol-al maʼ u-paʼ-ik u-pach aʼ cheʼ k-u-(bʼe)l u-chʼäk-äʼ-ej",
+      "example_spa": "Su gran machete está bien afilado, como filo de gilete para que no raje la corteza del palo que va a cortar",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj Jwan-ej tan-u-sut-kʼ-aJ-al tumen tubʼ-i(j) u-maskabʼ",
+      "example_spa": "Juan está regresando porque se le olvidó su machete",
+      "dialect": null
+    }
+  ],
+  "uuid": "24032bd8-ce57-477d-8d54-e8f729e1220a"
+}

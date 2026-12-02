@@ -1,0 +1,24 @@
+{
+  "entryWord": "tzʼik ujel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "reponerlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "frvt (vtr n1b) rcs TZʼAJ (1), JEL (1) cfr tzʼik (2)",
+  "examples": [
+    {
+      "example_maya": "Yan in-tzʼik u-jel",
+      "example_spa": "Tengo que reponerlo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Koʼox ki-tzʼaj u-jel",
+      "example_spa": "Vamos a reponerlo Letʼs go replace it",
+      "dialect": null
+    }
+  ],
+  "uuid": "cb932418-4a74-46c3-9909-efdf414c090e"
+}

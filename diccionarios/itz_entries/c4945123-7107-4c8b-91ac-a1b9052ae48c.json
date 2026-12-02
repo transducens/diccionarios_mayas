@@ -1,0 +1,19 @@
+{
+  "entryWord": "potzʼol",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "zafarse, aflojarse",
+  "definitionDialect": "es",
+  "additional_text": "vi cfr potzʼkʼaJal",
+  "examples": [
+    {
+      "example_maya": "Tan-u-potzʼ-ol u-wex",
+      "example_spa": "Se le está zafando su pantalón",
+      "dialect": null
+    }
+  ],
+  "uuid": "c4945123-7107-4c8b-91ac-a1b9052ae48c"
+}

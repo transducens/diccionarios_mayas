@@ -1,0 +1,39 @@
+{
+  "entryWord": "tzʼonik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tirarlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr (1991218) (1991273-75) (1991157-8) (199122184-86) ʼvi cfr jol-tzʼontik, maan-tzʼontik",
+  "examples": [
+    {
+      "example_maya": "K-u-tzʼon-ik (y-)et-el tzʼon",
+      "example_spa": "Lo tira con fusil",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼ t-in-tzʼon-aj",
+      "example_spa": "Entonces lo tiré",
+      "dialect": null
+    },
+    {
+      "example_maya": "Wa miiyaj laʼaytiʼ aʼ keej t-inw-il-aj, t-in-tzʼon-aj",
+      "example_spa": "O creo que él es el venado que vi y tiré",
+      "dialect": null
+    },
+    {
+      "example_maya": "ich aʼ kol-ooʼ-ej, k-u-tzʼon-ik keej",
+      "example_spa": "entre las milpas, tira venado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ii, wa yan u-tzʼon-ooʼ-ej (k-)u-tzʼon-ik-00ʼ bʼaʼal=cheʼ, k-u-jan-t-ik-ooʼ bʼäkʼ",
+      "example_spa": "Y si tienen su escopeta tiran animales, comen carne",
+      "dialect": null
+    }
+  ],
+  "uuid": "b08124d5-c30e-423e-b6fa-6256944c068a"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "al",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cría de hembra, hijo de madre, matitas tiernas que nacen de macollas",
+  "definitionDialect": "",
+  "additional_text": "nlb, nvalb (5a) Con plantas puede referir a matitas de henequén, plátano o kaanyaj cfr paal (1a), yal; ajʼal-kʼoxol, al ukʼabʼ, al uyok, al-chʼik, al-kʼabʼ, al-kʼoxol, al-ʼok, ixʼal-chʼik, ixʼal-kʼoxol, moʼok uyal kʼabʼ ff, naʼ uyal kʼabʼ ff, ʼoʼolkijil uyal ukʼabʼ, tʼup uyal ukʼabʼ, tʼup uyal uyok, tʼupil uyal ukʼabʼ, tʼupil uyal uyok",
+  "examples": [
+    {
+      "example_maya": "uy-al ix-Mariiyaj",
+      "example_spa": "la hija de María",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tantoj u-yan-tal uy-al in-wakax",
+      "example_spa": "Acaba de parir mi vaca",
+      "dialect": null
+    },
+    {
+      "example_maya": "I t-u-pät-aj uy-al",
+      "example_spa": "Y dejó su cría (199172)",
+      "dialect": null
+    }
+  ],
+  "uuid": "deeee875-9eeb-4988-8415-aef46e39583a"
+}

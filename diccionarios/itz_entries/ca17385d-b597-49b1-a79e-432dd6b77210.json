@@ -1,0 +1,19 @@
+{
+  "entryWord": "wolik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "redondearlo, empelotarlo",
+  "definitionDialect": "",
+  "additional_text": "vtr cfr wolkintik, woliskuntik, wolokkintik, wolintik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-wol-ik aʼ säkan-ej",
+      "example_spa": "Está redondeando la masa",
+      "dialect": null
+    }
+  ],
+  "uuid": "ca17385d-b597-49b1-a79e-432dd6b77210"
+}

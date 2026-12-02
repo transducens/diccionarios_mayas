@@ -1,0 +1,19 @@
+{
+  "entryWord": "chʼotol",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "molerse, retorcerse",
+  "definitionDialect": "",
+  "additional_text": "vi ʼvi(celer) Formas de intransitivo sólo en status incompletivo",
+  "examples": [
+    {
+      "example_maya": "Tan-u-chʼot-ol aʼ kaanyaj-ej",
+      "example_spa": "La caña está moliéndose",
+      "dialect": null
+    }
+  ],
+  "uuid": "8a3400af-6e50-4e24-b54b-ff5b973b6e01"
+}

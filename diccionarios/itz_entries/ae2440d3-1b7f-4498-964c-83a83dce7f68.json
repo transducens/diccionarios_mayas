@@ -1,0 +1,29 @@
+{
+  "entryWord": "jul (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "flecha, arco y flecha",
+  "definitionDialect": "general",
+  "additional_text": "nla cfr jul kin, jul-ekʼ",
+  "examples": [
+    {
+      "example_maya": "T-u-kin-s-aj et-el jul",
+      "example_spa": "Lo mató con arco y flecha",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-niʼ aʼ jul je-laʼ",
+      "example_spa": "la punta de esta flecha",
+      "dialect": null
+    },
+    {
+      "example_maya": "Mem-b-ij u-yaj-il et-el jul",
+      "example_spa": "Le hirieron con flecha",
+      "dialect": null
+    }
+  ],
+  "uuid": "ae2440d3-1b7f-4498-964c-83a83dce7f68"
+}

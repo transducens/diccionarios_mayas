@@ -1,0 +1,24 @@
+{
+  "entryWord": "ketik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "igualarlo, emparejarlo",
+  "definitionDialect": "",
+  "additional_text": "vtr cfr ketkuntik",
+  "examples": [
+    {
+      "example_maya": "Pero maʼ tun-ket-ik aʼ keʼel-ooʼk-u-bʼet-ik waʼyeʼ-ej",
+      "example_spa": "Pero no iguala los fríos que hace aquí (19922118-19)",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-kaʼaj u-ket-eʼu-okom-ooʼ",
+      "example_spa": "Va a igualar sus horcones",
+      "dialect": null
+    }
+  ],
+  "uuid": "898db0b0-b749-4769-9adb-154dc1a4f8ad"
+}

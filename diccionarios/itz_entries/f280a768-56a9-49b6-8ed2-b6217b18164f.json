@@ -1,0 +1,29 @@
+{
+  "entryWord": "kabʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "miel, jarabe, colmena",
+  "definitionDialect": "Spanish",
+  "additional_text": "(1a) nla cfr kabil, kekan; ajsäk-kabʼ, ajtaʼ-kabʼ, jobʼonil kabʼ, kabil kaanyaj, kibil kabʼ, otoch kabʼ, säk-kabʼ, taʼ-kabʼ, yumil kabʼ",
+  "examples": [
+    {
+      "example_maya": "k-u-jok-ol aʼ nuk-uch winik-ooʼ-ej ich kʼaax u-käx-än-t-ooʼ kabʼ t-aʼ cheʼ-ooʼ",
+      "example_spa": "salen los grandes hombres a la montaña a buscar miel en los árboles (199123232-35)",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-uy-al-ik-ooʼkee, jeʼ-loʼyan kabʼ",
+      "example_spa": "Dicen que allí hay miel, colmena (199123245-46)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maloʼ maloʼ porke yan, t-aʼ kabʼyan, säk=kabʼyan aj-kekan yan tulakal aʼ kabʼ-ooʼjeʼ-loʼ",
+      "example_spa": "Bueno, bueno porque hay, de la miel hay miel blanca, hay la miel “kekan\" (de moscas negras), hay todas esas mieles (199123273-77)",
+      "dialect": null
+    }
+  ],
+  "uuid": "f280a768-56a9-49b6-8ed2-b6217b18164f"
+}

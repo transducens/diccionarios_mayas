@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼoʼolmaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "lo ha pagado",
+  "definitionDialect": "",
+  "additional_text": "vprf",
+  "examples": [
+    {
+      "example_maya": "In-ten-ej in-bʼoʼol-m-aj aʼ winik-ooʼ-ej",
+      "example_spa": "Yo he pagado a los hombres (19807/ 2612)",
+      "dialect": null
+    }
+  ],
+  "uuid": "2752e1a9-daf0-4185-b66b-05847e16fee0"
+}

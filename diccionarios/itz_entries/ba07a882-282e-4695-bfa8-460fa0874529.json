@@ -1,0 +1,24 @@
+{
+  "entryWord": "äktal (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "empozarse",
+  "definitionDialect": "",
+  "additional_text": "vp rz ÄK (2)",
+  "examples": [
+    {
+      "example_maya": "Tan-uy-äk-tal aʼ jaʼ-ej",
+      "example_spa": "Está empozando el agua, está calmando la laguna",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-tam-il tuʼux k-u-ʼäk-tal aʼ jaʼ-ej",
+      "example_spa": "lo hondo donde se empoza el agua (1991523)",
+      "dialect": null
+    }
+  ],
+  "uuid": "ba07a882-282e-4695-bfa8-460fa0874529"
+}

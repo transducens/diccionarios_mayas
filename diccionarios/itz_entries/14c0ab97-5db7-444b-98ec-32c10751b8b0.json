@@ -1,0 +1,19 @@
+{
+  "entryWord": "dʼiiyesil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "décimo, diez de",
+  "definitionDialect": "",
+  "additional_text": "n3a (ordinal num)",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik jeʼ-loʼ u-dʼiiyes-il aj-meyaj-ooʼ-ej",
+      "example_spa": "Ese hombre, es el décimo de los trabajadores",
+      "dialect": null
+    }
+  ],
+  "uuid": "14c0ab97-5db7-444b-98ec-32c10751b8b0"
+}

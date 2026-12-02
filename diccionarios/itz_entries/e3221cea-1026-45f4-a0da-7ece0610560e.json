@@ -1,0 +1,34 @@
+{
+  "entryWord": "meyaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "trabajar, funcionar",
+  "definitionDialect": "Español",
+  "additional_text": "(1b) vact (199124) (199154-5)",
+  "examples": [
+    {
+      "example_maya": "K-u-meyaj maʼloʼ",
+      "example_spa": "Trabaja bien",
+      "dialect": null
+    },
+    {
+      "example_maya": "Koʼox ti meyaj",
+      "example_spa": "¡Vamos a trabajar!",
+      "dialect": null
+    },
+    {
+      "example_maya": "tuʼux k-in-meyaj-ej",
+      "example_spa": "donde trabajo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ bʼej, tuʼux k-im-bʼel ti meyaj-ej",
+      "example_spa": "El camino donde voy a trabajar",
+      "dialect": null
+    }
+  ],
+  "uuid": "e3221cea-1026-45f4-a0da-7ece0610560e"
+}

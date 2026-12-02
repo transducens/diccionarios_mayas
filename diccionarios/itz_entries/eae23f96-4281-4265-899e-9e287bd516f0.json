@@ -1,0 +1,39 @@
+{
+  "entryWord": "ajmis",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "gato, gato macho",
+  "definitionDialect": "",
+  "additional_text": "(a) n2ai, n2cib in(w-äj)-mis mi gato (19799/108a) (19799/1420) (197911/62) (19806/1632) (19799/141) rz MIS (1) cfr ixmis, mis (1a), ajchämach mis, ajton mis, ixchʼupul-mis, ixnuk mis",
+  "examples": [
+    {
+      "example_maya": "K-inw-il-ik aj-mis jeʼ-la",
+      "example_spa": "Yo veo este gato",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-Juulyoj t-u-täka-t-aj aʼ paal-ooʼ-e(j) k-u-jan-t-00ʼ aj-mis-e(j) i laʼaytiʼ-00ʼ-ej t-u-jan-t-aj-00ʼ",
+      "example_spa": "Julio mandó a los niños a comer el gato y ellos lo comieron",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ kaʼ tal-i(j) aj-Jwan-ej, t-u-kin-s-aj aj-mis-ej",
+      "example_spa": "Cuando vino Juan, el mató el gato",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik t-uy-il-aj inw-äj-mis-ej t-u-kin-s-aj",
+      "example_spa": "El hombre que vio mi gato, lo mató",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼin-een ich kʼaax et-el inw-äj-mis",
+      "example_spa": "Fuí al bosque con mi gato",
+      "dialect": null
+    }
+  ],
+  "uuid": "eae23f96-4281-4265-899e-9e287bd516f0"
+}

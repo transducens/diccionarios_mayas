@@ -1,0 +1,19 @@
+{
+  "entryWord": "yan uyool",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tener gusto, tener ánimo, tener valor",
+  "definitionDialect": "",
+  "additional_text": "frest (exist nlb) rcs YAAN (1), OOL (1)",
+  "examples": [
+    {
+      "example_maya": "Jach yan uy-ool t(iʼij)-u-bʼet-ik-al",
+      "example_spa": "Tiene mucho gusto, ánimo para hacerlo",
+      "dialect": null
+    }
+  ],
+  "uuid": "ffa4bb5d-a160-482d-b8d8-bca23e26ff53"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "kikʼ (1a)",
+  "entryWordDialect": "itza",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sangre",
+  "definitionDialect": "es",
+  "additional_text": "n4 (19911546-48) Sin el sufijo -el, la sangre está afuera del cuerpo cfr kikʼel; ajtzutzʼ-kikʼ, ixkükʼ-näkil, ixkükʼ-tail, jokʼsik kikʼ, kik-näkʼ ff, pulik kikʼ",
+  "examples": [
+    {
+      "example_maya": "A-kikʼ-ej tan-u-box-tal",
+      "example_spa": "Tú sangre se está poniendo negra",
+      "dialect": "itza"
+    },
+    {
+      "example_maya": "Aʼkikʼ-ej tul et-el sinik",
+      "example_spa": "La sangre está llena de hormigas",
+      "dialect": "itza"
+    },
+    {
+      "example_maya": "k-uy-il-ik tuʼux k-u-bʼel aʼ kikʼ-ej, teʼ bin-ij-iij",
+      "example_spa": "mirá por donde va la sangre, allí se fue",
+      "dialect": "itza"
+    }
+  ],
+  "uuid": "b0a59465-77f5-47bb-b4c5-21835835896c"
+}

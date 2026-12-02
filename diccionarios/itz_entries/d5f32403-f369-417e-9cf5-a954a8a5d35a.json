@@ -1,0 +1,24 @@
+{
+  "entryWord": "tunichil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pedregal, pedregoso",
+  "definitionDialect": "Español",
+  "additional_text": "n3a, n3b rz TUN (3)",
+  "examples": [
+    {
+      "example_maya": "Teʼ-loʼ yan aʼ tun-ich-il-ej",
+      "example_spa": "Allí está el pedregal",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ pat-al-im-paak-t-ik aʼ luʼum jeʼ-laʼ Jach yan u-tun-ich-il",
+      "example_spa": "No puedo limpiar la tierra esta Está muy pedregoso",
+      "dialect": null
+    }
+  ],
+  "uuid": "d5f32403-f369-417e-9cf5-a954a8a5d35a"
+}

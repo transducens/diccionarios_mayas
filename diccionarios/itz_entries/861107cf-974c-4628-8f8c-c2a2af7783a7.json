@@ -1,0 +1,24 @@
+{
+  "entryWord": "oox (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "costra",
+  "definitionDialect": "general",
+  "additional_text": "nval, n4 cfr ooxel (1)",
+  "examples": [
+    {
+      "example_maya": "Uy-oox in-kʼabʼ, tan-u-lak-äl",
+      "example_spa": "La costra de mi mano se está arrancando",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-yan-tal uy-oox in-kʼabʼ",
+      "example_spa": "Le está saliendo costra a mi mano",
+      "dialect": null
+    }
+  ],
+  "uuid": "861107cf-974c-4628-8f8c-c2a2af7783a7"
+}

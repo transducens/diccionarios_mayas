@@ -1,0 +1,19 @@
+{
+  "entryWord": "chayil",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "astilla de vidrio de",
+  "definitionDialect": "Spanish",
+  "additional_text": "n3a rz CHAY (2)",
+  "examples": [
+    {
+      "example_maya": "Jach yaabʼ u-chay-il bʼoteeyaj",
+      "example_spa": "Hay muchas astillas de botella",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "33deed94-78a4-47e8-b3f6-6f4aa7cb44f6"
+}

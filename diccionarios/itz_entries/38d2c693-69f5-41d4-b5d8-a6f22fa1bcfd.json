@@ -1,0 +1,19 @@
+{
+  "entryWord": "tʼochik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tropezarlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr cfr tʼochkʼesik",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej laj=ʼooraj tan-u-tʼoch-ik uy-ok",
+      "example_spa": "El hombre a cada rato está tropezando su pie",
+      "dialect": null
+    }
+  ],
+  "uuid": "38d2c693-69f5-41d4-b5d8-a6f22fa1bcfd"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "kin ukʼabʼaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cumpleaños (lit, día de su nombre)",
+  "definitionDialect": "",
+  "additional_text": "frnposd (n1b of nval) rz KʼABʼAʼ (1) cfr kin-kabʼa",
+  "examples": [
+    {
+      "example_maya": "u-kin u-kabʼaʼ",
+      "example_spa": "sus cumpleaños",
+      "dialect": null
+    },
+    {
+      "example_maya": "Saabʼadʼoj u-kin in-kabʼaʼ K-im-pakʼ-t-ik kaʼ tak-ech ti okʼot",
+      "example_spa": "Sábado es mi cumpleaños Espero que vengas a bailar (19933/259)",
+      "dialect": null
+    }
+  ],
+  "uuid": "0608410a-e837-4fa2-b8ad-f4c38f4d457e"
+}

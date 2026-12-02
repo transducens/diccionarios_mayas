@@ -1,0 +1,19 @@
+{
+  "entryWord": "ajlebʼek-luʼum",
+  "entryWordDialect": "itza",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cuesta abajo, ladera",
+  "definitionDialect": "es",
+  "additional_text": "cptn2dii (adj1b & n1) rz LEBʼ (1)",
+  "examples": [
+    {
+      "example_maya": "K-im-bʼel t-aj-lebʼ-ek=luʼum",
+      "example_spa": "Voy cuesta abajo, por la ladera",
+      "dialect": "itza"
+    }
+  ],
+  "uuid": "e31f3af6-5aa1-46d4-b9d6-1ee52c043817"
+}

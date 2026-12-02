@@ -1,0 +1,19 @@
+{
+  "entryWord": "päkʼlik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "remendarlo",
+  "definitionDialect": "",
+  "additional_text": "vt3 rz PÄK (2) cfr päkʼältik",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej tan-u-päkʼ-l-ik u-koton t-u-men jat-al",
+      "example_spa": "El hombre está remendando su camisa porque está rota",
+      "dialect": null
+    }
+  ],
+  "uuid": "e1fc15cd-444b-489f-9b83-0b562d818756"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "kitaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "raspado, regado",
+  "definitionDialect": "",
+  "additional_text": "part1 sin wejaʼan",
+  "examples": [
+    {
+      "example_maya": "Aʼbuʼul-ej kit-aʼan ti luum",
+      "example_spa": "El frijol está regado en el suelo (19927/1713)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Y-okʼaʼ witz-ej yan baʼal=cheʼi kit-aʼan u-baj-00ʼ",
+      "example_spa": "Sobre el cerro hay animales y están regados unos a otros (19927/2735)",
+      "dialect": null
+    }
+  ],
+  "uuid": "a3055682-4f6c-4914-a996-b92567f3e0ec"
+}

@@ -1,0 +1,54 @@
+{
+  "entryWord": "kabʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "abajo, bajo",
+  "definitionDialect": "general",
+  "additional_text": "nr?, adj4b, adv (19804/628) ʼadj(redup) rz KABʼ (2) cfr ajkabal kʼaax, ixkabʼal näl, kabʼal-kabʼal",
+  "examples": [
+    {
+      "example_maya": "kab-al yan",
+      "example_spa": "está abajo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik-ej jach kab-al u-bak-el",
+      "example_spa": "El hombre, es muy bajito de estatura",
+      "dialect": null
+    },
+    {
+      "example_maya": "t-u-chiʼaʼjaʼkabʼ-al-ej",
+      "example_spa": "en la orilla del agua abajo",
+      "dialect": null
+    },
+    {
+      "example_maya": "kabʼ-al t-u-joʼol aʼ naj-ej",
+      "example_spa": "abajo del techo de la casa",
+      "dialect": null
+    },
+    {
+      "example_maya": "kab-al u-joʼol aʼ naj-ej",
+      "example_spa": "es bajo el techo de la casa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼt-u-chʼaʼ-aj kabʼ-al, t-u-chʼaʼ-aj kaʼn-al",
+      "example_spa": "No agarró abajo, agarró arriba",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik jeʼ-loʼ kab-al je-bix in-ten-ej",
+      "example_spa": "El hombre ese es bajo así como yo",
+      "dialect": null
+    },
+    {
+      "example_maya": "kab-al tiij",
+      "example_spa": "bajo de él",
+      "dialect": null
+    }
+  ],
+  "uuid": "1829606b-4e1c-4e60-8f88-7096941d588e"
+}

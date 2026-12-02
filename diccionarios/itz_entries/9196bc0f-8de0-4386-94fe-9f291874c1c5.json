@@ -1,0 +1,24 @@
+{
+  "entryWord": "ikʼooʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "los (cuatro) vientos",
+  "definitionDialect": "",
+  "additional_text": "nlc (PL)",
+  "examples": [
+    {
+      "example_maya": "K-u-tʼän-ik-ooʼ, u-yum-il aʼ ikʼ-ooʼ-ej",
+      "example_spa": "Llaman a los dueños de los vientos (19911929)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ ikʼ-ooʼ-ej, yan u-kʼabʼaʼ-00ʼ",
+      "example_spa": "Los vientos tienen sus nombres (19911930)",
+      "dialect": null
+    }
+  ],
+  "uuid": "9196bc0f-8de0-4386-94fe-9f291874c1c5"
+}

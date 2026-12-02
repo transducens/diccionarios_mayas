@@ -1,0 +1,19 @@
+{
+  "entryWord": "ʼIngles",
+  "entryWordDialect": "1a",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "inglés",
+  "definitionDialect": "general",
+  "additional_text": "np (1992218)",
+  "examples": [
+    {
+      "example_maya": "t-u-men maʼ inw-oj-e(l) tʼan ich ʼIngles",
+      "example_spa": "porque no sé hablar en inglés",
+      "dialect": null
+    }
+  ],
+  "uuid": "061a6a1d-6509-47f8-8193-17ec8a34bdca"
+}

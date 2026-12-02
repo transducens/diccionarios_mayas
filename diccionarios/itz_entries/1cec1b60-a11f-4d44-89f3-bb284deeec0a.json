@@ -1,0 +1,24 @@
+{
+  "entryWord": "wejik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "regarlo, separarlo (esp granos)",
+  "definitionDialect": "es",
+  "additional_text": "vtr (19911942-43) cfr wejkuntik, wejkʼesik sin kʼitik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-wej-ik ixiʼim",
+      "example_spa": "Está regando maíz",
+      "dialect": null
+    },
+    {
+      "example_maya": "k-u-wej-ik-ooʼ chen ti ikʼ, k-u-pul-ik-ooʼ",
+      "example_spa": "lo riegan sólo al aire, lo tiran",
+      "dialect": null
+    }
+  ],
+  "uuid": "1cec1b60-a11f-4d44-89f3-bb284deeec0a"
+}

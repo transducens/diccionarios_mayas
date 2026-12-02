@@ -1,0 +1,19 @@
+{
+  "entryWord": "topik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "fregarlo, joderlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr",
+  "examples": [
+    {
+      "example_maya": "Tan-ki-top-ik aj-Josej K-u-tzʼik toʼon ta=kʼin i maʼ tan-ki-bʼoʼ-t-ik",
+      "example_spa": "Estamos fregando a José El nos da dinero y no le pagamos",
+      "dialect": null
+    }
+  ],
+  "uuid": "d56c4d35-f23b-43c0-a6ac-c1f756a59b08"
+}

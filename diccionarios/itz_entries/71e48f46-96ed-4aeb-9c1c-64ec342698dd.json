@@ -1,0 +1,19 @@
+{
+  "entryWord": "pʼusbʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "jorobarse, doblarse, abultarse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vaf cfr pʼusul, pʼustal, pʼusuktal",
+  "examples": [
+    {
+      "example_maya": "Tan-u-pʼus-bʼaj u-pach aʼ winik-ej",
+      "example_spa": "La espalda del hombre está jorobándose",
+      "dialect": null
+    }
+  ],
+  "uuid": "71e48f46-96ed-4aeb-9c1c-64ec342698dd"
+}

@@ -1,0 +1,39 @@
+{
+  "entryWord": "jaliʼ (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sólo, solamente",
+  "definitionDialect": "",
+  "additional_text": "adv",
+  "examples": [
+    {
+      "example_maya": "Jal(i) aʼ meyaj jeʼ-loʼ t-im-bʼet-aj-ej",
+      "example_spa": "Sólo ese trabajo hice (199110124)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jali bʼay-loʼ pat-al u-bʼoʼ-t-ik tech",
+      "example_spa": "Sólo así te lo puede pagar (19911483)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Miiyaj jaliʼ ʼoocho kostal näl t-in-jok-s-aj-iij",
+      "example_spa": "Creo sólo ocho costales de mazorca saque de allí (199124159)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼay-loʼ jaʼliʼ kot-bil-ej",
+      "example_spa": "Así sólo cercado (199124337)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ tun-käx-t-ik-ooʼ, jaliʼ wayej",
+      "example_spa": "No lo buscan, sólo aquí (199124457)",
+      "dialect": null
+    }
+  ],
+  "uuid": "544aa706-8f02-4db3-a33f-1d3e88c5775b"
+}

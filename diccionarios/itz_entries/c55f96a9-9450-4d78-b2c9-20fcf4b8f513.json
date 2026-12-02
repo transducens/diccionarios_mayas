@@ -1,0 +1,39 @@
+{
+  "entryWord": "-taach (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pierna, brazuelo, pedazo grande de carne, clasificador de zapato",
+  "definitionDialect": "es",
+  "additional_text": "cln Vocal larga cfr jun-taach sin tiich (1b)",
+  "examples": [
+    {
+      "example_maya": "kaʼ t-u-chokʼ-aj kaʼ=taach u-kʼab-(iʼ)ij",
+      "example_spa": "y metió las dos manos (19911297)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Waʼan-en et-el jun=taach inw-ok",
+      "example_spa": "Estoy parado con un pie (19927/ 1633c)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kʼux-uk kaʼ=taach u-kʼabʼ aʼ winik-ej",
+      "example_spa": "Tiene dolor los dos brazos del hombre (19932/256)",
+      "dialect": null
+    },
+    {
+      "example_maya": "jun-taach xanaʼ",
+      "example_spa": "un zapato",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-män-aj jun-taach bʼäkʼ keej",
+      "example_spa": "Compré una pierna de carne de venado",
+      "dialect": null
+    }
+  ],
+  "uuid": "c55f96a9-9450-4d78-b2c9-20fcf4b8f513"
+}

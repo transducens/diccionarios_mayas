@@ -1,0 +1,19 @@
+{
+  "entryWord": "xokik kʼin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "contar los días de las cabañuelas (los primeros 24 días del año)",
+  "definitionDialect": "es",
+  "additional_text": "frvt (vt n1) cfr xok-kʼin",
+  "examples": [
+    {
+      "example_maya": "Josej, xok-oʼ maʼloʼ aʼ kʼin-ooʼ-ej y-okʼ kiw-ojel-t-ik bʼaʼax kʼin-il ku-bʼet-ik jaʼ i bʼaʼax kʼin-il k-u-bʼel u-bʼet-ej kʼin Tzʼiibʼ-t-ej y-okʼ maʼ u-tubʼ-ul toʼon!",
+      "example_spa": "José cunta bien los días para que sepamos que días va a hacer lluvia y que días va a hacer sol ¡Escribilo para que no se nos olvide! Las cabañuelas empiezan el primero de enero y se cuentan de 1 a 12 y de allí viene al revés Cada día corresponde a un mes Por ejemplo el primer día corresponde a enero, el segundo a febrero, etc El tiempo de un día predice el tiempo del mes correspondiente El control de 1 a 12 es más seguro que el control de 12 a 24",
+      "dialect": null
+    }
+  ],
+  "uuid": "8bcc799d-11a7-4581-b65a-a6706448993d"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "aʼlik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "decirse",
+  "definitionDialect": "general",
+  "additional_text": "vr rz AʼL (1)",
+  "examples": [
+    {
+      "example_maya": "T-inw-aʼl-aj im-bʼaj yan in-meyaj",
+      "example_spa": "Yo me dije en mi fondo, tengo que trabajar (19933/263)",
+      "dialect": null
+    }
+  ],
+  "uuid": "9a3d40b1-e24d-470b-b154-90d3a9fe4df1"
+}

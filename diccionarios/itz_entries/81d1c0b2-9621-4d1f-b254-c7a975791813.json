@@ -1,0 +1,19 @@
+{
+  "entryWord": "chäkil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rojo de, lo rojo, rojo",
+  "definitionDialect": "es",
+  "additional_text": "n3b, n3d rz CHAK (1)",
+  "examples": [
+    {
+      "example_maya": "U-chäk-il aʼ topʼ-ej t-u-bʼon-aj in-nokʼ",
+      "example_spa": "Lo rojo de la flor me manchó mi ropa",
+      "dialect": null
+    }
+  ],
+  "uuid": "81d1c0b2-9621-4d1f-b254-c7a975791813"
+}

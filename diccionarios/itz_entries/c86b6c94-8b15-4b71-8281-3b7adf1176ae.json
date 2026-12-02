@@ -1,0 +1,19 @@
+{
+  "entryWord": "mochik",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "encogerlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr cfr mochkintik, mochkʼesik",
+  "examples": [
+    {
+      "example_maya": "Aʼ tzimin-ej k-u-moch-ik uy-ok y-okʼ u-pat-al u-juk-tal",
+      "example_spa": "El caballo encoge sus patas para poderse echar",
+      "dialect": null
+    }
+  ],
+  "uuid": "c86b6c94-8b15-4b71-8281-3b7adf1176ae"
+}

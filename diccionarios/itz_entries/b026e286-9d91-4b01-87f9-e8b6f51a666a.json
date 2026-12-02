@@ -1,0 +1,29 @@
+{
+  "entryWord": "kaläl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "emborracharse",
+  "definitionDialect": "Esp",
+  "additional_text": "(a) vir (199131-2) (19932/413) (19932/2365) rz KAL (2) cfr kälaʼantal, kaltal",
+  "examples": [
+    {
+      "example_maya": "Yan-aj-ij jum=pʼe kin kal-een",
+      "example_spa": "Hubo un día que me emborraché",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kal-ij jum=bul kin",
+      "example_spa": "Se emboló un día entero",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bikij kal-äk-ech",
+      "example_spa": "Cuidado, puedes embolarte",
+      "dialect": null
+    }
+  ],
+  "uuid": "b026e286-9d91-4b01-87f9-e8b6f51a666a"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "meʼex (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "barba, bigotes",
+  "definitionDialect": "",
+  "additional_text": "nla (19911249-50) cfr ajtzʼik-meʼex, ixtzʼik-meʼex, tzoʼotzel meʼex",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej chämach-aj-ij i maʼ jokʼ-ij u-meʼex",
+      "example_spa": "El hombre envejeció y no le salió barba",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tun-le(e)tzʼ-t-ik u-taan u-kʼabʼ, tun-le(e)tzʼ-t-ik u-meʼex",
+      "example_spa": "Está lamiendo la planta de su mano, está lamiendo su barba",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-inw-il-aj u-tzoʼotz-il meʼex ti luʼum",
+      "example_spa": "Vi pelo de barba en el suelo",
+      "dialect": null
+    }
+  ],
+  "uuid": "637f0607-d8c7-4ed4-8bbc-d8dc6a26647b"
+}

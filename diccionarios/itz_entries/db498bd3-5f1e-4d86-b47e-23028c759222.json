@@ -1,0 +1,19 @@
+{
+  "entryWord": "säk-säk",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "muy blanco",
+  "definitionDialect": "es",
+  "additional_text": "cptadj (redup)",
+  "examples": [
+    {
+      "example_maya": "T-inw-aʼl-aj tech aʼ tzimin säk=säk-ej kim-ij",
+      "example_spa": "Te dije que la bestia muy blanca",
+      "dialect": null
+    }
+  ],
+  "uuid": "db498bd3-5f1e-4d86-b47e-23028c759222"
+}

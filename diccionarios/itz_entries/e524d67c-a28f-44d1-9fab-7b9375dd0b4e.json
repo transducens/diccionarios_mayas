@@ -1,0 +1,24 @@
+{
+  "entryWord": "tubʼsik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "olvidarlo",
+  "definitionDialect": "",
+  "additional_text": "caus1",
+  "examples": [
+    {
+      "example_maya": "I maʼ tun-tubʼ-s-ik-ooʼ",
+      "example_spa": "Y no lo olvidan (199123207)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ya, uch-ij-ej, tan-u-tubʼ-s-ik aʼ mak-ooʼ-e(j)",
+      "example_spa": "Ya de antes, lo están olvidando la gente (199123214-15)",
+      "dialect": null
+    }
+  ],
+  "uuid": "e524d67c-a28f-44d1-9fab-7b9375dd0b4e"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "ʼoʼoykijkuntik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aguadarse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vr rz ʼOY (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-ʼo-ʼoy-kij-kun-t-ik aʼ bʼej-ej",
+      "example_spa": "El camino está aguadándose",
+      "dialect": null
+    }
+  ],
+  "uuid": "70ad5a17-d7ca-474c-8f89-e8de1a5766ed"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "pʼil-ʼich",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "desvelarse, abrir los ojos",
+  "definitionDialect": "",
+  "additional_text": "cptap (ap & n1) (19932/1618) cfr ajpʼil-ʼich, ixpʼil-ʼich sin pʼix-ʼich (b)",
+  "examples": [
+    {
+      "example_maya": "Yan im-pʼil=ʼich",
+      "example_spa": "Tengo que desvelarme",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pʼil=ʼich-n-en!",
+      "example_spa": "¡Abre tus ojos! ¡Fíjate!",
+      "dialect": null
+    }
+  ],
+  "uuid": "355e8807-7b71-4874-9b64-3cc45f8a9893"
+}

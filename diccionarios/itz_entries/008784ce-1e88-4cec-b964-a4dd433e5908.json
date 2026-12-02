@@ -1,0 +1,19 @@
+{
+  "entryWord": "ʼewik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "medio abrirlo",
+  "definitionDialect": "general",
+  "additional_text": "vtr cfr ʼewkʼesik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-ʼew-ik u-jol aʼ naj-ej",
+      "example_spa": "Está medio abriendo la puerta de la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "008784ce-1e88-4cec-b964-a4dd433e5908"
+}

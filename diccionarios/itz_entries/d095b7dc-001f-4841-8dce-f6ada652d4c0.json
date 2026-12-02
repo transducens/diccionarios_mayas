@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼaakʼ-pachtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "darle vuelta entera",
+  "definitionDialect": "",
+  "additional_text": "cptvt (vact & n1) rz PACH (1)",
+  "examples": [
+    {
+      "example_maya": "T- u-bʼaakʼ=pach-t-aj u-kol",
+      "example_spa": "Le dio vuelta entera a su milpa (19932/1769)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan jum=pʼe kot k-u-bʼaakʼ=pach-t-ik inw- otoch",
+      "example_spa": "Hay un cerco que da toda la vuelta a mi casa (19932/1770)",
+      "dialect": null
+    }
+  ],
+  "uuid": "d095b7dc-001f-4841-8dce-f6ada652d4c0"
+}

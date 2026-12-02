@@ -1,0 +1,24 @@
+{
+  "entryWord": "okʼot (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "baile",
+  "definitionDialect": "es",
+  "additional_text": "nva (19932/2156)",
+  "examples": [
+    {
+      "example_maya": "Tzʼoʼk-ij aʼ okʼot-ej",
+      "example_spa": "Ya se acabó el baile",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jokʼ-ij kaʼ chuʼum-p-aj-ij aʼ okʼot-ej",
+      "example_spa": "Salió cuando comenzó el baile",
+      "dialect": null
+    }
+  ],
+  "uuid": "7c718041-f36f-46ea-ab9d-ac1b6e7f5c37"
+}

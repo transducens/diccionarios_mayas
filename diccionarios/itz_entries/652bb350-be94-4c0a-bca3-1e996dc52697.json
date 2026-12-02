@@ -1,0 +1,24 @@
+{
+  "entryWord": "kitam",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "coche de monte",
+  "definitionDialect": "",
+  "additional_text": "(1a) nla Tayassu sp se, acp Dos tipos: ajkʼolokʼ, ajʼek-may cfr ajkʼolokʼ; ajkitam-cheʼ, ajʼekʼ-may, bäkʼsaj-kitam, tzʼon-kitam sin kʼekʼenil kʼaax",
+  "examples": [
+    {
+      "example_maya": "U-jan-m-aj kitam bʼalum",
+      "example_spa": "Tigre ha comido coche de monte (197911/263)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-bak-s-aj kitam",
+      "example_spa": "Está cazando coche de monte (19802/3031)",
+      "dialect": null
+    }
+  ],
+  "uuid": "652bb350-be94-4c0a-bca3-1e996dc52697"
+}

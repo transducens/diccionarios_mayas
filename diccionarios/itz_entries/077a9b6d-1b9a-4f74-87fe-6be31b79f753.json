@@ -1,0 +1,24 @@
+{
+  "entryWord": "ixbʼach",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "chachalaca Ortalis vetula",
+  "definitionDialect": "general",
+  "additional_text": "n2bii lcs (197912/1220) rz BACH (1) cfr bʼach (1a); ajʼik-bʼach",
+  "examples": [
+    {
+      "example_maya": "inw-ix-bʼach",
+      "example_spa": "mi chachalaca",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-aʼ cheʼ-ej t-inw-il-aj jun=tul ix-bʼach",
+      "example_spa": "En el árbol vi una chachalaca",
+      "dialect": null
+    }
+  ],
+  "uuid": "077a9b6d-1b9a-4f74-87fe-6be31b79f753"
+}

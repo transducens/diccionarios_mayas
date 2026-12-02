@@ -1,0 +1,29 @@
+{
+  "entryWord": "bʼaʼal tzʼon",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tiro de escopeta",
+  "definitionDialect": "",
+  "additional_text": "frnposd (n1b of n1) (199148) (1991415) (19911165)",
+  "examples": [
+    {
+      "example_maya": "wa maʼan u-bʼaʼal in-tzʼon-ej",
+      "example_spa": "si no tengo tiros de mi escopeta",
+      "dialect": null
+    },
+    {
+      "example_maya": "I t-u-pʼät-aj ten yaab u-bʼaʼal tzʼon",
+      "example_spa": "Y me dejó muchos tiros de escopeta",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼ=pʼeel u-bʼaʼal t-in-tzʼaj ich-il",
+      "example_spa": "Dos tiros puse adentro",
+      "dialect": null
+    }
+  ],
+  "uuid": "7b0c4259-75c2-4a1a-9935-b66b74364f54"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "jutkʼaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "derrumbarse",
+  "definitionDialect": "general",
+  "additional_text": "vi (celer) (19927/ 1218) rz JUT (1) cfr jutul (a) sin jubkaJal",
+  "examples": [
+    {
+      "example_maya": "Tan-u-jut-kʼ-aJ-al aʼ witz-ej",
+      "example_spa": "Esta derrumbándose el cerro",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-jut-kʼ-aJ-al u-päkʼ-il aʼ naj-ej",
+      "example_spa": "Se está derrumbando la pared de la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "ca83a31b-9637-4ca6-96be-d4e0211a8e47"
+}

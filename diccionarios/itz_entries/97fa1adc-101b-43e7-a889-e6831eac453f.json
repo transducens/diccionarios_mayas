@@ -1,0 +1,39 @@
+{
+  "entryWord": "pach (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "espalda, cáscara, vaina de semilla, sitio (de siembras), sobre",
+  "definitionDialect": "es",
+  "additional_text": "nla (199124209) cfr tupach; ajkul-pach, ajlochok-pach, ajpʼupʼus-pach, ajpʼusuk-pach, ajʼäk-pach, ajʼuk-pach, alkäʼ-pach, äk-pach ff, äʼäkpach, bʼäkʼil pach, bʼaakʼ-pachtik, bʼel tupach, bʼoxil-pach, chʼibʼal pach, chʼibʼal upach, ixbʼoxil-pach, ixkul-pach, ixlochok-pach, ixʼäk-pach, ixʼuk-pach, jil-pach (a) ff, jil-paach, kuch-pach ff, kuch-paach, kukul-pach, kul-pach ff, kʼäs-pach (a) ff, manäl tupach, moʼok uchʼibʼal pach, moʼok uchʼibʼal upach, pʼupʼus-pach, sätzʼik upach, tas-pach, tukaʼ-pach, tʼan kʼas tupach, tʼuutʼlik upach, tzayäl tupach, tzay-pach, tzay-pachtik, uk-pach (a) ff, uʼuk-pach",
+  "examples": [
+    {
+      "example_maya": "in-pach",
+      "example_spa": "mi espalda",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-pach kʼirich=jop",
+      "example_spa": "caja de fósforos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ya bʼa-la yan noj-och u-pach aʼ suʼuk-iʼij",
+      "example_spa": "Ya, ahora está grande su zacatal (lugar de zacate)",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-jotzʼ-aj tzʼeek bʼuʼul, pero jach chich u-pach aʼ nekʼ-ej",
+      "example_spa": "Arranqué un poco de frijol, pero está muy duro la cáscara de la semilla",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ pach-ej, nik-l-aj-ij",
+      "example_spa": "La cáscara se hizo montón",
+      "dialect": null
+    }
+  ],
+  "uuid": "97fa1adc-101b-43e7-a889-e6831eac453f"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "tziʼiktik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "desmenuzarlo, deshilarlo",
+  "definitionDialect": "es",
+  "additional_text": "vt",
+  "examples": [
+    {
+      "example_maya": "Tziʼik-t-ej maʼloʼ aʼ joloʼoch-ej y-okʼ u-tʼabʼ-äl seebʼ aʼ kʼaakʼ-ej",
+      "example_spa": "Desmenuzá bien la tusa del maíz para que prenda pronto el fuego",
+      "dialect": null
+    }
+  ],
+  "uuid": "77cde66b-6a6b-42cc-8e05-378fd69d0d9c"
+}

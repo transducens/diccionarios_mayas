@@ -1,0 +1,24 @@
+{
+  "entryWord": "mulix (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "colocho (de pelo)",
+  "definitionDialect": "general",
+  "additional_text": "adj cfr mumulix; mulix-mulix sins kootzʼaʼan, murux (1a), muʼmuʼuchkij",
+  "examples": [
+    {
+      "example_maya": "Jach mulix u-pol aʼ paal-ej",
+      "example_spa": "Está bien colocho el pelo del niño",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ix-kax-ej laj mulix u-kʼukʼum",
+      "example_spa": "Están colochas las plumas de la gallina",
+      "dialect": null
+    }
+  ],
+  "uuid": "cc0f9199-2930-42e5-aa73-9c830c351349"
+}

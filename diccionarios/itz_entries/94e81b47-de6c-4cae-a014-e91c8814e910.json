@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼiiltik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pelarlo",
+  "definitionDialect": "general",
+  "additional_text": "vt (19932/1134) Vocal puede acortarse en formas con la base transitiva var tzʼiltik cfr tzʼilik sin choʼik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tzʼiil-t-ik u-jool aʼ winik-ej",
+      "example_spa": "Está sacando, su mecapal el hombre",
+      "dialect": null
+    }
+  ],
+  "uuid": "94e81b47-de6c-4cae-a014-e91c8814e910"
+}

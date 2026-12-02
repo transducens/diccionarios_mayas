@@ -1,0 +1,19 @@
+{
+  "entryWord": "säpʼik",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "secarlo, secarlo con sol (de líquidos)",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr",
+  "examples": [
+    {
+      "example_maya": "Aʼ kʼin-ej tan-u-säpʼ-ik jaʼ",
+      "example_spa": "El sol está secando agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "e23a6e1d-f4cf-4647-a448-d5bbced42afd"
+}

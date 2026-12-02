@@ -1,0 +1,34 @@
+{
+  "entryWord": "naʼintzil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "madre (de un grupo)",
+  "definitionDialect": "Spanish",
+  "additional_text": "n7a (19932/427) rz NAʼ (1) cfr naʼ (1a)",
+  "examples": [
+    {
+      "example_maya": "Ix-Mariiyaj, laʼaytiʼ u-naʼ-in-tzil-ooʼ",
+      "example_spa": "La María es la mamá de ellos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ix-Roosaj-ej, laʼaytiʼ aʼ naʼ-in-tzil ich-il-oo",
+      "example_spa": "La Rosa, ella es la madre entre ellos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tak in-tʼan et-el a-naʼ-in-tzil-eʼex",
+      "example_spa": "Quiero hablar con la mamá de ustedes",
+      "dialect": null
+    },
+    {
+      "example_maya": "in-naʼ-in-tzil",
+      "example_spa": "mi madre No se usa en discurso directo",
+      "dialect": null
+    }
+  ],
+  "uuid": "6cb42b84-c7d5-4433-98d3-9fe739358d1c"
+}

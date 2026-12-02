@@ -1,0 +1,19 @@
+{
+  "entryWord": "chaʼ (1c)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mascar chicle",
+  "definitionDialect": "Spanish",
+  "additional_text": "vact Forma única cfr ajchaʼ (1), ixchaʼ (1)",
+  "examples": [
+    {
+      "example_maya": "tan-u-chaʼ",
+      "example_spa": "está mascando chicle",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "be8d7acc-1948-4b05-bbc3-cafd3e2547c4"
+}

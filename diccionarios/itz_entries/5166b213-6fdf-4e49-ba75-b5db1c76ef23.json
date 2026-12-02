@@ -1,0 +1,29 @@
+{
+  "entryWord": "tʼäbʼaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "prendido",
+  "definitionDialect": "Spanish",
+  "additional_text": "part1",
+  "examples": [
+    {
+      "example_maya": "Aʼ kʼaakʼ-ej tʼäbʼ-aʼan ti luʼum-ej tan-u-chuj-ik",
+      "example_spa": "El fuego que está prendido en el suelo está quemándolo (19927/2339)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Αʼ kibʼ-ooʼ tʼäbʼ-aʼan-ej tan-u-bʼaakʼ-t-ik-ooʼ aʼ pastel-ej",
+      "example_spa": "Las candelas prendidas están circulando el pastel (19927/2340)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ chuukʼ-ej tʼäbʼ-aʼan",
+      "example_spa": "La brasa está prendida (19932/162)",
+      "dialect": null
+    }
+  ],
+  "uuid": "5166b213-6fdf-4e49-ba75-b5db1c76ef23"
+}

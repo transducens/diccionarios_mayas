@@ -1,0 +1,19 @@
+{
+  "entryWord": "kirichʼnak",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rechinando",
+  "definitionDialect": "general",
+  "additional_text": "part4 adj2",
+  "examples": [
+    {
+      "example_maya": "Kirichʼ-nak aʼ cheʼ-ej, tan u-päy-ik jaʼ",
+      "example_spa": "Está rechinando el árbol, está anunciando lluvia",
+      "dialect": null
+    }
+  ],
+  "uuid": "458373b9-984d-4cdd-a084-0e4e86d535f0"
+}

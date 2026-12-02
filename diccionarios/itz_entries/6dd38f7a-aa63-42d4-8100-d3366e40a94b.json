@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼaʼap (1d)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "apretado, ajustado",
+  "definitionDialect": "Spanish",
+  "additional_text": "adv",
+  "examples": [
+    {
+      "example_maya": "K-uy-ok-ol kaʼap uy-ok aʼkʼan=che-ej",
+      "example_spa": "Entra apretado, ajustado la pata del asiento",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "6dd38f7a-aa63-42d4-8100-d3366e40a94b"
+}

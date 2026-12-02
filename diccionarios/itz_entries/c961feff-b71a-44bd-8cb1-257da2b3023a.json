@@ -1,0 +1,19 @@
+{
+  "entryWord": "kuuch umuk",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "escondite, lugar de escondite",
+  "definitionDialect": "es",
+  "additional_text": "frnposd (n1b of n1b) rz MUK (2) cfr muk (2b)",
+  "examples": [
+    {
+      "example_maya": "Yan u-kuuch in-muk",
+      "example_spa": "Tengo mi escondite",
+      "dialect": null
+    }
+  ],
+  "uuid": "c961feff-b71a-44bd-8cb1-257da2b3023a"
+}

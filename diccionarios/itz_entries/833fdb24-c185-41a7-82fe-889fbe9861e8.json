@@ -1,0 +1,29 @@
+{
+  "entryWord": "janaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "comido",
+  "definitionDialect": "",
+  "additional_text": "part1 (19807/42) (19807/412) (19808/610b) rz JAN (2)",
+  "examples": [
+    {
+      "example_maya": "Jan-aan men aʼ bʼalum-ej",
+      "example_spa": "Está comido por el tigre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼkʼoch-een ich in-kol-ej uy-ich in-jaʼas-ej yaj jan-aʼan(-kil)",
+      "example_spa": "Cuando llegué en mi milpa, la fruta de mi plátano ya estaba comida",
+      "dialect": null
+    },
+    {
+      "example_maya": "Im-pakʼ-t-ik yaj jan-aʼan-ech",
+      "example_spa": "Espero que ya estes comido, hallás comido",
+      "dialect": null
+    }
+  ],
+  "uuid": "833fdb24-c185-41a7-82fe-889fbe9861e8"
+}

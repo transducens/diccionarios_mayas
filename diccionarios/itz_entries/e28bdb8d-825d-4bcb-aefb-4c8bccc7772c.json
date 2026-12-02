@@ -1,0 +1,19 @@
+{
+  "entryWord": "jojobʼ-tuul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "de cinco en cinco",
+  "definitionDialect": "es",
+  "additional_text": "cptnum (num[redup] & cln) (19932/ 252) rcs JOBʼ- (1), -TUUL (2)",
+  "examples": [
+    {
+      "example_maya": "Joʼ-jobʼ=tuul u-bel-00ʼ",
+      "example_spa": "De cinco en cinco van",
+      "dialect": null
+    }
+  ],
+  "uuid": "e28bdb8d-825d-4bcb-aefb-4c8bccc7772c"
+}

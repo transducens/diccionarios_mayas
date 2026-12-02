@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼoochtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cornearlo, cacharlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt Vocal larga en todas las formas cfr tul-koochtik",
+  "examples": [
+    {
+      "example_maya": "Kin-sä-bʼ-ij aʼwakax tan-u-kʼooch-t-ik aʼwinik-ej",
+      "example_spa": "Mataron el ganado que estaba corneando al hombre",
+      "dialect": null
+    }
+  ],
+  "uuid": "05b3b135-a577-4b5a-b810-6d5c90bd77a2"
+}

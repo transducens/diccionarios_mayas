@@ -1,0 +1,24 @@
+{
+  "entryWord": "luʼlutʼkij",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "temblando de frío, tembloroso",
+  "definitionDialect": "Spanish",
+  "additional_text": "adj2 rz LUUTʼ (1) cfr lutʼluutʼkij",
+  "examples": [
+    {
+      "example_maya": "aj-luʼ-lutʼ- kij winik",
+      "example_spa": "hombre tembloroso, friolento",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ paal-ej jach saak, luʼ-lutʼ-kij",
+      "example_spa": "El niño tiene mucho miedo, está tembloroso",
+      "dialect": null
+    }
+  ],
+  "uuid": "855f50a7-90c3-4bbd-8074-cf0d4161a610"
+}

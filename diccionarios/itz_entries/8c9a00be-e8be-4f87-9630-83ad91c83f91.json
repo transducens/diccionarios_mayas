@@ -1,0 +1,19 @@
+{
+  "entryWord": "lukʼal",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "quitado",
+  "definitionDialect": "Spanish",
+  "additional_text": "part3 rz LUKʼ (3)",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej ya lukʼ-al t-uy-otoch",
+      "example_spa": "El hombre ya está quitado de su casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "8c9a00be-e8be-4f87-9630-83ad91c83f91"
+}

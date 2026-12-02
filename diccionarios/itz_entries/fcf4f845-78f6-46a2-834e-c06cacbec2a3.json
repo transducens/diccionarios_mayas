@@ -1,0 +1,24 @@
+{
+  "entryWord": "waatzʼ (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "doblada, coyuntura de brazo o pierna",
+  "definitionDialect": "es",
+  "additional_text": "nva4 Vocal larga rz WÄTZʼ (1) cfr moʼok uwaatzʼ kʼabʼ",
+  "examples": [
+    {
+      "example_maya": "u-waatzʼ in-kʼab",
+      "example_spa": "la coyuntura de mi brazo",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-waatzʼ inw-ok",
+      "example_spa": "la coyuntura de mi pierna",
+      "dialect": null
+    }
+  ],
+  "uuid": "fcf4f845-78f6-46a2-834e-c06cacbec2a3"
+}

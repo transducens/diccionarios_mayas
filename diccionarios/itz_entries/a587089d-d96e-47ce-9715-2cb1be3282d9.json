@@ -1,0 +1,19 @@
+{
+  "entryWord": "joochʼpaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rasparse",
+  "definitionDialect": "Spanish",
+  "additional_text": "pas2",
+  "examples": [
+    {
+      "example_maya": "Tan-u-jo(o)chʼ-p-aJ-al aʼ jalej-ej",
+      "example_spa": "Están raspando el tepezquintle",
+      "dialect": null
+    }
+  ],
+  "uuid": "a587089d-d96e-47ce-9715-2cb1be3282d9"
+}

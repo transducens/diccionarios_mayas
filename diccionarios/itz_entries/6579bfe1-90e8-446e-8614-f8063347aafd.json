@@ -1,0 +1,19 @@
+{
+  "entryWord": "tinjunal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "yo solo",
+  "definitionDialect": "",
+  "additional_text": "nr (prep 1SGA-one-NOM) rz JUN (1) cfr -junal",
+  "examples": [
+    {
+      "example_maya": "In-tech t-a-pʼät-aj-en t-in-jun-al",
+      "example_spa": "Tú me dejaste solo",
+      "dialect": null
+    }
+  ],
+  "uuid": "6579bfe1-90e8-446e-8614-f8063347aafd"
+}

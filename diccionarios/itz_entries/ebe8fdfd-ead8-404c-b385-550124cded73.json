@@ -1,0 +1,29 @@
+{
+  "entryWord": "peeroj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pero",
+  "definitionDialect": "",
+  "additional_text": "conj peeroj > péro (op) La sílaba final puede alargarse paralingüísticamente",
+  "examples": [
+    {
+      "example_maya": "Pero yan a-mutzʼ-ik aw-ich",
+      "example_spa": "Pero tienes que cerrar tus ojos (199115134)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Peeroj aʼ-kaʼ jokʼ-ij-ej, ya maʼ sut-n-aj-ij uy-il-aʼ u-jol aʼ ʼak=tun-ej",
+      "example_spa": "Pero cuando salió ya no volvió a ver la puerta de la cueva (199115154-56)",
+      "dialect": null
+    },
+    {
+      "example_maya": "k-in-jokʼ-ol ti tzʼon peeroj chen aʼ kʼin ke Dʼiyos k-u-tzʼik ten aʼ bʼaʼal=cheʼ t-in bʼen-il-ej k-in-tzʼon-ik",
+      "example_spa": "salgo a tirar pero sólo el día que Dios me pone el animal en mi camino lo tiro I go out to shoot, but only on the day that God gives me the animal on my path do I shoot it (19911612-15)",
+      "dialect": null
+    }
+  ],
+  "uuid": "ebe8fdfd-ead8-404c-b385-550124cded73"
+}

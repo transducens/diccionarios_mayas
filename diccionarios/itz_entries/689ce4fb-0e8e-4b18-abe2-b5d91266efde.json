@@ -1,0 +1,19 @@
+{
+  "entryWord": "mitzʼbʼaj",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estirarse (párpados)",
+  "definitionDialect": "Spanish",
+  "additional_text": "vaf",
+  "examples": [
+    {
+      "example_maya": "Tan-u-mitzʼ-bʼaj uy-ich",
+      "example_spa": "Están estirándose sus párpados",
+      "dialect": null
+    }
+  ],
+  "uuid": "689ce4fb-0e8e-4b18-abe2-b5d91266efde"
+}

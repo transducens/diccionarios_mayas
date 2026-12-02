@@ -1,0 +1,19 @@
+{
+  "entryWord": "natʼäl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "apretarse",
+  "definitionDialect": "es",
+  "additional_text": "vi rz NÄTʼ (1)",
+  "examples": [
+    {
+      "example_maya": "kaʼ ti natʼ(-ij) u-kʼabʼ aʼ bʼalum-ej",
+      "example_spa": "y se apretó la mano del tigre (199112102)",
+      "dialect": "itza"
+    }
+  ],
+  "uuid": "56a4600a-f760-4992-ad16-3d934e421962"
+}

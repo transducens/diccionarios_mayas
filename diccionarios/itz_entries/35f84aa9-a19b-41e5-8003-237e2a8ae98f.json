@@ -1,0 +1,29 @@
+{
+  "entryWord": "miisaj (1a)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "misa",
+  "definitionDialect": "Spanish",
+  "additional_text": "nla",
+  "examples": [
+    {
+      "example_maya": "Yan pay=chiʼ, k-u-men-bʼ-el miisa(j), tulakal",
+      "example_spa": "Hay rezos, se hace misa, todo (199123136-38)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ paadʼrej k-u-tal las=ʼoocho(j) las=nweebʼe(j) u-bʼet-ej u-miisaj ʼaanimas kii(j) aʼ mak-ooʼ",
+      "example_spa": "El padre viene a las ocho o las nueve hacer la misa de ánimas, decían la gente (199123338-40)",
+      "dialect": null
+    },
+    {
+      "example_maya": "I ‘aasta(j) u-joʼm-ol u-men-bʼ-el aʼ miisa(j) laʼ mak-ooʼ k-u-man-äl, uy-utzʼ-in-t-ooʼ aʼ kalabʼeera(j) ʼaanimas yan t-aʼ meesaj-ej",
+      "example_spa": "Y hasta que terminan de hacer la misa, la gente pasan a besar la calavera de ánimas que está en la mesa (199123364-67)",
+      "dialect": null
+    }
+  ],
+  "uuid": "35f84aa9-a19b-41e5-8003-237e2a8ae98f"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "chuluʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "recolectado",
+  "definitionDialect": "es",
+  "additional_text": "adjlg rz CHUL (1) cfr ajchuluʼ, ajchuluʼ jaʼ",
+  "examples": [
+    {
+      "example_maya": "Tal-es ten aʼ jaʼ chuluʼ-ej",
+      "example_spa": "Tráeme el agua recolectada, agua de lluvia",
+      "dialect": null
+    }
+  ],
+  "uuid": "db7b55d6-4181-4451-9cb2-ab41e7ad2016"
+}

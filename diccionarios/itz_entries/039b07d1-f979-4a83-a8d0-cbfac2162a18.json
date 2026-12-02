@@ -1,0 +1,29 @@
+{
+  "entryWord": "-waal (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "palma",
+  "definitionDialect": "es",
+  "additional_text": "cln (19932/ 257) (19932/257)",
+  "examples": [
+    {
+      "example_maya": "Jun=waal u-leʼ kookoj",
+      "example_spa": "Una palma de coco",
+      "dialect": null
+    },
+    {
+      "example_maya": "jun-waal xaʼan",
+      "example_spa": "una palma de guano",
+      "dialect": null
+    },
+    {
+      "example_maya": "jun=waal miis",
+      "example_spa": "una palma, hoja de escoba",
+      "dialect": null
+    }
+  ],
+  "uuid": "039b07d1-f979-4a83-a8d0-cbfac2162a18"
+}

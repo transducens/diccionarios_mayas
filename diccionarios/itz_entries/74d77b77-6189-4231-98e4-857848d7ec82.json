@@ -1,0 +1,34 @@
+{
+  "entryWord": "chan-bʼel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "despacio",
+  "definitionDialect": "",
+  "additional_text": "cptadv (A & I) (199124352) (1992279-81) (19932/1632) rz CHAN (1) var cham-bʼel cfr chan-chan-bʼel, chin-chan-bʼel",
+  "examples": [
+    {
+      "example_maya": "Jach chan=bʼel a-meyaj",
+      "example_spa": "Trabajas muy despacio",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼloʼ chan=bʼel tan-u-chʼiJ-il tzʼe-tzʼe-tak",
+      "example_spa": "Bueno, despacio, está creciendo poco a poco",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chan=bʼel pero, tan-a-bʼel, ya natzʼ-ech",
+      "example_spa": "Es despacio pero estás yendo, ya estás cerca",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-chan=bʼel=meyaj",
+      "example_spa": "Está trabajando despacio",
+      "dialect": null
+    }
+  ],
+  "uuid": "74d77b77-6189-4231-98e4-857848d7ec82"
+}

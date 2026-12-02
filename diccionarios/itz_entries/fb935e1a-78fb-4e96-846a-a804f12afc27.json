@@ -1,0 +1,39 @@
+{
+  "entryWord": "chital",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "acostarse",
+  "definitionDialect": "es",
+  "additional_text": "vp (199110109) (199117124-25) chil-tal > chital (op) rz CHIL (1) cfr chiltal",
+  "examples": [
+    {
+      "example_maya": "Chi(l)-l-aj-ij tzel-aʼan",
+      "example_spa": "Se acostó de lado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chi(l)-l-aj-ij kabʼ-al",
+      "example_spa": "Se acostó abajo",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kʼaʼt-ij chi-tal",
+      "example_spa": "Me quiero acostar",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼ bʼin-een ti chi-tal t-in-kʼaan",
+      "example_spa": "y fui a acostarme en mi hamaca",
+      "dialect": null
+    },
+    {
+      "example_maya": "käl-aʼan, k-uy-ubʼ-ik u-bʼaj, kaʼ chi(l)-l-aj-ij",
+      "example_spa": "bola se sentía, y se acostó",
+      "dialect": null
+    }
+  ],
+  "uuid": "fb935e1a-78fb-4e96-846a-a804f12afc27"
+}

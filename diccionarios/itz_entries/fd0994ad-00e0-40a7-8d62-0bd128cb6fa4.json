@@ -1,0 +1,29 @@
+{
+  "entryWord": "retraatoj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "foto, retrato",
+  "definitionDialect": "Español",
+  "additional_text": "(1a) n1a",
+  "examples": [
+    {
+      "example_maya": "u-ta-kʼin u-ʼantiʼoojos u-kaamaraj tuʼux k-u-jokʼ-s-ik, retraatoj teʼ laj=tzʼäp-aʼan y-alam u-kʼaan-iʼij",
+      "example_spa": "su dinero, su antiojos, su cámara donde saca fotos, alli todo está amontonado abajo de su hamaca (19921166-170)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ retraatoj-ej lech-aʼan näkʼ aʼ päkʼ-ej",
+      "example_spa": "El retrato está colgado en la pared (19927/2239)",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-aʼ tiimbʼrej-ej yan u-retraatoj jun=tuul ix-chʼup",
+      "example_spa": "En el timbre está un retrato de una mujer (19927/236)",
+      "dialect": null
+    }
+  ],
+  "uuid": "fd0994ad-00e0-40a7-8d62-0bd128cb6fa4"
+}

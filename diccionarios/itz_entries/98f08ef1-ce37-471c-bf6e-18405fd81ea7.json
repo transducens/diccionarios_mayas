@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼiyuudʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "viuda",
+  "definitionDialect": "Español",
+  "additional_text": "(1a) n2ciia cfr ixbʼiyuudʼaj (a)",
+  "examples": [
+    {
+      "example_maya": "Pʼat-ij (ix-)bʼiyuudaj ix-chʼup-ej",
+      "example_spa": "Quedó viuda la mujer",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ix-chʼup-ej (ix-)bʼiyuudʼaj",
+      "example_spa": "La mujer es una viuda",
+      "dialect": null
+    }
+  ],
+  "uuid": "98f08ef1-ce37-471c-bf6e-18405fd81ea7"
+}

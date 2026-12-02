@@ -1,0 +1,24 @@
+{
+  "entryWord": "jekkʼaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rajarse, abrirse (de golpe)",
+  "definitionDialect": "",
+  "additional_text": "vi (celer) cfr jekʼel",
+  "examples": [
+    {
+      "example_maya": "Aʼ ʼokom-ej tan-u-jekʼ-k-aJ-al",
+      "example_spa": "El horcón está partiéndose, rajándose (19926/1127)",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-okom-ej laj jekʼ-kʼ-aj-ij",
+      "example_spa": "Mi horcón todo se partió (19926/1131)",
+      "dialect": null
+    }
+  ],
+  "uuid": "c75ed9cd-f6a2-4b53-86eb-ba914b3d3ada"
+}

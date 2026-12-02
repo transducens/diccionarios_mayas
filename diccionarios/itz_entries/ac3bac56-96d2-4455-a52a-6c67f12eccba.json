@@ -1,0 +1,19 @@
+{
+  "entryWord": "nokkintik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "embrocarse",
+  "definitionDialect": "es",
+  "additional_text": "vr",
+  "examples": [
+    {
+      "example_maya": "Aʼ chem-ej tan-u-nok-kin-t-ik u-bʼaj",
+      "example_spa": "La canoa está embrocándose",
+      "dialect": null
+    }
+  ],
+  "uuid": "ac3bac56-96d2-4455-a52a-6c67f12eccba"
+}

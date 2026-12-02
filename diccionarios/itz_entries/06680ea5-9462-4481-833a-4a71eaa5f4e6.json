@@ -1,0 +1,29 @@
+{
+  "entryWord": "noj-xibʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "noj-xiibʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "anciano, señor (con respeto)",
+  "definitionDialect": "es",
+  "additional_text": "cptnadj (adj & nadj) (19932/433) noj=xibʼ > nojxiibʼ (op) Fórmula de salutación de antes Tono alto sobre noj=xíibʼ y táataj cfr ajnoj-xibʼ",
+  "examples": [
+    {
+      "example_maya": "A: Bʼaʼax k-a-bʼet-ik noj=xi(i)bʼ? Bʼix a-bʼel?",
+      "example_spa": "A: ¿Qué hace usted señor? Cómo está usted?",
+      "dialect": null
+    },
+    {
+      "example_maya": "B: Waʼyeʼ yan-en-ej taat(aj)",
+      "example_spa": "B: Aquí estoy papá (nombre de cariño)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tuʼux a-bʼel noj=xibʼ?",
+      "example_spa": "¿A dónde vas señor?",
+      "dialect": null
+    }
+  ],
+  "uuid": "06680ea5-9462-4481-833a-4a71eaa5f4e6"
+}

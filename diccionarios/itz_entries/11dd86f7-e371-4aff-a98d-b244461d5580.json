@@ -1,0 +1,19 @@
+{
+  "entryWord": "paay (4b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "prestar (dinero), recibir préstamo, pedir préstamo",
+  "definitionDialect": "Español",
+  "additional_text": "vact Es ambiguo si está dando o recibiendo préstamo Para evitar dudas sobre quien está pidiendo o recibiendo, puede usar las frases tzʼik paay, ʼdar prestamoʼ, y kʼatik paay, ʼpedir prestamoʼ cfr Ajpaay (2), ixpaay; ajpaay-chiʼ, kʼatik paay, paay-chiʼ, tzʼik paay",
+  "examples": [
+    {
+      "example_maya": "Tan-u-paay",
+      "example_spa": "Está prestando, está recibiendo préstamo, está pidiendo préstamo",
+      "dialect": null
+    }
+  ],
+  "uuid": "11dd86f7-e371-4aff-a98d-b244461d5580"
+}

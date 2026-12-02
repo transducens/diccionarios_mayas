@@ -1,0 +1,19 @@
+{
+  "entryWord": "tatintzil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "padre (de un grupo)",
+  "definitionDialect": "",
+  "additional_text": "n7a (posd) (19932/419) Requiere poseedor plural rz TAT (1) cfr tat (1a)",
+  "examples": [
+    {
+      "example_maya": "Aʼ-loʼ u-tat-in-tzil-ooʼ",
+      "example_spa": "Ese es el padre de ellos",
+      "dialect": null
+    }
+  ],
+  "uuid": "1bc81e4a-4433-485f-ac97-9e0b17886145"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "lochkʼaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "doblarse (de golpe)",
+  "definitionDialect": "",
+  "additional_text": "vi (celer) (19926/1118) (19927/2643) cfr lochbʼaj, lochol, lochtal",
+  "examples": [
+    {
+      "example_maya": "Tan-u-loch-kʼ-aJ-al aʼ cheʼ-ej",
+      "example_spa": "Está doblándose el palo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ cheʼ-ej et-el u-ʼal-il uy-ich-ej tan-u-loch-kʼ-aJ-al",
+      "example_spa": "El palo con el peso de sus frutas se está doblando",
+      "dialect": null
+    }
+  ],
+  "uuid": "1754bebd-e5cc-4816-9e32-26dedda61b25"
+}

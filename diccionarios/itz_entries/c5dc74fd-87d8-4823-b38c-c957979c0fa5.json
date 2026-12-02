@@ -1,0 +1,29 @@
+{
+  "entryWord": "kabejij",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "antier",
+  "definitionDialect": "es",
+  "additional_text": "adv (199171) (199124170) (19807/186) cfr jolejij, oxejij",
+  "examples": [
+    {
+      "example_maya": "Kabej-ij kim-ij in-pekʼ",
+      "example_spa": "Antier murió mi perro",
+      "dialect": "itz"
+    },
+    {
+      "example_maya": "Jolej-ij, kabej-ij t-im-ben-s-aj",
+      "example_spa": "Ayer, antier, los llevé",
+      "dialect": "itz"
+    },
+    {
+      "example_maya": "Kabej-ij jok-een t-aʼ meyaj-ej",
+      "example_spa": "Antier salí del trabajo",
+      "dialect": "itz"
+    }
+  ],
+  "uuid": "c5dc74fd-87d8-4823-b38c-c957979c0fa5"
+}

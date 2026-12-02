@@ -1,0 +1,24 @@
+{
+  "entryWord": "paay",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "préstamo (de dinero o comída básica)",
+  "definitionDialect": "",
+  "additional_text": "(4a) nval cfr mäjan (1a); kʼatik paay, tzʼik paay",
+  "examples": [
+    {
+      "example_maya": "Tan-u-kʼat-ik paay",
+      "example_spa": "Está pidiendo prestamo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-tzʼik paay",
+      "example_spa": "Está dando prestamo",
+      "dialect": null
+    }
+  ],
+  "uuid": "2dcad292-72ff-404f-87f9-18aa4b4fc10f"
+}

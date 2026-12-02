@@ -1,0 +1,19 @@
+{
+  "entryWord": "tajsik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rajarlo",
+  "definitionDialect": "general",
+  "additional_text": "vtr cfr tajkʼesik sins bʼujik, jetik, paʼik, tejik",
+  "examples": [
+    {
+      "example_maya": "Aʼ win-ik tan-u-taj-s-ik aʼ cheʼ-ej",
+      "example_spa": "El hombre está rajando el palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "347b62b8-4c64-4407-8692-e419c732712b"
+}

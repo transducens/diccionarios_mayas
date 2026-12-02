@@ -1,0 +1,24 @@
+{
+  "entryWord": "tojlik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "expulsarlo, echarlo, arrearlo",
+  "definitionDialect": "",
+  "additional_text": "vt3 ʼvr rz TOJ (2)",
+  "examples": [
+    {
+      "example_maya": "T-u-toj-l-aj t-aʼ meyaj-ej",
+      "example_spa": "Lo expulsó del trabajo",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-kaʼaj u-toj-l-ej aʼ kʼekʼen-ej",
+      "example_spa": "va a arrear el cerdo",
+      "dialect": null
+    }
+  ],
+  "uuid": "72959726-47be-48c3-8d38-295eb1e7a163"
+}

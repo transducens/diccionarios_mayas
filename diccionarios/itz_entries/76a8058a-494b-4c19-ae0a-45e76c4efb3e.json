@@ -1,0 +1,19 @@
+{
+  "entryWord": "kinsäj-pekʼnajaʼan",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ha sido matador de perros, ha matado perros",
+  "definitionDialect": "general",
+  "additional_text": "part1b (19807/2430) rcs KIM (1), PEKʼ (1) cfr kinsaj (a), kinsajnajaʼan; kinsäj-pekʼ",
+  "examples": [
+    {
+      "example_maya": "K-im-pakʼ-t-ik maʼkin-s-äj=pek-n-aj-aʼan-ech",
+      "example_spa": "Espero que no hayas sido matador de perros",
+      "dialect": null
+    }
+  ],
+  "uuid": "76a8058a-494b-4c19-ae0a-45e76c4efb3e"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "kaʼ-pʼeel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "dos (inanimado), par (inanimado)",
+  "definitionDialect": "",
+  "additional_text": "cptnum (num & cln) (19932/449) rz KA- (2)",
+  "examples": [
+    {
+      "example_maya": "Tal-es ten t-u-kaʼ=pʼeel-il aʼ cheʼ-ej",
+      "example_spa": "Tráeme los dos palos juntos",
+      "dialect": null
+    }
+  ],
+  "uuid": "11cdbe1a-9f58-4843-ae4c-3a588e7c10c4"
+}

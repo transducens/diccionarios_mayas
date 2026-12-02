@@ -1,0 +1,19 @@
+{
+  "entryWord": "ixoʼomtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "desgranarlo (maíz)",
+  "definitionDialect": "general",
+  "additional_text": "vt (19932/929)",
+  "examples": [
+    {
+      "example_maya": "Tan-uy-ixoʼom-t-ik ixiʼïm",
+      "example_spa": "Está desgranando maíz",
+      "dialect": null
+    }
+  ],
+  "uuid": "fac2e1d8-9730-473a-a3a5-9cbb530fc7e3"
+}

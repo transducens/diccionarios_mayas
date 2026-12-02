@@ -1,0 +1,19 @@
+{
+  "entryWord": "tʼoxil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "repartimiento",
+  "definitionDialect": "es",
+  "additional_text": "ger (19927/2853)",
+  "examples": [
+    {
+      "example_maya": "Tan u-tʼox-il aʼ bʼäkʼ-ej",
+      "example_spa": "Están en el repartimiento de la carne",
+      "dialect": null
+    }
+  ],
+  "uuid": "d6f36b4a-2934-4a44-9f33-19765436ee31"
+}

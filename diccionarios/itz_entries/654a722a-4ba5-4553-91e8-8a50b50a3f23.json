@@ -1,0 +1,34 @@
+{
+  "entryWord": "xen",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "juete!",
+  "definitionDialect": "Spanish",
+  "additional_text": "vi (EIIMP) (199113112-113) (197912/535a) (197912/614a) (19927/135) Irregular Bʼel en estatus incompletivo, bʼin en estatus completivo, xiʼik en estatus dependiente, koʼox en hortativo cfr bʼel (1c), bʼin (2a), koʼox, xiʼik",
+  "examples": [
+    {
+      "example_maya": "Ay sukuʼun-ej bʼa-jeʼ-laʼ-ej xen!",
+      "example_spa": "¡Ay hermano, ahora andáte!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Xen tak teʼ-loʼ!",
+      "example_spa": "¡Andá hasta allá!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Xen teʼ-loj!",
+      "example_spa": "¡Anda allá!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Xen y-okʼ aj-xäman!",
+      "example_spa": "¡Andáte sobre el norte! Walk north!",
+      "dialect": null
+    }
+  ],
+  "uuid": "654a722a-4ba5-4553-91e8-8a50b50a3f23"
+}

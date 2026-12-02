@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼuutʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rellenarlo",
+  "definitionDialect": "Español",
+  "additional_text": "vt Vocal larga en todas las formas",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej tan-u-bʼuutʼ-t-ik ich uy-otoch",
+      "example_spa": "El hombre está rellenando (el suelo) dentro de su casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "0ca3f039-72cd-479b-b53e-dc11d156cee9"
+}

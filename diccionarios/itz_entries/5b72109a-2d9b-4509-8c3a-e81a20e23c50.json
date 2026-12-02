@@ -1,0 +1,29 @@
+{
+  "entryWord": "jolik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ahoyarlo, hacerle hoyo, excavarlo, perforarlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr (19932/264d) rz JOL (2) cfr jolkintik, jolkʼesik",
+  "examples": [
+    {
+      "example_maya": "Jol-oʼ aʼ luʼum-ej!",
+      "example_spa": "¡Haga hoyo en la tierra!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-in-jol-ik aʼ luʼum-ej",
+      "example_spa": "Estoy haciendo hoyo en la tierra",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-taj aʼ jaʼ-ej tan-u-jol-ik aʼ tun-ich-ej",
+      "example_spa": "La gota de agua está haciendo hoyo en la piedra",
+      "dialect": null
+    }
+  ],
+  "uuid": "5b72109a-2d9b-4509-8c3a-e81a20e23c50"
+}

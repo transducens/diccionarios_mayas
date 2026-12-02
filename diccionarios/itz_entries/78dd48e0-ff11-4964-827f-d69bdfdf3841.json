@@ -1,0 +1,19 @@
+{
+  "entryWord": "ʼErnan",
+  "entryWordDialect": "1a",
+  "altEntryWord": "ʼERNAN",
+  "altEntryWordDialect": "1",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hernán",
+  "definitionDialect": "",
+  "additional_text": "N (Esp Hernán) np (199233-4)",
+  "examples": [
+    {
+      "example_maya": "aʼ-kaʼ tal-ij aj-ʼErnan Kortes t-aʼ luʼum-ooʼ jeʼ-laʼ-ooʼ-ej",
+      "example_spa": "cuando vino Hernán Cortés a estas tierras",
+      "dialect": null
+    }
+  ],
+  "uuid": "78dd48e0-ff11-4964-827f-d69bdfdf3841"
+}

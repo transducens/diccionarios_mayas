@@ -1,0 +1,24 @@
+{
+  "entryWord": "tupʼirich-niʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "a la mera punta, en la mera punta",
+  "definitionDialect": "Español",
+  "additional_text": "prep, nr (prep-3A-cptn1b) rz PʼIRICH (1) cfr pʼirich-niʼ",
+  "examples": [
+    {
+      "example_maya": "Nakʼ-en tak t-u-pʼirich=niʼ aʼ cheʼ-ej aw-em-es aʼ kʼuʼ-ej",
+      "example_spa": "Sube a la mera punta del palo para bajar el nido",
+      "dialect": null
+    },
+    {
+      "example_maya": "t-u-pʼirich=niʼ aʼ witz-ej",
+      "example_spa": "a la mera punta del cerro",
+      "dialect": null
+    }
+  ],
+  "uuid": "cfc6fb11-a8c4-4595-b1eb-f804c93faa1e"
+}

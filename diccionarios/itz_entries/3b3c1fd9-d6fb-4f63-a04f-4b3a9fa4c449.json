@@ -1,0 +1,39 @@
+{
+  "entryWord": "jelaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "esta, este, esto, aquí está, demostrativo",
+  "definitionDialect": "",
+  "additional_text": "adj rcs JEʼ (1), -LAʼ (1) cfr jelaʼ",
+  "examples": [
+    {
+      "example_maya": "T-inw-il-aj aʼ winik t-u-kin-s-aj aʼ keej jeʼ-laj",
+      "example_spa": "Vi el hombre que mató el venado este (19805/3024)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ kaj jeʼ-laj in-kaJ-al",
+      "example_spa": "La ciudad, este es mi pueblo (19932/29)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jeʼ-laʼ aw-otoch-ej",
+      "example_spa": "Aquí está tu casa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Meyaj-n-aj-een tulakal aʼkin jeʼ-laj",
+      "example_spa": "Trabajé todo este día (19932/438)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ ixiim je-laj tan-u-xoj-tal, u-kʼat-i(j) kon-bʼ-il",
+      "example_spa": "Este maíz se está picando, se necesita venderlo (19932/816)",
+      "dialect": null
+    }
+  ],
+  "uuid": "3b3c1fd9-d6fb-4f63-a04f-4b3a9fa4c449"
+}

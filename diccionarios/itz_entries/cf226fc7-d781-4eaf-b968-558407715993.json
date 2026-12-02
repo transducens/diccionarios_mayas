@@ -1,0 +1,24 @@
+{
+  "entryWord": "saaktik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "reflejarlo",
+  "definitionDialect": "es",
+  "additional_text": "vt Vocal puede acortarse en todas formas rz SAAK (1) cfr tzʼik usaak",
+  "examples": [
+    {
+      "example_maya": "Ix-chʼup-ej tan-u-sa(a)k-t-ik uy-ich",
+      "example_spa": "La mujer se está reflejando, espejeando",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-sa(a)k-t-ik u-jeʼ",
+      "example_spa": "Está reflejando sus huevos",
+      "dialect": null
+    }
+  ],
+  "uuid": "cf226fc7-d781-4eaf-b968-558407715993"
+}

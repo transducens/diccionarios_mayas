@@ -1,0 +1,24 @@
+{
+  "entryWord": "-puul (c)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tirada",
+  "definitionDialect": "Español",
+  "additional_text": "cln rz PUL (1) var -pul (1c) cfr -puul ʼok",
+  "examples": [
+    {
+      "example_maya": "kaʼ=pu(u)l lox",
+      "example_spa": "dos bofetadas (197912/ 316c)",
+      "dialect": null
+    },
+    {
+      "example_maya": "ox=pʼuul pʼis",
+      "example_spa": "tres medidas (de varas o cuerdas)",
+      "dialect": null
+    }
+  ],
+  "uuid": "e6df1569-baff-4e73-bf8c-766ea509f36d"
+}

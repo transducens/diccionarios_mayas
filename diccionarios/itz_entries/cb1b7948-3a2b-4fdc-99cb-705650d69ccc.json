@@ -1,0 +1,29 @@
+{
+  "entryWord": "-en",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estatus intransitivo imperativo",
+  "definitionDialect": "",
+  "additional_text": "(2) IMPER (EIIMP) (19932/211) (19932/975)",
+  "examples": [
+    {
+      "example_maya": "Likʼ-en ya chun=kʼin",
+      "example_spa": "Levántate ya es de día",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼik-i(j) xik-ech ti jaʼ",
+      "example_spa": "Puedes irte al agua",
+      "dialect": null
+    },
+    {
+      "example_maya": "Näk-l-en kabʼ-al",
+      "example_spa": "Siéntate abajo",
+      "dialect": null
+    }
+  ],
+  "uuid": "cb1b7948-3a2b-4fdc-99cb-705650d69ccc"
+}

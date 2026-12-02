@@ -1,0 +1,29 @@
+{
+  "entryWord": "laylik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "todavía",
+  "definitionDialect": "",
+  "additional_text": "adv (197911/3146c) (19932/1013) (19932/2141) rz LAʼAYLIK (1) cfr laʼaylik (1a)",
+  "examples": [
+    {
+      "example_maya": "Laylik tun-kom-b-ol bʼäkʼ-e(j)",
+      "example_spa": "Todavía están vendiendo carne",
+      "dialect": null
+    },
+    {
+      "example_maya": "Laylik tan-u jan-al",
+      "example_spa": "Todavía está comiendo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Laylik käj-aʼan-en-iʼij",
+      "example_spa": "Todavía vivo allí",
+      "dialect": null
+    }
+  ],
+  "uuid": "51b2f220-bdc7-4692-b912-7a1dd92f0a46"
+}

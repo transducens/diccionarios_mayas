@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼopaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hundido",
+  "definitionDialect": "es",
+  "additional_text": "part1 (19927/2292)",
+  "examples": [
+    {
+      "example_maya": "Aʼ laapis-ej tzʼop-aʼan u-niʼ ich jum=pʼe mansaanaj",
+      "example_spa": "El lápiz está sembrado la punta en una manzana",
+      "dialect": null
+    }
+  ],
+  "uuid": "4e9a83e1-8d44-4a5f-bed9-9d401d398182"
+}

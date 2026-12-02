@@ -1,0 +1,24 @@
+{
+  "entryWord": "chiʼ jaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "orilla del lago",
+  "definitionDialect": "es",
+  "additional_text": "frnposd (n1b of n1) rcs CHIʼ (1), JAʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Bʼin-een t-u-chiʼ jaʼ",
+      "example_spa": "Fui a la orilla del lago",
+      "dialect": null
+    },
+    {
+      "example_maya": "Natzʼ chiʼ aʼ jaʼ-ej t-u-käx-t-aj-ooʼ, jum=pʼe noj tun-ich-il tokʼ",
+      "example_spa": "Cerca de la orilla de lago encontraron una gran piedra de pedernal (1992367-68)",
+      "dialect": null
+    }
+  ],
+  "uuid": "f00652ef-46c7-4787-a532-5f41ec1b8d0d"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "loot (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "par, par pegado",
+  "definitionDialect": "",
+  "additional_text": "nva4, n1 rz LOT (1) cfr lot (1b), lootil",
+  "examples": [
+    {
+      "example_maya": "Uy-al aʼ wakax-ej yan-aj-ij loot",
+      "example_spa": "De la cría de la vaca nacieron un par (pegado)",
+      "dialect": null
+    }
+  ],
+  "uuid": "b5e5c048-1beb-426a-9af9-d0c574a3cadd"
+}

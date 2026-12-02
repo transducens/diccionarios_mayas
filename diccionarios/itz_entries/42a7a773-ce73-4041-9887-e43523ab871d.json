@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼaʼamkuntik",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": "kaʼamkuntik",
+  "altEntryWordDialect": "Itzaʼ",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "arreciarlo, hacerlo más sonoro",
+  "definitionDialect": "Spanish",
+  "additional_text": "caus2",
+  "examples": [
+    {
+      "example_maya": "Tan-u-kʼaʼam-kun-t-ik u-jum u-pax",
+      "example_spa": "Está haciéndola que sea más sonora",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "42a7a773-ce73-4041-9887-e43523ab871d"
+}

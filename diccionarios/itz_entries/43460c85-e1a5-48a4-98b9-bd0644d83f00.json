@@ -1,0 +1,24 @@
+{
+  "entryWord": "kʼubʼeenbʼel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "recomendarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "pas1 (199115166-67) (1991199-10)",
+  "examples": [
+    {
+      "example_maya": "kʼubʼ-(e)en-bʼ-ij tiïj men aʼ chämach-ej, ke maʼ u-bʼel u-tzik-bʼal-t-ej mix=bʼaʼal",
+      "example_spa": "le fue recomendado por el viejito que no vaya a contar nada",
+      "dialect": null
+    },
+    {
+      "example_maya": "yan u-men-t-ik-ooʼtulakal aʼ bʼaʼax k-u-kʼub-(e)en-bʼ-el-ooʼ tiij",
+      "example_spa": "tienen que hacer todas las cosas que les recomendaban a ellos",
+      "dialect": null
+    }
+  ],
+  "uuid": "43460c85-e1a5-48a4-98b9-bd0644d83f00"
+}

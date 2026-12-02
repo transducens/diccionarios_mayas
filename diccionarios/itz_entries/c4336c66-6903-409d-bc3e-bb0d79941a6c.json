@@ -1,0 +1,19 @@
+{
+  "entryWord": "luultik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "babearlo",
+  "definitionDialect": "",
+  "additional_text": "vt Vocal larga en todas las formas",
+  "examples": [
+    {
+      "example_maya": "Aʼ pekʼ-ej tan-u-luul-t-ik u-janal",
+      "example_spa": "El perro está babeando su comida",
+      "dialect": null
+    }
+  ],
+  "uuid": "c4336c66-6903-409d-bc3e-bb0d79941a6c"
+}

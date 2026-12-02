@@ -1,0 +1,34 @@
+{
+  "entryWord": "ich",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "fruta",
+  "definitionDialect": "es",
+  "additional_text": "(1c) nla cfr ajʼich-cheʼ, ich cheʼ, ixsus-ʼich, jantik uyich cheʼ, kʼaʼ uyich cheʼ, sus-ʼich, tzʼik uyich, xetʼel ich",
+  "examples": [
+    {
+      "example_maya": "uy-ich abʼäl",
+      "example_spa": "fruta de jocote",
+      "dialect": null
+    },
+    {
+      "example_maya": "I mentäk-e(j) yan u-kän-än-t-ik mak, t-u-men laʼaytiʼ uy-ich, tulakal aʼ meyaj t-u-bʼet-aj aʼ mak-ej",
+      "example_spa": "Y por eso uno tiene que cuidarlo, porque ese es el fruto de todo el trabajo que hizo la persona (199120154-56)",
+      "dialect": null
+    },
+    {
+      "example_maya": "tulakal aʼ cheʼ-ooʼ k-u-tzʼik-ooʼ ich-ej",
+      "example_spa": "todos los árboles que dan fruta (19912121)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Et-el uy-ich-ej laʼaytiʼ k-u-bʼet-ik-ooʼ t-u-posiiyoj-il",
+      "example_spa": "Con su fruta, ellas hacen su pocillo (199123107-08)",
+      "dialect": null
+    }
+  ],
+  "uuid": "93287d38-6344-408c-9b18-799cda9bc3ec"
+}

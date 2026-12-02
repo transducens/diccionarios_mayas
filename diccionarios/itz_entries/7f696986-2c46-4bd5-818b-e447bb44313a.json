@@ -1,0 +1,19 @@
+{
+  "entryWord": "lopik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "encorvarlo, encogerlo, doblarlo (tabla), acuchararlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr cfr lopkʼesik",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik k-u-bʼet-ik u-gitaaraj-ej, maʼ pat-al u-lop-ik aʼ cheʼ-ej",
+      "example_spa": "El hombre que hace su guitarra no puede doblar la madera",
+      "dialect": null
+    }
+  ],
+  "uuid": "7f696986-2c46-4bd5-818b-e447bb44313a"
+}

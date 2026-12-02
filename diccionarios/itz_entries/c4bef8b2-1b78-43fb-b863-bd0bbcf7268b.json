@@ -1,0 +1,19 @@
+{
+  "entryWord": "xaʼay-cheʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "horquetearlo",
+  "definitionDialect": "es",
+  "additional_text": "cptvt (vact & n1) rz CHEʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-xaʼay=cheʼ-t-ik uy-otoch",
+      "example_spa": "Está horqueteando su casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "c4bef8b2-1b78-43fb-b863-bd0bbcf7268b"
+}

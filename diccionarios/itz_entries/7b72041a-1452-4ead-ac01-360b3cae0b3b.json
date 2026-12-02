@@ -1,0 +1,19 @@
+{
+  "entryWord": "fin",
+  "entryWordDialect": null,
+  "altEntryWord": "FIN",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "fin de vida",
+  "definitionDialect": "Spanish",
+  "additional_text": "N (Esp fin) cfr finil nlb cfr finil sins tzʼok (1a), xul (1b)",
+  "examples": [
+    {
+      "example_maya": "Kʼoch-ij u-fin aʼ winik-ej",
+      "example_spa": "El fin del hombre llegó",
+      "dialect": null
+    }
+  ],
+  "uuid": "7b72041a-1452-4ead-ac01-360b3cae0b3b"
+}

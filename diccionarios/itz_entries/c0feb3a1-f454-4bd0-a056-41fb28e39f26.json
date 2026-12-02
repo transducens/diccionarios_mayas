@@ -1,0 +1,19 @@
+{
+  "entryWord": "aa",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ah (exclamación de entendimiento)",
+  "definitionDialect": "",
+  "additional_text": "(1a) excl (199124318)",
+  "examples": [
+    {
+      "example_maya": "Aa ya kaʼ=tuul bʼaʼal=cheʼ yan-u-jan-al",
+      "example_spa": "Ah, ya dos animales tienen que comer",
+      "dialect": null
+    }
+  ],
+  "uuid": "c0feb3a1-f454-4bd0-a056-41fb28e39f26"
+}

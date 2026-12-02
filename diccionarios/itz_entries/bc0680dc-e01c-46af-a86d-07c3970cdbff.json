@@ -1,0 +1,29 @@
+{
+  "entryWord": "i",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "y, pero",
+  "definitionDialect": "es",
+  "additional_text": "(2) conj ij > i (op) rz IJ (1) cfr ij (1a), ii",
+  "examples": [
+    {
+      "example_maya": "Bʼin-een ti tzʼon et-e(l) akʼäʼ i maʼ t-inw-il-aj mix=bʼaʼal Men-t-äk-ej maʼan bʼäkʼ in-jan-t-ej",
+      "example_spa": "Fui a tirar por la noche pero no vi nada Por eso, no tengo carne para comer",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ kibʼ-ej waʼan i kʼäx-aʼan chun-uk",
+      "example_spa": "La candela está parada y tiene un amarre en medio (19927/2244)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jun=tuul paal waʼan äk=taan tiʼij jum=pʼe kʼan=cheʼ i u-laakʼ paal tʼuch-aʼan pach aʼ kʼan=che-ej",
+      "example_spa": "Un niño está parado en frente de un asiento y el otro niño está asustaso detrás del asiento (19927/2353)",
+      "dialect": null
+    }
+  ],
+  "uuid": "bc0680dc-e01c-46af-a86d-07c3970cdbff"
+}

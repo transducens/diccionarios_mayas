@@ -1,0 +1,19 @@
+{
+  "entryWord": "näyik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cantearlo, ladearlo",
+  "definitionDialect": "general",
+  "additional_text": "vtr cfr näykuntik, naykʼesik, naysik",
+  "examples": [
+    {
+      "example_maya": "Maʼ a-nakʼ-äl t-im-päkʼ-aal-ej t-u-men tan-a-näy-ik et a-ʼal-il",
+      "example_spa": "No te subas a mi siembra porque lo estás canteando con tu peso",
+      "dialect": null
+    }
+  ],
+  "uuid": "74ac0ace-9829-4e02-938e-3a9082c764ce"
+}

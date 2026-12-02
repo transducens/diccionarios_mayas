@@ -1,0 +1,44 @@
+{
+  "entryWord": "käy (1a)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pez, pescado",
+  "definitionDialect": "Español",
+  "additional_text": "nla (1992125) (19799/115c) (197912/418) (19804/638) Todos los pescados son comestibles menos ajsiliʼ cfr ajboox, ajbuʼul, ajluʼ, blaankoj, ixchilam, jolootej, saabaloj; ajjanäl-käy chʼel, ajkän-käy, ajkinsäj-käy akʼ, ajmejen käy, ajpul-taʼ, ajwech-käy, ajxibal käy, ajyaʼax käy, ajʼal-käy, akıl käy, bʼaʼayil käy, janäl-käy chʼel, jeʼ käy, joochʼ-käy, kän-käy, mejen käy, naʼteʼ käy, ta-kin käy, wech-käy, yaax käy",
+  "examples": [
+    {
+      "example_maya": "jookʼ tiïj u-jook-b-ol käy",
+      "example_spa": "anzuelo para la pesca",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "In-ten-ej jach tak in-jan-t-ik käy",
+      "example_spa": "Yo, mucho quiero comer pescado",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Joʼm-aʼan u-jokʼ-s-ik yaabʼ käy",
+      "example_spa": "Ya había sacado bastante pescado",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Maʼ pat-aj-ij in-jok-s-ik mix jun=tu käy",
+      "example_spa": "No pude sacar ni un pescado",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "T-inw-il-aj ke t-in-mäch-aj jun=tuul käy",
+      "example_spa": "Vi que agarré un pescado",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Yan wabin käy ti ja!",
+      "example_spa": "¡Cómo hay pescado en el agua!",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "4ba028f8-c48d-4e12-9de1-e3ecf13a6981"
+}

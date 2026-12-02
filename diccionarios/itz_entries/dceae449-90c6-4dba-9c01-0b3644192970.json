@@ -1,0 +1,19 @@
+{
+  "entryWord": "yätzʼik uchuʼuch",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ordeñar, exprimir la teta",
+  "definitionDialect": "general",
+  "additional_text": "frvt (vtr n1b) rz CHUʼUCH (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-yätzʼ-ik u-chuʼuch (/u-yim / ʼu-chuchuʼ) wakax",
+      "example_spa": "Está ordeñando vaca",
+      "dialect": null
+    }
+  ],
+  "uuid": "dceae449-90c6-4dba-9c01-0b3644192970"
+}

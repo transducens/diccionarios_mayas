@@ -1,0 +1,19 @@
+{
+  "entryWord": "samal-kabʼej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "algún día (lit, mañana o pasado mañana)",
+  "definitionDialect": "",
+  "additional_text": "cptadv (adv & adv)",
+  "examples": [
+    {
+      "example_maya": "Sam-a(l)=kabʼej a-kʼaʼt-ij icham i maʼ aw-ojel meyaj",
+      "example_spa": "Pasado mañana quieres marido y no sabés trabajar (madre regañando a su hija)",
+      "dialect": null
+    }
+  ],
+  "uuid": "320885bf-0cb0-4405-88ba-af8ba0cc6e71"
+}

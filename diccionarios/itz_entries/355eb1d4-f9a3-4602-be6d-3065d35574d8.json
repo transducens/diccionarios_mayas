@@ -1,0 +1,24 @@
+{
+  "entryWord": "tzʼämik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hundirlo (en líquido), remojarlo, sumergirlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr cfr tzʼämkuntik, tzʼamkʼesik sin tzʼumik",
+  "examples": [
+    {
+      "example_maya": "Tzʼäm-äʼ ich jaʼ",
+      "example_spa": "¡Remójalo, húndelo dentro del agua!",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼ t-u-tzʼäm-aj y-alam aʼ jaʼ-ej i kaʼ kap-ij u-sut-uʼ",
+      "example_spa": "y lo hundió, lo sumió bajo del agua, y comenzó a darle vueltas (1992150-51)",
+      "dialect": null
+    }
+  ],
+  "uuid": "355eb1d4-f9a3-4602-be6d-3065d35574d8"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "tantojilik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "acaba de",
+  "definitionDialect": "Español",
+  "additional_text": "advasp (foc) rz TAANTOJ (1) cfr -il (5), -ilik (1), -ik (2), tantoj (1a)",
+  "examples": [
+    {
+      "example_maya": "Tantoj-il-ik in-tal",
+      "example_spa": "Acabo de venir",
+      "dialect": null
+    }
+  ],
+  "uuid": "427cf75a-7b69-47b9-9368-59e0ca74ea55"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "tochʼbʼaj (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "flamear la llama",
+  "definitionDialect": "",
+  "additional_text": "vaf cfr tochol",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tochʼ-bʼaj aʼ kʼaakʼ-ej",
+      "example_spa": "Está flameando la llama del fuego",
+      "dialect": null
+    }
+  ],
+  "uuid": "43e28ab9-dc46-4bd9-9134-54b2b57a4d42"
+}

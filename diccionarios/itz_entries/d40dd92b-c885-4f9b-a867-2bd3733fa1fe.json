@@ -1,0 +1,34 @@
+{
+  "entryWord": "bʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": "(1a)",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "uno mismo, su mismo",
+  "definitionDialect": "general",
+  "additional_text": "REFL (19911954-55) (19932/21) cfr bʼajil",
+  "examples": [
+    {
+      "example_maya": "Aj-Peedroj jach k-u-bʼi-s-ik u-bʼaj et-el aj-Jwan",
+      "example_spa": "Pedro se lleva mucho con Juan",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaʼax u-kaʼaj maʼ tan-a-pek-s-ik a-bʼaj?",
+      "example_spa": "¿Por qué no te mueves?",
+      "dialect": null
+    },
+    {
+      "example_maya": "i tulakal aʼ kol-ooʼ yan natzʼ, t-u-bʼaj-il-ooʼ-ej, k-u-laj-bʼel-ooʼ ti luʼum",
+      "example_spa": "ytodas las milpas que están cerca unas a otras se van todas al suelo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tulakal-oʼon sukuʼun i itzʼin ki-bʼaj-il",
+      "example_spa": "Todos nosotros somos hermanos y hermanitos",
+      "dialect": null
+    }
+  ],
+  "uuid": "d40dd92b-c885-4f9b-a867-2bd3733fa1fe"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "ʼalaambʼrejil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "alambre",
+  "definitionDialect": "",
+  "additional_text": "n3c, n3d",
+  "examples": [
+    {
+      "example_maya": "i aʼ kʼuch jeʼ-loʼ, k-u-sut ʼalaambʼrej-il et u-kʼiʼix-el",
+      "example_spa": "y el hilo ese, se convierte en alambre con sus espinas, púas (19911874-76)",
+      "dialect": null
+    }
+  ],
+  "uuid": "9d39eba1-f9be-49ea-9739-a419031d2a8b"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "itzʼin",
+  "entryWordDialect": "1a",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hermanito, hermanita",
+  "definitionDialect": "general",
+  "additional_text": "nla (197911/910) (19807/1144a) cfr kʼäs-ʼitzʼin",
+  "examples": [
+    {
+      "example_maya": "uy-itzʼin u-tat",
+      "example_spa": "hermano menor de padre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ-kaʼ tal-oʼon t-in-meyaj-ej, inw-itzʼin-ooʼ-ej jan-al-n-aj-00ʼ",
+      "example_spa": "Cuando venimos de mi trabajo, mis hermanitos ya habían comido",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-Jwan-ej chak tal-ij uy-il-aʼ uy-itzʼin kʼoj-aʼan-ej",
+      "example_spa": "Juan tal vez vino a ver su hermanito que está enfermo",
+      "dialect": null
+    }
+  ],
+  "uuid": "91c297e4-aea1-43a3-9e5e-c46cff10df21"
+}

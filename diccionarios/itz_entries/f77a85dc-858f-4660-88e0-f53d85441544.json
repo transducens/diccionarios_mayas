@@ -1,0 +1,19 @@
+{
+  "entryWord": "-l (2)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "possessivo",
+  "definitionDialect": "general",
+  "additional_text": "NOM, POS Reducción de -ol (-VI) cfr -ol (1b)",
+  "examples": [
+    {
+      "example_maya": "Bʼoon y-oʼ-l-al bʼoon?",
+      "example_spa": "¿Cuánto por cuánto?",
+      "dialect": null
+    }
+  ],
+  "uuid": "f77a85dc-858f-4660-88e0-f53d85441544"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "xiʼmal-ʼok",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "a pie, caminando a pie",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptadv (nval & n1) (a) (19808/95) rz OK (4)",
+  "examples": [
+    {
+      "example_maya": "In-kaʼaj xiʼm-al=ok",
+      "example_spa": "Voy caminando a pie",
+      "dialect": "Itza'/Spanish"
+    },
+    {
+      "example_maya": "Jach naach tuʼux k-in-meyaj, i xiʼmal=ʼok in-tal",
+      "example_spa": "Muy lejos donde trabajo y caminando a pie, vengo",
+      "dialect": "Itza'/Spanish"
+    },
+    {
+      "example_maya": "I bʼix ich a-tal-el, xiʼmal=ʼok wa ti ʼabʼiyoon?",
+      "example_spa": "¿Y cómo veniste, caminando o por avión?",
+      "dialect": "Itza'/Spanish"
+    }
+  ],
+  "uuid": "215de2a3-9bab-42ce-beda-f5e5b60e2751"
+}

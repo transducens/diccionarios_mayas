@@ -1,0 +1,24 @@
+{
+  "entryWord": "tuuʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "escupirlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtla Vocal larga en todas formas",
+  "examples": [
+    {
+      "example_maya": "K-u-tuuʼ-t-ik kʼikʼ",
+      "example_spa": "Escupe sangre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik-ej k-u-tuuʼ-t-ik aʼ pekʼ-ej",
+      "example_spa": "El hombre escupe al perro",
+      "dialect": null
+    }
+  ],
+  "uuid": "99ce9824-313e-40b6-b743-25bd4610a5f8"
+}

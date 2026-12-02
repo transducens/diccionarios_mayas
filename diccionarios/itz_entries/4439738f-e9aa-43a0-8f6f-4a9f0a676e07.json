@@ -1,0 +1,24 @@
+{
+  "entryWord": "polokil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "gordura, cebo, grasa, manteca, lo grueso",
+  "definitionDialect": "es",
+  "additional_text": "n3b, n3d",
+  "examples": [
+    {
+      "example_maya": "T-im-pʼis-aj u-chaw-ak-il i t-im-pʼis-aj u-polok-il",
+      "example_spa": "Le medí lo largo y le medí lo grueso (19911038-39)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pʼus-uk u-näkʼ aʼ winik-ej et-el u-polok-il",
+      "example_spa": "Le abulta la barriga al hombre por su gordura (19927/2274)",
+      "dialect": null
+    }
+  ],
+  "uuid": "4439738f-e9aa-43a0-8f6f-4a9f0a676e07"
+}

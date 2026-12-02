@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼaʼoolaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "conocido, reconocido",
+  "definitionDialect": "es",
+  "additional_text": "part1",
+  "examples": [
+    {
+      "example_maya": "Jach kʼaʼo(o)l-aʼan ich-il aʼ nuk-uch winik-ooʼ-ej",
+      "example_spa": "Es muy conocido entre los grandes hombres",
+      "dialect": "itza"
+    }
+  ],
+  "uuid": "2b5ddf29-3d73-4a81-9db0-e32cb039e2e0"
+}

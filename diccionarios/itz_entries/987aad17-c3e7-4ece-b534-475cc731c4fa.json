@@ -1,0 +1,24 @@
+{
+  "entryWord": "paatzʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "chupada, seca, no cargada",
+  "definitionDialect": "",
+  "additional_text": "(2a) adj ʼadj(redup)",
+  "examples": [
+    {
+      "example_maya": "Jach paatzʼ u-nekʼ aʼ sikil-ej",
+      "example_spa": "Está muy chupada la semilla de la pepitoria",
+      "dialect": null
+    },
+    {
+      "example_maya": "Paatzʼ u-näkʼ ix-chʼup-ej",
+      "example_spa": "Está seca la barriga de la muchacha (no está embarazada)",
+      "dialect": null
+    }
+  ],
+  "uuid": "987aad17-c3e7-4ece-b534-475cc731c4fa"
+}

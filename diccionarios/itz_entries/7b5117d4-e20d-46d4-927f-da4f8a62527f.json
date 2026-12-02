@@ -1,0 +1,24 @@
+{
+  "entryWord": "maan-",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mal",
+  "definitionDialect": "",
+  "additional_text": "(1a) adv (199115123-24) var man- (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-a-maan=tzʼon-ik",
+      "example_spa": "Estás maltirando",
+      "dialect": null
+    },
+    {
+      "example_maya": "tzʼon-oʼ maʼloʼ maʼ a-maan=tzʼon-t-ik",
+      "example_spa": "tiralo bién, no lo mal tires",
+      "dialect": null
+    }
+  ],
+  "uuid": "7b5117d4-e20d-46d4-927f-da4f8a62527f"
+}

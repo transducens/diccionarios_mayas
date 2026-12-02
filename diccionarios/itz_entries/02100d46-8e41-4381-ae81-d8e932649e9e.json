@@ -1,0 +1,19 @@
+{
+  "entryWord": "jokʼsäj-bʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "salirse, zafarse",
+  "definitionDialect": "es",
+  "additional_text": "cptap (ap2 & REFL) (19926/165) cfr jokʼsaj (a)",
+  "examples": [
+    {
+      "example_maya": "K-u-jok-s-äj=bʼaj",
+      "example_spa": "Está saliéndose, zafándose (/o uno a otro)",
+      "dialect": null
+    }
+  ],
+  "uuid": "02100d46-8e41-4381-ae81-d8e932649e9e"
+}

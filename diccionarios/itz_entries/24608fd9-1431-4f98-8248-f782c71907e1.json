@@ -1,0 +1,29 @@
+{
+  "entryWord": "nakʼsik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "subirlo, alzarlo, levantarlo",
+  "definitionDialect": "Español",
+  "additional_text": "caus1",
+  "examples": [
+    {
+      "example_maya": "Koʼox ki-nakʼ-es ki-nokʼ-ej i yan kiw-utz-kin-t-ik tuʼux ki-bʼel ki-pʼät-äʼ",
+      "example_spa": "Vamos a subir la ropa y tenemos que componer donde lo vamos a dejar",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kaʼa(j) in-nakʼ-es",
+      "example_spa": "Lo voy a levantar",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼ t-u-nakʼ-s-aj-ooʼ aʼ tzimin y-okʼ-ol aʼ bʼaalsaj-ej",
+      "example_spa": "cuando treparon el caballo sobre la balsa (1992398)",
+      "dialect": null
+    }
+  ],
+  "uuid": "24608fd9-1431-4f98-8248-f782c71907e1"
+}

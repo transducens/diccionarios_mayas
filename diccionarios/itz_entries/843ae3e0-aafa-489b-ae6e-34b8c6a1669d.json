@@ -1,0 +1,19 @@
+{
+  "entryWord": "totoskij",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Iloviznoso",
+  "definitionDialect": "Spanish",
+  "additional_text": "adj2 rz TOS (1) sin toskʼotak",
+  "examples": [
+    {
+      "example_maya": "To-tos-kij aʼ jaʼ-ej i maʼ tan-u-man",
+      "example_spa": "Está lloviznosa el agua y no pasa",
+      "dialect": null
+    }
+  ],
+  "uuid": "843ae3e0-aafa-489b-ae6e-34b8c6a1669d"
+}

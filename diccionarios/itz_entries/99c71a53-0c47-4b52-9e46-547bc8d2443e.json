@@ -1,0 +1,19 @@
+{
+  "entryWord": "fulaanaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "fulano",
+  "definitionDialect": "Español",
+  "additional_text": "FULAANAJ (1) N (Esp fulana) (1a) nlc",
+  "examples": [
+    {
+      "example_maya": "Aʼ kʼekʼen k-u-man chen ti bʼej-ej tiʼij fulaanaj-ooʼ",
+      "example_spa": "Los coches que andan sólo en el camino son de unos fulanos (199124362-63)",
+      "dialect": null
+    }
+  ],
+  "uuid": "99c71a53-0c47-4b52-9e46-547bc8d2443e"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼibʼit",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "escurrir, supurar",
+  "definitionDialect": "Spanish",
+  "additional_text": "(1b) vact ʼnag",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tzʼibʼit puuj t-aʼ yaj-il-ej",
+      "example_spa": "Está supurando pus de la herida",
+      "dialect": null
+    }
+  ],
+  "uuid": "6b287947-626b-4ea3-98cf-931a8546d7a3"
+}

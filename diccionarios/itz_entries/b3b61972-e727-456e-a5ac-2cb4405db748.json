@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼetmaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "lo ha hecho",
+  "definitionDialect": "general",
+  "additional_text": "vprf (19932/965) (19932/2245)",
+  "examples": [
+    {
+      "example_maya": "Maʼloʼ u-bʼet-m-aj",
+      "example_spa": "Lo ha hecho bien",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaay-loʼ im-bʼet-m-aj-ilik",
+      "example_spa": "Así lo he hecho siempre",
+      "dialect": null
+    }
+  ],
+  "uuid": "b3b61972-e727-456e-a5ac-2cb4405db748"
+}

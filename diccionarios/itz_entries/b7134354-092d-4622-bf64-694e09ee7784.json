@@ -1,0 +1,24 @@
+{
+  "entryWord": "tokik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "quitarlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr",
+  "examples": [
+    {
+      "example_maya": "Tan-in-tok-ik in-tzimin t-u-men maʼ t-u-bʼoʼ-t-aj ten",
+      "example_spa": "Estoy quitándole mi caballo porque no me lo pagó",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-in-tok-ik u-jan-al t-u-men maʼ tan-uy-ubʼ-ik in-tʼan",
+      "example_spa": "Estoy quitándole su comida porque no me obedece",
+      "dialect": null
+    }
+  ],
+  "uuid": "b7134354-092d-4622-bf64-694e09ee7784"
+}

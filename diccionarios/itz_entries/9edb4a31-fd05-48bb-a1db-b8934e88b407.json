@@ -1,0 +1,19 @@
+{
+  "entryWord": "kaʼnal ubʼakel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "alto de estatura",
+  "definitionDialect": "es",
+  "additional_text": "frest (adj n4) rcs KAAN (3), BʼAK (1) cfr bʼakel",
+  "examples": [
+    {
+      "example_maya": "In-sukuʼun-ej, mas kaʼn-al u-bʼak-el ke in-kik",
+      "example_spa": "Mi hermano mayor es más alto que mi hermana mayor (19932/535)",
+      "dialect": null
+    }
+  ],
+  "uuid": "9edb4a31-fd05-48bb-a1db-b8934e88b407"
+}

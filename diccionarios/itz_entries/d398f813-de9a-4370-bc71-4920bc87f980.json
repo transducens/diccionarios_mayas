@@ -1,0 +1,19 @@
+{
+  "entryWord": "-meekʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "brazado (con las dos manos abrazando)",
+  "definitionDialect": "es",
+  "additional_text": "cln (1c) cfr -tul=meekʼ",
+  "examples": [
+    {
+      "example_maya": "Ix-chʼup-ej tan-u-ta-s-ik jum=meekʼ siʼ",
+      "example_spa": "La mujer está trayendo una brazada de leña (19932/1131)",
+      "dialect": "itza"
+    }
+  ],
+  "uuid": "d398f813-de9a-4370-bc71-4920bc87f980"
+}

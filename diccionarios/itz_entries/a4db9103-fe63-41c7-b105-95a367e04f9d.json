@@ -1,0 +1,39 @@
+{
+  "entryWord": "waʼyej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aquí",
+  "definitionDialect": "",
+  "additional_text": "loc rz WAʼYEʼ (1) cfr waʼyeʼ (la)",
+  "examples": [
+    {
+      "example_maya": "jach uch-ij lukʼ-uk waʼyej",
+      "example_spa": "hace tiempoque se ausentó de aquí",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pʼat-een waʼyej jum=pʼe semaanaj",
+      "example_spa": "Me quedé aquí una semana",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaʼax k-a-ta-s-ik waʼyej?",
+      "example_spa": "¿Qué traes aquí?",
+      "dialect": null
+    },
+    {
+      "example_maya": "I bʼa-laj, koʼox kiw-il-aʼ bʼix pat-al ki-jokʼ-ol waʼyej",
+      "example_spa": "Y ahora vamos a ver cómo podemos salir de aquí (199117107-08)",
+      "dialect": null
+    },
+    {
+      "example_maya": "si waʼyej, tulakal, yan ki-wan-t-ik ki-bʼaj",
+      "example_spa": "sí, aquí, todos, nos tenemos que ayudar (1992261)",
+      "dialect": null
+    }
+  ],
+  "uuid": "a4db9103-fe63-41c7-b105-95a367e04f9d"
+}

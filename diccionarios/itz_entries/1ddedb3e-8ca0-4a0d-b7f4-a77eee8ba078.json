@@ -1,0 +1,19 @@
+{
+  "entryWord": "ilmaj-winik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "curar hombre",
+  "definitionDialect": "es",
+  "additional_text": "cptvact (vact & n1) cfr ilmaj (2b)",
+  "examples": [
+    {
+      "example_maya": "Bʼin-een ti ilmaj=winik",
+      "example_spa": "Fui a curar hombre",
+      "dialect": "itza'"
+    }
+  ],
+  "uuid": "1ddedb3e-8ca0-4a0d-b7f4-a77eee8ba078"
+}

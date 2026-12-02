@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼi-kʼinil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cuando",
+  "definitionDialect": "",
+  "additional_text": "cptn3a/3d (inter & n1) rcs BʼI- (2), ΚʼΙΝ (1)",
+  "examples": [
+    {
+      "example_maya": "Jeʼ a-kim-il-ej i maʼ tan-a-bʼel aw-il-aʼ u-bʼi=kʼin-il",
+      "example_spa": "Vas a morir y no vas a ver ese cuando",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-kaʼa(j) ti kʼoch-ol u-bʼi=kʼin-il",
+      "example_spa": "Va a llegar su tiempo, su cuando (19933/191)",
+      "dialect": null
+    }
+  ],
+  "uuid": "4befd745-f722-4021-a265-768ee2a71db4"
+}

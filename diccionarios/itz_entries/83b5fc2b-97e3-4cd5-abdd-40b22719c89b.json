@@ -1,0 +1,24 @@
+{
+  "entryWord": "kʼuxuktal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ponerse doloroso",
+  "definitionDialect": "",
+  "additional_text": "vinco (19804/413) cfr kʼuxul",
+  "examples": [
+    {
+      "example_maya": "Tan-u-kʼux-uk-tal inw-ok",
+      "example_spa": "Está doliendo mi canilla",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj Jwan-ej, kaʼ ti jan-ij ej, kʼux-uk-aj-ij u-näkʼ",
+      "example_spa": "Juan, cuando comió, su barriga le dolió",
+      "dialect": null
+    }
+  ],
+  "uuid": "83b5fc2b-97e3-4cd5-abdd-40b22719c89b"
+}

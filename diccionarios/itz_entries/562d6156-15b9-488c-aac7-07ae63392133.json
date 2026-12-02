@@ -1,0 +1,24 @@
+{
+  "entryWord": "tzʼäpik (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hundirlo, atorarlo, sembrarlo (dejando huellas)",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr Hundirlo en una cosa donde entre con facilidad cfr tzʼapkʼesik sin tzʼopik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tzʼäp-ik uy-ok t-aʼ lukʼ-ej",
+      "example_spa": "Está hundiendo su pie en el lodo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼ t-u-tzʼäp(-aj) u-bʼaat t-aʼ cheʼ-ej",
+      "example_spa": "Entonces sembró su hacha en el palo (19911286)",
+      "dialect": null
+    }
+  ],
+  "uuid": "562d6156-15b9-488c-aac7-07ae63392133"
+}

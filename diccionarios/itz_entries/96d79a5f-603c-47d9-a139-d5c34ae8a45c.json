@@ -1,0 +1,29 @@
+{
+  "entryWord": "-kij (1)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "adjetivo",
+  "definitionDialect": "",
+  "additional_text": "ADJ (adj2) Deriva adjetivos de bases afectivas",
+  "examples": [
+    {
+      "example_maya": "Aʼbʼej-ej tzʼo-tzʼop-kij",
+      "example_spa": "El camino está muy pantanoso (19927/2613)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ki-kit-kij u-koj aʼ xal=che-ej",
+      "example_spa": "Está bien duro, tieso el diente del peine (19927/2616)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ pat-al in-käx-ik aʼ cheʼ-ej t-u-men jach kʼu-kʼuy-kij",
+      "example_spa": "No puedo amarrar el palo porque mucho se tuerce, no está firme (19927/2625)",
+      "dialect": null
+    }
+  ],
+  "uuid": "96d79a5f-603c-47d9-a139-d5c34ae8a45c"
+}

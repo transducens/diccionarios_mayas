@@ -1,0 +1,29 @@
+{
+  "entryWord": "kʼay (b)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "canción",
+  "definitionDialect": "Spanish",
+  "additional_text": "nva4 rz KÄY (1) cfr ajʼuy-kʼay, uy-kay, uy-kaynajaʼan",
+  "examples": [
+    {
+      "example_maya": "U-kay ix-Mariiya(j) uy-b-ij men aj-Jwan",
+      "example_spa": "El canto de María fue oído por Juan (197910/2258)",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "T-uy-ub-aj in-kay",
+      "example_spa": "El oyó mi canto (197910/2935)",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "u-kay aj-bʼuj",
+      "example_spa": "el canto de tecolote (19932/2105)",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "280fb77b-733e-488e-ad40-3d9780042ac4"
+}

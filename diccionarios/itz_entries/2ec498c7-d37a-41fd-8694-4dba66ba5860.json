@@ -1,0 +1,29 @@
+{
+  "entryWord": "jotzʼol (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "zafarse, desprenderse",
+  "definitionDialect": "es",
+  "additional_text": "vi (199112101) cfr jotzʼkʼaJal",
+  "examples": [
+    {
+      "example_maya": "Jotzʼ-ij u-bʼak-el",
+      "example_spa": "Se zafó el hueso",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-in-xiʼm-al t-aj-lebʼ-ek bʼej, lubʼ-een i jotzʼ-ij u-bʼak-el im-piix",
+      "example_spa": "Estaba caminando en un camino por una falda, me caí y se me zafó el hueso de la rodilla",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼ jotzʼ(-ij) aʼ chʼeej-ej",
+      "example_spa": "Entonces la cuña salió",
+      "dialect": null
+    }
+  ],
+  "uuid": "2ec498c7-d37a-41fd-8694-4dba66ba5860"
+}

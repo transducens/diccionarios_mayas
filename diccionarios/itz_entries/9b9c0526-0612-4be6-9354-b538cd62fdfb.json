@@ -1,0 +1,19 @@
+{
+  "entryWord": "täxik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "regarlo (de un traste)",
+  "definitionDialect": "es",
+  "additional_text": "vtr sins toxik, wekik",
+  "examples": [
+    {
+      "example_maya": "Aʼ paal-ej tan-u-täx-ik u-jaʼ-il aʼ kum-ej",
+      "example_spa": "El niño está regando el agua de la olla",
+      "dialect": null
+    }
+  ],
+  "uuid": "9b9c0526-0612-4be6-9354-b538cd62fdfb"
+}

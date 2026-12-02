@@ -1,0 +1,24 @@
+{
+  "entryWord": "sas-kaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "amanecer",
+  "definitionDialect": "",
+  "additional_text": "cptnla (adj & n1) (19932/ 2220) rcs SAS- (1), KABʼ (2) cfr kaʼ (4) sin jatzʼ-kaʼ, sastal (b)",
+  "examples": [
+    {
+      "example_maya": "Aʼ sas=kaʼ-ej kʼoch-ij seebʼ",
+      "example_spa": "El amanecer llegó pronto",
+      "dialect": null
+    },
+    {
+      "example_maya": "Likʼ-en ya sas kaʼ",
+      "example_spa": "Levántate, ya es de día, está claro, ya amaneció",
+      "dialect": null
+    }
+  ],
+  "uuid": "5adb0b94-8dbc-4d10-873c-df5bb69e0cfd"
+}

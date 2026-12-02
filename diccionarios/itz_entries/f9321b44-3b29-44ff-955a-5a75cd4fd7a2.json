@@ -1,0 +1,19 @@
+{
+  "entryWord": "kaʼ sasak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "al amanecer, cuando amanezca, cuando aclare",
+  "definitionDialect": "es",
+  "additional_text": "fradv (adv vinco) rz KΑʼ (3), SAS- (1) cfr kaʼ (3a), sastal (a)",
+  "examples": [
+    {
+      "example_maya": "Yan im-bʼel ti kaj ʼAstaʼ kaʼ sas-ak k-im-bʼel",
+      "example_spa": "Tengo que ir al pueblo Cuando amanezca, me voy",
+      "dialect": null
+    }
+  ],
+  "uuid": "f9321b44-3b29-44ff-955a-5a75cd4fd7a2"
+}

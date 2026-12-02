@@ -1,0 +1,24 @@
+{
+  "entryWord": "KWEENTOJ (1)",
+  "entryWordDialect": null,
+  "altEntryWord": "kweentoj (la)",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cuento",
+  "definitionDialect": "Español",
+  "additional_text": "N (Esp cuento) nla (199211-3) (199231)",
+  "examples": [
+    {
+      "example_maya": "Bel in-kaa(j) in-tzik-bal-t-ej jum=pʼe monok kweentoj kaʼax koom",
+      "example_spa": "Voy a contar un pequeño cuento aunque es corto",
+      "dialect": null
+    },
+    {
+      "example_maya": "bel in-kaʼa(j) in-tzik-bal-t-e(j) u-monok xetʼ-el, kweentoj",
+      "example_spa": "voy a contar un pedazo pequeño de un cuento",
+      "dialect": null
+    }
+  ],
+  "uuid": "bc3c5418-3388-4a6a-bdbd-d1be2849159d"
+}

@@ -1,0 +1,49 @@
+{
+  "entryWord": "kuchij (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "anteriormente",
+  "definitionDialect": "Spanish",
+  "additional_text": "adv (199173-4) (19911121) (199117227) (1992287-89) (197911/18)",
+  "examples": [
+    {
+      "example_maya": "Tak-aj-ij im-bʼel kuchij i ma pat-aj-ij",
+      "example_spa": "Tuve ganas de ir pero no pude",
+      "dialect": null
+    },
+    {
+      "example_maya": "Wa(j) in-ten t-inw-oj-e(l)-t-aj kuchij",
+      "example_spa": "Si yo lo hubiera sabido antes",
+      "dialect": null
+    },
+    {
+      "example_maya": "I aʼ mejen pek-oo-ej, tan-kuchij ʼu-chuʼuch-ooʼ",
+      "example_spa": "Y los pequeños perritos estaban mamando",
+      "dialect": null
+    },
+    {
+      "example_maya": "tuʼux, bel ki-kaa(j) kuchij",
+      "example_spa": "donde ibamos antes",
+      "dialect": null
+    },
+    {
+      "example_maya": "inw-ätan kuchij-ej",
+      "example_spa": "mi esposa de antes",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-ten-ej tak=kuch-ij in-kʼaʼ=ol-t-ik, ti ikʼ, bìx uy-il-b-il, aʼkaj-ooʼtan-ki-man-s-ik-ej",
+      "example_spa": "Yo tuve ganas de conocer, en el aire, como se ven los pueblos que estábamos pasando",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kat-i(j) kuchi(j) inw-il-a-ech tan-a-kin-s-ik aʼ bʼalum",
+      "example_spa": "Quería verte matando el tigre",
+      "dialect": null
+    }
+  ],
+  "uuid": "667b9a33-4f5c-4086-b68d-0ee87b160f01"
+}

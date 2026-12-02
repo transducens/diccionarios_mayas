@@ -1,0 +1,19 @@
+{
+  "entryWord": "poolil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "en la labrada",
+  "definitionDialect": "es",
+  "additional_text": "ger rz POOL (1)",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ooʼ-ej keʼen-ooʼ t-u-pool-il aʼ cheʼ-ej",
+      "example_spa": "Los hombres están en la labrada del palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "75699bbe-979d-4d6d-8a59-9d6f9926415a"
+}

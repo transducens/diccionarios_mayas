@@ -1,0 +1,39 @@
+{
+  "entryWord": "senkech",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tanto, mucho, demasiado",
+  "definitionDialect": "",
+  "additional_text": "(1a) adv (1991233) (19911598-99) (19911678-79) senkech > sen (op) cfr sen; ajsenkech-tʼan, ixsenkech tʼan sins jach (1a), jet (1a)",
+  "examples": [
+    {
+      "example_maya": "Bʼaʼax tiʼ-aʼal tech senkech ixiʼim?",
+      "example_spa": "¿Para qué quieres tanto maíz?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Senkech=tʼan-aj-ooʼ",
+      "example_spa": "Mucho hablaron",
+      "dialect": null
+    },
+    {
+      "example_maya": "I nak-ij inw-ool ti senkech xiʼmal",
+      "example_spa": "Y me aburrí de tanto caminar",
+      "dialect": null
+    },
+    {
+      "example_maya": "in-tech aʼ winik-ech k-a-senkech=tzʼon-ik aʼ im-bʼaʼal=cheʼ-ooʼ-ej",
+      "example_spa": "tú eres el hombre que tira mucho a mis animales",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼ joʼm-ij u-senkech=tzʼon-ik aʼ bʼaʼal=cheʼ-ooʼ-ej, kaʼ kap-ij ti man-tzʼon",
+      "example_spa": "Entonces, terminó de tirar muchos animales y comenzó a mal tirar",
+      "dialect": null
+    }
+  ],
+  "uuid": "6fe637e0-6113-462b-b095-bc66f93a0e87"
+}

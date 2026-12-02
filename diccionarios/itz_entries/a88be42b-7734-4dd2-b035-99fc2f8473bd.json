@@ -1,0 +1,29 @@
+{
+  "entryWord": "yaabʼej (la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "llave",
+  "definitionDialect": "general",
+  "additional_text": "nla",
+  "examples": [
+    {
+      "example_maya": "Jebʼ-eʼ u-jol aʼ naj-ej et-el aʼ yaabʼej-ej!",
+      "example_spa": "¡Abre la puerta con la llave!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Lukʼ-es aʼ yaabʼej-ej!",
+      "example_spa": "¡Quitá la llave!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jokʼ-es aʼ yaabʼej-ej!",
+      "example_spa": "¡Saca la llave!",
+      "dialect": null
+    }
+  ],
+  "uuid": "a88be42b-7734-4dd2-b035-99fc2f8473bd"
+}

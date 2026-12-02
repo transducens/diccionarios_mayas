@@ -1,0 +1,19 @@
+{
+  "entryWord": "petzʼik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ensalmarlo, curarlo Ensalmar es pasar yerbas sobre la cabeza y espaldas del enfermo diciendo oraciones",
+  "definitionDialect": "",
+  "additional_text": "vtr",
+  "examples": [
+    {
+      "example_maya": "Ix-nuk-ej tan-u-petzʼ-ik aʼ paal-ej t-u-men kʼoj-aʼan",
+      "example_spa": "La vieja está ensalmando al niño porque está enfermo",
+      "dialect": null
+    }
+  ],
+  "uuid": "ffec554e-db0d-4482-90fe-96e7e9e2e9b2"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "relijiyon (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": "relijiyoon",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "religión",
+  "definitionDialect": "Spanish",
+  "additional_text": "nla (199123121-22) relijiyon > relijiyoon (op)",
+  "examples": [
+    {
+      "example_maya": "Maʼan u-laakʼ relijiyoon, chen aʼ katoolikoj",
+      "example_spa": "No había otra religión, sólo la católica",
+      "dialect": null
+    }
+  ],
+  "uuid": "eac9cdc6-594a-45a6-9580-07f3f94ef69a"
+}

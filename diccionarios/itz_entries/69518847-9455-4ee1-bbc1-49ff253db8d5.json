@@ -1,0 +1,29 @@
+{
+  "entryWord": "bʼoon utool",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "¿cuánto vale?",
+  "definitionDialect": "",
+  "additional_text": "frinter (inter n1b) rz TOOL (2)",
+  "examples": [
+    {
+      "example_maya": "Bʼoon u-tool aʼ-loj?",
+      "example_spa": "¿Cuánto vale eso?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼoon u-tool aʼ bʼaʼax-ej?",
+      "example_spa": "¿Cuánto cuesta la cosa? (197910/1714)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jwan, aw-ojel bʼoon u-tool aʼ kʼekʼen-ooʼ bʼa-jeʼ-laj?",
+      "example_spa": "¿Juan, sabes cuánto es el precio de los coches ahora? (19808/91)",
+      "dialect": null
+    }
+  ],
+  "uuid": "69518847-9455-4ee1-bbc1-49ff253db8d5"
+}

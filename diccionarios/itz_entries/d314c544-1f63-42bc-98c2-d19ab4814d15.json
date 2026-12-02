@@ -1,0 +1,19 @@
+{
+  "entryWord": "tʼubʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "grave",
+  "definitionDialect": "es",
+  "additional_text": "part3 (adj) ʼadj(redup)",
+  "examples": [
+    {
+      "example_maya": "Yan tiʼij jum=pʼej kʼoj-aʼan-il jach tʼubʼ-al",
+      "example_spa": "Tiene una enfermedad grave",
+      "dialect": null
+    }
+  ],
+  "uuid": "d314c544-1f63-42bc-98c2-d19ab4814d15"
+}

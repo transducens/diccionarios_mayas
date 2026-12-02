@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yukatan (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Yucatán",
+  "definitionDialect": "esp",
+  "additional_text": "np cfr ajYukatanil, ix Yukatanil",
+  "examples": [
+    {
+      "example_maya": "In-ʼabʼweelaj-ej taan=kaj-ij tal-ooʼ ruumbʼoj kampech Yukatan",
+      "example_spa": "Mi abuela, de Yucatán vinieron, rumbo Campeche, Yucatán (19912330-33)",
+      "dialect": null
+    }
+  ],
+  "uuid": "383c5126-4a70-451c-a87b-856eac7306d6"
+}

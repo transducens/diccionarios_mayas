@@ -1,0 +1,24 @@
+{
+  "entryWord": "teʼex (b)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "les, a ustedes",
+  "definitionDialect": "Español",
+  "additional_text": "2PLproOl (19923142) (197912/630a)",
+  "examples": [
+    {
+      "example_maya": "wa bʼaʼax u-kʼaʼt-ij u-bʼet-ej teʼex",
+      "example_spa": "si quiere hacerles algo a ustedes",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Kaʼ xiʼik teʼex jach maʼloʼ aʼ jaabʼ tuʼum-bʼen k-u-bʼel ti ʼok-ol-ej",
+      "example_spa": "Qué les vaya bien a ustedes el año nuevo que va a entrar",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "d9dbb7be-5f71-49c0-8e4f-690d5a7e7511"
+}

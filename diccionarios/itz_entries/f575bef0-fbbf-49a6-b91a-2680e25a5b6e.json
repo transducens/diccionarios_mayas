@@ -1,0 +1,19 @@
+{
+  "entryWord": "yax-kʼinil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "verano de, tiempo seco de un período temporal",
+  "definitionDialect": "es",
+  "additional_text": "cptn3a (adj & N) rz KʼIN (1) cfr kʼin (1a); bʼetik uyax-kʼinil",
+  "examples": [
+    {
+      "example_maya": "Aʼ jaabʼ-ej jach yaabʼ u-yax=kʼin-il t-u-bʼe-t-aj",
+      "example_spa": "El año fue mucho su verano que hizo",
+      "dialect": null
+    }
+  ],
+  "uuid": "f575bef0-fbbf-49a6-b91a-2680e25a5b6e"
+}

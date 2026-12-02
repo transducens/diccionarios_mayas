@@ -1,0 +1,29 @@
+{
+  "entryWord": "-oʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estatus transitivo dependiente, estatus transitivo imperativo",
+  "definitionDialect": "",
+  "additional_text": "ETD, ETIMP -Vʼ suf; -0ʼ > -00ʼ (op)",
+  "examples": [
+    {
+      "example_maya": "Motʼ-oʼ a-bʼaj!",
+      "example_spa": "¡Encójete! (19927/2648)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼik-i(j) a-xotʼ-oʼ!",
+      "example_spa": "¡Puedes cortarlo (cuidado)! (19932/976)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tzʼon-oʼ-eʼex!",
+      "example_spa": "¡Tírenlo(s)! (19932/2287)",
+      "dialect": null
+    }
+  ],
+  "uuid": "b6113e74-6195-4f33-b144-90011777e6ea"
+}

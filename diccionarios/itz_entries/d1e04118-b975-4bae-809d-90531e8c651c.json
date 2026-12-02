@@ -1,0 +1,39 @@
+{
+  "entryWord": "chaak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "trueno, rayo, relámpago",
+  "definitionDialect": "",
+  "additional_text": "(1a) nla (199121113-14) cfr ajjänäʼ-chaak, ajtʼel-chaak, akan chaak, bʼaat chaak, bʼolon-chaak, ixbʼolon-chaak, jatzʼ chaak, jänäʼ-chaak",
+  "examples": [
+    {
+      "example_maya": "Tan-u-jum chaak",
+      "example_spa": "Está sonando el trueno",
+      "dialect": null
+    },
+    {
+      "example_maya": "Lubʼ-ij chaak t-aʼ naj-ej i t-u-chuj-aj",
+      "example_spa": "Cayó un rayo en la casa y se quemó",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jätzʼ-bʼ-ij aʼ naj men aʼ chaak-ej i el-ij",
+      "example_spa": "La casa fue azotada por el rayo y se quemó",
+      "dialect": null
+    },
+    {
+      "example_maya": "k-uy-ubʼ-ik mak u-jum bʼay u-jum chaak-ej",
+      "example_spa": "oye uno el sonido, como el sonido de trueno",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-chaak Dʼiyos",
+      "example_spa": "el trueno de Dios",
+      "dialect": null
+    }
+  ],
+  "uuid": "d1e04118-b975-4bae-809d-90531e8c651c"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "chi-kʼin",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "poniente, occidente",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptadj, cptnadj2aii (P & n1) rz CHIL (1) cfr ajchi-kʼin, ajchi-kʼin-ʼikʼ, ajkʼän-chi-kʼin (a), ajkʼän-chi-kʼin (b), kʼän-chi-kʼin (a), kʼän-chi-kʼin (b), toj-il chi-kʼin",
+  "examples": [
+    {
+      "example_maya": "Tuʼux pʼat-ij toʼon chi=kʼin",
+      "example_spa": "¿Dónde nos quedó el occidente?",
+      "dialect": null
+    }
+  ],
+  "uuid": "6926397d-4e3f-4f98-a16b-8bd09ba5bc2c"
+}

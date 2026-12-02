@@ -1,0 +1,39 @@
+{
+  "entryWord": "patal (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aspecto abilitativo",
+  "definitionDialect": "",
+  "additional_text": "ABIL cfr patal (c)",
+  "examples": [
+    {
+      "example_maya": "Pat-al u-meyaj-t-ik",
+      "example_spa": "Puede trabajarlo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaʼax maʼ pat-al u-jokʼ-ol mix uy-ok-ol",
+      "example_spa": "Algo que no puede salir ni entrar",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaʼax maʼ pat-al a-bʼet- ik, kaʼax a-kʼaʼt-ij",
+      "example_spa": "Cosa que no puedes hacer, aunque quieras",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach kʼas, maʼ pat-al u-meyaj-bʼ-äl",
+      "example_spa": "Está muy malo, no se puede trabajar",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pat-aj-ij in-bʼet-ik i jokʼ-i(j) ten jach maʼloʼ",
+      "example_spa": "Pude hacerlo y me salió muy bien",
+      "dialect": null
+    }
+  ],
+  "uuid": "f2f93860-c780-46a8-ad72-a0cf2b3b7dba"
+}

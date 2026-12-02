@@ -1,0 +1,29 @@
+{
+  "entryWord": "-il",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Posesión, inanimado",
+  "definitionDialect": "",
+  "additional_text": "(1a) POS (n3a) cfr -il (4)",
+  "examples": [
+    {
+      "example_maya": "u-cheʼ-il kaʼ ku(ul) naj",
+      "example_spa": "la madera para dos casas (199114)",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-man u-mes-i(l), tulakal u-mes-il eneero(j)",
+      "example_spa": "(19912041)",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-pʼis-il aʼ luʼum k-u-tzʼa-bʼäl-ej, jun=tzʼaak-ilik",
+      "example_spa": "La medida de la tierra que dan solamente es una cuerda (19932/254d)",
+      "dialect": null
+    }
+  ],
+  "uuid": "36e8081b-a2fa-4781-9adf-35ce656f4385"
+}

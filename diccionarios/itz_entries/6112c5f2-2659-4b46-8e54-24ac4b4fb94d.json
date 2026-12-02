@@ -1,0 +1,19 @@
+{
+  "entryWord": "siyen",
+  "entryWordDialect": "itza",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cién",
+  "definitionDialect": "es",
+  "additional_text": "(1a) num",
+  "examples": [
+    {
+      "example_maya": "Ten t-im-bʼoʼ-t-aj siyen peesos",
+      "example_spa": "Yo pagué cien pesos",
+      "dialect": null
+    }
+  ],
+  "uuid": "6112c5f2-2659-4b46-8e54-24ac4b4fb94d"
+}

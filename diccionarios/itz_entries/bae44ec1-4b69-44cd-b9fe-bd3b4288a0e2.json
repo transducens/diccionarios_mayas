@@ -1,0 +1,19 @@
+{
+  "entryWord": "ʼadʼoobʼej",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "adobe",
+  "definitionDialect": "Spanish",
+  "additional_text": "(la) nla",
+  "examples": [
+    {
+      "example_maya": "Aʼ-loʼ u-ʼadʼoobʼej aj-Jwan",
+      "example_spa": "Ése es el adobe de Juan",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "bae44ec1-4b69-44cd-b9fe-bd3b4288a0e2"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼek",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "orilla (de cerro)",
+  "definitionDialect": "Spanish",
+  "additional_text": "(1a) nla sin chiʼ (1a)",
+  "examples": [
+    {
+      "example_maya": "Aʼ paal-ej lubʼ-ij t-u-tzʼek aʼ witz-ej",
+      "example_spa": "El niño se cayó de la orilla del cerro",
+      "dialect": null
+    }
+  ],
+  "uuid": "6c5c3f54-5072-4677-9380-3c9cd12484de"
+}

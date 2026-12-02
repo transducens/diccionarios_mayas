@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼaläl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cerrarse",
+  "definitionDialect": "es",
+  "additional_text": "vi vi(celer) cfr kʼaläl",
+  "examples": [
+    {
+      "example_maya": "Tan-u-kʼal-äl aʼ kadʼeenaj-ej",
+      "example_spa": "Se está cerrando la cadena",
+      "dialect": null
+    }
+  ],
+  "uuid": "f83dd16c-fcb8-4298-8d37-c5515aa8565f"
+}

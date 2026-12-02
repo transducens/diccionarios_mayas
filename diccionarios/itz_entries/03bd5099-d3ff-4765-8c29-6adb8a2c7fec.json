@@ -1,0 +1,24 @@
+{
+  "entryWord": "ilmaj (2b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "curar, tratar",
+  "definitionDialect": "general",
+  "additional_text": "vact cfr ajʼilmaj, ixʼilmaj; ilmaj-winik sin tzʼäk-yaj",
+  "examples": [
+    {
+      "example_maya": "Tan-uy-ilmaj",
+      "example_spa": "Está tratando, curando",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼin-een ti ilmaj",
+      "example_spa": "Fui a curar (19807/1920)",
+      "dialect": null
+    }
+  ],
+  "uuid": "03bd5099-d3ff-4765-8c29-6adb8a2c7fec"
+}

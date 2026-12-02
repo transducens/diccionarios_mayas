@@ -1,0 +1,24 @@
+{
+  "entryWord": "laakʼ pak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "otra vez",
+  "definitionDialect": "es",
+  "additional_text": "frn1b (n1b n1) Menos común que tukaʼyeʼ rz PAK (2) cfr tulaakʼ pak sin tukaʼyeʼ",
+  "examples": [
+    {
+      "example_maya": "T-inw-aʼl-aj tech maʼ a-tal I joʼm-ij a-tal (t-)u-laakʼ pak",
+      "example_spa": "Te dije que no vengas Y ya veniste otra vez",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-Jwan-ej t-u-kon-aj (t-)u-laakʼ pak aʼ tzimin-ej",
+      "example_spa": "Juan vendió la bestia otra vez",
+      "dialect": null
+    }
+  ],
+  "uuid": "b4f1a375-ced0-49ed-aa1c-dd19e072bff5"
+}

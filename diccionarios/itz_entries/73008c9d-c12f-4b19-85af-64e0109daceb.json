@@ -1,0 +1,24 @@
+{
+  "entryWord": "lebʼek",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "de lado, desnivelado, empinado, declive",
+  "definitionDialect": "es",
+  "additional_text": "adj1b cfr lelebʼek; ajlebʼek-luʼum, lebʼek-lebʼek",
+  "examples": [
+    {
+      "example_maya": "In-kaʼaj inw-utz-kin-t-ej aʼ luʼum-ej t-u-men jach lebʼ-ek",
+      "example_spa": "Voy a componer el terreno porque está muy de lado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ witz-ej jach lebʼ-ek",
+      "example_spa": "El cerro es muy empinado",
+      "dialect": null
+    }
+  ],
+  "uuid": "73008c9d-c12f-4b19-85af-64e0109daceb"
+}

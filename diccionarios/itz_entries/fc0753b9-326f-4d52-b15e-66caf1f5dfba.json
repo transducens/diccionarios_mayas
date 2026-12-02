@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "lleno, hundido",
+  "definitionDialect": "es",
+  "additional_text": "(2b) adj ʼadj(redup) cfr bʼul-bʼul",
+  "examples": [
+    {
+      "example_maya": "Laj bʼul aʼ bʼaajoj-ej",
+      "example_spa": "El bajo está todo lleno",
+      "dialect": null
+    }
+  ],
+  "uuid": "fc0753b9-326f-4d52-b15e-66caf1f5dfba"
+}

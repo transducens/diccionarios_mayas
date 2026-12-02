@@ -1,0 +1,19 @@
+{
+  "entryWord": "tamen (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hígado",
+  "definitionDialect": "Español",
+  "additional_text": "nla cfr tamenal, tamenil",
+  "examples": [
+    {
+      "example_maya": "Kʼux-uk in-tam-en",
+      "example_spa": "Me duele el hígado",
+      "dialect": null
+    }
+  ],
+  "uuid": "bed57c2c-f457-41fd-b2b0-3188c1183d60"
+}

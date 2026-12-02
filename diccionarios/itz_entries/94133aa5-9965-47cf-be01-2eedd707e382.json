@@ -1,0 +1,19 @@
+{
+  "entryWord": "chojkʼaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "colgarse (de repente)",
+  "definitionDialect": "es",
+  "additional_text": "vi (celer) cfr chojol",
+  "examples": [
+    {
+      "example_maya": "Laj=choj-kʼ-aj-ij uy-ich aʼ cheʼ-ej",
+      "example_spa": "Toda la fruta del palo se colgó",
+      "dialect": null
+    }
+  ],
+  "uuid": "94133aa5-9965-47cf-be01-2eedd707e382"
+}

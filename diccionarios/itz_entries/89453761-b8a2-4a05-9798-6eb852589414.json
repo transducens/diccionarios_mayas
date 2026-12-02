@@ -1,0 +1,19 @@
+{
+  "entryWord": "mokik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "enredarse, anudarse",
+  "definitionDialect": "es",
+  "additional_text": "vr",
+  "examples": [
+    {
+      "example_maya": "U-kʼaan-il aʼ pʼis-ej tan-u-mok-ik u-bʼaj",
+      "example_spa": "La pita de medir se está enredando, anudando",
+      "dialect": null
+    }
+  ],
+  "uuid": "89453761-b8a2-4a05-9798-6eb852589414"
+}

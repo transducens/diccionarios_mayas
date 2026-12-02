@@ -1,0 +1,19 @@
+{
+  "entryWord": "etzʼebʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "eco, ruidos de casas abondonadas Casas abandonadas se le oyen ruidos",
+  "definitionDialect": "general",
+  "additional_text": "n7 sin etzʼel",
+  "examples": [
+    {
+      "example_maya": "Uy-etzʼ-ebʼ-al aʼ mak-ooʼ käj-l-aj-ooʼ t-aʼ naj-ej",
+      "example_spa": "Es el eco de la gente que vivieron en la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "a760e9b7-6f13-4043-8c3b-1355d05fa526"
+}

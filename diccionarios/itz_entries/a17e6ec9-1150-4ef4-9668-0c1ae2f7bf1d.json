@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼetik mukʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hacer fuerza",
+  "definitionDialect": "general",
+  "additional_text": "frvt (vt n1)",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej tan-u-bʼet-ik mukʼ et aʼ kuch k-u-bʼi-s-ik-ej",
+      "example_spa": "El hombre está haciendo fuerza con la carga que lleva",
+      "dialect": null
+    }
+  ],
+  "uuid": "a17e6ec9-1150-4ef4-9668-0c1ae2f7bf1d"
+}

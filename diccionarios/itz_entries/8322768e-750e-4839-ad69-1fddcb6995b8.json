@@ -1,0 +1,29 @@
+{
+  "entryWord": "il-bʼalum",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ver tigre",
+  "definitionDialect": "es",
+  "additional_text": "cptap (ap & n1) cfr il (6a)",
+  "examples": [
+    {
+      "example_maya": "U-kaʼaj ti il=bʼalum",
+      "example_spa": "Va a ver tigre",
+      "dialect": "itza'"
+    },
+    {
+      "example_maya": "In-kʼaʼt-ij ʼil=bʼalum",
+      "example_spa": "Quiero ver tigre",
+      "dialect": "itza'"
+    },
+    {
+      "example_maya": "Tan-inw-il=bʼalum",
+      "example_spa": "Estoy viendo tigre",
+      "dialect": "itza'"
+    }
+  ],
+  "uuid": "8322768e-750e-4839-ad69-1fddcb6995b8"
+}

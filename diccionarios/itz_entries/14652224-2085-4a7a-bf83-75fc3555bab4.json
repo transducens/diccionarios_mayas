@@ -1,0 +1,34 @@
+{
+  "entryWord": "ok (4a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pie, pata, cabo, mango",
+  "definitionDialect": "",
+  "additional_text": "nla (1991259) (199157) (19911624-25) cfr ajmechek-ʼok, ajwanchʼi-ʼok-toy, al ok, al uyok, bʼakel ok, bʼakel uyok, chun umukʼ uyok, chʼibʼal ok, chʼibʼal uyok, kal ok, kal uyok, litʼ-litʼ-ʼok (a) ff, litʼ-ʼook (a), litʼ-ʼook (b), liʼ-litʼ-ʼook, litʼ-ok (a), litʼ-ʼok (b), moʼok uyal ok, moʼok uyal uyok, moʼok uyok, mukʼ ok, mukʼ uyok, naʼ uyal ok, naʼ uyal uyok, naʼ yal ok, ok-bʼaat, ok-wakax, pach ok, pach uyok, pulik uyok, pul-ʼok, puul ok, pʼuluʼtaʼ ok, siʼis uyok, siʼis-siʼis uyok, siʼsiʼis uyok, tatak-ʼok, tatak-oktik, taan ok, taan uyok, titich-ʼok, titich-ʼoktik, tʼup uyal uyok, tʼupil uyal uyok, tzeel uyok, tzʼapal uyok, tzʼapalil uyok, wanchʼi-ʼok, wanchʼi-ʼok toy, waatzʼ ok, waatzʼ uyok, xach-ʼok ff, xiʼmal-ʼok (a), xiʼmal-ʼok (b)",
+  "examples": [
+    {
+      "example_maya": "uy-ok im-bʼaat",
+      "example_spa": "cabo de mi hacha",
+      "dialect": null
+    },
+    {
+      "example_maya": "tan-inw-uʼy-ik u-jum u-tal aʼ ok t-in-pach-ej",
+      "example_spa": "yo estaba oyendo el sonido del paso (que venía) atrás de mí",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-pul-ik mak uy-ok ti xiʼmal-ej",
+      "example_spa": "Pega uno el paso para caminar",
+      "dialect": null
+    },
+    {
+      "example_maya": "maʼ a-bʼel a-jan-t-ej uy-ok, uy-ok tuʼux yan u-may-ej",
+      "example_spa": "no vayas a comer las patas, sus patas donde tiene sus cascos",
+      "dialect": null
+    }
+  ],
+  "uuid": "14652224-2085-4a7a-bf83-75fc3555bab4"
+}

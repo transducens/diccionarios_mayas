@@ -1,0 +1,39 @@
+{
+  "entryWord": "luch (la)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "jícara, guacal, morro, palo de jícara",
+  "definitionDialect": "Spanish",
+  "additional_text": "nla Bignoniaceae Crescentia spp, C cujete Ics, atr cfr ixwas, luuch (2), luup (b); ixwas luch",
+  "examples": [
+    {
+      "example_maya": "Aʼ waj-ooʼ-ej y-okʼ aʼ luch yan-ej",
+      "example_spa": "Las tortillas están sobre la jícara (19927/1714)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ luch-ej nok-aʼan",
+      "example_spa": "La jícara está embrocada (19927/1744)",
+      "dialect": null
+    },
+    {
+      "example_maya": "I tu`ux k-uy-ukʼ-ul-ooʼ-ej u-kʼabʼaʼ-e(j) luch",
+      "example_spa": "Y donde toman, se llama luch (jícara) (19912395-96);",
+      "dialect": null
+    },
+    {
+      "example_maya": "jum=pʼe luch saʼ",
+      "example_spa": "una jícara de atole (199123186)",
+      "dialect": null
+    },
+    {
+      "example_maya": "maʼ tan-u-chʼiʼik-ooʼ aʼ luch, t-uy-ukʼ-ul-ooʼ-ej",
+      "example_spa": "no agarran la jícara, para tomar (199123209-10)",
+      "dialect": null
+    }
+  ],
+  "uuid": "fe1655db-2df0-4b61-908a-a4f983302b78"
+}

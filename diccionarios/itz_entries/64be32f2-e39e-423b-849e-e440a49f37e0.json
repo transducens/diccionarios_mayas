@@ -1,0 +1,19 @@
+{
+  "entryWord": "suultal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aguadarse, ensuavecerse",
+  "definitionDialect": "",
+  "additional_text": "vinco rz SUL (1)",
+  "examples": [
+    {
+      "example_maya": "In-kaʼaj in-lukʼ-es aʼ sum t-aʼ kʼin-ej t-u-men jach tan-u-suul-tal",
+      "example_spa": "Voy a quitar el lazo del sol porque está poniéndose muy suave, aguado",
+      "dialect": null
+    }
+  ],
+  "uuid": "64be32f2-e39e-423b-849e-e440a49f37e0"
+}

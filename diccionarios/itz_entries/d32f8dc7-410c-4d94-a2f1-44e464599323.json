@@ -1,0 +1,19 @@
+{
+  "entryWord": "näkaʼan uyool",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estar aburrido, estar desesperado",
+  "definitionDialect": "Spanish",
+  "additional_text": "frest (part1 nlb) rz OOL (1) cfr nakaʼan uyool",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej näk-aʼan uy-ool",
+      "example_spa": "El hombre está aburrido",
+      "dialect": null
+    }
+  ],
+  "uuid": "d32f8dc7-410c-4d94-a2f1-44e464599323"
+}

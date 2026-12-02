@@ -1,0 +1,29 @@
+{
+  "entryWord": "mus-ʼikʼ (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "respiración, suspiro, aliento",
+  "definitionDialect": "general",
+  "additional_text": "cptnva (N & n1) muus=ʼikʼ > musʼikʼ > musʼiikʼ (op, esp / __#) rz MUUS (1) var mus-ʼiikʼ",
+  "examples": [
+    {
+      "example_maya": "li, kap-ooʼ u-tzʼaj-ooʼ ikʼ tiʼij, u-lil-t-ooʼ uy-il-aʼ-oo wa pat-al u-chʼiʼ-ik u-mus=ʼi(i)kʼ aʼ winik-ej",
+      "example_spa": "Y comenzaron a darle aire a sacudirlo a ver si era posible que jalara respiración el hombre (1992172-75)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach chawak u-mus=ʼi(i)kʼ aʼ winik-ej",
+      "example_spa": "Muy larga es la respiración del hombre",
+      "dialect": null
+    },
+    {
+      "example_maya": "aʼ mus=ʼiikʼ-ej",
+      "example_spa": "el aliento",
+      "dialect": null
+    }
+  ],
+  "uuid": "aa9a7625-2ed2-45b5-bbf8-267899ebde35"
+}

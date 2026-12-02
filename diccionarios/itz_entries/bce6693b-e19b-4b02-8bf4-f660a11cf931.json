@@ -1,0 +1,39 @@
+{
+  "entryWord": "keej (la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "venado Odocoileus virginianus",
+  "definitionDialect": "",
+  "additional_text": "nla, n2ciia atr, acp cfr ixkeej; ajbäkʼsaj-keej, ajchämach keej, ajpuutzʼ-naʼ, ajnik-teʼ-bʼak, chay-keej, chämach keej, ixchay-keej, ixchʼupul-keej, ixnuk keej, kewel keej, tunichil keej, tzʼon-keej",
+  "examples": [
+    {
+      "example_maya": "inw-il-aʼ wa(j) yan, keej ich aʼ kol-ej",
+      "example_spa": "a ver si hay venado entre la milpa (1991211)",
+      "dialect": null
+    },
+    {
+      "example_maya": "teʼ waʼan jun=tuul keej-iij",
+      "example_spa": "allí estaba parado un venado (1991217)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Waj miyaj laʼaytiʼ aʼ keej t-inw-il-aj t-in-tzʼon-aj",
+      "example_spa": "O creo que es el venado que vi y tiré (1991273-75)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ bʼaʼax t-u-bʼet-aj aʼ keej-ej kaʼ tal-ij, tun-siitʼ, y-okʼ aʼ winik-ej",
+      "example_spa": "Lo que hizo el venado fue venir brincando sobre el hombre (19911526-29)",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-aw-il-ik ix-keej?",
+      "example_spa": "¿Vez la venada?",
+      "dialect": null
+    }
+  ],
+  "uuid": "bce6693b-e19b-4b02-8bf4-f660a11cf931"
+}

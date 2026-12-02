@@ -1,0 +1,34 @@
+{
+  "entryWord": "jum-pʼe",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "uno (inanimado, no vivo)",
+  "definitionDialect": "",
+  "additional_text": "cptnum (num & cln) rcs JUN- (1), -PEEL (1) cfr jum-pʼeel",
+  "examples": [
+    {
+      "example_maya": "Yan jum=pʼe jaabʼ kim-ik aj-Jwan",
+      "example_spa": "Hace un año que ha muerto Juan (19932/233)",
+      "dialect": null
+    },
+    {
+      "example_maya": "I kaʼ t-u-tutzʼ-aj-ooʼ jum=pʼe monok chem, aʼ mak-ooʼ kʼoch-00ʼ uy-il-aʼ-ooʼ-ej",
+      "example_spa": "Y empujaron una canoa, las personas que llegaron a verlo (1992154-55)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tzaj jum=pʼe sut",
+      "example_spa": "Da una vuelta (19932/833)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Miiyaj pat-al im-bʼel ich jum=pʼe mes",
+      "example_spa": "Creo que puedo ir dentro de un mes (19932/980)",
+      "dialect": null
+    }
+  ],
+  "uuid": "b42bed51-5d29-4c84-a87a-4a92b11e38e6"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "tzʼaʼtzʼaʼak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "a gradas, como escalera, como líneas",
+  "definitionDialect": "Spanish",
+  "additional_text": "adj4f rz TZʼAʼAK (1) cfr tzʼaʼtzʼaʼakkij, muyal tzʼaʼtzaʼak sin tzʼaʼtzʼaʼap",
+  "examples": [
+    {
+      "example_maya": "Tzʼaʼ-tzʼaʼak aʼ muyal-ej",
+      "example_spa": "Están como gradas las nubes",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tzʼaʼ-tzʼaʼak u-nokʼ ix-chʼup-ej",
+      "example_spa": "Tiene varios vuelones la falda de la mujer",
+      "dialect": null
+    }
+  ],
+  "uuid": "d8133b4b-4faa-497d-b2bf-ca3e60293b30"
+}

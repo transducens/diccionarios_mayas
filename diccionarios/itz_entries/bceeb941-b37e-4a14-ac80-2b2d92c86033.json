@@ -1,0 +1,29 @@
+{
+  "entryWord": "ich",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "color",
+  "definitionDialect": "es",
+  "additional_text": "(1d) nla",
+  "examples": [
+    {
+      "example_maya": "Bʼix uy-ich aʼ paanyoj jeʼ-laʼ?",
+      "example_spa": "¿De qué color es este pañuelo?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Uy-ich aʼ juʼum-ej, säk",
+      "example_spa": "El color del papel es blanco",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ kiʼ tinw-ich-ej aʼ ich chäk-ej",
+      "example_spa": "Lo que me gusta es el color rojo",
+      "dialect": null
+    }
+  ],
+  "uuid": "bceeb941-b37e-4a14-ac80-2b2d92c86033"
+}

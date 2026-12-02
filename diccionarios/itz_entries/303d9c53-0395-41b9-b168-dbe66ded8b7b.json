@@ -1,0 +1,19 @@
+{
+  "entryWord": "maʼloʼ-bʼel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ir bien",
+  "definitionDialect": "es",
+  "additional_text": "cptvi, cptvact (adv & vi/vact) (19932/1638)",
+  "examples": [
+    {
+      "example_maya": "K-u-maʼloʼ=bʼel",
+      "example_spa": "Va bien",
+      "dialect": null
+    }
+  ],
+  "uuid": "303d9c53-0395-41b9-b168-dbe66ded8b7b"
+}

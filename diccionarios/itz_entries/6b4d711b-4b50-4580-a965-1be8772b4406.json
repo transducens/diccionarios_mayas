@@ -1,0 +1,24 @@
+{
+  "entryWord": "chäkaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cocido",
+  "definitionDialect": "es",
+  "additional_text": "part1 rz CHAK (2)",
+  "examples": [
+    {
+      "example_maya": "bʼäkʼ chäk-aʼan, aj-chäk-aʼan bʼäkʼ",
+      "example_spa": "carne cocida",
+      "dialect": null
+    },
+    {
+      "example_maya": "I l(aʼ)aytiʼ aʼ ʼenkargaadʼo(j) yan u-kʼäm-ik, tulakal aʼ markeetaj-ooʼ, ya chäk-aʼan-ej",
+      "example_spa": "El que es encargado tiene que recibir todas las marquetas (de chicle) ya cocidas (199122332-34)",
+      "dialect": null
+    }
+  ],
+  "uuid": "6b4d711b-4b50-4580-a965-1be8772b4406"
+}

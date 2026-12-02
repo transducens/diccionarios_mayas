@@ -1,0 +1,24 @@
+{
+  "entryWord": "naachil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "distancia, lejanía",
+  "definitionDialect": "Español",
+  "additional_text": "(a) n3d",
+  "examples": [
+    {
+      "example_maya": "U-naach-il aʼ bʼej-ej t-u-bʼet-aj u-kim-il aj-Jwan",
+      "example_spa": "Por lo lejos del camino, se murió Juan",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼoon u-naach-il waʼyej?",
+      "example_spa": "¿Qué distancia hay de aquí?",
+      "dialect": null
+    }
+  ],
+  "uuid": "71d7967a-8f25-437d-bd28-8a22b11ce89e"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "tamenal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hígado",
+  "definitionDialect": "Español",
+  "additional_text": "n6a cfr tamen, tamenil",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej lom-bʼ-ij tak u-tamen-al i maʼ kim-ij",
+      "example_spa": "Al hombre le clavaron hasta el hígado y no murió",
+      "dialect": null
+    }
+  ],
+  "uuid": "b14eea3c-ebf9-4e5a-b0f0-83fd9ab11bfe"
+}

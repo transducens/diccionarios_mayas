@@ -1,0 +1,29 @@
+{
+  "entryWord": "bʼoʼoy (la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sombra, reflejo",
+  "definitionDialect": "",
+  "additional_text": "nval Personas con el mal de ojo pueden dañar a niños Si no lo abrazan el niño se puede enfermar y morir Si hace la señal de la cruz sobre su frente con saliva es protección del niño cfr saak (1a); ajchibʼil-bʼoʼoy, al ubʼoʼoy, chibʼil-bʼoʼoy, kʼas ubʼoʼoy",
+  "examples": [
+    {
+      "example_maya": "Jach kʼas u-bʼoʼoy",
+      "example_spa": "Tiene mala sombra, suerte, vista",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tzʼaj u-bʼoʼoy!",
+      "example_spa": "¡Póngale sombra! Hágalo oscuro!",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-inw-il-aj im-bʼoʼoy t-aʼ ʼespeejoj-ej",
+      "example_spa": "Vi mi reflejo en el espejo",
+      "dialect": null
+    }
+  ],
+  "uuid": "926b33af-27b9-4ccb-9d88-f5a0700bb6ae"
+}

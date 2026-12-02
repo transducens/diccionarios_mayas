@@ -1,0 +1,19 @@
+{
+  "entryWord": "chaʼan (1b)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mirar",
+  "definitionDialect": "Spanish",
+  "additional_text": "vact (197910/33e) cfr ajchaʼan, ixchaʼan",
+  "examples": [
+    {
+      "example_maya": "K-in-tal tiʼ chaʼan",
+      "example_spa": "Vengo a ver",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "c11a0482-74f4-42d5-934d-1ebec3a195dc"
+}

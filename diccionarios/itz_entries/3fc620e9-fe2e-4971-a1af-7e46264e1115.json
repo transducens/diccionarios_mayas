@@ -1,0 +1,24 @@
+{
+  "entryWord": "naʼaj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "harto, lleno, saciado",
+  "definitionDialect": "Spanish",
+  "additional_text": "radj (19808/97) cfr naʼnaʼaj; naʼaj-naʼaj",
+  "examples": [
+    {
+      "example_maya": "Jach naʼaj-en",
+      "example_spa": "Estoy muy lleno",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-Josej-ej chen ik t-u-tzʼaj in-jan-t-ej pero naʼaj-en",
+      "example_spa": "José sólo chile me dio de comer, pero estoy lleno",
+      "dialect": null
+    }
+  ],
+  "uuid": "3fc620e9-fe2e-4971-a1af-7e46264e1115"
+}

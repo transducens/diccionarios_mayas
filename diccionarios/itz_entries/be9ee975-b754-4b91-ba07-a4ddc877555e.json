@@ -1,0 +1,19 @@
+{
+  "entryWord": "leepʼbʼaj",
+  "entryWordDialect": "itza",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rasguñar",
+  "definitionDialect": "es-ES",
+  "additional_text": "vaf",
+  "examples": [
+    {
+      "example_maya": "Aʼ paal-ej tan-u-leepʼ-bʼaj",
+      "example_spa": "El niño está rasguñando(se)",
+      "dialect": "itza"
+    }
+  ],
+  "uuid": "be9ee975-b754-4b91-ba07-a4ddc877555e"
+}

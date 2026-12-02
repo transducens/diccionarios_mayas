@@ -1,0 +1,29 @@
+{
+  "entryWord": "bʼäkʼsaj (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cazar con perro",
+  "definitionDialect": "general",
+  "additional_text": "vact (197912/118a) (19933/335) rz BʼÄKʼ (1) cfr ajbʼäkʼsaj, bʼäkʼsik; ajbʼäkʼsaj-keej, bʼäkʼsaj-kitam, ojel bʼäkʼsaj",
+  "examples": [
+    {
+      "example_maya": "Bʼin-ij ti bʼäkʼ-s-aj ti kʼaax",
+      "example_spa": "Se fue a cazar al monte",
+      "dialect": null
+    },
+    {
+      "example_maya": "(U)y-ojel bʼäkʼ-s-aj",
+      "example_spa": "Sabe cazar",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼin-oʼon ich kʼaax, ti-ki-bʼi-s-aj u-pekʼ aj-Jwan y-okʼ u-bʼäkʼ-s-aj",
+      "example_spa": "Fuimos a la montaña, llevamos el perro de Juan para que cace",
+      "dialect": null
+    }
+  ],
+  "uuid": "150e7027-648d-4edb-89d1-69b743522d04"
+}

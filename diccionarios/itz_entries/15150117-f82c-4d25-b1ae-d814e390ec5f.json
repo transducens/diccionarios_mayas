@@ -1,0 +1,29 @@
+{
+  "entryWord": "lak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cajete de barro",
+  "definitionDialect": "",
+  "additional_text": "(1a) nla (19911844) (19912389) (19912393)",
+  "examples": [
+    {
+      "example_maya": "T-u-män-aj jum=pʼe lak tuʼum-bʼen",
+      "example_spa": "Compró un cajete nuevo",
+      "dialect": null
+    },
+    {
+      "example_maya": "k-u-bʼet-ik ooʼ u-lak",
+      "example_spa": "hacen su plato de barro",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-plaatoj-ooʼ-ej lak",
+      "example_spa": "Sus platos son de barro",
+      "dialect": null
+    }
+  ],
+  "uuid": "15150117-f82c-4d25-b1ae-d814e390ec5f"
+}

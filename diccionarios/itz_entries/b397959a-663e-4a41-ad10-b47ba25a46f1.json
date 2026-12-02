@@ -1,0 +1,19 @@
+{
+  "entryWord": "ajmen-kʼas",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "brujo, dañero, uno que hace mal",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptnag (nag & n1) rz MEEN (1) cfr meen (1b)",
+  "examples": [
+    {
+      "example_maya": "Aj-men=kʼas i aj-tzʼäk=yaj",
+      "example_spa": "Hace daño y es curandero (19927/2650)",
+      "dialect": null
+    }
+  ],
+  "uuid": "b397959a-663e-4a41-ad10-b47ba25a46f1"
+}

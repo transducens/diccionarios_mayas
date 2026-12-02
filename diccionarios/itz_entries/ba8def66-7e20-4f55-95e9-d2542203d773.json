@@ -1,0 +1,19 @@
+{
+  "entryWord": "sipʼil",
+  "entryWordDialect": "itza",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hincharse",
+  "definitionDialect": "es",
+  "additional_text": "(a) vi ʼvi(celer)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-sipʼ-il inw-ok, jach kʼux-uk",
+      "example_spa": "Está hinchándose mi pie, me duele mucho",
+      "dialect": null
+    }
+  ],
+  "uuid": "ba8def66-7e20-4f55-95e9-d2542203d773"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "chin-chan",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pequeño, tierno (esp de personas o animales)",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptadj (X & A) chi(n)-chan > chi(n)chaan (op) rcs CHIN (1), CHAN (1) vars chi-chan, chi-chaan, chin-chaan cfr ixchi-chaan-ʼuj, chi-chaan-ʼuj",
+  "examples": [
+    {
+      "example_maya": "chin-chan aʼ luunaj",
+      "example_spa": "La luna está tierna",
+      "dialect": null
+    },
+    {
+      "example_maya": "aj-chin=chan paal",
+      "example_spa": "el niño pequeño",
+      "dialect": null
+    }
+  ],
+  "uuid": "efaf2a99-cc68-4c22-a272-140702439b9f"
+}

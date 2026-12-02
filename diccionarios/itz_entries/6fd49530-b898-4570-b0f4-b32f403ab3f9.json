@@ -1,0 +1,19 @@
+{
+  "entryWord": "xiʼxiʼil upol",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estar alborotado su pelo, estar parado su pelo",
+  "definitionDialect": "Spanish",
+  "additional_text": "frest (adj4f n1) rcs XIʼIL (1), POL (1)",
+  "examples": [
+    {
+      "example_maya": "Xiʼ-xiʼil u-pol aʼ paal-ej",
+      "example_spa": "El pelo del niño está parado, tieso",
+      "dialect": "Itza'/Spanish"
+    }
+  ],
+  "uuid": "6fd49530-b898-4570-b0f4-b32f403ab3f9"
+}

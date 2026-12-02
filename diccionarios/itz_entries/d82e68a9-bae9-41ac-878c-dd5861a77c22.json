@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼaʼaptik",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "apretarlo, ajustarlo, acuñarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt cfr kʼaapkuntik",
+  "examples": [
+    {
+      "example_maya": "U-gabeetaj-il aʼ meesaj-ej jach kool i tan-in-kʼaʼap-t-ik",
+      "example_spa": "La gaveta de la mesa está floja y estoy ajustándola",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "d82e68a9-bae9-41ac-878c-dd5861a77c22"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzinaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "agachado",
+  "definitionDialect": "es",
+  "additional_text": "part1 sin chinaʼan",
+  "examples": [
+    {
+      "example_maya": "Tzin-aʼan u-pol aʼ wakax-ej",
+      "example_spa": "Está agachada la cabeza del ganado",
+      "dialect": null
+    }
+  ],
+  "uuid": "a9c90d09-8d74-48d1-b4d9-5e8531489962"
+}

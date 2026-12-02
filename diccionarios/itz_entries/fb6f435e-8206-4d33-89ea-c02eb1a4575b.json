@@ -1,0 +1,29 @@
+{
+  "entryWord": "-tziil (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "entidad plana, entidad delgada, entitad rasgable",
+  "definitionDialect": "es",
+  "additional_text": "cln rz TZIL (2)",
+  "examples": [
+    {
+      "example_maya": "jun=tziil nokʼ",
+      "example_spa": "una pieza de ropa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tal-es ten kaʼ=tziil waj",
+      "example_spa": "Tráeme dos tortillas",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jun=tziil juʼum",
+      "example_spa": "Una hoja de papel",
+      "dialect": null
+    }
+  ],
+  "uuid": "fb6f435e-8206-4d33-89ea-c02eb1a4575b"
+}

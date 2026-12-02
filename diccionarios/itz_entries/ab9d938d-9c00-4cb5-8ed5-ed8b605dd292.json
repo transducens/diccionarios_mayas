@@ -1,0 +1,24 @@
+{
+  "entryWord": "tipʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "nacer, salir",
+  "definitionDialect": "",
+  "additional_text": "vir (19932/247) ʼvi(celer) sin tichil",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tipʼ-il ekʼ",
+      "example_spa": "Está saliendo, apareciendo la estrella",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tipʼ-ij aʼ mejen ʼik-ej",
+      "example_spa": "Salieron los chilitos",
+      "dialect": null
+    }
+  ],
+  "uuid": "ab9d938d-9c00-4cb5-8ed5-ed8b605dd292"
+}

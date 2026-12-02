@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼuʼulil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "glándula hinchada de, amígdalas de",
+  "definitionDialect": "",
+  "additional_text": "(a) n3a",
+  "examples": [
+    {
+      "example_maya": "u-bʼuʼul-il in-kal",
+      "example_spa": "mis amígdalas",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-bʼuʼul-il in-xikin",
+      "example_spa": "la glandula de mi oreja",
+      "dialect": null
+    }
+  ],
+  "uuid": "d84c7f5f-7e34-4850-b992-7e46ae857afe"
+}

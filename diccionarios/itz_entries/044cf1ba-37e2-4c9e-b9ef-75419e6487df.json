@@ -1,0 +1,24 @@
+{
+  "entryWord": "kaʼ-tal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "venir otra vez",
+  "definitionDialect": "",
+  "additional_text": "cptvi (REPET & vir) rz KA- (2)",
+  "examples": [
+    {
+      "example_maya": "Bì-kin a-kaʼ=tal?",
+      "example_spa": "¿Cuándo vienes otra vez?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ kaʼ=tal-ij",
+      "example_spa": "No volvió a venir",
+      "dialect": null
+    }
+  ],
+  "uuid": "044cf1ba-37e2-4c9e-b9ef-75419e6487df"
+}

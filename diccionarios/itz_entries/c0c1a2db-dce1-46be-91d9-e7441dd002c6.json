@@ -1,0 +1,19 @@
+{
+  "entryWord": "toj-päkʼaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "surcado, sembrado recto, bien sembrado",
+  "definitionDialect": "",
+  "additional_text": "part1 (adv & part1) rcs TOJ (3), PÄKʼ (2)",
+  "examples": [
+    {
+      "example_maya": "A-päkʼ-aJ-al-ej toj=päkʼ-aʼan",
+      "example_spa": "Tu siembra está bien surcada",
+      "dialect": null
+    }
+  ],
+  "uuid": "c0c1a2db-dce1-46be-91d9-e7441dd002c6"
+}

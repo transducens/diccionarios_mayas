@@ -1,0 +1,24 @@
+{
+  "entryWord": "tzʼäkbʼäl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "curarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "pasl",
+  "examples": [
+    {
+      "example_maya": "Maʼan mix=tuʼux k-u-tzʼäk-bʼ-äl kʼoj-aʼan",
+      "example_spa": "No había donde curar enfermos (19912345)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ kaJ-ak u-tal aj-Jwan ti tzʼäk-bʼ-äl",
+      "example_spa": "No ha comenzado a venir Juan a curarse (19933/24)",
+      "dialect": null
+    }
+  ],
+  "uuid": "7d47c868-78a0-4d7f-8aae-f7aaac931a6b"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "pribʼaartik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "darle ataque",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt",
+  "examples": [
+    {
+      "example_maya": "Aʼ ikʼ-ej t-u-pribʼaar-t-aj aʼ winik-ej",
+      "example_spa": "El aire le dio ataques al hombre",
+      "dialect": null
+    }
+  ],
+  "uuid": "01a53a5b-d144-463c-b718-71adc69be26c"
+}

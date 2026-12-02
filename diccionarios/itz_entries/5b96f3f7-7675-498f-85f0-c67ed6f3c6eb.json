@@ -1,0 +1,19 @@
+{
+  "entryWord": "xiʼxiʼilbʼaj",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sentir frío (antes de fiebre), pararse (pelo)",
+  "definitionDialect": "Spanish",
+  "additional_text": "vaf (a) rz XIʼIL (1) cfr xiʼxiʼiltal; xiʼxiʼil-keʼel (b), xiʼxiʼil-keʼeltal",
+  "examples": [
+    {
+      "example_maya": "Tan-u-xiʼ-xiʼil-bʼaj u-tzoʼotz-el u-pol",
+      "example_spa": "Su pelo está parándose, poniéndose tieso",
+      "dialect": "Itza'/Spanish"
+    }
+  ],
+  "uuid": "5b96f3f7-7675-498f-85f0-c67ed6f3c6eb"
+}

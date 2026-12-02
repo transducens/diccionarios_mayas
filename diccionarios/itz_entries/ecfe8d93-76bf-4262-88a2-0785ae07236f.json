@@ -1,0 +1,39 @@
+{
+  "entryWord": "KʼABʼ (2)",
+  "entryWordDialect": null,
+  "altEntryWord": "kʼabʼ (2a)",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "brazo, mano, rama",
+  "definitionDialect": "Español",
+  "additional_text": "N cfr KÄʼ (1); ajkakʼaʼat-kab-koj, al kabʼ, al ukabʼ, ʼaxil ukʼabʼ, jat-kabʼ, kal kʼabʼ, kal ukabʼ, kʼabʼ suurdʼaj ff, kʼatik ukʼabʼ, kakʼaʼat-kabʼ-koj, manäl ukabʼ tuyich, mächik ukʼabʼ ff, meekʼaʼan ukabʼ, meekʼtik ukʼabʼ, mochʼ kʼabʼ, mochʼ ukʼabʼ, moʼok kʼabʼ, moʼok ukʼabʼ, moʼok uwaatzʼkʼabʼ, moʼok uyal kabʼ, moʼok uyal ukabʼ, muchʼ-kʼabʼ, mukʼkabʼ, mukʼ ukabʼ, mumil ubakel kʼabʼ, mumil ubakel ukabʼ, naʼ uyal kabʼ, naʼ uyal ukabʼ, naʼyal kʼabʼ, ʼoʼolkijil uyal ukʼabʼ, pach kʼabʼ, papax-kabʼ, pʼoʼik ukʼabʼ, sätzik ukabʼ, säsäätzik ukʼabʼ, taan kabʼ, taan ukabʼ, tup uyal ukʼabʼ, tʼupil uyal ukʼabʼ, tzik ukabʼ, waatzʼkʼabʼ, waatzʼ ukʼabʼ, wolik ukʼabʼ nla (19911290-91) (1992146) (19926/119b) cfr käʼ(1); ajkakaat-kab-koj, al kabʼ, al ukabʼ, ʼaxil ukabʼ, jat-kʼabʼ, kal kʼabʼ, kal ukʼabʼ, kʼabʼsuurdʼaj ff, kakʼaʼat-kʼab-koj, katik ukʼabʼ, manäl ukabʼtuyich, mächik ukabʼff, meekʼaʼan ukʼabʼ, meekʼtik ukʼabʼ, mochʼ kʼabʼ, mochʼ ukʼabʼ, moʼok kabʼ, moʼok ukabʼ, moʼok uwaatzʼ kabʼ, moʼok uyal kʼabʼ, moʼok uyal ukʼabʼ, muchʼ-kabʼ, mukʼ kʼabʼ, mukʼ ukʼabʼ, mumil ubakel kʼabʼ, mumil ubʼakel ukʼabʼ, naʼ uyal kabʼ, naʼ uyal ukʼabʼ, naʼ yal kʼabʼ, ʼoʼolkijil uyal ukabʼ, pach kabʼ, papax-kʼabʼ, pʼoʼik ukabʼ, sätzik ukab, säsäätzik ukabʼ, taan kʼabʼ taan ukʼabʼ, tʼup uyal ukʼabʼ, tʼupil uyal ukʼabʼ, tzik ukʼabʼ, waatzʼ kʼabʼ, waatz ukʼabʼ, wolik ukʼabʼ",
+  "examples": [
+    {
+      "example_maya": "ukabʼ tojil",
+      "example_spa": "brazo derecho",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-kʼabʼ suurdʼoj",
+      "example_spa": "su brazo izquierdo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chokʼ-oʼ a-kab-iij-ej, t-u-kaʼ=pel-il",
+      "example_spa": "Mete tus dos manos allí",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-mäch-aj u-kabʼaʼ winik-ej",
+      "example_spa": "Le agarró la mano del hombre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼnaraanjaj-ej tan-u-chin-il u-kʼabʼet-el u-al-il uy-ich",
+      "example_spa": "La naranja se está agachando las ramas con el peso de las frutas",
+      "dialect": null
+    }
+  ],
+  "uuid": "ecfe8d93-76bf-4262-88a2-0785ae07236f"
+}

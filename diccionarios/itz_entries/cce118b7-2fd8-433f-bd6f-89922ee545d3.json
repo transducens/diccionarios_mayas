@@ -1,0 +1,24 @@
+{
+  "entryWord": "tuyoʼlal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "por causa de, por su culpa, por",
+  "definitionDialect": "",
+  "additional_text": "nr (prep-3A-prep) rcs TIʼ (2), OKʼ (1) cfr yokʼ (b), yokʼolal (a), yoʼlal (a)",
+  "examples": [
+    {
+      "example_maya": "T-uy-oʼ-l-al aj-Jwan-ej maʼ t-in-tzʼon-aj aʼ keej-ej",
+      "example_spa": "Por la culpa de Juan no tiré el venado",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-tzʼon-aj aʼ keej-ej t-uy-oʼ-l-al aj-Jwan",
+      "example_spa": "Tiré el venado por Juan",
+      "dialect": null
+    }
+  ],
+  "uuid": "cce118b7-2fd8-433f-bd6f-89922ee545d3"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "topʼ (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "florear, florecer, reventar",
+  "definitionDialect": "es",
+  "additional_text": "ap Forma única cfr ajtopʼ, ixtopʼ",
+  "examples": [
+    {
+      "example_maya": "ya tan-u-topʼ",
+      "example_spa": "ya está floreando",
+      "dialect": null
+    },
+    {
+      "example_maya": "topʼ-n-aj-ij",
+      "example_spa": "floreó",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik-ej tan-u-topʼ",
+      "example_spa": "El hombre está reventando (piedra)",
+      "dialect": null
+    }
+  ],
+  "uuid": "36c2d315-396b-4e16-906c-3f3c8b2aee67"
+}

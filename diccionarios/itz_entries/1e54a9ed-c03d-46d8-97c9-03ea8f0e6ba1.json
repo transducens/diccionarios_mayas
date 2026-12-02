@@ -1,0 +1,19 @@
+{
+  "entryWord": "jäpbʼäl uchiʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "abrirle la boca",
+  "definitionDialect": "Spanish",
+  "additional_text": "frvi (pas1 n1b) rz CHI (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-jäp-bʼ-äl u-chiʼ y-okʼ u-bʼel uy-uk-ul",
+      "example_spa": "Están abriéndole la boca para que se vaya la bebida",
+      "dialect": null
+    }
+  ],
+  "uuid": "1e54a9ed-c03d-46d8-97c9-03ea8f0e6ba1"
+}

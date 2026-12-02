@@ -1,0 +1,29 @@
+{
+  "entryWord": "sikʼsik uyool",
+  "entryWordDialect": "itza",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "enojarlo",
+  "definitionDialect": "es",
+  "additional_text": "frvt (caus1 nlb) ʼpas2, ʼvr rz OOL (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-in-sikʼ-s-ik uy-ool",
+      "example_spa": "Estoy enojándolo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-sikʼ-s-ik inw-ool",
+      "example_spa": "Me está enfadando",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-läj-ik in-kik-ej k-u-sikʼ-s-ik inw-ool",
+      "example_spa": "Cuando le da bofetadas a mi hermana me enfado",
+      "dialect": null
+    }
+  ],
+  "uuid": "835bc16a-5640-40f7-be70-adba13bfb476"
+}

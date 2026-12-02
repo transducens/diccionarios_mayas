@@ -1,0 +1,19 @@
+{
+  "entryWord": "täsik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estibarse",
+  "definitionDialect": "es",
+  "additional_text": "vr",
+  "examples": [
+    {
+      "example_maya": "Tan-u-täs-ik u-bʼaj-ooʼ",
+      "example_spa": "Están alineándose",
+      "dialect": null
+    }
+  ],
+  "uuid": "7be456a0-9e20-42f3-92af-aec12b178f9b"
+}

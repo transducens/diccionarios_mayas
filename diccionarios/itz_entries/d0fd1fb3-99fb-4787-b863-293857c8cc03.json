@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzunik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pegarse (en líquido)",
+  "definitionDialect": "",
+  "additional_text": "vr",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej k-u-tzun-ik u-bʼaj t-aʼ jaʼ-ej",
+      "example_spa": "El hombre se pega al agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "d0fd1fb3-99fb-4787-b863-293857c8cc03"
+}

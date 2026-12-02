@@ -1,0 +1,19 @@
+{
+  "entryWord": "jopal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "prendido",
+  "definitionDialect": "es",
+  "additional_text": "part3 (19932/887)",
+  "examples": [
+    {
+      "example_maya": "Jop-al in-kʼaakʼ-ej",
+      "example_spa": "Está prendido mi fuego",
+      "dialect": null
+    }
+  ],
+  "uuid": "ed7bd397-30a3-4e3e-8637-bb3ecae7d5c1"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "maʼ tun",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "no pues, pues no (¿y por qué?)",
+  "definitionDialect": "",
+  "additional_text": "fradv (neg adv) rz TUN (2) cfr maʼak tun",
+  "examples": [
+    {
+      "example_maya": "Maʼ tun xiʼik aj-Jwan?",
+      "example_spa": "¿No se ha ido Juan?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ tun jan-ak",
+      "example_spa": "Todavía no ha comido",
+      "dialect": null
+    }
+  ],
+  "uuid": "0884562b-9e2a-4f04-92e2-6af5776246bd"
+}

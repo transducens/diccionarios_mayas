@@ -1,0 +1,24 @@
+{
+  "entryWord": "akʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "bejuco de",
+  "definitionDialect": "Spanish",
+  "additional_text": "(a) n3a rz AKʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Laj chʼäk-aʼan u(y)-akʼ-il",
+      "example_spa": "Están todos cortados los bejucos (1991825)",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-laj=tikin-kun-t-es-aj uy-akʼ-il",
+      "example_spa": "Todo secó su bejuco (199124498)",
+      "dialect": null
+    }
+  ],
+  "uuid": "4dd440c3-ef0c-4f7f-959b-160590de9457"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "tichʼ-kʼaakʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "alumbrarlo",
+  "definitionDialect": "Español",
+  "additional_text": "cptvt (ap & n1) (1991214) (19911110-11) rz KʼAAKʼ (1)",
+  "examples": [
+    {
+      "example_maya": "kaʼ kap-een in-tich-kʼakʼ-t-ej tulakal u-bʼaakʼ",
+      "example_spa": "entonces comencé a alumbrar toda la vuelta",
+      "dialect": null
+    },
+    {
+      "example_maya": "tiʼ-aʼal kaʼ ki-tichʼ=kʼakʼ-t-ej aʼ kol jeʼ-laʼ-ej",
+      "example_spa": "para que alumbremos la milpa esta",
+      "dialect": null
+    }
+  ],
+  "uuid": "459b33ac-bc67-4454-a89a-a3a9378461ed"
+}

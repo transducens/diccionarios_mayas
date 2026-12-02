@@ -1,0 +1,19 @@
+{
+  "entryWord": "jäpik uchiʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "abrir la boca",
+  "definitionDialect": "Spanish",
+  "additional_text": "frvt (vtr & n1b) rz CHIʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-jäp-ik u-chiʼ",
+      "example_spa": "Está abriendo su boca",
+      "dialect": null
+    }
+  ],
+  "uuid": "c2a7567a-ff36-4650-ada1-176edb994d8d"
+}

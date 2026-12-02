@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼaxil niʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "bozal (lit, amarre de la nariz)",
+  "definitionDialect": "Spanish",
+  "additional_text": "frnposd (n3a of n1) rcs KʼÄX (1), NIʼ (1) cfr kʼax (b)",
+  "examples": [
+    {
+      "example_maya": "tan-u-tzik u-kʼax-il u-niʼ (wakax)",
+      "example_spa": "está poniendo bozal (al ganado)",
+      "dialect": null
+    }
+  ],
+  "uuid": "28ee0429-6be6-44b0-a1cd-e43dd64919c3"
+}

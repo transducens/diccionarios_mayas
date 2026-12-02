@@ -1,0 +1,19 @@
+{
+  "entryWord": "xaax",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "lado (acostado)",
+  "definitionDialect": "Spanish",
+  "additional_text": "(1a) nlb Sólo se usa cuando una persona está acostada cfr tzeel (2)",
+  "examples": [
+    {
+      "example_maya": "Man-en waʼyej t-in-xaax",
+      "example_spa": "Pasá aquí a mi lado",
+      "dialect": null
+    }
+  ],
+  "uuid": "25d66ac3-e095-469d-a604-fecbcc36551f"
+}

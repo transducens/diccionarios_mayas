@@ -1,0 +1,19 @@
+{
+  "entryWord": "teʼloʼiʼij",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "allá",
+  "definitionDialect": "Español",
+  "additional_text": "adv Generalmente lugar ya mencionado rcs TEʼ (3), -LOʼ (1) cfr -iʼij (1b), teʼ -iʼij, teʼiʼij",
+  "examples": [
+    {
+      "example_maya": "Teʼ-loʼ-iʼij",
+      "example_spa": "Allí es",
+      "dialect": null
+    }
+  ],
+  "uuid": "66c3ca9a-a547-4c8e-9e5a-86e5d2e807fd"
+}

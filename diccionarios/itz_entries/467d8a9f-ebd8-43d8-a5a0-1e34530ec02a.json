@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼutzʼkinbʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ahumarlo",
+  "definitionDialect": "es",
+  "additional_text": "(a) pas1 var bʼutzʼkunbʼul",
+  "examples": [
+    {
+      "example_maya": "Aʼ naj-ej jach bʼutzʼ-kim-bʼ-ij",
+      "example_spa": "La casa la ahumaron",
+      "dialect": null
+    }
+  ],
+  "uuid": "467d8a9f-ebd8-43d8-a5a0-1e34530ec02a"
+}

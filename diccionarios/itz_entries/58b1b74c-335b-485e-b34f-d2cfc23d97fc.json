@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼakʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "asarlo, ponerlo sobre fuego",
+  "definitionDialect": "es",
+  "additional_text": "vt rz KAAKʼ (1) cfr kʼaaktik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-kak-t-ik",
+      "example_spa": "Está poniéndolo sobre el fuego",
+      "dialect": null
+    }
+  ],
+  "uuid": "58b1b74c-335b-485e-b34f-d2cfc23d97fc"
+}

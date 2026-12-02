@@ -1,0 +1,19 @@
+{
+  "entryWord": "pʼaʼ-lemak uchiʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "abrir y cerrar su boca",
+  "definitionDialect": "Español",
+  "additional_text": "frest (cptadj n1) rcs PʼAʼ (1), LEM (1), CHIʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej, chen pʼaʼ=lem-ak u-chiʼ Ya tan-u-kim-il",
+      "example_spa": "El hombre sólo abre y cierra su boca Ya está muriendo",
+      "dialect": null
+    }
+  ],
+  "uuid": "d64e8f19-85e3-41b3-95dd-40e94a02f484"
+}

@@ -1,0 +1,39 @@
+{
+  "entryWord": "chukal",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "completo, cabal",
+  "definitionDialect": "Spanish",
+  "additional_text": "part3 (19932/322)",
+  "examples": [
+    {
+      "example_maya": "A: T-a-xok-aj aʼ tzimin-ooʼ-ej?",
+      "example_spa": "A: ¿Contaste las bestias?",
+      "dialect": null
+    },
+    {
+      "example_maya": "B: T-in-xok-aj Laj chuk-al-ooʼ",
+      "example_spa": "B: Lo conté Todos están completos",
+      "dialect": null
+    },
+    {
+      "example_maya": "A: Chuk-al maʼloʼ a-pʼis?",
+      "example_spa": "A: ¿Está bien cabal tu pesa, medida?",
+      "dialect": null
+    },
+    {
+      "example_maya": "B: Jach chuk-al",
+      "example_spa": "B: Está cabal",
+      "dialect": null
+    },
+    {
+      "example_maya": "A-pʼis-ej maʼ chuk-al",
+      "example_spa": "Tu medida no está completa",
+      "dialect": null
+    }
+  ],
+  "uuid": "93d01aee-b067-48b3-9358-b969e1029785"
+}

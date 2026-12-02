@@ -1,0 +1,29 @@
+{
+  "entryWord": "bʼaʼaxtak",
+  "entryWordDialect": "General",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cosas, mercadería",
+  "definitionDialect": "General",
+  "additional_text": "nla (plural) (19912135) (19799/2756) (19932/2552) Muchas veces se forma el plural de bʼaʼax con -tak cfr yan yaabʼ bʼaʼaxtak tiʼij, yan yaabʼ ubʼaʼaxtak, yaabʼ bʼaʼaxtak tech ff, yaabʼ tech bʼaʼaxtak ff",
+  "examples": [
+    {
+      "example_maya": "k-u-chäk-ik aʼ bʼaʼax-tak mum-ej",
+      "example_spa": "coce las cosas tiernas",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kaʼaj in-män-äʼ bʼaʼax-tak",
+      "example_spa": "Voy a comprar unas cosas",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tal-es ten bʼaʼax-tak",
+      "example_spa": "Tráeme cosas",
+      "dialect": null
+    }
+  ],
+  "uuid": "d3f8ad02-81c6-4113-a254-63302e8712c1"
+}

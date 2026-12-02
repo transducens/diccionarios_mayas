@@ -1,0 +1,24 @@
+{
+  "entryWord": "chujbʼeʼen",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "quemable, bueno para quemar",
+  "definitionDialect": "Spanish",
+  "additional_text": "adj4c (19932/518) (19932/519)",
+  "examples": [
+    {
+      "example_maya": "Aʼ siʼ-ej jach chuj-bʼeʼen",
+      "example_spa": "La leña es muy quemable, buena para quemar",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ kol-ej yaj chuj-bʼeʼen",
+      "example_spa": "La milpa ya es quemable, está buena para el fuego",
+      "dialect": null
+    }
+  ],
+  "uuid": "50a29e85-3082-4d43-b71b-f9b9cee8a118"
+}

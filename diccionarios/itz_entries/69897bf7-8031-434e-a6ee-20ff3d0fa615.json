@@ -1,0 +1,19 @@
+{
+  "entryWord": "motor",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "motor, lancha",
+  "definitionDialect": "",
+  "additional_text": "nla (19807/3113) rz MOTOOR (1) cfr motoor (1a)",
+  "examples": [
+    {
+      "example_maya": "T-aʼ motor bʼin-ij ti Peten-ej, te bʼin-ij jun=tuul aʼ winik-iʼij",
+      "example_spa": "En el motor que fue a Flores, allí fue uno de los hombres",
+      "dialect": null
+    }
+  ],
+  "uuid": "69897bf7-8031-434e-a6ee-20ff3d0fa615"
+}

@@ -1,0 +1,59 @@
+{
+  "entryWord": "kaʼnal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "arriba, alto",
+  "definitionDialect": "es",
+  "additional_text": "adj4b, adv adj(redup) rz KAʼAN (3) cfr kaʼnal-kaʼnal",
+  "examples": [
+    {
+      "example_maya": "Kaʼn-al yan",
+      "example_spa": "Está arriba",
+      "dialect": null
+    },
+    {
+      "example_maya": "Inw-otoch-ej jach kaʼn-al i a-tiaʼal-ej jach kab-al",
+      "example_spa": "Mi casa es muy alta y la tuya muy bajita",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼn-al aʼkʼaax, yan t-u-joʼol aʼ witz-ej",
+      "example_spa": "Es alta la montaña que está en la cabeza del cerro",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kan-al u-bak-el",
+      "example_spa": "Es alto de estatura",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ witz jeʼ-laʼjach kan-al",
+      "example_spa": "Este cerro es muy alto",
+      "dialect": null
+    },
+    {
+      "example_maya": "Nak-en kaʼn-al!",
+      "example_spa": "¡Sube arriba!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bin-ij jach kaʼn-al ti kʼaax",
+      "example_spa": "Se fue muy arriba en la montaña",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-im-bel kaʼn-al t-aʼ witz-ej",
+      "example_spa": "Me voy arriba del cerro, de la cuesta",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-im-bel kaʼn-al y-okʼ aʼwitz-ej",
+      "example_spa": "Me voy arriba sobre el cerro",
+      "dialect": null
+    }
+  ],
+  "uuid": "378d88b8-52d8-44ce-92a1-b74d300a1cbb"
+}

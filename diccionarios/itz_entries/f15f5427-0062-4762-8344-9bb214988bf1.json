@@ -1,0 +1,19 @@
+{
+  "entryWord": "tuʼpul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "apagarse",
+  "definitionDialect": "",
+  "additional_text": "vi rz TUP (2) cfr tupkʼaJal",
+  "examples": [
+    {
+      "example_maya": "Tzʼoʼk-ij u-tuʼp-ul aʼ kʼaakʼ-ej",
+      "example_spa": "Ya se apagó el incendio",
+      "dialect": null
+    }
+  ],
+  "uuid": "f15f5427-0062-4762-8344-9bb214988bf1"
+}

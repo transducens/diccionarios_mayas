@@ -1,0 +1,29 @@
+{
+  "entryWord": "-nak (1)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "participio",
+  "definitionDialect": "Español",
+  "additional_text": "PART (part4) Deriva participios de bases afectivas",
+  "examples": [
+    {
+      "example_maya": "Pʼu-pʼus-nak u-näkʼ,",
+      "example_spa": "Tiene el corazon agitado (19927/2816)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ya wo-wol-nak u-nekʼ aʼ tutz-ej",
+      "example_spa": "Ya está redonda la semilla del corozo (19932/ 874)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ cheʼ-ej bʼu-bʼuj-nak",
+      "example_spa": "El palo es rajable",
+      "dialect": null
+    }
+  ],
+  "uuid": "87642d1b-5b3a-4ed8-a585-e1f8c97e0807"
+}

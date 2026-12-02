@@ -1,0 +1,29 @@
+{
+  "entryWord": "muuchʼtal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "amontonarse, reunirse",
+  "definitionDialect": "es",
+  "additional_text": "vp Vocal de la raíz puede acortarse",
+  "examples": [
+    {
+      "example_maya": "Mu(u)chʼ-l-aj-ij aʼ ixiʼim-ej",
+      "example_spa": "Se amontonó el maizʼ",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tzʼoʼk-ij ki-muchʼ-tal",
+      "example_spa": "Ya nos reunimos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan ki-much-tal kaʼ-kaʼat",
+      "example_spa": "Tenemos que reunirnos más tarde",
+      "dialect": null
+    }
+  ],
+  "uuid": "8f7cfe4f-b598-41cb-bf47-4e8c81dce1cc"
+}

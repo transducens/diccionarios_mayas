@@ -1,0 +1,19 @@
+{
+  "entryWord": "joy-jaʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rociarlo con agua",
+  "definitionDialect": "es",
+  "additional_text": "cptvt (Af & n1) rz JAʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-joy-jaʼ-t-ik aʼ luʼum-ej",
+      "example_spa": "Está rociando agua en la tierra",
+      "dialect": null
+    }
+  ],
+  "uuid": "2c92bc2f-4e0a-417c-afe7-0017edd2d11a"
+}

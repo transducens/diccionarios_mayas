@@ -1,0 +1,29 @@
+{
+  "entryWord": "letzʼbʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "brillar (ej, de relámpago)",
+  "definitionDialect": "Spanish",
+  "additional_text": "vaf",
+  "examples": [
+    {
+      "example_maya": "Tan-u-letzʼ-bʼaj aʼ len=lem-ej, utak jaʼ",
+      "example_spa": "Está brillando el relámpago, va a venir agua",
+      "dialect": null
+    },
+    {
+      "example_maya": "Letzʼ-bʼaj-n-aj-ij aʼ len=-lem-ej",
+      "example_spa": "Brilló el relámpago",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-kʼaʼt-ij letzʼ-bʼaj",
+      "example_spa": "Quiere relampagar",
+      "dialect": null
+    }
+  ],
+  "uuid": "3a8c4cd0-5cd2-4185-ba70-bf4ba974ed7b"
+}

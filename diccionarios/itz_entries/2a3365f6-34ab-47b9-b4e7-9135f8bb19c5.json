@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼiibʼtik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "inscribirse",
+  "definitionDialect": "general",
+  "additional_text": "vr",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tzʼiibʼ-t-ik u-baj t-u-men bʼel u-kaʼaj ti käm-bʼal",
+      "example_spa": "Está inscribiéndose porque va a estudiar",
+      "dialect": null
+    }
+  ],
+  "uuid": "2a3365f6-34ab-47b9-b4e7-9135f8bb19c5"
+}

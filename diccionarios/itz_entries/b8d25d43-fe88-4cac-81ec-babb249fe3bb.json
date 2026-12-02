@@ -1,0 +1,39 @@
+{
+  "entryWord": "teʼloj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "allá",
+  "definitionDialect": "Español",
+  "additional_text": "adv (199117134-35) (19806/1544) (19927/2258) rcs TEʼ (3) -LOʼ (1) cfr teʼloʼ",
+  "examples": [
+    {
+      "example_maya": "li, teʼ-loj, kaʼ tal-ij jum=pʼe noj chem",
+      "example_spa": "I allí entonces vino una gran canoa",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-käx-t-ik-ech teʼ-loj i in-tech-ej jeʼ-laʼ-ech-ej",
+      "example_spa": "Te busque allí y tú, aquí estás",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pech-kun-t-ej teʼ-loj",
+      "example_spa": "Déjalo allí",
+      "dialect": null
+    },
+    {
+      "example_maya": "Max k-u-käj-tal teʼ-loj?",
+      "example_spa": "¿Quién vive allí?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik jeʼ-laj käj-aʼan teʼ-loj",
+      "example_spa": "Este hombre vive allí",
+      "dialect": null
+    }
+  ],
+  "uuid": "b8d25d43-fe88-4cac-81ec-babb249fe3bb"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "tales",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "traerlo",
+  "definitionDialect": "Español",
+  "additional_text": "caus1 (ETD, ETI) (197912/42a) cfr tasik",
+  "examples": [
+    {
+      "example_maya": "Tal-es waʼyeʼ!",
+      "example_spa": "¡Tráelo aquí!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tal-es ten jaʼ!",
+      "example_spa": "¡Tráeme agua!",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-täkaʼ-t-ik-ech a-tal-es bʼalum",
+      "example_spa": "Te estoy mandando a traer tigre",
+      "dialect": null
+    }
+  ],
+  "uuid": "cf5958c5-bdc2-463e-aadb-1784c9d89239"
+}

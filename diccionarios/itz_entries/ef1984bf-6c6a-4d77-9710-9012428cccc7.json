@@ -1,0 +1,24 @@
+{
+  "entryWord": "sätzʼik",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estirarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr (19927/1623) cfr satzʼkʼesik sin tʼinik",
+  "examples": [
+    {
+      "example_maya": "Sätzʼ-äʼ!",
+      "example_spa": "¡Estirálo!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaʼax u-kaʼaj moch-aʼan-ech? Sätzʼ-äʼ aw-ok",
+      "example_spa": "¿Por qué estás muy encogida? ¡Estirá tus canillas!",
+      "dialect": null
+    }
+  ],
+  "uuid": "ef1984bf-6c6a-4d77-9710-9012428cccc7"
+}

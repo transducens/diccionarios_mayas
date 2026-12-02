@@ -1,0 +1,19 @@
+{
+  "entryWord": "-mut (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "almud, medida de diez libras",
+  "definitionDialect": "general",
+  "additional_text": "cln",
+  "examples": [
+    {
+      "example_maya": "A-kʼaʼt-ij a-män-äʼ (waj) jun=mut-iʼij?",
+      "example_spa": "¿Quieres comprar (acaso) una medida de eso? (197911/3134)",
+      "dialect": null
+    }
+  ],
+  "uuid": "ce8eb969-e10d-4e6d-81a5-01d2576fc8da"
+}

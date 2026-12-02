@@ -1,0 +1,39 @@
+{
+  "entryWord": "mänik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "comprarlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr (1991417-18) (19799/ 2742) (197911/612) (197912/39a) ʼvr",
+  "examples": [
+    {
+      "example_maya": "In-kʼaʼt-ij in-män-äʼ maʼ koʼoj",
+      "example_spa": "Quiero comprarlo barato",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼa-laj jach ki inw-ool t-u-men, ya maʼan in-män-ik",
+      "example_spa": "Ahora estoy muy contento porque ya no tengo que comprarlo",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kʼaʼt-i(j) in-män-ä jun=pʼis nokʼ",
+      "example_spa": "Quiero comprar una medida de tela",
+      "dialect": null
+    },
+    {
+      "example_maya": "Joʼl-ej-i(j) chen tiʼij in-män-ik-al tal-een",
+      "example_spa": "Ayer sólo para comprarlo vine",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ cheʼ-ej mäm-bʼ-i(j) tiʼij u-bʼet-ik uy-otoch",
+      "example_spa": "La madera fue comprado para hacer su casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "f679638d-3149-4323-a5e7-a936dee9fbd1"
+}

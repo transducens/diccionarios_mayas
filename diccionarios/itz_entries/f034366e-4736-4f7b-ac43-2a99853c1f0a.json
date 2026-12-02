@@ -1,0 +1,19 @@
+{
+  "entryWord": "joʼoptik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rasparlo, rascarlo (con la pata)",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt ʼvr",
+  "examples": [
+    {
+      "example_maya": "Tan-u-joʼop-t-ik aʼluʼum-ej",
+      "example_spa": "Está rascando la tierra",
+      "dialect": null
+    }
+  ],
+  "uuid": "f034366e-4736-4f7b-ac43-2a99853c1f0a"
+}

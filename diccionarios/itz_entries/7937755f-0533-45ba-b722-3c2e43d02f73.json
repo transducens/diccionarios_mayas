@@ -1,0 +1,24 @@
+{
+  "entryWord": "pitil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "soltarse",
+  "definitionDialect": "general",
+  "additional_text": "vi (19926/1115a) rz PIT (1) cfr pitkʼaJal",
+  "examples": [
+    {
+      "example_maya": "Tan-u-pit-il aʼ cheʼ-ej",
+      "example_spa": "El palo está soltándose",
+      "dialect": null
+    },
+    {
+      "example_maya": "(19926/1110b) Aʼ kʼax-ej tan-u-pit-il",
+      "example_spa": "El amarre esta soltándose",
+      "dialect": null
+    }
+  ],
+  "uuid": "7937755f-0533-45ba-b722-3c2e43d02f73"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "ket etel",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "junto con",
+  "definitionDialect": "Español",
+  "additional_text": "frprep (adv prep) (19911734-35) rz ET (1)",
+  "examples": [
+    {
+      "example_maya": "Ok-ol-bʼ-ij jun=tuul wakax i tan-uy-aal-bʼ-äl ke aj-Josej t-uy-ok-l-aj I aj-Josej-ej maʼ jokʼ-ok Waʼyeʼ yan ket et-el aj-Jwan",
+      "example_spa": "Robaron una vaca y están diciendo que José se lo robó Y José no ha salido Aquí ha estado juntos con Juan",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Kaʼ t-u-kat-aj-ej, kaʼ muk-b-uk ket et-el uy-ätan",
+      "example_spa": "Entonces pidió que lo enterraran juntos con su mujer",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "e68633e7-7b90-42ef-a97e-c01aa2c285e0"
+}

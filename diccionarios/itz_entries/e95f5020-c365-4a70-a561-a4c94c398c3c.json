@@ -1,0 +1,19 @@
+{
+  "entryWord": "jolkʼaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ahoyarse (de golpe), desplomarse",
+  "definitionDialect": "es",
+  "additional_text": "vi (celer) (19927/1216) rz JOL (2) cfr jolol (1)",
+  "examples": [
+    {
+      "example_maya": "Jol-kʼ-aj-ij aʼ luʼum-ej",
+      "example_spa": "Se desplomó el hueco de la tierra",
+      "dialect": null
+    }
+  ],
+  "uuid": "e95f5020-c365-4a70-a561-a4c94c398c3c"
+}

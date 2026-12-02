@@ -1,0 +1,34 @@
+{
+  "entryWord": "tiʼij (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "para, para que",
+  "definitionDialect": "Spanish",
+  "additional_text": "SUB Contracción formado con pronombres del Juego A (op) var t- (3)",
+  "examples": [
+    {
+      "example_maya": "t-u-men aʼ kʼin-ooʼ-ej maʼ kiʼ tiʼij u-chʼäk-bʼ-äl cheʼ",
+      "example_spa": "porque los días no son buenos para cortar madera (19912115-16)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tiʼij u-täkaʼ-bʼ-äl",
+      "example_spa": "Para que lo manden (19802/3012)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tal-een tiʼij a-kin-s-ik-al",
+      "example_spa": "Vine para que lo mates (19803/179)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan u-ta=kʼin-ooʼ tiʼij u-män-ik-(al)-00ʼ",
+      "example_spa": "Tienen su dinero para comprarlo (19804/67)",
+      "dialect": null
+    }
+  ],
+  "uuid": "8556cdec-b9c8-412b-94d1-3b89b793de12"
+}

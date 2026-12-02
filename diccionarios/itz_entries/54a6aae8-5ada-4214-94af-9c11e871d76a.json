@@ -1,0 +1,19 @@
+{
+  "entryWord": "ajla-kʼin-ʼikʼ",
+  "entryWordDialect": "itza",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "viento del oriente",
+  "definitionDialect": "es",
+  "additional_text": "cptn2dii (cptadj[X & n1] & n1) rz LA- (1)",
+  "examples": [
+    {
+      "example_maya": "kaʼ ti wakʼ-ij jum=pʼeel aj-kʼaʼam=ikʼ aj-la=kʼin=ikʼ",
+      "example_spa": "cuando reventó un viento recio, el viento de verano (19923104-05)",
+      "dialect": "itza"
+    }
+  ],
+  "uuid": "54a6aae8-5ada-4214-94af-9c11e871d76a"
+}

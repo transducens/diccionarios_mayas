@@ -1,0 +1,24 @@
+{
+  "entryWord": "kʼaaxil (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "montaña de",
+  "definitionDialect": "Spanish",
+  "additional_text": "n3a (19933/107)",
+  "examples": [
+    {
+      "example_maya": "T-u-toj-il aj-xäman-ej yan tuʼux kaʼnal u-kʼaax-il",
+      "example_spa": "En la dirección del norte es donde está bien alta la montaña",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan ox=tuul u-yum-il (u-)kʼaax-il Lakandʼon",
+      "example_spa": "Hay tres dueños del bosque Lacandón",
+      "dialect": null
+    }
+  ],
+  "uuid": "3fd9103a-b84c-400f-a232-40afa74c71ad"
+}

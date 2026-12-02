@@ -1,0 +1,19 @@
+{
+  "entryWord": "chʼinik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tirarlo (a mano)",
+  "definitionDialect": "",
+  "additional_text": "vtr cfr chʼin-chʼinik, joch-chʼintik, wax-chʼintik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-chʼin-ik aʼ tun-ich-ej",
+      "example_spa": "Está tirando la piedra",
+      "dialect": null
+    }
+  ],
+  "uuid": "18f9e9d9-d82e-47fe-8fce-d6920da0d3fe"
+}

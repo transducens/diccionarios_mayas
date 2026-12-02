@@ -1,0 +1,29 @@
+{
+  "entryWord": "kʼuukʼ (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "retoño, hijo (informal)",
+  "definitionDialect": "",
+  "additional_text": "nval cfr ajjun-kʼuukʼ, ixkʼukʼ-sukuʼun, jun-kʼuukʼ, kʼukʼ-sukuʼun",
+  "examples": [
+    {
+      "example_maya": "aʼ kʼuukʼ-ej",
+      "example_spa": "el retoño",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼyan-ak a-kuuk?",
+      "example_spa": "¿No has tenido retoño?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ cheʼ-ej tan-u-yan-tal yaabʼu-kʼuukʼ",
+      "example_spa": "El palo está teniendo bastante retoño",
+      "dialect": null
+    }
+  ],
+  "uuid": "a97a2215-bdb4-4394-9977-ba247114f086"
+}

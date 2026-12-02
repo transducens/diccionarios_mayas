@@ -1,0 +1,19 @@
+{
+  "entryWord": "naksik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "toparlo, arrimarlo",
+  "definitionDialect": "Español",
+  "additional_text": "vtr cfr näkik",
+  "examples": [
+    {
+      "example_maya": "Tan-in-nak-s-ik in-kot t-aʼ witz-ej",
+      "example_spa": "Estoy topando mi cerco al cerro",
+      "dialect": null
+    }
+  ],
+  "uuid": "30e11c3b-5d0c-4842-b2b3-a1dc71c40f7b"
+}

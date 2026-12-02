@@ -1,0 +1,19 @@
+{
+  "entryWord": "chulik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "escurrirse",
+  "definitionDialect": "es",
+  "additional_text": "vr (199122128-129) cfr chulbʼaj",
+  "examples": [
+    {
+      "example_maya": "t-u-men teʼ yan u-chul(-ik) u-bʼaj, tulakal uy-itz aʼ cheʼ-ej",
+      "example_spa": "porque allí tiene que escurrirse, toda la resina del palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "c7e31d64-5a3f-4bca-bf67-ac9a4bb148dd"
+}

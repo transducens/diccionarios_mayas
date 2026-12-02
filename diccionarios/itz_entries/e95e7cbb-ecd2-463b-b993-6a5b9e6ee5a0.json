@@ -1,0 +1,19 @@
+{
+  "entryWord": "tooltik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "valorarse, ponerse precio",
+  "definitionDialect": "",
+  "additional_text": "vr",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej k-u-tool-t-ik ubʼaj t-aʼ meyaj-ej",
+      "example_spa": "El hombre se valora en el trabajo",
+      "dialect": null
+    }
+  ],
+  "uuid": "e95e7cbb-ecd2-463b-b993-6a5b9e6ee5a0"
+}

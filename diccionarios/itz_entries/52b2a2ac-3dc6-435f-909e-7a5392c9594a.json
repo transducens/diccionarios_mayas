@@ -1,0 +1,24 @@
+{
+  "entryWord": "ajkänan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cuidador",
+  "definitionDialect": "",
+  "additional_text": "nag ajkänan > ajkänaan (op) rz KÄN (2) var ajkänaan cfr känan (b)",
+  "examples": [
+    {
+      "example_maya": "I kʼoch-00ʼ aj-kän-an-ooʼ",
+      "example_spa": "I llegaron los vigilantes (1992165)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-kän-an tan-u-pʼix=ʼich",
+      "example_spa": "El cuidador está velando",
+      "dialect": null
+    }
+  ],
+  "uuid": "52b2a2ac-3dc6-435f-909e-7a5392c9594a"
+}

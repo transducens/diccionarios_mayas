@@ -1,0 +1,19 @@
+{
+  "entryWord": "jäwkuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ponerlo boca arriba, dar vuelta a cosa ancha, dar vuelta boca arriba",
+  "definitionDialect": "Spanish",
+  "additional_text": "caus2 var jäjkuntik",
+  "examples": [
+    {
+      "example_maya": "Jwan, jäw-kun-t-ej aʼ taabʼlaj!",
+      "example_spa": "Juan, ¡dále vuelta al tablón!",
+      "dialect": null
+    }
+  ],
+  "uuid": "95416fc0-ba6e-4420-a656-e303bc72c3e4"
+}

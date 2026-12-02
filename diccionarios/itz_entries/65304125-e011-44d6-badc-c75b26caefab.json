@@ -1,0 +1,29 @@
+{
+  "entryWord": "kätaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "atravesado",
+  "definitionDialect": "",
+  "additional_text": "part1 (19927/1715) (19927/1616) (19927/ 2739)",
+  "examples": [
+    {
+      "example_maya": "Aʼ cheʼ-ej kät-aʼan t-uy-ok aʼ ja-ej",
+      "example_spa": "El palo está atravesado en el riiyo(j)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Αʼ wakax-ej waʼan kät-aʼan t-aʼ bʼej-ej",
+      "example_spa": "El ganado está parado, atrevesado sobre el camino",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ cheʼ-oo-ej kät-aʼan(u-baj)-ooʼ",
+      "example_spa": "Los palos están cruzados",
+      "dialect": null
+    }
+  ],
+  "uuid": "65304125-e011-44d6-badc-c75b26caefab"
+}

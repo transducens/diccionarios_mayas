@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzeʼej (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "astillarse",
+  "definitionDialect": "es",
+  "additional_text": "vact cfr ajtzeʼej, ixtzeʼej, tzeʼejbʼaj",
+  "examples": [
+    {
+      "example_maya": "Tzeʼej-n-aj-ij aʼ cheʼ-ej",
+      "example_spa": "El palo se astilló",
+      "dialect": null
+    }
+  ],
+  "uuid": "997cef79-05bc-4008-8992-73c8794b0e0c"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "tichil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "brotar, nacer, salirse",
+  "definitionDialect": "Español",
+  "additional_text": "vir No se usa con referencia a estrellas rz TICH (2) cfr tichkʼaJal sin tipʼil",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tich-il u-näl-il in-kol",
+      "example_spa": "Está naciendo el maíz de mi milpa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-tich-il u-kaachoj in-wakax",
+      "example_spa": "Está saliendo el cuerno de mi ganado",
+      "dialect": null
+    }
+  ],
+  "uuid": "f7608db6-faa9-48e1-ad05-cbfd751e823b"
+}

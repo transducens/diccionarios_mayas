@@ -1,0 +1,19 @@
+{
+  "entryWord": "ichʼak kʼaan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "malla de hamaca",
+  "definitionDialect": "Spanish",
+  "additional_text": "frnposd (n1b of n1) cfr kʼabʼ kʼaan",
+  "examples": [
+    {
+      "example_maya": "uy- ichʼak in-kʼaan",
+      "example_spa": "la malla de mi hamaca",
+      "dialect": null
+    }
+  ],
+  "uuid": "2521ad9d-39fd-4c40-a983-70b22bc337f1"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "leʼleepʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "leleepʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "algo rayado",
+  "definitionDialect": "Spanish",
+  "additional_text": "adj (redup) leʼ-leepʼ > leleepʼ (op) rz LEEPʼ (2) cfr leʼleʼepʼ, leepʼ (2c) sin leʼleetʼ",
+  "examples": [
+    {
+      "example_maya": "Aʼ cheʼ-ej le-leepʼ",
+      "example_spa": "El palo está algo piqueado la cascara",
+      "dialect": null
+    },
+    {
+      "example_maya": "Le-leepʼ u-pach aʼ ʼayim ej",
+      "example_spa": "El lomo del lagarto está chiboludo",
+      "dialect": null
+    }
+  ],
+  "uuid": "ba29cb4c-3f6e-454e-bef5-7979a77459ec"
+}

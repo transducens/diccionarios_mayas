@@ -1,0 +1,19 @@
+{
+  "entryWord": "pʼuchik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aporrearlo (con garrote)",
+  "definitionDialect": "general",
+  "additional_text": "vtr",
+  "examples": [
+    {
+      "example_maya": "Tan-u-pʼuch-ik aʼ ixiʼim-ej",
+      "example_spa": "Está aporreando el maíz (para sacar los granos)",
+      "dialect": null
+    }
+  ],
+  "uuid": "6178365f-2ed3-4673-a342-b6ef3220b16f"
+}

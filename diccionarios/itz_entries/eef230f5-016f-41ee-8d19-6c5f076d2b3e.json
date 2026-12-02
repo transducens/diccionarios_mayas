@@ -1,0 +1,19 @@
+{
+  "entryWord": "sulik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "remojarlo, pegarlo al liquido",
+  "definitionDialect": "",
+  "additional_text": "vtr sin bʼosik",
+  "examples": [
+    {
+      "example_maya": "Sul-uʼ aʼ sum-ej",
+      "example_spa": "¡Remojá el lazo!",
+      "dialect": null
+    }
+  ],
+  "uuid": "eef230f5-016f-41ee-8d19-6c5f076d2b3e"
+}

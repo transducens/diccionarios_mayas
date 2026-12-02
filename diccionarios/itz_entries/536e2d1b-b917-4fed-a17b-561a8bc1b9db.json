@@ -1,0 +1,39 @@
+{
+  "entryWord": "chun (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tronco, base",
+  "definitionDialect": "es",
+  "additional_text": "nla (19911059) (19911554) (19912063-64) cfr ajnoj-chun xaʼan, bʼäkʼel uchun koj, muk-chuntik, noj-chun xaʼan, yax-chun",
+  "examples": [
+    {
+      "example_maya": "T-u-chun aʼ cheʼ kach-al-ej waʼan jun=tuul kutz",
+      "example_spa": "En el tronco del palo quebrado está parado un pavo",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-chun u-näkʼ",
+      "example_spa": "la base de la barriga, cintura",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼ kap-een in-yul-uʼ t-u-chun",
+      "example_spa": "entonces comencé a cortarlo en pedazos",
+      "dialect": null
+    },
+    {
+      "example_maya": "kʼoch-ij t-u-chun jun=kuul witz",
+      "example_spa": "llegó al tronco de un cerro",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ya nuk-uch, jum=bʼuy chun cheʼ-ej k-u-kap-äl mak u-paak-t-ej",
+      "example_spa": "Ya es grande, a nivel que cubre los troncos del palo, comienza uno a limpiarlo",
+      "dialect": null
+    }
+  ],
+  "uuid": "536e2d1b-b917-4fed-a17b-561a8bc1b9db"
+}

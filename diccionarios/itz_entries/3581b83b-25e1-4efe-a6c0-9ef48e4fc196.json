@@ -1,0 +1,19 @@
+{
+  "entryWord": "tak-cheʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "palanquearlo, trancarlo, apoyarlo con palo",
+  "definitionDialect": "general",
+  "additional_text": "cptvt (ap & n1) rcs TÄK (1), CHEʼ (1) cfr tak (3) sin kaʼan-cheʼtik",
+  "examples": [
+    {
+      "example_maya": "Tan-in-tak=cheʼ-t-ik in-jaʼas",
+      "example_spa": "Estoy apoyando mi plátano con palos",
+      "dialect": null
+    }
+  ],
+  "uuid": "3581b83b-25e1-4efe-a6c0-9ef48e4fc196"
+}

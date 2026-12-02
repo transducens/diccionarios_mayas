@@ -1,0 +1,24 @@
+{
+  "entryWord": "kʼaatil (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "en el pedimento",
+  "definitionDialect": "",
+  "additional_text": "ger",
+  "examples": [
+    {
+      "example_maya": "Ix-Mariiyaj, tan u-kaat-il",
+      "example_spa": "María, están en el pedimento de ella (19927/1226)",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-ten-ej tan in-kʼaat-il",
+      "example_spa": "(Yo,) están en mi pedimento",
+      "dialect": null
+    }
+  ],
+  "uuid": "930f2be8-dc74-4e48-87a5-cf40a67d4247"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "tzʼopotil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "lugar pantanoso, fango, lodacero, pantano",
+  "definitionDialect": "",
+  "additional_text": "n3b",
+  "examples": [
+    {
+      "example_maya": "Maʼ a-chaʼ-ik uy-ok-ol aʼ tzimin ich aʼ tzʼop-ot-il-ej Wa maʼ, ma tan-u-pat-al ki-jokʼ-s-ik",
+      "example_spa": "No dejes entrar la bestia en el pantano Si no, no vamos a poder sacarla",
+      "dialect": null
+    },
+    {
+      "example_maya": "Teʼ-loʼ yan tzʼop-ot-il",
+      "example_spa": "Hay un fango allí",
+      "dialect": null
+    }
+  ],
+  "uuid": "ebe159b2-0c3f-4297-aaa6-e241722e7fed"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "sut (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "visita",
+  "definitionDialect": "es",
+  "additional_text": "nvalb",
+  "examples": [
+    {
+      "example_maya": "U-sut aj-Josej-ej maʼ kiʼ",
+      "example_spa": "La visita de José no es bueno",
+      "dialect": null
+    },
+    {
+      "example_maya": "aʼ sut-ej",
+      "example_spa": "la visita",
+      "dialect": null
+    }
+  ],
+  "uuid": "f3ac38e9-fcb3-46d7-8f32-d8363b86dbc0"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "nupʼkʼaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cerrarse (de golpe)",
+  "definitionDialect": "",
+  "additional_text": "vi (celer) cfr nupʼtal, nupʼul",
+  "examples": [
+    {
+      "example_maya": "Tan-inw-ok-ol kaʼ nupʼ-kʼ-aj-ij u-jol aʼ naj-ej",
+      "example_spa": "Estaba entrando cuando se cerró la puerta de la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "5430bc4e-58e4-4cb9-8a93-6cbf6690ce4b"
+}

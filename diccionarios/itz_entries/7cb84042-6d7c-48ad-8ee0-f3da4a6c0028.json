@@ -1,0 +1,29 @@
+{
+  "entryWord": "kuxkintik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "revivirlo, darle vida",
+  "definitionDialect": "es",
+  "additional_text": "caus2 cfr käjkuntik",
+  "examples": [
+    {
+      "example_maya": "tuʼux t-u-kux-kin-t-aj uy-ätan-ej",
+      "example_spa": "donde revivió su esposa (199117188)",
+      "dialect": null
+    },
+    {
+      "example_maya": "i aʼ max k(a)-u-kux-kin-t-ej-ej k-u-tza-b-äl uy-ätan-t-ej",
+      "example_spa": "y quien la reviva, se le entrega para su esposa (199117194-95)",
+      "dialect": null
+    },
+    {
+      "example_maya": "tun-ich, pero t-u-kux-kin-t-aj-ooʼ",
+      "example_spa": "era piedra pero le dieron vida (1992382)",
+      "dialect": null
+    }
+  ],
+  "uuid": "7cb84042-6d7c-48ad-8ee0-f3da4a6c0028"
+}

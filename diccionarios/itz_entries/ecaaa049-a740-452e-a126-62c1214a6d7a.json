@@ -1,0 +1,29 @@
+{
+  "entryWord": "bʼateʼil",
+  "entryWordDialect": null,
+  "altEntryWord": "(a)",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pleito",
+  "definitionDialect": "",
+  "additional_text": "nva5 (n3)",
+  "examples": [
+    {
+      "example_maya": "u-bʼateʼ-il aʼ winik-ooʼ-ej",
+      "example_spa": "el pleito de los hombres",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chen k-u-käx-t-ik bʼateʼ-il",
+      "example_spa": "Sólo busca pleito",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ bʼateʼ-il-ej jach kʼas",
+      "example_spa": "El pleito es muy feo",
+      "dialect": null
+    }
+  ],
+  "uuid": "ecaaa049-a740-452e-a126-62c1214a6d7a"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "finaadʼos",
+  "entryWordDialect": null,
+  "altEntryWord": "FINAADʼOS",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "finados Los primeros dos días de noviembre son los días de los finados",
+  "definitionDialect": "Spanish",
+  "additional_text": "N (Esp finados) nla",
+  "examples": [
+    {
+      "example_maya": "Laʼ kabʼ-ej k-u-chʼiʼ-ik aʼ nuk-uch koʼlel-(o)oʼ jeʼ-loʼ-ej, t-u-bʼet-ik-al konseerbʼa(j) t-aʼ kʼin(-il), tiʼij aʼ finaadʼos-ej",
+      "example_spa": "La miel, la agarran las grandes señoras esas para hacer conservas el día de los finados (199123259-62)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kwaandʼo(j) ya meero(j) (u-)kʼoch-ol u-kʼin-il aʼ finaadʼos-ej",
+      "example_spa": "Cuando ya mero llega su día de los finados (199123278-79)",
+      "dialect": null
+    }
+  ],
+  "uuid": "7116a0ef-c687-4b1d-916f-1634e12f708b"
+}

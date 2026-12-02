@@ -1,0 +1,19 @@
+{
+  "entryWord": "xiittik",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sisearlo, xitearlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt Vocal larga en todas formas",
+  "examples": [
+    {
+      "example_maya": "Xiit-t-ej!",
+      "example_spa": "¡Xitéalo!",
+      "dialect": "Itza'/Spanish"
+    }
+  ],
+  "uuid": "026d3c28-ab89-4b54-b5b1-dabcf877f422"
+}

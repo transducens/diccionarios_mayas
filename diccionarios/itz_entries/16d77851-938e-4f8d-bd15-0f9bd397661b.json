@@ -1,0 +1,24 @@
+{
+  "entryWord": "janäl-bʼalum",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "comer tigre",
+  "definitionDialect": "",
+  "additional_text": "cptvact (vact & n1) (197911/133) (197911/139) rz JAN (2) cfr janal (2b)",
+  "examples": [
+    {
+      "example_maya": "K-inw-il-ik aj-Jwan tan-u-jan-ä(l)=bʼalum",
+      "example_spa": "Veo a Juan comiendo tigre",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-kaʼaj ti jan-ä(l)=bʼalum",
+      "example_spa": "Él va a comer tigre",
+      "dialect": null
+    }
+  ],
+  "uuid": "16d77851-938e-4f8d-bd15-0f9bd397661b"
+}

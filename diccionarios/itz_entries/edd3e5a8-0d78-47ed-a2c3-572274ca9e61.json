@@ -1,0 +1,19 @@
+{
+  "entryWord": "chinil",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "agacharse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vi (19926/119b) rz CHIN (3) cfr chinkʼaJal, chintal",
+  "examples": [
+    {
+      "example_maya": "Aʼ naraanjaj-ej tan-u-chin-il u-kʼabʼ et-el u-ʼal-il uy-ich",
+      "example_spa": "Las ramas del naranjal se éstan como agachando por el peso de las mismas",
+      "dialect": null
+    }
+  ],
+  "uuid": "edd3e5a8-0d78-47ed-a2c3-572274ca9e61"
+}

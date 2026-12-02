@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼayʼooraj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ahora",
+  "definitionDialect": "",
+  "additional_text": "adv (19932/2216) (19932/2231) Parece que su origen es BʼA (2) + ahora cfr bayooraj",
+  "examples": [
+    {
+      "example_maya": "Bʼayʼooraj im-bʼel",
+      "example_spa": "Ahorita me voy",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼayʼooraj yan las=nweebʼej",
+      "example_spa": "Ahorita son las nueve",
+      "dialect": null
+    }
+  ],
+  "uuid": "8a9eee1d-73d1-46b0-bcae-e7870d9bbfc3"
+}

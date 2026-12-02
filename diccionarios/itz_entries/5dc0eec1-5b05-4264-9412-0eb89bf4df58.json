@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼäkʼsajtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cazarlo, cazarlo con perro",
+  "definitionDialect": "general",
+  "additional_text": "vt (197912/118f) Forma irregular rz BʼÄKʼ (1) cfr bʼäkʼsik",
+  "examples": [
+    {
+      "example_maya": "U-kaʼaj u-bʼäkʼ-s-aj-t-ej",
+      "example_spa": "Va a cazarlo",
+      "dialect": null
+    }
+  ],
+  "uuid": "5dc0eec1-5b05-4264-9412-0eb89bf4df58"
+}

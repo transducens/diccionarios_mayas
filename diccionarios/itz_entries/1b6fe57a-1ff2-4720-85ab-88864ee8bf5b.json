@@ -1,0 +1,29 @@
+{
+  "entryWord": "oom",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "espuma, burbuja",
+  "definitionDialect": "Spanish",
+  "additional_text": "(1a) nvala, nvalc cfr ootzʼ (1c)",
+  "examples": [
+    {
+      "example_maya": "Säk uy-oom aʼ jaʼ-ej",
+      "example_spa": "Blanca es la espuma del agua",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ oom-ej jach puukʼ",
+      "example_spa": "La espuma es muy turbia",
+      "dialect": null
+    },
+    {
+      "example_maya": "Lukʼes uy-oom aʼ jan-al-ej!",
+      "example_spa": "¡Quitá la espuma de la comida!",
+      "dialect": null
+    }
+  ],
+  "uuid": "1b6fe57a-1ff2-4720-85ab-88864ee8bf5b"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "jetzʼik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "calmarlo, sosegarlo, aliviarlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr",
+  "examples": [
+    {
+      "example_maya": "Wa maʼ tan-u-tal ix-chʼup-ej, maʼ tan-u-jetzʼ-ik u-yaj-il im-paal-ej",
+      "example_spa": "Si no viene la mujer, no calma el dolor de mi hijo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ix-chʼup-ej tan-u-jetzʼ-ik u-yaj-il im-paal-ej",
+      "example_spa": "La mujer está calmando el dolor de mi hijo",
+      "dialect": null
+    }
+  ],
+  "uuid": "06f67597-a1d3-4653-9de7-1d7cdd28b012"
+}

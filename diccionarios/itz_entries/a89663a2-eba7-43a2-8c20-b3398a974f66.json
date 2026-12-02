@@ -1,0 +1,19 @@
+{
+  "entryWord": "kaʼantesik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cansarlo",
+  "definitionDialect": "es",
+  "additional_text": "caus2c rz KAN (1)",
+  "examples": [
+    {
+      "example_maya": "Aʼ witz yan ti bej-ej jach k-u-kaʼan-t-es-ik mak",
+      "example_spa": "El cerro que está en el camino mucho lo cansa a uno",
+      "dialect": null
+    }
+  ],
+  "uuid": "a89663a2-eba7-43a2-8c20-b3398a974f66"
+}

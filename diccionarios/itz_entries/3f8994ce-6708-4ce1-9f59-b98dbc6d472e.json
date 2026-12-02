@@ -1,0 +1,19 @@
+{
+  "entryWord": "lobʼsik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "dañarlo",
+  "definitionDialect": "",
+  "additional_text": "vtlc ʼpas2 sin lobʼik",
+  "examples": [
+    {
+      "example_maya": "Aj-Josej-ej tan-u-lobʼ-s-ik aj-Jwan",
+      "example_spa": "José está dañando a Juan",
+      "dialect": null
+    }
+  ],
+  "uuid": "3f8994ce-6708-4ce1-9f59-b98dbc6d472e"
+}

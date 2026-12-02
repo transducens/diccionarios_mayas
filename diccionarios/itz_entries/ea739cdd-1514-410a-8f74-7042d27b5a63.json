@@ -1,0 +1,49 @@
+{
+  "entryWord": "KʼABAʼ (1)",
+  "entryWordDialect": null,
+  "altEntryWord": "kʼabʼaʼ (1a)",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "nombre (completo), firma",
+  "definitionDialect": "Español",
+  "additional_text": "N ʼvact, pasl, ʼpasl ʼpart1, ʼpart2 cfr et-kabʼaʼ, kin ukabaʼ, kin-kʼabʼaʼ, likʼsik ukabʼaʼ, tzik ukʼabʼaʼ nval, nl (1991136-8) ʼvact cfr et-kʼabʼaʼ, kʼin ukʼabʼaʼ, kin-kʼabʼaʼ, liksik ukʼabʼaʼ, tzik ukabʼaʼ",
+  "examples": [
+    {
+      "example_maya": "Tza-b-ij u-kabaʼ (tiìj)",
+      "example_spa": "Le puso su nombre (a él)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bix u-kaba?",
+      "example_spa": "¿Cómo es su nombre?",
+      "dialect": null
+    },
+    {
+      "example_maya": "inw-et=kʼabaʼ",
+      "example_spa": "mi tuko, tokayo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tziib-t-ej a-kaba!",
+      "example_spa": "¡Escribe tu nombre!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tzaj a-kabaʼt-aʼjuʼum-ej!",
+      "example_spa": "¡Poné tú nombre en el papel!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bìn-ooʼ naach wayeʼti jum=pʼe paay u-kʼabʼaʼ Jobʼon=pich",
+      "example_spa": "Fueron lejos de aquí a una playa que se llama Jobompiche",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-Josej t-u-tzaj u-kabʼaʼ aj-Jwan t-aʼ juʼum-ej i aj-Jwan-ej maʼ (u)y-ojel mix=baʼal",
+      "example_spa": "José escribio el nombre de Juan en el papel y Juan no sabe nada",
+      "dialect": null
+    }
+  ],
+  "uuid": "ea739cdd-1514-410a-8f74-7042d27b5a63"
+}

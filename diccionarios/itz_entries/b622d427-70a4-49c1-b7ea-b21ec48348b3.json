@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼox ʼayim",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "lagarto negro",
+  "definitionDialect": "Spanish",
+  "additional_text": "frn2dii (adj n1) cfr ʼayim (1a); ajbʼox ʼayim",
+  "examples": [
+    {
+      "example_maya": "Aʼ bʼox ʼayim-ej t-u-jan-t-aj in-kʼekʼen",
+      "example_spa": "El lagarto negro comió mi cerdo",
+      "dialect": null
+    }
+  ],
+  "uuid": "b622d427-70a4-49c1-b7ea-b21ec48348b3"
+}

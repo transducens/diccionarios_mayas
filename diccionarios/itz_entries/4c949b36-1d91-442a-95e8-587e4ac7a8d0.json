@@ -1,0 +1,24 @@
+{
+  "entryWord": "ajkol",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "milpero",
+  "definitionDialect": "",
+  "additional_text": "nag cfr kol (1a) sins ajkol-winik, ajmeyaj-kol",
+  "examples": [
+    {
+      "example_maya": "U-kin-s-aj-il aj-kol-ooʼ-ej uch-ij et-el akʼäʼ",
+      "example_spa": "La matanza de los milperos fue de noche (19933/ 340)",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-kʼabʼ u-cheʼ aj-kol-ooʼ",
+      "example_spa": "la rama del palo de los milperos (19933/105)",
+      "dialect": null
+    }
+  ],
+  "uuid": "4c949b36-1d91-442a-95e8-587e4ac7a8d0"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "keʼen",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estar al presente, estar presente en, anda",
+  "definitionDialect": "Español",
+  "additional_text": "(la) adj (199122213-17)",
+  "examples": [
+    {
+      "example_maya": "Aʼtaʼ=kin jeʼ-loʼk-u-kʼubʼ-ik aʼ ʼayikʼal t-uy-ätan aʼ winik keʼen ich kʼaax-ej, (u-)kʼabʼaʼ-ej, menswalidʼadʼ",
+      "example_spa": "El dinero ese que entrega el rico a la esposa del hombre que está en la montaña, se llama “mensualidad”",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Tuʼux keʼen-ech ke maʼ inw-il-a-ech?",
+      "example_spa": "¿Dónde estabas que no te",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "410f9b2c-d050-4943-9243-45a25d6c6e53"
+}

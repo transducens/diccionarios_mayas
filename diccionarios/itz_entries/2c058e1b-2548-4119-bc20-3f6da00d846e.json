@@ -1,0 +1,24 @@
+{
+  "entryWord": "seebʼkuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "apurarlo",
+  "definitionDialect": "",
+  "additional_text": "caus2 seebʼkuntik > seebʼtik (op) vars seʼkuntik, seebʼtik cfr ʼasebʼilkuntik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-seebʼ-kun-t-ik u-meyaj",
+      "example_spa": "Está apurando su trabajo, está apurándose en su trabajo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-seebʼ-kun-t-ik aj-meyaj-ooʼ",
+      "example_spa": "Está apurando a los trabajadores",
+      "dialect": null
+    }
+  ],
+  "uuid": "2c058e1b-2548-4119-bc20-3f6da00d846e"
+}

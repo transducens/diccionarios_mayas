@@ -1,0 +1,19 @@
+{
+  "entryWord": "faltaar",
+  "entryWordDialect": null,
+  "altEntryWord": "FALTAAR",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "faltar",
+  "definitionDialect": "Spanish",
+  "additional_text": "N (Esp faltar) vact",
+  "examples": [
+    {
+      "example_maya": "K-u-faltaar ox=pʼe kʼin",
+      "example_spa": "Faltan tres días",
+      "dialect": null
+    }
+  ],
+  "uuid": "9cf2f7f5-634b-4940-a0be-25c6ec81f91e"
+}

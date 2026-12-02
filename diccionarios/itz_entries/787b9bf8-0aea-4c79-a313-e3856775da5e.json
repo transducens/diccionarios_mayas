@@ -1,0 +1,24 @@
+{
+  "entryWord": "chʼeptik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "picar con su pico, hacer cortadas (con machete)",
+  "definitionDialect": "",
+  "additional_text": "vt rz CHʼEEP (1) cfr chʼeeptik",
+  "examples": [
+    {
+      "example_maya": "Aʼ chʼiichʼ-ej tan-u-chʼep-t-ik uy-ich aʼ cheʼ-ej",
+      "example_spa": "El pájaro está picando la fruta",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ paal-ej tan-u-chʼep-t-ik aʼ meesaj-ej et-el u-maskabʼ",
+      "example_spa": "El niño está haciendo cortes en la mesa con su machete",
+      "dialect": null
+    }
+  ],
+  "uuid": "787b9bf8-0aea-4c79-a313-e3856775da5e"
+}

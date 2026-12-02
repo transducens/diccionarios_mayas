@@ -1,0 +1,24 @@
+{
+  "entryWord": "kaktik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "excavarlo",
+  "definitionDialect": "es",
+  "additional_text": "vt (199117109) rz KAAK (2) cfr kaaktik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-kak-t-ik aʼ luʼum-ej",
+      "example_spa": "Está excavando la tierra",
+      "dialect": "itz"
+    },
+    {
+      "example_maya": "Kaʼ kap-ooʼ bʼin u-kak-t-ooʼ aʼ muk-nal-ej",
+      "example_spa": "Entonces empezaron dicen a excavar la tumba",
+      "dialect": "itz"
+    }
+  ],
+  "uuid": "13907387-323a-49a3-b0ee-1352ca291000"
+}

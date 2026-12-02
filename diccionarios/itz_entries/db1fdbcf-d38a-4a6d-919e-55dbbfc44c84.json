@@ -1,0 +1,29 @@
+{
+  "entryWord": "manäl tupach",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pasarse de medida, pasarse de lleno",
+  "definitionDialect": "general",
+  "additional_text": "frvi (vi frprep) rz PACH (1)",
+  "examples": [
+    {
+      "example_maya": "Maʼ a-joch-ik u-mas-il, ya man-ij t-u-pach u-tul-il aʼ kostal-ej",
+      "example_spa": "No eches más, ya se pasó de lleno el costal",
+      "dialect": null
+    },
+    {
+      "example_maya": "Man-ij t-u-pach u-kuch aʼ chem-ej",
+      "example_spa": "Pasó de medida la carga de la canoa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Man-ij t-u-pach u-supʼ-il u-pach inw-otoch",
+      "example_spa": "Se pasó de la medida lo enmontado, del sitio atrás de mi casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "db1fdbcf-d38a-4a6d-919e-55dbbfc44c84"
+}

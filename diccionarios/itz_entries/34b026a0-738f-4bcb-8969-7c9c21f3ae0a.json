@@ -1,0 +1,19 @@
+{
+  "entryWord": "chuj-kal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tener ardor de estómago",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptadj (T & n1) rcs CHUJ (2), KAL (1) cfr ixchuj-kalil",
+  "examples": [
+    {
+      "example_maya": "Chuj=kal-en",
+      "example_spa": "Tengo ardor de estómago Ardor que sube a la garganta",
+      "dialect": null
+    }
+  ],
+  "uuid": "34b026a0-738f-4bcb-8969-7c9c21f3ae0a"
+}

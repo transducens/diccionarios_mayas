@@ -1,0 +1,29 @@
+{
+  "entryWord": "tikinkuntesik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "secarlo",
+  "definitionDialect": "",
+  "additional_text": "caus2b (199124150) (199124165-66) (199124498) cfr tikintik, tikinkuntik",
+  "examples": [
+    {
+      "example_maya": "T-u-laj=tikin-kun-t-es-aj ten",
+      "example_spa": "Todo me lo secó",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ yax=kʼin-ej k-u-kʼas=kun-t-ik, k-u-tikin-kun-t-es-ik",
+      "example_spa": "El verano lo descompone, lo seca",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-laj=tikin-kun-t-es-aj uy-akʼ-il",
+      "example_spa": "Todo le secó su bejuco",
+      "dialect": null
+    }
+  ],
+  "uuid": "fa428be7-d29d-47a9-8c2f-55f3560bf3d7"
+}

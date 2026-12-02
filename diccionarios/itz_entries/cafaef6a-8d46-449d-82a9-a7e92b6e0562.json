@@ -1,0 +1,44 @@
+{
+  "entryWord": "suktal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "acostumbrarse, amansarse",
+  "definitionDialect": "",
+  "additional_text": "vinco cfr suk (1b)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-suk-tal im-bʼel (= suk im-bʼel)",
+      "example_spa": "Me estoy acostumbrado a ir",
+      "dialect": null
+    },
+    {
+      "example_maya": "Suk-aj-ij u-bʼel-ooʼ",
+      "example_spa": "Se acostumbraron a irse",
+      "dialect": null
+    },
+    {
+      "example_maya": "A: Aj-Naandoj bʼa-laʼ maʼ tan mix-u-tʼan",
+      "example_spa": "A: Don Naando, ahora no quiere ni hablar",
+      "dialect": null
+    },
+    {
+      "example_maya": "B(Naando): Paʼ-t-ej, tantoj in-suk-tal",
+      "example_spa": "B: Espérate, todavía me estoy acostumbrando",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-in-tzʼik in-naʼat t-in-jun-al ke yan in-suk-tal, yan u-suk-tal ten",
+      "example_spa": "Me pongo en la idea, sólo, que me tengo que acostumbrar, que tengo que acostumbrarme (19922128-30)",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-kaʼaj ti suk-tal u-bʼel-ooʼ",
+      "example_spa": "Se van a acostumbrar a irse",
+      "dialect": null
+    }
+  ],
+  "uuid": "cafaef6a-8d46-449d-82a9-a7e92b6e0562"
+}

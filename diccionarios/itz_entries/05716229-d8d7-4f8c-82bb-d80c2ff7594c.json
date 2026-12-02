@@ -1,0 +1,39 @@
+{
+  "entryWord": "ukʼik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "beberlo, tomarlo",
+  "definitionDialect": "Español",
+  "additional_text": "vtr ʼap, ʼvr rz UKʼ (1) cfr ukʼul (c), ukʼultik",
+  "examples": [
+    {
+      "example_maya": "li, komo jach yaabʼ aʼ yek jaʼ t-inw-ukʼ-aj-ej t-u-kal-t-es-aj-en",
+      "example_spa": "Y, como es mucho el aguardiente que bebí, me emborrachó (199137-8)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan ki-tzʼik, ukʼ-ul uy-ukʼ-uʼ",
+      "example_spa": "Tenemos que darles bebida para beber (199177)",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-man-s-äbʼ-äl-00ʼ ich naj uy-ukʼ-uʼ, kafej u-jan-t-ooʼ bʼooyoj",
+      "example_spa": "Los pasan en la casa, a tomar café, a comer bollos (199123192-94)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaʼax a-kʼaʼt-ij aw-ukʼ-uʼ?",
+      "example_spa": "¿Qué quieres beber?",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kʼaʼt-ij inw-ukʼ-uʼ jaʼ jach siis",
+      "example_spa": "Quiero beber agua bien fresca",
+      "dialect": null
+    }
+  ],
+  "uuid": "05716229-d8d7-4f8c-82bb-d80c2ff7594c"
+}

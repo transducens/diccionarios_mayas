@@ -1,0 +1,24 @@
+{
+  "entryWord": "yan tiʼij",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "poseer, tener",
+  "definitionDialect": "es",
+  "additional_text": "frest (exist proOI) Indican posesiones y edad con Yan + proOl rz YAAN (1) cfr yan tiʼij diiyes jaabʼ, yaabʼ ujaabʼ",
+  "examples": [
+    {
+      "example_maya": "A: In-kaʼaj in-män-äʼ aʼ tzimin jeʼ-loʼ t-aj-Jwan",
+      "example_spa": "A: Voy a comprar esta bestia para Juan",
+      "dialect": null
+    },
+    {
+      "example_maya": "B: Bʼaʼax tiʼaʼal? Aj-Jwan yan tiʼij yaabʼ tzimin",
+      "example_spa": "B: ¿Para qué? Juan tiene bastantes bestias",
+      "dialect": null
+    }
+  ],
+  "uuid": "5176d9e5-ebb3-4335-a159-ebd8b54c1cf7"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "lot-lot",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "muy pegados",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptadj (redup) cfr lot (1d)",
+  "examples": [
+    {
+      "example_maya": "Lot=lot uy-ich aʼ cheʼ-ej",
+      "example_spa": "Están muy pegadas las frutas del palo",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "e011aace-1c64-4cdf-908d-f700d26519f9"
+}

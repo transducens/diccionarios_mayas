@@ -1,0 +1,34 @@
+{
+  "entryWord": "tzʼiibʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "escribirlo, notarlo, copiarlo, inscribirlo, alistarlo, apuntarlo",
+  "definitionDialect": "general",
+  "additional_text": "vt (199122337-41) Vocal larga en todas formas",
+  "examples": [
+    {
+      "example_maya": "In-kaʼaj in-tzʼiibʼ-t-ej u-kʼabʼaʼ im-paal",
+      "example_spa": "Voy a inscribir el nombre de mi hijo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-tzʼiibʼ-t-ik juʼum t-u-kʼabʼaʼ u-paal-ooʼ",
+      "example_spa": "Está escribiendo papel (haciendo testamento) en nombre de sus hijos",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-a-tzʼiibʼ-t-aj-eʼex in-kʼabʼaʼ?",
+      "example_spa": "¿Ustedes apuntaron mi nombre?",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-ʼal-il aʼ chiiklej-ej k-u-tzʼiibʼ-t-ik-ooʼ ti juʼum bʼoon markeetaj k-u-kʼubʼ-ik ju-jun=tuul winik i bʼoon u-ʼal-il",
+      "example_spa": "El peso del chicle, escriben en el papel cuántas marquetas entrega cada uno de los hombres y cuanto es su peso",
+      "dialect": null
+    }
+  ],
+  "uuid": "7127dd4d-1c90-4cec-918d-e85e27a2c2e2"
+}

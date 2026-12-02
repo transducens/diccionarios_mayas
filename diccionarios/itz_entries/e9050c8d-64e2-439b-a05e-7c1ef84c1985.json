@@ -1,0 +1,24 @@
+{
+  "entryWord": "kiw-",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "nuestro",
+  "definitionDialect": "",
+  "additional_text": "(b) 1PLA (possessive pro) Forma prevocalica cfr ki- (b)",
+  "examples": [
+    {
+      "example_maya": "kiw-otoch",
+      "example_spa": "nuestra casa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼsut-k-aj-ij ti-kiw-äknal",
+      "example_spa": "No regresó con nosotros (19932/1852)",
+      "dialect": null
+    }
+  ],
+  "uuid": "e9050c8d-64e2-439b-a05e-7c1ef84c1985"
+}

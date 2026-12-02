@@ -1,0 +1,19 @@
+{
+  "entryWord": "poʼoytal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aflojarse",
+  "definitionDialect": "es",
+  "additional_text": "vinco (19926/174)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-poʼoy-tal aʼ moʼok-ej",
+      "example_spa": "Se está aflojando el nudo",
+      "dialect": null
+    }
+  ],
+  "uuid": "a7edde30-afd3-4fd0-84f0-cefaaf4189b2"
+}

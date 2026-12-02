@@ -1,0 +1,24 @@
+{
+  "entryWord": "saʼsakʼ-kal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tener picazón en la garganta",
+  "definitionDialect": "",
+  "additional_text": "cptvact (adv[redup] & n1) rcs SAKʼ (1), KAL (1) cfr ixsaʼsakʼ-kalil, sakʼ ukal",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej tan-u-saʼ-sakʼ-kal",
+      "example_spa": "El hombre tiene mucha picazón de garganta",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-saʼ-sakʼ=kal et-el ʼakʼäʼ",
+      "example_spa": "Tiene garraspera por la noche",
+      "dialect": null
+    }
+  ],
+  "uuid": "473a87bb-39b6-408d-9b2c-fcf3f028c72a"
+}

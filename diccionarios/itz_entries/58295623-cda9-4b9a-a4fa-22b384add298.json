@@ -1,0 +1,29 @@
+{
+  "entryWord": "akʼ (la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "bejuco, guía",
+  "definitionDialect": "",
+  "additional_text": "nla cfr akʼil (a) ff; ajchäk akʼ, ajchem-kʼos akʼ, ajchʼuyut-ʼakʼ, ajkinsäj-käy akʼ, ajkʼuum-ʼakʼ, ajlotʼok akʼ, ajpimiyeentaj akʼ, ajyaʼax akʼ, ajʼolotʼ akʼ, ajʼuubʼaj akʼ, akʼil ixʼal ff, chäk akʼ, chem-kʼos akʼ, chʼuyut-akʼ, joʼoj-ʼakʼ, kʼuum-ʼakʼ, lotʼok akʼ, ʼolotʼ akʼ, pimiyeentaj akʼ, ʼuubʼaj akʼ, yaʼax akʼ",
+  "examples": [
+    {
+      "example_maya": "t-u-chʼäk-bʼ-äl akʼ",
+      "example_spa": "para cortar bejuco (19912118)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Akʼ i cheʼ, tulakal maʼ kiʼ u-chʼäk-bʼ-äl, t-u-men maʼ tan-u-xan-tal",
+      "example_spa": "Bejuco y madera, todo no es bueno cortar porque no dilata (19912158-60)",
+      "dialect": null
+    },
+    {
+      "example_maya": "К-u-chʼäk-ik-ooʼ akʼ",
+      "example_spa": "Cortan bejuco (19912281)",
+      "dialect": null
+    }
+  ],
+  "uuid": "58295623-cda9-4b9a-a4fa-22b384add298"
+}

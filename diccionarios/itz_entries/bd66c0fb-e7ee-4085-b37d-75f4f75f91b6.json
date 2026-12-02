@@ -1,0 +1,19 @@
+{
+  "entryWord": "chokʼkʼotak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "metiendo (repetidas veces)",
+  "definitionDialect": "Spanish",
+  "additional_text": "adj3",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej chokʼ-kʼotak et aʼ cheʼ-ej",
+      "example_spa": "El hombre siempre está metiendo los palos",
+      "dialect": null
+    }
+  ],
+  "uuid": "bd66c0fb-e7ee-4085-b37d-75f4f75f91b6"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "moʼol (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "garras, pata",
+  "definitionDialect": "",
+  "additional_text": "nla cfr ajchak-moʼol, chak-moʼol sin mochʼ (1a)",
+  "examples": [
+    {
+      "example_maya": "u-moʼol aʼ bʼalum-ej",
+      "example_spa": "pata, garras de tigre",
+      "dialect": null
+    }
+  ],
+  "uuid": "bbe11ba0-52f8-4a69-8638-87264fb7655a"
+}

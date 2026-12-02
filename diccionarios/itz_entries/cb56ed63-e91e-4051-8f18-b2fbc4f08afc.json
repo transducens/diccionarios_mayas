@@ -1,0 +1,24 @@
+{
+  "entryWord": "naksik uyool",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "fastidiarlo, aburrirlo",
+  "definitionDialect": "Español",
+  "additional_text": "frvt (caus1 nlb) No usa forma utr (näkik) en esta frase rz OOL (1)",
+  "examples": [
+    {
+      "example_maya": "K-u-nak-s-ik kiw-ool",
+      "example_spa": "Nos aburre",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-men k-u-nak-s-ik uy-ool mak aʼ xiʼm-al ich aʼ lukʼ-il-ej i jaʼ",
+      "example_spa": "Porque uno se aburre de caminar dentro del lodero y agua (1991515-16)",
+      "dialect": null
+    }
+  ],
+  "uuid": "cb56ed63-e91e-4051-8f18-b2fbc4f08afc"
+}

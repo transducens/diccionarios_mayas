@@ -1,0 +1,19 @@
+{
+  "entryWord": "maʼaskuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "luirlo",
+  "definitionDialect": "",
+  "additional_text": "caus2 ʼpas2",
+  "examples": [
+    {
+      "example_maya": "Aʼ tuʼux k-in-kʼit-ik u-kal-il in-koton-ej, tan-in-maʼas-kun-t-ik",
+      "example_spa": "Donde restrego el cuello de mi camisa, lo estoy luyendo todo",
+      "dialect": null
+    }
+  ],
+  "uuid": "b2da0ba3-258e-45e6-b450-6466099b7047"
+}

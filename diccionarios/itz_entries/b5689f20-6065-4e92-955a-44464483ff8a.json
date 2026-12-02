@@ -1,0 +1,19 @@
+{
+  "entryWord": "chikil",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cosquilludo",
+  "definitionDialect": "Spanish",
+  "additional_text": "(c) adjlc Sólo antes del sustantivo o en nadj cfr ajchikil (b), ixchikil (b)",
+  "examples": [
+    {
+      "example_maya": "aj-chik-il winik",
+      "example_spa": "el hombre cosquilludo",
+      "dialect": null
+    }
+  ],
+  "uuid": "b5689f20-6065-4e92-955a-44464483ff8a"
+}

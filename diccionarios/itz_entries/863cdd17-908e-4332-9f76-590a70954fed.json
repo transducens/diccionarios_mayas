@@ -1,0 +1,29 @@
+{
+  "entryWord": "ʼoochoj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ocho",
+  "definitionDialect": "Spanish",
+  "additional_text": "(1a) num cfr las-oochoj sin waxak- (1a)",
+  "examples": [
+    {
+      "example_maya": "ʼoocho(j) dʼiiyas man-äk aʼ noj kʼin-ej",
+      "example_spa": "ocho días después que pasó el gran día (199123376)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Miiya(j) jaʼliʼ ʼoocho(j) kostal näl t-in-jokʼ-s-aj-iʼij",
+      "example_spa": "Creo que sólo ocho costales de mazorca saqué allí (199124159)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼ kʼoch-ooʼ jum=pak-ej, komo ʼoocho(j) kʼekʼen (yan-ooʼ) ich-il",
+      "example_spa": "Entonces llegaron una vez, como ocho cerdos (estaban) adentro (199124377-78)",
+      "dialect": null
+    }
+  ],
+  "uuid": "863cdd17-908e-4332-9f76-590a70954fed"
+}

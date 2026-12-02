@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼentaanaj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ventana",
+  "definitionDialect": "general",
+  "additional_text": "nla (19927/2320)",
+  "examples": [
+    {
+      "example_maya": "Tʼaj-al jaʼ y-okʼ u-ʼespeejoj-il aʼ bʼentaanaj-ej",
+      "example_spa": "Está goteando de agua sobre el vidrio de la ventana",
+      "dialect": null
+    }
+  ],
+  "uuid": "89cde1b0-e4fb-41ed-a625-02dade749994"
+}

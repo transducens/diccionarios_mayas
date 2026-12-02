@@ -1,0 +1,24 @@
+{
+  "entryWord": "leʼleʼepʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rayado (varias veces)",
+  "definitionDialect": "Spanish",
+  "additional_text": "adj4f (redup) rz LEEPʼ (1) cfr leʼleepʼ sin leʼleʼetʼ",
+  "examples": [
+    {
+      "example_maya": "Aʼ cheʼ-ej leʼ-leʼepʼ",
+      "example_spa": "El palo está piqueado la cáscara",
+      "dialect": null
+    },
+    {
+      "example_maya": "Leʼ-leʼepʼ aʼ ʼayim-ej",
+      "example_spa": "Chiboludo está el lagarto",
+      "dialect": null
+    }
+  ],
+  "uuid": "e4e24efa-e122-47a5-b01b-3e44944eeb3b"
+}

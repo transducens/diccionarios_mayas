@@ -1,0 +1,29 @@
+{
+  "entryWord": "kiix (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "espina, púa",
+  "definitionDialect": "",
+  "additional_text": "nl, n4 cfr kïïxel, kiixil; ajliichʼ-kiix, ajyaʼax-kiix, yaʼax-kiix",
+  "examples": [
+    {
+      "example_maya": "nuk-uch kiix",
+      "example_spa": "espinas grandes",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ok-ij kïïx t-inw-ok",
+      "example_spa": "Entró espina en mi pie",
+      "dialect": null
+    },
+    {
+      "example_maya": "U kiix(-il) cheʼ",
+      "example_spa": "la espina del palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "2b4d1cfa-0150-475c-979b-7b1efc9a713e"
+}

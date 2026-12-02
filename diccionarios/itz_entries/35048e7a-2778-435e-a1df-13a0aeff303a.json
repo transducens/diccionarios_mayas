@@ -1,0 +1,29 @@
+{
+  "entryWord": "bʼayooraj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ahora, ahorita",
+  "definitionDialect": "",
+  "additional_text": "adv (199124460) (19926/1613) Parece que su origen es BʼA (2) + ahora var bʼayʼooraj cfr bʼayoriitaj",
+  "examples": [
+    {
+      "example_maya": "Bʼayooraj-ej jach wiʼij-en",
+      "example_spa": "Ahora tengo mucha hambre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼayooraj-ej je-tuʼux-ak-ej jach yaabʼ mak",
+      "example_spa": "Ahora, a dondequiera hay mucha gente",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼayooraj k-u-bʼel ti siʼ-bʼaj aʼ cheʼ-ej",
+      "example_spa": "Ahorita se va a volver leña todo este palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "35048e7a-2778-435e-a1df-13a0aeff303a"
+}

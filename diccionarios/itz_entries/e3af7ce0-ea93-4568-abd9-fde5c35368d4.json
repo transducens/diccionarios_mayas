@@ -1,0 +1,24 @@
+{
+  "entryWord": "-saap (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "brazada",
+  "definitionDialect": "es",
+  "additional_text": "cln (19911848) (19932/273)",
+  "examples": [
+    {
+      "example_maya": "li t-u-käx-t-aj ox=saap, kʼuch",
+      "example_spa": "Y buscó tres brazadas de hilo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pʼis-iʼ ox=saap sum t-aʼ winik-ej",
+      "example_spa": "Medí tres brazadas de mecate para el hombre",
+      "dialect": null
+    }
+  ],
+  "uuid": "e3af7ce0-ea93-4568-abd9-fde5c35368d4"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "-tu",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ser vivo",
+  "definitionDialect": "",
+  "additional_text": "cln tuul > tuu > tu (op) rz -TUUL (2) cfr -tuul (2a)",
+  "examples": [
+    {
+      "example_maya": "Yan a-joch-ik u-kuch ox=tu tzimin",
+      "example_spa": "Tienes que tapiscar la carga de tres bestias (19932/254)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Y-okʼ-ol aʼ witz-ej k-u-xoobʼ jun=tu keej",
+      "example_spa": "Sobre el cerro silba un venado (19932/1759)",
+      "dialect": null
+    }
+  ],
+  "uuid": "ac1161bd-cfb0-4a58-8be7-2235f3176250"
+}

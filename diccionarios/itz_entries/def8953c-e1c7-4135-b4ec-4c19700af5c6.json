@@ -1,0 +1,19 @@
+{
+  "entryWord": "xiʼ-keʼel (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tener escalofríos Escalofrío corto",
+  "definitionDialect": "es",
+  "additional_text": "cptap (Af & A/N) rz XIʼIL (1), cfr xiʼil-keʼel (b)",
+  "examples": [
+    {
+      "example_maya": "Xiʼ=keʼel-n-aj-ij",
+      "example_spa": "Tuvo escalofríos",
+      "dialect": null
+    }
+  ],
+  "uuid": "def8953c-e1c7-4135-b4ec-4c19700af5c6"
+}

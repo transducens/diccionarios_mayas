@@ -1,0 +1,29 @@
+{
+  "entryWord": "siis (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sereno, frío",
+  "definitionDialect": "general",
+  "additional_text": "nlc cfr siisil; lubʼul siis",
+  "examples": [
+    {
+      "example_maya": "Tan-u-lubʼ-ul siis",
+      "example_spa": "Está cayendo sereno, frío",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ siis-ej, tan-u-lubʼ-ul",
+      "example_spa": "Está cayendo sereno",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-bʼet-ik siis",
+      "example_spa": "Está haciendo frío, fresco",
+      "dialect": null
+    }
+  ],
+  "uuid": "ebedabae-2f47-4b3b-9fc4-608025bb419f"
+}

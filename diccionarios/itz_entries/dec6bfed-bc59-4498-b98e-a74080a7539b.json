@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼabʼeetkuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "necesitarlo",
+  "definitionDialect": "",
+  "additional_text": "caus1 cfr kʼabeettik",
+  "examples": [
+    {
+      "example_maya": "Tan-in-kʼabʼeet-kun-t-ik janal",
+      "example_spa": "Estoy necesitando comida",
+      "dialect": null
+    }
+  ],
+  "uuid": "dec6bfed-bc59-4498-b98e-a74080a7539b"
+}

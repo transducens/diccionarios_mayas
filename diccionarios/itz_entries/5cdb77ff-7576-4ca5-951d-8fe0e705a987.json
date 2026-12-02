@@ -1,0 +1,24 @@
+{
+  "entryWord": "kʼuʼum (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "nixtamal",
+  "definitionDialect": "",
+  "additional_text": "nla cfr maatzʼ (1a)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-pʼo-ik kʼuʼum",
+      "example_spa": "Está lavando nixtamal",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pʼooʼkʼuʼum!",
+      "example_spa": "¡Lava nixtamal!",
+      "dialect": null
+    }
+  ],
+  "uuid": "5cdb77ff-7576-4ca5-951d-8fe0e705a987"
+}

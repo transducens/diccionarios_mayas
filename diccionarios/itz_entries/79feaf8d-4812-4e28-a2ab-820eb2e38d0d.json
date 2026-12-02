@@ -1,0 +1,19 @@
+{
+  "entryWord": "poskintik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "despintarlo, disteñirlo, descolorarlo",
+  "definitionDialect": "es",
+  "additional_text": "caus2 rz POS (1)",
+  "examples": [
+    {
+      "example_maya": "Ix-chʼup=paal-ej maʼ uy-ojel poʼ Tan-u-laj=pos-kin-t-ik in-nokʼ",
+      "example_spa": "La muchacha no sabe lavar Me está destiñendo toda mi ropa",
+      "dialect": null
+    }
+  ],
+  "uuid": "79feaf8d-4812-4e28-a2ab-820eb2e38d0d"
+}

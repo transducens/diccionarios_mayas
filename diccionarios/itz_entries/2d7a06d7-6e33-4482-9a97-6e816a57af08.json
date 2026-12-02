@@ -1,0 +1,19 @@
+{
+  "entryWord": "juraar (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "juramento",
+  "definitionDialect": "general",
+  "additional_text": "nval",
+  "examples": [
+    {
+      "example_maya": "u-juraar aʼ winik-ej",
+      "example_spa": "el juramento del hombre",
+      "dialect": null
+    }
+  ],
+  "uuid": "2d7a06d7-6e33-4482-9a97-6e816a57af08"
+}

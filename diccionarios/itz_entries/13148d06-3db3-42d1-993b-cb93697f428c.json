@@ -1,0 +1,19 @@
+{
+  "entryWord": "jäjäjkij",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "boca arriba",
+  "definitionDialect": "Spanish",
+  "additional_text": "adj2 (redup) rz JÄW (1) cfr jäjäwkij",
+  "examples": [
+    {
+      "example_maya": "Jä-jäj-kij aʼ winik-ej",
+      "example_spa": "Boca arriba está el hombre",
+      "dialect": null
+    }
+  ],
+  "uuid": "13148d06-3db3-42d1-993b-cb93697f428c"
+}

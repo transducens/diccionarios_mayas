@@ -1,0 +1,19 @@
+{
+  "entryWord": "laatʼtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "suspenderlo",
+  "definitionDialect": "es",
+  "additional_text": "vt Vocal puede acortarse en formas con la base transitiva var latʼtik",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej tan-u-laatʼ-t-ik u-kämäʼäch",
+      "example_spa": "El hombre está suspendiendo su quijada (está preocupado)",
+      "dialect": null
+    }
+  ],
+  "uuid": "34a9155f-7545-45a4-a9b1-883f6eaf841e"
+}

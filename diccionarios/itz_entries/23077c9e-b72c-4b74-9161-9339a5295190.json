@@ -1,0 +1,34 @@
+{
+  "entryWord": "wiʼij (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hambriento",
+  "definitionDialect": "",
+  "additional_text": "radj (19911246-47) (19911859-62) (199124395) cfr wiʼwiʼij; mukʼ-yajtik wiʼij, wiʼij-wiʼij",
+  "examples": [
+    {
+      "example_maya": "wiʼij-en",
+      "example_spa": "tengo hambre",
+      "dialect": null
+    },
+    {
+      "example_maya": "bʼa-laj in-kaʼaj ti jan-al, t-u-men wiʼij-en",
+      "example_spa": "ahora voy a comer, porque tengo hambre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaay-loʼ aʼ bʼaʼal=cheʼ-eʼ, kil uy-ubʼ-ik ke wiʼij, tak u-jan-al-ej",
+      "example_spa": "Así el animal cuando siente que tiene hambre, quiere comer",
+      "dialect": null
+    },
+    {
+      "example_maya": "Αʼ bʼaʼal=cheʼ wiʼij",
+      "example_spa": "El animal tiene hambre",
+      "dialect": null
+    }
+  ],
+  "uuid": "23077c9e-b72c-4b74-9161-9339a5295190"
+}

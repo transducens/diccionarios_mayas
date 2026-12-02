@@ -1,0 +1,29 @@
+{
+  "entryWord": "pʼuul (2b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sahumar (animal)",
+  "definitionDialect": "general",
+  "additional_text": "vact Vocal puede acortarse cfr ajpʼuul, ixpʼuul, pʼulsaj sin men-bʼutzʼ",
+  "examples": [
+    {
+      "example_maya": "Tan-u-pʼu(u)l aʼ bʼutzʼ-ej",
+      "example_spa": "Está saliendo el humo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-pʼu(u)l aʼ winik-ej",
+      "example_spa": "Está sahumando (algo) el hombre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pʼu(u)l-n-aj-ij aʼ butzʼ-ej",
+      "example_spa": "Salió el humo",
+      "dialect": null
+    }
+  ],
+  "uuid": "ef01fdd7-c703-4a83-b902-dfe2b6497082"
+}

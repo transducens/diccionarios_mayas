@@ -1,0 +1,24 @@
+{
+  "entryWord": "wool (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "isla, enjambre",
+  "definitionDialect": "",
+  "additional_text": "nva4 rz WOL (1) cfr woolal",
+  "examples": [
+    {
+      "example_maya": "u-wool kʼaax",
+      "example_spa": "la isla de montaña",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-wool u-yum-il kabʼ",
+      "example_spa": "el enjambre de abejas",
+      "dialect": null
+    }
+  ],
+  "uuid": "039a9731-30c3-4e54-88a9-f17716ac8898"
+}

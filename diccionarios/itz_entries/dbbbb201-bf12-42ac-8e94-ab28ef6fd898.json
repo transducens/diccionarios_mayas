@@ -1,0 +1,19 @@
+{
+  "entryWord": "nokol",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "embrocarse, caerse",
+  "definitionDialect": "es",
+  "additional_text": "vi cfr nokkʼaJal",
+  "examples": [
+    {
+      "example_maya": "Aʼ naj-ej tan-u-nok-ol",
+      "example_spa": "La casa está embrocándose, cayéndose",
+      "dialect": null
+    }
+  ],
+  "uuid": "dbbbb201-bf12-42ac-8e94-ab28ef6fd898"
+}

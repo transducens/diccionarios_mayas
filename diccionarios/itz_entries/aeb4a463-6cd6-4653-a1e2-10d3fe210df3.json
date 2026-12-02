@@ -1,0 +1,29 @@
+{
+  "entryWord": "tzeentik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mantenerlo, darle comida",
+  "definitionDialect": "",
+  "additional_text": "vtla (199124389-90) Vocal puede acortarse en formas con la base transitiva var tzentik",
+  "examples": [
+    {
+      "example_maya": "In-ten tan-in-tzen-t-ik",
+      "example_spa": "Yo estoy manteniéndolo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-tzen-t-ik yaabʼ mak",
+      "example_spa": "Está dando comida a varias gentes",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan mak xan u-kʼaʼt-ij yan-tal tiʼij, i maʼ tan-u-tzen-t-ik-ooʼ",
+      "example_spa": "Hay gente que quieren tenerlos y no les dan comida",
+      "dialect": null
+    }
+  ],
+  "uuid": "aeb4a463-6cd6-4653-a1e2-10d3fe210df3"
+}

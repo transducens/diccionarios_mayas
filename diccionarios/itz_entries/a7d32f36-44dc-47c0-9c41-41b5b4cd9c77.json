@@ -1,0 +1,19 @@
+{
+  "entryWord": "yuchtal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "abultarse, hincharse",
+  "definitionDialect": "",
+  "additional_text": "vp cfr yuchbʼaj, yuchul",
+  "examples": [
+    {
+      "example_maya": "Tan-u-yuch-tal tuʼux t-u-chiʼ-aj-ech aʼ xux-ej",
+      "example_spa": "Se te está hinchando donde te picó la avispa",
+      "dialect": null
+    }
+  ],
+  "uuid": "a7d32f36-44dc-47c0-9c41-41b5b4cd9c77"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "käyik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cantarlo, encantarlo, rezarlo cantado",
+  "definitionDialect": "",
+  "additional_text": "vtr (197910/179)",
+  "examples": [
+    {
+      "example_maya": "Bʼaʼax a-kaʼaj a-käy-äʼ sam-al?",
+      "example_spa": "¿Qué vas a cantar mañana?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-waay-ej tan-u-käy-ik ix-chʼup-ej",
+      "example_spa": "El brujo está encantando a la mujer",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ich aʼreesoj-ej k-u-käy-ik-ooʼaʼ saantoj",
+      "example_spa": "Dentro del rezo cantan a la imagen",
+      "dialect": null
+    }
+  ],
+  "uuid": "a6ba0fe0-e3e9-4681-bfe7-ceabd6f9ace8"
+}

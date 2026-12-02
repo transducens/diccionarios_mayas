@@ -1,0 +1,29 @@
+{
+  "entryWord": "ixkax",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "gallina, pollo",
+  "definitionDialect": "es",
+  "additional_text": "n2di Gallus gallus atr (197911/171) (197911/ 26) (197912/539) rz KAX (1) cfr ajkax, kax (1a); ixchichʼ kax, ixkaʼay-kax, ixnuk-kax, ixpäkʼ-kax, janäl-ixkax, kinsäj-ixkax",
+  "examples": [
+    {
+      "example_maya": "T-inw-il-ik-ech a-kin-s-ik aw-ix-kax",
+      "example_spa": "Te estoy viendo que estás matando tu gallina",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik t-u-jan-t-aj uy-ix-kax-ej, bin-ij",
+      "example_spa": "El hombre que comió su gallina se fue",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-kin-s-aj jun=tuul inw-ix-kax",
+      "example_spa": "Maté una de mis gallinas",
+      "dialect": null
+    }
+  ],
+  "uuid": "9f4a0f49-1115-41b3-ad6b-d2f1b59b34b2"
+}

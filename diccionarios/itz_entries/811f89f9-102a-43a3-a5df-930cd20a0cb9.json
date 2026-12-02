@@ -1,0 +1,19 @@
+{
+  "entryWord": "yan tiʼij dʼiiyes jaabʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tener diez años",
+  "definitionDialect": "es",
+  "additional_text": "frest (exist prool num n1) rz YAAN (1) cfr yan tiʼij",
+  "examples": [
+    {
+      "example_maya": "Yan ten dʼiiyes jaabʼ",
+      "example_spa": "Tengo diez años",
+      "dialect": null
+    }
+  ],
+  "uuid": "811f89f9-102a-43a3-a5df-930cd20a0cb9"
+}

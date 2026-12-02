@@ -1,0 +1,24 @@
+{
+  "entryWord": "wälkʼaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "voltearse, volcarse",
+  "definitionDialect": "es",
+  "additional_text": "vi (celer) (19926/1132) ʼwalkʼaJal rz WÄL (1) cfr waläl",
+  "examples": [
+    {
+      "example_maya": "Wäl-kʼ-aj-ij",
+      "example_spa": "Volcó",
+      "dialect": null
+    },
+    {
+      "example_maya": "Lukʼ-en teʼ-loʼ Pat-al a-wäl-kʼ-aJ-al t-u-chiʼ aʼ witz-ej",
+      "example_spa": "¡Quítate allí! Puedes caerte de cabeza en la orilla del cerro",
+      "dialect": null
+    }
+  ],
+  "uuid": "3b5782de-9089-4050-ab89-cd7c15891747"
+}

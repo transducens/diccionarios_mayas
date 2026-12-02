@@ -1,0 +1,19 @@
+{
+  "entryWord": "meen (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "lo que hace",
+  "definitionDialect": "",
+  "additional_text": "nval",
+  "examples": [
+    {
+      "example_maya": "u-meen ix-chʼup-ej",
+      "example_spa": "lo que hace la mujer",
+      "dialect": null
+    }
+  ],
+  "uuid": "b8d7c9b5-ac1b-4e39-a1a5-ea30b03d137c"
+}

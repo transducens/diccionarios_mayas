@@ -1,0 +1,19 @@
+{
+  "entryWord": "koomtal (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cortedad, lo corto",
+  "definitionDialect": "Spanish",
+  "additional_text": "vincon rz KOOM (1)",
+  "examples": [
+    {
+      "example_maya": "U-koom-tal aʼ bʼej-ej jach maloʼ",
+      "example_spa": "Lo acortado del camino es muy bueno",
+      "dialect": null
+    }
+  ],
+  "uuid": "546bf5fe-7ac4-4a8d-9df3-11eb293eed3d"
+}

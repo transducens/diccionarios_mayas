@@ -1,0 +1,29 @@
+{
+  "entryWord": "chʼeej (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cuña, clavo de madera",
+  "definitionDialect": "",
+  "additional_text": "nval (19911284) (19911292-94)",
+  "examples": [
+    {
+      "example_maya": "kaʼ t-u-men-t-aj jum=pʼeel chʼeej",
+      "example_spa": "e hizo una cuña",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼ t-u-jupʼ-aj aʼ chʼeej-ej",
+      "example_spa": "y le metió la cuña",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-in-bʼäj-ik aʼ chʼeej-ej, k-u-jeʼ-p-ad-al aʼ cheʼ-ej, k-a-jekʼ-ik in-tech",
+      "example_spa": "Cuando meto la cuña, y se abre el trozo, lo abres tú",
+      "dialect": null
+    }
+  ],
+  "uuid": "de60305b-8319-44f8-a7a4-768e1f599b94"
+}

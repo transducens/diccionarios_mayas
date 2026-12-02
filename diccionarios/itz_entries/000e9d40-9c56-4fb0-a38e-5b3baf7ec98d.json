@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼebik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "medio abrirlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr rz KʼEBʼ (1) cfr kʼebʼkʼesik",
+  "examples": [
+    {
+      "example_maya": "Aʼ paal-ej tan-u-kʼebʼ-ik u-jol aʼ naj-ej",
+      "example_spa": "El niño está medio abriendo la puerta de la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "000e9d40-9c56-4fb0-a38e-5b3baf7ec98d"
+}

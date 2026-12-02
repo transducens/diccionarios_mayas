@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼuʼuytal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ponerse duro, ponerse fuerte y flexible",
+  "definitionDialect": "",
+  "additional_text": "vinco",
+  "examples": [
+    {
+      "example_maya": "Aʼ cheʼ-ej tan-u-tzʼuʼuy-tal et aʼ kʼin-ej",
+      "example_spa": "La madera está poniéndose dura con el sol (madera verde puesto en el sol)",
+      "dialect": null
+    }
+  ],
+  "uuid": "f1f84c7c-1c2d-4f0b-b957-819d7597ad72"
+}

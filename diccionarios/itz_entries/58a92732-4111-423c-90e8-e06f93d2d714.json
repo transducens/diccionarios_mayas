@@ -1,0 +1,24 @@
+{
+  "entryWord": "tus-kiyep",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "plantista, fachoso",
+  "definitionDialect": "Spanish",
+  "additional_text": "(a) cptadj (adj & n1) rz TUS (1) cfr ajtus-kiyep",
+  "examples": [
+    {
+      "example_maya": "Aʼ-winik-ej jach tus=kiyep",
+      "example_spa": "El hombre es muy fachoso",
+      "dialect": null
+    },
+    {
+      "example_maya": "aj-tus=kiyep winik-ej",
+      "example_spa": "el hombre fachoso",
+      "dialect": null
+    }
+  ],
+  "uuid": "58a92732-4111-423c-90e8-e06f93d2d714"
+}

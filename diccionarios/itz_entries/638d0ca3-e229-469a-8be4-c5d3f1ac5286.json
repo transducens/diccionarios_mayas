@@ -1,0 +1,19 @@
+{
+  "entryWord": "joop (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rascar tierra (con la pata)",
+  "definitionDialect": "Spanish",
+  "additional_text": "vact cfr ajjoop, ixjoʼop; joʼop-luʼum",
+  "examples": [
+    {
+      "example_maya": "Tan-u-joʼop in-tzimin-ej",
+      "example_spa": "Está raspando mi caballo",
+      "dialect": null
+    }
+  ],
+  "uuid": "638d0ca3-e229-469a-8be4-c5d3f1ac5286"
+}

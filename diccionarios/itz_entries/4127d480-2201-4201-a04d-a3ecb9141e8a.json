@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼabʼaʼalil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "fantasma de",
+  "definitionDialect": "general",
+  "additional_text": "n3a, n3c",
+  "examples": [
+    {
+      "example_maya": "u-bʼabʼaʼal-il inw-otoch",
+      "example_spa": "el fantasma de mi casa",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-inw-otoch-ej k-uy-il-bʼil in-bʼabʼaʼal-il",
+      "example_spa": "En mi casa miran mi fantasma",
+      "dialect": null
+    }
+  ],
+  "uuid": "4127d480-2201-4201-a04d-a3ecb9141e8a"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "jichʼbʼil (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "apretarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "pas1",
+  "examples": [
+    {
+      "example_maya": "Tan-u-jich-b-il u-kal aʼ kʼekʼen-ej",
+      "example_spa": "Están ahorcando al coche",
+      "dialect": null
+    }
+  ],
+  "uuid": "f6d0e54e-2efb-4c99-b391-af87bd8d8fb5"
+}

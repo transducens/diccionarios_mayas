@@ -1,0 +1,24 @@
+{
+  "entryWord": "tzʼonbʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tirado",
+  "definitionDialect": "es",
+  "additional_text": "part2 (19921198-200)",
+  "examples": [
+    {
+      "example_maya": "li aʼ ʼayim-ej kin-s-äbʼ-ij tzʼon-bʼil",
+      "example_spa": "Y el lagarto, lo mataron, tirado",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-kin-s-aj tzʼon-bʼil",
+      "example_spa": "Lo maté con el fusil y lo deje tirado",
+      "dialect": null
+    }
+  ],
+  "uuid": "048157e9-3e9c-450b-b1c8-8cd2625ca773"
+}

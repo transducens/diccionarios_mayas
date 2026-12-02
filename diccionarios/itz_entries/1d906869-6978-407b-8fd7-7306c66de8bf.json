@@ -1,0 +1,24 @@
+{
+  "entryWord": "riiyoj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "río",
+  "definitionDialect": "",
+  "additional_text": "(1a) nla cfr jaal riiyoj, koj-riiyoj sin ok jaʼ",
+  "examples": [
+    {
+      "example_maya": "t-u-joʼol riiyoj",
+      "example_spa": "en la cabecera del río",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ bʼej jeʼ-laʼ k-u-man t-u-chiʼ riiyoj",
+      "example_spa": "Este camino pasa por la orilla del río",
+      "dialect": null
+    }
+  ],
+  "uuid": "1d906869-6978-407b-8fd7-7306c66de8bf"
+}

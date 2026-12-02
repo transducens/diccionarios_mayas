@@ -1,0 +1,34 @@
+{
+  "entryWord": "xok (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "contar, leer",
+  "definitionDialect": "es",
+  "additional_text": "ap (19932/999) (19932/1750) cfr ajxok, ixxok, xook; ajmaʼ-xok, ajxok-chuy, ajxok-kʼuch, ixxok-chuy, ixxok-kʼuch, xok-chuy (a) ff, xok-kʼin ff",
+  "examples": [
+    {
+      "example_maya": "Tan-in-xok kʼaʼam",
+      "example_spa": "Estoy leyendo en voz alta",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-in-xok chan-cham-bʼel (/chin-cham-bʼel)",
+      "example_spa": "Estoy leyendo despacito, en voz baja",
+      "dialect": null
+    },
+    {
+      "example_maya": "Uch-ij t-in-kän-aj xok",
+      "example_spa": "Hace mucho tiempo aprendí a leer",
+      "dialect": null
+    },
+    {
+      "example_maya": "Xok-n-aj-ij ti ʼeskweelaj",
+      "example_spa": "Leyó en la escuela",
+      "dialect": null
+    }
+  ],
+  "uuid": "26e37c62-0f8e-40a3-9ce1-321181f2cccd"
+}

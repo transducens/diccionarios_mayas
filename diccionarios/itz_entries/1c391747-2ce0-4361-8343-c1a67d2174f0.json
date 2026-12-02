@@ -1,0 +1,24 @@
+{
+  "entryWord": "kʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aguada, lugar cerrado, cerrada",
+  "definitionDialect": "es",
+  "additional_text": "(2b) nva4 (19805/2628b) (19807/418) cfr akʼal (1a), käl (1a), kʼalil, Tikʼal",
+  "examples": [
+    {
+      "example_maya": "T-aʼ kʼal-ej yan",
+      "example_spa": "En la aguada está, hay",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bin-een t-aʼ kʼal yan ich kʼaax-ej",
+      "example_spa": "Fui a la aguada que está adentro del monte",
+      "dialect": null
+    }
+  ],
+  "uuid": "1c391747-2ce0-4361-8343-c1a67d2174f0"
+}

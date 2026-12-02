@@ -1,0 +1,39 @@
+{
+  "entryWord": "jatzʼ-kaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "temprano (lit, cuerear mundo)",
+  "definitionDialect": "",
+  "additional_text": "cptadv (ap & n1) (199181) (199121115-16) (19912417-19) rcs JÄTZʼ (1), KABʼ (2) cfr kaʼ (4); bʼajelaʼ jatzʼ-kaʼej, samij jatz-kaʼ sin sas-kaʼ",
+  "examples": [
+    {
+      "example_maya": "Jach jatz-kaʼ",
+      "example_spa": "muy temprano",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pʼiʼ-t-es-een sam-al jatzʼ=kaʼ",
+      "example_spa": "Me despiertas mañana temprano",
+      "dialect": null
+    },
+    {
+      "example_maya": "Sam-ij jatzʼ=kaʼ",
+      "example_spa": "Hace un rato, por la mañana",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jatzʼ=kaʼ, tantoj u-sas-tal k-u-kap-äl u-jum aʼ kaniikulaj-eʼ",
+      "example_spa": "Temprano, acaba de amanecer, comienza el sonido de la canícula",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaam-aj-ij aʼ jaʼ-ej kaʼam-aj-ij aʼ ik-ej kaʼ kʼoch-een sam-ij jatzʼ=ka-ej",
+      "example_spa": "Arreció el agua, arreció el viento cuando llegué hoy en la mañana",
+      "dialect": null
+    }
+  ],
+  "uuid": "105234ea-ce89-40be-8ca3-025e726c4fdf"
+}

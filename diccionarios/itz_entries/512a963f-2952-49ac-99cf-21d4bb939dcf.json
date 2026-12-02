@@ -1,0 +1,19 @@
+{
+  "entryWord": "jatzʼ etel unej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cuerear con su cola",
+  "definitionDialect": "",
+  "additional_text": "fr ap (ap prep nlb) rcs JÄTZʼ (1), ET (1), NEJ (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-jatzʼ et-el u-nej aʼ ayim-ej",
+      "example_spa": "Está cuereando con su cola el lagarto",
+      "dialect": null
+    }
+  ],
+  "uuid": "512a963f-2952-49ac-99cf-21d4bb939dcf"
+}

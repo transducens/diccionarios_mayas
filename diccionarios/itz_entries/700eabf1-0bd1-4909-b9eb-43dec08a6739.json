@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼik uyich",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "dar su fruta",
+  "definitionDialect": "Spanish",
+  "additional_text": "frvt (vtr n1b) rcs TZʼAJ (1), ICH (1) cfr tzʼik (2)",
+  "examples": [
+    {
+      "example_maya": "Aʼ cheʼ-ej tan-u-tzʼik uy-ich",
+      "example_spa": "El palo está dando su fruta",
+      "dialect": null
+    }
+  ],
+  "uuid": "700eabf1-0bd1-4909-b9eb-43dec08a6739"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "jäwkunpaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ponerse boca arriba",
+  "definitionDialect": "Spanish",
+  "additional_text": "pas2 var jäjkunpaJal",
+  "examples": [
+    {
+      "example_maya": "Tan-u-jäw-kun-p-aJ-al aʼ kum-ooʼ-ej",
+      "example_spa": "Están poniendo las ollas boca arriba",
+      "dialect": null
+    }
+  ],
+  "uuid": "bf3c51d0-a4ed-45dd-b7ee-f2354e606d98"
+}

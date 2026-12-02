@@ -1,0 +1,24 @@
+{
+  "entryWord": "samij jatzʼ-kaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hace poco por la mañana, hoy por la mañana",
+  "definitionDialect": "es",
+  "additional_text": "fradv (adv cptadv) rcs JÄTZʼ (1), KABʼ (2) cfr kaʼ (4)",
+  "examples": [
+    {
+      "example_maya": "Sam-ij jatzʼ=kaʼ",
+      "example_spa": "Hace un rato, por la mañana (199181)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kʼaʼam-aj-ij aʼ jaʼ-ej kʼaʼam-aj-ijaʼ ikʼ-ej kaʼ kʼoch-een sam-ij jatzʼ=kaʼ-ej",
+      "example_spa": "Se arreció el agua, se arreció el viento cuando llegué hoy en la mañana The rain was strong, the wind was strong, when I arrived this morning (19912417-19)",
+      "dialect": null
+    }
+  ],
+  "uuid": "04185f6c-b788-4534-a2e6-d6abe62e73a9"
+}

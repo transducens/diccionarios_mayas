@@ -1,0 +1,24 @@
+{
+  "entryWord": "menbʼel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hacerlo",
+  "definitionDialect": "Español",
+  "additional_text": "pas1 (19927/268) (19927/269) rz MEEN (1) cfr jel-menbʼel, ket-menbʼel, kʼas-menbʼel",
+  "examples": [
+    {
+      "example_maya": "U-tuʼum-bʼen ok in-maskabʼ-ej men-bʼ-i(j) ten bʼi cheʼ",
+      "example_spa": "El cabo nuevo de mi machete, me lo hicieron de palo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Uy-äj-kapaacho(j) in-paal-ej men-bʼ-i(j) ten bʼi tun-ich",
+      "example_spa": "La muñeca de mi hija, me la hicieron de piedra",
+      "dialect": null
+    }
+  ],
+  "uuid": "22f30003-8112-44e6-803d-6eb02f4214d7"
+}

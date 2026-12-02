@@ -1,0 +1,24 @@
+{
+  "entryWord": "kuuchil (1)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tercio de",
+  "definitionDialect": "general",
+  "additional_text": "n3a rz KUCH (1) cfr kuch (1b), -kuuch (1b), kuuchal",
+  "examples": [
+    {
+      "example_maya": "u-kuuch-il siʼ",
+      "example_spa": "el tercio de leña (19932/288)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach noj-och u-kuuch-il a-si-ej",
+      "example_spa": "Está muy grande el tercio de tu leña (19932/291)",
+      "dialect": null
+    }
+  ],
+  "uuid": "239bac31-049c-44c4-ae71-62f03da4bb97"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "yälik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "extenderlo, tenderlo",
+  "definitionDialect": "general",
+  "additional_text": "vtr",
+  "examples": [
+    {
+      "example_maya": "Tan-in-yäl-ik aʼ luʼum ich in-kot-ej",
+      "example_spa": "Estoy extendiendo la tierra dentro de mi cerco",
+      "dialect": null
+    }
+  ],
+  "uuid": "d4b61ac4-5e27-478a-85bc-a27fdce5c5d2"
+}

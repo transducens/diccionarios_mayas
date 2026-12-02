@@ -1,0 +1,19 @@
+{
+  "entryWord": "etel ukʼäʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "a mano, con su mano",
+  "definitionDialect": "",
+  "additional_text": "frprep (prep nlb) rz ET (1), KʼÄʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Ti-ki-bʼet-aj et-el ki-kʼäʼ (/ki-kʼab)",
+      "example_spa": "Lo hicimos a mano",
+      "dialect": null
+    }
+  ],
+  "uuid": "bed30109-6418-476d-bb6c-b3feb22722eb"
+}

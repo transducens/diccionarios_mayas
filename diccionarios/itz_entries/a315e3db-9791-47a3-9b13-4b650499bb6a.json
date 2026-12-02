@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼaʼax kʼinil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "¿qué día?, ¿cuál día?",
+  "definitionDialect": "",
+  "additional_text": "frinter (interpro n3e) rz KʼIN (1) cfr bʼi-kʼin (a)",
+  "examples": [
+    {
+      "example_maya": "Bʼaʼax kʼin-il ki-bʼel ti jookʼ?",
+      "example_spa": "¿Qué día vamos a pescar?",
+      "dialect": null
+    }
+  ],
+  "uuid": "a315e3db-9791-47a3-9b13-4b650499bb6a"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼas-xuptik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "malgastarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptvt (adv & ap) rz XUP (1) cfr xupik",
+  "examples": [
+    {
+      "example_maya": "Tun-kʼas=xup-t-ik u-ta=kin",
+      "example_spa": "Está mal gastando su dinero",
+      "dialect": null
+    }
+  ],
+  "uuid": "3f3e768b-2d8e-457f-8e95-0f251db56ae4"
+}

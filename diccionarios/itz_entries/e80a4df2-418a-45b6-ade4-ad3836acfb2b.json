@@ -1,0 +1,29 @@
+{
+  "entryWord": "säsäk",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "algo blanco",
+  "definitionDialect": "Spanish",
+  "additional_text": "adj (redup) rz SÄK (1) cfr säk (1a)",
+  "examples": [
+    {
+      "example_maya": "In-nokʼ-ej sä-säk ich in-män-ik i bʼa-laj kʼän-aj-ij",
+      "example_spa": "Mi ropa era media blanca cuando lo compré y ahora se puso amarilla",
+      "dialect": null
+    },
+    {
+      "example_maya": "In(w-äj)-sä-säk nokʼ-ej jat-i(j) ten",
+      "example_spa": "Mi camisa algo blanca se me rompió",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-nokʼ sä-säk-ej chuj-i(j) ten",
+      "example_spa": "Mi camisa media blanca se me quemó",
+      "dialect": null
+    }
+  ],
+  "uuid": "e80a4df2-418a-45b6-ade4-ad3836acfb2b"
+}

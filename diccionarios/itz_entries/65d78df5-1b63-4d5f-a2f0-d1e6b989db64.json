@@ -1,0 +1,34 @@
+{
+  "entryWord": "meyaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "trabajo, obra",
+  "definitionDialect": "Español",
+  "additional_text": "(1a) nval (19911841-42) (199120154-56) cfr ajbʼoʼol-meyaj, ajmaʼ-meyaj, bʼoʼol-meyaj, bʼoʼol-meyajnajaʼan, chun-meyaj, chuun-meyaj, ixbʼet-meyaj (a), ixbʼet meyaj (b)",
+  "examples": [
+    {
+      "example_maya": "K-im-bʼet-ik jum=pʼe meyaj",
+      "example_spa": "Hago un trabajo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ meyaj jeʼ-laʼ-ej maʼ in-meyaj-iʼij",
+      "example_spa": "El trabajo este no es mi trabajo",
+      "dialect": null
+    },
+    {
+      "example_maya": "bʼin-ij bʼin u-bʼet-ej u-meyaj",
+      "example_spa": "se fue, dicen, hacer su trabajo",
+      "dialect": null
+    },
+    {
+      "example_maya": "I mentäk-e(j) yan u-kän-än-t-ik mak, t-u-men laʼaytiʼ uy-ich, tulakal aʼ meyaj t-u-bʼet-aj aʼ mak-ej",
+      "example_spa": "Y por eso uno tiene que cuidarlo, porque ese es el fruto de todo el trabajo que hizo la persona",
+      "dialect": null
+    }
+  ],
+  "uuid": "65d78df5-1b63-4d5f-a2f0-d1e6b989db64"
+}

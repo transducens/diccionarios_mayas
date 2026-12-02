@@ -1,0 +1,24 @@
+{
+  "entryWord": "chul (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "escurrir",
+  "definitionDialect": "es",
+  "additional_text": "ap (19911593-94) cfr ajchul, ixchul, chuul (1b)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-chul aʼ jaʼ-ej",
+      "example_spa": "Está escurriendo el agua",
+      "dialect": null
+    },
+    {
+      "example_maya": "Teʼ yan-iʼij tun-chul u-kʼikʼ-el",
+      "example_spa": "Allí está, está escurriendo su sangre",
+      "dialect": null
+    }
+  ],
+  "uuid": "88ce3c24-c15b-4a0a-8986-fac774c8f3c3"
+}

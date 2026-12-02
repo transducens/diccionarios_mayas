@@ -1,0 +1,29 @@
+{
+  "entryWord": "ke (b)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "que, comparativo",
+  "definitionDialect": "Español",
+  "additional_text": "prz (19911417) (19932/524) (19932/535) rz KEJ (1)",
+  "examples": [
+    {
+      "example_maya": "Aʼoch-ej mas yan bin u-mukʼ ke aj-tʼuʼul-ej",
+      "example_spa": "El zorro tiene más fuerza, dicen, que el conejo",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Aʼbaat jeʼ-laʼ mas maloʼ ke u-laakʼ-ej",
+      "example_spa": "La hacha esta es mejor que la otra",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "In-sukuʼun-ej, mas kaʼnal u-bak-el ke in-kik",
+      "example_spa": "Mi hermano mayor es más alto que mi hermana mayor",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "51299540-abd7-4e26-8bbc-ac4fc9d14f6a"
+}

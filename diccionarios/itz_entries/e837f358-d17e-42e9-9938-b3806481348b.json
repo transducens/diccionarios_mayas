@@ -1,0 +1,24 @@
+{
+  "entryWord": "tzʼibʼ-ʼool",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "deseo, codicia, envidia",
+  "definitionDialect": "Spanish",
+  "additional_text": "(b) cptnva (N & n1) rcs TZʼIIB (1), OOL (1) cfr tzʼibʼ-olal (b)",
+  "examples": [
+    {
+      "example_maya": "u-tzʼibʼ=ool aʼ winik-ej",
+      "example_spa": "el deseo, la codicia del hombre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ tzibʼ=ool-ej, jach kʼas Pat-al u-käx-t-ik mak u-kim-il",
+      "example_spa": "La codicia es muy mala Puede uno buscar su muerte",
+      "dialect": null
+    }
+  ],
+  "uuid": "e837f358-d17e-42e9-9938-b3806481348b"
+}

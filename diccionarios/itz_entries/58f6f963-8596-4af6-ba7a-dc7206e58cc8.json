@@ -1,0 +1,19 @@
+{
+  "entryWord": "jil-tziminnajaʼan",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ha sido jalador de bestias",
+  "definitionDialect": "Spanish",
+  "additional_text": "partlb (19807/ 2451e) rcs JIIL (1), TZIMIN (1)",
+  "examples": [
+    {
+      "example_maya": "jil=tzimin-n-aj-aan-en",
+      "example_spa": "he sido jalador de bestias",
+      "dialect": null
+    }
+  ],
+  "uuid": "58f6f963-8596-4af6-ba7a-dc7206e58cc8"
+}

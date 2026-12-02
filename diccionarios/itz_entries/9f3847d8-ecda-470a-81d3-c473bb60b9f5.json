@@ -1,0 +1,29 @@
+{
+  "entryWord": "okʼolal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "por su parte, por eso, para que",
+  "definitionDialect": "es",
+  "additional_text": "nr, n6a okʼolal > oʼlal (op) rz OKʼ (1) var oʼlal cfr yokʼ (a) ff, yokʼol (b), yokʼolal (a), yokʼolal (b), tuyoʼlal",
+  "examples": [
+    {
+      "example_maya": "Y-okʼ-ol-al a-wen-el maʼloʼ, tan-in-kän-än-t-ik-ech",
+      "example_spa": "Para que duermas bien, estoy cuidándote",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-uy-okʼ-ol-al ix-Mariiyaj, lox-bʼ-een",
+      "example_spa": "Por su culpa de María me pegaron",
+      "dialect": null
+    },
+    {
+      "example_maya": "Y-okʼ-ol-al a-bʼi-s-ik tal-eech?",
+      "example_spa": "¿Para llevarlo veniste?",
+      "dialect": null
+    }
+  ],
+  "uuid": "9f3847d8-ecda-470a-81d3-c473bb60b9f5"
+}

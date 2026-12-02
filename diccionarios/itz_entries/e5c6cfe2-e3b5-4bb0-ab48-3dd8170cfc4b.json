@@ -1,0 +1,19 @@
+{
+  "entryWord": "ʼoʼox-pʼeel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "de tres en tres (de cosas)",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptnum (num[redup] & cln) rz OX- (1)",
+  "examples": [
+    {
+      "example_maya": "Bʼen-es ʼo-ʼox=pʼeel",
+      "example_spa": "Llevalos de tres en tres",
+      "dialect": null
+    }
+  ],
+  "uuid": "e5c6cfe2-e3b5-4bb0-ab48-3dd8170cfc4b"
+}

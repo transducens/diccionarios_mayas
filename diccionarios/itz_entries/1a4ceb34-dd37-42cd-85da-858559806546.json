@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzinkʼitak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "agachándose varias veces, dando trastumbos con la cabeza adelante",
+  "definitionDialect": "es",
+  "additional_text": "adj3",
+  "examples": [
+    {
+      "example_maya": "Tzin-kʼ-itak u-bel aʼ winik-ej",
+      "example_spa": "El hombre va dando trastumbos con la cabeza hacia adelante",
+      "dialect": null
+    }
+  ],
+  "uuid": "1a4ceb34-dd37-42cd-85da-858559806546"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "cheʼej (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "reir",
+  "definitionDialect": "Spanish",
+  "additional_text": "vact cfr ajcheʼej, ixcheʼej; ajsäk-cheʼej, jaʼjaʼ-cheʼej (b), kʼäs-cheʼej, säk-cheʼej (b)",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej jach k-u-bʼet-ik u-cheʼej mak",
+      "example_spa": "El hombre hace reir mucho a la gente",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-siitʼ, k-u-okʼot, k-u-kʼay, k-u-bʼon-ik u-bʼaj",
+      "example_spa": "Brinca, baila, canta, y se pinta",
+      "dialect": null
+    }
+  ],
+  "uuid": "7001e536-4dcf-4f16-8b67-9173aa6f6285"
+}

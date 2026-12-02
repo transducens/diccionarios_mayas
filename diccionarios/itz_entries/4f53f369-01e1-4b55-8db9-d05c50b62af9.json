@@ -1,0 +1,24 @@
+{
+  "entryWord": "tabʼsik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "atramparlo, suplicarlo, convencerlo",
+  "definitionDialect": "general",
+  "additional_text": "caus1 (19933/255) (19933/261) ʼvr rz TABʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-in-tabʼ-s-ik kaʼ u-bʼet-ej",
+      "example_spa": "Estoy convenciéndolo que lo haga",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-tab-s-aj-oʼon ti kal-tal y-et-el",
+      "example_spa": "Suplicó que nos emboláramos con él",
+      "dialect": null
+    }
+  ],
+  "uuid": "4f53f369-01e1-4b55-8db9-d05c50b62af9"
+}

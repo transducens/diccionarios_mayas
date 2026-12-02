@@ -1,0 +1,24 @@
+{
+  "entryWord": "mia",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tal vez, probablemente, quizás",
+  "definitionDialect": "Spanish",
+  "additional_text": "adv rz MIIYAJ (1) cfr miiyaj (1a)",
+  "examples": [
+    {
+      "example_maya": "Mia laʼaytiʼ t-u-bʼet-aj",
+      "example_spa": "Probablemente él lo hizo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Mia maʼ jaj",
+      "example_spa": "Tal vez no es cierto",
+      "dialect": null
+    }
+  ],
+  "uuid": "3d8d5ca6-fa0e-4c15-9a37-0e68cffe6eb4"
+}

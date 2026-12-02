@@ -1,0 +1,24 @@
+{
+  "entryWord": "ʼoʼoochʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aplastado, aplastable",
+  "definitionDialect": "Spanish",
+  "additional_text": "adj4f rz OCHʼ (1) cfr ʼoʼoochʼkij",
+  "examples": [
+    {
+      "example_maya": "Jach ʼo-ʼoochʼ im-pʼook-ej",
+      "example_spa": "Está muy aplastado mi sombrero",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach ʼo-ʼoochʼ u-näkʼ aʼ kum-ej",
+      "example_spa": "Está muy dispareja, aplastada la barriga de tu olla",
+      "dialect": null
+    }
+  ],
+  "uuid": "b36cc354-6952-4b42-b7fb-e14016ba667d"
+}

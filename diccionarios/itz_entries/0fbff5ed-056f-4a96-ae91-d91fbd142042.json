@@ -1,0 +1,29 @@
+{
+  "entryWord": "mukbʼul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "enterrarlo",
+  "definitionDialect": "",
+  "additional_text": "pasl",
+  "examples": [
+    {
+      "example_maya": "aʼ luʼum tuʼux muk-bʼ-ij-ej",
+      "example_spa": "la tierra donde lo enterraron (cementerio)",
+      "dialect": null
+    },
+    {
+      "example_maya": "tuʼux k-u-muk-bʼ-ul aʼ kim-en-ooʼ-ej",
+      "example_spa": "donde se entierran los muertos (1991346)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼ t-u-kʼaʼt-aj-ej, kaʼ muk-bʼ-uk ket et-el uy-ätan",
+      "example_spa": "Entonces pidió que lo enterraran junto a su mujer (19911734-35)",
+      "dialect": null
+    }
+  ],
+  "uuid": "0fbff5ed-056f-4a96-ae91-d91fbd142042"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "sätzʼbʼil",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estirado",
+  "definitionDialect": "Spanish",
+  "additional_text": "part2 (19927/2844)",
+  "examples": [
+    {
+      "example_maya": "Aʼ sum-ej u-kʼaʼt-ij toj sätzʼ-bʼil",
+      "example_spa": "El lazo quiere bien estirado",
+      "dialect": null
+    }
+  ],
+  "uuid": "9ba10124-56c8-4ec5-a1f4-6afb00a233c9"
+}

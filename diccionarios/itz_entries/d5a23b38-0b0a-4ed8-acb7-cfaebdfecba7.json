@@ -1,0 +1,24 @@
+{
+  "entryWord": "kʼeebbʼaj",
+  "entryWordDialect": "itza",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rechinarse",
+  "definitionDialect": "es",
+  "additional_text": "vaf",
+  "examples": [
+    {
+      "example_maya": "Tan-u-kʼeebʼ-bʼaj u-jol aʼ naj-ej",
+      "example_spa": "Está rechinando la puerta de la casa",
+      "dialect": "itza"
+    },
+    {
+      "example_maya": "Keeb-baj-n aj-ij aʼ che-ej",
+      "example_spa": "Rechinó el palo",
+      "dialect": "itza"
+    }
+  ],
+  "uuid": "d5a23b38-0b0a-4ed8-acb7-cfaebdfecba7"
+}

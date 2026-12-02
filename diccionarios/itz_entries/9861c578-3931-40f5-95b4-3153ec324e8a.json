@@ -1,0 +1,19 @@
+{
+  "entryWord": "pol-cheʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "labrar madera",
+  "definitionDialect": "es",
+  "additional_text": "cptvact (vact & n1) rcs POOL (1), CHEʼ (1) cfr pool (1b)",
+  "examples": [
+    {
+      "example_maya": "Maʼ tan-u-jan-al, tan-u-pol=cheʼ",
+      "example_spa": "No está comiendo, está labrando un palo (197911/3129)",
+      "dialect": null
+    }
+  ],
+  "uuid": "9861c578-3931-40f5-95b4-3153ec324e8a"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "lembʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "brillar, reflejarse",
+  "definitionDialect": "es",
+  "additional_text": "vaf",
+  "examples": [
+    {
+      "example_maya": "K-u-lem-bʼaj aʼ jaʼ-ej et u-sa(a)k aʼ kʼin-ej",
+      "example_spa": "Brilla el agua con el reflejo del sol",
+      "dialect": null
+    }
+  ],
+  "uuid": "26607031-6d29-4006-a36e-4465c0b598ec"
+}

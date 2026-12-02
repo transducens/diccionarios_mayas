@@ -1,0 +1,29 @@
+{
+  "entryWord": "nayal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "canteado, de lado",
+  "definitionDialect": "es",
+  "additional_text": "part3 vars näyal, nayäl- cfr nayälkuntik uyool, nayältal uyool",
+  "examples": [
+    {
+      "example_maya": "Im-päkʼ-aal-ej nay-al et-el u-ʼal-il uy-ich",
+      "example_spa": "Mi siembra está de lado con el peso de su fruta",
+      "dialect": "itza"
+    },
+    {
+      "example_maya": "Aʼ näl-ej näy-al men aʼ ikʼ-ej",
+      "example_spa": "La mata de milpa está canteado por el viento (19927/1611)",
+      "dialect": "itza"
+    },
+    {
+      "example_maya": "Aʼ cheʼ-ej nay-al",
+      "example_spa": "El palo está gacho, diagonal (19927/2744)",
+      "dialect": "itza"
+    }
+  ],
+  "uuid": "a5047730-c469-4d29-a085-84a9712481c3"
+}

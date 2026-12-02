@@ -1,0 +1,34 @@
+{
+  "entryWord": "ʼekʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estrella",
+  "definitionDialect": "Spanish",
+  "additional_text": "(la) nlc cfr ʼekʼil; ajbʼutzʼil-ʼekʼ, ajbʼutzʼ-ʼekʼ, ajchäk-noj-ʼekʼ, ajkʼatal ʼekʼooʼ, ajkʼän-ʼekʼ, ajnojol ʼekʼ, ajnoj-ʼekʼ, ajxäman-ʼekʼ, ajyaʼax-ʼekʼ, bʼutzʼil-ʼekʼ, bʼutzʼ-ʼekʼ, chäk-noj-ʼekʼ, ʼekʼooʼ letzʼkʼetakooʼ, ixnoj-ʼekʼ, jokʼol ʼekʼ, jun-muuchʼ ʼekʼ(ooʼ), jun-muuchʼ ʼekʼooʼ letzʼkʼetakooʼ, kʼatal ʼekʼooʼ, kʼän-ʼekʼ, nojol-ʼekʼ, noj-ʼekʼ, xäman-ʼekʼ, yaʼax-ʼekʼ",
+  "examples": [
+    {
+      "example_maya": "aʼ siiyetej ʼekʼ-ooʼ",
+      "example_spa": "Cabrillos (los 7) constelación",
+      "dialect": null
+    },
+    {
+      "example_maya": "hun=muuchʼ ekʼ-ooʼ-ej",
+      "example_spa": "Cabrillos, Pléyades",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-kʼat-äl ekʼ-ooʼ",
+      "example_spa": "Las estrellas se cruzan (19932/246)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-tipʼ-il ekʼ",
+      "example_spa": "Está saliendo, apareciendo la estrella (19932/247)",
+      "dialect": null
+    }
+  ],
+  "uuid": "b8819c8d-eb5c-43fe-8c25-670be17c4f28"
+}

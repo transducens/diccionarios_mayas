@@ -1,0 +1,49 @@
+{
+  "entryWord": "siʼpil (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "castigo, delito, culpa, falta",
+  "definitionDialect": "general",
+  "additional_text": "nvala (19927/2845) cfr bʼetik siʼpil, käxtik siʼpil, tzʼik usiʼpil, yan usiʼpil sin faaltaj (1a)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tzʼik u-siʼpil",
+      "example_spa": "Está dando su castigo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yaabʼ u-siʼpil aʼ winik-ej Yan u-bʼoʼt-ik",
+      "example_spa": "Mucho es su delito del hombre Tiene que pagarlo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼan u-siʼpil",
+      "example_spa": "No tiene delito (es inocente)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik-ej, u-siʼpil-ej chawak-aj-ij",
+      "example_spa": "El hombre, su delito se alargó",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jokʼ-ij maʼan u-siʼpil, maʼ käx-äm-bʼ-ij u-siʼpil",
+      "example_spa": "Salió que no tuvo delito, no le encontraron delito",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-täkaʼ-t-aj u-käx-t-ej u-siʼpil",
+      "example_spa": "Lo mandó a buscar su delito",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan in-siʼp-il",
+      "example_spa": "Tengo delito, culpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "3485edee-dc16-4a7a-b530-fde3076b5c41"
+}

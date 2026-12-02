@@ -1,0 +1,19 @@
+{
+  "entryWord": "-esä",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "causativo",
+  "definitionDialect": "",
+  "additional_text": "CAUS (caus1) -esä > esä / CC __ C; -esä > esä / C[sib] __C (op) Forma completa de caus1 vars -es, -s, -sä",
+  "examples": [
+    {
+      "example_maya": "U-tzel-kʼ-esä-m-aj",
+      "example_spa": "Lo ha puesto de lado",
+      "dialect": null
+    }
+  ],
+  "uuid": "6cbc0022-ca19-41a2-ad54-92824d212e70"
+}

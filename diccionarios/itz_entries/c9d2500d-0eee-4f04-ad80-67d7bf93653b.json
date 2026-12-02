@@ -1,0 +1,19 @@
+{
+  "entryWord": "makattik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cacaraquearlo, cloquearlo",
+  "definitionDialect": "Español",
+  "additional_text": "vt cfr makatbʼajkuntik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-makat-t-ik aʼ bʼaʼ-bʼaʼal-ej",
+      "example_spa": "Están cacaraqueando al espanto",
+      "dialect": null
+    }
+  ],
+  "uuid": "c9d2500d-0eee-4f04-ad80-67d7bf93653b"
+}

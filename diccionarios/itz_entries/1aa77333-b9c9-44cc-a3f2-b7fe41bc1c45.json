@@ -1,0 +1,19 @@
+{
+  "entryWord": "chuʼumsik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "comenzarse",
+  "definitionDialect": "general",
+  "additional_text": "vr rz CHUʼM (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-chuʼum-s-ik u-bʼaj ti kux-tal et-el uy-ätan",
+      "example_spa": "Está comenzando a vivir con su esposa",
+      "dialect": null
+    }
+  ],
+  "uuid": "1aa77333-b9c9-44cc-a3f2-b7fe41bc1c45"
+}

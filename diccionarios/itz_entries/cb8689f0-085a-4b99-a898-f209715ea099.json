@@ -1,0 +1,24 @@
+{
+  "entryWord": "pojaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "colgado, guindado, flojo",
+  "definitionDialect": "",
+  "additional_text": "part1",
+  "examples": [
+    {
+      "example_maya": "Poj-aʼan u-nokʼ aʼ winik-ej",
+      "example_spa": "Le guinda la ropa del hombre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach kool y-okʼ-ol",
+      "example_spa": "Le queda muy floja",
+      "dialect": null
+    }
+  ],
+  "uuid": "cb8689f0-085a-4b99-a898-f209715ea099"
+}

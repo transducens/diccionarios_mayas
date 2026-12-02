@@ -1,0 +1,24 @@
+{
+  "entryWord": "ʼiindʼiyoj (1b)",
+  "entryWordDialect": "itza",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "indio",
+  "definitionDialect": "es",
+  "additional_text": "adj",
+  "examples": [
+    {
+      "example_maya": "aj-ʼiindʼiyoj winik",
+      "example_spa": "el hombre indio",
+      "dialect": "itza"
+    },
+    {
+      "example_maya": "ix-ʼiindʼiyoj chʼup",
+      "example_spa": "la mujer india",
+      "dialect": "itza"
+    }
+  ],
+  "uuid": "234322e0-9d4d-47fe-96a2-89427b6850cc"
+}

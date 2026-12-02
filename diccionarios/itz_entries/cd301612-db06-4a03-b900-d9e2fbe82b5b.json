@@ -1,0 +1,24 @@
+{
+  "entryWord": "ʼaltar (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "altar",
+  "definitionDialect": "Español",
+  "additional_text": "nla",
+  "examples": [
+    {
+      "example_maya": "aʼ ʼaltar ich aʼ kʼu=naj-ej",
+      "example_spa": "el altar dentro de la iglesia (199123361)",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-ʼaltar aʼ kʼu=naj- ej",
+      "example_spa": "el altar de la iglesia",
+      "dialect": null
+    }
+  ],
+  "uuid": "cd301612-db06-4a03-b900-d9e2fbe82b5b"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "rasonil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "noticias, información, motivos",
+  "definitionDialect": "Español",
+  "additional_text": "n3d",
+  "examples": [
+    {
+      "example_maya": "Bʼaʼax rason-il k-a-ta-s-ik ten",
+      "example_spa": "¿Que noticias me traes?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ rason-il-ej maʼ jaj Chen a-tus",
+      "example_spa": "La noticia no es cierta Sólo es tu mentira",
+      "dialect": null
+    }
+  ],
+  "uuid": "6a0f6096-61e5-4af6-89e2-4d8ff2a93188"
+}

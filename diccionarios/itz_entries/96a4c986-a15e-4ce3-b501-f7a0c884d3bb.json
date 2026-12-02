@@ -1,0 +1,29 @@
+{
+  "entryWord": "paʼik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rajarlo, quebrarlo, cortarlo (con hacha o machete), partirlo",
+  "definitionDialect": "",
+  "additional_text": "vtr (19806/1619) rz PAʼ (1) cfr paʼkʼesik sins bʼujik, jetik, tajsik, tejik",
+  "examples": [
+    {
+      "example_maya": "T-in-paʼ-aj in-chem-ej",
+      "example_spa": "Rompi mi canoa",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-kaʼa(j) u-paaʼ",
+      "example_spa": "Lo va a partir",
+      "dialect": null
+    },
+    {
+      "example_maya": "Winik t-u-kin-s-aj aʼ bʼalum jeʼ-lo-ej t-u-men jach k-u-tal et-el akʼäʼ u-paaʼ ki-wen-el",
+      "example_spa": "Un hombre mató el tigre ese porque mucho viene de noche a quitarnos el sueño",
+      "dialect": null
+    }
+  ],
+  "uuid": "96a4c986-a15e-4ce3-b501-f7a0c884d3bb"
+}

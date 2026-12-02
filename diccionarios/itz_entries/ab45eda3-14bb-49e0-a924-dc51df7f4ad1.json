@@ -1,0 +1,29 @@
+{
+  "entryWord": "-pʼee",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "inanimado",
+  "definitionDialect": "",
+  "additional_text": "cln rz -PʼEEL (1) var -pʼe cfr pʼeel (1a)",
+  "examples": [
+    {
+      "example_maya": "ox=pʼee, wa käm=pʼee, mes",
+      "example_spa": "tres o quatro meses (19912275-76)",
+      "dialect": null
+    },
+    {
+      "example_maya": "I yan u-xima-t-ik mak kaʼ=pʼee, ox=pʼe kʼin",
+      "example_spa": "Y uno tiene que andar dos, tres días (199122253-54)",
+      "dialect": null
+    },
+    {
+      "example_maya": "(K-u-)käx-t-ik kaʼ=pʼee(l), ox=pʼee, kän=pʼee(l), u-mas-il cheʼ",
+      "example_spa": "Buscan dos, tres, cuatro más palos (199123249-52)",
+      "dialect": null
+    }
+  ],
+  "uuid": "ab45eda3-14bb-49e0-a924-dc51df7f4ad1"
+}

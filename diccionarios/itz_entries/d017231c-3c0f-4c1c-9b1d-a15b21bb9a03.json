@@ -1,0 +1,29 @@
+{
+  "entryWord": "tzʼiikil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "bravesa, enojo, rabia, cólera, furia",
+  "definitionDialect": "general",
+  "additional_text": "n3d",
+  "examples": [
+    {
+      "example_maya": "Tan-u-mukʼ=yaj-t-ik u-tzʼiik-il Mentäk-ej maʼ tun-tʼan",
+      "example_spa": "Está aguantando su cólera Por eso no habla",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-tzʼiik-il aʼ winik-ej",
+      "example_spa": "la bravesa del hombre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ tzʼiik-il-ej jach kʼas",
+      "example_spa": "La rabia es muy mala",
+      "dialect": null
+    }
+  ],
+  "uuid": "d017231c-3c0f-4c1c-9b1d-a15b21bb9a03"
+}

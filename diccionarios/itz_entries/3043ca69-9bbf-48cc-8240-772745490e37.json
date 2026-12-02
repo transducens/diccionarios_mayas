@@ -1,0 +1,24 @@
+{
+  "entryWord": "järäättik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rayarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt Incluye movimiento con dedo encima del diente del peine o sobre otra superficie",
+  "examples": [
+    {
+      "example_maya": "Järäätʼ-t-ej aʼ luʼum-ej!",
+      "example_spa": "¡Haga rayas en el suelo!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-järäätʼ-t-ik u-koj u-xal=cheʼ",
+      "example_spa": "Está pasando su dedo sobre el diente del peine",
+      "dialect": null
+    }
+  ],
+  "uuid": "3043ca69-9bbf-48cc-8240-772745490e37"
+}

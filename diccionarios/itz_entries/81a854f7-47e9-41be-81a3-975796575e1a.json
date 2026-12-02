@@ -1,0 +1,19 @@
+{
+  "entryWord": "kul-pachtik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "darle la espalda a",
+  "definitionDialect": "general",
+  "additional_text": "vt (P & N) rcs KUL (1), PACH (1)",
+  "examples": [
+    {
+      "example_maya": "T-a-kul-pach-t-aj aʼ winik-ej",
+      "example_spa": "Le diste la espalda al hombre",
+      "dialect": null
+    }
+  ],
+  "uuid": "81a854f7-47e9-41be-81a3-975796575e1a"
+}

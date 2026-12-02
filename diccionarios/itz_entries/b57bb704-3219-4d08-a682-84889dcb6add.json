@@ -1,0 +1,24 @@
+{
+  "entryWord": "natzʼäl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "acercarse",
+  "definitionDialect": "es",
+  "additional_text": "vi ʼvi(celer) cfr kʼäs-natz äl",
+  "examples": [
+    {
+      "example_maya": "Maʼ a-jach=natzʼ-äl, waʼyej yan jun=tuul kan!",
+      "example_spa": "¡No te acerques mucho porque aquí hay una culebra!",
+      "dialect": "itza"
+    },
+    {
+      "example_maya": "I aʼ-kaʼ natzʼ-äk t-aw-äknal-ej",
+      "example_spa": "Y cuando se acerque contigo (19911477)",
+      "dialect": "itza"
+    }
+  ],
+  "uuid": "b57bb704-3219-4d08-a682-84889dcb6add"
+}

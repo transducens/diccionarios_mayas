@@ -1,0 +1,29 @@
+{
+  "entryWord": "oox (2a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "vapor, calor",
+  "definitionDialect": "general",
+  "additional_text": "nval, n4 cfr ooxel (2)",
+  "examples": [
+    {
+      "example_maya": "uy-oox aʼ jaʼ-ej",
+      "example_spa": "el vapor del agua",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ oox-ej jach chokoj",
+      "example_spa": "El vapor es muy caliente",
+      "dialect": null
+    },
+    {
+      "example_maya": "uy-oox(-el) im-bʼäkʼ-el",
+      "example_spa": "el calor de mi cuerpo",
+      "dialect": null
+    }
+  ],
+  "uuid": "6158b72f-c63a-4087-bf1e-a24c339fa57a"
+}

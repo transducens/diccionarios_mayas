@@ -1,0 +1,19 @@
+{
+  "entryWord": "kuchkintik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "endurecerlo (de tubérculos)",
+  "definitionDialect": "Esp",
+  "additional_text": "caus2",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej maʼ tan-u-jok-s-ik u-mäkäl, tan-u-kuchʼ-kin-t-ik",
+      "example_spa": "El hombre no saca su macal, está endureciéndolo",
+      "dialect": null
+    }
+  ],
+  "uuid": "216b4f65-f062-4f9b-b563-1014b5d9d238"
+}

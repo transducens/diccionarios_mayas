@@ -1,0 +1,24 @@
+{
+  "entryWord": "man- (1)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mal",
+  "definitionDialect": "Español",
+  "additional_text": "adv (19911679) (19932/1667) rz MAAN- (1) cfr maan- (1a)",
+  "examples": [
+    {
+      "example_maya": "kaʼ kap-ij ti ma(a)n=tzʼon",
+      "example_spa": "y comenzó a mal tirar",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-ma(a)n=tzʼon-t-ik",
+      "example_spa": "Está tirando mal",
+      "dialect": null
+    }
+  ],
+  "uuid": "9d67ce6d-4a37-4f47-8b69-7050dfcecf35"
+}

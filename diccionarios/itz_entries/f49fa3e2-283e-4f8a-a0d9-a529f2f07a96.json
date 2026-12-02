@@ -1,0 +1,19 @@
+{
+  "entryWord": "sikʼ-taʼ",
+  "entryWordDialect": "itza",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hacer braveza con comida",
+  "definitionDialect": "es",
+  "additional_text": "cptvact (1 & n1) rz TAʼ (2)",
+  "examples": [
+    {
+      "example_maya": "Sikʼtaʼ-n-aj-ij",
+      "example_spa": "Hizo braveza con la comida",
+      "dialect": null
+    }
+  ],
+  "uuid": "f49fa3e2-283e-4f8a-a0d9-a529f2f07a96"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "saʼajtal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "enredarse",
+  "definitionDialect": "",
+  "additional_text": "vinco",
+  "examples": [
+    {
+      "example_maya": "Joʼm-ij u-saʼaj-tal aʼ kuch-ej Aʼ paal-ej maʼ pat-al u-wächʼ-ik",
+      "example_spa": "Se enredó todo el hilo El niño no puede desenredarlo",
+      "dialect": null
+    }
+  ],
+  "uuid": "ebd7daa3-2d0d-44ab-8367-5a45746c4cdf"
+}

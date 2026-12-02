@@ -1,0 +1,24 @@
+{
+  "entryWord": "kʼubʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "entrega, compromiso",
+  "definitionDialect": "Spanish",
+  "additional_text": "(1b) nva4",
+  "examples": [
+    {
+      "example_maya": "Aʼ kubʼ jeʼ-loʼ, maʼ t-u-bet-aj",
+      "example_spa": "Pat-ij kas-il La entrega esa no la hizo, no cumplió Quedó mal",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-kubʼaʼwinik-ej",
+      "example_spa": "el compromiso, la entrega del hombre",
+      "dialect": null
+    }
+  ],
+  "uuid": "42e8b7b4-4582-435c-a7e7-73f11d539119"
+}

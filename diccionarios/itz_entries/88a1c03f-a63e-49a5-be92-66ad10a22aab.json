@@ -1,0 +1,19 @@
+{
+  "entryWord": "tukuuch",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "en su lugar",
+  "definitionDialect": "general",
+  "additional_text": "loc, nr (prep-3A-nla) rcs TIʼ (2), KUUCH (2)",
+  "examples": [
+    {
+      "example_maya": "Aʼ naj-ej tan-u-men-bʼ-el t-u-kuuch(-il) aʼ lubʼ-ij-ej",
+      "example_spa": "La casa la están haciendo en el lugar de la que se cayó",
+      "dialect": null
+    }
+  ],
+  "uuid": "88a1c03f-a63e-49a5-be92-66ad10a22aab"
+}

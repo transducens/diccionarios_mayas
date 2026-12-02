@@ -1,0 +1,19 @@
+{
+  "entryWord": "chʼibʼ (2a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "vena (de hoja)",
+  "definitionDialect": "Spanish",
+  "additional_text": "nla cfr chʼibʼil; chʼibʼil uleʼ",
+  "examples": [
+    {
+      "example_maya": "u-chʼibʼ u-leʼ",
+      "example_spa": "vena de hoja",
+      "dialect": null
+    }
+  ],
+  "uuid": "94873e1c-2aa6-4c22-817c-e1088e0248cf"
+}

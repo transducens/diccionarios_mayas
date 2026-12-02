@@ -1,0 +1,24 @@
+{
+  "entryWord": "kän-ʼalam",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "fuego, argenia (lit, amarillo abajo)",
+  "definitionDialect": "",
+  "additional_text": "cptn2dii (adj & nr) (199124155-57) cfr ajkän-alam",
+  "examples": [
+    {
+      "example_maya": "Ok-ij kän-ʼalam t-in-kol",
+      "example_spa": "Entró fuego a mi milpa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Igwal yutzil yutzi(l) pero, kaʼ waʼ-l-aj-ij aʼkin-ej kaʼ ok-ij kän alam-iij",
+      "example_spa": "Igual, bonito bonito pero cuando se paró el sol entonces le entró argenia allí abajo",
+      "dialect": null
+    }
+  ],
+  "uuid": "5b252016-aff2-4111-a02b-bcf11fa47385"
+}

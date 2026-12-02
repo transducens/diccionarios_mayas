@@ -1,0 +1,19 @@
+{
+  "entryWord": "chokʼkʼadal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "meterse (de repente)",
+  "definitionDialect": "Spanish",
+  "additional_text": "iv (celer) cf chokʼol",
+  "examples": [
+    {
+      "example_maya": "Chok-kʼ-aj-ij aʼcheʼ-ej",
+      "example_spa": "Metió derepente el palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "a9bb23a6-3e22-4fce-b4bc-bbdcac90b989"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "kiʼmak-ʼoltik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "alegrarlo, contentarlo, hacerlo feliz, estimularlo",
+  "definitionDialect": "",
+  "additional_text": "cptvt (adj & n1) rz OOL (1) cfr kiʼmak-ʼolkintik",
+  "examples": [
+    {
+      "example_maya": "Ti-ki-kiʼmak=ʼo(o)l-t-aj",
+      "example_spa": "Lo pusimos alegre",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-kʼaʼt-ij t-u-men jach k-u-ki-mak=ʼo(o)l-t-ik",
+      "example_spa": "Lo quiere porque mucho lo estimula",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach k-u-ki-mak=ʼo(o)l-t-ik-en",
+      "example_spa": "Mucho me estimula",
+      "dialect": null
+    }
+  ],
+  "uuid": "1c8ee5b4-325a-4bb4-bcf0-6c6cd3e4a7ae"
+}

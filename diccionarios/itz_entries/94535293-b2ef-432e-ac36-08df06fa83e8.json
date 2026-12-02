@@ -1,0 +1,24 @@
+{
+  "entryWord": "kaambiyoj (1a)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cambio",
+  "definitionDialect": "Español",
+  "additional_text": "nla sin jel-paJal (b)",
+  "examples": [
+    {
+      "example_maya": "Sa-mal u-bʼet-ik kaambiyoj ix-ʼuj",
+      "example_spa": "Mañana hace cambio la luna",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "kaambiyoj > kaambʼyoj (op)",
+      "example_spa": "La luna tiene cuatro cambios",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "94535293-b2ef-432e-ac36-08df06fa83e8"
+}

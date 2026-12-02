@@ -1,0 +1,29 @@
+{
+  "entryWord": "bʼaat",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hacha",
+  "definitionDialect": "",
+  "additional_text": "nla (19911216) (19911286) (19912032-33) cfr ok-bʼaat",
+  "examples": [
+    {
+      "example_maya": "Kaʼ, t-u-mäch(-aj) u-bʼaat",
+      "example_spa": "Entonces agarró su hacha",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼ t-u-tzʼäp(-aj) u-bʼaat t-aʼ cheʼ-ej",
+      "example_spa": "Entonces sembró su hacha en el palo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pwees, komo mak-ej otzil yan u-meyaj mak et-e(l) bʼaat",
+      "example_spa": "Pues como uno es pobre, uno tiene que trabajar con hacha",
+      "dialect": null
+    }
+  ],
+  "uuid": "4e2ad7ba-b76b-4055-baa8-3be44b76e99c"
+}

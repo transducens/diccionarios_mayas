@@ -1,0 +1,19 @@
+{
+  "entryWord": "intoʼoneʼex",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "nosotros todos (inclusivo), a nosotros todos (inclusivo)",
+  "definitionDialect": "general",
+  "additional_text": "prol (ENF-1PLprol [incl]) No aparece como proOl cfr toʼoneʼex (a)",
+  "examples": [
+    {
+      "example_maya": "ich-il in-toʼon-eʼex",
+      "example_spa": "entre todos nosotros",
+      "dialect": null
+    }
+  ],
+  "uuid": "9001f48b-e2da-4624-ad25-1453246350d8"
+}

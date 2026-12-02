@@ -1,0 +1,44 @@
+{
+  "entryWord": "mix-bʼaʼal",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "nada, de nada",
+  "definitionDialect": "Spanish",
+  "additional_text": "neg pro (neg & n1) cfr maʼan mix-bʼaʼal",
+  "examples": [
+    {
+      "example_maya": "Laʼaytiʼ k-u-jakʼ-äl uy-ool et-e(l) mix=bʼaʼal",
+      "example_spa": "Él se asusta de nada",
+      "dialect": null
+    },
+    {
+      "example_maya": "Waʼyej maʼan mix=bʼaʼal",
+      "example_spa": "Aquí no hay nada",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ inw-ojel mix=bʼaʼal-iʼij",
+      "example_spa": "No sé nada de eso",
+      "dialect": null
+    },
+    {
+      "example_maya": "maʼ t-inw-il-aj mix=bʼaʼal",
+      "example_spa": "no vi nada (1991243)",
+      "dialect": null
+    },
+    {
+      "example_maya": "I maʼ jokʼ-ij ki-pʼäx-ik mix=bʼaʼal",
+      "example_spa": "Y no salimos debiendo nada (1991940)",
+      "dialect": null
+    },
+    {
+      "example_maya": "kʼubʼen-bʼ-ij tiʼij men aʼ chämach-ej, ke maʼ u-bʼel u-tzik-bʼal-t-ej mix=bʼaʼal",
+      "example_spa": "le fue recomendado por el viejito que no vaya a contar nada (199115166-67)",
+      "dialect": null
+    }
+  ],
+  "uuid": "67622164-ac65-4733-9484-99ae372c3c30"
+}

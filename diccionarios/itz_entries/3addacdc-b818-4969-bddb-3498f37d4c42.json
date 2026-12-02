@@ -1,0 +1,19 @@
+{
+  "entryWord": "menswalidʼadʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mensualidad",
+  "definitionDialect": "Español",
+  "additional_text": "(1a) nla (199122213-17)",
+  "examples": [
+    {
+      "example_maya": "Aʼ ta=kʼin jeʼ-loʼ k-u-kʼubʼ-ik aʼ ayikʼal t-uy-ätan aʼ winik keʼen ich kʼaax-ej, (u-)kʼabʼaʼ-ej, menswalidʼadʼ",
+      "example_spa": "El dinero que entrega el rico a la esposa del hombre que está en la montaña, se llama mensualidad",
+      "dialect": null
+    }
+  ],
+  "uuid": "3addacdc-b818-4969-bddb-3498f37d4c42"
+}

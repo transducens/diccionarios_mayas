@@ -1,0 +1,29 @@
+{
+  "entryWord": "bʼi-kʼin (b)",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cuando",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptadv (inter & n1) (19911887) (19932/2813) rz BʼI- (2) cfr mix bʼi-kʼin",
+  "examples": [
+    {
+      "example_maya": "Ya mix bʼi=kʼin kaʼ ʼil-bʼ-ij t-u-kaʼyeʼ",
+      "example_spa": "Ya nunca más la volvieron a ver",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Maʼ a-pakʼ-t-ik-en t-u-men mix bʼi=kʼin in tal",
+      "example_spa": "No me esperes porque nunca voy a venir",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "Mix bʼi=kʼin t-uy-il-aj",
+      "example_spa": "Nunca lo vio",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "29e1afcf-4fcf-4f89-9247-d22a884967f4"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "tokik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "quitarse",
+  "definitionDialect": "es",
+  "additional_text": "vr",
+  "examples": [
+    {
+      "example_maya": "Tak u-mäch-ik-en-00ʼ i t-in-tok-aj in-bʼaj",
+      "example_spa": "Querían agarrarme y me quité de ellos",
+      "dialect": null
+    }
+  ],
+  "uuid": "e84f7cd2-af5a-4caa-9960-f609b8388690"
+}

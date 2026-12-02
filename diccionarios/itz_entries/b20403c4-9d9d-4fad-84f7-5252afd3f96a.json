@@ -1,0 +1,19 @@
+{
+  "entryWord": "jänbil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rasgado",
+  "definitionDialect": "Spanish",
+  "additional_text": "part2 rz JÄN (1)",
+  "examples": [
+    {
+      "example_maya": "In-nok-ej tulis kuchij i ba-laj ya jän-bil",
+      "example_spa": "Mi ropa estaba entera y ahora ya está rasgada",
+      "dialect": null
+    }
+  ],
+  "uuid": "b20403c4-9d9d-4fad-84f7-5252afd3f96a"
+}

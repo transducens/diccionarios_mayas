@@ -1,0 +1,39 @@
+{
+  "entryWord": "toj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "todavía",
+  "definitionDialect": "",
+  "additional_text": "adv (199115218-20) (19912189) (199124121) (197911/3145) (197912/184e) cfr maʼ toj, mejen toj, mix toj, moʼnok toj",
+  "examples": [
+    {
+      "example_maya": "Aʼ-loj k-u-tzik-bʼal-t-ik toʼon, ki-noolaj uch-ij mejen-oʼon toj",
+      "example_spa": "Eso nos contaba hace tiempo nuestra abuela cuando estabamos chiquitos todavía",
+      "dialect": null
+    },
+    {
+      "example_maya": "mejen toj u-näl-il",
+      "example_spa": "están pequeñas todavía las matas",
+      "dialect": null
+    },
+    {
+      "example_maya": "(t-aʼ) tiyeempoj bʼa-jeʼ-laʼ-ej maʼ toj",
+      "example_spa": "(hace un año) en este tiempo, todavía no",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ toj tak",
+      "example_spa": "No ha venido todavía",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ma wen-ek-en toj",
+      "example_spa": "No he dormido todavía",
+      "dialect": null
+    }
+  ],
+  "uuid": "041cb7c9-87eb-4ea6-8f54-eedcb4749286"
+}

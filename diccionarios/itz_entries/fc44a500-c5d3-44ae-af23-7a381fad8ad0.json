@@ -1,0 +1,44 @@
+{
+  "entryWord": "wachʼäl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "desenvolverse, soltarse, espigar (milpa o caña), reventarse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vi rz WÄCHʼ (1) cfr wachʼkʼaJal, wächʼbʼaj",
+  "examples": [
+    {
+      "example_maya": "Tan-u-wachʼ-äl aʼ kol-ej",
+      "example_spa": "Está espigando la milpa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-wachʼ-äl topʼ",
+      "example_spa": "Está reventando flor",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-joʼm-ol u-chʼiil-kʼoʼ aʼ kol-ej k-u-wachʼ-äl, k-u-wachʼ-äl u-topʼ",
+      "example_spa": "Termina de candelear la milpa, revienta, revienta su flor (19912069-71)",
+      "dialect": null
+    },
+    {
+      "example_maya": "chak maʼ u-bʼet-ik noj ikʼ, kwaandʼoj tan-u-wachʼ-äl",
+      "example_spa": "tal vez no haga viento fuerte, cuando esté espigando (19912475-76)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jum=pʼe jaabʼ-il-ej in-tiʼaʼal-ej tan-u-wachʼ-äl, kaʼ ti waʼ-l-aj-ij aʼ yax=kʼin-ej",
+      "example_spa": "El año pasado el mío estaba reventando, cuando paró el verano (199124143-45)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ wachʼ-äk?",
+      "example_spa": "¿No ha soltado espiga? (19912426)",
+      "dialect": null
+    }
+  ],
+  "uuid": "fc44a500-c5d3-44ae-af23-7a381fad8ad0"
+}

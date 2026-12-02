@@ -1,0 +1,29 @@
+{
+  "entryWord": "akʼ (2a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "lengua",
+  "definitionDialect": "",
+  "additional_text": "nla cfr ajkʼaʼlal-ʼakʼ, akʼ-wakaxʼ, kʼaʼläl uyakʼ",
+  "examples": [
+    {
+      "example_maya": "Aʼ akʼ-ej k-uy-el-el",
+      "example_spa": "La lengua se quema",
+      "dialect": null
+    },
+    {
+      "example_maya": "I tak inw-akʼ si(ʼ)is=pome(ʼ)en-aj-ij",
+      "example_spa": "Y hasta mi lengua, se entumeció (1991266-67)",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼ tal-ij-ej chʼuchʼ, (k-u)y-ubʼ-ik-ej ya siʼis=pomeʼen uy-akʼ",
+      "example_spa": "Cuando vino, mudo, sentía ya entumecida su lengua (199116118-120)",
+      "dialect": null
+    }
+  ],
+  "uuid": "ea4ac7dc-6acb-4385-8613-07d621bb8787"
+}

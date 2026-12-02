@@ -1,0 +1,19 @@
+{
+  "entryWord": "sipʼik",
+  "entryWordDialect": "itza",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hincharlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr",
+  "examples": [
+    {
+      "example_maya": "Tan-u-sipʼ-ik aʼ ixiʼim-ej",
+      "example_spa": "Está hinchando el maíz",
+      "dialect": null
+    }
+  ],
+  "uuid": "a9740a3d-64ea-4fc0-a96f-5345f69f90ac"
+}

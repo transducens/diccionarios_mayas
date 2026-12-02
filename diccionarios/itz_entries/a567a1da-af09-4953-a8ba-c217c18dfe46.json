@@ -1,0 +1,19 @@
+{
+  "entryWord": "siskuntik",
+  "entryWordDialect": "itza",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "enfriarlo, refrescarlo",
+  "definitionDialect": "es",
+  "additional_text": "caus2 siiskuntik > siskuntik (op) rz SIIS (1) cfr siiskuntik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-sis-kun-t-ik uy-ukʼ-ul",
+      "example_spa": "Está enfriando su bebida",
+      "dialect": null
+    }
+  ],
+  "uuid": "a567a1da-af09-4953-a8ba-c217c18dfe46"
+}

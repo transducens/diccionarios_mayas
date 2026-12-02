@@ -1,0 +1,39 @@
+{
+  "entryWord": "kʼaJal tiīj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "recordarse",
+  "definitionDialect": "es",
+  "additional_text": "frvi (vir proOI) (19806/ 1224b) kajäl > kʼaJal > kaal rz KAJ (1) var kaal tiij cfr tiij (1c); kʼaJäl tiij",
+  "examples": [
+    {
+      "example_maya": "Tan-u-kʼaJ-al ten",
+      "example_spa": "Me estoy recordando",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-Jwan-ej kil u-kaJ-al tiij u-na-ej, k-u-tal",
+      "example_spa": "Juan, cuando se acuerda de su mamá, se viene",
+      "dialect": null
+    },
+    {
+      "example_maya": "I wa maʼ tun-kʼaJ-al-ej maʼ tun-tal",
+      "example_spa": "Y si no se acuerda, no viene",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-kʼaJ-al ten sam-al u-kin in-kabʼaʼ",
+      "example_spa": "Se me está acordando mañana es el día de mi cumpleaños",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaʼax k-u-kaJal tech?",
+      "example_spa": "¿(De) qué te estás acordando?",
+      "dialect": null
+    }
+  ],
+  "uuid": "f6c60172-f268-4682-93c4-4846af3502d2"
+}

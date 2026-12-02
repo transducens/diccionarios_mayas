@@ -1,0 +1,24 @@
+{
+  "entryWord": "ajtus (1)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mentiroso, engañoso",
+  "definitionDialect": "general",
+  "additional_text": "nag, nadj2cib cfr tus (1b), tus (1c), ajtusil-winik",
+  "examples": [
+    {
+      "example_maya": "Aj-Josej-ej jach aj-tus",
+      "example_spa": "José es un mentiroso",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach aj-tus-ech",
+      "example_spa": "Eres muy mentiroso",
+      "dialect": null
+    }
+  ],
+  "uuid": "30422fa8-324e-450e-95b0-ac7d15726864"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "jichbʼajkuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cargarlo (con frutas)",
+  "definitionDialect": "Spanish",
+  "additional_text": "caus2",
+  "examples": [
+    {
+      "example_maya": "Aʼ jaab-ej maloʼ Tan-u-jich-bʼaj-kun-t-ik uy-ich im-päkʼ-aal-ooʼ",
+      "example_spa": "El año es bueno Está cargando de frutas mis siembras",
+      "dialect": null
+    }
+  ],
+  "uuid": "8c37c417-a78a-492e-bb0b-0fb25db92d08"
+}

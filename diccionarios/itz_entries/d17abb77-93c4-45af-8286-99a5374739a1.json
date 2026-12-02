@@ -1,0 +1,29 @@
+{
+  "entryWord": "kʼabʼeettal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "necesitarse, estar necesitado",
+  "definitionDialect": "",
+  "additional_text": "vinco (1991916-17) (199122110-11)",
+  "examples": [
+    {
+      "example_maya": "In-ten tan-in-kʼabʼeet-tal",
+      "example_spa": "Yo, estoy siendo necesitado",
+      "dialect": null
+    },
+    {
+      "example_maya": "I tulakal aʼ ta=kin jeʼ-loʼ bʼel u-kaʼa(j) ti kabeet-tal toʼon",
+      "example_spa": "Y todo el dinero ese lo vamos a necesitar",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ muchiilaj-00ʼ jeʼ-lo-ej laʼaytiʼ k-u-bʼel ti kabʼeet-tal t-aʼ chikleeroj-ej",
+      "example_spa": "Esas bolsas, esas las va a necesitar el chiclero",
+      "dialect": null
+    }
+  ],
+  "uuid": "d17abb77-93c4-45af-8286-99a5374739a1"
+}

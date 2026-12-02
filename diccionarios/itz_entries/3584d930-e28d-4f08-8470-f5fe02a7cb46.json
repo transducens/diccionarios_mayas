@@ -1,0 +1,34 @@
+{
+  "entryWord": "nuʼuk (la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "comportamiento, conducta, motivo, manera",
+  "definitionDialect": "",
+  "additional_text": "nla cfr yan unuʼuk ukuxtal",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej, jach maʼloʼ u-nuʼuk",
+      "example_spa": "El hombre, es muy bueno su comportamiento",
+      "dialect": null
+    },
+    {
+      "example_maya": "in-nuʼuk",
+      "example_spa": "mi comportamiento",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼloʼ yan u-nuʼuk u-kux-tal",
+      "example_spa": "Ese tiene su manera de vivir",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik-ej tzʼa-bʼ-ij ti kalabʼoosoj t-u-men yan u-nuʼuk(-ul)",
+      "example_spa": "El hombre lo pusieron preso porque tiene su motivo",
+      "dialect": null
+    }
+  ],
+  "uuid": "3584d930-e28d-4f08-8470-f5fe02a7cb46"
+}

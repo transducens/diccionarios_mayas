@@ -1,0 +1,24 @@
+{
+  "entryWord": "tzikbʼalil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "plática de algo",
+  "definitionDialect": "",
+  "additional_text": "n3a, n3c, n3d rz TZIIK (1)",
+  "examples": [
+    {
+      "example_maya": "Aʼ-laʼ chen tzik-bʼal(-il), maʼ u-kaʼaj u-bʼet-ej mix=bʼaʼal",
+      "example_spa": "Este es sólo pláticas, no van hacer nada",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-inw-uʼy-aj u-tzik-bʼal-il aj-Jwan",
+      "example_spa": "Oí la plática sobre Juan",
+      "dialect": null
+    }
+  ],
+  "uuid": "52084a0e-feb3-4ffb-83d0-bfd192ccfe0c"
+}

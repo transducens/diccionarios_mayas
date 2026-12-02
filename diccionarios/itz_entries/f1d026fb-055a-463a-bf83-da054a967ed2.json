@@ -1,0 +1,29 @@
+{
+  "entryWord": "jawäl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "desaparecer, terminarse, deshacerse",
+  "definitionDialect": "",
+  "additional_text": "vir (1991350) (1991525)",
+  "examples": [
+    {
+      "example_maya": "Jaw-ij u-jum u-chʼak",
+      "example_spa": "Desapareció el sonido del machete",
+      "dialect": null
+    },
+    {
+      "example_maya": "(tuʼux) ekʼ=jochʼeʼen, teʼ jaw-ij-iij",
+      "example_spa": "(donde está) oscuro, allí desapareció",
+      "dialect": null
+    },
+    {
+      "example_maya": "k-u-jaw-äl u-xiʼmal-t-ik mak luk",
+      "example_spa": "termina uno de caminar en lodo",
+      "dialect": null
+    }
+  ],
+  "uuid": "f1d026fb-055a-463a-bf83-da054a967ed2"
+}

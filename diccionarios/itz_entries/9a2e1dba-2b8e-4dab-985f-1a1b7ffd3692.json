@@ -1,0 +1,19 @@
+{
+  "entryWord": "wäyik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pelarlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr",
+  "examples": [
+    {
+      "example_maya": "K-in-wäy-ik in-kʼabʼ et-el aʼ kʼu=taʼan-ej",
+      "example_spa": "Me pelo las manos con la cal",
+      "dialect": null
+    }
+  ],
+  "uuid": "9a2e1dba-2b8e-4dab-985f-1a1b7ffd3692"
+}

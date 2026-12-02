@@ -1,0 +1,29 @@
+{
+  "entryWord": "tzʼabʼäl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "darlo",
+  "definitionDialect": "",
+  "additional_text": "pas1 (199123168-169) tzʼaj-bʼ-äl > tzʼabʼäl (obl) rz TZʼAJ (1) cfr tzʼaJbʼäl",
+  "examples": [
+    {
+      "example_maya": "K-u-kʼaʼt-ik-ooʼ, kaʼ tzʼa-bʼ-äk-ooʼ ich liistaj",
+      "example_spa": "Piden que los pongan en la lista",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-tzʼa-bʼ-äl meyaj kan ʼalkaaldʼej",
+      "example_spa": "Están dando trabajo con el alcalde",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan u-tzʼa-bʼ-äl u-siʼp-il",
+      "example_spa": "Tienen que darle su sentencia",
+      "dialect": null
+    }
+  ],
+  "uuid": "9b079a6c-ca1d-4c5f-9bef-b65add6b0055"
+}

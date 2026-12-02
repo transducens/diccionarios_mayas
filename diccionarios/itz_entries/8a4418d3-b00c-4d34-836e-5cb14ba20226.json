@@ -1,0 +1,24 @@
+{
+  "entryWord": "pax (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "marimba, música",
+  "definitionDialect": "",
+  "additional_text": "nva4 (1991934-35) rz PÄX (1) cfr ajmen-pax, ajpäx-pax, chujil pax, ixpäx-pax, kuuch pax, kʼabʼ pax",
+  "examples": [
+    {
+      "example_maya": "Jach yutzil u-jum aʼ pax-ej",
+      "example_spa": "Es muy bonito el sonido de la marimba",
+      "dialect": null
+    },
+    {
+      "example_maya": "i jokʼ-oʼon jach maʼloʼ-il t-u-men yan-aj-ij pax",
+      "example_spa": "y salimos muy bien porque hubo marimba, música",
+      "dialect": null
+    }
+  ],
+  "uuid": "8a4418d3-b00c-4d34-836e-5cb14ba20226"
+}

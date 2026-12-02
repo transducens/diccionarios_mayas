@@ -1,0 +1,24 @@
+{
+  "entryWord": "yaj-ʼoltik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "resentirlo, sentirlo mucho, contemplarlo",
+  "definitionDialect": "",
+  "additional_text": "cptvt (adj & n1) rz OOL (1) cfr yajkuntik; yaj-ʼooltik",
+  "examples": [
+    {
+      "example_maya": "Jach k-in-yaj=ʼol-t-ik u-kʼoj-aʼan-il im-paal",
+      "example_spa": "Yo siento mucho por la enfermedad de mi hijo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tzʼoʼk-ij u-yaj=ol-t-ik aʼ bʼaʼax t-u-bʼet-aj-ej",
+      "example_spa": "Ya se arrepintió de su acto",
+      "dialect": null
+    }
+  ],
+  "uuid": "46df6a7b-13a9-43f1-8df0-82a1c8fd816f"
+}

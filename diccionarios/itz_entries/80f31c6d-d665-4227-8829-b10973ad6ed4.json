@@ -1,0 +1,19 @@
+{
+  "entryWord": "leʼletzʼnak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "brilloso (ej, relámpago)",
+  "definitionDialect": "Spanish",
+  "additional_text": "part4 rz LETZʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Leʼ-letzʼ-nak aʼ lem=lem-ej",
+      "example_spa": "Está brilloso el relámpago",
+      "dialect": null
+    }
+  ],
+  "uuid": "80f31c6d-d665-4227-8829-b10973ad6ed4"
+}

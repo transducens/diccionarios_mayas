@@ -1,0 +1,19 @@
+{
+  "entryWord": "bʼutzʼesik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ahumarlo",
+  "definitionDialect": "es",
+  "additional_text": "caus1 Igual a bʼutzʼsik cfr bʼutzʼsik",
+  "examples": [
+    {
+      "example_maya": "tan-u-bʼutzʼ-es-ik",
+      "example_spa": "lo está ahumando",
+      "dialect": null
+    }
+  ],
+  "uuid": "53f89988-c11a-4b3b-9ed7-c3e66eed9abd"
+}

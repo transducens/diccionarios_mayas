@@ -1,0 +1,24 @@
+{
+  "entryWord": "tzoʼtzoʼotz",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "velludo, peludo",
+  "definitionDialect": "general",
+  "additional_text": "adj4f rz TZOʼOTZ (1)",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej jach tzoʼ-tzoʼotz",
+      "example_spa": "El hombre es muy peludo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-tzoʼ-tzoʼotz winik",
+      "example_spa": "El hombre peludo",
+      "dialect": null
+    }
+  ],
+  "uuid": "40843e6f-9078-49a3-9072-a94a33a1af1c"
+}

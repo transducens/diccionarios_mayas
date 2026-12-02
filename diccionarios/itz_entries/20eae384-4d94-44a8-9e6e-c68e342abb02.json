@@ -1,0 +1,29 @@
+{
+  "entryWord": "jäwaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "boca arriba",
+  "definitionDialect": "Spanish",
+  "additional_text": "part1 (199117200-01) (19927/1633i) (19927/ 2723) cfr jäjlajaʼan",
+  "examples": [
+    {
+      "example_maya": "t-u-jaj-il teʼjäw-aʼan aʼkim-en-ej, ich uy-otoch aʼrey-ej",
+      "example_spa": "es cierto allí estaba acostada la muerta dentro de la casa del rey",
+      "dialect": null
+    },
+    {
+      "example_maya": "chil-aʼan jäw-aʼan",
+      "example_spa": "acostado boca arriba",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jäw-aʼan uy-ich aʼ juʼum-ej",
+      "example_spa": "Está tendido al frente del libro",
+      "dialect": null
+    }
+  ],
+  "uuid": "20eae384-4d94-44a8-9e6e-c68e342abb02"
+}

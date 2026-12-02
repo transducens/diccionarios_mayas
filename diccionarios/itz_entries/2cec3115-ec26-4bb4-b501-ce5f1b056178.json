@@ -1,0 +1,24 @@
+{
+  "entryWord": "tiʼaʼal (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "de uno mismo, propio",
+  "definitionDialect": "Spanish",
+  "additional_text": "possessive pronoun, nr Poseído siempre cfr atiʼaʼal, atiʼaʼaleʼex, intiʼaʼal, kitiʼaʼal, kitiʼaʼaʼleʼex, utiʼaʼaʼl, utiʼaʼalooʼ",
+  "examples": [
+    {
+      "example_maya": "Aʼ naj-ej a-tiʼ-aʼal",
+      "example_spa": "La casa es tuya",
+      "dialect": null
+    },
+    {
+      "example_maya": "Uy-otoch aj-ʼAntoonyoj natzʼ t-in-tiʼ-aʼal-ej",
+      "example_spa": "La casa de Antonio está cerca de la mía (19927/1735)",
+      "dialect": null
+    }
+  ],
+  "uuid": "2cec3115-ec26-4bb4-b501-ce5f1b056178"
+}

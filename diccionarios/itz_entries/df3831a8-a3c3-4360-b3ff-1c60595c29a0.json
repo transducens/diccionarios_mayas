@@ -1,0 +1,19 @@
+{
+  "entryWord": "nätzʼik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "acercarlo, arrimarlo",
+  "definitionDialect": "general",
+  "additional_text": "vtr cfr natzʼkuntik, natzʼsik",
+  "examples": [
+    {
+      "example_maya": "Yan a-nätzʼ-ik aʼ cheʼ-ej y-okʼ in-kʼäx-ik",
+      "example_spa": "Tienes que acercar el palo para que yo lo amarre",
+      "dialect": null
+    }
+  ],
+  "uuid": "df3831a8-a3c3-4360-b3ff-1c60595c29a0"
+}

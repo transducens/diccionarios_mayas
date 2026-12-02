@@ -1,0 +1,49 @@
+{
+  "entryWord": "chokoj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "caliente, calor",
+  "definitionDialect": "es",
+  "additional_text": "adj4 (19912127-28) *adj (redup) rt CHOK (2) cfajchokoj-pol, chokoj-chokoj; ixchokoj chʼup",
+  "examples": [
+    {
+      "example_maya": "chok-oj-en",
+      "example_spa": "Tengo calor",
+      "dialect": null
+    },
+    {
+      "example_maya": "Waʼyej, jach k-u-bʼet-ik chok-oj",
+      "example_spa": "Aquí hace mucho calor",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ luʼum-ooʼ-ej jach tikin",
+      "example_spa": "La tierra está muy seca",
+      "dialect": null
+    },
+    {
+      "example_maya": "Mentäk-ej, maʼan kʼaʼas=chiʼ-il ti jan-bʼ-äl",
+      "example_spa": "Por eso no hay frutas para comer",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chok-oj bʼay kʼin-ej",
+      "example_spa": "Caliente como el sol",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-bʼet-ik chok-oj",
+      "example_spa": "Está haciendo calor",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼkaniikulaj-ej jach bʼin chok-oj",
+      "example_spa": "La canícula, dicen que es muy caliente",
+      "dialect": null
+    }
+  ],
+  "uuid": "bbccfcfc-325e-4a1b-b248-90310d8eabb1"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "mentik motzil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hacer odio, hacer discordia (por su parte)",
+  "definitionDialect": "Español",
+  "additional_text": "frvt (vt1 & n3d) rz MEEN (1), MOTZ (2)",
+  "examples": [
+    {
+      "example_maya": "Tan-in-men-t-ik motz-il",
+      "example_spa": "Estoy haciendo que halla odio (por su parte)",
+      "dialect": null
+    }
+  ],
+  "uuid": "c1c4b82b-3a5b-46e7-98d2-1abdbb7fbddd"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "täkik ubʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "unirse, chocarse, encontrarse",
+  "definitionDialect": "es",
+  "additional_text": "vr rz TÄK (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-täk-ik u-bʼaj-ooʼ",
+      "example_spa": "Están chocándose, uniéndose",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-täk-aj u-bʼaj-ooʼ",
+      "example_spa": "Se chocaron",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-in-täk-aj im-bʼaj t-aʼ päkʼ-ej",
+      "example_spa": "Ме choqué, pegué en la pared",
+      "dialect": null
+    }
+  ],
+  "uuid": "dbaf53c0-04b7-4a70-8ed5-f30e99547ae7"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼik tutojil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "fijarlo, ponerlo en su dirección, ponerlo en su puesto",
+  "definitionDialect": "Spanish",
+  "additional_text": "frvt (vtr nr) rz TZʼAJ (1), TOJ (3) cfr tzʼik (2)",
+  "examples": [
+    {
+      "example_maya": "Tan-in-tzʼik t-u-toj-il",
+      "example_spa": "Lo estoy poniendo en su puesto, dirección",
+      "dialect": null
+    }
+  ],
+  "uuid": "58e87b04-6c77-4d85-a41d-63194816dab3"
+}

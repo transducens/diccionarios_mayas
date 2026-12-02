@@ -1,0 +1,24 @@
+{
+  "entryWord": "pakʼil (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "en la siembra",
+  "definitionDialect": "es",
+  "additional_text": "ger (19927/2824) rz PÄKʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Aʼ kol-ej, tan u-pakʼ-il",
+      "example_spa": "Están en la siembra de la milpa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan u-pakʼ-il a-kol-ej",
+      "example_spa": "Están en la siembra de tu milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "85a6de03-b872-41c0-96c7-2da304f066db"
+}

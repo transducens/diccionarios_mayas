@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzeʼik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "quebrar maíz (de la primera molida)",
+  "definitionDialect": "es",
+  "additional_text": "vtr ʼvi, ʼvr rz TZEʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Tze-eʼ aʼ ixiʼim-ej",
+      "example_spa": "¡Quebrá el maíz!",
+      "dialect": null
+    }
+  ],
+  "uuid": "527eac7d-cda8-4f71-8576-6913801fa82f"
+}

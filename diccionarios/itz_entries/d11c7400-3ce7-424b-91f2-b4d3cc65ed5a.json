@@ -1,0 +1,24 @@
+{
+  "entryWord": "yek (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "fuerte de olor, fuerte de sabor, ácido, rancio, fermentado (ej, licor, vinagre)",
+  "definitionDialect": "",
+  "additional_text": "radj Más fuerte que xeem (1a) cfr yeyek; ajyek-jaʼ, yek-jaʼ, yek-yek",
+  "examples": [
+    {
+      "example_maya": "yek u-bʼok",
+      "example_spa": "rancio es su olor",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-chiichaj-il aʼ kaanyaj u-jaʼ-il-ej yek",
+      "example_spa": "La caña chicha, su jugo es bien fuerte",
+      "dialect": null
+    }
+  ],
+  "uuid": "d11c7400-3ce7-424b-91f2-b4d3cc65ed5a"
+}

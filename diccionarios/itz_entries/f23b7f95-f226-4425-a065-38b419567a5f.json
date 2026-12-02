@@ -1,0 +1,29 @@
+{
+  "entryWord": "wiʼijtal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sentir hambre",
+  "definitionDialect": "",
+  "additional_text": "vinco (197911/147a) (197911/2837) (19804/122)",
+  "examples": [
+    {
+      "example_maya": "Aʼ kil-inw-il-ik bʼäkʼ-ej k-in-wiʼij-tal",
+      "example_spa": "Cuando veo carne, siento hambre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Miiyaj jeʼ-u-jan-t-ik kaʼ wiʼij-ak-ej",
+      "example_spa": "Tal vez lo coma cuando tenga hambre",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-in-kin-s-äj=kʼekʼen-ej, jach k-in-wiʼij-tal",
+      "example_spa": "Cuando mato coches me da mucha hambre",
+      "dialect": null
+    }
+  ],
+  "uuid": "f23b7f95-f226-4425-a065-38b419567a5f"
+}

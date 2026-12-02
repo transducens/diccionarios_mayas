@@ -1,0 +1,24 @@
+{
+  "entryWord": "chan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aunque no es aceptable, involuntariamente",
+  "definitionDialect": "Spanish",
+  "additional_text": "adv Rara",
+  "examples": [
+    {
+      "example_maya": "Tan-uy-uch-ul ten baʼax kʼas",
+      "example_spa": "Me están sucediendo cosas malas",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-tech tan-a-chan-tal",
+      "example_spa": "Tú, te presentas (de improviso)",
+      "dialect": null
+    }
+  ],
+  "uuid": "836f4d95-ec26-4fe5-b105-eefbcb382674"
+}

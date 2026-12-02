@@ -1,0 +1,19 @@
+{
+  "entryWord": "lemkuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "calmarlo (agua)",
+  "definitionDialect": "es",
+  "additional_text": "caus2 cfr lemkʼesik",
+  "examples": [
+    {
+      "example_maya": "Aʼ jaʼ lubʼ-ij-ej tan-u-lem-kun-t-ik aʼ noj=jaʼ-ej",
+      "example_spa": "La lluvia que cayó está calmando la laguna",
+      "dialect": null
+    }
+  ],
+  "uuid": "97d3d543-e1c9-4459-a5c2-08118b8d4716"
+}

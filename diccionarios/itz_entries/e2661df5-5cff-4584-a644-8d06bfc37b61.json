@@ -1,0 +1,19 @@
+{
+  "entryWord": "wa",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "acaso",
+  "definitionDialect": "Spanish",
+  "additional_text": "inter (b) waj > wa (op) rz WAJ (2) cfr waj (2b)",
+  "examples": [
+    {
+      "example_maya": "Tan-a-jan-t-ik bʼuʼul wa?",
+      "example_spa": "¿Estás comiendo frijol acaso? (197911/3124)",
+      "dialect": null
+    }
+  ],
+  "uuid": "e2661df5-5cff-4584-a644-8d06bfc37b61"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "tʼuj-lemak",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tosiendo mucho con garraspera",
+  "definitionDialect": "general",
+  "additional_text": "cptadj (Af & P) Usualmente con seʼen rcs TʼUJUʼ (1), LEM (1)",
+  "examples": [
+    {
+      "example_maya": "Aʼ-winik-ej jach tʼuj=lemak u-seʼen",
+      "example_spa": "El hombre, tiene mucha tos y garraspera",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-Jwan-ej maʼ wen-ij Tʼuj=lemak u-seʼen man-ij tulakal aʼ ʼakʼäʼ-ej",
+      "example_spa": "Juan no durmió Pasó toda la noche tosiendo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tʼuj=lemak aʼ winik-ej",
+      "example_spa": "El hombre está tosiendo",
+      "dialect": null
+    }
+  ],
+  "uuid": "b0c3c7f2-9be1-450d-9adc-ed54bfc66bbf"
+}

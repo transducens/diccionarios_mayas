@@ -1,0 +1,39 @@
+{
+  "entryWord": "xotʼik",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cortarlo (con hacha o machete)",
+  "definitionDialect": "Spanish",
+  "additional_text": "vtr (19805/2919) cfr xotʼkʼesik sin kʼupik, yulik",
+  "examples": [
+    {
+      "example_maya": "Tan-in-xotʼ-ik aʼ cheʼ-ej",
+      "example_spa": "Estoy cortando el palo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Koʼox ki-xotʼ-oʼ jun=xeetʼ aʼ cheʼ-ej",
+      "example_spa": "Vamos a cortar un pedazo del palo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Koʼox ki-xotʼ-oʼ i ki jokʼ-s-ik taabʼlaj",
+      "example_spa": "Vamos a cortar y sacamos tabla",
+      "dialect": null
+    },
+    {
+      "example_maya": "Xotʼ-oʼ aʼ cheʼ-ej!",
+      "example_spa": "¡Cortá el palo!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼix ich a-xotʼ-ik aw-ok?",
+      "example_spa": "¿Cómo cortaste tu pie?",
+      "dialect": null
+    }
+  ],
+  "uuid": "d3a28f2d-c838-4de1-b323-7526c1bc8fb2"
+}

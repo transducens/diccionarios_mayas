@@ -1,0 +1,24 @@
+{
+  "entryWord": "jepik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "apretarlo, oprimirlo, ceñirlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr cfr jepkuntik, jepkesik",
+  "examples": [
+    {
+      "example_maya": "Tan-in-jepʼ-ik u-käʼ",
+      "example_spa": "Le estoy oprimiendo su brazo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jepʼ-eʼ aʼ kʼax-ej!",
+      "example_spa": "¡Apreta el amarre!",
+      "dialect": null
+    }
+  ],
+  "uuid": "af08110e-e670-4174-9b2b-ed6d6169b9bd"
+}

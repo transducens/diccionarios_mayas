@@ -1,0 +1,44 @@
+{
+  "entryWord": "bʼi-kʼin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cuándo, en qué fecha",
+  "definitionDialect": "",
+  "additional_text": "(a) cpt inter (inter & n1) sujijo -ij en pasado rz Bʼl- (2) cfr bʼaʼax kʼinil sin bʼi-kʼix",
+  "examples": [
+    {
+      "example_maya": "Bʼi=kʼin-ij tal-eech?",
+      "example_spa": "¿Cuándo viniste?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼi=kʼin a-tal?",
+      "example_spa": "¿Cuándo vendras?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼi=kʼin in-tzʼ-ik u-kʼabʼaʼ-t-ej?",
+      "example_spa": "¿Cuándo voy a ponerle nombre? (197910/129)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼi=kʼin wal ki-kʼoch-ol tiʼ (ij) kapital?",
+      "example_spa": "¿Cuándo llegaremos a la capital?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼi=kʼin-ij kʼoch-eech?",
+      "example_spa": "¿Cuándo llegaste?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼi=kʼin a-kʼoch-ol?",
+      "example_spa": "¿Cuándo llegarás?",
+      "dialect": null
+    }
+  ],
+  "uuid": "dcdcd029-721f-4bc5-b964-aeddf727036d"
+}

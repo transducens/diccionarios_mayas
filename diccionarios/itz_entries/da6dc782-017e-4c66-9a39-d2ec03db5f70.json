@@ -1,0 +1,19 @@
+{
+  "entryWord": "tuʼuchkintik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hacerlo nudoso, hacerlo chiboludo",
+  "definitionDialect": "es",
+  "additional_text": "caus2 ʼpas2",
+  "examples": [
+    {
+      "example_maya": "Aʼ kum k-u-bʼe-t-ik aj-Josej-ej jach kʼas Tan-u-laj=tuʼuch-kin-tik",
+      "example_spa": "La olla que hace José está muy fea La está dejando toda nudosa",
+      "dialect": null
+    }
+  ],
+  "uuid": "da6dc782-017e-4c66-9a39-d2ec03db5f70"
+}

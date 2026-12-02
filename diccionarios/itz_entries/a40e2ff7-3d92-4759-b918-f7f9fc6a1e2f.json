@@ -1,0 +1,29 @@
+{
+  "entryWord": "-i",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "él, ella",
+  "definitionDialect": "Esp",
+  "additional_text": "3SGB (19932/2379) (19932/2452) (19933/129) cfr -ij (1a)",
+  "examples": [
+    {
+      "example_maya": "Laj wachʼ-i(j) aʼ sum-ej t-u-men aʼ tzimin-ej laj ʼooraj bʼaʼ-bʼaakʼ-n-ak",
+      "example_spa": "El lazo está todo destorcido porque la bestia a cada rato está dando muchas vueltas",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tal-i(j) bʼin xan",
+      "example_spa": "Vino también, dicen",
+      "dialect": null
+    },
+    {
+      "example_maya": "Sarn-i(j)=kaJ-ak im-pakʼ-t-ik-ech i maʼ tak-ech",
+      "example_spa": "Hace rato que te estoy esperando y no has venido",
+      "dialect": null
+    }
+  ],
+  "uuid": "a40e2ff7-3d92-4759-b918-f7f9fc6a1e2f"
+}

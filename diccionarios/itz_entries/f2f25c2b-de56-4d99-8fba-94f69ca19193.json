@@ -1,0 +1,29 @@
+{
+  "entryWord": "toʼtoʼoch",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "áspero, despeltrado, despostillado, aterronado",
+  "definitionDialect": "Spanish",
+  "additional_text": "adj4f toʼtoʼoch ~ toʼoch ~ toʼtoʼochkij rz TOCH (1) cfr toʼoch, toʼtoʼochkij",
+  "examples": [
+    {
+      "example_maya": "Toʼ-toʼoch wabʼin aʼ päkʼ-ej, maʼ kiʼ t-inw-ich",
+      "example_spa": "Muy asperosa está la pared, no me gusta",
+      "dialect": null
+    },
+    {
+      "example_maya": "Toʼ-toʼoch u-chiʼ in-kum-ej",
+      "example_spa": "Muy despeltrada está la orilla de mi olla",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach toʼ-toʼoch aʼ cheʼ-ej",
+      "example_spa": "Está muy áspero el palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "f2f25c2b-de56-4d99-8fba-94f69ca19193"
+}

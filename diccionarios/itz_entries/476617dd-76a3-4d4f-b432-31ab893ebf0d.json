@@ -1,0 +1,19 @@
+{
+  "entryWord": "taan(-) (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "durativo",
+  "definitionDialect": "es",
+  "additional_text": "advasp taan- > tan- (op) Vocal se acorta generalmente var tan- (a) cfr tun- (1), tuny-",
+  "examples": [
+    {
+      "example_maya": "In-meyaj-ej maʼ taan-u-bʼel maʼloʼ",
+      "example_spa": "Mi trabajo no va bien (19799/255)",
+      "dialect": null
+    }
+  ],
+  "uuid": "476617dd-76a3-4d4f-b432-31ab893ebf0d"
+}

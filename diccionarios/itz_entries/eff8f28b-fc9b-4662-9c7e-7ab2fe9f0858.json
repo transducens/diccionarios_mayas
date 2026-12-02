@@ -1,0 +1,24 @@
+{
+  "entryWord": "chuuk (2a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "brasa, carbón",
+  "definitionDialect": "general",
+  "additional_text": "nla cfr ajmen-chuuk",
+  "examples": [
+    {
+      "example_maya": "Yaabʼ in-chuuk",
+      "example_spa": "Tengo bastantes brasas",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-siʼ-ej k-u-tzʼik yaabʼ chuuk",
+      "example_spa": "Mi leña da bastantes brasas",
+      "dialect": null
+    }
+  ],
+  "uuid": "eff8f28b-fc9b-4662-9c7e-7ab2fe9f0858"
+}

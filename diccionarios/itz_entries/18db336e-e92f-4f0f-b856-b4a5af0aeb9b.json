@@ -1,0 +1,34 @@
+{
+  "entryWord": "yuyulkij (2)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "liso",
+  "definitionDialect": "general",
+  "additional_text": "adj2 (19932/531) rz YUUL (2) cfr yuyuulkij",
+  "examples": [
+    {
+      "example_maya": "Jach yu-yul-kij aʼ luʼum-ej",
+      "example_spa": "Muy liso está la tierra",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach yu-yul-kij aʼ witz-ej",
+      "example_spa": "Esta cuesta resbala mucho",
+      "dialect": null
+    },
+    {
+      "example_maya": "aj-yu-yul-kij luʼum-ej",
+      "example_spa": "la tierra lisa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-yu-yul-ki(j) bʼej-ej t-u-pul-aj-en",
+      "example_spa": "El camino resbaloso me botó",
+      "dialect": null
+    }
+  ],
+  "uuid": "18db336e-e92f-4f0f-b856-b4a5af0aeb9b"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "polintik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "encabezarlo",
+  "definitionDialect": "es",
+  "additional_text": "vt2 ʼpas2, ʼvr, ʼvact, ʼvinco",
+  "examples": [
+    {
+      "example_maya": "Aj-Jwan k-u-bʼel u-pol-in-t-ej",
+      "example_spa": "Juan va a encabezarlo",
+      "dialect": null
+    }
+  ],
+  "uuid": "8e61cea0-8fee-4b4b-9b65-e1572e138eb9"
+}

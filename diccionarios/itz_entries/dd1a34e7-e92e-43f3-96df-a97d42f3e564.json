@@ -1,0 +1,34 @@
+{
+  "entryWord": "itz",
+  "entryWordDialect": "1a",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "resina, óxido",
+  "definitionDialect": "general",
+  "additional_text": "nla (19912288-93) cfr ajtäʼtäkʼkij itz",
+  "examples": [
+    {
+      "example_maya": "Aʼ itz-ej pim-aj-ij t-u-yej in-maskabʼ",
+      "example_spa": "El óxido se engruesó en el filo de mi machete",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach yan itz t-u-yej in-maskabʼ",
+      "example_spa": "Tiene mucho óxido el filo de mi machete",
+      "dialect": null
+    },
+    {
+      "example_maya": "uy-itz cheʼ waj uy-ich",
+      "example_spa": "resina de palo o su fruta",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ yax meyaj, yan u-bʼet-ik-ooʼ-ej k-u-bʼel u-chʼäk-äʼ-ooʼ aʼ yax cheʼ-ooʼ k-u-bʼel u-käx-t-ooʼ-ej t-u-jokʼ-s-ik-al-ooʼ uy-itz",
+      "example_spa": "El primer trabajo que tienen que hacer, van a picar los primeros palos que van a buscar para sacarle su resina",
+      "dialect": null
+    }
+  ],
+  "uuid": "dd1a34e7-e92e-43f3-96df-a97d42f3e564"
+}

@@ -1,0 +1,34 @@
+{
+  "entryWord": "oksik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "meterlo",
+  "definitionDialect": "es",
+  "additional_text": "caus1 (1991321) (19911736-39) rz OK (4)",
+  "examples": [
+    {
+      "example_maya": "Ok-es ich-il!",
+      "example_spa": "¡Mételo adentro!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Koʼox kiw-ok-es in-tzimin t-aʼ kamiyon-ej",
+      "example_spa": "Vamos a meter mi bestia en el camión",
+      "dialect": null
+    },
+    {
+      "example_maya": "Likʼ-ooʼ uy-ok-es-een-ooʼ ich naj",
+      "example_spa": "Se levantaron para entrarme adentro de la casa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Mäch-bʼ-ij-ej, kaʼ ok-sä-bʼ-ij xan ich aʼ muk-nal tuʼux bʼin-ij uy-ätan-ej",
+      "example_spa": "Lo agarraron y lo metieron también en la tumba donde se fue su mujer",
+      "dialect": null
+    }
+  ],
+  "uuid": "a4556fee-ce41-4fd4-8736-5b646d4d81ca"
+}

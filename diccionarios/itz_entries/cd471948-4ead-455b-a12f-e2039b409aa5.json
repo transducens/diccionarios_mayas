@@ -1,0 +1,24 @@
+{
+  "entryWord": "xan (2a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "atrasado, tardado",
+  "definitionDialect": "",
+  "additional_text": "adv cfr xaxan; xan-xan",
+  "examples": [
+    {
+      "example_maya": "Jach xan a-tal",
+      "example_spa": "Vienes muy tarde, despacio, atrasado de venir",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jach xan a-bʼel",
+      "example_spa": "Vas muy despacio",
+      "dialect": null
+    }
+  ],
+  "uuid": "cd471948-4ead-455b-a12f-e2039b409aa5"
+}

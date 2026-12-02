@@ -1,0 +1,24 @@
+{
+  "entryWord": "telchaakil",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "gamba(s) de",
+  "definitionDialect": "Español",
+  "additional_text": "n3a (19911075-77) (19911078-79)",
+  "examples": [
+    {
+      "example_maya": "i ten-ej waʼan-en t-u-chun tuʼux yan aʼ nuk-uch u-telchaak-il u-chun aʼ cheʼ-ej",
+      "example_spa": "y yo estoy parado en el tronco donde hay las grandes gambas del tronco del árbol",
+      "dialect": "Itza'"
+    },
+    {
+      "example_maya": "I aʼ tuʼux xuʼl-ij u-telchaak-il-ej teʼ t-in-yul-aj-iʼij",
+      "example_spa": "Y donde remataron las gambas, allí lo corté",
+      "dialect": "Itza'"
+    }
+  ],
+  "uuid": "c55e889a-379c-4a66-9ed1-19aa677c7724"
+}

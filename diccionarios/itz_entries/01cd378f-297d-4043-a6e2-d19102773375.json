@@ -1,0 +1,19 @@
+{
+  "entryWord": "tzʼoʼyol",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "enflaquecerse",
+  "definitionDialect": "general",
+  "additional_text": "vir ʼvi(celer)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-tzʼoʼy-ol ix-chʼup-ej Ma u-kʼaʼt-ij jan-al",
+      "example_spa": "Está poniéndose flaca la mujer No quiere comer",
+      "dialect": null
+    }
+  ],
+  "uuid": "01cd378f-297d-4043-a6e2-d19102773375"
+}

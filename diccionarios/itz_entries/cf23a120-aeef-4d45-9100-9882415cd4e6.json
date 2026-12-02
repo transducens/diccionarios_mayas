@@ -1,0 +1,24 @@
+{
+  "entryWord": "ʼekʼ-jochʼeʼental",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ponerse oscuro",
+  "definitionDialect": "",
+  "additional_text": "vinco rcs EEKʼ (1), JOOCHʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-u- ʼekʼ=jochʼ-eʼen-tal aʼ ʼakʼäʼ-ej",
+      "example_spa": "Se está poniendo oscura la noche",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-kʼaʼt-ij ʼekʼ-jochʼ-eʼen-tal",
+      "example_spa": "Ya se quiere oscurecer",
+      "dialect": null
+    }
+  ],
+  "uuid": "cf23a120-aeef-4d45-9100-9882415cd4e6"
+}

@@ -1,0 +1,34 @@
+{
+  "entryWord": "jätzbäl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cuerearlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "pasl (19932/2320) (19932/2356) (19932/2335b) (19932/162)",
+  "examples": [
+    {
+      "example_maya": "Maʼ a-cha-ik a-jätz-b-äl!",
+      "example_spa": "¡No permitas que te cuerean!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼ xiïk kaʼ jätzʼ-b-äk!",
+      "example_spa": "¡Qué vaya a que sea cuereado!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Koʼox kaʼ jätz-bʼ-äk-oʼon!",
+      "example_spa": "¡Vamos para que nos cuerean!",
+      "dialect": null
+    },
+    {
+      "example_maya": "Jätzʼ-b-ij men chaak",
+      "example_spa": "Lo cuereó el rayo",
+      "dialect": null
+    }
+  ],
+  "uuid": "bb24feb9-1efe-4e84-8f8b-60e056392ad1"
+}

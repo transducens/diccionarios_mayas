@@ -1,0 +1,24 @@
+{
+  "entryWord": "jaal jaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "orilla de agua, orilla de lago",
+  "definitionDialect": "es",
+  "additional_text": "frnposd (n1b of n1) rcs JAAL (1), JAʼ (1)",
+  "examples": [
+    {
+      "example_maya": "t-aʼwitz-ooʼyan t-u-jaal aʼ jaʼ-ej",
+      "example_spa": "en los cerros que están en la orilla del lago (1991187)",
+      "dialect": null
+    },
+    {
+      "example_maya": "maʼ pat-aj-ij u-xot-ik aʼ tzimin, t(iij)-u-ta-s-ik t-u-laakʼ, u-jaal aʼ jaʼ-ej",
+      "example_spa": "no pudo cruzar la bestia, para traerlo a la otra orilla del lago (1992321-22)",
+      "dialect": null
+    }
+  ],
+  "uuid": "17bc3e16-7538-4907-ae9f-2b958cbe3969"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "wa-max",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "alguno, alguien, pronombre indefenido",
+  "definitionDialect": "",
+  "additional_text": "pro (prt & pro) rcs WAJ (2), MAAX (1)",
+  "examples": [
+    {
+      "example_maya": "Yan wa=max u-kʼaʼt-ij bʼuʼul?",
+      "example_spa": "¿Hay alguien que quiere frijol?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Sat-ij ten baʼax-tak Tal-ij wa=max waʼyeʼ Wa=max t-uy-ok-l-aj",
+      "example_spa": "Se me perdieron mis cosas Alguien vino aquí Alguien lo robó",
+      "dialect": null
+    },
+    {
+      "example_maya": "Wa=max t-u-kux-t-aj in-ta=kʼin-ej kaʼ u-sut-uʼ ten",
+      "example_spa": "Si alguien encontró mi dinero, que me lo traiga (19932/2545)",
+      "dialect": null
+    }
+  ],
+  "uuid": "9bca7497-6ebb-49d3-aaf9-5dfa681e685d"
+}

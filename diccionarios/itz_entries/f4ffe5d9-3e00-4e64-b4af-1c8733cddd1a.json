@@ -1,0 +1,19 @@
+{
+  "entryWord": "jilaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "enhilado",
+  "definitionDialect": "Spanish",
+  "additional_text": "part1 (19927/234)",
+  "examples": [
+    {
+      "example_maya": "U-leʼ aʼ juʼum-ej jil-aʼan tiij jum=pʼe ʼalaambʼrej",
+      "example_spa": "Las hojas del papel están ensartadas en un alambre",
+      "dialect": null
+    }
+  ],
+  "uuid": "f4ffe5d9-3e00-4e64-b4af-1c8733cddd1a"
+}

@@ -1,0 +1,29 @@
+{
+  "entryWord": "kajon (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cajón",
+  "definitionDialect": "es",
+  "additional_text": "nla (19927/2245)",
+  "examples": [
+    {
+      "example_maya": "yan ich kajon",
+      "example_spa": "está en el cajón",
+      "dialect": "itz"
+    },
+    {
+      "example_maya": "ich kajon yan",
+      "example_spa": "en el cajón está",
+      "dialect": "itz"
+    },
+    {
+      "example_maya": "Aʼ kajon-ej kʼäx-aʼan chum-uk et-el sum",
+      "example_spa": "El cajón está amarrado en medio con lazo",
+      "dialect": "itz"
+    }
+  ],
+  "uuid": "94606fe3-4d36-435b-875c-f3a146c1ecdd"
+}

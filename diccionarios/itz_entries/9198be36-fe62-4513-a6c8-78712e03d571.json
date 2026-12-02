@@ -1,0 +1,24 @@
+{
+  "entryWord": "jokʼol-cheʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "gancho de madera, garabato",
+  "definitionDialect": "",
+  "additional_text": "cptnla (nvi (?) & n1)",
+  "examples": [
+    {
+      "example_maya": "aʼ jok-o(l)=che-ej",
+      "example_spa": "el gancho de madera",
+      "dialect": null
+    },
+    {
+      "example_maya": "jokʼ-o(l)=cheʼ bi yeeroj",
+      "example_spa": "arado",
+      "dialect": null
+    }
+  ],
+  "uuid": "9198be36-fe62-4513-a6c8-78712e03d571"
+}

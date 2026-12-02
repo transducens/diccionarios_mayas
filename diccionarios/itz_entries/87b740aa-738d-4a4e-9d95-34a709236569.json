@@ -1,0 +1,24 @@
+{
+  "entryWord": "motzil (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "odio, rencor",
+  "definitionDialect": "",
+  "additional_text": "n3d, nva5 cfr likʼsik motzil tiʼij, mentik motzil",
+  "examples": [
+    {
+      "example_maya": "Jach yaabʼ u-motz-il aʼ winik-ej",
+      "example_spa": "Tiene mucha bravesa el hombre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Laʼaytiʼ yan yaabʼ u-motz-il tiʼij aʼ paal-ej",
+      "example_spa": "Le tiene mucho odio a este muchacho",
+      "dialect": null
+    }
+  ],
+  "uuid": "87b740aa-738d-4a4e-9d95-34a709236569"
+}

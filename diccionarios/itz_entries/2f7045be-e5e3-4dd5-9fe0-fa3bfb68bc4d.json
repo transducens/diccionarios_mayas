@@ -1,0 +1,19 @@
+{
+  "entryWord": "chuyil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "en la costura",
+  "definitionDialect": "general",
+  "additional_text": "ger",
+  "examples": [
+    {
+      "example_maya": "tan u-chuy-il",
+      "example_spa": "están en la costura",
+      "dialect": null
+    }
+  ],
+  "uuid": "2f7045be-e5e3-4dd5-9fe0-fa3bfb68bc4d"
+}

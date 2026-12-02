@@ -1,0 +1,24 @@
+{
+  "entryWord": "juchul (a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "acalambrarse, darse calambre",
+  "definitionDialect": "general",
+  "additional_text": "vi cfr juchkʼaJal",
+  "examples": [
+    {
+      "example_maya": "Tan-u-juch-ul inw-ok",
+      "example_spa": "Está acalambrándose mi pie",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-a-juch-ul",
+      "example_spa": "Te está dando calambres",
+      "dialect": null
+    }
+  ],
+  "uuid": "b245c707-8af9-4ef6-9d0f-02e70d9463d5"
+}

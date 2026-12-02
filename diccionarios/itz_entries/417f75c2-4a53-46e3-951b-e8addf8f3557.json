@@ -1,0 +1,29 @@
+{
+  "entryWord": "-tzʼaap (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "montón, pila, estiba",
+  "definitionDialect": "general",
+  "additional_text": "cln rz TZʼÄP (1) cfr -paak (1b)",
+  "examples": [
+    {
+      "example_maya": "jun=tzʼaap juʼum",
+      "example_spa": "un montón de papel",
+      "dialect": null
+    },
+    {
+      "example_maya": "jun=tzʼaap akʼ",
+      "example_spa": "un tercio de rollos de bejuco (19927/167)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ox=tzʼaap u-gabʼeetaj-il aʼ meesaj-ej",
+      "example_spa": "La mesa tiene tres gavetas (19927/2316)",
+      "dialect": null
+    }
+  ],
+  "uuid": "417f75c2-4a53-46e3-951b-e8addf8f3557"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "naʼattik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "entenderlo, adivinarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "vt (19927/2657b) naʼat-t-ik > naʼtik (op) var naʼtik",
+  "examples": [
+    {
+      "example_maya": "In-kaʼa(j) in-naʼat-t-ej",
+      "example_spa": "Voy a entenderlo, adivinarlo",
+      "dialect": null
+    }
+  ],
+  "uuid": "445d6cd3-2b37-45c2-bda3-56958a935c03"
+}

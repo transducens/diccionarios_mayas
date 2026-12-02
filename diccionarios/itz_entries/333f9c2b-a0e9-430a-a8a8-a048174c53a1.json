@@ -1,0 +1,19 @@
+{
+  "entryWord": "anbʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ayudado",
+  "definitionDialect": "es",
+  "additional_text": "part2 (19926/111) rz AAN (1) var ambʼil cfr antik",
+  "examples": [
+    {
+      "example_maya": "Otzil aj-Josej-ej u-kʼaʼt-ij an-bʼil",
+      "example_spa": "Pobre José, quiere que sea ayudado",
+      "dialect": null
+    }
+  ],
+  "uuid": "333f9c2b-a0e9-430a-a8a8-a048174c53a1"
+}

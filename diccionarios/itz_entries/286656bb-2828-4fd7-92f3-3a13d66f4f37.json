@@ -1,0 +1,19 @@
+{
+  "entryWord": "intoʼon kaʼ-tuuloʼon",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "nosotros dos, nosotros somos dos",
+  "definitionDialect": "general",
+  "additional_text": "frn (prol frn [num & cln]) rcs KAʼ- (2), -TUUL (2)",
+  "examples": [
+    {
+      "example_maya": "In-toʼon kaʼ=tuul-oʼon ki-bʼel ki-bʼet-ej aʼ meyaj-ej",
+      "example_spa": "Nosotros dos vamos a hacer el trabajo",
+      "dialect": null
+    }
+  ],
+  "uuid": "286656bb-2828-4fd7-92f3-3a13d66f4f37"
+}

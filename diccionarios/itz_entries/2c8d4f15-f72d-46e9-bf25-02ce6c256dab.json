@@ -1,0 +1,24 @@
+{
+  "entryWord": "okaʼanil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "entrada",
+  "definitionDialect": "",
+  "additional_text": "n3d",
+  "examples": [
+    {
+      "example_maya": "Il-aʼ maʼloʼ aʼ bʼej yan u-ʼok-aʼan-il t-aʼ kaj-ej, yan jum=pʼe cheʼ pol-aʼan Teʼ ki-beʼl ti ok-ol-iʼij",
+      "example_spa": "Mira bien el camino que tiene entrada al pueblo, hay un palo pelado Allí vamos a entrar",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-ʼok-aʼan-il aʼ kʼin-ej,",
+      "example_spa": "la entrada de la noche",
+      "dialect": null
+    }
+  ],
+  "uuid": "2c8d4f15-f72d-46e9-bf25-02ce6c256dab"
+}

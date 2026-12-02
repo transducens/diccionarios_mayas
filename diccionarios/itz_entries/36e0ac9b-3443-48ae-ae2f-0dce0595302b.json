@@ -1,0 +1,34 @@
+{
+  "entryWord": "mesil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mes de",
+  "definitionDialect": "",
+  "additional_text": "n3a",
+  "examples": [
+    {
+      "example_maya": "Bʼaʼax mes-il yan-oʼon?",
+      "example_spa": "¿En qué mes estamos hoy?",
+      "dialect": null
+    },
+    {
+      "example_maya": "t-u-mes-i(l) maarsoj",
+      "example_spa": "en el mes de marzo (1991919)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pwes u-meyaj-il aʼ kol-ej k-u-chuʼum-p-aJ-al t-u-mes-i(l) dʼisiyeembre(j)",
+      "example_spa": "Pues, el trabajo de la milpa empieza en el mes de diciembre (19912012-14)",
+      "dialect": null
+    },
+    {
+      "example_maya": "K-u-man u-mes-il, tulakal u-mes-il ʼeneeroj",
+      "example_spa": "Pasa el mes, todo el mes de enero (19912041)",
+      "dialect": null
+    }
+  ],
+  "uuid": "36e0ac9b-3443-48ae-ae2f-0dce0595302b"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "pʼekkuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hacerlo necio",
+  "definitionDialect": "",
+  "additional_text": "caus2",
+  "examples": [
+    {
+      "example_maya": "Aʼ paal-ej jach maʼloʼ kuchij Aʼ kʼoj-aʼan-il t-u-pʼek-kun-t-aj",
+      "example_spa": "El niño era bueno antes La enfermedad lo dejó necio",
+      "dialect": null
+    }
+  ],
+  "uuid": "aed5374f-7a00-4e96-b3e2-494bf1fc8d66"
+}

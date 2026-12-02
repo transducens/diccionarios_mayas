@@ -1,0 +1,19 @@
+{
+  "entryWord": "ʼestaantej",
+  "entryWordDialect": "la",
+  "altEntryWord": "ʼESTAANTEJ",
+  "altEntryWordDialect": "1",
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estante",
+  "definitionDialect": "",
+  "additional_text": "N (Esp estante) nla (19927/2319)",
+  "examples": [
+    {
+      "example_maya": "Aʼ juʼum-ej waʼan y-okʼ aʼ ʼestaantej täkʼ-aʼan t-aʼ päkʼ-ej",
+      "example_spa": "El libro está parado sobre el estante que está pegado a la pared",
+      "dialect": null
+    }
+  ],
+  "uuid": "4d88865c-e152-42da-89a1-1e2c73c47763"
+}

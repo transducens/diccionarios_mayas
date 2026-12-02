@@ -1,0 +1,24 @@
+{
+  "entryWord": "pechek",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "plano",
+  "definitionDialect": "",
+  "additional_text": "adj1b (19927/2256) rz PECH (3) cfr ajpechek tunich, ajpechek ukʼ, ixpechek bʼuʼul, ukʼ pechek",
+  "examples": [
+    {
+      "example_maya": "Aʼ-laj jach pech-ek u-niʼ",
+      "example_spa": "Este tiene nariz chata",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ tunich-ej pech-ek",
+      "example_spa": "La piedra tiene un lado plano (está ovalada)",
+      "dialect": null
+    }
+  ],
+  "uuid": "275fec94-31b4-4967-8d9e-c4439993ddd9"
+}

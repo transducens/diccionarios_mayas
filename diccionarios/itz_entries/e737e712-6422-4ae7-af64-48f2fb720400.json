@@ -1,0 +1,19 @@
+{
+  "entryWord": "saak-pel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "miedosa (insulto)",
+  "definitionDialect": "es",
+  "additional_text": "cptadj (adj & n1) rz SAAK (2)",
+  "examples": [
+    {
+      "example_maya": "Ix-chʼup saak=pel-ej maʼ bʼin-ij",
+      "example_spa": "La mujer miedosa no fue",
+      "dialect": null
+    }
+  ],
+  "uuid": "e737e712-6422-4ae7-af64-48f2fb720400"
+}

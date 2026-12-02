@@ -1,0 +1,24 @@
+{
+  "entryWord": "popolok",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "algo grueso",
+  "definitionDialect": "es",
+  "additional_text": "adj (redup) rz POLOK (1) cfr polok (1a)",
+  "examples": [
+    {
+      "example_maya": "Kʼäs po-polok aʼ cheʼ-ej",
+      "example_spa": "Medio grueso es el palo (19932/483b)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ix-chʼup-ooʼ-ej kʼäs po-polok-tak-ooʼ",
+      "example_spa": "Las mujeres son medias gordas todas (19932/484)",
+      "dialect": null
+    }
+  ],
+  "uuid": "2c9b9909-8f7e-4963-8ea0-8a7ec40def86"
+}

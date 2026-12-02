@@ -1,0 +1,29 @@
+{
+  "entryWord": "‘oʼtzilil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "lástima, pobreza",
+  "definitionDialect": "Spanish",
+  "additional_text": "n3d cfr chʼiʼik ʼoʼtzilil tiʼij, tzʼik ʼoʼtzʼilil",
+  "examples": [
+    {
+      "example_maya": "Aʼ ʼoʼtzil-il-ej maʼ tan-u-pʼät-ik-oʼon",
+      "example_spa": "La pobreza no nos deja",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik jeʼ-laʼ jach yan u-ʼoʼtzil-il",
+      "example_spa": "Este hombre está en la miseria, tiene mucha pobreza",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaay-loʼ käj-l-aj-aʼan-il-ik-en et-el in-ʼoʼtzil-il",
+      "example_spa": "Así he vivido con mi pobreza (19932/2249)",
+      "dialect": null
+    }
+  ],
+  "uuid": "c63a5007-f29e-4020-81f2-ffee9e7eaea9"
+}

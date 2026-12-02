@@ -1,0 +1,19 @@
+{
+  "entryWord": "kʼalsik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cerrarlo, trabarlo",
+  "definitionDialect": "es",
+  "additional_text": "caus1 (197912/320a) cfr kälik",
+  "examples": [
+    {
+      "example_maya": "In-kaʼa(j) in-kʼal-es u-jol aʼ naj-ej",
+      "example_spa": "Voy a trabar la puerta de la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "7b4eb11f-16a9-4c5c-8a9a-9dab6b22e97d"
+}

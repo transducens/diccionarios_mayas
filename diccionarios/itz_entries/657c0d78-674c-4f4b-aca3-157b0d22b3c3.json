@@ -1,0 +1,19 @@
+{
+  "entryWord": "liistaj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "lista",
+  "definitionDialect": "",
+  "additional_text": "nla",
+  "examples": [
+    {
+      "example_maya": "K-u-kʼaʼt-ik-ooʼ, kaʼ tzʼabʼ-äk-ooʼ ich liistaj",
+      "example_spa": "Piden que los pongan en la lista (199123168-69)",
+      "dialect": null
+    }
+  ],
+  "uuid": "657c0d78-674c-4f4b-aca3-157b0d22b3c3"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "uchul bʼaʼax kʼas tiʼij",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sucederle cosa mala",
+  "definitionDialect": "",
+  "additional_text": "frvi (vir adj proOI) cfr tiʼij (1c)",
+  "examples": [
+    {
+      "example_maya": "Pat-al uy-uch-ul bʼaʼax kʼas tiʼij",
+      "example_spa": "Puede sucederle algo malo",
+      "dialect": null
+    }
+  ],
+  "uuid": "512249bf-9545-4642-9363-f5e158fdb179"
+}

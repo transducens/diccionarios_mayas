@@ -1,0 +1,24 @@
+{
+  "entryWord": "kukulil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ola de",
+  "definitionDialect": "Esp",
+  "additional_text": "n3a",
+  "examples": [
+    {
+      "example_maya": "Olak u-bʼul-ik in-niʼ u-kuk-ul-il aʼ jaʼ-ej",
+      "example_spa": "Ya mero me ahogaba la ola de la laguna",
+      "dialect": null
+    },
+    {
+      "example_maya": "i kʼaʼam u-kuk-ul-il aʼ jaʼ-ej t-u-poʼoy-kin-t-aj aʼ kʼax t-u-bʼet-aj-ooʼ et-e(l) akʼ",
+      "example_spa": "y recio las olas del agua, se aflojó el amarre que hicieron con bejuco (19923107-09)",
+      "dialect": null
+    }
+  ],
+  "uuid": "798777fb-8442-46d6-858c-9d5d807354c7"
+}

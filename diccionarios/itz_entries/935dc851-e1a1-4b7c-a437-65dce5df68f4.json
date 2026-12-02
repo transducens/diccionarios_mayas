@@ -1,0 +1,39 @@
+{
+  "entryWord": "chukpaJal",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "caber, completarse",
+  "definitionDialect": "Spanish",
+  "additional_text": "pas2 Base de formas causativas (2) rz CHUK (1) cfr chukpaal ff",
+  "examples": [
+    {
+      "example_maya": "Maʼ tan-u-bʼel ti chuk-p-aJ-al ich inw-otoch",
+      "example_spa": "No va a caber adentro de mi casa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ya chuk-p-aj-ij aʼ kuch-ej",
+      "example_spa": "Ya se completó la carga",
+      "dialect": null
+    },
+    {
+      "example_maya": "ʼAasta(j) u-chuk-p-aJ-al aʼ dʼiiyes, wa kiinse(j) wa bʼeeynte(j) kintal u-kontraatoj aʼ chikleeroj-ej, ʼentoonses ya pat-al uy-em-el",
+      "example_spa": "Hasta que se complete los diez o quince o veinte quintales de su contrato del chiclero, entonces puede bajar (199122347-50)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chuk-p-aj-ij aʼ winik-ooʼ-ej",
+      "example_spa": "Ya están completos los hombres",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yan ki-joch-ik aʼ näl-ej t-u-men maʼ chuk-p-aJ-ak aʼ kuch-ej",
+      "example_spa": "Tenemos que tapiscar el maíz porque no se ha acompletado, ajustado la carga (19926/1815)",
+      "dialect": null
+    }
+  ],
+  "uuid": "935dc851-e1a1-4b7c-a437-65dce5df68f4"
+}

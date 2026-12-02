@@ -1,0 +1,29 @@
+{
+  "entryWord": "cheʼcheʼep (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mal cortado, mal chapeado",
+  "definitionDialect": "Spanish",
+  "additional_text": "adv (redup) (19932/ 1645) rz CHEʼEP (1) cfr cheʼep (1c)",
+  "examples": [
+    {
+      "example_maya": "Cheʼ-cheʼep kʼoʼos-bʼ-ij u-pol aʼ paal-ej",
+      "example_spa": "Le cortaron mal el pelo al niño",
+      "dialect": null
+    },
+    {
+      "example_maya": "Cheʼ-cheʼep paak-bʼ-ij aʼ suʼuk-ej",
+      "example_spa": "El zacate fue mal chapeado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-cheʼ-cheʼep=meyaj",
+      "example_spa": "Está trabajando como haragán, cortándolo mal",
+      "dialect": null
+    }
+  ],
+  "uuid": "09ed5768-1236-4b01-9c18-5e1c0bbbbbe8"
+}

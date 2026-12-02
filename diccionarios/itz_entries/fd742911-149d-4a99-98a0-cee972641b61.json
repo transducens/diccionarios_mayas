@@ -1,0 +1,24 @@
+{
+  "entryWord": "taabʼ (2a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sal",
+  "definitionDialect": "es",
+  "additional_text": "nla (19807/1139) cfr taabʼil",
+  "examples": [
+    {
+      "example_maya": "Aʼ taabʼ-ej k-u-kiʼ-kun-t-ik aʼ jan-al-ej",
+      "example_spa": "La sal pone sabroso la comida",
+      "dialect": null
+    },
+    {
+      "example_maya": "Koʼox t-u-seebʼ-al et-el aʼ taabʼ-ej",
+      "example_spa": "Vamos ligero con la sal",
+      "dialect": null
+    }
+  ],
+  "uuid": "fd742911-149d-4a99-98a0-cee972641b61"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "al kʼekʼen",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cría de cerdo",
+  "definitionDialect": "",
+  "additional_text": "cptn2dii (n1 & nla) rz Al (5)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-kin-sä-bʼ-äl (u)y-al kʼekʼen",
+      "example_spa": "Están matando cría de coche",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u-kin-sä-bʼ-äl uy-al u-kʼekʼen in-kik",
+      "example_spa": "Están matando la cría de coches de mi hermana mayor (19933/1013)",
+      "dialect": null
+    }
+  ],
+  "uuid": "c21f4c0b-7b00-41e7-bbbe-e8ad14903062"
+}

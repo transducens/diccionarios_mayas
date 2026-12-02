@@ -1,0 +1,44 @@
+{
+  "entryWord": "takʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pegado",
+  "definitionDialect": "Español",
+  "additional_text": "part3 rz TÄKʼ (1)",
+  "examples": [
+    {
+      "example_maya": "ox=kuul takʼ-al-ooʼ",
+      "example_spa": "tres (frutas) pegadas",
+      "dialect": null
+    },
+    {
+      "example_maya": "t-u-men u-niʼ aʼ cheʼ-ej maʼ takʼ-al tak ti luʼum",
+      "example_spa": "porque la punta del palo no está pegado hasta al suelo (19911055-56)",
+      "dialect": null
+    },
+    {
+      "example_maya": "wa yan u-motz takʼ-al y-alam",
+      "example_spa": "si tiene su raíz pegado abajo (199110134-35)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ maskabʼ-ej t-u-näy-kun-t-aj-ooʼ takʼ-al t-aʼ päkʼ-ej",
+      "example_spa": "El machete lo dejaron canteado pegado a la pared (19927/1610)",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-mak aʼ bʼoteeyaj-ej ti luʼum takʼ-al",
+      "example_spa": "La tapa de la botella está pegado al suelo (19927/1619)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ sum chʼuy-aʼan-ej takʼ-al u-niʼ tak ti luʼum",
+      "example_spa": "El lazo que está colgado, está pegada la punta hasta el suelo (19927/1620)",
+      "dialect": null
+    }
+  ],
+  "uuid": "281ded39-97a2-4b09-a22d-7c346f2a8f2a"
+}

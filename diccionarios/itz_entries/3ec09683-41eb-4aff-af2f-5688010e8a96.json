@@ -1,0 +1,19 @@
+{
+  "entryWord": "chinal",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "agachado",
+  "definitionDialect": "Spanish",
+  "additional_text": "part3",
+  "examples": [
+    {
+      "example_maya": "Chin-al u-kʼabʼ aʼ cheʼ-ej",
+      "example_spa": "Están agachadas las ramas del palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "3ec09683-41eb-4aff-af2f-5688010e8a96"
+}

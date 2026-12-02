@@ -1,0 +1,19 @@
+{
+  "entryWord": "jeloj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "esa, ese, eso, aquel, aquella, demostrativo",
+  "definitionDialect": "Spanish",
+  "additional_text": "adj (19805/3024) rcs JEʼ- (1), -LOʼ (1) cfr jeloʼ",
+  "examples": [
+    {
+      "example_maya": "T-inw-il-aj aʼ winik t-u-kin-s-aj aʼkeej jeʼloj",
+      "example_spa": "Vi el hombre que mató ese venado",
+      "dialect": null
+    }
+  ],
+  "uuid": "937434b4-1de4-43e0-a725-aa2199d4957c"
+}

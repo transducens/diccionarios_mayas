@@ -1,0 +1,24 @@
+{
+  "entryWord": "chächäk",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "algo rojo",
+  "definitionDialect": "Spanish",
+  "additional_text": "adj (redup) (19927/2619) rz CHAK (1) cfr chäk (la)",
+  "examples": [
+    {
+      "example_maya": "Tal-es ten kʼäs chä-chäk",
+      "example_spa": "Tráemelo medio rojo",
+      "dialect": null
+    },
+    {
+      "example_maya": "aj-chä-chäk ekʼ, ix-chä-chäk ekʼ",
+      "example_spa": "estrellas coloradas",
+      "dialect": null
+    }
+  ],
+  "uuid": "e8b71777-9834-4930-b09c-d14900a671d9"
+}

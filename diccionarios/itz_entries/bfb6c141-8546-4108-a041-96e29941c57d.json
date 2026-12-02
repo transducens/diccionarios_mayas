@@ -1,0 +1,19 @@
+{
+  "entryWord": "weneltik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "dormirlo",
+  "definitionDialect": "es",
+  "additional_text": "vt",
+  "examples": [
+    {
+      "example_maya": "T-in-wen-el-t-aj (ox=pʼe kʼin)",
+      "example_spa": "Yo me dormí (por tres días)",
+      "dialect": null
+    }
+  ],
+  "uuid": "bfb6c141-8546-4108-a041-96e29941c57d"
+}

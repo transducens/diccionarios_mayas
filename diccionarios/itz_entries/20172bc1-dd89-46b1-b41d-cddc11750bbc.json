@@ -1,0 +1,24 @@
+{
+  "entryWord": "tutzʼuk",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ovalado",
+  "definitionDialect": "Spanish",
+  "additional_text": "adjlb (19927/2262) (19927/274) rz TUTZʼ (1) cfr tuʼtutzʼuk; tutzʼuk-tutzʼuk",
+  "examples": [
+    {
+      "example_maya": "Aʼ kamut-ej tutzʼ-uk",
+      "example_spa": "El camote está ovalado",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ jeʼ-ej tutzʼ-uk",
+      "example_spa": "El huevo es ovalado",
+      "dialect": null
+    }
+  ],
+  "uuid": "20172bc1-dd89-46b1-b41d-cddc11750bbc"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "il-naj",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "vigilar casa",
+  "definitionDialect": "es",
+  "additional_text": "cptap (ap & n1) rz IL (6) cfr il (6a); ajʼil-naj",
+  "examples": [
+    {
+      "example_maya": "il=naj-n-aj-een",
+      "example_spa": "fui cuidador de casa",
+      "dialect": "itza'"
+    }
+  ],
+  "uuid": "a5c70645-1d03-476d-9f03-427efd65aa45"
+}

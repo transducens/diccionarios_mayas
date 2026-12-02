@@ -1,0 +1,29 @@
+{
+  "entryWord": "way -ej",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aquí",
+  "definitionDialect": "",
+  "additional_text": "loc No muy usual rz WAʼYEʼ (1) cfr waʼyeʼ (1a)",
+  "examples": [
+    {
+      "example_maya": "ʼaastaj kaʼ kʼoch-een way t-inw-otoch-ej",
+      "example_spa": "hasta que llegué aquí en mi casa (1991288)",
+      "dialect": null
+    },
+    {
+      "example_maya": "way yan-aj-een-ej waʼyeʼ chʼij-een-ej waʼyeʼ, yan-en tak bʼa-je-laʼ",
+      "example_spa": "aquí nací, aquí crecí, aquí estoy hasta ahora (19912317-19)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ajaa way in-wen-sä-m-aj-ooʼ way paay(-il) Sikʼuʼ-ej",
+      "example_spa": "Aha, aquí los he bajado aquí en la playa de La Trinidad (199124173-74)",
+      "dialect": null
+    }
+  ],
+  "uuid": "4f2396a3-f75a-4610-9823-5b7baf7a5b88"
+}

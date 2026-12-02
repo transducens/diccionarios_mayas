@@ -1,0 +1,24 @@
+{
+  "entryWord": "pootej (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "pote, pocillo",
+  "definitionDialect": "es",
+  "additional_text": "nla (19927/ 1743)",
+  "examples": [
+    {
+      "example_maya": "Aʼ ixiʼim-ej nok-aʼan aʼ pootej y-okʼ-ol",
+      "example_spa": "El maíz, está el pocillo embrocado encima",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ pootej-ej y-okʼ aʼ meesaj yan-ej",
+      "example_spa": "La taza sobre la",
+      "dialect": null
+    }
+  ],
+  "uuid": "d5393443-683d-4f13-8680-b0d861f417bf"
+}

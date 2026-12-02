@@ -1,0 +1,24 @@
+{
+  "entryWord": "pukʼik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "derretirlo, deshacerlo (en agua)",
+  "definitionDialect": "",
+  "additional_text": "vtr sin ʼuysik",
+  "examples": [
+    {
+      "example_maya": "Tan-u-pukʼ-ik säkan tiʼij säkän=saʼ",
+      "example_spa": "Está deshaciendo masa para atole",
+      "dialect": null
+    },
+    {
+      "example_maya": "Pukʼ-uʼ aʼ taʼan ich aʼ jaʼ-ej!",
+      "example_spa": "¡Derrite la cal en el agua!",
+      "dialect": null
+    }
+  ],
+  "uuid": "605b813b-c4fe-45ed-9672-627ef0101994"
+}

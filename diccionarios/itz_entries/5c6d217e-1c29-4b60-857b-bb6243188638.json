@@ -1,0 +1,24 @@
+{
+  "entryWord": "tzʼulil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "patrón (de un grupo)",
+  "definitionDialect": "general",
+  "additional_text": "n3c, n3e (19912220-22)",
+  "examples": [
+    {
+      "example_maya": "in-tzʼul-il",
+      "example_spa": "mi patrón",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tulakal aʼ winik-ooʼ jeʼ-laʼ, k-u-bʼel-ooʼ ti meyaj-ej k-u-bʼi-sä-bʼ-äl-ooʼ men u-tzʼul-il",
+      "example_spa": "Todos estos hombres que van a trabajar, los llevan por su patrón",
+      "dialect": null
+    }
+  ],
+  "uuid": "5c6d217e-1c29-4b60-857b-bb6243188638"
+}

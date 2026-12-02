@@ -1,0 +1,34 @@
+{
+  "entryWord": "chʼaʼik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cogerlo, agarrarlo, tomarlo",
+  "definitionDialect": "",
+  "additional_text": "vtr Chʼiʼik más común en status incompletivo; chʼaʼaʼ > chʼaaʼ en status dependiente rz CHʼAʼ (1) var chʼiʼik",
+  "examples": [
+    {
+      "example_maya": "T-a-chʼaʼ-aj in-kʼabʼaʼ?",
+      "example_spa": "¿Tomaste mi nombre?",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼ t-u-chʼaʼ-aj, aʼ bʼej jeʼ-laʼ",
+      "example_spa": "entonces agarró el camino este (1991343)",
+      "dialect": null
+    },
+    {
+      "example_maya": "aʼ winik-ej, kaʼ t-u-chʼaʼ-aj saak-il",
+      "example_spa": "el hombre, entonces cogió miedo (199115128-29)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tulakal u-tzʼok aʼ kʼin, k-u-joʼm-ol aʼ mes-ej, k-u-kʼoch-ol ix-chʼup, u-chʼaaʼ u-ta=kʼin",
+      "example_spa": "Todos los últimos días que termina el mes, llega la mujer a coger su dinero (199122218-21)",
+      "dialect": null
+    }
+  ],
+  "uuid": "9f6787ed-a5a8-425e-a3e0-a952213a2d9f"
+}

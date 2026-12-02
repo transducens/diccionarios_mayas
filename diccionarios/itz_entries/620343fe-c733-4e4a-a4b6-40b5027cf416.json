@@ -1,0 +1,19 @@
+{
+  "entryWord": "naay (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "sueño",
+  "definitionDialect": "es",
+  "additional_text": "nval",
+  "examples": [
+    {
+      "example_maya": "aʼ naay jeʼ-loʼ",
+      "example_spa": "ese sueño Sueños de que uno se llena de piojo o que sólo se caen los dientes o cruzar un río turbio o de eclipse de la luna, son anuncios de la muerte entre la familia",
+      "dialect": null
+    }
+  ],
+  "uuid": "620343fe-c733-4e4a-a4b6-40b5027cf416"
+}

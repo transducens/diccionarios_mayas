@@ -1,0 +1,34 @@
+{
+  "entryWord": "putzʼul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "huir",
+  "definitionDialect": "",
+  "additional_text": "vir (199117164-66) (197910/2943) (19807/1939) ʼvi(celer) rz PUTZʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Tan-im-putzʼ-ul t(iʼij) in-sukuʼun",
+      "example_spa": "Me estoy huyendo de mi hermano",
+      "dialect": null
+    },
+    {
+      "example_maya": "Putzʼ-ij ix-chʼup-ej t-u-pʼät-aj uy-icham, tun-wen-el t-u-chiʼ aʼ kʼabʼ=naabʼ-ej",
+      "example_spa": "Se huyó la mujer, dejó su esposo durmiendo en la orilla del mar",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-kʼaʼt-ij putzʼ-ul",
+      "example_spa": "Quiero huir",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik k-u-kin-s-ik aʼ bʼalum-ej putzʼ-ij t-u-men tan-u-man käx-äm-bʼil",
+      "example_spa": "El hombre que mata al tigre se huyó porque lo andan buscando",
+      "dialect": null
+    }
+  ],
+  "uuid": "d64dceb2-47a5-4e71-8ebb-3a7e781bcce9"
+}

@@ -1,0 +1,34 @@
+{
+  "entryWord": "jeʼ-",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aspecto asegurativo, sí, desde luego, por supuesto",
+  "definitionDialect": "",
+  "additional_text": "(1b) ASEG El sufijo -ej (2a) aparece al fin de la frase cfr jeleʼej",
+  "examples": [
+    {
+      "example_maya": "Jeʼ-in-tal-ej",
+      "example_spa": "Si vengo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Wa maʼ, jeʼ-uy-ok-ol kʼaakʼ-iij",
+      "example_spa": "Si no, le entra fuego (199124141)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Todos waʼ-l-ak-ooʼti jan-al-ej jeʼ-u-jan-t-ik-ooʼ-ej",
+      "example_spa": "Todos que se paren a comer se lo comen (199124320-21)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼt-uy-al-aj ten-ej ke je-uy-an-t-ik-en-ej",
+      "example_spa": "Y ella me dijó que si me puede ayudar (1992238-39)",
+      "dialect": null
+    }
+  ],
+  "uuid": "403782cd-07d5-453e-afc3-32b9808a3815"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "cheʼep-pok-cheʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "chapear mal la yerba",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptvact (vact & cptn) rcs POK (2), CHEʼ (1) cfr cheʼep (1b)",
+  "examples": [
+    {
+      "example_maya": "Tan-u-cheʼep=pok=cheʼ aʼ paal-ej",
+      "example_spa": "Está chapeando mal la yerba, el niño",
+      "dialect": null
+    }
+  ],
+  "uuid": "a7921383-82f5-4b9c-9124-83b89fbe2176"
+}

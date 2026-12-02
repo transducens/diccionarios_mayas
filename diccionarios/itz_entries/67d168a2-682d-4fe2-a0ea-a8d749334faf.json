@@ -1,0 +1,34 @@
+{
+  "entryWord": "sukuʼuntzil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hermano mayor (con respeto)",
+  "definitionDialect": "",
+  "additional_text": "n7a (199113109) -tzil indica mayor de todos, el primero cfr sukuʼun (1a), sukuʼunil",
+  "examples": [
+    {
+      "example_maya": "Aj-Peedʼroj u-sukuʼun-tzil-ooʼ",
+      "example_spa": "Pedro es el hermano mayor de todos (19932/422)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-Josej-ej in-sukuʼun-tzil",
+      "example_spa": "José es mi hermano más mayor (19932/513),",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-sukuʼun-tzil u-tat",
+      "example_spa": "hermano mayor de su padre",
+      "dialect": null
+    },
+    {
+      "example_maya": "li aʼ sukuʼun-tzil-ej k-uy-il-ik uy-itzʼin-ej",
+      "example_spa": "Y el hermano mayor ve a su hermanito",
+      "dialect": null
+    }
+  ],
+  "uuid": "67d168a2-682d-4fe2-a0ea-a8d749334faf"
+}

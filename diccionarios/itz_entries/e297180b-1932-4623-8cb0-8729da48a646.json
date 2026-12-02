@@ -1,0 +1,19 @@
+{
+  "entryWord": "tʼuj-lemaktal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "toser mucho",
+  "definitionDialect": "general",
+  "additional_text": "vinco rcs TʼUJUʼ (1), LEM (1)",
+  "examples": [
+    {
+      "example_maya": "Tʼuj=lemak-aj-ij tulakal aʼ akʼäʼ-ej",
+      "example_spa": "Tosió todo la noche",
+      "dialect": null
+    }
+  ],
+  "uuid": "e297180b-1932-4623-8cb0-8729da48a646"
+}

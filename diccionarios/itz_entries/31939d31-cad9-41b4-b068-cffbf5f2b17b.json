@@ -1,0 +1,34 @@
+{
+  "entryWord": "xak (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "canasta",
+  "definitionDialect": "",
+  "additional_text": "nla (19927/ 1712) (19933/ 429)",
+  "examples": [
+    {
+      "example_maya": "xak nojoch, nojoch xak",
+      "example_spa": "canasta grande",
+      "dialect": null
+    },
+    {
+      "example_maya": "moʼnok xak",
+      "example_spa": "canasta pequeña",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ xak-ej näk-aʼan ti luʼum",
+      "example_spa": "La canasta está asentada sobre el suelo",
+      "dialect": null
+    },
+    {
+      "example_maya": "jum=pʼe xak ixiʼim",
+      "example_spa": "una canasta de maíz",
+      "dialect": null
+    }
+  ],
+  "uuid": "31939d31-cad9-41b4-b068-cffbf5f2b17b"
+}

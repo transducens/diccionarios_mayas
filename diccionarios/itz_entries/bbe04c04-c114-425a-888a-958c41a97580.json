@@ -1,0 +1,29 @@
+{
+  "entryWord": "bʼaʼal-cheʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "animal, fauna",
+  "definitionDialect": "",
+  "additional_text": "cptnla (N & N) (19911358-59) (1992335-38) (19932/2233) rz CHE (1) cfr ajkänan-bʼaʼal-cheʼ, ajkinsäj-bʼaʼal-cheʼ, ajmejen bʼaʼal-cheʼ, ajtzʼon-baʼal-cheʼ, al baʼal-cheʼ, janal bʼaʼal-cheʼ, kinsäj-bʼaʼal-cheʼ, mejen bʼaʼal-cheʼ, mo`nokil bʼaʼal-cheʼ, tzoʼotzel bʼaʼal-cheʼ",
+  "examples": [
+    {
+      "example_maya": "u-jum u-koj aʼ bʼaʼal=cheʼ tuʼux tan-u-chaachʼ-t-ik aʼ u-jan-al-ej",
+      "example_spa": "El sonido de los dientes del animal donde estaba mascando su comida",
+      "dialect": null
+    },
+    {
+      "example_maya": "Laʼaytiʼ-ooʼ-ej t-u-tʼan-ooʼ-ej ke aʼ bʼaʼal=cheʼ-ej k-u-jan-al je-bʼix ki-jan-al in-toʼon mak-oʼon-ej",
+      "example_spa": "Ellos pensaban que el animal comía como comemos nosotros las personas",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ bʼaʼal=cheʼ jeʼ-loʼ, jach kiʼ u-jan-al-il",
+      "example_spa": "El animal ese, es muy rico para comer",
+      "dialect": null
+    }
+  ],
+  "uuid": "bbe04c04-c114-425a-888a-958c41a97580"
+}

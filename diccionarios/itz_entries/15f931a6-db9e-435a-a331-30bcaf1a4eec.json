@@ -1,0 +1,19 @@
+{
+  "entryWord": "maaktik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "taparlo",
+  "definitionDialect": "es",
+  "additional_text": "vt Instrumento, objeto lo tapa Vocal puede acortarse en formas con la base transitiva var maktik cfr mäkik",
+  "examples": [
+    {
+      "example_maya": "Aʼ tun-ich-ej tan-u-maak-t-ik u-jol aʼ jalej-ej",
+      "example_spa": "La piedra está tapando el hoyo del tepezquintle",
+      "dialect": null
+    }
+  ],
+  "uuid": "15f931a6-db9e-435a-a331-30bcaf1a4eec"
+}

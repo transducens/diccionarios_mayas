@@ -1,0 +1,24 @@
+{
+  "entryWord": "taj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rajarse",
+  "definitionDialect": "general",
+  "additional_text": "vi cfr tajäl",
+  "examples": [
+    {
+      "example_maya": "Tan-u-taj(-äl) aʼ cheʼ-ej",
+      "example_spa": "El palo está rajándose",
+      "dialect": null
+    },
+    {
+      "example_maya": "Taj-ij aʼ cheʼ-ej",
+      "example_spa": "El palo se rajó",
+      "dialect": null
+    }
+  ],
+  "uuid": "ad6566d1-11b2-4979-bcba-6c87ee36ee9d"
+}

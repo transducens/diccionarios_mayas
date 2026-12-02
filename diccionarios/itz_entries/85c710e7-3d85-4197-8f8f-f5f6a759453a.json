@@ -1,0 +1,29 @@
+{
+  "entryWord": "pookil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "en la asada",
+  "definitionDialect": "es",
+  "additional_text": "ger",
+  "examples": [
+    {
+      "example_maya": "Ich aʼ winik-ooʼ-ej, tan u-pook-il aʼ bäkʼ-ej",
+      "example_spa": "Entre los hombres está la asada de la carne",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan-u pook-il-ooʼ aʼ bäkʼ-ooʼ-ej",
+      "example_spa": "Están en la asada de las carnes",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tan a-pook-il",
+      "example_spa": "Están asándote",
+      "dialect": null
+    }
+  ],
+  "uuid": "85c710e7-3d85-4197-8f8f-f5f6a759453a"
+}

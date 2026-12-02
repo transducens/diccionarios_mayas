@@ -1,0 +1,19 @@
+{
+  "entryWord": "tosbʼajkuntik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "rociarlo",
+  "definitionDialect": "Spanish",
+  "additional_text": "caus2 tosbʼajkuntik > tosbʼajtik (op) cfr tosik",
+  "examples": [
+    {
+      "example_maya": "Yan ki-tos-bʼaj-kun-t-ik aʼ päkʼ-aJ-al-ej",
+      "example_spa": "Tenemos que rociar las siembras",
+      "dialect": null
+    }
+  ],
+  "uuid": "a7ac0c50-1e3b-4901-a884-72860227bff8"
+}

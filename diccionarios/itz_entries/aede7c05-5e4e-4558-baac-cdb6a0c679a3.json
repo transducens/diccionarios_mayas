@@ -1,0 +1,34 @@
+{
+  "entryWord": "nuʼukul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "motivo, objeto, instrumento, manera",
+  "definitionDialect": "",
+  "additional_text": "n5c",
+  "examples": [
+    {
+      "example_maya": "Aj-Juan-ej kin-sä-bʼ-ij t-u-men yan-aj-ij u-nuʼuk-ul",
+      "example_spa": "A Juan lo mataron porque hubo un motivo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼin aʼ nuk-uch=koʼlel-ooʼ uch-ij-ej maʼ tan-u-män-ik-ooʼ u-nuʼuk-ul u-traastoj-00ʼ, t-u-kosiinaj",
+      "example_spa": "Dicen que las señoras grandes de antes no compraban sus cosas de cocina sus trastes de la cocina (19912384-87)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik-ej u-kʼaʼt-ij kaʼ inw-utz-kin-t-ej uy-otoch i maʼan u-nuʼuk-ul tiʼij",
+      "example_spa": "El hombre quiere que yo componga su casa y no tiene materiales",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-nuʼuk-ul aʼ meyaj ti-ki-kʼat-aj-ej, maʼ u-tal-es",
+      "example_spa": "Los materiales del trabajo que pedimos, no lo ha traído",
+      "dialect": null
+    }
+  ],
+  "uuid": "aede7c05-5e4e-4558-baac-cdb6a0c679a3"
+}

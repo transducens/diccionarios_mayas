@@ -1,0 +1,24 @@
+{
+  "entryWord": "mus-ʼikʼ (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "suspirar, respirar, resollar",
+  "definitionDialect": "general",
+  "additional_text": "cptvact (vact & n1) muus=ʼikʼ > musʼikʼ > musʼiikʼ (op, esp/__#) rz MUUS (1) cfr muus (1b) sin chʼiʼik uyikʼ",
+  "examples": [
+    {
+      "example_maya": "Tan-u-mus=ʼi(i)kʼ",
+      "example_spa": "Está respirando",
+      "dialect": null
+    },
+    {
+      "example_maya": "Mus=ʼiikʼ-n-aj-ij",
+      "example_spa": "Suspiró",
+      "dialect": null
+    }
+  ],
+  "uuid": "fffdb684-9285-4dbb-a26a-8e271ec5c914"
+}

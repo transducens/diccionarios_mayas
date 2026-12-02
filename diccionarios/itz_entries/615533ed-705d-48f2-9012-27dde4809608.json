@@ -1,0 +1,24 @@
+{
+  "entryWord": "jäyäl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tenderse, extenderse",
+  "definitionDialect": "es",
+  "additional_text": "vi cfr jayäl",
+  "examples": [
+    {
+      "example_maya": "Yan u-jäy-äl aʼ säkan-ej Wa maʼ, maʼ tan-u-sis-tal",
+      "example_spa": "Hay que tender la masa Si no, no se enfría",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-im-pät-aj toj muchʼ-aʼan, aʼ luʼum t-in-chʼul-aj-ej i bʼal-aj tan-u-laj-jäy-äl",
+      "example_spa": "Deja bien amontonado la tierra que mojé y ahora se está extendiendo todo",
+      "dialect": null
+    }
+  ],
+  "uuid": "615533ed-705d-48f2-9012-27dde4809608"
+}

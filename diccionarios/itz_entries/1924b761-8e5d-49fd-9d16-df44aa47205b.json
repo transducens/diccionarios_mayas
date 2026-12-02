@@ -1,0 +1,24 @@
+{
+  "entryWord": "xontal",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "arrodillarse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vp ʼvi(celer) cfr xonkʼaJal",
+  "examples": [
+    {
+      "example_maya": "Xon-l-en!",
+      "example_spa": "¡Arrodíllate!",
+      "dialect": null
+    },
+    {
+      "example_maya": "xon-l-aj-ij",
+      "example_spa": "se arrodilló",
+      "dialect": null
+    }
+  ],
+  "uuid": "1924b761-8e5d-49fd-9d16-df44aa47205b"
+}

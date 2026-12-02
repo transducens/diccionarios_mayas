@@ -1,0 +1,19 @@
+{
+  "entryWord": "takʼtal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "madurarse",
+  "definitionDialect": "Español",
+  "additional_text": "vinco rz TAKʼ (1) cfr takʼ (1c)",
+  "examples": [
+    {
+      "example_maya": "Takʼ-aj-ij uy-ich in-jaʼas",
+      "example_spa": "Se maduró la fruta de mi plátano",
+      "dialect": null
+    }
+  ],
+  "uuid": "713fb721-6629-4b5b-9d3f-9309f5f033e1"
+}

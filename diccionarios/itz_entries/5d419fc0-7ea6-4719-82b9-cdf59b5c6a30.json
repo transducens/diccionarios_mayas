@@ -1,0 +1,29 @@
+{
+  "entryWord": "chʼak (b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "corte",
+  "definitionDialect": "",
+  "additional_text": "nva4 (19932/22 40) (19933/ 324) (19933/ 325) rz CHʼÄK (1)",
+  "examples": [
+    {
+      "example_maya": "Bʼaay-loʼ u-chʼak-il",
+      "example_spa": "Así es su corte",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-inw-uʼy-aj u-jum u-tʼoj a-chʼak",
+      "example_spa": "Oí el sonido del golpe de tu corte (de leña)",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-inw-uʼy-aj: \"paa, paa,\" u-jum u-tʼoj a-chʼak",
+      "example_spa": "Oi: \"paa, paa,\" el sonido del golpe de tu corte",
+      "dialect": null
+    }
+  ],
+  "uuid": "5d419fc0-7ea6-4719-82b9-cdf59b5c6a30"
+}

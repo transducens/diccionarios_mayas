@@ -1,0 +1,19 @@
+{
+  "entryWord": "nakʼsäpaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "subirse",
+  "definitionDialect": "Español",
+  "additional_text": "pas2",
+  "examples": [
+    {
+      "example_maya": "Tan-u-nakʼ-sä-p-aJ-al aʼ kuch-ej",
+      "example_spa": "Se está subiendo la carga",
+      "dialect": null
+    }
+  ],
+  "uuid": "0eb3e5fb-5e8b-4324-8214-7f76195d00f8"
+}

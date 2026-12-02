@@ -1,0 +1,19 @@
+{
+  "entryWord": "pʼustal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "jorobarse",
+  "definitionDialect": "Spanish",
+  "additional_text": "vp cfr pʼusbʼaj, pʼusuktal, pʼusul",
+  "examples": [
+    {
+      "example_maya": "Pʼus-l-aj-ij aʼ winik-ej",
+      "example_spa": "Se jorobó el hombre",
+      "dialect": null
+    }
+  ],
+  "uuid": "1f0f3274-c1d7-4b14-aa94-ecd60682629e"
+}

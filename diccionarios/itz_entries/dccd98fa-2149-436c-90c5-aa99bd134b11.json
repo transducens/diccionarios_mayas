@@ -1,0 +1,19 @@
+{
+  "entryWord": "tʼokal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "bajado, reventado",
+  "definitionDialect": "es",
+  "additional_text": "part3",
+  "examples": [
+    {
+      "example_maya": "Aʼ bʼuʼul-ej ya tʼok-al",
+      "example_spa": "El frijol ya está bajado",
+      "dialect": null
+    }
+  ],
+  "uuid": "dccd98fa-2149-436c-90c5-aa99bd134b11"
+}

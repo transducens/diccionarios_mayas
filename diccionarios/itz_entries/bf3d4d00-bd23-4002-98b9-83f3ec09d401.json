@@ -1,0 +1,29 @@
+{
+  "entryWord": "nobʼiyeembʼrej (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "noviembre",
+  "definitionDialect": "",
+  "additional_text": "np",
+  "examples": [
+    {
+      "example_maya": "Ya t-u-mes-i(l) nobʼiyeembʼre(j)",
+      "example_spa": "Ya en el mes de noviembre (199120117)",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaadʼa(j) ʼaanyo(j) tiʼ aʼ primeero(j) ti nobʼiyeembʼre(j)",
+      "example_spa": "cada año en el primero de noviembre (199123160)",
+      "dialect": null
+    },
+    {
+      "example_maya": "t-u-men ti ki-kaJ-al, Gwatemaalaj-ej San Bʼenito(j) k-u-bʼet-ik keʼel chen t-u-mes-il dʼisieembʼre(j), nobʼiyeembʼre(j), i ʼeneeroj",
+      "example_spa": "porque en nuestra tierra, Guatemala, en San Benito, hace frío sólo en el mes de diciembre, noviembre y enero (19922114-17)",
+      "dialect": null
+    }
+  ],
+  "uuid": "bf3d4d00-bd23-4002-98b9-83f3ec09d401"
+}

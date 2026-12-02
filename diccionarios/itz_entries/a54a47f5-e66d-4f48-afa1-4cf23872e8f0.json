@@ -1,0 +1,24 @@
+{
+  "entryWord": "suutzʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "1a",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "asperoso, atracoso",
+  "definitionDialect": "",
+  "additional_text": "radj (19932/1727) cfr suʼsuutzʼ; suutzʼ-suutzʼ",
+  "examples": [
+    {
+      "example_maya": "Jach suutzʼ aʼ chiʼ-ej",
+      "example_spa": "Está muy atracoso el nance",
+      "dialect": null
+    },
+    {
+      "example_maya": "Suutzʼ-tak uy-ich aʼ cheʼ-ej, maʼ tak-n-ak",
+      "example_spa": "Todavía está verde la fruta del palo, no ha madurado",
+      "dialect": null
+    }
+  ],
+  "uuid": "a54a47f5-e66d-4f48-afa1-4cf23872e8f0"
+}

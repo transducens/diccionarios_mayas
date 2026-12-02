@@ -1,0 +1,19 @@
+{
+  "entryWord": "jil-pachtik",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "amarrar travesaños (de casa o cerco), cercar",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptap (ap & n1) (199124328) rz PACH (1)",
+  "examples": [
+    {
+      "example_maya": "Komo, t-in-moʼnok=jil=pach-t-aj tulakal u-jaal aʼ bʼej-ej",
+      "example_spa": "Como cerqué un poco toda la orilla del camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "419873fb-85ac-4cd8-aa15-64dd78b302e1"
+}

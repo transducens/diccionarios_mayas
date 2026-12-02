@@ -1,0 +1,19 @@
+{
+  "entryWord": "xiʼ-keʼel",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "con escalofríos",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptadj (Af & A) (a) rz XIʼIL (1) cfr xiʼil-keʼel (a)",
+  "examples": [
+    {
+      "example_maya": "Aʼ winik-ej jach xiʼ=keʼel",
+      "example_spa": "El hombre tiene muchos escalofríos",
+      "dialect": "Itza'/Spanish"
+    }
+  ],
+  "uuid": "3dd6f334-be8f-44d8-a718-c734481152b4"
+}

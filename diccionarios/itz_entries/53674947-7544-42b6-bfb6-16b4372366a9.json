@@ -1,0 +1,29 @@
+{
+  "entryWord": "kital uyool",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ponerse contento",
+  "definitionDialect": "",
+  "additional_text": "frvi (vinco n1) (1992263) (1992284) (197910/2255) rcs KIʼ (1), OOL (1)",
+  "examples": [
+    {
+      "example_maya": "pwes kiʼ-aj-ij inw-ool",
+      "example_spa": "pues me puse contento",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-ten-ej ya mas kiʼ-aj-ij inw-ool",
+      "example_spa": "Yo, ya me puse más contento",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik k-u-kin-s-ik aʼ bʼalum-ej, mentäk-ej k-u-kiʼ-tal inw-ool",
+      "example_spa": "El hombre mata el tigre, por eso me alegra",
+      "dialect": null
+    }
+  ],
+  "uuid": "53674947-7544-42b6-bfb6-16b4372366a9"
+}

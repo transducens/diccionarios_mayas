@@ -1,0 +1,24 @@
+{
+  "entryWord": "nakʼaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "subido, ha subido",
+  "definitionDialect": "Español",
+  "additional_text": "part1 ʼnäkʼaʼan",
+  "examples": [
+    {
+      "example_maya": "Tal-ij nakʼ-aʼan k`in",
+      "example_spa": "Se vino tarde (cuando el sol había subido, ya estaba alto)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Nakʼ-aʼan u-kʼabʼ",
+      "example_spa": "Tiene la mano en alto (19927/1633t)",
+      "dialect": null
+    }
+  ],
+  "uuid": "1401409c-8a71-4f9a-8a02-fa7a7834cbfa"
+}

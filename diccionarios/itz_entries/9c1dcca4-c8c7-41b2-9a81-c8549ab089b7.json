@@ -1,0 +1,34 @@
+{
+  "entryWord": "chiʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "boca, labio, orilla, borde",
+  "definitionDialect": "Spanish",
+  "additional_text": "(la) nla (1991110) (1991213)",
+  "examples": [
+    {
+      "example_maya": "t-u-chiʼ",
+      "example_spa": "a la orilla",
+      "dialect": null
+    },
+    {
+      "example_maya": "u-chiʼ riiyoj",
+      "example_spa": "la orilla del río",
+      "dialect": null
+    },
+    {
+      "example_maya": "i kaʼ in-much-kin-t-ej t-u-chiʼ aʼ noj bʼej-ej",
+      "example_spa": "y que yo se lo amontoné a la orilla de la calle",
+      "dialect": null
+    },
+    {
+      "example_maya": "kaʼ kʼoch-een t-u-chiʼ aʼ kol-ej",
+      "example_spa": "cuando llegué a la orilla de la milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "9c1dcca4-c8c7-41b2-9a81-c8549ab089b7"
+}

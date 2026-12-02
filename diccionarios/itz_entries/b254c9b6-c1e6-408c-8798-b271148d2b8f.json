@@ -1,0 +1,59 @@
+{
+  "entryWord": "jaabʼ (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "año",
+  "definitionDialect": "es",
+  "additional_text": "nla cfr ajkuch-jaabʼ, bʼoon jaabʼ yan tech, ʼox-pʼeel jaabʼ, ʼox-peel jaabil, tiij tulakal jaabʼ, tubʼetaj diiyes jaabʼ, tuchukbʼesaj diiyes jaabʼ, tulakal jaabʼ, waak-jaabʼ, yan dìiyes jaabʼ uchuk, yan jum-pʼeel jaabʼ, yan ten dʼiiyes jaabʼ, yaabʼ ujaabʼ sin ʼaanyoj (1a)",
+  "examples": [
+    {
+      "example_maya": "aʼ jaabʼ tuum-ben",
+      "example_spa": "el año nuevo",
+      "dialect": null
+    },
+    {
+      "example_maya": "aʼ tuum-bʼen jaab-ej",
+      "example_spa": "el año nuevo",
+      "dialect": null
+    },
+    {
+      "example_maya": "aʼ jaabʼ man-ij-ej",
+      "example_spa": "el año pasado",
+      "dialect": null
+    },
+    {
+      "example_maya": "t-aʼ jaabʼ man-ij-ej",
+      "example_spa": "en el año que pasó",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-kaa(j) u-chuk-bʼ-es kaʼ=pʼe jaabʼ",
+      "example_spa": "Va a cumplir dos años",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-bet-aj jum=pʼe jaabʼ",
+      "example_spa": "Hizo un año",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-chuk-b-es-aj ox=pʼe jaabʼ",
+      "example_spa": "Cumplió tres años",
+      "dialect": null
+    },
+    {
+      "example_maya": "Laʼaytiʼ utak taʼ jaabʼjeʼ-laj",
+      "example_spa": "El vendrá este año",
+      "dialect": null
+    },
+    {
+      "example_maya": "aʼ jaabʼk-u-tal-ej",
+      "example_spa": "el año que viene",
+      "dialect": null
+    }
+  ],
+  "uuid": "b254c9b6-c1e6-408c-8798-b271148d2b8f"
+}

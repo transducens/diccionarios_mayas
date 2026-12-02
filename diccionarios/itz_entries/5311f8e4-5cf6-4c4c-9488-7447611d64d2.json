@@ -1,0 +1,19 @@
+{
+  "entryWord": "tux",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "hoyuelo",
+  "definitionDialect": "",
+  "additional_text": "(1a) nla",
+  "examples": [
+    {
+      "example_maya": "u-tux ix-chʼup-ej",
+      "example_spa": "el hoyuelo de la mujer",
+      "dialect": null
+    }
+  ],
+  "uuid": "5311f8e4-5cf6-4c4c-9488-7447611d64d2"
+}

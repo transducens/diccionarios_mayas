@@ -1,0 +1,24 @@
+{
+  "entryWord": "sasil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "transparente, claro",
+  "definitionDialect": "",
+  "additional_text": "adj4a rz SAS- (1) sin chälam",
+  "examples": [
+    {
+      "example_maya": "Miiyaj laʼaytiʼ, maʼ pat-al inw-il-ik maʼloʼ t-u-men maʼ jach sas-il",
+      "example_spa": "Creo que es él, no puedo verlo bien porque no está muy claro",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ winik- o0ʼ jach sas-il u-naʼat-ooʼ-ej, jach uy-ojel-ooʼ bʼix u-kux-tal aʼ bʼaʼal=cheʼ-ooʼ-ej",
+      "example_spa": "Los hombres que tienen ideas muy claras (son muy inteligentes), saben bien como viven los animales",
+      "dialect": null
+    }
+  ],
+  "uuid": "5f227ad9-15ed-4564-84be-d3a363870025"
+}

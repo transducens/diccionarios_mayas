@@ -1,0 +1,34 @@
+{
+  "entryWord": "pʼätik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "dejarlo, abandonarlo",
+  "definitionDialect": "Español",
+  "additional_text": "vtr",
+  "examples": [
+    {
+      "example_maya": "T-u-pʼät-aj t-u-laakʼ kuuch(-il)",
+      "example_spa": "Lo dejó en otro lugar",
+      "dialect": null
+    },
+    {
+      "example_maya": "T-u-pʼät-aj u-man",
+      "example_spa": "Permitió su paso",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaʼax u-kaʼaj in-tech tan-a-pʼät-ik a-tat?",
+      "example_spa": "¿Por qué tu estás dejando a tu padre?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼ tan-u-pʼät-ik-en aʼ seʼen ej",
+      "example_spa": "No me deja el catarro",
+      "dialect": null
+    }
+  ],
+  "uuid": "1bab4b7c-47e0-4dd4-98cf-c793266e0f2e"
+}

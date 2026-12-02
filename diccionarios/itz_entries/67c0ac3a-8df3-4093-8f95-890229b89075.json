@@ -1,0 +1,29 @@
+{
+  "entryWord": "Nweebʼaj (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "El Nuevo San José (la nueva aldea de San José)",
+  "definitionDialect": "general",
+  "additional_text": "np",
+  "examples": [
+    {
+      "example_maya": "aʼ kʼekʼen wal t-aʼ mak-ooʼ t-aʼ Nwee(bʼaj) tak ich in-kol kʼoch-ooʼ ti jan-al-e(j)",
+      "example_spa": "los coches, creo de la gente de La Nueva hasta dentro de mi milpa llegaron a comer (199124356-58)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaay-loʼ t-aʼ Nweebʼaj-ej",
+      "example_spa": "Así es en la nueva (aldea de San José) (199124479)",
+      "dialect": null
+    },
+    {
+      "example_maya": "",
+      "example_spa": "El Nuevo San José está a un kilómetro al nordeste de San José",
+      "dialect": null
+    }
+  ],
+  "uuid": "67c0ac3a-8df3-4093-8f95-890229b89075"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "teek (la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "mata, mata alta",
+  "definitionDialect": "Español",
+  "additional_text": "nla (19932/326) cfr pok-cheʼ",
+  "examples": [
+    {
+      "example_maya": "U-teek aʼ pʼak-ej jach yutzil",
+      "example_spa": "La mata de tomate está bonita",
+      "dialect": null
+    },
+    {
+      "example_maya": "U-teek u-pʼak-00ʼ aj-Josej-ej, laj kim-ij",
+      "example_spa": "Las matas, plantas de tomate de José se murieron",
+      "dialect": null
+    }
+  ],
+  "uuid": "3624a797-9711-4c06-aa9d-f0b8c66224f8"
+}

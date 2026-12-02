@@ -1,0 +1,29 @@
+{
+  "entryWord": "poʼpootzʼkij",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "aguado, resbaloso",
+  "definitionDialect": "es",
+  "additional_text": "adj2 ʼpart4; poʼ-pootzʼ-kij > popotzʼkij (op) rz POOTZʼ (2) var poʼpotzʼkij, cfr pootzʼ (2a); jantik bʼaʼax poʼpotzʼkij",
+  "examples": [
+    {
+      "example_maya": "aʼ jaʼas-ej poʼ-po(o)tzʼ-kij-ej",
+      "example_spa": "el plátano suave",
+      "dialect": null
+    },
+    {
+      "example_maya": "aj-poʼ-po(o)tzʼ-kij jaʼas-ej",
+      "example_spa": "plátano suave",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aj-poʼ-po(o)tzʼ-kij=ʼok winik",
+      "example_spa": "Hombre con pie aguado (flojos o con pus)",
+      "dialect": null
+    }
+  ],
+  "uuid": "14007590-677d-45d5-899f-f78a0c552a59"
+}

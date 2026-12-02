@@ -1,0 +1,24 @@
+{
+  "entryWord": "bʼekan (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "arroyo, río, encaño, zanjón",
+  "definitionDialect": "",
+  "additional_text": "nla cfr susil bʼekan",
+  "examples": [
+    {
+      "example_maya": "Yan yaab jaʼ t-aʼ bʼekan-ej",
+      "example_spa": "Tiene mucha agua el río",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ bʼekan-ej tikin",
+      "example_spa": "El río está seco",
+      "dialect": null
+    }
+  ],
+  "uuid": "4c0e749a-a9cb-4c48-8eb2-6f11297b468e"
+}

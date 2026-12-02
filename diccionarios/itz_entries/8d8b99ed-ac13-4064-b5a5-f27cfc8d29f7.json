@@ -1,0 +1,24 @@
+{
+  "entryWord": "-paay-chem",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "canoada, carga de una canoa",
+  "definitionDialect": "",
+  "additional_text": "cptcln (cln & n1) rz PAAY (3)",
+  "examples": [
+    {
+      "example_maya": "jum=paay=chem",
+      "example_spa": "una canoada",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tal-es ten jum=paay=chem siʼ",
+      "example_spa": "Tráeme una canoada de leña",
+      "dialect": null
+    }
+  ],
+  "uuid": "8d8b99ed-ac13-4064-b5a5-f27cfc8d29f7"
+}

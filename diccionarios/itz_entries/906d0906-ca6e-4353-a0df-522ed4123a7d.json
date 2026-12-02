@@ -1,0 +1,19 @@
+{
+  "entryWord": "kaʼ-tiʼ -ej",
+  "entryWordDialect": "Itzaʼ",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cuando (completivo intransitivo)",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptadv (adv & prt) rcs KAʼ (3), TIʼ (2) cfr -eʼ (1), -ej (2a); akaʼ-eʼ, aka-ti-ej",
+  "examples": [
+    {
+      "example_maya": "Kaʼ=ti tal-een-ej, tal-een käs koj-aʼan-en",
+      "example_spa": "Cuando vine, vine algo enfermo Generalmente ocurre con el sufijo -ej (2a) frase-final",
+      "dialect": null
+    }
+  ],
+  "uuid": "906d0906-ca6e-4353-a0df-522ed4123a7d"
+}

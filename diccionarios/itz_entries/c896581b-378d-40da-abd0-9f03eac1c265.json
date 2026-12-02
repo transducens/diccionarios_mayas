@@ -1,0 +1,19 @@
+{
+  "entryWord": "potkʼaJal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "deshondarse (de agujeros)",
+  "definitionDialect": "es",
+  "additional_text": "vi (celer) cfr potol",
+  "examples": [
+    {
+      "example_maya": "Pot-kʼ-aj-ij aʼ kum-ej",
+      "example_spa": "Deshondó la olla",
+      "dialect": null
+    }
+  ],
+  "uuid": "c896581b-378d-40da-abd0-9f03eac1c265"
+}

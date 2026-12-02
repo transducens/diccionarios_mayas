@@ -1,0 +1,29 @@
+{
+  "entryWord": "naach (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "lejano, lejos",
+  "definitionDialect": "es",
+  "additional_text": "adj, adv cfr nanaach; naach-naach",
+  "examples": [
+    {
+      "example_maya": "Bʼin-ooʼ naach waʼyeʼ ti jum=pʼe paay u-kʼabʼaʼ Jobʼon=pich",
+      "example_spa": "Fueron lejos de aquí a una playa que se llama Jobompiche (1991136-8)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ kol naach ti kaj-ej, yan u-bʼet-ik mak u-naj-il",
+      "example_spa": "La milpa que está lejos del pueblo, uno tiene que hacerle su casa (199120138-40)",
+      "dialect": null
+    },
+    {
+      "example_maya": "i komo naach yan mak tiʼij tuʼux yan kaj tuʼux yan doktor",
+      "example_spa": "y como está uno lejos de donde hay pueblo, donde hay doctor (199122234-36)",
+      "dialect": null
+    }
+  ],
+  "uuid": "f1c41e25-9e2b-492e-8b15-e0968a80c218"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "chʼeej (1b)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cuñar, meter cuña, picotear (con pico, machete)",
+  "definitionDialect": "",
+  "additional_text": "vact cfr ajchʼeej, ixchʼeej",
+  "examples": [
+    {
+      "example_maya": "tan-in-chʼeej",
+      "example_spa": "estoy metiendo cuña",
+      "dialect": null
+    },
+    {
+      "example_maya": "tan-u-chʼeej",
+      "example_spa": "está picoteando",
+      "dialect": null
+    }
+  ],
+  "uuid": "3ea9d5c1-72cb-4cb2-ae18-a22407f86268"
+}

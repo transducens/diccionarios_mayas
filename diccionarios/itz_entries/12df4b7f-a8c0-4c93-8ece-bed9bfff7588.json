@@ -1,0 +1,19 @@
+{
+  "entryWord": "ajpiikʼ-xaʼan",
+  "entryWordDialect": "itza",
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "destrabador de guano",
+  "definitionDialect": "es",
+  "additional_text": "cptnag (nag & n1) cfr piikʼ (1b)",
+  "examples": [
+    {
+      "example_maya": "Aʼ ikʼ-ej aj-piikʼ=xaʼan",
+      "example_spa": "El viento es destrabador de guano",
+      "dialect": "itza"
+    }
+  ],
+  "uuid": "12df4b7f-a8c0-4c93-8ece-bed9bfff7588"
+}

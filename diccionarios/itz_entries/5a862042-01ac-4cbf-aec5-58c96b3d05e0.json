@@ -1,0 +1,19 @@
+{
+  "entryWord": "lebʼel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cantearse, ladearse",
+  "definitionDialect": "es",
+  "additional_text": "vi cfr lebʼkʼaJal",
+  "examples": [
+    {
+      "example_maya": "Tan-u-lebʼ-el aʼ kum-ej",
+      "example_spa": "Está ladeándose la olla",
+      "dialect": null
+    }
+  ],
+  "uuid": "5a862042-01ac-4cbf-aec5-58c96b3d05e0"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "yiʼij (1a)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "espiga, flor de milpa",
+  "definitionDialect": "",
+  "additional_text": "nla (19912494)",
+  "examples": [
+    {
+      "example_maya": "U-ʼal-il u-yiʼij k-u-bʼet-ik u-ʼal-tal",
+      "example_spa": "El peso de la espiga lo hace pesar",
+      "dialect": null
+    }
+  ],
+  "uuid": "cd6e90c2-f638-4004-8290-7ebd58c4311b"
+}

@@ -1,0 +1,49 @@
+{
+  "entryWord": "etel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "con",
+  "definitionDialect": "",
+  "additional_text": "prep, nr (prep-NOM) (19911365-67) (1991182-3) (19807/961) rz ET (1) var ete cfr äknal, et (1a), tikiwetel, tinwetel, tawetel, tuyetel, uknal, yetel; bʼaʼax etel, bʼaʼax yetel, bʼutʼbʼil lukʼ etel suʼuk, choʼik etel nokʼ, chʼejtik etel ukoj, etel ʼakʼäʼ ff, jantik maʼ etel waj, jatzʼ etel unej, kabʼejij etel akʼäʼ, ket etel, ket tuyetel, kum etel umachil, maax etel, tul etel graaanoj, yan etel",
+  "examples": [
+    {
+      "example_maya": "Aj-Peedroj jach k-u-bʼi-s-ik u-bʼaj et-el aj-Jwan",
+      "example_spa": "Pedro tiene mucha amistad con Juan",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ bʼej-ej tul et-el sus",
+      "example_spa": "El camino está lleno de arena",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tak-u-bʼateʼ-il et-el mak",
+      "example_spa": "Quiere pelear con uno",
+      "dialect": null
+    },
+    {
+      "example_maya": "t-uy-etel",
+      "example_spa": "con él",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ bʼaʼal=cheʼ-ej tulakal uy-ich maʼ chik-aʼan et-el u-tzoʼotz-el",
+      "example_spa": "El animal, toda su cara no se veía con su pelo",
+      "dialect": null
+    },
+    {
+      "example_maya": "ki-tzʼik ki-bʼaj, ti tzik-bʼal et-el im-bʼal-ooʼ",
+      "example_spa": "nos poníamos a placticar con mis cuñados",
+      "dialect": null
+    },
+    {
+      "example_maya": "In-tech y-et-el l(aʼ)aytiʼ k-a-bʼel-eʼex a-kim-es ten aʼ wakax-ej",
+      "example_spa": "Tú con él, van a matarme la vaca",
+      "dialect": null
+    }
+  ],
+  "uuid": "23b10c8c-359b-4aad-82bc-668b438d952f"
+}

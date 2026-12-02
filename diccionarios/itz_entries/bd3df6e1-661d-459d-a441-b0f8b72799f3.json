@@ -1,0 +1,24 @@
+{
+  "entryWord": "tʼaʼ (la)",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "frente, frente de la cara",
+  "definitionDialect": "Spanish",
+  "additional_text": "nla (19921110-11) (19927/2348)",
+  "examples": [
+    {
+      "example_maya": "T-u-pʼaʼ-aj u-tʼaʼ aʼ winik tuʼux t-u-tzʼop-aj u-yej u-koj-ej",
+      "example_spa": "Le abrió la frente del hombre donde le hundió el filo de su diente (colmillos)",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ paal-ej u-kʼäx-m-aj u-xetʼ-el nokʼ t-u-bʼaakʼ u-tʼaʼ",
+      "example_spa": "El niño tiene amarrado un pedazo de tela alrededor de su frente",
+      "dialect": null
+    }
+  ],
+  "uuid": "bd3df6e1-661d-459d-a441-b0f8b72799f3"
+}

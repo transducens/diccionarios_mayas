@@ -1,0 +1,19 @@
+{
+  "entryWord": "jäwän-kaʼil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "plaza, patio",
+  "definitionDialect": "Spanish",
+  "additional_text": "cptn3d (adj & n1) rz KABʼ (2) cfr kaʼ (4) sin jon-kaʼil",
+  "examples": [
+    {
+      "example_maya": "Sat-een kaʼ jokʼ-een t-u-chiʼ jun=pʼe jäwän=kaʼ-il",
+      "example_spa": "Me perdí y salí a la orilla de una gran plaza",
+      "dialect": null
+    }
+  ],
+  "uuid": "6f90512f-1fa6-40e2-a0f5-c44abd69b10b"
+}

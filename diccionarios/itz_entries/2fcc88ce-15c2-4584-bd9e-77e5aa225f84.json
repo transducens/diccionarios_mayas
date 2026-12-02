@@ -1,0 +1,19 @@
+{
+  "entryWord": "pʼaʼaʼan uchiʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "estar con la boca abierta",
+  "definitionDialect": "Spanish",
+  "additional_text": "frest (part1 n1) rcs PʼAʼ (1), CHIʼ (1)",
+  "examples": [
+    {
+      "example_maya": "Aʼ paal-ej paʼ-aʼan u-chiʼ",
+      "example_spa": "El niño está guanaqueando",
+      "dialect": null
+    }
+  ],
+  "uuid": "2fcc88ce-15c2-4584-bd9e-77e5aa225f84"
+}

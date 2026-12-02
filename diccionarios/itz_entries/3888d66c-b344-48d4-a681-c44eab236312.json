@@ -1,0 +1,24 @@
+{
+  "entryWord": "päktal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "reclinarse, inclinarse sobre un objeto",
+  "definitionDialect": "",
+  "additional_text": "vp",
+  "examples": [
+    {
+      "example_maya": "Tan-u-päk-tal y-okʼ u-kʼabʼ",
+      "example_spa": "Está reclinándose sobre los brazos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Päk l-aj-ij y-okʼ meesaj",
+      "example_spa": "Se reclinó sobre una mesa",
+      "dialect": null
+    }
+  ],
+  "uuid": "3888d66c-b344-48d4-a681-c44eab236312"
+}

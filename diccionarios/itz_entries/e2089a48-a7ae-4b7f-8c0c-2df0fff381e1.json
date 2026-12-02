@@ -1,0 +1,24 @@
+{
+  "entryWord": "tʼoxik",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "compartirlo, dividirlo",
+  "definitionDialect": "es",
+  "additional_text": "vtr 19805/2942 ʼvi",
+  "examples": [
+    {
+      "example_maya": "Koʼox ki-jokʼ-es kiw-il-aʼ bʼoon yan i ki-tʼox-ik ich-i(l) toʼon-eʼex",
+      "example_spa": "Vamos a sacarlos a ver cuantos hay y lo compartimos entre nosotros",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ich in-käl-aʼan-il t-in-tʼox-aj ta=kʼin i jeʼ-laʼ aʼ winik t-u-chʼaʼ-aj ten u-chuk-aʼan",
+      "example_spa": "Entre mi borrachera repartí dinero y aquí está el hombre que me cogió el resto (o lo que quedaba)",
+      "dialect": null
+    }
+  ],
+  "uuid": "e2089a48-a7ae-4b7f-8c0c-2df0fff381e1"
+}

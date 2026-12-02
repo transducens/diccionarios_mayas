@@ -1,0 +1,24 @@
+{
+  "entryWord": "kunlajaʼan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "ha quedado",
+  "definitionDialect": "general",
+  "additional_text": "partlb (19807/1731c) (19807/1731h)",
+  "examples": [
+    {
+      "example_maya": "kun-l-aj-aʼan-en",
+      "example_spa": "me he estado quedando",
+      "dialect": null
+    },
+    {
+      "example_maya": "kun-l-aʼan-en",
+      "example_spa": "me he quedado, estoy",
+      "dialect": null
+    }
+  ],
+  "uuid": "3dcfd424-37ae-4c86-81db-1d2a8511baf3"
+}
