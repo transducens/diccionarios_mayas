@@ -26,11 +26,11 @@ directionSelect.addEventListener('change', () => {
  * - Strips diacritical accents and parenthetical notes
  */
 function normalizeText(text) {
-    if (!text) return '';
+    if (typeof text !== 'string') return '';
     return text
         .toLowerCase()
         .trim()
-        .replace(/['’‘`´]/g, '\u02bc') // Convert apostrophe variants to U+02BC (ʼ)
+        .replace(/['’‘`´]/g, '\u02bc')
         .normalize('NFD')
         .replace(/[\u0300-\u036f]/g, '')
         .replace(/\s*\(.*?\)\s*/g, '');
