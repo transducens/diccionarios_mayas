@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kochʼiʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Masticar",
+  "definitionDialect": "",
+  "additional_text": "VT Akochʼi, kochʼin PP Kochʼimal Masticado VT Kochʼ",
+  "examples": [
+    {
+      "example_maya": "¿Kam nikochʼi u xaakeʼ?",
+      "example_spa": "¿Qué mastica el niño?",
+      "dialect": null
+    }
+  ],
+  "uuid": "c2b4536b-ee9b-4f92-808a-6eb1c20484e3"
+}

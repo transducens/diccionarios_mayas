@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzuu",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tecomate Tol, jícara para guardar tortilla",
+  "definitionDialect": "spa",
+  "additional_text": "SInv Atzuu, tzuuaj",
+  "examples": [
+    {
+      "example_maya": "Nimal chit tzuu jaqʼ unkoʼm",
+      "example_spa": "Hay muchos tecomates en mi milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "407d88cb-5fc9-45c6-8784-d8d081203c0e"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "Bʼaʼn",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Bueno, bien, mejor",
+  "definitionDialect": "",
+  "additional_text": "Adj Bʼaʼnil Adj Bʼaʼn",
+  "examples": [
+    {
+      "example_maya": "Bʼaʼn naj Luʼ tiʼ aqʼon",
+      "example_spa": "Pedro es bueno para trabajar",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼaʼn kuxheʼ",
+      "example_spa": "Está bien",
+      "dialect": null
+    }
+  ],
+  "uuid": "a7f46519-fa4e-4c57-9d0f-583889c1fba7"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chʼav",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ratón",
+  "definitionDialect": "",
+  "additional_text": "SInv Achʼav, chʼavaj Sinón Tzuy s Chʼav",
+  "examples": [
+    {
+      "example_maya": "Kat itxiy u vixh maʼl ichʼav",
+      "example_spa": "El gato cazó un ratón",
+      "dialect": null
+    }
+  ],
+  "uuid": "9a752625-55af-4a58-bda9-9689906a6c12"
+}

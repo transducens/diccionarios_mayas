@@ -1,0 +1,19 @@
+{
+  "entryWord": "Eqʼoʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Llevar",
+  "definitionDialect": "",
+  "additional_text": "VT Aveqʼo eqʼon Var Iqʼoʼm VT Eqʼo",
+  "examples": [
+    {
+      "example_maya": "Kat teqʼo unqʼa xaak iliivro tu iscueela",
+      "example_spa": "Los niños llevaron sus libros a la escuela",
+      "dialect": null
+    }
+  ],
+  "uuid": "dc7a7df2-0563-4b77-ad2b-83c045e20175"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txʼokan kʼuach",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Planta medicinal",
+  "definitionDialect": "",
+  "additional_text": "SCL",
+  "examples": [
+    {
+      "example_maya": "Txʼokan kʼoach kuxh labʼ at jaqʼ unkoʼm",
+      "example_spa": "Entre la milpa sólo existe ese monte alto",
+      "dialect": null
+    }
+  ],
+  "uuid": "3de63339-11e2-45ea-acda-88533b56b7a3"
+}

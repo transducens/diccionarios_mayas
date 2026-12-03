@@ -1,0 +1,19 @@
+{
+  "entryWord": "Petx",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estante, tapesco dónde cortar trozos",
+  "definitionDialect": "",
+  "additional_text": "SInv Apetx, petxaj S Petx",
+  "examples": [
+    {
+      "example_maya": "Kam kuxh ni tok tu petx",
+      "example_spa": "Cualquier cosa se puede hechar en el estante",
+      "dialect": null
+    }
+  ],
+  "uuid": "838b391d-6594-4c29-b141-c82f682ba66c"
+}

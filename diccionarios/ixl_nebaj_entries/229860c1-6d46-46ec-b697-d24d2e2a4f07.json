@@ -1,0 +1,19 @@
+{
+  "entryWord": "Abʼen",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Encomienda",
+  "definitionDialect": "",
+  "additional_text": "SInv Aabʼen, abʼenaj var Abʼeen s Abʼen",
+  "examples": [
+    {
+      "example_maya": "Eqʼomal maʼl tabʼen ak unpap svaʼn",
+      "example_spa": "Yo traigo una encomienda para mi tío",
+      "dialect": null
+    }
+  ],
+  "uuid": "229860c1-6d46-46ec-b697-d24d2e2a4f07"
+}

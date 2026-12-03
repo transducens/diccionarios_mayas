@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chusulibʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Aprendiz, estudiante",
+  "definitionDialect": "",
+  "additional_text": "SInv Achusulibʼ VT Chus SRel Ibʼ",
+  "examples": [
+    {
+      "example_maya": "Maʼt unqʼa chusulibʼ tu kaampo",
+      "example_spa": "Los estudiantes se fueron al campo",
+      "dialect": null
+    }
+  ],
+  "uuid": "79cbc850-b0a0-48ab-a1a8-fb4b69d9c402"
+}

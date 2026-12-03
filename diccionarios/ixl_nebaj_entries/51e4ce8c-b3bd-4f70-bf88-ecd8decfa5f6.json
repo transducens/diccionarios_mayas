@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qaleen",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mañana",
+  "definitionDialect": "",
+  "additional_text": "AdvT Adv Qal",
+  "examples": [
+    {
+      "example_maya": "Qaleen laʼ bʼen oʼ, Maʼl",
+      "example_spa": "Mañana nos vamos María",
+      "dialect": null
+    }
+  ],
+  "uuid": "51e4ce8c-b3bd-4f70-bf88-ecd8decfa5f6"
+}

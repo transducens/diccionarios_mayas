@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tʼonleʼl",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar solo",
+  "definitionDialect": "",
+  "additional_text": "P P Tʼon",
+  "examples": [
+    {
+      "example_maya": "Tʼonleʼl kuxh in tu kabʼal yeʼl ak untxutx ati",
+      "example_spa": "Estoy sola en casa, no está mi mamá",
+      "dialect": null
+    }
+  ],
+  "uuid": "fa55f08d-2ef1-49fb-9912-74af087fbe6a"
+}

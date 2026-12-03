@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzatmichil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Reventarse",
+  "definitionDialect": "",
+  "additional_text": "vI Tzatmi",
+  "examples": [
+    {
+      "example_maya": "Tzatmichil bʼantaʼn u taqʼil xamaleʼ",
+      "example_spa": "El alambre eléctrico está reventado",
+      "dialect": null
+    }
+  ],
+  "uuid": "9db2088a-1f28-4747-8731-6e4f0db550f6"
+}

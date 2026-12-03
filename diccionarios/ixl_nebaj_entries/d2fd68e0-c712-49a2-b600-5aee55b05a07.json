@@ -1,0 +1,19 @@
+{
+  "entryWord": "Meresteel",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Principal, necesario, ria",
+  "definitionDialect": "",
+  "additional_text": "Adj Meresteel Menester",
+  "examples": [
+    {
+      "example_maya": "Maʼ meresteel chit bʼenaxh tu abʼey",
+      "example_spa": "Es necesario que usted vaya a su viaje?",
+      "dialect": null
+    }
+  ],
+  "uuid": "d2fd68e0-c712-49a2-b600-5aee55b05a07"
+}

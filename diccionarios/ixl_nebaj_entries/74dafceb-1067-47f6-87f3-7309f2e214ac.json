@@ -1,0 +1,19 @@
+{
+  "entryWord": "Paʼx",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pedazos de objetos quebrados, rajadura del talón o de la mano",
+  "definitionDialect": "",
+  "additional_text": "SAS Ipaʼxil, paʼxaj",
+  "examples": [
+    {
+      "example_maya": "Nimal ipaʼxil xhiʼl kat vil tu kʼayibʼal",
+      "example_spa": "En el mercado vi muchos pedazos de olla",
+      "dialect": null
+    }
+  ],
+  "uuid": "74dafceb-1067-47f6-87f3-7309f2e214ac"
+}

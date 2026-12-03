@@ -1,0 +1,19 @@
+{
+  "entryWord": "Meerkulis",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Miércoles",
+  "definitionDialect": "",
+  "additional_text": "N Meerkulis Miércoles",
+  "examples": [
+    {
+      "example_maya": "Tulen meerkulis la bʼen in tu tenam",
+      "example_spa": "Hasta el miércoles me voy al pueblo",
+      "dialect": null
+    }
+  ],
+  "uuid": "632c521c-3405-43f1-914b-0354f80ec1b1"
+}

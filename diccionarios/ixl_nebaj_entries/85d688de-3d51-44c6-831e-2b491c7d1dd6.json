@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼaj qʼuʼtzum",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tipo de grama",
+  "definitionDialect": "",
+  "additional_text": "s Abʼaj qʼuʼtzum s Bʼaj s Qʼuʼtzum",
+  "examples": [
+    {
+      "example_maya": "Ni techbʼu kaay u bʼaj qʼuʼtzum",
+      "example_spa": "El caballo come de este tipo de grama",
+      "dialect": null
+    }
+  ],
+  "uuid": "85d688de-3d51-44c6-831e-2b491c7d1dd6"
+}

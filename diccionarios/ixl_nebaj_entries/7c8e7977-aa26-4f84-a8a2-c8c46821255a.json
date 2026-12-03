@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tok",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Esta partícula aspecto inceptivo; indica que la acción del verbo está por principiar",
+  "definitionDialect": "",
+  "additional_text": "PartTA Var Tuk",
+  "examples": [
+    {
+      "example_maya": "Tok vukʼa aʼ",
+      "example_spa": "Voy a tomar el agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "7c8e7977-aa26-4f84-a8a2-c8c46821255a"
+}

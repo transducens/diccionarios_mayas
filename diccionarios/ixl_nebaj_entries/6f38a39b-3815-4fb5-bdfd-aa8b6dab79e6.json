@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txubʼuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tomar un trago",
+  "definitionDialect": "",
+  "additional_text": "VT Atxubʼa, txubʼun SAgen Txubʼunaal Persona que bebe un trago VT Txubʼuʼyuʼm Beber muchas veces",
+  "examples": [
+    {
+      "example_maya": "Kam itxaʼk u kapeej kat atxubʼa?",
+      "example_spa": "Por qué bebiste un trago de ese café?",
+      "dialect": null
+    }
+  ],
+  "uuid": "6f38a39b-3815-4fb5-bdfd-aa8b6dab79e6"
+}

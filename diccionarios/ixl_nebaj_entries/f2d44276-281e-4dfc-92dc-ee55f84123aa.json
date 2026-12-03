@@ -1,0 +1,19 @@
+{
+  "entryWord": "Laavuxh",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Clavos, milpa de 2 centímetros de altura",
+  "definitionDialect": "",
+  "additional_text": "SInv Alaavuxh, laavuxhaj Clavo",
+  "examples": [
+    {
+      "example_maya": "Iloqʼ ak unpap laavuxh eʼte",
+      "example_spa": "Ayer mi tío compró clavos",
+      "dialect": null
+    }
+  ],
+  "uuid": "f2d44276-281e-4dfc-92dc-ee55f84123aa"
+}

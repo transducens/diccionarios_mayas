@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzankʼichil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Agrietarse, rajarse",
+  "definitionDialect": "spa",
+  "additional_text": "VI",
+  "examples": [
+    {
+      "example_maya": "Tzankʼichil chit ni bʼan u aqʼaneʼ taʼn qʼii",
+      "example_spa": "Se está rajando mucho la tabla por el sol",
+      "dialect": null
+    }
+  ],
+  "uuid": "e6badfcf-ef52-4c0d-9850-8b5743c6da1d"
+}

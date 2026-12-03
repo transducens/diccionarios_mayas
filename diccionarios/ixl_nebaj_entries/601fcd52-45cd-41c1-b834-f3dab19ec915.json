@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vaj laval",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Dieciséis",
+  "definitionDialect": "",
+  "additional_text": "NúmCard",
+  "examples": [
+    {
+      "example_maya": "Vajlaval ketzaal ijaʼmil u chichameʼ",
+      "example_spa": "Dieciséis quetzales cuesta el cerdo",
+      "dialect": null
+    }
+  ],
+  "uuid": "601fcd52-45cd-41c1-b834-f3dab19ec915"
+}

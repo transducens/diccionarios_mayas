@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aja",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Avispa negra",
+  "definitionDialect": "",
+  "additional_text": "SInv s aja",
+  "examples": [
+    {
+      "example_maya": "Eʼt ipoqʼ naj Teʼk maʼl u aja",
+      "example_spa": "Ayer Diego sacó la miel de una colmena de avispas negras",
+      "dialect": null
+    }
+  ],
+  "uuid": "41de82b4-388e-42f3-84a8-4c0deeb7a159"
+}

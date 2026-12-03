@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vaaxajil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ocho por ocho",
+  "definitionDialect": "",
+  "additional_text": "NúmDist",
+  "examples": [
+    {
+      "example_maya": "Vaaxajil sentaavo junun txʼimay",
+      "example_spa": "A ocho centavos cada guisquil",
+      "dialect": null
+    }
+  ],
+  "uuid": "e95b1e4a-a99f-41bf-987b-f5962fc7973d"
+}

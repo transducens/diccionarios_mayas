@@ -1,0 +1,24 @@
+{
+  "entryWord": "Vokel",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Arbol ramado",
+  "definitionDialect": "",
+  "additional_text": "Adj",
+  "examples": [
+    {
+      "example_maya": "Vokel iqʼabʼ u tal tzeʼ",
+      "example_spa": "Tan grandes las ramas de ese arbolito",
+      "dialect": null
+    },
+    {
+      "example_maya": "Vokel chit maʼl u tal unchʼisis",
+      "example_spa": "Es muy bonito mi ciprés",
+      "dialect": null
+    }
+  ],
+  "uuid": "5092e476-19a8-4212-b0bc-7ce4a2786da4"
+}

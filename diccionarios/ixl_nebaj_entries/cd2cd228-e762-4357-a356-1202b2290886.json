@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vin",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ciguanaba",
+  "definitionDialect": "",
+  "additional_text": "SNP",
+  "examples": [
+    {
+      "example_maya": "Ech unbʼaneʼ tu piinka, tan atik vin as niket ixoʼvisa oʼ tukʼ naj meʼk",
+      "example_spa": "Así me paso en la costa, había ciguanaba que nos espantaba con Miguel",
+      "dialect": null
+    }
+  ],
+  "uuid": "cd2cd228-e762-4357-a356-1202b2290886"
+}

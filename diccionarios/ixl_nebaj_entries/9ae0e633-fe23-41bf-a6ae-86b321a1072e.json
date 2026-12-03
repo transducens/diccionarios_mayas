@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ich",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Chile",
+  "definitionDialect": "",
+  "additional_text": "SInv Avich, ichaj, s Ich",
+  "examples": [
+    {
+      "example_maya": "Chaʼxnal chit u ich",
+      "example_spa": "El chile está muy verde",
+      "dialect": null
+    }
+  ],
+  "uuid": "9ae0e633-fe23-41bf-a6ae-86b321a1072e"
+}

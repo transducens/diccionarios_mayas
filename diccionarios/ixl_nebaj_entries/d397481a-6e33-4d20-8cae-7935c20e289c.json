@@ -1,0 +1,19 @@
+{
+  "entryWord": "Paan",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pan",
+  "definitionDialect": "",
+  "additional_text": "SInv Apaan, paanaj",
+  "examples": [
+    {
+      "example_maya": "Aqʼ lavoj sentaavo unpaan",
+      "example_spa": "Dame unos diez centavos de pan",
+      "dialect": null
+    }
+  ],
+  "uuid": "d397481a-6e33-4d20-8cae-7935c20e289c"
+}

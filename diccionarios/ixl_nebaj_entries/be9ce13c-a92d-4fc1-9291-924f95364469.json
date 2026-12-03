@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chacharoon",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Chicharrón",
+  "definitionDialect": "",
+  "additional_text": "SInv Achacharoon s Chachaoron Chicharrón (español)",
+  "examples": [
+    {
+      "example_maya": "Taama chit u xaakeʼ techbʼut chacharoon",
+      "example_spa": "Al niño le gusta comer chicharrón",
+      "dialect": null
+    }
+  ],
+  "uuid": "be9ce13c-a92d-4fc1-9291-924f95364469"
+}

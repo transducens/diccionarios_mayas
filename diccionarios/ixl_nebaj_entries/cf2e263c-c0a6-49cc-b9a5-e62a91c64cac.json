@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xevanbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cavidad nasal, esófago",
+  "definitionDialect": "",
+  "additional_text": "SInv Axevanbʼal",
+  "examples": [
+    {
+      "example_maya": "Kat jiqʼbʼin as kat jupax unxevambʼal",
+      "example_spa": "Yo me ahogué y se me tapó la cavidad nasal",
+      "dialect": null
+    }
+  ],
+  "uuid": "cf2e263c-c0a6-49cc-b9a5-e62a91c64cac"
+}

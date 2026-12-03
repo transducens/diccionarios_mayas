@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txʼoj",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Deuda, fiado",
+  "definitionDialect": "",
+  "additional_text": "SInv Atxʼoj, txʼojaj",
+  "examples": [
+    {
+      "example_maya": "Txʼoj kuxh u ixbʼuʼjeʼ laʼ unbʼan see",
+      "example_spa": "Me das fiado el rebozo",
+      "dialect": null
+    }
+  ],
+  "uuid": "d0f4594a-6047-43ac-be81-3e693f2345aa"
+}

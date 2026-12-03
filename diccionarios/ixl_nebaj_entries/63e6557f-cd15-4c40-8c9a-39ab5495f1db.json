@@ -1,0 +1,19 @@
+{
+  "entryWord": "Taqʼ xamal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Llama del fuego, lengua del fuego",
+  "definitionDialect": "",
+  "additional_text": "SdS Taqʼ axamal S Aqʼ S Xamal",
+  "examples": [
+    {
+      "example_maya": "Vaʼl ijeʼ taqʼ xamal taʼn kaas",
+      "example_spa": "Cómo sube la llama del fuego por el gas",
+      "dialect": null
+    }
+  ],
+  "uuid": "63e6557f-cd15-4c40-8c9a-39ab5495f1db"
+}

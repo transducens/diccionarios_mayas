@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vinaj kaal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Veinticuatro",
+  "definitionDialect": "",
+  "additional_text": "NúmCard",
+  "examples": [
+    {
+      "example_maya": "Vinaj kaal kʼaʼj ikoʼm naj atkuʼ staʼn",
+      "example_spa": "El tiene cultivadas 24 cuerdas de milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "307c1529-a2f1-4a57-a088-48b89258ed75"
+}

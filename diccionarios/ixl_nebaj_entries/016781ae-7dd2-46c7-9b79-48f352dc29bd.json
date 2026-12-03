@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzumbʼaʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Casamiento",
+  "definitionDialect": "",
+  "additional_text": "VT Atzumbʼaʼ, tzumbʼaʼn",
+  "examples": [
+    {
+      "example_maya": "Jatvoʼj asojsa tul abʼanat u tzumbʼaʼ",
+      "example_spa": "Cuánto gasto, cuando fue el casamiento",
+      "dialect": null
+    }
+  ],
+  "uuid": "016781ae-7dd2-46c7-9b79-48f352dc29bd"
+}

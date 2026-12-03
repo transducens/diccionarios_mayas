@@ -1,0 +1,19 @@
+{
+  "entryWord": "Okebʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Entrada",
+  "definitionDialect": "",
+  "additional_text": "SInv Ookebʼal, okebʼalaj Vi Ok",
+  "examples": [
+    {
+      "example_maya": "Ma anchiteʼ ve ookebʼal uvaaʼ",
+      "example_spa": "Es cierto que ésta es tu entrada",
+      "dialect": null
+    }
+  ],
+  "uuid": "edc43198-6b88-45a0-91c4-bca2d2ce92de"
+}

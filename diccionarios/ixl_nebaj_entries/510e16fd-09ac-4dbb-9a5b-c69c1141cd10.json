@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzutuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Reventarlo",
+  "definitionDialect": "spa",
+  "additional_text": "VT Atzuta, tzutun EN Tzutul Una reventada",
+  "examples": [
+    {
+      "example_maya": "Kat utzut chanaj u ijvil",
+      "example_spa": "Ellos cortan el lazo",
+      "dialect": null
+    }
+  ],
+  "uuid": "510e16fd-09ac-4dbb-9a5b-c69c1141cd10"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Nutxʼuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cortar con machete o con hoja de afeitar cosa suave",
+  "definitionDialect": "",
+  "additional_text": "VT Anutxʼa, nutxʼun SInv Nutxʼbʼal Instrumento para cortar VT Nutxʼ",
+  "examples": [
+    {
+      "example_maya": "Kat unnutxʼ unqʼabʼ taʼn xhileet",
+      "example_spa": "Me corté la mano con la hoja de efeitar",
+      "dialect": null
+    }
+  ],
+  "uuid": "84810e84-2b6a-4b8a-a941-b188cbabb41a"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lexhkin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Dícese de los objetos muy extensos o planos, como platos, canastos, etc",
+  "definitionDialect": "es",
+  "additional_text": "SInv P Lexh",
+  "examples": [
+    {
+      "example_maya": "Il u lexhkin pulaato at tu xuʼk",
+      "example_spa": "El plato plano está en el canasto",
+      "dialect": null
+    }
+  ],
+  "uuid": "4c0a4688-b1a8-497a-9de3-f7f3d05735da"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼano vatz",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sustituir",
+  "definitionDialect": "",
+  "additional_text": "vts vt Bʼan s Vatz",
+  "examples": [
+    {
+      "example_maya": "Qʼejal laʼ ibʼan naj Laʼp unvatz tu aqʼon",
+      "example_spa": "Rafael me sustituirá en el trabajo mañana",
+      "dialect": null
+    }
+  ],
+  "uuid": "4b797d2a-abd3-428a-8f54-86b69aa1e537"
+}

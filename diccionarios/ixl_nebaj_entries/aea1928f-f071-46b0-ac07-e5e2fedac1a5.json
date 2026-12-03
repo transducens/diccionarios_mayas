@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kusiʼn",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cocina",
+  "definitionDialect": "",
+  "additional_text": "SInv Akusiʼn, kusiʼnaj Kusiʼn Cocina",
+  "examples": [
+    {
+      "example_maya": "At ak untxutx tu kusiʼn",
+      "example_spa": "Mi mamá está en la cocina",
+      "dialect": null
+    }
+  ],
+  "uuid": "aea1928f-f071-46b0-ac07-e5e2fedac1a5"
+}

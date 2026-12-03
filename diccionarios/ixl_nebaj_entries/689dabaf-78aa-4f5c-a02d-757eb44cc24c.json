@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xhaʼkabʼanchil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Caerse varias cosas al suelo",
+  "definitionDialect": "spa",
+  "additional_text": "Vi Xhaʼkabʼani",
+  "examples": [
+    {
+      "example_maya": "Kat xhaʼkabʼan ibʼen ok peʼeʼ",
+      "example_spa": "Se cayeron los corrales",
+      "dialect": null
+    }
+  ],
+  "uuid": "689dabaf-78aa-4f5c-a02d-757eb44cc24c"
+}

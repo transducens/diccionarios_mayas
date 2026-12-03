@@ -1,0 +1,19 @@
+{
+  "entryWord": "Oʼan",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Iguana",
+  "definitionDialect": "",
+  "additional_text": "SInv Avoʼan, oʼanaj",
+  "examples": [
+    {
+      "example_maya": "Kat itxiy unqʼa xaak kaʼvaʼl oʼan tu vitz",
+      "example_spa": "Los niños agarraron dos iguanas en el campo",
+      "dialect": null
+    }
+  ],
+  "uuid": "834d4d21-b978-48ec-8069-ca3c9962eedb"
+}

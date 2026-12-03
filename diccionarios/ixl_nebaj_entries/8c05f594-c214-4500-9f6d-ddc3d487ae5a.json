@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qasux",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Grande (fruto)",
+  "definitionDialect": "",
+  "additional_text": "Adj P",
+  "examples": [
+    {
+      "example_maya": "Txa, aqʼ maj untxʼevex va qasuxi",
+      "example_spa": "Vos, regalame una anona que sea grande",
+      "dialect": null
+    }
+  ],
+  "uuid": "8c05f594-c214-4500-9f6d-ddc3d487ae5a"
+}

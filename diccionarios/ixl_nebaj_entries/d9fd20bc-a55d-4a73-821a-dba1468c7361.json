@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼaʼcheʼl",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estár entreabierto,-ta",
+  "definitionDialect": "",
+  "additional_text": "P Var Kʼaʼchel P Kʼaʼ",
+  "examples": [
+    {
+      "example_maya": "Kʼaʼcheʼl u tziʼ kabʼal",
+      "example_spa": "La puerta está entreabierta",
+      "dialect": null
+    }
+  ],
+  "uuid": "d9fd20bc-a55d-4a73-821a-dba1468c7361"
+}

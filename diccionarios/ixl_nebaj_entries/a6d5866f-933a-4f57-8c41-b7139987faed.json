@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xhaʼleʼl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Piernas abiertas, está inclinado",
+  "definitionDialect": "spa",
+  "additional_text": "P",
+  "examples": [
+    {
+      "example_maya": "Xhaʼlel kuxh axhqʼa Vatz chaqʼaala kat Vila",
+      "example_spa": "Yo te vi que estabas con las piernas abiertas en la grama",
+      "dialect": null
+    }
+  ],
+  "uuid": "a6d5866f-933a-4f57-8c41-b7139987faed"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vujkʼalal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ciento cuarenta",
+  "definitionDialect": "Español",
+  "additional_text": "NúmCard",
+  "examples": [
+    {
+      "example_maya": "Peena chit itxʼol vas unvaakaxheʼ vujkʼalal",
+      "example_spa": "Apenas logré vender mi ganado en ciento cuarenta",
+      "dialect": null
+    }
+  ],
+  "uuid": "f6fd0c08-3a5d-4f92-8fc6-fbc076365a05"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chʼanebʼchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Quedar a medias un trabajo",
+  "definitionDialect": "",
+  "additional_text": "Vi Chʼanebʼi Chanebʼ p Chʼan",
+  "examples": [
+    {
+      "example_maya": "Kat kuxh chʼanebʼ kan u aqʼoneʼ",
+      "example_spa": "El trabajo se quedó a medias",
+      "dialect": null
+    }
+  ],
+  "uuid": "daa9f140-9395-4e37-8579-5b68205a5f9d"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Muʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cuñada de hombre (hermana de la esposa), cuñado de mujer (hermano del esposo)",
+  "definitionDialect": "",
+  "additional_text": "SInv Amuʼ, muʼaj",
+  "examples": [
+    {
+      "example_maya": "Roʼs ibʼii unmuʼ",
+      "example_spa": "Mi cuñada se llama Rosa",
+      "dialect": null
+    }
+  ],
+  "uuid": "29bcf144-febf-4b25-a2e5-01c67f48f6aa"
+}

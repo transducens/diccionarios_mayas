@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzotqʼichil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ponerse ciego, cegarse",
+  "definitionDialect": "",
+  "additional_text": "VI Tzotqʼi",
+  "examples": [
+    {
+      "example_maya": "Tzotqʼichil kat ibʼan naj taʼn u pootzeʼ",
+      "example_spa": "El se quedó ciego por el palo de leche mala",
+      "dialect": null
+    }
+  ],
+  "uuid": "2b6f3328-5dbd-4758-9862-aaa0a802bf6c"
+}

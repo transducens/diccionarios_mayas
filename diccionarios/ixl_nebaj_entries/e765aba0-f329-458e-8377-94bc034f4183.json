@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aava",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Agua (gaseosa)",
+  "definitionDialect": "",
+  "additional_text": "s Avaava s Aava Agua (gaseosa)",
+  "examples": [
+    {
+      "example_maya": "Nik ikʼayi naj Xhaal aava tu kʼayibʼal",
+      "example_spa": "Baltazar vendía aguas gaseosas en el mercado",
+      "dialect": null
+    }
+  ],
+  "uuid": "e765aba0-f329-458e-8377-94bc034f4183"
+}

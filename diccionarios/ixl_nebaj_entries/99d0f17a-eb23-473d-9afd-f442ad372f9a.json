@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chinchiʼy",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tipo de pájaro chiquito de color café que canta cuando entra la noche",
+  "definitionDialect": "",
+  "additional_text": "SInv Achinchiʼy Var Chimchiʼv Af Chin",
+  "examples": [
+    {
+      "example_maya": "Achaʼv chit toqʼ talaj chinchiʼy viʼ tzeʼ",
+      "example_spa": "Este tipo de pájaro canta muy bonito en los árboles",
+      "dialect": null
+    }
+  ],
+  "uuid": "99d0f17a-eb23-473d-9afd-f442ad372f9a"
+}

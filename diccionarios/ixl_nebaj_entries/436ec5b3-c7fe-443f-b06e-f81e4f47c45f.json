@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tʼesux",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pequeño (sombrero)",
+  "definitionDialect": "",
+  "additional_text": "Adj Var Tʼasux P Tʼes",
+  "examples": [
+    {
+      "example_maya": "Tʼesux kuxh abʼoobʼal tiʼ aviʼ",
+      "example_spa": "A usted le queda muy pequeño el sombrero",
+      "dialect": null
+    }
+  ],
+  "uuid": "436ec5b3-c7fe-443f-b06e-f81e4f47c45f"
+}

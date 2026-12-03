@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chʼemleʼl",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar cosas desorilladas en un lugar pendiente",
+  "definitionDialect": "",
+  "additional_text": "Adj P Chʼem",
+  "examples": [
+    {
+      "example_maya": "Chʼemleʼl kuxh u xhaalo tu txʼavaʼ",
+      "example_spa": "El jarro desorillado está en el suelo",
+      "dialect": null
+    }
+  ],
+  "uuid": "fd7de94b-9837-4e7b-a3ed-945f4fd08d56"
+}

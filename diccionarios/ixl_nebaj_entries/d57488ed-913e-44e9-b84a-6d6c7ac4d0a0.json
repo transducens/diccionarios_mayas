@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼut",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Clueca, voz de gallina",
+  "definitionDialect": "",
+  "additional_text": "AdjS Sinón Chʼechʼ Af Kʼut",
+  "examples": [
+    {
+      "example_maya": "At oxvaʼl kʼut akʼatx",
+      "example_spa": "Hay tres gallinas cluecas",
+      "dialect": null
+    }
+  ],
+  "uuid": "d57488ed-913e-44e9-b84a-6d6c7ac4d0a0"
+}

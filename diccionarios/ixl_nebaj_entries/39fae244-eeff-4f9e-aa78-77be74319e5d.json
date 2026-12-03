@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼobʼoʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Barbechar, picar tierra",
+  "definitionDialect": "",
+  "additional_text": "VT Akʼobʼa, kʼobʼon SAgent VT Kʼobʼ",
+  "examples": [
+    {
+      "example_maya": "Kat ikʼobʼlu naj Lixh itxʼavaʼ",
+      "example_spa": "Andrés ya barbechó su terreno",
+      "dialect": null
+    }
+  ],
+  "uuid": "39fae244-eeff-4f9e-aa78-77be74319e5d"
+}

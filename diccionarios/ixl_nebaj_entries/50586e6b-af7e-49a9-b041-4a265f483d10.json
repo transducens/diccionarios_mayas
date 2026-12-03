@@ -1,0 +1,19 @@
+{
+  "entryWord": "Viajiinchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Viajar",
+  "definitionDialect": "",
+  "additional_text": "vi Viajiini",
+  "examples": [
+    {
+      "example_maya": "Bʼenin viajiin vatemaala",
+      "example_spa": "Tengo que ir de viaje a Guatemala",
+      "dialect": null
+    }
+  ],
+  "uuid": "50586e6b-af7e-49a9-b041-4a265f483d10"
+}

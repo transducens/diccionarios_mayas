@@ -1,0 +1,19 @@
+{
+  "entryWord": "Sikaal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cigarro",
+  "definitionDialect": "",
+  "additional_text": "SInv Asikaal, sikaalaj Cigarro",
+  "examples": [
+    {
+      "example_maya": "Umaʼl pakeeta sikaal nisikaali naj tu maʼl qʼii",
+      "example_spa": "El fuma un paquete de cigarros al día",
+      "dialect": null
+    }
+  ],
+  "uuid": "c585ec05-c7fc-489c-bbb1-6e24aeb682d7"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Loʼbʼeʼtz",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Fruta",
+  "definitionDialect": "",
+  "additional_text": "SInv Aloʼbʼeʼtz, loʼbʼeʼtzaj",
+  "examples": [
+    {
+      "example_maya": "As teqʼo veʼt naj unqʼa loʼbʼetz tu sam",
+      "example_spa": "Entonces, él llevó las frutas en el morral",
+      "dialect": null
+    }
+  ],
+  "uuid": "d407a337-033d-4c0d-a05e-8ec3129bff4c"
+}

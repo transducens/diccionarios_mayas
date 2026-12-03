@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzumli",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "En pares Moviendo las dos patas juntas",
+  "definitionDialect": "spa",
+  "additional_text": "Adj",
+  "examples": [
+    {
+      "example_maya": "Unqʼa yatzʼol txoo tzumli yatzʼat chanaj chaaxh karneelo",
+      "example_spa": "Los destazadores matan por parejas a las ovejas",
+      "dialect": null
+    }
+  ],
+  "uuid": "ac445d5f-3260-45aa-a009-ca5029b01957"
+}

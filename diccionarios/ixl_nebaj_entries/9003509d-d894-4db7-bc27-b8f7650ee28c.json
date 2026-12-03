@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzanleʼl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tendido, declive, pendiente, estirado",
+  "definitionDialect": "spa",
+  "additional_text": "P Tzanebʼi",
+  "examples": [
+    {
+      "example_maya": "Tzanleʼl chit u vatz vitzeʼ",
+      "example_spa": "Está muy pendiente esa cuesta",
+      "dialect": null
+    }
+  ],
+  "uuid": "9003509d-d894-4db7-bc27-b8f7650ee28c"
+}

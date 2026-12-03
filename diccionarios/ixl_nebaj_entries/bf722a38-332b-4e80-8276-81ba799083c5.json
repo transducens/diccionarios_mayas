@@ -1,0 +1,19 @@
+{
+  "entryWord": "Sanaʼyuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estirarlo varias veces",
+  "definitionDialect": "",
+  "additional_text": "VT Asanaʼyu, sanaʼyun",
+  "examples": [
+    {
+      "example_maya": "Sanaʼyu ikʼaʼjil u kitaara",
+      "example_spa": "Estire bien las cuerdas de la guitarra",
+      "dialect": null
+    }
+  ],
+  "uuid": "bf722a38-332b-4e80-8276-81ba799083c5"
+}

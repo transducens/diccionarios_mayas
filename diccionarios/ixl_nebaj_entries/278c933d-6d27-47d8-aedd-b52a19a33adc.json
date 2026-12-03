@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jit",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "No",
+  "definitionDialect": "",
+  "additional_text": "PartNeg Part Jit",
+  "examples": [
+    {
+      "example_maya": "Jit ixoj Eleʼ kat uli",
+      "example_spa": "No es Elena la que vino",
+      "dialect": null
+    }
+  ],
+  "uuid": "278c933d-6d27-47d8-aedd-b52a19a33adc"
+}

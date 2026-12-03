@@ -1,0 +1,19 @@
+{
+  "entryWord": "Suuch",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Correcto (a)",
+  "definitionDialect": "",
+  "additional_text": "Adj Adj Suuch",
+  "examples": [
+    {
+      "example_maya": "Jit suuch unqʼa veeʼ nibʼan unqʼa talintxaʼ",
+      "example_spa": "No es correcto lo que están haciendo los niños",
+      "dialect": null
+    }
+  ],
+  "uuid": "42e6d4d6-eb1b-49cf-9baf-e762adf6779a"
+}

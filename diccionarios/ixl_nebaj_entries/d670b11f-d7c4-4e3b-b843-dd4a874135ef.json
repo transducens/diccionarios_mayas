@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chʼilibʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sartén",
+  "definitionDialect": "",
+  "additional_text": "SInv Achʼilibʼal, chʼilibʼalaj VT Chʼili",
+  "examples": [
+    {
+      "example_maya": "Kaʼniʼch aaqʼ achʼilibʼal",
+      "example_spa": "¿Cuánto te costó la sartén?",
+      "dialect": null
+    }
+  ],
+  "uuid": "d670b11f-d7c4-4e3b-b843-dd4a874135ef"
+}

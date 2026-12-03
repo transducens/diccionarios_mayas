@@ -1,0 +1,19 @@
+{
+  "entryWord": "Valakʼunchil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Galopar, correr",
+  "definitionDialect": "spa",
+  "additional_text": "VI Valakʼuni",
+  "examples": [
+    {
+      "example_maya": "Ooj chan ok kaayeʼ xeʼ naj Teʼk as vaʼl chit ivalakʼun labʼ pali",
+      "example_spa": "Se huyó la bestia con Diego y pasó galopando",
+      "dialect": null
+    }
+  ],
+  "uuid": "50516daa-5047-4d6c-bbf4-92c94164e2f1"
+}

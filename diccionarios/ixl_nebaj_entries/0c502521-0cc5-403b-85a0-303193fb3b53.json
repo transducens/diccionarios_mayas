@@ -1,0 +1,19 @@
+{
+  "entryWord": "Liibʼichil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Calmarse, refrescarse, aliviarse",
+  "definitionDialect": "es",
+  "additional_text": "VI Liibʼi VI Liibʼ",
+  "examples": [
+    {
+      "example_maya": "Kat liibʼiy veʼt ok unviʼ",
+      "example_spa": "Ya se me calmó el dolor de cabeza",
+      "dialect": null
+    }
+  ],
+  "uuid": "0c502521-0cc5-403b-85a0-303193fb3b53"
+}

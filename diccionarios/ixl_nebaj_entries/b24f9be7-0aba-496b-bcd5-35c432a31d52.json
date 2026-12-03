@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kambʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "A saber",
+  "definitionDialect": "",
+  "additional_text": "Adv Part Kam",
+  "examples": [
+    {
+      "example_maya": "¿Tikat maʼt kat ak atxutx? kambʼaj",
+      "example_spa": "¿A dónde se fue tu mamá? A saber",
+      "dialect": null
+    }
+  ],
+  "uuid": "b24f9be7-0aba-496b-bcd5-35c432a31d52"
+}

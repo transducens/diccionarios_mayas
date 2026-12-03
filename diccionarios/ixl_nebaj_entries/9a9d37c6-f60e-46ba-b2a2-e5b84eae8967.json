@@ -1,0 +1,19 @@
+{
+  "entryWord": "Eqʼomal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ojo (enfermedad) Esta es producida por la inestabilidad aureolar",
+  "definitionDialect": "",
+  "additional_text": "SNP VT Eqʼo",
+  "examples": [
+    {
+      "example_maya": "Eqʼomal nibʼanon ineʼ ixoj Maʼl",
+      "example_spa": "El niño de María está enfermo del ojo",
+      "dialect": null
+    }
+  ],
+  "uuid": "9a9d37c6-f60e-46ba-b2a2-e5b84eae8967"
+}

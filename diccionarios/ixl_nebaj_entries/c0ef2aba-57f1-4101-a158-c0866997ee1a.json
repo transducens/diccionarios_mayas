@@ -1,0 +1,19 @@
+{
+  "entryWord": "Satel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Granudo, grande",
+  "definitionDialect": "",
+  "additional_text": "Adj Var Sarel, saqʼel Sat",
+  "examples": [
+    {
+      "example_maya": "Satel chit chaaxh ixiʼmeʼ ve at tu xuʼk",
+      "example_spa": "El maíz que está en el canasto es muy grande",
+      "dialect": null
+    }
+  ],
+  "uuid": "c0ef2aba-57f1-4101-a158-c0866997ee1a"
+}

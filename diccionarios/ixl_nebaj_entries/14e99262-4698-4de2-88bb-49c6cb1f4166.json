@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txakal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tipo de enfermedad en la que sale una bola como papera en el cuerpo, tumorcillo",
+  "definitionDialect": "",
+  "additional_text": "sInv Atxakal, txakalaj",
+  "examples": [
+    {
+      "example_maya": "Elchʼuʼl txakal tiʼ ixoj Xhiv",
+      "example_spa": "A Juana le salió un tumorcillo",
+      "dialect": null
+    }
+  ],
+  "uuid": "14e99262-4698-4de2-88bb-49c6cb1f4166"
+}

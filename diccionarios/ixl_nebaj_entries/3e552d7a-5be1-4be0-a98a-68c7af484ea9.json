@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vootzʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tortillas tostadas",
+  "definitionDialect": "",
+  "additional_text": "SInv Avootzʼ, vootzʼaj",
+  "examples": [
+    {
+      "example_maya": "Bʼaʼnin tiʼ vootzʼ lee",
+      "example_spa": "Me gusta la tortilla tostada",
+      "dialect": null
+    }
+  ],
+  "uuid": "3e552d7a-5be1-4be0-a98a-68c7af484ea9"
+}

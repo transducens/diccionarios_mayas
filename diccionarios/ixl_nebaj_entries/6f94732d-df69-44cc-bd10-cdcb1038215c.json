@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chiʼbʼisabʼ taʼl",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Condimento",
+  "definitionDialect": "",
+  "additional_text": "s",
+  "examples": [
+    {
+      "example_maya": "Kat bʼex iloqʼlu ixoj Kat unqʼa chiʼbʼisabʼ taʼl",
+      "example_spa": "Catarina ya compró los condimentos",
+      "dialect": null
+    }
+  ],
+  "uuid": "6f94732d-df69-44cc-bd10-cdcb1038215c"
+}

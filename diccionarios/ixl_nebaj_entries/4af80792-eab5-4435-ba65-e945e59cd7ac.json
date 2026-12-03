@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼijli",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Al revés, al contrario",
+  "definitionDialect": "spa",
+  "additional_text": "Adj Var Bʼijlimal Adj Bʼij",
+  "examples": [
+    {
+      "example_maya": "Bʼijlu taqʼat jeʼ u xaak ibʼoobʼal",
+      "example_spa": "El niño se puso el sombrero al contrario",
+      "dialect": null
+    }
+  ],
+  "uuid": "4af80792-eab5-4435-ba65-e945e59cd7ac"
+}

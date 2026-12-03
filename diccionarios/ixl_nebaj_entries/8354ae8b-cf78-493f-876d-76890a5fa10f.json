@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txikon",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Frijol",
+  "definitionDialect": "",
+  "additional_text": "SInv Atxikon, txikonaj",
+  "examples": [
+    {
+      "example_maya": "Ixoj Maʼl kat txikon vitzaj",
+      "example_spa": "María coció mi frijol",
+      "dialect": null
+    }
+  ],
+  "uuid": "8354ae8b-cf78-493f-876d-76890a5fa10f"
+}

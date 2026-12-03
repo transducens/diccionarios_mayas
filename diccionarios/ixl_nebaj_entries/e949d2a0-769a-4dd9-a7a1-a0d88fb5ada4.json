@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pulga, nigua",
+  "definitionDialect": "",
+  "additional_text": "SInv Akʼaj, kʼajaj s Kaj",
+  "examples": [
+    {
+      "example_maya": "Yeʼl kʼaj at tiʼ u txʼiʼaʼ",
+      "example_spa": "Este perro no tiene pulgas",
+      "dialect": null
+    }
+  ],
+  "uuid": "e949d2a0-769a-4dd9-a7a1-a0d88fb5ada4"
+}

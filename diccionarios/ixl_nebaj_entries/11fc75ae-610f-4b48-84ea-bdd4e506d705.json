@@ -1,0 +1,24 @@
+{
+  "entryWord": "Kʼixhel",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Dícese de la persona que habla o contesta muy enojada",
+  "definitionDialect": "",
+  "additional_text": "Adj P Kʼixh",
+  "examples": [
+    {
+      "example_maya": "Kʼixhel chit ok ixojeʼ kat ibʼan sve",
+      "example_spa": "La mujer me contestó muy enojada",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kʼixhel kuxh naj kat ibʼan sve",
+      "example_spa": "El hombre me contestó muy enojado",
+      "dialect": null
+    }
+  ],
+  "uuid": "11fc75ae-610f-4b48-84ea-bdd4e506d705"
+}

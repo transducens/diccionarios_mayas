@@ -1,0 +1,19 @@
+{
+  "entryWord": "Echen",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar (en un lugar)",
+  "definitionDialect": "",
+  "additional_text": "AdvLug Aparentemente es un verbo intransitivo, pero no se puede usar con marcadores de aspecto o tiempo, ni con marcadores del pronombre Ergativo, sino sólo con marcadores del pronombre Absolutivo",
+  "examples": [
+    {
+      "example_maya": "Echen in tu Akʼul",
+      "example_spa": "Yo vivo en Acul",
+      "dialect": null
+    }
+  ],
+  "uuid": "8248021f-1cf5-46d6-9e42-c98a3957bbd8"
+}

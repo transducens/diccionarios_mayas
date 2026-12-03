@@ -1,0 +1,19 @@
+{
+  "entryWord": "Koton",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cotón, saco rojo",
+  "definitionDialect": "",
+  "additional_text": "SInv Akoton, kotonaj varKotoon S Koton",
+  "examples": [
+    {
+      "example_maya": "Tetz ak unbʼaal u kotoneʼ",
+      "example_spa": "El cotón es de mi papá",
+      "dialect": null
+    }
+  ],
+  "uuid": "46af1a0f-c505-4ced-b78a-cf4455b34635"
+}

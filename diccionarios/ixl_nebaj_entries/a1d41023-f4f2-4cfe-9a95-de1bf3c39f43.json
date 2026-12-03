@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼaj jee",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tipo de culebra venenosa",
+  "definitionDialect": "",
+  "additional_text": "Sd P Bʼaj s Jee",
+  "examples": [
+    {
+      "example_maya": "Kat unyatzʼ maʼl u bʼaj jee tzi aʼ",
+      "example_spa": "Yo maté una culebra en la orilla del río",
+      "dialect": null
+    }
+  ],
+  "uuid": "a1d41023-f4f2-4cfe-9a95-de1bf3c39f43"
+}

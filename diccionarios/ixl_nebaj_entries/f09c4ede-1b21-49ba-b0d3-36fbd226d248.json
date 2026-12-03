@@ -1,0 +1,19 @@
+{
+  "entryWord": "Texherixh",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tijera (instrumento para cortar), tijera (de madera), tijerete (insecto)",
+  "definitionDialect": "",
+  "additional_text": "SInv Atexherixh Tijera",
+  "examples": [
+    {
+      "example_maya": "At u texheerixh tu sam",
+      "example_spa": "La tijera está en el morral",
+      "dialect": null
+    }
+  ],
+  "uuid": "f09c4ede-1b21-49ba-b0d3-36fbd226d248"
+}

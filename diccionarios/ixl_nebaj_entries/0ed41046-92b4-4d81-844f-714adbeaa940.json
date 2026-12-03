@@ -1,0 +1,19 @@
+{
+  "entryWord": "Paale",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sacerdote, cura",
+  "definitionDialect": "",
+  "additional_text": "SInv Apaale, paaleaj Paale Padre",
+  "examples": [
+    {
+      "example_maya": "Vaajil unqʼa paale kat bʼen tu koʼm eʼte",
+      "example_spa": "Ayer se fueron seis padres a la aldea",
+      "dialect": null
+    }
+  ],
+  "uuid": "0ed41046-92b4-4d81-844f-714adbeaa940"
+}

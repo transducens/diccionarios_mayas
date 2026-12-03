@@ -1,0 +1,24 @@
+{
+  "entryWord": "Pustichil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Enmohecer",
+  "definitionDialect": "",
+  "additional_text": "VI Pust=i Pust Var Pusbʼichil S Pus",
+  "examples": [
+    {
+      "example_maya": "Kat pastiy untxʼix",
+      "example_spa": "Mi tortilla se enmoheció",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maʼtik ipustu veʼt u ixiʼm tul vilataʼ",
+      "example_spa": "Cuando vi el maíz ya se había enmohecido",
+      "dialect": null
+    }
+  ],
+  "uuid": "beb71792-9dc6-4bd5-a487-72d6e64538d8"
+}

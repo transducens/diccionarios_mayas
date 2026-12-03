@@ -1,0 +1,19 @@
+{
+  "entryWord": "Motxtel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Término, fin Ultimo, externo",
+  "definitionDialect": "",
+  "additional_text": "SInv var Motxebʼal Vi Motx",
+  "examples": [
+    {
+      "example_maya": "Kat oonyu aqʼon tu imotxtel",
+      "example_spa": "El trabajo ha llegado a su término",
+      "dialect": null
+    }
+  ],
+  "uuid": "65158bdf-277a-46c4-b41b-abb54687fa76"
+}

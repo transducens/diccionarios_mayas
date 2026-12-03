@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aatzʼaʼla vitz",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Persona de tierra caliente",
+  "definitionDialect": "",
+  "additional_text": "Scl Adj Tzʼaʼ s Vitz",
+  "examples": [
+    {
+      "example_maya": "Qʼejal qal ul unqʼa aatzʼaʼla vitz",
+      "example_spa": "Mañana vendrán las personas de tierra caliente",
+      "dialect": null
+    }
+  ],
+  "uuid": "18d29dd0-fc3e-4810-9e01-376c082cd76c"
+}

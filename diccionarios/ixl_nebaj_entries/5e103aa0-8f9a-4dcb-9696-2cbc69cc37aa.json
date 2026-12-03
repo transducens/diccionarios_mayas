@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzumbʼaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Casamiento, matrimonio, boda",
+  "definitionDialect": "",
+  "additional_text": "SNP",
+  "examples": [
+    {
+      "example_maya": "Kat saʼbʼel oʼ tiʼ maʼl u tzumbʼaʼ as aʼ kuxheʼ kat bʼex qila",
+      "example_spa": "Nos invitaron a un casamiento por eso fuimos a ver",
+      "dialect": null
+    }
+  ],
+  "uuid": "5e103aa0-8f9a-4dcb-9696-2cbc69cc37aa"
+}

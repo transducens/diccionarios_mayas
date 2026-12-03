@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chisi tzeʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Carreto",
+  "definitionDialect": "",
+  "additional_text": "Sds Achisi tzeʼ s Chisi s Tzeʼ",
+  "examples": [
+    {
+      "example_maya": "Kat untzokʼ maʼl u chisi tzeʼ",
+      "example_spa": "Yo corté un palo de carreto",
+      "dialect": null
+    }
+  ],
+  "uuid": "be5004ec-bf25-4874-a7f7-18621eda4f6e"
+}

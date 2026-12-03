@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tatzʼmichil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Quebrarse",
+  "definitionDialect": "",
+  "additional_text": "VI Tatzʼm VT Tatzʼ",
+  "examples": [
+    {
+      "example_maya": "Kat tatzʼmiy iqʼabʼ u oo taʼn kajiqʼ",
+      "example_spa": "Ya se quebró la rama del aguacatal por el aire",
+      "dialect": null
+    }
+  ],
+  "uuid": "a4ab647d-da36-40a8-a5e1-ebea19577744"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "Inya",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "E Tal vez (Palabra que se usa como pausa al hablar en ixil",
+  "definitionDialect": "",
+  "additional_text": "PartAdv Part Inya",
+  "examples": [
+    {
+      "example_maya": "Inya kama niik ibʼeneʼ",
+      "example_spa": "Tal vez vaya",
+      "dialect": null
+    },
+    {
+      "example_maya": "Inya, kamal yeʼxh la vaqʼeʼ kol tan ni txakon sviʼ",
+      "example_spa": "Tal vez no se lo dé porque me está sirviendo",
+      "dialect": null
+    }
+  ],
+  "uuid": "8025d0b0-e54f-4fb6-9ebc-e782986951bd"
+}

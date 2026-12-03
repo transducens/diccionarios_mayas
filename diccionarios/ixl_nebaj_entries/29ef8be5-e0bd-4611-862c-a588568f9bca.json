@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yutxol",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Manoseador, curandero",
+  "definitionDialect": "",
+  "additional_text": "SInv Ayutxol, yutxolaj",
+  "examples": [
+    {
+      "example_maya": "Axh kuxh yutxol oksaʼm",
+      "example_spa": "Usted es manoseador de ropa",
+      "dialect": null
+    }
+  ],
+  "uuid": "29ef8be5-e0bd-4611-862c-a588568f9bca"
+}

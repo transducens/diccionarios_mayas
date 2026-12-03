@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼitunsaʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Chispear, echar chispa, salpicar, rociar",
+  "definitionDialect": "",
+  "additional_text": "VT Atzʼitunsa, tzʼitunsan",
+  "examples": [
+    {
+      "example_maya": "Kam itxaʼk u xamaleʼ kat atzʼitunsa",
+      "example_spa": "Por qué hiciste chispear el fuego?",
+      "dialect": null
+    }
+  ],
+  "uuid": "01a7001f-3272-4594-b4eb-2dcff030a1b1"
+}

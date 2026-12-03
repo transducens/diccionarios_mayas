@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txaanxeʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ojalá",
+  "definitionDialect": "",
+  "additional_text": "Interj",
+  "examples": [
+    {
+      "example_maya": "Yeʼ chit un txaanxeʼ vaʼ laʼ qʼaaviktzan ak unbʼaal tu piinka",
+      "example_spa": "Ojalá que mi papá regrese pronto de la costa",
+      "dialect": null
+    }
+  ],
+  "uuid": "b87559b7-036d-416d-b801-fefe483f10b6"
+}

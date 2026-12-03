@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yeʼl",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "No",
+  "definitionDialect": "",
+  "additional_text": "PartNeg",
+  "examples": [
+    {
+      "example_maya": "Yeʼl amool bʼa ati aqʼbʼal",
+      "example_spa": "No tienes compañero en la noche",
+      "dialect": null
+    }
+  ],
+  "uuid": "063e45ab-3d5f-436b-9a78-a74a2e73cc8d"
+}

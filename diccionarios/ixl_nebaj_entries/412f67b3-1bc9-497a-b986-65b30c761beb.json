@@ -1,0 +1,19 @@
+{
+  "entryWord": "Latriʼl",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ladrillo",
+  "definitionDialect": "",
+  "additional_text": "SInv Alatriʼl, latriʼlaj Latriʼl Ladrillo",
+  "examples": [
+    {
+      "example_maya": "Tetz ak unbʼaal u latriʼl",
+      "example_spa": "Los ladrillos son de mi papá",
+      "dialect": null
+    }
+  ],
+  "uuid": "412f67b3-1bc9-497a-b986-65b30c761beb"
+}

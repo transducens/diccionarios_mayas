@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼiiliʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Trama",
+  "definitionDialect": "spa",
+  "additional_text": "SInv Abʼiiliʼ, bʼiiliʼaj Var Bʼileʼ S Bʼiiliʼ",
+  "examples": [
+    {
+      "example_maya": "Chaʼx tiʼ ibʼiiliʼil u chem",
+      "example_spa": "La trama del tejido es de color verde",
+      "dialect": null
+    }
+  ],
+  "uuid": "ace6170b-dfc4-44b6-a401-8c79422db756"
+}

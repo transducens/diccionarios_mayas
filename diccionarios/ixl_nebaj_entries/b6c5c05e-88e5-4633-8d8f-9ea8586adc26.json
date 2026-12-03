@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼibʼ kʼalbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Banda de hombre",
+  "definitionDialect": "",
+  "additional_text": "SInv",
+  "examples": [
+    {
+      "example_maya": "Kaniʼch laʼ akʼayikat u tzʼibʼ kalbʼal sve",
+      "example_spa": "En cuánto me vende la banda de hombre?",
+      "dialect": null
+    }
+  ],
+  "uuid": "b6c5c05e-88e5-4633-8d8f-9ea8586adc26"
+}

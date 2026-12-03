@@ -1,0 +1,19 @@
+{
+  "entryWord": "Joʼj",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Interjección que sirve para negar un mandato",
+  "definitionDialect": "",
+  "additional_text": "INJ Interj Joʼj",
+  "examples": [
+    {
+      "example_maya": "Aqʼ tzan u piecheeleʼ sve, ijoʼj!",
+      "example_spa": "Alcánzame el vaso, no",
+      "dialect": null
+    }
+  ],
+  "uuid": "86eb8900-3ff3-4404-9baf-1fee634114a0"
+}

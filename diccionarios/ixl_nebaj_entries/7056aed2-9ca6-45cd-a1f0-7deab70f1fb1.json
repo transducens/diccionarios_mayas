@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txa",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Forma de tratar a alguien de la misma edad",
+  "definitionDialect": "",
+  "additional_text": "Vo",
+  "examples": [
+    {
+      "example_maya": "Txa maʼ laʼchit bʼenaxh tu vyaaja qʼejal?",
+      "example_spa": "Vos te vas siempre de viaje mañana?",
+      "dialect": null
+    }
+  ],
+  "uuid": "7056aed2-9ca6-45cd-a1f0-7deab70f1fb1"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pala",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Frente, frontales",
+  "definitionDialect": "",
+  "additional_text": "SInv Apala, palaaj S Pala",
+  "examples": [
+    {
+      "example_maya": "Maas ichʼoʼn unpala",
+      "example_spa": "Cómo me duele la frente",
+      "dialect": null
+    }
+  ],
+  "uuid": "6a8b3429-9f16-4a80-adb2-672537d0b395"
+}

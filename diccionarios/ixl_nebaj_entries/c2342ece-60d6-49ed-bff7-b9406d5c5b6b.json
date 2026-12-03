@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kamiʼxh",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Camisa",
+  "definitionDialect": "",
+  "additional_text": "SInv Akamiʼxh, kamiʼxhaj s Kamiʼxh Camisa",
+  "examples": [
+    {
+      "example_maya": "Tetz naj Meʼk u kamiʼxh",
+      "example_spa": "La camisa es de Miguel",
+      "dialect": null
+    }
+  ],
+  "uuid": "c2342ece-60d6-49ed-bff7-b9406d5c5b6b"
+}

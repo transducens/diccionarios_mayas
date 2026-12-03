@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jiʼibʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacerse consuegros",
+  "definitionDialect": "",
+  "additional_text": "VRefl s Jiʼ",
+  "examples": [
+    {
+      "example_maya": "Kat ijiʼi tibʼ unqʼa bʼesiinoaʼ",
+      "example_spa": "Estos vecinos se hicieron consuegros",
+      "dialect": null
+    }
+  ],
+  "uuid": "84a1c489-3cc8-445c-9ef5-5d17bdb1302f"
+}

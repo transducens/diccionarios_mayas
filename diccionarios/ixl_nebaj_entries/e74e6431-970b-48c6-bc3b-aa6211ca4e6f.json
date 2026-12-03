@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼesiino",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Vecino",
+  "definitionDialect": "",
+  "additional_text": "SInv Abʼesiino, bʼesiinoaj Bʼesiino s Vecino",
+  "examples": [
+    {
+      "example_maya": "Untiixhi vibʼ tukʼ unbʼesiino aqʼbʼal",
+      "example_spa": "Con mi vecino nos damos las buenas noches",
+      "dialect": null
+    }
+  ],
+  "uuid": "e74e6431-970b-48c6-bc3b-aa6211ca4e6f"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Teqʼeʼyuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Somatarlo al suelo muchas veces",
+  "definitionDialect": "",
+  "additional_text": "VT Ateqʼeʼyu, teqʼeʼyun",
+  "examples": [
+    {
+      "example_maya": "Loqʼ chit kat iteqʼeʼyu kaaro vas neʼ",
+      "example_spa": "El carro somató mucho al nene",
+      "dialect": null
+    }
+  ],
+  "uuid": "13fa5acf-c1af-41fc-a10d-953ee289462b"
+}

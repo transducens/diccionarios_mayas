@@ -1,0 +1,24 @@
+{
+  "entryWord": "Kaniʼch",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "¿Cuánto vale?",
+  "definitionDialect": "",
+  "additional_text": "PartInter Part Kaniʼch",
+  "examples": [
+    {
+      "example_maya": "¿Kaniʼch unqʼa oo?",
+      "example_spa": "¿Cuánto valen los aguacates?",
+      "dialect": null
+    },
+    {
+      "example_maya": "¿Kaniʼch ijaʼmil?",
+      "example_spa": "¿Qué precio tiene?",
+      "dialect": null
+    }
+  ],
+  "uuid": "803b4a73-5809-4ee9-80c3-2cc814229f4f"
+}

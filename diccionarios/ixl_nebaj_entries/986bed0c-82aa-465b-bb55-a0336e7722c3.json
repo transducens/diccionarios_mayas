@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼisol",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sastre",
+  "definitionDialect": "",
+  "additional_text": "SInv Atzʼisol, tzʼisolaj",
+  "examples": [
+    {
+      "example_maya": "Kat unbʼek maʼl unsakurixh xeʼ tzʼisol",
+      "example_spa": "Yo encargué un mi pantalón con el sastre",
+      "dialect": null
+    }
+  ],
+  "uuid": "986bed0c-82aa-465b-bb55-a0336e7722c3"
+}

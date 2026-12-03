@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼitzvil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cantante, cantor",
+  "definitionDialect": "",
+  "additional_text": "SInv Bʼitzvilaj S Bʼitz",
+  "examples": [
+    {
+      "example_maya": "Nukʼel tibʼ unqʼa bʼitzvil tu tostiixh",
+      "example_spa": "Los cantores están reunidos en la iglesia",
+      "dialect": null
+    }
+  ],
+  "uuid": "c80e9462-4c8d-4f90-bd5b-a34aba963d42"
+}

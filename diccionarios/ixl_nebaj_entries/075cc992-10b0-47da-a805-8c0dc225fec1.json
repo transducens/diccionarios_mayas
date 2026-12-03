@@ -1,0 +1,24 @@
+{
+  "entryWord": "Atinchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Existir, vivir, durar",
+  "definitionDialect": "",
+  "additional_text": "VI Atini VI Atin",
+  "examples": [
+    {
+      "example_maya": "Oʼvaʼl yaabʼ atini",
+      "example_spa": "Vivió cinco años",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼviinqil yaabʼ atini",
+      "example_spa": "Existió cuarenta años",
+      "dialect": null
+    }
+  ],
+  "uuid": "075cc992-10b0-47da-a805-8c0dc225fec1"
+}

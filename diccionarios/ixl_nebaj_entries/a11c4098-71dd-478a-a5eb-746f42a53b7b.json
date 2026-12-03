@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jitkin",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Largo: lazo, cable, ropa, etc",
+  "definitionDialect": "",
+  "additional_text": "Adj Jitkinaj P Jit",
+  "examples": [
+    {
+      "example_maya": "Il u jitkin ijvil chʼuyleʼl tiʼ laavuxh",
+      "example_spa": "El lazo largo está colgado del clavo",
+      "dialect": null
+    }
+  ],
+  "uuid": "a11c4098-71dd-478a-a5eb-746f42a53b7b"
+}

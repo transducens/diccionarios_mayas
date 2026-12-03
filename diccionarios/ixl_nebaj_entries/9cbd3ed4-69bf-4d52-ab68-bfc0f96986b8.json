@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chii",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ponzoña, veneno de animales",
+  "definitionDialect": "",
+  "additional_text": "SInv Achii, chiaj s Chii",
+  "examples": [
+    {
+      "example_maya": "Nipochʼi jeʼ tzan naj Lixh ichii kabʼ tu iqʼabʼ",
+      "example_spa": "Andrés se destripa el brazo para sacarse la ponzoña de la abeja",
+      "dialect": null
+    }
+  ],
+  "uuid": "9cbd3ed4-69bf-4d52-ab68-bfc0f96986b8"
+}

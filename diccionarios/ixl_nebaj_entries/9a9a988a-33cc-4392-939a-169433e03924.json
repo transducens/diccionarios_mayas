@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chajaak",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ellos, ellas Es una forma de dirigirse a personas de edad avanzada",
+  "definitionDialect": "",
+  "additional_text": "PrónPers Var Chaak PrónPers Aak",
+  "examples": [
+    {
+      "example_maya": "Maʼt chajaak tu koʼm",
+      "example_spa": "Ellos fueron a la aldea",
+      "dialect": null
+    }
+  ],
+  "uuid": "9a9a988a-33cc-4392-939a-169433e03924"
+}

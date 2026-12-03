@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chaqʼkin",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Desabrido (a) Comida que no tiene sal Tibio, bia",
+  "definitionDialect": "",
+  "additional_text": "Adj Var Chaqʼ",
+  "examples": [
+    {
+      "example_maya": "Kat ipeqʼeʼl ixoj Maʼl u chaqʼkin taʼl",
+      "example_spa": "María tiró la comida desabrida",
+      "dialect": null
+    }
+  ],
+  "uuid": "63b15734-d99b-4904-935a-8925953ffe06"
+}

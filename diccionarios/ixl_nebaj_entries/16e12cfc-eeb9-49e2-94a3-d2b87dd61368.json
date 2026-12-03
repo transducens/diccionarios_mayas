@@ -1,0 +1,19 @@
+{
+  "entryWord": "Oʼkʼalal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cien (100)",
+  "definitionDialect": "",
+  "additional_text": "NúmCard Núm Oʼ Núm Kʼal",
+  "examples": [
+    {
+      "example_maya": "Oʼkʼalal kat vaqʼ unvaakaxh",
+      "example_spa": "La vaca me costó 100 quetzales",
+      "dialect": null
+    }
+  ],
+  "uuid": "16e12cfc-eeb9-49e2-94a3-d2b87dd61368"
+}

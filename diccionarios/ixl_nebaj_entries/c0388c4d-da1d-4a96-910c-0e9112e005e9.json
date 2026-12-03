@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qiʼkin",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Largo, ga; recto, ta; alto, ta",
+  "definitionDialect": "",
+  "additional_text": "Adj P Qiʼ",
+  "examples": [
+    {
+      "example_maya": "Kat iyatzʼ ak unpap maʼl u qiʼkin txʼiʼla txoo",
+      "example_spa": "Mi tío mató una culebra larga",
+      "dialect": null
+    }
+  ],
+  "uuid": "c0388c4d-da1d-4a96-910c-0e9112e005e9"
+}

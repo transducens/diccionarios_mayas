@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼoo qʼii",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tipo de planta parecida a la cebolla, flor blanca y manchas rosadas",
+  "definitionDialect": "",
+  "additional_text": "scl vt Bʼoo s Qʼii",
+  "examples": [
+    {
+      "example_maya": "At unqʼa bʼooqʼ qʼii tu untxʼavaʼ",
+      "example_spa": "De este tipo de planta hay en mi terreno",
+      "dialect": null
+    }
+  ],
+  "uuid": "bef2af81-d76e-40b1-b844-9808c518daf2"
+}

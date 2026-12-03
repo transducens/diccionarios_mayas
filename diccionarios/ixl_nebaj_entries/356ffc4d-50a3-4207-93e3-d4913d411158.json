@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ni",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Partícula que indica aspecto progresivo presente de VT",
+  "definitionDialect": "",
+  "additional_text": "PartT Var Nik, in Ni",
+  "examples": [
+    {
+      "example_maya": "Oksaʼm nitxʼaa ixoj Roʼs",
+      "example_spa": "Rosa está lavando ropa",
+      "dialect": null
+    }
+  ],
+  "uuid": "356ffc4d-50a3-4207-93e3-d4913d411158"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chʼenkabʼanchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sonar varias campanas u otros objetos",
+  "definitionDialect": "",
+  "additional_text": "Chʼenkabʼani Chʼenkabʼan Afirm Chʼen",
+  "examples": [
+    {
+      "example_maya": "Chʼenkabʼan chit unqʼa kampaano tu tenam",
+      "example_spa": "En el pueblo están sonando varias campanas",
+      "dialect": null
+    }
+  ],
+  "uuid": "fc264f6a-90ec-499f-a3ad-4101d9286a08"
+}

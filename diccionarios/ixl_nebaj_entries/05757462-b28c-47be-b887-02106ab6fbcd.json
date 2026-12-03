@@ -1,0 +1,24 @@
+{
+  "entryWord": "Votx",
+  "entryWordDialect": null,
+  "altEntryWord": "Votxal, votxil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Liviano Bofe, pulmón",
+  "definitionDialect": "Español",
+  "additional_text": "Adj",
+  "examples": [
+    {
+      "example_maya": "Vaʼl chit ichoʼn unvotx nunnacheʼ",
+      "example_spa": "Yo siento que me duelen los pulmones",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tzʼup chit ivotx unqʼa tzʼikin",
+      "example_spa": "Los pájaros tienen muy chiquito el pulmón",
+      "dialect": null
+    }
+  ],
+  "uuid": "05757462-b28c-47be-b887-02106ab6fbcd"
+}

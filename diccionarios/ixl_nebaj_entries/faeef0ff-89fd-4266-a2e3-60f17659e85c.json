@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tʼejebʼtichil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ponerse espeso",
+  "definitionDialect": "",
+  "additional_text": "VI Teʼjebʼti Sinón Tzatzbʼichil P Tʼej",
+  "examples": [
+    {
+      "example_maya": "Kat tʼejebʼtiy veʼt u ukʼaʼ",
+      "example_spa": "La bebida se ha puesto espesa",
+      "dialect": null
+    }
+  ],
+  "uuid": "faeef0ff-89fd-4266-a2e3-60f17659e85c"
+}

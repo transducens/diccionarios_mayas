@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xeol",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Guardián cuidador, pastoreador",
+  "definitionDialect": "",
+  "additional_text": "SAgent Axeol",
+  "examples": [
+    {
+      "example_maya": "Xeol karneeloʼ naj Meʼk",
+      "example_spa": "Miguel es pastor de ovejas",
+      "dialect": null
+    }
+  ],
+  "uuid": "875cdab2-fdd1-4a04-9d2d-5bb0950ef641"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txʼobʼtichil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ennegrecerse",
+  "definitionDialect": "",
+  "additional_text": "VI Txʼobʼti",
+  "examples": [
+    {
+      "example_maya": "Txʼobʼtichil chit bʼantaʼn naj taʼn qʼii",
+      "example_spa": "Está bien ennegrecido por el sol",
+      "dialect": null
+    }
+  ],
+  "uuid": "cda32e40-69da-4d51-a220-48930e380bf6"
+}

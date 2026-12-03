@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chuli yol",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Engaño, mentira",
+  "definitionDialect": "",
+  "additional_text": "Scl Achuli yol VT Chuli s Yol",
+  "examples": [
+    {
+      "example_maya": "In chiteʼ yeʼ niniman unqʼa chuli yoleʼ",
+      "example_spa": "Yo nunca creo las mentiras",
+      "dialect": null
+    }
+  ],
+  "uuid": "c46e094a-a221-477d-85be-7ca0253bee28"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Motxebʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Término, fin",
+  "definitionDialect": "",
+  "additional_text": "SInv Amotxebʼal, imotxebʼal Motx",
+  "examples": [
+    {
+      "example_maya": "Laʼ kubʼan maʼj nimla qʼii tumotxebʼal yaabʼ",
+      "example_spa": "Haremos una fiesta a fin de año",
+      "dialect": null
+    }
+  ],
+  "uuid": "27cc9c8c-6e8e-476d-b809-9f8a900637c3"
+}

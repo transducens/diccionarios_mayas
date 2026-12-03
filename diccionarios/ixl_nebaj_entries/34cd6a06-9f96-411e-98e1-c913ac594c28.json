@@ -1,0 +1,19 @@
+{
+  "entryWord": "Los",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Diente de leche",
+  "definitionDialect": "",
+  "additional_text": "SInv Alos, losaj Var Lotz S Los",
+  "examples": [
+    {
+      "example_maya": "At veʼt ilos u neʼ",
+      "example_spa": "El nene ya tiene un diente",
+      "dialect": null
+    }
+  ],
+  "uuid": "34cd6a06-9f96-411e-98e1-c913ac594c28"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jiskin",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Bien largo y angosto",
+  "definitionDialect": "",
+  "additional_text": "Adj P Jis",
+  "examples": [
+    {
+      "example_maya": "Eqʼomal maʼl tal jiskin xaj tzeʼ taʼn u neʼ",
+      "example_spa": "El niño lleva una hoja acicular",
+      "dialect": null
+    }
+  ],
+  "uuid": "11acba7e-0f1b-4e62-b65c-ec0515d0e4ee"
+}

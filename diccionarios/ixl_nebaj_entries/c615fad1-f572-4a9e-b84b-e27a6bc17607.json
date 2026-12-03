@@ -1,0 +1,24 @@
+{
+  "entryWord": "Vekʼonchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer ruido alguna cosa",
+  "definitionDialect": "",
+  "additional_text": "VI Vekʼoni",
+  "examples": [
+    {
+      "example_maya": "Najeʼ vekʼon tʼan tzeʼ",
+      "example_spa": "El le pegó con palo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Abʼil labʼeʼ ni vekʼon viʼ kabʼal",
+      "example_spa": "Quién será el que hace ruido en el tapanco?",
+      "dialect": null
+    }
+  ],
+  "uuid": "c615fad1-f572-4a9e-b84b-e27a6bc17607"
+}

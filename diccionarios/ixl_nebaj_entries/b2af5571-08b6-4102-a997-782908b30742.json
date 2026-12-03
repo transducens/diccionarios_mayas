@@ -1,0 +1,19 @@
+{
+  "entryWord": "Laqʼbʼaʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cazar, corretear, correr: con un perro",
+  "definitionDialect": "",
+  "additional_text": "VT Alaqʼbʼa, laqʼbʼan VT Laqʼbʼa",
+  "examples": [
+    {
+      "example_maya": "Kat ilaqʼbʼa txiʼ u kaay",
+      "example_spa": "El perro correteó al caballo",
+      "dialect": null
+    }
+  ],
+  "uuid": "b2af5571-08b6-4102-a997-782908b30742"
+}

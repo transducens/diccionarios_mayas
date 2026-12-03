@@ -1,0 +1,19 @@
+{
+  "entryWord": "See",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "A usted",
+  "definitionDialect": "",
+  "additional_text": "SRel E SRel",
+  "examples": [
+    {
+      "example_maya": "Jatu la ul val see?",
+      "example_spa": "Cuándo le vengo a avisar?",
+      "dialect": null
+    }
+  ],
+  "uuid": "6e0ffddc-b0d9-4d9b-a3f3-3b9bbd21e142"
+}

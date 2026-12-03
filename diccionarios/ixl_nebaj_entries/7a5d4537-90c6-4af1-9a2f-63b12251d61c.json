@@ -1,0 +1,24 @@
+{
+  "entryWord": "Yikʼibʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "Yakʼibʼal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tendón, fortaleza",
+  "definitionDialect": "",
+  "additional_text": "SInv Ayikʼibʼal, yikʼibʼalaj Var Yakʼibʼal",
+  "examples": [
+    {
+      "example_maya": "Aʼ chit unbʼoj tialeʼ xeʼ iyikʼibʼal u vaakaxheʼ",
+      "example_spa": "Es muy duro el tendón de la vaca",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yaabʼ chit veʼt naj Luʼ xhaan as yeʼ veʼt chit iyikʼil naj",
+      "example_spa": "Pedro ya es muy débil porque no tiene fuerza",
+      "dialect": null
+    }
+  ],
+  "uuid": "7a5d4537-90c6-4af1-9a2f-63b12251d61c"
+}

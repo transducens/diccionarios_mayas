@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txaxkabʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Barro",
+  "definitionDialect": "",
+  "additional_text": "SInv Atxaxkabʼ Var Chaxkabʼ",
+  "examples": [
+    {
+      "example_maya": "Ni bʼanchu ixkʼoʼm tʼaʼn txaxkabʼ",
+      "example_spa": "Se hace teja del barro",
+      "dialect": null
+    }
+  ],
+  "uuid": "67eef2ea-291f-435a-8623-4590cddf1977"
+}

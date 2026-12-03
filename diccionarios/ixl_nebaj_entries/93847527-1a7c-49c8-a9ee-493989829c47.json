@@ -1,0 +1,24 @@
+{
+  "entryWord": "Sajiʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ver, mirar, saludar",
+  "definitionDialect": "",
+  "additional_text": "VT Asaji, sajin VRefl Sajiibʼ Mirarse SLoc Sajibʼal Mirador PP Sajimal Mirado, visto SAgen Sajinaal Persona que mira Sinón Kaʼyaʼm, iloʼm VT Saji",
+  "examples": [
+    {
+      "example_maya": "Ivatz naj Laʼp nisaji tu ilombʼal",
+      "example_spa": "Rafael se está mirando la cara en el espejo",
+      "dialect": null
+    },
+    {
+      "example_maya": "La bʼen asaji kam tuk ibʼan txoo",
+      "example_spa": "Vas a mirar qué va a hacer el animal",
+      "dialect": null
+    }
+  ],
+  "uuid": "93847527-1a7c-49c8-a9ee-493989829c47"
+}

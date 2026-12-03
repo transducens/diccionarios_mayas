@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼayin chibʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Carnicero, ra",
+  "definitionDialect": "",
+  "additional_text": "SCL VT Kʼayi s Chibʼ",
+  "examples": [
+    {
+      "example_maya": "Nim itxakebʼ u kʼayin chibʼ",
+      "example_spa": "El carnicero es alto",
+      "dialect": null
+    }
+  ],
+  "uuid": "59b798fd-d12b-4e11-9c3a-a58ef449a5b7"
+}

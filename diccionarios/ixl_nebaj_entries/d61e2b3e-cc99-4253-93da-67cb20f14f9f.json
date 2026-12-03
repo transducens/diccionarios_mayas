@@ -1,0 +1,19 @@
+{
+  "entryWord": "Sok xim",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Telaraña",
+  "definitionDialect": "",
+  "additional_text": "SCl",
+  "examples": [
+    {
+      "example_maya": "Kat ok maʼl us tu sok xim",
+      "example_spa": "Se entró una mosca en la telaraña",
+      "dialect": null
+    }
+  ],
+  "uuid": "d61e2b3e-cc99-4253-93da-67cb20f14f9f"
+}

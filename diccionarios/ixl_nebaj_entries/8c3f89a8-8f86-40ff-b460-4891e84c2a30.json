@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lotz",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Trébol Diente de leche",
+  "definitionDialect": "",
+  "additional_text": "SInv Alotz, lotzaj Var Los",
+  "examples": [
+    {
+      "example_maya": "Aʼ chit lotzeʼ at jaqʼ koʼm",
+      "example_spa": "Entre la milpa hay muchos tréboles",
+      "dialect": null
+    }
+  ],
+  "uuid": "8c3f89a8-8f86-40ff-b460-4891e84c2a30"
+}

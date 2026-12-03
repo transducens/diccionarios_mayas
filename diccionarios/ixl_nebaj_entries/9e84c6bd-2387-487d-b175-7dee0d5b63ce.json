@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ujkabʼanchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gruñir varios cerdos con frecuencia",
+  "definitionDialect": "",
+  "additional_text": "VI Ujkabʼani",
+  "examples": [
+    {
+      "example_maya": "Qaatzaneʼ xeʼt u chichameʼ ujkabʼanchil",
+      "example_spa": "Desde hace rato empezó el cerdo a gruñir",
+      "dialect": null
+    }
+  ],
+  "uuid": "9e84c6bd-2387-487d-b175-7dee0d5b63ce"
+}

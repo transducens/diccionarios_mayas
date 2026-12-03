@@ -1,0 +1,19 @@
+{
+  "entryWord": "Reekla",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Regla",
+  "definitionDialect": "",
+  "additional_text": "SInv Areekla, reeklaaj Regla",
+  "examples": [
+    {
+      "example_maya": "At maʼl toseena unreekla",
+      "example_spa": "Tengo una docena de reglas",
+      "dialect": null
+    }
+  ],
+  "uuid": "422c475a-92d4-4bc6-82d1-b59c9ae9eabe"
+}

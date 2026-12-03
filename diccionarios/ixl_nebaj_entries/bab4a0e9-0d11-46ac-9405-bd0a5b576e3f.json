@@ -1,0 +1,19 @@
+{
+  "entryWord": "Paala",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pala que sirve para sacar basura",
+  "definitionDialect": "",
+  "additional_text": "SInv Apaala, paalaaj var Lekbʼal txʼavaʼ",
+  "examples": [
+    {
+      "example_maya": "Unloqʼ maj unpaala",
+      "example_spa": "Voy a comprar una pala",
+      "dialect": null
+    }
+  ],
+  "uuid": "bab4a0e9-0d11-46ac-9405-bd0a5b576e3f"
+}

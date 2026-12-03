@@ -1,0 +1,19 @@
+{
+  "entryWord": "Miʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hija de hombre",
+  "definitionDialect": "",
+  "additional_text": "SInv Amiʼal, miʼalaj Var Meʼal Miʼal",
+  "examples": [
+    {
+      "example_maya": "Kaʼvaʼl imiʼal ak unpap ati",
+      "example_spa": "Mi tío tiene dos hijas",
+      "dialect": null
+    }
+  ],
+  "uuid": "17dcbd6a-1c50-4c8a-b2ab-9a9be544d87b"
+}

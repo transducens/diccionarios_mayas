@@ -1,0 +1,24 @@
+{
+  "entryWord": "Tʼuʼbʼul",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Grupo de: personas, animales o cosas",
+  "definitionDialect": "",
+  "additional_text": "S",
+  "examples": [
+    {
+      "example_maya": "Kat vil untʼubʼul qʼiaʼn jaqʼtzeʼ",
+      "example_spa": "Yo vi un montón de abono en el bosque",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ox tʼubʼul kʼubʼ laʼ molpi",
+      "example_spa": "Se van a juntar tres montones de piedras",
+      "dialect": null
+    }
+  ],
+  "uuid": "f2420c8c-0c7f-4af9-a3b0-fff54767a6bc"
+}

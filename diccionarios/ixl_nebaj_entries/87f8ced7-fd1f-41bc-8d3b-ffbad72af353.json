@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xapuibʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Agarrarse entre dos personas",
+  "definitionDialect": "",
+  "additional_text": "VRefl",
+  "examples": [
+    {
+      "example_maya": "Xapuibʼ kuxh bʼantaʼn chalabʼ estaʼneʼ ve maas chan kuxh chalabʼ",
+      "example_spa": "Las persona sólo se agarraron",
+      "dialect": null
+    }
+  ],
+  "uuid": "87f8ced7-fd1f-41bc-8d3b-ffbad72af353"
+}

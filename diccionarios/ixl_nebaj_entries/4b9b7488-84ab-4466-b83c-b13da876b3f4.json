@@ -1,0 +1,19 @@
+{
+  "entryWord": "La",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Partícula que indica tiempo futuro",
+  "definitionDialect": "",
+  "additional_text": "PartT Var La",
+  "examples": [
+    {
+      "example_maya": "Laʼ bʼen in tu tenam qʼejal",
+      "example_spa": "Mañana iré al pueblo",
+      "dialect": null
+    }
+  ],
+  "uuid": "4b9b7488-84ab-4466-b83c-b13da876b3f4"
+}

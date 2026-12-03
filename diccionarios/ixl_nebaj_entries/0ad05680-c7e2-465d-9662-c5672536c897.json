@@ -1,0 +1,19 @@
+{
+  "entryWord": "Etz kʼool",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Huésped",
+  "definitionDialect": "",
+  "additional_text": "SCL Avetz kʼool Var Etz kʼaol SR Etz S Kʼool",
+  "examples": [
+    {
+      "example_maya": "Maʼt veʼt unqʼa etz kʼool tuitenam",
+      "example_spa": "Los huéspedes ya se regresaron para sus pueblos",
+      "dialect": null
+    }
+  ],
+  "uuid": "0ad05680-c7e2-465d-9662-c5672536c897"
+}

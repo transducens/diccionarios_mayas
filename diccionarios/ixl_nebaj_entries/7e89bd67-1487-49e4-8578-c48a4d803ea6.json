@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hueso,",
+  "definitionDialect": "",
+  "additional_text": "SAs Abʼajil bʼajaj s Bʼaj",
+  "examples": [
+    {
+      "example_maya": "Kat techbʼu txʼiʼ maʼl u bʼajil kaay",
+      "example_spa": "El perro se comió un hueso de caballo",
+      "dialect": null
+    }
+  ],
+  "uuid": "7e89bd67-1487-49e4-8578-c48a4d803ea6"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼaramaanchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hincharse (sólo venas)",
+  "definitionDialect": "",
+  "additional_text": "VI Bʼaramaani Bʼaramaan P Bʼar",
+  "examples": [
+    {
+      "example_maya": "Kat bʼaramaan maʼl u ibʼotxʼ tiʼ unqʼabʼ",
+      "example_spa": "Se me hinchó una vena del brazo",
+      "dialect": null
+    }
+  ],
+  "uuid": "0cc17f1d-f3af-4355-8ee4-ce941f07aff5"
+}

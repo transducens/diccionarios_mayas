@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼakanaal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Curandero, pintor, lustrador",
+  "definitionDialect": "",
+  "additional_text": "SInv Atzʼakanaal",
+  "examples": [
+    {
+      "example_maya": "Tzʼakanaal u naj va kat vilkan tu tenam",
+      "example_spa": "Es pintor el hombre que vi en el pueblo ",
+      "dialect": null
+    }
+  ],
+  "uuid": "607ee04f-8002-4c56-aa45-5a7315ace79f"
+}

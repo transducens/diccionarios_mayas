@@ -1,0 +1,19 @@
+{
+  "entryWord": "Palankaan",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Palangana",
+  "definitionDialect": "",
+  "additional_text": "SInv Apalankaan Var Palankaana Palangana",
+  "examples": [
+    {
+      "example_maya": "Unloqʼ maʼl unpalankan eʼteʼ",
+      "example_spa": "Ayer compré una palangana",
+      "dialect": null
+    }
+  ],
+  "uuid": "af6e6c14-662d-4b51-9762-d53f27dcc1ac"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "Xin",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ixinil Gente de Santa Eulalia o los habitantes de Kanjobal",
+  "definitionDialect": "",
+  "additional_text": "SGent",
+  "examples": [
+    {
+      "example_maya": "Mamaʼla xin at tu alteya juʼ aʼ",
+      "example_spa": "Hay muchos Santa Eulateños en la aldea Jua",
+      "dialect": null
+    },
+    {
+      "example_maya": "Nimal unqʼa xin ni chustibʼ tu chinaʼpul",
+      "example_spa": "Hay muchos kanjobales que estudian en Huehuetenango",
+      "dialect": null
+    }
+  ],
+  "uuid": "5907b33d-65e6-44a5-986f-378780083a48"
+}

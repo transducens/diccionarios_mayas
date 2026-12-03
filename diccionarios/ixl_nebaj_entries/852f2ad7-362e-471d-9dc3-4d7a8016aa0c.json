@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kuulixh",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cierta hierba comestible",
+  "definitionDialect": "",
+  "additional_text": "SInv Akuulixh, kuulixhaj",
+  "examples": [
+    {
+      "example_maya": "Maʼt ikʼayi ak untxutx kuulixh tu kʼayibʼal",
+      "example_spa": "Mi mamá se fue a vender esta hierba al mercado",
+      "dialect": null
+    }
+  ],
+  "uuid": "852f2ad7-362e-471d-9dc3-4d7a8016aa0c"
+}

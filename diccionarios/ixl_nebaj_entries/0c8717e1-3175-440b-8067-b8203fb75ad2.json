@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼokbʼichil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Humedecerse",
+  "definitionDialect": "",
+  "additional_text": "VI Bʼokbʼi Adj Bʼok",
+  "examples": [
+    {
+      "example_maya": "Kat bʼokbʼiy vatz txʼavaʼ taʼn jabʼal",
+      "example_spa": "El suelo se humedeció por la lluvia",
+      "dialect": null
+    }
+  ],
+  "uuid": "0c8717e1-3175-440b-8067-b8203fb75ad2"
+}

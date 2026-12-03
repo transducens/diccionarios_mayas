@@ -1,0 +1,24 @@
+{
+  "entryWord": "Vaʼy",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hambre",
+  "definitionDialect": "",
+  "additional_text": "SInv Avaʼy, vaʼyaj",
+  "examples": [
+    {
+      "example_maya": "Maas chit vaʼy nunnacheʼ",
+      "example_spa": "Yo siento mucha hambre",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ech unbʼaneʼ pajul maas chit vaʼy unnacha",
+      "example_spa": "Así me pasó una vez, yo ya tenía mucha hambre",
+      "dialect": null
+    }
+  ],
+  "uuid": "b2e42032-3a59-4367-ac7f-71fb8633ef05"
+}

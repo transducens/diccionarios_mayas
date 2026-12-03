@@ -1,0 +1,19 @@
+{
+  "entryWord": "Puʼtzin",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sapo",
+  "definitionDialect": "",
+  "additional_text": "SInv Apuʼtzin, puʼtzinaj SPuʼtzin",
+  "examples": [
+    {
+      "example_maya": "Kat xoʼv u xaak taʼn puʼtzin",
+      "example_spa": "El niño se asustó por el sapo",
+      "dialect": null
+    }
+  ],
+  "uuid": "8f3918f5-5af7-423d-a114-9d1baacebb86"
+}

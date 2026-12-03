@@ -1,0 +1,19 @@
+{
+  "entryWord": "Oy",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Regalo",
+  "definitionDialect": "",
+  "additional_text": "SNP Oy",
+  "examples": [
+    {
+      "example_maya": "Oy kuxh vas unxaʼp bʼanel",
+      "example_spa": "Mis zapatos son un regalo que me dieron",
+      "dialect": null
+    }
+  ],
+  "uuid": "76acd504-d96c-4e4f-bee9-cadb591f29c2"
+}

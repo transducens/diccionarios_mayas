@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼuchbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Palmo, cuarta (medida)",
+  "definitionDialect": "",
+  "additional_text": "SInv Kʼuchbʼal, akʼuchbʼal Guía Gesto Brújula",
+  "examples": [
+    {
+      "example_maya": "Kaʼkʼuchbaʼl ivatz u sameʼ",
+      "example_spa": "El morral tiene dos cuartas de anchura",
+      "dialect": null
+    }
+  ],
+  "uuid": "a79aa6a2-38cd-4e05-abaf-8fcf9d4f549f"
+}

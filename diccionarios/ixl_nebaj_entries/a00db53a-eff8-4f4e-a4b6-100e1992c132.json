@@ -1,0 +1,19 @@
+{
+  "entryWord": "Achoʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Contar",
+  "definitionDialect": "",
+  "additional_text": "VT Aacha Achul Un recuento, contar de una vez SInv Achbʼal Contador (instrumento) PP Achel Contado SAgent Achvil Contador (persona) VI Achonchil Contar VT Ach",
+  "examples": [
+    {
+      "example_maya": "Ni tach u xaak unqʼa ikarneeloʼ",
+      "example_spa": "El niño cuenta sus ovejas",
+      "dialect": null
+    }
+  ],
+  "uuid": "a00db53a-eff8-4f4e-a4b6-100e1992c132"
+}

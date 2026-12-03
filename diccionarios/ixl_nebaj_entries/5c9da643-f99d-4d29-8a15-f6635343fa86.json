@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cuero",
+  "definitionDialect": "",
+  "additional_text": "SInv Atzʼuʼm, tzʼuʼmaj",
+  "examples": [
+    {
+      "example_maya": "Tzʼuʼm xaʼp kuxh nu voksa",
+      "example_spa": "Yo sólo uso zapatos de cuero",
+      "dialect": null
+    }
+  ],
+  "uuid": "5c9da643-f99d-4d29-8a15-f6635343fa86"
+}

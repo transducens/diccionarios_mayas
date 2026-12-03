@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼaul kaaxha",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Baúl, cofre Ataúd",
+  "definitionDialect": "",
+  "additional_text": "SCL Abʼaul kaaxha, bʼaulaj kaaxha s Bʼaul s Kaaxha",
+  "examples": [
+    {
+      "example_maya": "At u bʼaul kaaxha tu kabʼal",
+      "example_spa": "El ataúd está en la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "df2d602c-48b2-4285-a5f5-7ca640bbe903"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaaxha",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Caja, cofre Ataúd",
+  "definitionDialect": "",
+  "additional_text": "SInv Akaaxha,",
+  "examples": [
+    {
+      "example_maya": "Chaʼx tiʼ u kaaxha",
+      "example_spa": "La caja es de color verde",
+      "dialect": null
+    }
+  ],
+  "uuid": "7ea595a9-6d0c-451c-8e27-c5b5fe701ad7"
+}

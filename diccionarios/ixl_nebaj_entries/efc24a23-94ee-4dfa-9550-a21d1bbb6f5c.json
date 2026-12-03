@@ -1,0 +1,19 @@
+{
+  "entryWord": "Oktoor",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Médico, doctor",
+  "definitionDialect": "",
+  "additional_text": "SInv Avoktoor, oktooraj",
+  "examples": [
+    {
+      "example_maya": "Maʼtʼin xeʼ oktoor tu tenam",
+      "example_spa": "Voy al pueblo donde el doctor",
+      "dialect": null
+    }
+  ],
+  "uuid": "efc24a23-94ee-4dfa-9550-a21d1bbb6f5c"
+}

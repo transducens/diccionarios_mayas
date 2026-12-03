@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aʼcheʼv",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Escarcha, nieve",
+  "definitionDialect": "",
+  "additional_text": "Scs s Aʼ s Chʼev",
+  "examples": [
+    {
+      "example_maya": "Kat itzajsa aʼcheʼv unqʼa itzajeʼ",
+      "example_spa": "La escarcha quemó mis hierbas (comestibles)",
+      "dialect": null
+    }
+  ],
+  "uuid": "b1421df2-4772-4074-89d7-a95baaf562e0"
+}

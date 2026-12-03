@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vokʼoʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tocar (como la puerta)",
+  "definitionDialect": "",
+  "additional_text": "VT Avokʼa, vokʼon VT Vokʼoʼyuʼm Tocar varias veces",
+  "examples": [
+    {
+      "example_maya": "Kat vokʼon naj vatz kaʼbʼal",
+      "example_spa": "Toco la puerta",
+      "dialect": null
+    }
+  ],
+  "uuid": "2d3d8053-08a1-4661-a5ad-267e30acd17c"
+}

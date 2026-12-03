@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzanaʼnanchil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tocar la cuerda de la guitarra varias veces",
+  "definitionDialect": "spa",
+  "additional_text": "VI Tzanaʼnani",
+  "examples": [
+    {
+      "example_maya": "Qaatzaneʼ xeʼt naj tzanaʼnani tiʼ kitaara",
+      "example_spa": "Hace rato que empezó él a tocar la guitarra",
+      "dialect": null
+    }
+  ],
+  "uuid": "0a630a20-bfaa-4efb-b82e-7b6b05e36aac"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xotel bʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Agujero (de aguja)",
+  "definitionDialect": "",
+  "additional_text": "SCL Xotelaj bʼaj",
+  "examples": [
+    {
+      "example_maya": "Tzʼubʼ chit ixotel u bʼajeʼ",
+      "example_spa": "Tan chiquito el agujero de la aguja",
+      "dialect": null
+    }
+  ],
+  "uuid": "322ae9fe-b4b6-49c9-a46a-8c3f6c00e94e"
+}

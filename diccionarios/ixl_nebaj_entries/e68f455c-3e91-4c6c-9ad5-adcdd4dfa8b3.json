@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chʼis",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Basura",
+  "definitionDialect": "",
+  "additional_text": "SInv Achʼis, Chʼisaj Var Tzʼis s Chʼis",
+  "examples": [
+    {
+      "example_maya": "Nitzʼeʼsa naj Xhuʼl unqʼa chʼis",
+      "example_spa": "José quema las basura",
+      "dialect": null
+    }
+  ],
+  "uuid": "e68f455c-3e91-4c6c-9ad5-adcdd4dfa8b3"
+}

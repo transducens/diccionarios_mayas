@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼisonchil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Silbar Cuando la mujer silba por emoción o por tristeza",
+  "definitionDialect": "spa",
+  "additional_text": "VI Bʼisoni Var Isonchil At Bʼis",
+  "examples": [
+    {
+      "example_maya": "Nibʼison ixoj Maʼl xeʼ ichem",
+      "example_spa": "María silba al estar tejiendo",
+      "dialect": null
+    }
+  ],
+  "uuid": "a4b8c7bd-3a2e-449b-b051-4c76fe2bf28a"
+}

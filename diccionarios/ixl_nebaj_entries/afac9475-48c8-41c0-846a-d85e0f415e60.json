@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yaabʼ txʼiʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Perro con rabia",
+  "definitionDialect": "",
+  "additional_text": "SCL Yaabʼ txʼiaj",
+  "examples": [
+    {
+      "example_maya": "Kat unyatzʼ maʼl ok yaabʼ txʼiʼ",
+      "example_spa": "Yo maté un perro con rabia",
+      "dialect": null
+    }
+  ],
+  "uuid": "afac9475-48c8-41c0-846a-d85e0f415e60"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vaaxil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ocho (8)",
+  "definitionDialect": "",
+  "additional_text": "NúmCard",
+  "examples": [
+    {
+      "example_maya": "Vaaxiil kesaal kat vaqʼ unkamiʼxh",
+      "example_spa": "Ocho quetzales me costó la camisa",
+      "dialect": null
+    }
+  ],
+  "uuid": "859cd964-a310-4803-9920-95e09b9a655b"
+}

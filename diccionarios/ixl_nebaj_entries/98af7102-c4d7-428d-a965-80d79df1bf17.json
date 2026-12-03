@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vox",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Espuma, burbujas",
+  "definitionDialect": "Español",
+  "additional_text": "SInv Avox, voxaj",
+  "examples": [
+    {
+      "example_maya": "Mamaʼla vox xhabʼoon xeʼ aʼ",
+      "example_spa": "En el agua hay mucha espuma de jabón",
+      "dialect": null
+    }
+  ],
+  "uuid": "98af7102-c4d7-428d-a965-80d79df1bf17"
+}

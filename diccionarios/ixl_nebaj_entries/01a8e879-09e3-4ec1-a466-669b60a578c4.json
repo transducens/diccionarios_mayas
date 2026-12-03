@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzavonchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gritar: gato de monte",
+  "definitionDialect": "",
+  "additional_text": "vI Tzavoni Var Tzavaʼvanchil",
+  "examples": [
+    {
+      "example_maya": "Qaatzaneʼ xeʼt u yakeʼ tzavoni",
+      "example_spa": "Desde hace rato empezó el gato de monte a gritar",
+      "dialect": null
+    }
+  ],
+  "uuid": "01a8e879-09e3-4ec1-a466-669b60a578c4"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Neʼ ichʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cuarto creciente, menguante",
+  "definitionDialect": "",
+  "additional_text": "SCL Adj Nebʼ s Ichʼ",
+  "examples": [
+    {
+      "example_maya": "Chʼiʼumal kamkuxh laʼ qava tul neʼnal ichʼ",
+      "example_spa": "Es bueno sembrar cualquier cosa cuando es cuarto creciente",
+      "dialect": null
+    }
+  ],
+  "uuid": "ab446b8d-d89f-4bd2-83ce-9d45c52b087d"
+}

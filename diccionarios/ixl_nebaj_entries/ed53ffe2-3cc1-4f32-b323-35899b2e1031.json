@@ -1,0 +1,19 @@
+{
+  "entryWord": "Paal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Friegaplatos",
+  "definitionDialect": "",
+  "additional_text": "SInv Apaal, paalaj s Paal Tzeʼ",
+  "examples": [
+    {
+      "example_maya": "Maas chit ivatz u paal",
+      "example_spa": "El friegaplatos tiene muchas frutas",
+      "dialect": null
+    }
+  ],
+  "uuid": "ed53ffe2-3cc1-4f32-b323-35899b2e1031"
+}

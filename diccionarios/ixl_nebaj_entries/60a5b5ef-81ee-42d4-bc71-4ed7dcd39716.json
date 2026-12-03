@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xoʼlqʼabʼiʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Medir con jeme",
+  "definitionDialect": "",
+  "additional_text": "SCL Axoʼlqʼabʼi, xol qʼabʼin",
+  "examples": [
+    {
+      "example_maya": "Xoʼl qʼabʼul kuxh chem kat unbʼana",
+      "example_spa": "Sólo un jeme del tejido pude hacer",
+      "dialect": null
+    }
+  ],
+  "uuid": "60a5b5ef-81ee-42d4-bc71-4ed7dcd39716"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aqʼombʼeʼn",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Trabajo ya hecho",
+  "definitionDialect": "",
+  "additional_text": "SInv Avaqʼombʼen s Aqʼon",
+  "examples": [
+    {
+      "example_maya": "Aʼ taqʼombʼeʼn ixoj Taa u vaaʼ",
+      "example_spa": "Este es el trabajo de Marta",
+      "dialect": null
+    }
+  ],
+  "uuid": "2e6fc584-5461-4fb8-8a3a-5bf38d2eccd4"
+}

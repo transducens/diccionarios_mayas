@@ -1,0 +1,24 @@
+{
+  "entryWord": "Koontraibʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacerse enemigos, enemistarse",
+  "definitionDialect": "",
+  "additional_text": "VRefl S Koontra Contra",
+  "examples": [
+    {
+      "example_maya": "Kat ikoontra tibʼ unqʼa naj tiʼ u tal ixojeʼ",
+      "example_spa": "Los hombres se enemistaron por la muchachita",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kat ikoontra tibʼ naj Laʼs tukʼ naj Maxh tiʼ u ixojeʼ",
+      "example_spa": "Francisco y Tomás se enemistaron por la muchacha",
+      "dialect": null
+    }
+  ],
+  "uuid": "1e07d38a-3192-42d2-bc1c-4fcd504fc0bb"
+}

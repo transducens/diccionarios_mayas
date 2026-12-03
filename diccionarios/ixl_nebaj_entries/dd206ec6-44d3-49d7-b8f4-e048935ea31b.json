@@ -1,0 +1,19 @@
+{
+  "entryWord": "Riiple",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rifle",
+  "definitionDialect": "",
+  "additional_text": "SInv Ariiple, riipleaj",
+  "examples": [
+    {
+      "example_maya": "Kat maapiy unriiple",
+      "example_spa": "Ya me quitaron el rifle",
+      "dialect": null
+    }
+  ],
+  "uuid": "dd206ec6-44d3-49d7-b8f4-e048935ea31b"
+}

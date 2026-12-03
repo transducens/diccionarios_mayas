@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xakʼuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer ralo tela, canasto",
+  "definitionDialect": "",
+  "additional_text": "VT Axakʼu EN Xakʼul Hicieron ralo",
+  "examples": [
+    {
+      "example_maya": "Axakʼu unxuʼk",
+      "example_spa": "Hiciste rala mi canasta",
+      "dialect": null
+    }
+  ],
+  "uuid": "d14243e3-457b-41a2-897a-9f900b9b3ae3"
+}

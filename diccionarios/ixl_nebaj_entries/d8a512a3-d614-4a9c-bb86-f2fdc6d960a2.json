@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jatpuul",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Varias veces ¿Cuántas veces?",
+  "definitionDialect": "",
+  "additional_text": "Part Adv Part Jat Part Pajul",
+  "examples": [
+    {
+      "example_maya": "Jatpuul kuxh kat oon u ixojeʼ",
+      "example_spa": "La mujer llegó varias veces",
+      "dialect": null
+    }
+  ],
+  "uuid": "d8a512a3-d614-4a9c-bb86-f2fdc6d960a2"
+}

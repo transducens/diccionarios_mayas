@@ -1,0 +1,24 @@
+{
+  "entryWord": "Tzatz",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Espeso (a)",
+  "definitionDialect": "",
+  "additional_text": "Adj Tzatzal",
+  "examples": [
+    {
+      "example_maya": "Tzatz chit ukʼaʼ kat ibʼan ixoj Maʼl",
+      "example_spa": "María hizo la bebida muy espesa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tzatz chit ukʼaʼ",
+      "example_spa": "Tan espesa la bebida",
+      "dialect": null
+    }
+  ],
+  "uuid": "af268fc5-3077-41f0-be65-7c454801f325"
+}

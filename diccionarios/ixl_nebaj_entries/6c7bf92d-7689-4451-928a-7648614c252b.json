@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼiichiil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Un poco cada uno",
+  "definitionDialect": "spa",
+  "additional_text": "Adv",
+  "examples": [
+    {
+      "example_maya": "Bʼiichiil kuxh ibʼen u chibʼeʼ vatz chajnaj",
+      "example_spa": "Cada uno de ellos recibieron un poco de carne",
+      "dialect": null
+    }
+  ],
+  "uuid": "6c7bf92d-7689-4451-928a-7648614c252b"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Muaʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sombrear",
+  "definitionDialect": "",
+  "additional_text": "VT Amua, muan PP Muamal Está sombreado VT Mua",
+  "examples": [
+    {
+      "example_maya": "Nimua ok tzeʼa u koʼm",
+      "example_spa": "Este árbol sombrea a la milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "670bea66-64c2-43e3-90cf-a10969a273b8"
+}

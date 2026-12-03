@@ -1,0 +1,24 @@
+{
+  "entryWord": "Viʼ qʼabʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Dedo",
+  "definitionDialect": "",
+  "additional_text": "SDS Viʼ aqʼabʼ, viʼ qʼabʼaj",
+  "examples": [
+    {
+      "example_maya": "Vaʼl ichʼoʼn viʼ unqʼabʼ",
+      "example_spa": "Como me duele el dedo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kat ichiʼ maʼl u txiʼlatxoo viʼ unqʼabʼ",
+      "example_spa": "Una culebra me mordió el dedo",
+      "dialect": null
+    }
+  ],
+  "uuid": "d9ac1e6c-66ad-46fb-92e6-b23fe0265d3c"
+}

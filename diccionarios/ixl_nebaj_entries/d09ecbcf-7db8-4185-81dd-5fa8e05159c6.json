@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xolbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Colores",
+  "definitionDialect": "",
+  "additional_text": "SInv Axolbʼal, xolbʼalaj",
+  "examples": [
+    {
+      "example_maya": "Kech kaʼl unqʼa unxolbʼal xxii tzitzaʼ?",
+      "example_spa": "Dónde están mis colores para teñir hilo?",
+      "dialect": null
+    }
+  ],
+  "uuid": "d09ecbcf-7db8-4185-81dd-5fa8e05159c6"
+}

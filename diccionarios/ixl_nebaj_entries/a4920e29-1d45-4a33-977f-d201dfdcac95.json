@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼam",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Préstamo, mozo, jornalero, alquiler",
+  "definitionDialect": "",
+  "additional_text": "SInv Akʼam, kʼamaj s Kʼam",
+  "examples": [
+    {
+      "example_maya": "Yeʼl unqʼa unkʼam uloj",
+      "example_spa": "Mis mozos no han venido",
+      "dialect": null
+    }
+  ],
+  "uuid": "a4920e29-1d45-4a33-977f-d201dfdcac95"
+}

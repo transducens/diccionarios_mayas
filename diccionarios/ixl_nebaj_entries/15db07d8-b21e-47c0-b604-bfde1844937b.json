@@ -1,0 +1,19 @@
+{
+  "entryWord": "Venuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tirar, como un plato en la mesa, para que suene",
+  "definitionDialect": "",
+  "additional_text": "VT Venun",
+  "examples": [
+    {
+      "example_maya": "Kam bʼantaʼn u pulaato kat avena viʼ meexha",
+      "example_spa": "Por qué tiraste el plato sobre la mesa?",
+      "dialect": null
+    }
+  ],
+  "uuid": "15db07d8-b21e-47c0-b604-bfde1844937b"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jachʼuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cortar con tijera, comer o morder elote",
+  "definitionDialect": "",
+  "additional_text": "VT Ajachʼu, jachʼun PP Jachʼumal Cortado con tijeras VT Jachʼu",
+  "examples": [
+    {
+      "example_maya": "Kat ijachʼu ixoj Mat iviʼ",
+      "example_spa": "Magdalena se cortó el cabello",
+      "dialect": null
+    }
+  ],
+  "uuid": "363cc7a3-4eec-47ce-81a4-8595e9c896fa"
+}

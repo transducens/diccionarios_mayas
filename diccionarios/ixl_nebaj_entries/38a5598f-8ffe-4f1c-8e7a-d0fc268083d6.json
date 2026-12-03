@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yekʼil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Fuerza",
+  "definitionDialect": "",
+  "additional_text": "SInv Ayekʼil, yekʼilaj",
+  "examples": [
+    {
+      "example_maya": "Yekʼil txa Xhun",
+      "example_spa": "Con fuerza vos Juan",
+      "dialect": null
+    }
+  ],
+  "uuid": "38a5598f-8ffe-4f1c-8e7a-d0fc268083d6"
+}

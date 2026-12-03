@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chelkin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ancho (tela, mesa, etc)",
+  "definitionDialect": "spa",
+  "additional_text": "Adj Chelkinaj P Chel",
+  "examples": [
+    {
+      "example_maya": "Aʼ chit chelkin bʼeyeʼ ni tel Chinaʼpul la oon Chiaantan",
+      "example_spa": "La carretera que conduce de Huehuetenango a chiantla es muy ancha",
+      "dialect": null
+    }
+  ],
+  "uuid": "a0dbe868-6c97-44e1-be2e-e7f386421588"
+}

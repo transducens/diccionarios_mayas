@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vaja",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sexto",
+  "definitionDialect": "",
+  "additional_text": "NúmOrd",
+  "examples": [
+    {
+      "example_maya": "U vaja meertoma kat tzʼeʼi",
+      "example_spa": "El sexto mayordomo fue el que se quemó",
+      "dialect": null
+    }
+  ],
+  "uuid": "0e84d86c-d281-4c03-8e00-65c9c3ffcf84"
+}

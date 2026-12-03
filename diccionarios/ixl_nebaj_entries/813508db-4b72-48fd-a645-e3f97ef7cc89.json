@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzoloʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Surcar, alinear",
+  "definitionDialect": "",
+  "additional_text": "VT SAgent Tzolonaal Persona que pone en fila algo VT Tzoloʼyuʼm Enfilar, visitar varias veces",
+  "examples": [
+    {
+      "example_maya": "Tzolbʼen xan viʼ tzeʼ",
+      "example_spa": "Hay que hacer surcos de adobe sobre el palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "813508db-4b72-48fd-a645-e3f97ef7cc89"
+}

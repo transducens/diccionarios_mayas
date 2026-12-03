@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kolom",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Travesaño",
+  "definitionDialect": "",
+  "additional_text": "SInv Akolom , kolomaj Var Kol S Kolom",
+  "examples": [
+    {
+      "example_maya": "Nim chit tiʼ ikolom u peʼ",
+      "example_spa": "El travesaño del comal es muy grueso",
+      "dialect": null
+    }
+  ],
+  "uuid": "71319ee6-4b4c-438b-9b3e-a8c5d25e0bff"
+}

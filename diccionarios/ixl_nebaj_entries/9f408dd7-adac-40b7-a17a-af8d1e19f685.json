@@ -1,0 +1,19 @@
+{
+  "entryWord": "Puunto",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Regular",
+  "definitionDialect": "",
+  "additional_text": "Adj Puuntoaj",
+  "examples": [
+    {
+      "example_maya": "Puunto kuxh ixaj u qʼantzeʼ",
+      "example_spa": "La hoja del árbol de alizo es regular",
+      "dialect": null
+    }
+  ],
+  "uuid": "9f408dd7-adac-40b7-a17a-af8d1e19f685"
+}

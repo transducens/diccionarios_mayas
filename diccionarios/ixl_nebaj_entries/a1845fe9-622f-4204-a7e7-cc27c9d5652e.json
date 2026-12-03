@@ -1,0 +1,19 @@
+{
+  "entryWord": "Muʼenaʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sembrar semillas ya sea en la almáciga o en un recipiente",
+  "definitionDialect": "",
+  "additional_text": "VT Amuʼenj, muʼenan VT Muʼena",
+  "examples": [
+    {
+      "example_maya": "Kat imuʼena naj Maxh bʼaqʼ ich",
+      "example_spa": "Tomás sembró pepitas de chile",
+      "dialect": null
+    }
+  ],
+  "uuid": "a1845fe9-622f-4204-a7e7-cc27c9d5652e"
+}

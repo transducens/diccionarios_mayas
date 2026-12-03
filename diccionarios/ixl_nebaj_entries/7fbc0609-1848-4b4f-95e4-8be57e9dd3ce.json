@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzumel",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Marido, esposo",
+  "definitionDialect": "",
+  "additional_text": "SInv Atzumel, tzumelaj",
+  "examples": [
+    {
+      "example_maya": "Kajayil chit veʼt unqʼa vanabʼ ataj veʼt itzumel",
+      "example_spa": "Todas mis hermanas ya tienen esposo",
+      "dialect": null
+    }
+  ],
+  "uuid": "7fbc0609-1848-4b4f-95e4-8be57e9dd3ce"
+}

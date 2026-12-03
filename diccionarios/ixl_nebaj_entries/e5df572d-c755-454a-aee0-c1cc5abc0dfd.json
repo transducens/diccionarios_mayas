@@ -1,0 +1,19 @@
+{
+  "entryWord": "Saj tziʼ vatz",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Comadreja",
+  "definitionDialect": "",
+  "additional_text": "SCl Txoo",
+  "examples": [
+    {
+      "example_maya": "Maas chit unqʼa saj tziʼ vatz tiʼ unqʼa tzuyeʼ ech txoeʼ mes",
+      "example_spa": "Las comadrejas son buenas para cazar las ratas, al igual que el gato",
+      "dialect": null
+    }
+  ],
+  "uuid": "e5df572d-c755-454a-aee0-c1cc5abc0dfd"
+}

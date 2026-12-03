@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzeʼil tiʼ qul",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Espinazo",
+  "definitionDialect": "",
+  "additional_text": "SDS",
+  "examples": [
+    {
+      "example_maya": "Vaʼl chit ichʼoʼn ibʼajil tzeʼil tiʼ unqul",
+      "example_spa": "Como me duelen los huesos del espinazo",
+      "dialect": null
+    }
+  ],
+  "uuid": "9531bcef-d648-4cc0-82d3-7ea03d5e9a3c"
+}

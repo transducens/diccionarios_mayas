@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼooqʼol viʼ qʼabʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Dedo medio",
+  "definitionDialect": "",
+  "additional_text": "sds Var Bʼoqʼ qʼabʼ",
+  "examples": [
+    {
+      "example_maya": "Sipkʼinaj bʼooqʼol viʼ iqʼabʼ naj Lixh",
+      "example_spa": "Andrés tiene hinchado el dedo medio",
+      "dialect": null
+    }
+  ],
+  "uuid": "689d262a-d23d-4dbf-906c-01302e693b2a"
+}

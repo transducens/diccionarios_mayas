@@ -1,0 +1,24 @@
+{
+  "entryWord": "Umaj",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Un, una, uno",
+  "definitionDialect": "",
+  "additional_text": "Núm Card Var Umaʼj",
+  "examples": [
+    {
+      "example_maya": "At maʼj labʼeʼ xoʼl va maas paasantzii",
+      "example_spa": "Entre ellos hay alguno que es desobediente",
+      "dialect": null
+    },
+    {
+      "example_maya": "Umaj kuxh chanaj laʼ bʼeni",
+      "example_spa": "Sólo uno de ellos se va a ir",
+      "dialect": null
+    }
+  ],
+  "uuid": "adfbbd18-847f-4c14-b75e-b8ae8a7737af"
+}

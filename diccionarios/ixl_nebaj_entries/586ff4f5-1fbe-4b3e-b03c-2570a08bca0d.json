@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼijyaabʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Alacrán, escorpión",
+  "definitionDialect": "spa",
+  "additional_text": "SCs Adj Bʼij S Yaabʼ",
+  "examples": [
+    {
+      "example_maya": "Nim chit ichʼii bʼijyaabʼ",
+      "example_spa": "El alacrán está muy grande",
+      "dialect": null
+    }
+  ],
+  "uuid": "586ff4f5-1fbe-4b3e-b03c-2570a08bca0d"
+}

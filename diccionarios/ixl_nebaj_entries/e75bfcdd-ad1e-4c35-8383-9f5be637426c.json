@@ -1,0 +1,19 @@
+{
+  "entryWord": "Altziʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ofrecer",
+  "definitionDialect": "",
+  "additional_text": "VT Avaltziʼi altziʼn PP Altziʼmal Ofrecido",
+  "examples": [
+    {
+      "example_maya": "Kat taltziʼi ixoj Maʼl u ixbʼuʼj sve",
+      "example_spa": "María me ofreció el rebozo",
+      "dialect": null
+    }
+  ],
+  "uuid": "e75bfcdd-ad1e-4c35-8383-9f5be637426c"
+}

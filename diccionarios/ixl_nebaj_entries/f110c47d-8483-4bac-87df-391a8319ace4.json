@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aqʼbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Noche",
+  "definitionDialect": "",
+  "additional_text": "SInv SInv Aqʼbʼal",
+  "examples": [
+    {
+      "example_maya": "Laʼ ul u aatzʼak sʼaqʼbʼal, cheel",
+      "example_spa": "El médico vendrá hoy en la noche",
+      "dialect": null
+    }
+  ],
+  "uuid": "f110c47d-8483-4bac-87df-391a8319ace4"
+}

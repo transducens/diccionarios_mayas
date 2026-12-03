@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qichunchil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Venir resbalándose de un cerro",
+  "definitionDialect": "",
+  "additional_text": "VI Qichuni Qichun Al Qich,",
+  "examples": [
+    {
+      "example_maya": "Kat qichun itzaa maʼl u tzeʼ vatz vitz taʼn jabʼal",
+      "example_spa": "El palo se vino resbalando del cerro por la lluvia",
+      "dialect": null
+    }
+  ],
+  "uuid": "7d4290dd-38af-4e68-8a82-5c9eab8b71a1"
+}

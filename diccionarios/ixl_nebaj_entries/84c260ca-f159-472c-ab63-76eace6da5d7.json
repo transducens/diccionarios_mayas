@@ -1,0 +1,19 @@
+{
+  "entryWord": "Am",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tarántula",
+  "definitionDialect": "",
+  "additional_text": "SInv Avam Amaj s Am",
+  "examples": [
+    {
+      "example_maya": "Kat iyatzʼ ak pap Xhaʼp maʼl u am tu itxʼavaʼ",
+      "example_spa": "Don Sebastián mató una tarántula en su terreno",
+      "dialect": null
+    }
+  ],
+  "uuid": "84c260ca-f159-472c-ab63-76eace6da5d7"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Oxoxil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "De tres en tres",
+  "definitionDialect": "",
+  "additional_text": "NúmDist Núm Ox",
+  "examples": [
+    {
+      "example_maya": "Oxoxil kuxh ipal unqʼa kaneeroʼ viʼ qʼaaʼ",
+      "example_spa": "Las ovejas pasan en el puente de tres en tres",
+      "dialect": null
+    }
+  ],
+  "uuid": "983ec4b2-f5bd-43cb-a40c-6ccd73ed3d3e"
+}

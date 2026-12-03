@@ -1,0 +1,19 @@
+{
+  "entryWord": "Itzaj",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hierba comestible",
+  "definitionDialect": "",
+  "additional_text": "SInv Avitzaj, itzaaj S Itzaj",
+  "examples": [
+    {
+      "example_maya": "Bʼen unkʼayi itzaj tu kʼayibʼal",
+      "example_spa": "Iré a vender hierbas comestibles al mercado",
+      "dialect": null
+    }
+  ],
+  "uuid": "47310ada-8234-4635-80f6-f6aef3e3dd35"
+}

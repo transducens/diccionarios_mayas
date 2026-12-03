@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaʼkabʼil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "De dos en dos; poco por poco",
+  "definitionDialect": "",
+  "additional_text": "NumDist Núm Kaʼ",
+  "examples": [
+    {
+      "example_maya": "Kaʼkabʼil tzeqʼot tibʼ unqʼa kaneeroʼ",
+      "example_spa": "Las ovejas se van de dos en dos",
+      "dialect": null
+    }
+  ],
+  "uuid": "780e029b-d6ab-4330-8f6c-2abe9c47c1c0"
+}

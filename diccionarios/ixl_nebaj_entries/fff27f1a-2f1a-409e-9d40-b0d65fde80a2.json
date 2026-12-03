@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chaqʼaala",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Prado, pradera, llanura cubierta de pasto",
+  "definitionDialect": "",
+  "additional_text": "SInv Achaqʼaala, chaqʼaalaaj Var Chaqʼala s Chaqʼaala",
+  "examples": [
+    {
+      "example_maya": "At unkaay tu chaqʼaala",
+      "example_spa": "Mi caballo está en el prado",
+      "dialect": null
+    }
+  ],
+  "uuid": "fff27f1a-2f1a-409e-9d40-b0d65fde80a2"
+}

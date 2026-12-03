@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ilbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Binocular, largavista, telescopio, microscopio",
+  "definitionDialect": "",
+  "additional_text": "SInst Avilbʼal, ilbʼalaj VT Il",
+  "examples": [
+    {
+      "example_maya": "Kat iloqʼ ak unpap maʼl ilbʼal",
+      "example_spa": "Mi tío compró un binocular",
+      "dialect": null
+    }
+  ],
+  "uuid": "542cf88f-9398-41d6-8022-1eacce9a3fdb"
+}

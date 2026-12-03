@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ijleʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cargo, Oficio",
+  "definitionDialect": "",
+  "additional_text": "SInv Avijleʼm ijleʼmaj s Ijleʼ",
+  "examples": [
+    {
+      "example_maya": "Yeʼ ni tuch veleʼ taʼn u vijleʼmeʼ",
+      "example_spa": "No puedo salir por el cargo que tengo",
+      "dialect": null
+    }
+  ],
+  "uuid": "03b10bb1-fe81-4fea-8b63-11c9b07aa836"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Maayuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Quitar varias veces",
+  "definitionDialect": "",
+  "additional_text": "VT Amaayu, maayun Maayu VT Maa VT Maa",
+  "examples": [
+    {
+      "example_maya": "Ni kuxh imaayu u xaak ipeloʼt tal titzʼin",
+      "example_spa": "El niño le quita varias veces la pelota a su hermanito",
+      "dialect": null
+    }
+  ],
+  "uuid": "7a3f49e3-d4f4-4155-b8f5-315df3ad3512"
+}

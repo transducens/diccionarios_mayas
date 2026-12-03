@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼaʼuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Vaciar líquido en la boca o en un trasto",
+  "definitionDialect": "",
+  "additional_text": "VT Kʼaʼu, kʼaʼun VT Kʼaʼu",
+  "examples": [
+    {
+      "example_maya": "Kat ikʼaʼu tzan ixoj Mat aʼ tu lemeeta",
+      "example_spa": "Magdalena vació la botella del agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "dd3134f7-49d6-48ba-9ce2-9645cc2a98c2"
+}

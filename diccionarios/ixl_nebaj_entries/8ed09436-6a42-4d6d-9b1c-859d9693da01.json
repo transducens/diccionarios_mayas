@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yeʼ atixoj",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Nunca",
+  "definitionDialect": "",
+  "additional_text": "PartNeg",
+  "examples": [
+    {
+      "example_maya": "Kam bʼantaʼn vaʼ yeʼ atixoj xoʼvin tu kabʼal",
+      "example_spa": "Por qué es que nunca me he asustado en la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "8ed09436-6a42-4d6d-9b1c-859d9693da01"
+}

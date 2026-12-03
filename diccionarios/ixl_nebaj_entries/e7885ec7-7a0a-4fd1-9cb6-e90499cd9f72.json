@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kamaviil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Camohuil, vestigio, vasija",
+  "definitionDialect": "",
+  "additional_text": "SInv Akmaviil, kamaviilaj Kamaviil Camahuil SInv Kamaviil",
+  "examples": [
+    {
+      "example_maya": "Kat ilej naj Luʼ maʼl u kamaviil tu itxʼavaʼ",
+      "example_spa": "Pedro encontró una vasija de los mayas en su terreno",
+      "dialect": null
+    }
+  ],
+  "uuid": "e7885ec7-7a0a-4fd1-9cb6-e90499cd9f72"
+}

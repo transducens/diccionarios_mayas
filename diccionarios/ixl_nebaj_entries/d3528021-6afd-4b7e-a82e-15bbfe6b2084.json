@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pixhton",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "(Tortilla pequeña y gruesa)",
+  "definitionDialect": "",
+  "additional_text": "SInv",
+  "examples": [
+    {
+      "example_maya": "Pixhton kuxh laʼ veqʼo tu unbʼey qʼejal",
+      "example_spa": "Sólo pixtones voy a llevar a mi viaje mañana",
+      "dialect": null
+    }
+  ],
+  "uuid": "d3528021-6afd-4b7e-a82e-15bbfe6b2084"
+}

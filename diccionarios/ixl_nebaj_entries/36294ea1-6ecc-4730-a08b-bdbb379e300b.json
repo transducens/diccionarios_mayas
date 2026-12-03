@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tuk",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Esta partícula indica aspecto inceptivo; que la acción del verbo está por principiar",
+  "definitionDialect": "",
+  "additional_text": "PartT/A Var Tok",
+  "examples": [
+    {
+      "example_maya": "Tuk chit unchuseʼ",
+      "example_spa": "Tengo que aprender",
+      "dialect": null
+    }
+  ],
+  "uuid": "36294ea1-6ecc-4730-a08b-bdbb379e300b"
+}

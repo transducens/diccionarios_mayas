@@ -1,0 +1,29 @@
+{
+  "entryWord": "Jajoʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pedir, abrir destapar",
+  "definitionDialect": "",
+  "additional_text": "VT Ajaja, jajon VT Jajaʼyuʼm Abrir varias veces VT Jaj",
+  "examples": [
+    {
+      "example_maya": "Kat ijaj unkʼool tzumul ixaʼp sve",
+      "example_spa": "Mi hijo me pidió un par de zapatos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kat ijaj u xaak kaʼvaʼl unqʼa tziʼ kabal",
+      "example_spa": "El niño abrió las dos puertas",
+      "dialect": null
+    },
+    {
+      "example_maya": "Nimal chit puaj nijaj u xaak te itxutx",
+      "example_spa": "El niño le pide mucho dinero a su mamá",
+      "dialect": null
+    }
+  ],
+  "uuid": "934eafd7-5640-46fe-99f5-3f1c059fe131"
+}

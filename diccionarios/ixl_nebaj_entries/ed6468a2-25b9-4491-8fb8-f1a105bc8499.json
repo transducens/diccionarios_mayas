@@ -1,0 +1,19 @@
+{
+  "entryWord": "Sanich",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hormiga",
+  "definitionDialect": "",
+  "additional_text": "SInv Asanich, sanichaj",
+  "examples": [
+    {
+      "example_maya": "At sanich xoʼl unkoʼm ve vatz kabʼal",
+      "example_spa": "Entre mi milpa que está frente a la casa hay hormigas",
+      "dialect": null
+    }
+  ],
+  "uuid": "ed6468a2-25b9-4491-8fb8-f1a105bc8499"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼojol",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cobrador",
+  "definitionDialect": "",
+  "additional_text": "SAgen Akʼojol, kʼojolaj VT Kʼoj",
+  "examples": [
+    {
+      "example_maya": "Eʼt ul u kʼojol luus",
+      "example_spa": "Ayer vino el cobrador de la luz",
+      "dialect": null
+    }
+  ],
+  "uuid": "f527e616-c9a3-48a1-97c9-df283de653fc"
+}

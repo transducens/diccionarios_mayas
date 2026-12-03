@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lakol, kabʼal, otzotz",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Constructor",
+  "definitionDialect": "",
+  "additional_text": "SCL Alakol, kabʼal, otzot VT Lak S Kabʼal",
+  "examples": [
+    {
+      "example_maya": "Lakol kabʼal ak unbʼaal",
+      "example_spa": "Mi papá es constructor de casas",
+      "dialect": null
+    }
+  ],
+  "uuid": "00db5720-ea2a-45eb-949a-8a4b91aea0a0"
+}

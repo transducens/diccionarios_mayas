@@ -1,0 +1,19 @@
+{
+  "entryWord": "Uxi",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tipo de palo madrón",
+  "definitionDialect": "",
+  "additional_text": "SInv",
+  "examples": [
+    {
+      "example_maya": "Aʼ naajeʼl maʼl u uxi tzeʼ",
+      "example_spa": "El monjón es el palo de madrón",
+      "dialect": null
+    }
+  ],
+  "uuid": "9135a95c-e8da-4ceb-8341-d916ba0d027a"
+}

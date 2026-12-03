@@ -1,0 +1,19 @@
+{
+  "entryWord": "Oxite",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hace tres días",
+  "definitionDialect": "",
+  "additional_text": "AdjT Var Oxittzan Núm Ox",
+  "examples": [
+    {
+      "example_maya": "Bʼex in tu tenam oxite",
+      "example_spa": "Hace tres días fui al pueblo",
+      "dialect": null
+    }
+  ],
+  "uuid": "11595fd5-7bb7-49fb-98c0-85518a44207b"
+}

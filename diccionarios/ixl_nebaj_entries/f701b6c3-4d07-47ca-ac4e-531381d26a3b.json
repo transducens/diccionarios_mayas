@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kol",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Travesaño, canasta",
+  "definitionDialect": "",
+  "additional_text": "SInv Akol, kolaj SInv Kol",
+  "examples": [
+    {
+      "example_maya": "Tetz ak untxutx u koleʼ",
+      "example_spa": "La canasta es de mi mamá",
+      "dialect": null
+    }
+  ],
+  "uuid": "f701b6c3-4d07-47ca-ac4e-531381d26a3b"
+}

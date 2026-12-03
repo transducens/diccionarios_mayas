@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vooto",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Bota",
+  "definitionDialect": "",
+  "additional_text": "SInv Avooto, vootoaj",
+  "examples": [
+    {
+      "example_maya": "Oora oksa avoota tan koʼon",
+      "example_spa": "Apúrate a ponerte la bota porque nos vamos",
+      "dialect": null
+    }
+  ],
+  "uuid": "08fe54a6-7cea-476e-aad1-b60b6217cb24"
+}

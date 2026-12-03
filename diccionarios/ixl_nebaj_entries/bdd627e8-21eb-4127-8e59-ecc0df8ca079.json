@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vaarko",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Barco",
+  "definitionDialect": "",
+  "additional_text": "SInv Avaarko, vaarkoaj",
+  "examples": [
+    {
+      "example_maya": "Kat vil maʼl ok vaarko tu pueerto",
+      "example_spa": "Yo vi un barco en el puerto",
+      "dialect": null
+    }
+  ],
+  "uuid": "bdd627e8-21eb-4127-8e59-ecc0df8ca079"
+}

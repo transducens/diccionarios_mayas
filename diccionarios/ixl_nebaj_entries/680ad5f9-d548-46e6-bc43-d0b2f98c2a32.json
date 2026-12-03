@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tokkin",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hondo, caminos con muchos hoyos",
+  "definitionDialect": "",
+  "additional_text": "Adj P Tok",
+  "examples": [
+    {
+      "example_maya": "Aʼ chit umbʼooj tokkin juleʼ maʼl uvaaʼ",
+      "example_spa": "Qué hoyo tan hondo es éste",
+      "dialect": null
+    }
+  ],
+  "uuid": "680ad5f9-d548-46e6-bc43-d0b2f98c2a32"
+}

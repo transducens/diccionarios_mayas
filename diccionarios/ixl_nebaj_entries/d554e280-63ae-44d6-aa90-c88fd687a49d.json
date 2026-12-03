@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vekʼcheʼl",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Está tieso Un árbol sin hojas",
+  "definitionDialect": "",
+  "additional_text": "P",
+  "examples": [
+    {
+      "example_maya": "Vekʼcheʼl kuxh ok mansaano as yeʼl ixaj labʼ ati",
+      "example_spa": "La mata de manzana está sin hojas",
+      "dialect": null
+    }
+  ],
+  "uuid": "d554e280-63ae-44d6-aa90-c88fd687a49d"
+}

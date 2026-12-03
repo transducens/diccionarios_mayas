@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chemol",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tejedor, (a)",
+  "definitionDialect": "spa",
+  "additional_text": "SInv Achemol, chemolaj Var Chemtal, chemonaal vt Chem",
+  "examples": [
+    {
+      "example_maya": "Kat iloqʼ ak qʼesla untxutx maʼl ixbʼuʼj xeʼ chemol tu tenam",
+      "example_spa": "Mi abuela compró un rebozo con una tejedora del pueblo",
+      "dialect": null
+    }
+  ],
+  "uuid": "65487976-d27f-420b-b71c-b9ec168865ec"
+}

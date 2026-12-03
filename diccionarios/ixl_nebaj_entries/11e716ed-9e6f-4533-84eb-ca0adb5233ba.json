@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txoʼkol",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ixcanal",
+  "definitionDialect": "",
+  "additional_text": "SInv Atxoʼkol, txoʼkolaj",
+  "examples": [
+    {
+      "example_maya": "Vaʼl txoʼkol tziʼ bʼey veʼ kat palkat in",
+      "example_spa": "Cómo hay de ixcanal en la orilla del camino por donde pasé",
+      "dialect": null
+    }
+  ],
+  "uuid": "11e716ed-9e6f-4533-84eb-ca0adb5233ba"
+}

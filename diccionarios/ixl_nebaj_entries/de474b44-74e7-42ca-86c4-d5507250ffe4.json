@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vapal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Marco de la puerta",
+  "definitionDialect": "spa",
+  "additional_text": "SInv Avapal, vapalaj",
+  "examples": [
+    {
+      "example_maya": "Chʼiʼmal u vapaleʼ tziʼ kabʼal",
+      "example_spa": "Está bueno el marco de la puerta",
+      "dialect": null
+    }
+  ],
+  "uuid": "de474b44-74e7-42ca-86c4-d5507250ffe4"
+}

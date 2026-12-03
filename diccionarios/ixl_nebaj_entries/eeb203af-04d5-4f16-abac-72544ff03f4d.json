@@ -1,0 +1,19 @@
+{
+  "entryWord": "Sel bʼoʼbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Casco para moto, sombrero de los bomberos",
+  "definitionDialect": "",
+  "additional_text": "SCl s Sel s Bʼoobʼal",
+  "examples": [
+    {
+      "example_maya": "At jeʼ sel bʼoobʼal taʼn u alvanyil",
+      "example_spa": "El albañil tiene puesto un casco",
+      "dialect": null
+    }
+  ],
+  "uuid": "eeb203af-04d5-4f16-abac-72544ff03f4d"
+}

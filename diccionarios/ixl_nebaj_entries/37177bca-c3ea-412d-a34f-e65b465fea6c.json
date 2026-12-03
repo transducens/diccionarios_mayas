@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xhatcheʼl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Están abiertas (patas piernas)",
+  "definitionDialect": "spa",
+  "additional_text": "P",
+  "examples": [
+    {
+      "example_maya": "Xhatcheʼl kuxh ok avojeʼ tziʼ chʼech",
+      "example_spa": "Tus pies sólo están colgando a la orilla de la cama",
+      "dialect": null
+    }
+  ],
+  "uuid": "37177bca-c3ea-412d-a34f-e65b465fea6c"
+}

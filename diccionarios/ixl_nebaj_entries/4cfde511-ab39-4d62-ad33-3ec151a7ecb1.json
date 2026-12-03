@@ -1,0 +1,24 @@
+{
+  "entryWord": "Xhekeema",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cabezada Correaje que ciñe la cabeza de una caballería",
+  "definitionDialect": "",
+  "additional_text": "SInv Axhekeema",
+  "examples": [
+    {
+      "example_maya": "Atok ixhekeema u kaayeʼ",
+      "example_spa": "El caballo tiene puesto su bosal",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kat elqʼal ixhekeema unkaay",
+      "example_spa": "Se robaron el bosal de mi caballo",
+      "dialect": null
+    }
+  ],
+  "uuid": "4cfde511-ab39-4d62-ad33-3ec151a7ecb1"
+}

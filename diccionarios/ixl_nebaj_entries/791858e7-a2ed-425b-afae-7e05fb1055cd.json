@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼenabʼal qʼii",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Occidente, poniente, donde el sol se oculta",
+  "definitionDialect": "",
+  "additional_text": "SCI VI Bʼen S Qʼii",
+  "examples": [
+    {
+      "example_maya": "Echen in tibʼenabʼal qʼii ve tu Naabʼaj",
+      "example_spa": "Yo vivo al poniente de Nebaj",
+      "dialect": null
+    }
+  ],
+  "uuid": "791858e7-a2ed-425b-afae-7e05fb1055cd"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vatz kʼaʼlil tzaa",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Un cerro al sur de Tzalbal",
+  "definitionDialect": "",
+  "additional_text": "Topón",
+  "examples": [
+    {
+      "example_maya": "Nim chit itxakebʼ vitz vatz kʼaʼlil tzaa",
+      "example_spa": "El cerro de Caleltzaa es muy alto",
+      "dialect": null
+    }
+  ],
+  "uuid": "e5480097-a600-45e2-aa79-a7f91ba08f62"
+}

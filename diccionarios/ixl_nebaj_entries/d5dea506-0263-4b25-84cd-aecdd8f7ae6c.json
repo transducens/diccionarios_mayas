@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aaqʼanaʼl",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Lucero de la mañana, venus, nixtamalillo, (planeta)",
+  "definitionDialect": "",
+  "additional_text": "Nom",
+  "examples": [
+    {
+      "example_maya": "Aʼs unlakpeʼ tul kat bʼuuqʼ aaqʼanaʼl",
+      "example_spa": "Yo me levanté cuando salió el nixtamalito",
+      "dialect": null
+    }
+  ],
+  "uuid": "d5dea506-0263-4b25-84cd-aecdd8f7ae6c"
+}

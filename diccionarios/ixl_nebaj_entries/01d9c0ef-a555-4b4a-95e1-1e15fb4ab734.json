@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chʼuykin",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Muy parado: barranco Pendiente",
+  "definitionDialect": "",
+  "additional_text": "Adj P Chʼuy",
+  "examples": [
+    {
+      "example_maya": "Tu chit chʼuykin bʼey kat unkʼul kat naj vatzik",
+      "example_spa": "Yo encontré a mi hermano en la parte pendiente del camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "01d9c0ef-a555-4b4a-95e1-1e15fb4ab734"
+}

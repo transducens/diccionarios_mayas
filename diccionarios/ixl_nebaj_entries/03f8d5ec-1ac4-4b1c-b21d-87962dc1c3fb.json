@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tiliʼyuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Enfriarlo frecuentemente",
+  "definitionDialect": "",
+  "additional_text": "VT Atiliʼyu, tiliʼyun Var Tuluʼyuʼm",
+  "examples": [
+    {
+      "example_maya": "Ukʼaʼ nitiliʼyu ixoj El",
+      "example_spa": "Elena está enfriando la bebida",
+      "dialect": null
+    }
+  ],
+  "uuid": "03f8d5ec-1ac4-4b1c-b21d-87962dc1c3fb"
+}

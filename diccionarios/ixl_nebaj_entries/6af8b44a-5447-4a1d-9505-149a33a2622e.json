@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼinbʼaʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Silenciar, deshabitar, vaciar",
+  "definitionDialect": "",
+  "additional_text": "VT Atzʼinbʼaʼ, tzʼinbʼaʼm",
+  "examples": [
+    {
+      "example_maya": "Kam bʼantaʼn u kabʼaleʼ veʼ tiira chit kat atzʼinbʼaʼkan",
+      "example_spa": "Por qué fue que dejaste toda silencia la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "6af8b44a-5447-4a1d-9505-149a33a2622e"
+}

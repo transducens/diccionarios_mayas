@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼaal vatz tiixh",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sacerdote maya",
+  "definitionDialect": "",
+  "additional_text": "Scl Bʼaal R Vatz Tiixh Etc",
+  "examples": [
+    {
+      "example_maya": "Qaaleʼl ak Bʼaal vatz tiixh",
+      "example_spa": "El sacerdote Maya está de rodillas",
+      "dialect": null
+    }
+  ],
+  "uuid": "3827f91c-24c0-46e7-aed4-1ad87865cd94"
+}

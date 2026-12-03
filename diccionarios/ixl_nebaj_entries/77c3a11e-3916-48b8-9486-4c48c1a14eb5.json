@@ -1,0 +1,19 @@
+{
+  "entryWord": "Saqʼi",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Verano, canícula",
+  "definitionDialect": "",
+  "additional_text": "Snp Saqʼiaj S Saqʼi",
+  "examples": [
+    {
+      "example_maya": "Laʼ teesa ak umbʼaal ixkʼoʼm tu saqʼi",
+      "example_spa": "Mi papá fabricará tejas en el tiempo de verano",
+      "dialect": null
+    }
+  ],
+  "uuid": "77c3a11e-3916-48b8-9486-4c48c1a14eb5"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼeyiibʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Despertarse",
+  "definitionDialect": "",
+  "additional_text": "VRefl vT Bʼey",
+  "examples": [
+    {
+      "example_maya": "Kat ibʼey tibʼ bʼaala tukʼ u kʼaola",
+      "example_spa": "El padre y el hijo se despertaron",
+      "dialect": null
+    }
+  ],
+  "uuid": "d78ac71f-5de6-4967-81ef-dd8cd7b70f08"
+}

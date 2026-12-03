@@ -1,0 +1,19 @@
+{
+  "entryWord": "Cheqʼeʼl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Despellejarse, raspado",
+  "definitionDialect": "spa",
+  "additional_text": "SAdj Cheqʼeʼlaj P Cheqʼ",
+  "examples": [
+    {
+      "example_maya": "Cheqʼeʼl veʼt iqʼabʼ u xaak",
+      "example_spa": "La mano del niño está raspada",
+      "dialect": null
+    }
+  ],
+  "uuid": "5eb7024c-8fd4-4425-a436-4fa6d0133f09"
+}

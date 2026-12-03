@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chalaʼl",
+  "entryWordDialect": null,
+  "altEntryWord": "Achalaʼl",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cibaque",
+  "definitionDialect": "",
+  "additional_text": "SInv S Chalaʼl",
+  "examples": [
+    {
+      "example_maya": "Chalaʼl kʼoach chit ok veeʼ tziʼ aʼ",
+      "example_spa": "Sólo cibaque es lo que hay en la orilla del río",
+      "dialect": null
+    }
+  ],
+  "uuid": "6b89c18e-d60c-4007-9c57-ae40f25eab64"
+}

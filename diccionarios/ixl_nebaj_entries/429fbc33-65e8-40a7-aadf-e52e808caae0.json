@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tilpuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Botarlo al suelo, voltear",
+  "definitionDialect": "",
+  "additional_text": "VT Atilpu, tilpun VT Tilpu",
+  "examples": [
+    {
+      "example_maya": "Kat itilpu naj Luʼ u jal tu txʼavaʼ",
+      "example_spa": "Pedro botó las mazorcas al suelo",
+      "dialect": null
+    }
+  ],
+  "uuid": "429fbc33-65e8-40a7-aadf-e52e808caae0"
+}

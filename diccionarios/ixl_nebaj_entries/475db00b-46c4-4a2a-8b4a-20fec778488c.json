@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzaaqʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hermano menor que sigue",
+  "definitionDialect": "",
+  "additional_text": "SInv Atzaaqʼ, tzaqʼaj",
+  "examples": [
+    {
+      "example_maya": "Maʼ at veʼt itzaaqʼ u tal axaakeʼ?",
+      "example_spa": "Tu patojito ya tiene otro hermanito?",
+      "dialect": null
+    }
+  ],
+  "uuid": "475db00b-46c4-4a2a-8b4a-20fec778488c"
+}

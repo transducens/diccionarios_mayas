@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼalil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tercio de leña",
+  "definitionDialect": "",
+  "additional_text": "Enúm Unkʼalil En Kʼal",
+  "examples": [
+    {
+      "example_maya": "Kat bʼex vija kaʼkʼalil unsiʼ",
+      "example_spa": "Fui a acarrear dos tercios de leña",
+      "dialect": null
+    }
+  ],
+  "uuid": "5ca4e5ab-fe05-4ebb-8550-6d20975ca69d"
+}

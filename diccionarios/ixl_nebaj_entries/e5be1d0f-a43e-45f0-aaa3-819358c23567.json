@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼatxluʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tirarlo al suelo",
+  "definitionDialect": "",
+  "additional_text": "VT Abʼatxlu, bʼatxlu Var Bʼatxpuʼm Afirm Bʼatx",
+  "examples": [
+    {
+      "example_maya": "Kat ibʼatxlu txʼiʼ umul tu txʼavaʼ",
+      "example_spa": "El perro tiró al conejo al suelo",
+      "dialect": null
+    }
+  ],
+  "uuid": "e5be1d0f-a43e-45f0-aaa3-819358c23567"
+}

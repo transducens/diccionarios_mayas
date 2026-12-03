@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xaasaʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Caminar",
+  "definitionDialect": "",
+  "additional_text": "VT Axaasa, xaasan PP Xaasamal Caminado",
+  "examples": [
+    {
+      "example_maya": "Taʼn chit xaasa talintxaʼ na txʼoleʼ",
+      "example_spa": "Sólo caminar al niño puedes",
+      "dialect": null
+    }
+  ],
+  "uuid": "0ef7a5dc-3b8e-41bb-8dc6-58b70055e457"
+}

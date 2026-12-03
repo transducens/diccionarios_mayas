@@ -1,0 +1,19 @@
+{
+  "entryWord": "Etz",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pertenencia Este es un sustantivo relacional que permite llevar prefijos del Pronombre Ergativo y sirve para poseer objetos",
+  "definitionDialect": "",
+  "additional_text": "SR SR Etz",
+  "examples": [
+    {
+      "example_maya": "Vetz unqʼa uʼuj ve at viʼ meexha",
+      "example_spa": "Los papeles que están sobre la mesa son míos",
+      "dialect": null
+    }
+  ],
+  "uuid": "2d875df3-ac4d-46dc-8661-8ccde24793d6"
+}

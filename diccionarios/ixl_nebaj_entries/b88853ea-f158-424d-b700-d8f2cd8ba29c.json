@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yutzʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tipo de insecto parecido al mosquito, tiene un olor feo al matarlo",
+  "definitionDialect": "",
+  "additional_text": "SInv Ayutzʼ, yutzʼaj",
+  "examples": [
+    {
+      "example_maya": "Vaʼl ichiʼon maʼl ok yutzʼ",
+      "example_spa": "Cómo pica un mosquito",
+      "dialect": null
+    }
+  ],
+  "uuid": "b88853ea-f158-424d-b700-d8f2cd8ba29c"
+}

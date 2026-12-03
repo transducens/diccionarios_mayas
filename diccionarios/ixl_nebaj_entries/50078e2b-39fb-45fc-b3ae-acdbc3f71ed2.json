@@ -1,0 +1,19 @@
+{
+  "entryWord": "Neʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Niñez",
+  "definitionDialect": "",
+  "additional_text": "SAS Aneʼal, neʼalaj Adj Neʼ",
+  "examples": [
+    {
+      "example_maya": "Tu chit ineʼal ok tal neʼ taqʼkan ichʼuʼ",
+      "example_spa": "El niño dejó de mamar desde muy pequeño",
+      "dialect": null
+    }
+  ],
+  "uuid": "50078e2b-39fb-45fc-b3ae-acdbc3f71ed2"
+}

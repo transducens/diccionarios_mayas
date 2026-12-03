@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chelmichil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rebalsar Derrumbarse",
+  "definitionDialect": "spa",
+  "additional_text": "vi Chelmi, Chelm Af chel",
+  "examples": [
+    {
+      "example_maya": "Ni kuxh ichelmik veʼt eltzan aʼ tu piila",
+      "example_spa": "El agua de la pila se está rebalsando",
+      "dialect": null
+    }
+  ],
+  "uuid": "61b84629-3515-4343-8944-705c35beed28"
+}

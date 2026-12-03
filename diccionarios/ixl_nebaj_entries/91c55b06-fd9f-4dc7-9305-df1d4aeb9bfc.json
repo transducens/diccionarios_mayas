@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzutoʼm",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Reventarlo",
+  "definitionDialect": "spa",
+  "additional_text": "VT Atzuta, tzuton PP Tzutel Reventado",
+  "examples": [
+    {
+      "example_maya": "Umaʼl ijvil, ulaxh tzuta taʼn chʼichʼ",
+      "example_spa": "Hay un lazo, vení a reventarlo con machete",
+      "dialect": null
+    }
+  ],
+  "uuid": "91c55b06-fd9f-4dc7-9305-df1d4aeb9bfc"
+}

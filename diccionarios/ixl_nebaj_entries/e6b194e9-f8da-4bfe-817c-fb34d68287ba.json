@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼetzʼonchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gritar: el cerdo o ratón",
+  "definitionDialect": "",
+  "additional_text": "vi Tzetzʼoni",
+  "examples": [
+    {
+      "example_maya": "Maʼ eetz ok chichameʼ ve kat tzʼetzʼoni",
+      "example_spa": "Es tuyo el cerdo que gritó?",
+      "dialect": null
+    }
+  ],
+  "uuid": "e6b194e9-f8da-4bfe-817c-fb34d68287ba"
+}

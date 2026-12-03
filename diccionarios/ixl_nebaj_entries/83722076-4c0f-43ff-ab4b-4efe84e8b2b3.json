@@ -1,0 +1,22 @@
+{
+  "entryWord": "Txabʼbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": [
+    "Atxabʼbʼal",
+    "txabʼbʼalaj"
+  ],
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mordedura de un perro",
+  "definitionDialect": "",
+  "additional_text": "SInv",
+  "examples": [
+    {
+      "example_maya": "Naʼl chit itxabʼbʼal txʼiʼ tiʼ voj",
+      "example_spa": "Se nota muy bien la mordedura del perro en mi pie",
+      "dialect": null
+    }
+  ],
+  "uuid": "83722076-4c0f-43ff-ab4b-4efe84e8b2b3"
+}

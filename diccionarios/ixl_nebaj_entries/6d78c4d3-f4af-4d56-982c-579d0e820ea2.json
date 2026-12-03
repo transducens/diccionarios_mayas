@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼolbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Extravío",
+  "definitionDialect": "",
+  "additional_text": "SInv Akʼolbʼal, kʼolbʼalaj S Kʼol",
+  "examples": [
+    {
+      "example_maya": "Ech unbʼen tu kʼolbʼal tuul bʼey",
+      "example_spa": "Yo me voy por el extravío",
+      "dialect": null
+    }
+  ],
+  "uuid": "6d78c4d3-f4af-4d56-982c-579d0e820ea2"
+}

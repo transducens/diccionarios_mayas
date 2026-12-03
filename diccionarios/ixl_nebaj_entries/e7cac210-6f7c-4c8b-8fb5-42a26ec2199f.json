@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼensa ibʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Convertirse",
+  "definitionDialect": "",
+  "additional_text": "VRefl Bʼen SRel Ibʼ",
+  "examples": [
+    {
+      "example_maya": "Kat ibʼensa tibʼ u bʼalam sviʼxhil",
+      "example_spa": "El tigre se convirtió en gato",
+      "dialect": null
+    }
+  ],
+  "uuid": "e7cac210-6f7c-4c8b-8fb5-42a26ec2199f"
+}

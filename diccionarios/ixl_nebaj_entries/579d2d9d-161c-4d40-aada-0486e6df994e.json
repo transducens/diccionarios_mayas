@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tetxkin",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Persona pesada, enano",
+  "definitionDialect": "",
+  "additional_text": "Adj Atetxkin, tetxkinaj P Tetx",
+  "examples": [
+    {
+      "example_maya": "Aʼchit unbʼooj tetxkin najeʼ u veeʼ tiʼ ixaaneʼ",
+      "example_spa": "Qué hombre tan pesado es éste para caminar",
+      "dialect": null
+    }
+  ],
+  "uuid": "579d2d9d-161c-4d40-aada-0486e6df994e"
+}

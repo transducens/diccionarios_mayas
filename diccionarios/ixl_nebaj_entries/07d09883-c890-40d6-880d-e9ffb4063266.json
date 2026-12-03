@@ -1,0 +1,24 @@
+{
+  "entryWord": "Tʼosiʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer caricias, manosear, palpar",
+  "definitionDialect": "",
+  "additional_text": "VT Atʼosi, tʼosin VRefl Tʼosiibʼ Palparse PP Tʼosimal Palmeado SAgen Tʼosinaal",
+  "examples": [
+    {
+      "example_maya": "Kat itʼosi in naj Kaxh eʼte",
+      "example_spa": "Ayer me palmeó Gaspar",
+      "dialect": null
+    },
+    {
+      "example_maya": "Tʼosiʼm nibʼan naj Xhap",
+      "example_spa": "Sebastián está acariciando",
+      "dialect": null
+    }
+  ],
+  "uuid": "07d09883-c890-40d6-880d-e9ffb4063266"
+}

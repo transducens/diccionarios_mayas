@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼey",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Camino, calle, viaje",
+  "definitionDialect": "",
+  "additional_text": "SInv Abʼey, bʼeyaj Nimla bʼey Carretera s Bʼey",
+  "examples": [
+    {
+      "example_maya": "Nijosqʼi naj Xhaʼp bʼey",
+      "example_spa": "Sebastián limpia la calle",
+      "dialect": null
+    }
+  ],
+  "uuid": "b4961de2-eb38-4ab8-8b00-524aec2437a8"
+}

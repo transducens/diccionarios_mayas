@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kumbʼey",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Vuelta de un camino",
+  "definitionDialect": "",
+  "additional_text": "SInv Akumbʼey P Kum s Bʼey",
+  "examples": [
+    {
+      "example_maya": "La untxʼebʼ axh tu kumbʼey",
+      "example_spa": "Te espero en la vuelta del camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "5b7c6063-425e-447c-ba99-1db9b7d8cf2f"
+}

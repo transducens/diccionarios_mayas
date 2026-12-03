@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xheʼebʼchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Abrirse (puerta)",
+  "definitionDialect": "",
+  "additional_text": "VI Xheʼebʼi",
+  "examples": [
+    {
+      "example_maya": "Kam bʼantaʼn u kʼabʼaleʼ kat xheʼebʼi?",
+      "example_spa": "Por qué estuvo abierta la puerta?",
+      "dialect": null
+    }
+  ],
+  "uuid": "203617bf-70f7-4900-b8e7-2cb42e7d6e4d"
+}

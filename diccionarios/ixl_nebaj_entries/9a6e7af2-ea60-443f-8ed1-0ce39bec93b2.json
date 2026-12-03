@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼiniʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tipo de planta",
+  "definitionDialect": "",
+  "additional_text": "SInv Atzʼiniʼ",
+  "examples": [
+    {
+      "example_maya": "Mamaʼla tzʼiniʼ jaqʼ unkʼoʼm pes meresteel tuk voksa chapoor",
+      "example_spa": "Entre mi milpa hay mucho discolor por eso es necesario que vaya a chapear",
+      "dialect": null
+    }
+  ],
+  "uuid": "9a6e7af2-ea60-443f-8ed1-0ce39bec93b2"
+}

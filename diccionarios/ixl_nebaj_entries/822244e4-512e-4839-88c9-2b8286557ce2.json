@@ -1,0 +1,19 @@
+{
+  "entryWord": "Asukaal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Azúcar",
+  "definitionDialect": "",
+  "additional_text": "SInv Avasukaal Var Asukal Azúcar",
+  "examples": [
+    {
+      "example_maya": "Taama chitul neʼ iloʼat asukaal",
+      "example_spa": "Al niño le gusta comer azúcar",
+      "dialect": null
+    }
+  ],
+  "uuid": "822244e4-512e-4839-88c9-2b8286557ce2"
+}

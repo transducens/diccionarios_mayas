@@ -1,0 +1,19 @@
+{
+  "entryWord": "Akʼvay",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tortilla de elote, tamal de elote, masa cruda de elote",
+  "definitionDialect": "",
+  "additional_text": "SInv var Akʼbʼay Adj Akʼ",
+  "examples": [
+    {
+      "example_maya": "Taama chit ak unnan akʼvay",
+      "example_spa": "A mi tía le gusta la tortilla de elote",
+      "dialect": null
+    }
+  ],
+  "uuid": "6e62e97c-8a33-4dbd-ad93-3eb34676bfde"
+}

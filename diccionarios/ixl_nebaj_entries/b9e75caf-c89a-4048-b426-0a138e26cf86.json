@@ -1,0 +1,19 @@
+{
+  "entryWord": "Neʼ viʼ qʼabʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Meñique",
+  "definitionDialect": "",
+  "additional_text": "SCL Neʼ viʼ aqʼabʼ Adj Neʼ s Viʼ s Qʼabʼ",
+  "examples": [
+    {
+      "example_maya": "Kat itzokʼ u xaak neʼ viʼ iqʼabʼ",
+      "example_spa": "El niño se cortó el dedo meñique",
+      "dialect": null
+    }
+  ],
+  "uuid": "b9e75caf-c89a-4048-b426-0a138e26cf86"
+}

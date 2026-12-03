@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼolobʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Incendio",
+  "definitionDialect": "",
+  "additional_text": "SInv VT Bʼol",
+  "examples": [
+    {
+      "example_maya": "Eʼt el bʼolobʼ tu koobʼal",
+      "example_spa": "Ayer hubo un incendio en el bosque",
+      "dialect": null
+    }
+  ],
+  "uuid": "d9197293-24ea-430f-93e6-050ff8b0d6b7"
+}

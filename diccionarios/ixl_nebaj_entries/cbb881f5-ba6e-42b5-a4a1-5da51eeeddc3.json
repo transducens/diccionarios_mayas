@@ -1,0 +1,19 @@
+{
+  "entryWord": "Najoʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Poner más leña en el fuego, soplar el fuego para que arda más",
+  "definitionDialect": "",
+  "additional_text": "VT Anaja, najon VT Naj",
+  "examples": [
+    {
+      "example_maya": "Axh kat najon u xamal",
+      "example_spa": "Usted puso más leña en el fuego",
+      "dialect": null
+    }
+  ],
+  "uuid": "cbb881f5-ba6e-42b5-a4a1-5da51eeeddc3"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Eʼl",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Para afuera Es un sufijo direccional inseparable que sigue a verbos transitivos e intransitivos",
+  "definitionDialect": "",
+  "additional_text": "Par Dir Par Eʼl",
+  "examples": [
+    {
+      "example_maya": "Kʼoneʼl u bʼaqʼ oo",
+      "example_spa": "Tire la semilla del aguacate para afuera",
+      "dialect": null
+    }
+  ],
+  "uuid": "a85ccfd7-290b-489c-b0c2-8bba14d52857"
+}

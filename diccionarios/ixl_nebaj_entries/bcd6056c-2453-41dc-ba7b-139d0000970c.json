@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txakaybʼichil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Enviudar",
+  "definitionDialect": "",
+  "additional_text": "vi Txakaybʼi var Txakaytichil",
+  "examples": [
+    {
+      "example_maya": "Txumlebʼal kuxheʼ ok txakaybʼichileʼ",
+      "example_spa": "Enviudar es muy triste",
+      "dialect": null
+    }
+  ],
+  "uuid": "bcd6056c-2453-41dc-ba7b-139d0000970c"
+}

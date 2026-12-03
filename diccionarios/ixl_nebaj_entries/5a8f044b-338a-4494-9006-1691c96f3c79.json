@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kabʼite",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Anteayer",
+  "definitionDialect": "",
+  "additional_text": "Adv Var Kabʼittzan Núm Kabʼ",
+  "examples": [
+    {
+      "example_maya": "Bʼex in tu tzʼalbʼal kabʼite",
+      "example_spa": "Anteayer fui a Tzalbal",
+      "dialect": null
+    }
+  ],
+  "uuid": "5a8f044b-338a-4494-9006-1691c96f3c79"
+}

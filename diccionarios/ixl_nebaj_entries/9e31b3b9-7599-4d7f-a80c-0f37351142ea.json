@@ -1,0 +1,24 @@
+{
+  "entryWord": "Raponchil",
+  "entryWordDialect": null,
+  "altEntryWord": "Rapunchil",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Volarse, aletear",
+  "definitionDialect": "",
+  "additional_text": "Vi Raponi Var Rapunchil Af Rap",
+  "examples": [
+    {
+      "example_maya": "Aat til in u tzʼikineʼ as rrapon tel txoo",
+      "example_spa": "Cuando me vio el pájaro, salió volando",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ni rapon u tal tzʼikin tu ikoʼk",
+      "example_spa": "El pajarito está aleteando en su jaula",
+      "dialect": null
+    }
+  ],
+  "uuid": "9e31b3b9-7599-4d7f-a80c-0f37351142ea"
+}

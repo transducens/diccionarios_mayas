@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yatxʼyox",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Reumatismo",
+  "definitionDialect": "",
+  "additional_text": "SNP Var Yotxʼyox",
+  "examples": [
+    {
+      "example_maya": "Kat okyu maʼl ok yatxʼ yox viʼ unsemich",
+      "example_spa": "En la mera rodilla me pegó el reumatismo",
+      "dialect": null
+    }
+  ],
+  "uuid": "88d79549-b9c5-41ba-ab51-5ad0a42458ce"
+}

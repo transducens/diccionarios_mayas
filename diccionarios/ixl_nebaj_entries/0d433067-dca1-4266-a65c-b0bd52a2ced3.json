@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kichel",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Dícese de las personas que contestan en voz alta y enojadas",
+  "definitionDialect": "",
+  "additional_text": "Adj P Kich",
+  "examples": [
+    {
+      "example_maya": "Kichel chit naj Meʼk kat ibʼan sve",
+      "example_spa": "Miguel me respondió en voz alta y enojado",
+      "dialect": null
+    }
+  ],
+  "uuid": "0d433067-dca1-4266-a65c-b0bd52a2ced3"
+}

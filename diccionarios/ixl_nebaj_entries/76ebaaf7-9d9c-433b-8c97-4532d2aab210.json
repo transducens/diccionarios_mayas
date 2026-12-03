@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aa mam",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Chiantleco",
+  "definitionDialect": "",
+  "additional_text": "Gent Avaa mam Mam",
+  "examples": [
+    {
+      "example_maya": "Aʼ maʼl u aa mam kat loqʼon unkarneeloʼ",
+      "example_spa": "Un chiantleco compró mi carnero",
+      "dialect": null
+    }
+  ],
+  "uuid": "76ebaaf7-9d9c-433b-8c97-4532d2aab210"
+}

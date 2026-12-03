@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chi",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Dice",
+  "definitionDialect": "",
+  "additional_text": "Par Var Chi",
+  "examples": [
+    {
+      "example_maya": "Yeʼl naj chi la bʼen aqʼonmoj ni taleʼ",
+      "example_spa": "El dice que no irá a trabajar",
+      "dialect": null
+    }
+  ],
+  "uuid": "c2fe0b19-1016-4938-8db0-99ab7ed4cb43"
+}

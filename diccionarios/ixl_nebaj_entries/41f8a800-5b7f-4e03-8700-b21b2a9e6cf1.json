@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txaʼ kʼoʼn",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sesos, cerebro",
+  "definitionDialect": "",
+  "additional_text": "SDS Txaʼ akʼoʼn, atxaʼ kʼoʼn",
+  "examples": [
+    {
+      "example_maya": "Ni kʼayil txaʼ kʼoʼn tu Kʼayibʼ chibʼ",
+      "example_spa": "Venden sesos en la carnicería",
+      "dialect": null
+    }
+  ],
+  "uuid": "41f8a800-5b7f-4e03-8700-b21b2a9e6cf1"
+}

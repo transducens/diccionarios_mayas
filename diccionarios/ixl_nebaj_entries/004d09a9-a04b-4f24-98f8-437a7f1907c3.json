@@ -1,0 +1,19 @@
+{
+  "entryWord": "Q-",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Prefijo de juego a de primera persona plural",
+  "definitionDialect": "",
+  "additional_text": "PrónErg Var Introducción",
+  "examples": [
+    {
+      "example_maya": "Il qoo at tu sam",
+      "example_spa": "Nuestro aguacate está en el morral",
+      "dialect": null
+    }
+  ],
+  "uuid": "004d09a9-a04b-4f24-98f8-437a7f1907c3"
+}

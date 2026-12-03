@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaman kuʼk",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tipo de ardillas que van en conjunto",
+  "definitionDialect": "",
+  "additional_text": "SCl Akaman kuʼk s Kuʼk",
+  "examples": [
+    {
+      "example_maya": "Aʼ unqʼa kaman kuʼkeʼ ni tul echbʼun unkoʼm",
+      "example_spa": "Son las ardillas que vienen a comer mi milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "537958ba-d1e6-4bb0-9b05-538d4410158f"
+}

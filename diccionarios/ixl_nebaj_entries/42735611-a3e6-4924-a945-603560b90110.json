@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qiʼqo",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Bebida no tan espesa ni tan rala",
+  "definitionDialect": "",
+  "additional_text": "Adj P Qiʼ",
+  "examples": [
+    {
+      "example_maya": "Kat vukʼa maʼl picheel ukʼaʼ qiʼqo kuxhuʼ",
+      "example_spa": "Yo tomé un vaso de bebida que no estaba tan espesa",
+      "dialect": null
+    }
+  ],
+  "uuid": "42735611-a3e6-4924-a945-603560b90110"
+}

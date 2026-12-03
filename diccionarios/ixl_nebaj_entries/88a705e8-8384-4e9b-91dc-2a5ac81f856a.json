@@ -1,0 +1,24 @@
+{
+  "entryWord": "Patxʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pizote",
+  "definitionDialect": "",
+  "additional_text": "SInv Apatxʼ, patxʼaj s Patxʼ",
+  "examples": [
+    {
+      "example_maya": "Eʼt iyatzʼ ak unbʼaal maʼl u tal patxʼ",
+      "example_spa": "Mi papá mató un pizotillo ayer",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ni kʼot patxʼ unkoʼm",
+      "example_spa": "El pizote arranca mi milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "88a705e8-8384-4e9b-91dc-2a5ac81f856a"
+}

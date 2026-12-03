@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vinaj kaabʼil",
+  "entryWordDialect": null,
+  "altEntryWord": "Vinaj kaʼl",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Veintidós (22)",
+  "definitionDialect": "",
+  "additional_text": "NúmCard Var Vinaj kaʼl",
+  "examples": [
+    {
+      "example_maya": "Vinaj kaʼbʼil kuxh kat bʼenkat unchicham",
+      "example_spa": "Sólo en veintidós vendí mi cerdo",
+      "dialect": null
+    }
+  ],
+  "uuid": "bbed797d-1de9-48c2-ab03-672611cfba1e"
+}

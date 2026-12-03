@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xichol",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Persona que come mucha comida, frutas, etc",
+  "definitionDialect": "",
+  "additional_text": "SInv Axichol, xicholaj",
+  "examples": [
+    {
+      "example_maya": "Xichol uul kuxh axh veʼ kam kuxh labʼ na lambʼen tu atziʼ",
+      "example_spa": "Tú eres un goloso porque de todo estás comiendo",
+      "dialect": null
+    }
+  ],
+  "uuid": "f8efdb1c-a1d3-4ae0-bb14-25555743f505"
+}

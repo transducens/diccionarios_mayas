@@ -1,0 +1,29 @@
+{
+  "entryWord": "Viʼl",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Par, mata (planta)",
+  "definitionDialect": "",
+  "additional_text": "EN",
+  "examples": [
+    {
+      "example_maya": "Kaʼ viʼl kʼoach",
+      "example_spa": "Dos matas de banano",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kaʼviʼl koʼm",
+      "example_spa": "Dos matas de milpa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kat vava kaʼviʼl is",
+      "example_spa": "Sembré dos matas de papa",
+      "dialect": null
+    }
+  ],
+  "uuid": "a2d1a6ad-cc12-4fdf-9a65-6550bbf8a125"
+}

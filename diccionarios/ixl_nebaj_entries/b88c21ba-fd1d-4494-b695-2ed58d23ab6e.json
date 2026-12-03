@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chetel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Flojo, grande",
+  "definitionDialect": "spa",
+  "additional_text": "Adj P Chet",
+  "examples": [
+    {
+      "example_maya": "Chetel chit unsakurixh sve",
+      "example_spa": "A mí me queda muy flojo el pantalón",
+      "dialect": null
+    }
+  ],
+  "uuid": "b88c21ba-fd1d-4494-b695-2ed58d23ab6e"
+}

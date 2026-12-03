@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txakonchil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Necesitar, funcionar, servir",
+  "definitionDialect": "",
+  "additional_text": "vi Txakoni",
+  "examples": [
+    {
+      "example_maya": "Laʼ veʼqʼo asaroon tan txakonchil laʼibʼan taʼn aak",
+      "example_spa": "Voy a llevar un azadón porque le va a servir a ella",
+      "dialect": null
+    }
+  ],
+  "uuid": "e4c6abf1-8615-408b-98f6-72f9f4679878"
+}

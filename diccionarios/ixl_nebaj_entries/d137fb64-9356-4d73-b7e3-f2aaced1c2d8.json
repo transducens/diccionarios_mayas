@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qasel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Grande (fruto)",
+  "definitionDialect": "",
+  "additional_text": "Adj P Qas",
+  "examples": [
+    {
+      "example_maya": "Qasel chit u mansaano",
+      "example_spa": "La manzana está muy grande",
+      "dialect": null
+    }
+  ],
+  "uuid": "d137fb64-9356-4d73-b7e3-f2aaced1c2d8"
+}

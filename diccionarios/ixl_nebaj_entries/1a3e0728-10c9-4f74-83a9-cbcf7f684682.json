@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vatbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pensión, dormitorio",
+  "definitionDialect": "",
+  "additional_text": "SInv Avatbʼal",
+  "examples": [
+    {
+      "example_maya": "Kat vaqʼkan unreloj tu vatbʼal",
+      "example_spa": "Dejé mi reloj perdido en el dormitorio",
+      "dialect": null
+    }
+  ],
+  "uuid": "1a3e0728-10c9-4f74-83a9-cbcf7f684682"
+}

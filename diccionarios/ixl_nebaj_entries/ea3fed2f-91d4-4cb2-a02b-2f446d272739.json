@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼixhtan",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Quixtán",
+  "definitionDialect": "",
+  "additional_text": "SInv Akʼixhtan, kʼixhtanaj",
+  "examples": [
+    {
+      "example_maya": "Taama chit ak unpapeʼ kʼixhtan",
+      "example_spa": "A mi tío le gusta mucho el quixtán",
+      "dialect": null
+    }
+  ],
+  "uuid": "ea3fed2f-91d4-4cb2-a02b-2f446d272739"
+}

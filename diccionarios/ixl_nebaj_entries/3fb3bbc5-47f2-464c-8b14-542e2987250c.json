@@ -1,0 +1,19 @@
+{
+  "entryWord": "Poospre tzeʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Casuarina",
+  "definitionDialect": "",
+  "additional_text": "SCl Tzeʼ",
+  "examples": [
+    {
+      "example_maya": "Avamal poospre tzeʼ viʼ kamnaj",
+      "example_spa": "En el cementerio hay árboles de casuarina sembrados",
+      "dialect": null
+    }
+  ],
+  "uuid": "3fb3bbc5-47f2-464c-8b14-542e2987250c"
+}

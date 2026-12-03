@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yeʼ xhabʼil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Nadie, ninguno",
+  "definitionDialect": "",
+  "additional_text": "PartNeg Var Yexhibʼil",
+  "examples": [
+    {
+      "example_maya": "Maʼt chaʼmaj kolqʼa tu tenam tan yeʼ xhabʼil veʼt tu kabʼal ni vileʼ",
+      "example_spa": "Yo creo que ellos se fueron al pueblo porque ya no veo a ninguno en la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "39c52fbf-a4d1-4d62-bc08-8141ee87d786"
+}

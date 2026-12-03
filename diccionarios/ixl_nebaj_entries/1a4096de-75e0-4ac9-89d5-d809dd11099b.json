@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aa saach",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Jugador",
+  "definitionDialect": "",
+  "additional_text": "s s Saach",
+  "examples": [
+    {
+      "example_maya": "Mulin tibʼ unqʼa aa saach tu kaampo",
+      "example_spa": "Los jugadores están reunidos en el campo",
+      "dialect": null
+    }
+  ],
+  "uuid": "1a4096de-75e0-4ac9-89d5-d809dd11099b"
+}

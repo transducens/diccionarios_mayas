@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzakʼoʼm",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Subordinar al superior, regañar Comer cosas tostadas",
+  "definitionDialect": "spa",
+  "additional_text": "VT Atzakʼa, tzakʼon var Tzakʼuʼm",
+  "examples": [
+    {
+      "example_maya": "Nitzakʼon naj te itxutx",
+      "example_spa": "El está contestando a su mamá",
+      "dialect": null
+    }
+  ],
+  "uuid": "10d489e3-bebd-44f0-b3c9-5766b3799673"
+}

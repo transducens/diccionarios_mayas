@@ -1,0 +1,19 @@
+{
+  "entryWord": "Piinka",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Finca",
+  "definitionDialect": "",
+  "additional_text": "SInv Apiinka, piinkaaj Finca",
+  "examples": [
+    {
+      "example_maya": "Qal bʼen in tu piinka",
+      "example_spa": "Mañana me voy a la finca",
+      "dialect": null
+    }
+  ],
+  "uuid": "9b202d55-1372-4e5d-8fa7-05bba372dbb9"
+}

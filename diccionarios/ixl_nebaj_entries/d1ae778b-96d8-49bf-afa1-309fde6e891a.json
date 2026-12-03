@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼitonchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Moverse los labios",
+  "definitionDialect": "",
+  "additional_text": "VI Bʼitoni Af Bʼit",
+  "examples": [
+    {
+      "example_maya": "Ni kuxh ibʼiton itziʼ naj Kuʼ as yeʼ niyolon naj",
+      "example_spa": "A Domingo se le mueven los labios pero no habla",
+      "dialect": null
+    }
+  ],
+  "uuid": "d1ae778b-96d8-49bf-afa1-309fde6e891a"
+}

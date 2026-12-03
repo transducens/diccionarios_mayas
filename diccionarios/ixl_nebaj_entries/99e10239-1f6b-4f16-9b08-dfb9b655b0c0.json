@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzanubʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Palo que estira la pita de tender",
+  "definitionDialect": "spa",
+  "additional_text": "SInv Atzanubʼal, tzanubʼalaj",
+  "examples": [
+    {
+      "example_maya": "Tzanubʼal ijvil u tzeʼaʼ",
+      "example_spa": "Este palo sirve para estirar lazo",
+      "dialect": null
+    }
+  ],
+  "uuid": "99e10239-1f6b-4f16-9b08-dfb9b655b0c0"
+}

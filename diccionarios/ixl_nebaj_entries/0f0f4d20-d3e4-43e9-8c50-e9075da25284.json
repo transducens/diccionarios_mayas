@@ -1,0 +1,19 @@
+{
+  "entryWord": "Teenta",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Corredor, banca",
+  "definitionDialect": "",
+  "additional_text": "SInv Ateenta, teentaaj s Teenta",
+  "examples": [
+    {
+      "example_maya": "Vaʼl chit ikuʼ tzʼuu tu teenta",
+      "example_spa": "Cómo están cayendo goteras en el corredor",
+      "dialect": null
+    }
+  ],
+  "uuid": "0f0f4d20-d3e4-43e9-8c50-e9075da25284"
+}

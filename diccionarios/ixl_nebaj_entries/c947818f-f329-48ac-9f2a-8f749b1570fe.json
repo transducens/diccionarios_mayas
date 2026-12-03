@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaqʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Qaqʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Guayaba",
+  "definitionDialect": "",
+  "additional_text": "SInv Akʼaqʼ, Kaqʼaj Var Qaqʼ RSInv Kaqʼal",
+  "examples": [
+    {
+      "example_maya": "Taama chit ak unpap kaqʼ",
+      "example_spa": "A mi tío le gustan las guayabas",
+      "dialect": null
+    }
+  ],
+  "uuid": "c947818f-f329-48ac-9f2a-8f749b1570fe"
+}

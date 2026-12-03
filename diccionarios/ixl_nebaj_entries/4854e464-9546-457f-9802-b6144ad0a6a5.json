@@ -1,0 +1,19 @@
+{
+  "entryWord": "Venvoʼlanchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sonar con sonido alto: marimba, tabla, campana",
+  "definitionDialect": "",
+  "additional_text": "VI Venvoʼlani",
+  "examples": [
+    {
+      "example_maya": "Vaʼl kuxh ivenvoʼlan mariimpa tu poobʼal",
+      "example_spa": "Cómo están sonando la marimba en el juzgado",
+      "dialect": null
+    }
+  ],
+  "uuid": "4854e464-9546-457f-9802-b6144ad0a6a5"
+}

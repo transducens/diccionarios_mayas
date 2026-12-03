@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼolo",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Planta de santa Catarina",
+  "definitionDialect": "",
+  "additional_text": "SInv Atzʼolo",
+  "examples": [
+    {
+      "example_maya": "Aʼ chit tzʼolo tzeʼeʼ tu untxʼavaʼ",
+      "example_spa": "Hay mucha Santa Catarina en mi terreno",
+      "dialect": null
+    }
+  ],
+  "uuid": "6fd89f54-e2d6-4b1b-a854-98d12d178911"
+}

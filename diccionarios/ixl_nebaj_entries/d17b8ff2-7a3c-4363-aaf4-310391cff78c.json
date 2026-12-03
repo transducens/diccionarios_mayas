@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txaʼ xikin",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cerumen (cera de los oídos)",
+  "definitionDialect": "",
+  "additional_text": "SDS Txaʼ axikin",
+  "examples": [
+    {
+      "example_maya": "Vaʼl chit ikʼajchal txaʼ unxikin",
+      "example_spa": "Cómo tengo de picazón por el cerumen",
+      "dialect": null
+    }
+  ],
+  "uuid": "d17b8ff2-7a3c-4363-aaf4-310391cff78c"
+}

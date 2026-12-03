@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼoayaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pozo, ojo de agua",
+  "definitionDialect": "",
+  "additional_text": "Scs Akʼoayaʼ",
+  "examples": [
+    {
+      "example_maya": "Tu untxʼavaʼ at kat u kʼoayaʼ",
+      "example_spa": "El pozo está en mi terreno",
+      "dialect": null
+    }
+  ],
+  "uuid": "5f2d7b0c-b8f3-4cfa-8bee-b0b423234566"
+}

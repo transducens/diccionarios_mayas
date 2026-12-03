@@ -1,0 +1,19 @@
+{
+  "entryWord": "Puchʼmichil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Destriparse: tomate, fruta",
+  "definitionDialect": "",
+  "additional_text": "VI Puchʼmi Puchʼm VT Puchʼ",
+  "examples": [
+    {
+      "example_maya": "Maʼtik ipuchʼmu veʼt unqʼa paʼich tul vilataʼ",
+      "example_spa": "Cuando vi los tomates ya se habían destripado",
+      "dialect": null
+    }
+  ],
+  "uuid": "dbe27a85-5815-4a7f-ac83-bac6119d8ab4"
+}

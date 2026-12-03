@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼibʼiʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tipo de pájaro rayado",
+  "definitionDialect": "",
+  "additional_text": "SInv Atzʼibʼiʼ",
+  "examples": [
+    {
+      "example_maya": "In kat jubʼan u tal tzʼibʼiʼ",
+      "example_spa": "Yo tiré al pajarito rayado",
+      "dialect": null
+    }
+  ],
+  "uuid": "f11eb64f-9c4b-45ed-bd4f-ec8b99629e60"
+}

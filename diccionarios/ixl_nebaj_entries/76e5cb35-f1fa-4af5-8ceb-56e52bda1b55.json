@@ -1,0 +1,19 @@
+{
+  "entryWord": "Voorsa",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Bolsa",
+  "definitionDialect": "",
+  "additional_text": "SInv Avoorsa, voorsaaj",
+  "examples": [
+    {
+      "example_maya": "Tok vaqʼkuʼ unpuaaj tu avoorsa",
+      "example_spa": "Voy a echar mi dinero en tu bolsa",
+      "dialect": null
+    }
+  ],
+  "uuid": "76e5cb35-f1fa-4af5-8ceb-56e52bda1b55"
+}

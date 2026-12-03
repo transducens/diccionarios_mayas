@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kam",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "¿Qué?",
+  "definitionDialect": "",
+  "additional_text": "PartInterr Part Kam",
+  "examples": [
+    {
+      "example_maya": "¿Kam ni tal ixoj?",
+      "example_spa": "¿Qué dice ella?",
+      "dialect": null
+    }
+  ],
+  "uuid": "03193123-732d-45c5-a706-e5fe9874c22f"
+}

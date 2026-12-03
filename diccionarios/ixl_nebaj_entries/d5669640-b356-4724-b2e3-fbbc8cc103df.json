@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txojtxoj",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Chucuchuca (tipo de pájaro)",
+  "definitionDialect": "",
+  "additional_text": "SInv Atxojtxoj, txojtxoaj",
+  "examples": [
+    {
+      "example_maya": "Txoj txoj taqʼ u txoj txoj",
+      "example_spa": "Chojchoj dice la chucuchuca",
+      "dialect": null
+    }
+  ],
+  "uuid": "d5669640-b356-4724-b2e3-fbbc8cc103df"
+}

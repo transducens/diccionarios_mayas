@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xixil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tipo de planta",
+  "definitionDialect": "",
+  "additional_text": "SInv Axixil, xixilaj",
+  "examples": [
+    {
+      "example_maya": "Maʼt unchuk ixixil un vaakaxh",
+      "example_spa": "Voy a buscar el zacate para mi vaca",
+      "dialect": null
+    }
+  ],
+  "uuid": "b78fd09d-09d9-45de-abad-b0928dbe3f0c"
+}

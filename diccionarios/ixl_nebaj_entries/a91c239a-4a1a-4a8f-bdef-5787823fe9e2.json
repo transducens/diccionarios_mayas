@@ -1,0 +1,19 @@
+{
+  "entryWord": "Cheʼbʼal aqʼen",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tabla ancha en que se coloca la piedra de moler",
+  "definitionDialect": "spa",
+  "additional_text": "Sci Acheʼbʼal aqʼen, chebʼal aqʼenaj",
+  "examples": [
+    {
+      "example_maya": "Kat paxyu cheʼbʼal aqʼen taʼn talal u kaʼ",
+      "example_spa": "Ya se quebró la tabla por el pesor",
+      "dialect": null
+    }
+  ],
+  "uuid": "a91c239a-4a1a-4a8f-bdef-5787823fe9e2"
+}

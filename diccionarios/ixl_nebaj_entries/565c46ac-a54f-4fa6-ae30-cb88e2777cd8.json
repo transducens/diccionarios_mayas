@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txakul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cosa parada profundidad, la altura de una persona escarbar ichiltal",
+  "definitionDialect": "es",
+  "additional_text": "En",
+  "examples": [
+    {
+      "example_maya": "Txakul kat bʼen ak pap Xhaal tu txʼavaʼ tiʼ ikʼotat xeʼ txʼimay",
+      "example_spa": "Don Baltazar se fue una estatura en la tierra para",
+      "dialect": null
+    }
+  ],
+  "uuid": "565c46ac-a54f-4fa6-ae30-cb88e2777cd8"
+}

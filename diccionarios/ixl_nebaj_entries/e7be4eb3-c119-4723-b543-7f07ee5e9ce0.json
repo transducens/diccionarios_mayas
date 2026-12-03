@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aqʼchaʼltisaʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Quemarlo de una vez, carbonizarlo",
+  "definitionDialect": "",
+  "additional_text": "VT s Aqʼchaʼl",
+  "examples": [
+    {
+      "example_maya": "Kat taʼqʼchaʼltisa xamal vas bʼoobʼaleʼ",
+      "example_spa": "El fuego carbonizó el sombrero",
+      "dialect": null
+    }
+  ],
+  "uuid": "e7be4eb3-c119-4723-b543-7f07ee5e9ce0"
+}

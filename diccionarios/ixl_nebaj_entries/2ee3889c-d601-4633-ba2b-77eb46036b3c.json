@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txʼimay",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Güisquil",
+  "definitionDialect": "",
+  "additional_text": "SInv Atxʼimay, txʼimayaj",
+  "examples": [
+    {
+      "example_maya": "Niket ikʼaayil txʼimay tu kʼayibʼal eʼte",
+      "example_spa": "Ayer estaban vendiendo güisquil en el mercado",
+      "dialect": null
+    }
+  ],
+  "uuid": "2ee3889c-d601-4633-ba2b-77eb46036b3c"
+}

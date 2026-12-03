@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kochʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Duro, chicle",
+  "definitionDialect": "",
+  "additional_text": "SInv Akochʼ, kochʼaj SInv Kochʼ",
+  "examples": [
+    {
+      "example_maya": "Yeʼ isaʼ u xvakeʼ kochʼ",
+      "example_spa": "A la niña no le gusta el chicle",
+      "dialect": null
+    }
+  ],
+  "uuid": "150c32c9-27fe-4f2a-bf53-00b69ba16529"
+}

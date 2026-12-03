@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼiaʼm",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tener como nombre",
+  "definitionDialect": "spa",
+  "additional_text": "VT Abʼia, bʼian PP Bʼiamal Nombrado S Bʼii",
+  "examples": [
+    {
+      "example_maya": "Kat unbʼia chanabʼ ibʼii naj vitzʼin",
+      "example_spa": "Yo tengo por nombre el apodo de mi hermano",
+      "dialect": null
+    }
+  ],
+  "uuid": "22e9bf97-7086-4be7-ba54-8a1ffff9c3b4"
+}

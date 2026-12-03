@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jeʼsaʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Aumentar el precio",
+  "definitionDialect": "",
+  "additional_text": "VT Ajeʼsa, jeʼsan Jeʼsa Var Jaʼsaʼm VI Jeʼ",
+  "examples": [
+    {
+      "example_maya": "Kat ijeʼsal naj ijaʼmil u paʼich",
+      "example_spa": "El ya le aumentó el precio al tomate",
+      "dialect": null
+    }
+  ],
+  "uuid": "02e5efc9-69b7-49cd-991a-66af5673e189"
+}

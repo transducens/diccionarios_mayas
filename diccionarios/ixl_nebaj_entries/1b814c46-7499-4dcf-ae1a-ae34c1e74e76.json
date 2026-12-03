@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼoʼlich txoo",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Desdentados, cuadrúpedo",
+  "definitionDialect": "",
+  "additional_text": "SCL p Kʼoʼ s Txoo Txokop",
+  "examples": [
+    {
+      "example_maya": "Tok unbʼan ivatzibʼal maj unqʼa kʼoʼlich txoo",
+      "example_spa": "Voy a dibujar uno de los animales cuadrúpedos",
+      "dialect": null
+    }
+  ],
+  "uuid": "1b814c46-7499-4dcf-ae1a-ae34c1e74e76"
+}

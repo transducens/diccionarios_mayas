@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chʼambʼaʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Dejar a medias un trabajo",
+  "definitionDialect": "",
+  "additional_text": "VT Achʼambʼaʼ, chʼambʼaʼn Chʼambʼaʼ p Chʼam",
+  "examples": [
+    {
+      "example_maya": "Kat kuxh ichʼambʼaʼ kan naj taqʼon",
+      "example_spa": "El hombre dejó a medias el trabajo",
+      "dialect": null
+    }
+  ],
+  "uuid": "2a87f891-546f-4d2c-8fd7-8358731229d6"
+}

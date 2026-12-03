@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼanol ixkʼoʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tejero",
+  "definitionDialect": "",
+  "additional_text": "scl vt Bʼan s Ixkʼoʼm",
+  "examples": [
+    {
+      "example_maya": "Bʼanol ixkʼoʼm ak pap Siʼs ve Xeʼxuxkabʼ",
+      "example_spa": "Francisco, el que vive en Xexuxcap es tejero",
+      "dialect": null
+    }
+  ],
+  "uuid": "7dba3145-1df3-46c4-b196-ad38a7bb2627"
+}

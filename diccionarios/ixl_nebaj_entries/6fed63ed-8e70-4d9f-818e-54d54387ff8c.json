@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ranteʼl",
+  "entryWordDialect": null,
+  "altEntryWord": "Lanteʼr",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Espaldar, chamarrita Rodillera",
+  "definitionDialect": "",
+  "additional_text": "SInv Aranteʼl, ranteʼlaj Var Lanteʼr",
+  "examples": [
+    {
+      "example_maya": "¿Kaniʼch kat aaqʼ aranteʼl?",
+      "example_spa": "¿Cuánto le costó su chamarrita?",
+      "dialect": null
+    }
+  ],
+  "uuid": "6fed63ed-8e70-4d9f-818e-54d54387ff8c"
+}

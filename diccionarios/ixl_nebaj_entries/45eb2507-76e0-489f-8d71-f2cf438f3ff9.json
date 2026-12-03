@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txax",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Agua tibia para tomar",
+  "definitionDialect": "",
+  "additional_text": "SInv Atxax Var Chax",
+  "examples": [
+    {
+      "example_maya": "Txax kuxh ni tukʼa u aachʼoʼmeʼ",
+      "example_spa": "Sólo agua tibia toma el enfermo",
+      "dialect": null
+    }
+  ],
+  "uuid": "45eb2507-76e0-489f-8d71-f2cf438f3ff9"
+}

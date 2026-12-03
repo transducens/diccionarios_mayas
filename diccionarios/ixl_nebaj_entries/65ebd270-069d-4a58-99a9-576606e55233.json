@@ -1,0 +1,19 @@
+{
+  "entryWord": "Koobʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Bosque, arboleda",
+  "definitionDialect": "",
+  "additional_text": "SInv Akoobʼal, koobʼalaj s Koobʼal",
+  "examples": [
+    {
+      "example_maya": "Bʼex oʼ xaon tu koobʼal",
+      "example_spa": "Fuimos a pasear al bosque",
+      "dialect": null
+    }
+  ],
+  "uuid": "65ebd270-069d-4a58-99a9-576606e55233"
+}

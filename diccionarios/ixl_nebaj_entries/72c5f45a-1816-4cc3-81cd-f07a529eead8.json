@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼajol",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Alfarero (el que fabrica utensilios de barro)",
+  "definitionDialect": "",
+  "additional_text": "SInv Atzʼajol, tzʼajolaj",
+  "examples": [
+    {
+      "example_maya": "Tzʼajol ukʼal ok paʼeʼ",
+      "example_spa": "El señor es el que hace ollas",
+      "dialect": null
+    }
+  ],
+  "uuid": "72c5f45a-1816-4cc3-81cd-f07a529eead8"
+}

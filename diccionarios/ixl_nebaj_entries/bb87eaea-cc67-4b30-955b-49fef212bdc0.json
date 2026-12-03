@@ -1,0 +1,24 @@
+{
+  "entryWord": "Oojichil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Huirse",
+  "definitionDialect": "",
+  "additional_text": "vi Ooji vi Ooj",
+  "examples": [
+    {
+      "example_maya": "Kat ooj u kaay sunvatz eʼte",
+      "example_spa": "El caballo se huyó de mí ayer",
+      "dialect": null
+    },
+    {
+      "example_maya": "Laʼ ooj in asoj echeʼ",
+      "example_spa": "Me voy a huir si es así",
+      "dialect": null
+    }
+  ],
+  "uuid": "bb87eaea-cc67-4b30-955b-49fef212bdc0"
+}

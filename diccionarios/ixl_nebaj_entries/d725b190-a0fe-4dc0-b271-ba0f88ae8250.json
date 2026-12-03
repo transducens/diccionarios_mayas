@@ -1,0 +1,19 @@
+{
+  "entryWord": "Voʼqʼol",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "De tamaño regular",
+  "definitionDialect": "Español",
+  "additional_text": "Adj Var Voqʼol",
+  "examples": [
+    {
+      "example_maya": "Voʼqʼol chit maʼl u chin tiʼ unviʼ",
+      "example_spa": "El grano de mi cabeza tiene regular tamaño",
+      "dialect": null
+    }
+  ],
+  "uuid": "d725b190-a0fe-4dc0-b271-ba0f88ae8250"
+}

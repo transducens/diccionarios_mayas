@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xulqʼabʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Silbido, carcajada",
+  "definitionDialect": "",
+  "additional_text": "SCS Xul qʼabʼaj",
+  "examples": [
+    {
+      "example_maya": "Ni txʼol ixoj Roʼs xul qʼabʼ",
+      "example_spa": "Rosa sabe silbar",
+      "dialect": null
+    }
+  ],
+  "uuid": "40ac9ee1-9629-4acc-aeed-a2e43b5960e5"
+}

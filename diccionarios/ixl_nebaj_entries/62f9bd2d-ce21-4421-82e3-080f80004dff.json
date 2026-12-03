@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chaqʼaala",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Plano, llano",
+  "definitionDialect": "",
+  "additional_text": "Adj s Chaqʼaala",
+  "examples": [
+    {
+      "example_maya": "Chaqʼaala chit untxʼavaʼ ve kat unloqʼa",
+      "example_spa": "El terreno que compré es muy plano",
+      "dialect": null
+    }
+  ],
+  "uuid": "62f9bd2d-ce21-4421-82e3-080f80004dff"
+}

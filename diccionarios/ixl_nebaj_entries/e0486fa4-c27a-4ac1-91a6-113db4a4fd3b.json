@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kutziʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Menear la cola: perros, pegar con una rama",
+  "definitionDialect": "",
+  "additional_text": "VT Akutzi, kutzin",
+  "examples": [
+    {
+      "example_maya": "Kat ikutzi ak untxutx u txʼiʼ",
+      "example_spa": "Mi mamá le pegó al perro con una ramita",
+      "dialect": null
+    }
+  ],
+  "uuid": "e0486fa4-c27a-4ac1-91a6-113db4a4fd3b"
+}

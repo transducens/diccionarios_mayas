@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yomoʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Masticar sin dientes, comer",
+  "definitionDialect": "",
+  "additional_text": "VT Ayoma SAGen Yomol Que come tortillas con ganas",
+  "examples": [
+    {
+      "example_maya": "Nimal chit lee as oora chit kat ayoma",
+      "example_spa": "Las tortillas eran bastantes y luego las comiste",
+      "dialect": null
+    }
+  ],
+  "uuid": "50c69f54-229c-4c45-b35e-2cf0312a8abc"
+}

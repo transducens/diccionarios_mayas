@@ -1,0 +1,22 @@
+{
+  "entryWord": "Txabʼaʼyuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": [
+    "Atxabʼaʼyu",
+    "txabʼaʼyun"
+  ],
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Comer rápido (perro), morderlo varias veces",
+  "definitionDialect": "",
+  "additional_text": "VT",
+  "examples": [
+    {
+      "example_maya": "Txabʼaʼyuʼm chit ni baʼn unqʼa talaj neʼ txʼiʼ tiʼ texhbʼubʼal",
+      "example_spa": "Los perritos comen muy rápido su comida",
+      "dialect": null
+    }
+  ],
+  "uuid": "546c8f8c-e732-4a7a-a93e-b0e22c41c7c8"
+}

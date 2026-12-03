@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼijoʼm",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Desgranar con olote",
+  "definitionDialect": "spa",
+  "additional_text": "VT Abʼija, bʼijon VT Bʼij",
+  "examples": [
+    {
+      "example_maya": "Nibʼij ixoj Sit ixiʼm taʼn bʼaʼlaʼj",
+      "example_spa": "Feliciana desgrana las mazorcas con olote",
+      "dialect": null
+    }
+  ],
+  "uuid": "ebaba064-2b9c-40a3-8d8a-9d5cd66bb43f"
+}

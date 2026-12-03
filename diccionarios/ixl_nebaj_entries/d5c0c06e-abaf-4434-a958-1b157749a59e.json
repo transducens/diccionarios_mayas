@@ -1,0 +1,19 @@
+{
+  "entryWord": "Voyel",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "No pesa",
+  "definitionDialect": "Español",
+  "additional_text": "Adj",
+  "examples": [
+    {
+      "example_maya": "Voyel talal u vijatz",
+      "example_spa": "No pesa mi carga",
+      "dialect": null
+    }
+  ],
+  "uuid": "d5c0c06e-abaf-4434-a958-1b157749a59e"
+}

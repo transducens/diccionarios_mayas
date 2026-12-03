@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xheeka",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pan: xeca redonda hecha en Cunén",
+  "definitionDialect": "spa",
+  "additional_text": "SInv Axheeka, xheekaaj",
+  "examples": [
+    {
+      "example_maya": "Chʼiʼmal chit xheeka veʼ ni tzaa kunen",
+      "example_spa": "Los panes redondos que traen de Cunén son muy buenos",
+      "dialect": null
+    }
+  ],
+  "uuid": "0f830c91-7462-4c77-be78-eb1b1f3b264d"
+}

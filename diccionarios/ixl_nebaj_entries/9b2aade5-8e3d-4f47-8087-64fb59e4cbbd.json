@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tebʼkin",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Grueso, panzudo, grande",
+  "definitionDialect": "",
+  "additional_text": "Adj P Tebʼ",
+  "examples": [
+    {
+      "example_maya": "Aʼ chit mamaʼla tebʼkin qʼooqʼ at jaqʼ koʼm",
+      "example_spa": "Entre la milpa hay muchos chilacayotes bien grandes",
+      "dialect": null
+    }
+  ],
+  "uuid": "9b2aade5-8e3d-4f47-8087-64fb59e4cbbd"
+}

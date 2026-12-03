@@ -1,0 +1,19 @@
+{
+  "entryWord": "Sebʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Derecha, diestra",
+  "definitionDialect": "",
+  "additional_text": "SInv Asebʼal, sebʼalaj",
+  "examples": [
+    {
+      "example_maya": "Yeʼ nitxʼol naj Luʼ itzʼibʼ tukʼ isebʼal",
+      "example_spa": "Pedro no puede escribir con la mano derecha",
+      "dialect": null
+    }
+  ],
+  "uuid": "3f144e67-6478-4b8f-8fd5-2bf4710b3aeb"
+}

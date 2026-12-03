@@ -1,0 +1,19 @@
+{
+  "entryWord": "Sopkabʼanchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sonido que se escucha al pegarle a algún animal con piedra u otras cosas",
+  "definitionDialect": "",
+  "additional_text": "SInv Sopkabʼan-i Sopkabʼan At Sop",
+  "examples": [
+    {
+      "example_maya": "Vaʼl chit isopkabʼan unqʼa xaakeʼ tiʼ vas kuʼkeʼ",
+      "example_spa": "Cómo sonaban las piedras que los patojos tiraban a la ardilla",
+      "dialect": null
+    }
+  ],
+  "uuid": "cf4543cc-9dc8-49b3-aa5b-4614d3ab19f6"
+}

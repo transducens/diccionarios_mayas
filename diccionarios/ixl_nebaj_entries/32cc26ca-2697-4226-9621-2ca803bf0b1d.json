@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aʼltzubʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Saliva",
+  "definitionDialect": "",
+  "additional_text": "Scs Avaʼltzubʼ s Aʼltzubʼ",
+  "examples": [
+    {
+      "example_maya": "Kat tzajyu vaʼltzubʼ taʼn tzajitziʼl",
+      "example_spa": "La saliva se me secó por la sed",
+      "dialect": null
+    }
+  ],
+  "uuid": "32cc26ca-2697-4226-9621-2ca803bf0b1d"
+}

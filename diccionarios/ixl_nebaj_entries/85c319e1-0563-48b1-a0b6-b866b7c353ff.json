@@ -1,0 +1,19 @@
+{
+  "entryWord": "Suʼn",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mirasol, girasol",
+  "definitionDialect": "",
+  "additional_text": "SInv Asuʼn, suʼnaj",
+  "examples": [
+    {
+      "example_maya": "Xekel chit ixuʼm u suʼn tiʼ u qʼii",
+      "example_spa": "La flor del girasol sigue al sol",
+      "dialect": null
+    }
+  ],
+  "uuid": "85c319e1-0563-48b1-a0b6-b866b7c353ff"
+}

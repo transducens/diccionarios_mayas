@@ -1,0 +1,24 @@
+{
+  "entryWord": "Ulchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Venirse, llegar",
+  "definitionDialect": "",
+  "additional_text": "VI Uli",
+  "examples": [
+    {
+      "example_maya": "Umaʼl xhemaana vul tu Guatemala",
+      "example_spa": "Tengo una semana de venir a Guatemala",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ulchil kat ibʼan ixoj maʼl siinxeʼ",
+      "example_spa": "María se vino conmigo",
+      "dialect": null
+    }
+  ],
+  "uuid": "cd92b5f1-ae22-4d5b-9bb7-868f4d5bae0c"
+}

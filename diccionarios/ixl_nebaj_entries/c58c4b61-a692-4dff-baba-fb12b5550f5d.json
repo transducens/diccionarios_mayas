@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mam kʼuy",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Antepasados",
+  "definitionDialect": "",
+  "additional_text": "SDS Mam akʼuy",
+  "examples": [
+    {
+      "example_maya": "Itzaqʼit unqʼa mam kukʼuyeʼ uvaaʼ",
+      "example_spa": "Este es el dicho de nuestros antepasados",
+      "dialect": null
+    }
+  ],
+  "uuid": "c58c4b61-a692-4dff-baba-fb12b5550f5d"
+}

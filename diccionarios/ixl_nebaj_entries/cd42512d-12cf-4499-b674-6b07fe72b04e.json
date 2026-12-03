@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txuluqʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sonido del agua cuando se le tira algo",
+  "definitionDialect": "",
+  "additional_text": "At",
+  "examples": [
+    {
+      "example_maya": "Tul kat oomin tziʼ aʼ as txuluqʼ taqʼ kuxh ibʼen maʼl ok karat xeʼ aʼ",
+      "example_spa": "Cuando llegué al pozo, una rana hizo un sonido al caer en el agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "cd42512d-12cf-4499-b674-6b07fe72b04e"
+}

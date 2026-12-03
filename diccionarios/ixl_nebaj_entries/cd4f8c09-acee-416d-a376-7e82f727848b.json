@@ -1,0 +1,19 @@
+{
+  "entryWord": "Piraal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pilar",
+  "definitionDialect": "",
+  "additional_text": "SInv Apiraal, piraalaj Pilar",
+  "examples": [
+    {
+      "example_maya": "Kajvaʼl piraal atoʼk jaqʼ ikabʼal naj Laʼs",
+      "example_spa": "La casa de Francisco tiene 4 pilares",
+      "dialect": null
+    }
+  ],
+  "uuid": "cd4f8c09-acee-416d-a376-7e82f727848b"
+}

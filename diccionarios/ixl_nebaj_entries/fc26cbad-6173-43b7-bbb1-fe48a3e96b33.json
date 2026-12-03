@@ -1,0 +1,19 @@
+{
+  "entryWord": "Muu",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sombra",
+  "definitionDialect": "",
+  "additional_text": "SInv Amuu, muaj S Muu",
+  "examples": [
+    {
+      "example_maya": "Kat koxhebʼ in tu muu",
+      "example_spa": "Me acosté en la sombra",
+      "dialect": null
+    }
+  ],
+  "uuid": "fc26cbad-6173-43b7-bbb1-fe48a3e96b33"
+}

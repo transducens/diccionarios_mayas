@@ -1,0 +1,24 @@
+{
+  "entryWord": "Abʼiste",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "¿Cuál? ¿Quién?",
+  "definitionDialect": "",
+  "additional_text": "PartInterr",
+  "examples": [
+    {
+      "example_maya": "¿Nan, abʼiste akabʼal?",
+      "example_spa": "¿Señora, cuál es su casa?",
+      "dialect": null
+    },
+    {
+      "example_maya": "Abʼiste axh?",
+      "example_spa": "¿Quién es usted?",
+      "dialect": null
+    }
+  ],
+  "uuid": "c0da72df-7382-42fd-8c24-a8834e954384"
+}

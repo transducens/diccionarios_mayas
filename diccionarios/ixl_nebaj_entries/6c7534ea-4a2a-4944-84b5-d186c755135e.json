@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qitzbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Lazo o pita para amarrar, calabozo",
+  "definitionDialect": "",
+  "additional_text": "SInst Aqitzbʼal, qitzbʼalaj VT Qitz",
+  "examples": [
+    {
+      "example_maya": "Chuk maj aqitzbʼal tetz kaay",
+      "example_spa": "Busque un lazo para amarrar al caballo",
+      "dialect": null
+    }
+  ],
+  "uuid": "6c7534ea-4a2a-4944-84b5-d186c755135e"
+}

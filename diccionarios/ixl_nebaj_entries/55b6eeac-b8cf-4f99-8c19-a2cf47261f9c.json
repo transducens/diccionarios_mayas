@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txokʼonchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tener hipo, tocar puerta",
+  "definitionDialect": "",
+  "additional_text": "VI Txokʼoni",
+  "examples": [
+    {
+      "example_maya": "Kuxh ila abʼil labʼ kat txokoni",
+      "example_spa": "Anda, mira quién es el que está tocando",
+      "dialect": null
+    }
+  ],
+  "uuid": "55b6eeac-b8cf-4f99-8c19-a2cf47261f9c"
+}

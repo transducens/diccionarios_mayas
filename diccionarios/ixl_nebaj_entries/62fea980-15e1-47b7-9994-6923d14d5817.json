@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼakabʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Medicina, remedio, medicamento",
+  "definitionDialect": "",
+  "additional_text": "SInv Atzʼakabʼal, tzʼakabʼalaj",
+  "examples": [
+    {
+      "example_maya": "Kat unpeqʼlu untzʼakabʼal",
+      "example_spa": "Ya regué mi medicina",
+      "dialect": null
+    }
+  ],
+  "uuid": "62fea980-15e1-47b7-9994-6923d14d5817"
+}

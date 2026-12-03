@@ -1,0 +1,19 @@
+{
+  "entryWord": "Malkuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Revolver, mezclar",
+  "definitionDialect": "",
+  "additional_text": "VT Amalku, malkun, SInv Malkubʼal Instrumento para mezclar, revolver PP Malkumal Mezclado, revuelto SAgen Malkunaal Persona que mezcla o",
+  "examples": [
+    {
+      "example_maya": "¿Abʼil kat malkun u oksaʼmeʼ?",
+      "example_spa": "¿Quién revolvió la ropa?",
+      "dialect": null
+    }
+  ],
+  "uuid": "3f3af98f-2a89-452e-a358-40bced9ca810"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Meloon",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Melón",
+  "definitionDialect": "",
+  "additional_text": "SInv",
+  "examples": [
+    {
+      "example_maya": "Bʼaʼn in tiʼ techbʼul meloon",
+      "example_spa": "Me gusta comer melón",
+      "dialect": "Ne"
+    }
+  ],
+  "uuid": "52e7b07b-0b9a-4c6e-881e-3c2825ed35ca"
+}

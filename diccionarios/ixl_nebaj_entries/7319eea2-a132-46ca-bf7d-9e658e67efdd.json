@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pormoon",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Formón, lesna, cincel",
+  "definitionDialect": "",
+  "additional_text": "SInv Apormoon, pormoonaj Formón",
+  "examples": [
+    {
+      "example_maya": "Pap, kat unsikʼ maʼl u pormoon tu bʼey",
+      "example_spa": "Papá, recogí un formón en la calle",
+      "dialect": null
+    }
+  ],
+  "uuid": "7319eea2-a132-46ca-bf7d-9e658e67efdd"
+}

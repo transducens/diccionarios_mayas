@@ -1,0 +1,24 @@
+{
+  "entryWord": "Txitxbʼil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mosca de cocina Mosca que brilla (azul o verde) que deja sus huevos en animales muertos",
+  "definitionDialect": "",
+  "additional_text": "SInv Atxitxbʼil, txitxbʼilaj Var Txixbʼil",
+  "examples": [
+    {
+      "example_maya": "Aʼ veneenoeʼ ve ooko ibʼii ni yatzʼon unqʼa txitxbʼil",
+      "example_spa": "El insecticida que conocemos por oko es el más usual para las moscas",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maas chit txitxbʼil xoʼl ok chʼiseʼ",
+      "example_spa": "La basura tiene mucha mosca",
+      "dialect": null
+    }
+  ],
+  "uuid": "07671fc5-1fed-41a0-bc27-13d760cc02a0"
+}

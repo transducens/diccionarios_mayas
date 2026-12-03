@@ -1,0 +1,19 @@
+{
+  "entryWord": "Saachvil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Jugador",
+  "definitionDialect": "",
+  "additional_text": "SInv Asaachvil, saachvilaj vi Saah",
+  "examples": [
+    {
+      "example_maya": "Maʼt unqʼa saachvil tu tzʼalbʼal",
+      "example_spa": "Los jugadores se fueron a Tzalbal",
+      "dialect": null
+    }
+  ],
+  "uuid": "2f66d0be-d3e1-481a-9de7-2542fa63306d"
+}

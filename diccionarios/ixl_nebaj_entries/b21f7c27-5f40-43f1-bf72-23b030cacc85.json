@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼajil tziʼ aama",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Esternón",
+  "definitionDialect": "",
+  "additional_text": "Sds Bʼajil tziʼ avaama",
+  "examples": [
+    {
+      "example_maya": "Kat ikan u xaak bʼajil tziʼ taama titzʼin",
+      "example_spa": "El niño le tocó el esternón a su hermanito",
+      "dialect": null
+    }
+  ],
+  "uuid": "b21f7c27-5f40-43f1-bf72-23b030cacc85"
+}

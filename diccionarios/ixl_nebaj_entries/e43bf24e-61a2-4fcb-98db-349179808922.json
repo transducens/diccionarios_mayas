@@ -1,0 +1,19 @@
+{
+  "entryWord": "Letzʼonchil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Picar un poco: chile",
+  "definitionDialect": "es",
+  "additional_text": "VI Letzʼoni Var Letzʼunchil",
+  "examples": [
+    {
+      "example_maya": "Nu kuxh iletzʼon unbʼiil ok ichaʼ",
+      "example_spa": "Este chile pica un poco",
+      "dialect": null
+    }
+  ],
+  "uuid": "e43bf24e-61a2-4fcb-98db-349179808922"
+}

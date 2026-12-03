@@ -1,0 +1,19 @@
+{
+  "entryWord": "Suchqʼichil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Regresarse",
+  "definitionDialect": "",
+  "additional_text": "VI Suchqʼi Suchqʼ",
+  "examples": [
+    {
+      "example_maya": "Kat kuxh oon in xeʼ toj maʼl u tzeʼ as kat suchqʼik tzan in umpajte",
+      "example_spa": "Sólo llegué al pie de un árbol y regresé luego",
+      "dialect": null
+    }
+  ],
+  "uuid": "5b4f1ddb-3a08-4f75-b38f-2c62186d7002"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼajach",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tipo de roncha que produce comezón, rasquiña",
+  "definitionDialect": "",
+  "additional_text": "SInv Akʼajach Adj Kʼajach",
+  "examples": [
+    {
+      "example_maya": "At kʼajach tiʼ unqʼabʼ",
+      "example_spa": "Yo tengo ronchas en el brazo",
+      "dialect": null
+    }
+  ],
+  "uuid": "e4183256-63b5-4d0e-aa79-cf30d636166c"
+}

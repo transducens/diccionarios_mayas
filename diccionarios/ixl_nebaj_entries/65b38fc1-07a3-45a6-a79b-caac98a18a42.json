@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jatxol txavaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Síndico",
+  "definitionDialect": "",
+  "additional_text": "SCL VT Jatx s Txʼawaʼ",
+  "examples": [
+    {
+      "example_maya": "Cheel tulebʼal u jatxol txʼavaʼ",
+      "example_spa": "El síndico vendrá hoy",
+      "dialect": null
+    }
+  ],
+  "uuid": "65b38fc1-07a3-45a6-a79b-caac98a18a42"
+}

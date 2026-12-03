@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txatoʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Medio moler Hacer mal un trabajo",
+  "definitionDialect": "",
+  "additional_text": "VT Atxata, txaton SAgen Txatonaal Persona que deja trabajos mal hechos",
+  "examples": [
+    {
+      "example_maya": "In kat txaton iviʼ u chanal",
+      "example_spa": "Yo, medio molí el nixtamal",
+      "dialect": null
+    }
+  ],
+  "uuid": "5a3c7c40-de32-4469-9275-9742aed67439"
+}

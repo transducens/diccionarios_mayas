@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼajchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Caber, poderse, completar Alcanzar (ser suficiente una cosa)",
+  "definitionDialect": "",
+  "additional_text": "Vi Tzʼaji",
+  "examples": [
+    {
+      "example_maya": "Tzʼajchil kat ibʼanlu kʼameʼ, estaʼneʼ yeʼ bʼenin",
+      "example_spa": "Se completó la cuadrilla por eso no me fui",
+      "dialect": null
+    }
+  ],
+  "uuid": "462c181e-50d2-4ac0-b58a-6a9a78460392"
+}

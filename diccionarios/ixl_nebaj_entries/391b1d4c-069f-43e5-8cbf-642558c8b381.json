@@ -1,0 +1,24 @@
+{
+  "entryWord": "Vukʼu",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sabroso",
+  "definitionDialect": "",
+  "additional_text": "Adj Vukʼuil",
+  "examples": [
+    {
+      "example_maya": "Maʼ vukʼu ok taʼleʼ kat anacha",
+      "example_spa": "Sentiste que la comida está sabrosa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maas vukʼu u ooʼ",
+      "example_spa": "Tan sabroso el aguacate",
+      "dialect": null
+    }
+  ],
+  "uuid": "391b1d4c-069f-43e5-8cbf-642558c8b381"
+}

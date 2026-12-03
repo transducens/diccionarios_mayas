@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼajoʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pegar con un objeto a otro, lanzándolo",
+  "definitionDialect": "",
+  "additional_text": "VT Akʼaja, kʼajon PP Kʼajel Pegado VT Kʼaj",
+  "examples": [
+    {
+      "example_maya": "Yeʼ kat ikʼaj naj Teʼk u chʼuu",
+      "example_spa": "Diego no le pegó al zanate",
+      "dialect": null
+    }
+  ],
+  "uuid": "cfb337fd-2c72-4520-9ac8-68692c3b8adf"
+}

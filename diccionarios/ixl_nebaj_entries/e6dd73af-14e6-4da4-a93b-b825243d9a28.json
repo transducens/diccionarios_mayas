@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kutuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cortar un pedacito",
+  "definitionDialect": "",
+  "additional_text": "VT Akuta, kutun PP Kutel Hecho tunco VT Kut",
+  "examples": [
+    {
+      "example_maya": "Kat ikuteʼl naj Xhas ijuʼ u ijvil",
+      "example_spa": "Jacinto cortó un pedazo del lazo",
+      "dialect": null
+    }
+  ],
+  "uuid": "e6dd73af-14e6-4da4-a93b-b825243d9a28"
+}

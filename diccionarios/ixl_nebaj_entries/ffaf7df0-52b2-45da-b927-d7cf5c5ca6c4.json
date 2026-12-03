@@ -1,0 +1,19 @@
+{
+  "entryWord": "Matx",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cirio (candela)",
+  "definitionDialect": "",
+  "additional_text": "SInv Amatx, matxaj s Matx",
+  "examples": [
+    {
+      "example_maya": "Kat iloqʼ ak untxutx kaʼvaʼl imatx",
+      "example_spa": "Mi mamá compró dos Cirios",
+      "dialect": null
+    }
+  ],
+  "uuid": "ffaf7df0-52b2-45da-b927-d7cf5c5ca6c4"
+}

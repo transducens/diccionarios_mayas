@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chalumal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ardiente, que arde mucho en el fuego (leña)",
+  "definitionDialect": "",
+  "additional_text": "Adj Afirm Chal",
+  "examples": [
+    {
+      "example_maya": "Chalumal chit itzʼeʼ ok chulubʼeʼ tu xamal",
+      "example_spa": "El roble arde muy bien en el fuego",
+      "dialect": null
+    }
+  ],
+  "uuid": "2ac52142-ff9b-4b2e-b791-f9cc069128c4"
+}

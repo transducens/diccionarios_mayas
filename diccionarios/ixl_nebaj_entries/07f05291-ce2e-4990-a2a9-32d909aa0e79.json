@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kabʼlaano",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Temblor, terremoto",
+  "definitionDialect": "",
+  "additional_text": "Snp",
+  "examples": [
+    {
+      "example_maya": "¿Mo kat anach u kabʼlaano aqʼbʼal?",
+      "example_spa": "¿Sintió usted el temblor anoche?",
+      "dialect": null
+    }
+  ],
+  "uuid": "07f05291-ce2e-4990-a2a9-32d909aa0e79"
+}

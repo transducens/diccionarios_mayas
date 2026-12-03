@@ -1,0 +1,19 @@
+{
+  "entryWord": "Silux",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Grueso (a), algo tieso",
+  "definitionDialect": "",
+  "additional_text": "Adj P Sil",
+  "examples": [
+    {
+      "example_maya": "Silux kuxh tzeʼ ni vileʼ",
+      "example_spa": "Yo veo que el palo está algo grueso",
+      "dialect": null
+    }
+  ],
+  "uuid": "cb38744b-288f-4fd2-bc7e-96be1fbc9abe"
+}

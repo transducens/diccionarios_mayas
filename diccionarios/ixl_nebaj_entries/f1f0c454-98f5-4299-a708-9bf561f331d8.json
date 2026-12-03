@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jalbʼal puaj",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Banco",
+  "definitionDialect": "",
+  "additional_text": "SCL Ajalbʼal puaj, jalbʼalaj puaj VT Jal s Puaj",
+  "examples": [
+    {
+      "example_maya": "Aʼ chit mam tenam atoʼk tu jalbʼal puaj",
+      "example_spa": "En el banco hay mucha gente",
+      "dialect": null
+    }
+  ],
+  "uuid": "f1f0c454-98f5-4299-a708-9bf561f331d8"
+}

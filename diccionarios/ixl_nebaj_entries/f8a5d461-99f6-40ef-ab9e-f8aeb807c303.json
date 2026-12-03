@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chʼabʼkin",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Persona que come muy lento",
+  "definitionDialect": "",
+  "additional_text": "Agent At Chʼabʼ",
+  "examples": [
+    {
+      "example_maya": "Yeʼ unqʼa chʼabʼkin talintxaʼ ninoeʼ",
+      "example_spa": "Los niños que comen despacio no se llenan",
+      "dialect": null
+    }
+  ],
+  "uuid": "f8a5d461-99f6-40ef-ab9e-f8aeb807c303"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Niveel",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Nivel",
+  "definitionDialect": "",
+  "additional_text": "SInv Aniveel, niveelaj Nivel",
+  "examples": [
+    {
+      "example_maya": "Kaʼvaʼl niveel eqʼomal tuisam naj Luʼ staʼn",
+      "example_spa": "Pedro lleva dos niveles en su morral",
+      "dialect": null
+    }
+  ],
+  "uuid": "ab5ea85b-a5fe-4e42-8d4e-c84a07c36a11"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kooma",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Goma, intoxicación alcohólica",
+  "definitionDialect": "",
+  "additional_text": "SInv Akooma S Kooma Goma",
+  "examples": [
+    {
+      "example_maya": "Kaʼvaʼl picheel cheʼvla aʼ kat vukʼa taʼn kooma",
+      "example_spa": "Me tomé dos vasos de agua por la goma",
+      "dialect": null
+    }
+  ],
+  "uuid": "e8d885a4-9979-43d3-a7ef-0aee92931d48"
+}

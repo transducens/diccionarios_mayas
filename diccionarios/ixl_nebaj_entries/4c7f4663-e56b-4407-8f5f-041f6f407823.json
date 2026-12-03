@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mo",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Es una partícula que sólo indica que la oración que sigue es una pregunta",
+  "definitionDialect": "",
+  "additional_text": "PartInterr Part Mo",
+  "examples": [
+    {
+      "example_maya": "Mo axh kat tzʼibʼan u uʼuj?",
+      "example_spa": "Usted escribió la carta?",
+      "dialect": null
+    }
+  ],
+  "uuid": "4c7f4663-e56b-4407-8f5f-041f6f407823"
+}

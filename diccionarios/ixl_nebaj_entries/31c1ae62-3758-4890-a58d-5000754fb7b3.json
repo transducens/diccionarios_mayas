@@ -1,0 +1,19 @@
+{
+  "entryWord": "Matzaatiʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Piña",
+  "definitionDialect": "",
+  "additional_text": "SInv Amatzaatiʼ, matzaatiʼaj Matzaatiʼ Del Naguatl matzatli",
+  "examples": [
+    {
+      "example_maya": "Kaʼvaʼl kʼaʼj matzaatiʼ kat tava naj Luʼ",
+      "example_spa": "Pedro sembró dos cuerdas de piña",
+      "dialect": null
+    }
+  ],
+  "uuid": "31c1ae62-3758-4890-a58d-5000754fb7b3"
+}

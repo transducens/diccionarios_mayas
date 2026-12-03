@@ -1,0 +1,19 @@
+{
+  "entryWord": "Sivan",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Piedra, peña, roca, piedra grande",
+  "definitionDialect": "",
+  "additional_text": "SInv Asivan, sivanaj",
+  "examples": [
+    {
+      "example_maya": "Naʼl maʼl saj sivan jala vitz",
+      "example_spa": "En el otro lado del cerro se ve una peña blanca",
+      "dialect": null
+    }
+  ],
+  "uuid": "3b94c7c4-25ff-44d1-8e23-792bde272d5a"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tʼaʼrux",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sonido feo de cualquier instrumento",
+  "definitionDialect": "",
+  "additional_text": "Adj Af Tʼar",
+  "examples": [
+    {
+      "example_maya": "Tʼarux kuxh toqʼ ok mariimpa",
+      "example_spa": "Tan feo el sonido de la marimba",
+      "dialect": null
+    }
+  ],
+  "uuid": "6c40e7ca-059b-4c1e-b760-b6409ac385d9"
+}

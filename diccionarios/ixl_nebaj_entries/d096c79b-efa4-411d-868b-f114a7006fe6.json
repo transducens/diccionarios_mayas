@@ -1,0 +1,19 @@
+{
+  "entryWord": "Katikat",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "¿Dónde?",
+  "definitionDialect": "",
+  "additional_text": "PartInterr",
+  "examples": [
+    {
+      "example_maya": "¿Katikat echen kat axh?",
+      "example_spa": "¿Dónde vives?",
+      "dialect": null
+    }
+  ],
+  "uuid": "d096c79b-efa4-411d-868b-f114a7006fe6"
+}

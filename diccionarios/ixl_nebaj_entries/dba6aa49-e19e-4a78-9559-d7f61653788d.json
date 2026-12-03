@@ -1,0 +1,19 @@
+{
+  "entryWord": "Suʼt",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pañuelo, servilleta",
+  "definitionDialect": "",
+  "additional_text": "SInv Asuʼt, suʼtaj s Suʼt",
+  "examples": [
+    {
+      "example_maya": "¿Kaniʼch kat aaqʼ asuʼt?",
+      "example_spa": "¿Cuánto le costó su pañuelo?",
+      "dialect": null
+    }
+  ],
+  "uuid": "dba6aa49-e19e-4a78-9559-d7f61653788d"
+}

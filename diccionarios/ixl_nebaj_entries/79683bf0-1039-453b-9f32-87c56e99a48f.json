@@ -1,0 +1,19 @@
+{
+  "entryWord": "Votzʼoʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Quebrar (huevos)",
+  "definitionDialect": "Español",
+  "additional_text": "VT Avotzʼa, votzʼon PP Votzʼoʼl Quebrado",
+  "examples": [
+    {
+      "example_maya": "Kat ivotzʼ naj chaaxh kʼolobʼ",
+      "example_spa": "El quebró los huevos",
+      "dialect": null
+    }
+  ],
+  "uuid": "79683bf0-1039-453b-9f32-87c56e99a48f"
+}

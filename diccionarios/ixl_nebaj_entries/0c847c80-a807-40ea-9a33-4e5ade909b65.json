@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lovkin",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ancho (a) (hoja) Sombrero con el ala muy aguada y grande",
+  "definitionDialect": "",
+  "additional_text": "Adj Var Lomkin P Lov",
+  "examples": [
+    {
+      "example_maya": "Ibʼoch ixoj kat u chibʼ tu maʼl lovkin xaj tzeʼ",
+      "example_spa": "Catarina envolvió la carne en una hoja ancha",
+      "dialect": null
+    }
+  ],
+  "uuid": "0c847c80-a807-40ea-9a33-4e5ade909b65"
+}

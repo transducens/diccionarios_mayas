@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mam chʼuu",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Clarinero",
+  "definitionDialect": "",
+  "additional_text": "SCL s Mam s Chʼuu",
+  "examples": [
+    {
+      "example_maya": "Vaʼl toqʼik tzan u mam chʼuu viʼ tzeʼ",
+      "example_spa": "El clarinero está cantando en el árbol",
+      "dialect": null
+    }
+  ],
+  "uuid": "d7d9f275-06e2-4ee4-a683-612c5a8bd4ee"
+}

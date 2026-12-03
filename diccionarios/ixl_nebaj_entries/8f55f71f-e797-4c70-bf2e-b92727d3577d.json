@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼibʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Letra, escritura",
+  "definitionDialect": "",
+  "additional_text": "SInv Atzʼibʼ, tzʼibʼaj",
+  "examples": [
+    {
+      "example_maya": "Bʼaʼn itzʼibʼ ixoj Roʼs",
+      "example_spa": "Rosa sabe escribir bien",
+      "dialect": null
+    }
+  ],
+  "uuid": "8f55f71f-e797-4c70-bf2e-b92727d3577d"
+}

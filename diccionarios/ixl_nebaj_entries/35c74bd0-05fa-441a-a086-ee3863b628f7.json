@@ -1,0 +1,19 @@
+{
+  "entryWord": "Maabʼal aʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Remo de canoa",
+  "definitionDialect": "",
+  "additional_text": "SCL Amaabʼal aʼ, maabʼalaj aʼ VT Maa s Aʼ",
+  "examples": [
+    {
+      "example_maya": "Kat tatzʼmiy u maabʼal aʼ",
+      "example_spa": "El remo de la canoa se rompió",
+      "dialect": null
+    }
+  ],
+  "uuid": "35c74bd0-05fa-441a-a086-ee3863b628f7"
+}

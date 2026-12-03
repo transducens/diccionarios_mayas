@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼusuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cortar hojas o hierbas con la mano",
+  "definitionDialect": "",
+  "additional_text": "VT Akʼusa, kʼusuʼyun SInv Kʼusol Persona que corta hierba PP Kʼusel Cortado: hierba VT Kʼus",
+  "examples": [
+    {
+      "example_maya": "Xaj txʼimay nikʼus ixoj Kat",
+      "example_spa": "Catarina está cortando las hojas del güisquilar",
+      "dialect": null
+    }
+  ],
+  "uuid": "c2ba638f-e967-4755-9046-e8c1a4512665"
+}

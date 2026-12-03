@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzanli",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estirado, tendido",
+  "definitionDialect": "spa",
+  "additional_text": "P",
+  "examples": [
+    {
+      "example_maya": "Tzanli kuʼ naj bʼa tu txʼavaʼ estaʼneʼ veʼ loqʼchit kat kʼaxbʼu naj",
+      "example_spa": "Entonces él cayó bien tendido al suelo por eso es que se golpeó mucho",
+      "dialect": null
+    }
+  ],
+  "uuid": "e2d83825-e0fb-4049-b220-0f0a6d94994f"
+}

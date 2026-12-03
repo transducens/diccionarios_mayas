@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ante",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "También",
+  "definitionDialect": "",
+  "additional_text": "Part Var An",
+  "examples": [
+    {
+      "example_maya": "Antu in bʼex in tu nukʼu",
+      "example_spa": "Yo también participé en la reunión",
+      "dialect": null
+    }
+  ],
+  "uuid": "75ffe0c6-77b8-4fa0-96fc-b17476fde103"
+}

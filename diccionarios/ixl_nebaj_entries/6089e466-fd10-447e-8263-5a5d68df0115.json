@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaʼy",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tez apariencia, rostro, acción de mirar, festejo",
+  "definitionDialect": "",
+  "additional_text": "SInv Akaʼy s Kaʼy",
+  "examples": [
+    {
+      "example_maya": "¿Kam ikaʼy naj?",
+      "example_spa": "¿Cuál es la apariencia de él?",
+      "dialect": null
+    }
+  ],
+  "uuid": "6089e466-fd10-447e-8263-5a5d68df0115"
+}

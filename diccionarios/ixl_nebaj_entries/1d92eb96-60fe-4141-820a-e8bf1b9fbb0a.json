@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼutliʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Llamar: la gallina a los pollitos, llamar gallinas",
+  "definitionDialect": "",
+  "additional_text": "VT Ikʼutli, akʼutli Kʼuti",
+  "examples": [
+    {
+      "example_maya": "Nikʼutli u akʼatx unqʼa ineʼ tul kat ul xichʼ",
+      "example_spa": "La gallina llama a sus pollitos cuando viene el gavilán",
+      "dialect": null
+    }
+  ],
+  "uuid": "1d92eb96-60fe-4141-820a-e8bf1b9fbb0a"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vanebʼchil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ponerse alto, seco y que no dan frutos los palos",
+  "definitionDialect": "spa",
+  "additional_text": "VI Vanebʼi",
+  "examples": [
+    {
+      "example_maya": "Vanebʼchil kuxh bʼantaʼn u naraanja as yeʼl ivatz",
+      "example_spa": "Tan altote el naranjal pero no tiene nada de fruta",
+      "dialect": null
+    }
+  ],
+  "uuid": "02c23b39-da3f-458e-861e-90d3a5160926"
+}

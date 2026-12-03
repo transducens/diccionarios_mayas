@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qitzoʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Amarrar",
+  "definitionDialect": "",
+  "additional_text": "VT Aqitza, qitzon PP Qitzel Amarrado VRefl Qitziibʼ Amarrarse VT Qitziʼyuʼm Amarrar varias veces SAgen Qitzol Persona que amarra",
+  "examples": [
+    {
+      "example_maya": "Kat unqitz u kaay",
+      "example_spa": "Yo amarré al caballo",
+      "dialect": null
+    }
+  ],
+  "uuid": "028a7b68-e8a4-46c2-b0ab-bc8c3ef80142"
+}

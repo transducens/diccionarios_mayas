@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼoxbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Alambre, instrumento que se usa para asar Asador (instrumento)",
+  "definitionDialect": "",
+  "additional_text": "SInv Abʼoxbʼal VT Box",
+  "examples": [
+    {
+      "example_maya": "Kat ikʼoylu tibʼ u bʼoxbʼal chibʼ taʼn xamal",
+      "example_spa": "El asador de carne se torció por el fuego",
+      "dialect": null
+    }
+  ],
+  "uuid": "11eab4dc-6960-4965-b9e0-f5644ce639b4"
+}

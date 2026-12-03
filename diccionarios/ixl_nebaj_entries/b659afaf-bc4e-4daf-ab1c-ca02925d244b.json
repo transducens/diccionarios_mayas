@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tarux",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sonido ronco",
+  "definitionDialect": "",
+  "additional_text": "Adj Al Tar",
+  "examples": [
+    {
+      "example_maya": "Tarux kuxh toqʼ ok kitaara",
+      "example_spa": "La guitarra suena muy ronca",
+      "dialect": null
+    }
+  ],
+  "uuid": "b659afaf-bc4e-4daf-ab1c-ca02925d244b"
+}

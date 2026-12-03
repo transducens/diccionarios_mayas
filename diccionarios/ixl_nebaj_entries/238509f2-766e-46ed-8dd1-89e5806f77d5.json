@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzaʼtzo iʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gris",
+  "definitionDialect": "",
+  "additional_text": "AdjC",
+  "examples": [
+    {
+      "example_maya": "Tzaʼtzo iʼ kuxh u neʼ akʼatxeʼ",
+      "example_spa": "El color del pollito es gris",
+      "dialect": null
+    }
+  ],
+  "uuid": "238509f2-766e-46ed-8dd1-89e5806f77d5"
+}

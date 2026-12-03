@@ -1,0 +1,19 @@
+{
+  "entryWord": "Oxi",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Dentro de tres días",
+  "definitionDialect": "",
+  "additional_text": "AdvT Var Oxeen Núm Ox",
+  "examples": [
+    {
+      "example_maya": "Oxi la oon in",
+      "example_spa": "Llegaré dentro de tres días",
+      "dialect": null
+    }
+  ],
+  "uuid": "c7691fc4-c510-4eee-b899-0ea70fab218c"
+}

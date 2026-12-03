@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chakʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Achakʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Alimento, comida de pollitos y aves",
+  "definitionDialect": "",
+  "additional_text": "SInv S Chakʼ",
+  "examples": [
+    {
+      "example_maya": "Nichuk unqʼa talaj neʼ akʼatx ichakʼ xoʼl chʼis",
+      "example_spa": "Los pollitos buscan alimento entre la basura",
+      "dialect": null
+    }
+  ],
+  "uuid": "7f7c907b-6586-4dd4-be7f-9b82cd695531"
+}

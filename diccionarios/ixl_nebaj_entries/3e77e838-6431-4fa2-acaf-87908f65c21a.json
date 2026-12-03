@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yakʼil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Fuerza, valor, dureza",
+  "definitionDialect": "",
+  "additional_text": "SInv Ayakʼil, yakʼilaj",
+  "examples": [
+    {
+      "example_maya": "Maas chit veʼt iyakʼil ok tooroʼ",
+      "example_spa": "El toro ya tiene mucha fuerza",
+      "dialect": null
+    }
+  ],
+  "uuid": "3e77e838-6431-4fa2-acaf-87908f65c21a"
+}

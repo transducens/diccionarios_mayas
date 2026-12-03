@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ax ax",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tipo de pájaro parecido a la xara",
+  "definitionDialect": "",
+  "additional_text": "Scl Avax ax Afirm Ax Afirm Ax",
+  "examples": [
+    {
+      "example_maya": "Axh yatzʼon oxvaʼl ax ax",
+      "example_spa": "Usted mató tres pájaros de este tipo",
+      "dialect": null
+    }
+  ],
+  "uuid": "e3a5a372-3dc5-43cf-83ca-a9ca853e586c"
+}

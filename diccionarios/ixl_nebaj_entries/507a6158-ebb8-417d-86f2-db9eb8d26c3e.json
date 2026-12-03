@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaʼpuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Repetir, repasar",
+  "definitionDialect": "",
+  "additional_text": "VT Akaʼpu, kaʼpun PP Kaʼpumal Repetido Var Kaʼpajuʼm",
+  "examples": [
+    {
+      "example_maya": "Nikaʼpu naj taqʼon",
+      "example_spa": "El hombre repite su trabajo",
+      "dialect": null
+    }
+  ],
+  "uuid": "507a6158-ebb8-417d-86f2-db9eb8d26c3e"
+}

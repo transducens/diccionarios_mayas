@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ukʼaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Bebida",
+  "definitionDialect": "",
+  "additional_text": "SInv Avukʼaʼ, ookʼaʼ",
+  "examples": [
+    {
+      "example_maya": "Kaʼvaʼl tzimaj ukʼaʼ kat tukʼa ixoj Mat",
+      "example_spa": "Dos jícaras de bebida tomó Magdalena",
+      "dialect": null
+    }
+  ],
+  "uuid": "cb4112e5-c575-4300-94bf-18d795da3550"
+}

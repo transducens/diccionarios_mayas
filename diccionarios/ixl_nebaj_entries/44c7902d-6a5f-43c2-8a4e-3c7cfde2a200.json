@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ixkʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Uña, garra, pinza",
+  "definitionDialect": "",
+  "additional_text": "SInv Avixkʼaj ixkʼajaj s Ixkʼaj",
+  "examples": [
+    {
+      "example_maya": "Kat teesa u xaak tixkʼaj",
+      "example_spa": "El niño se cortó las uñas",
+      "dialect": null
+    }
+  ],
+  "uuid": "44c7902d-6a5f-43c2-8a4e-3c7cfde2a200"
+}

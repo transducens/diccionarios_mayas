@@ -1,0 +1,19 @@
+{
+  "entryWord": "Sajichii",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Garza garrapatera",
+  "definitionDialect": "",
+  "additional_text": "SInv Asajichii, sajichiaj Var Saqichi",
+  "examples": [
+    {
+      "example_maya": "Aʼ kuxh unqʼa noʼr ni chuk ok sajichii tu txaʼ vaakaxh",
+      "example_spa": "Las garzas garrapateras buscan sólo los gusanos en los estiércoles del ganado",
+      "dialect": null
+    }
+  ],
+  "uuid": "7fc7b8a6-864c-41f0-bb41-caf5c5f0de94"
+}

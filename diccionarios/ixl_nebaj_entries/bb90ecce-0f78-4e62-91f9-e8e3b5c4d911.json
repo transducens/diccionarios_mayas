@@ -1,0 +1,19 @@
+{
+  "entryWord": "Altaniis",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Artemisa, altamisa",
+  "definitionDialect": "",
+  "additional_text": "SInv Avaltaniis Altaniisaj, Artemisa",
+  "examples": [
+    {
+      "example_maya": "Maʼl chit sam altaniis kat teqʼo ak unnan",
+      "example_spa": "Mi tía llevó un morral de artemisa",
+      "dialect": null
+    }
+  ],
+  "uuid": "bb90ecce-0f78-4e62-91f9-e8e3b5c4d911"
+}

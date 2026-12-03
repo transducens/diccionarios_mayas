@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mam viʼ qʼabʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Dedo pulgar",
+  "definitionDialect": "",
+  "additional_text": "SCL Mam viʼ aqʼabʼ Qʼabʼ",
+  "examples": [
+    {
+      "example_maya": "Vaʼl ichʼoʼn mam viʼ unqʼabʼ",
+      "example_spa": "A mí me duele el dedo pulgar",
+      "dialect": null
+    }
+  ],
+  "uuid": "2e82e60b-962f-474f-8478-459739c2978e"
+}

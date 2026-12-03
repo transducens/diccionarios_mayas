@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txʼitoʼm",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cortar, podar",
+  "definitionDialect": "",
+  "additional_text": "VT Atxʼita, txʼiton PP Txʼitel Fruta cortada SAgent Txʼitol Cortador, fruta",
+  "examples": [
+    {
+      "example_maya": "Kat atxʼit maʼl u jal",
+      "example_spa": "Cortaste una mazorca",
+      "dialect": null
+    }
+  ],
+  "uuid": "0cda554d-7ff1-462c-b249-746d0b06037e"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jukʼuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "Jukʼoʼm",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Morder un hueso el perro",
+  "definitionDialect": "",
+  "additional_text": "VT Ajukʼa VarJukʼoʼm VT Jukʼ",
+  "examples": [
+    {
+      "example_maya": "Nijukʼ u txʼiʼ bʼaj",
+      "example_spa": "El perro muerde el hueso",
+      "dialect": null
+    }
+  ],
+  "uuid": "ea603360-47af-4bad-b36f-ff54b09c0f30"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vavonchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ladrar, latir",
+  "definitionDialect": "",
+  "additional_text": "VI Vavoni",
+  "examples": [
+    {
+      "example_maya": "Texhlaʼn tibʼ kʼalel txʼiʼ as vaʼl kuxh ivavon labʼ",
+      "example_spa": "Cuando el perro está amarrado siempre ladra",
+      "dialect": null
+    }
+  ],
+  "uuid": "efe03d76-16d0-4021-bc26-0144275d8f2b"
+}

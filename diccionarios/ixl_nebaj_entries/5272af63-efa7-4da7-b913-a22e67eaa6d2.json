@@ -1,0 +1,24 @@
+{
+  "entryWord": "Tʼebʼoʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pegar con palo",
+  "definitionDialect": "",
+  "additional_text": "VT Atʼebʼa, tʼebʼon VT Tʼebʼeʼyuʼm Pegar varias veces SAgent Tʼebʼol, tʼebʼvil Pegador Sinón Qʼosoʼm, tʼinoʼm VT Tʼebʼ",
+  "examples": [
+    {
+      "example_maya": "Tebʼoʼm ni bʼan naj Luʼ taʼn qʼabʼaʼm",
+      "example_spa": "Pedro está pegando por borracho",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kat itʼebʼ naj kaxh u txʼiʼ taʼn tzeʼ",
+      "example_spa": "Gaspar le pegó con palo al perro",
+      "dialect": null
+    }
+  ],
+  "uuid": "5272af63-efa7-4da7-b913-a22e67eaa6d2"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Sikunay",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Un tipo de árbol no muy alto, su madera es suave",
+  "definitionDialect": "",
+  "additional_text": "SInv Tzeʼ",
+  "examples": [
+    {
+      "example_maya": "Oora chit kat xalmit ok sikunayeʼ",
+      "example_spa": "Este árbol retoñó muy rápido",
+      "dialect": null
+    }
+  ],
+  "uuid": "00fb3a3d-485d-4e09-aa95-ac19fbcadf61"
+}

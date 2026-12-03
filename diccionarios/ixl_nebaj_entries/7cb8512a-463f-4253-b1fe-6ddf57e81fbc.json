@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tʼebʼkin",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Grande, gordo",
+  "definitionDialect": "",
+  "additional_text": "Adj P Tʼebʼ",
+  "examples": [
+    {
+      "example_maya": "Kat ikʼayi naj Maxh maʼl u tʼebʼkin vaakaxh",
+      "example_spa": "Tomás vendió una vaca gorda",
+      "dialect": null
+    }
+  ],
+  "uuid": "7cb8512a-463f-4253-b1fe-6ddf57e81fbc"
+}

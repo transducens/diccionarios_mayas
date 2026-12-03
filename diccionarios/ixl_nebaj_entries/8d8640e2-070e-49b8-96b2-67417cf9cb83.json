@@ -1,0 +1,24 @@
+{
+  "entryWord": "Kʼaxbʼisaʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Herir, golpear, accidentar, lastimar",
+  "definitionDialect": "",
+  "additional_text": "VT Akʼaxbʼisa, kʼaxbʼisa Kʼaxbʼisa VI Kʼaxbʼ",
+  "examples": [
+    {
+      "example_maya": "Kat ikʼaxbʼisa naj vas txʼiʼ",
+      "example_spa": "El hombre hirió al perro",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kat ikʼaxbʼisa naj xaak u titzʼin",
+      "example_spa": "El muchacho golpea a su hermano menor",
+      "dialect": null
+    }
+  ],
+  "uuid": "8d8640e2-070e-49b8-96b2-67417cf9cb83"
+}

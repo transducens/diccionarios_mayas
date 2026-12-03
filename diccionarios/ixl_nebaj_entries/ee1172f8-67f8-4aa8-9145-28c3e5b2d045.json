@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jotinchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Despellejarse",
+  "definitionDialect": "",
+  "additional_text": "vi Jotini vT Joti",
+  "examples": [
+    {
+      "example_maya": "Kat jotin tel tzʼuʼm tiʼ unqʼabʼ taʼn tzʼeʼchil",
+      "example_spa": "Se me despellejó el brazo por la quemadura",
+      "dialect": null
+    }
+  ],
+  "uuid": "ee1172f8-67f8-4aa8-9145-28c3e5b2d045"
+}

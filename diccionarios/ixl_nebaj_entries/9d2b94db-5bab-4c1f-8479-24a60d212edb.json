@@ -1,0 +1,24 @@
+{
+  "entryWord": "Kʼajiibʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Madrugar, seguir el camino, seguir",
+  "definitionDialect": "",
+  "additional_text": "vRefl Akʼaji eebʼ VT Kʼaj",
+  "examples": [
+    {
+      "example_maya": "Unkʼaji vibʼ eʼte",
+      "example_spa": "Ayer madrugué",
+      "dialect": null
+    },
+    {
+      "example_maya": "As ikʼaj veʼt tu ibʼ naj tu ibʼey",
+      "example_spa": "Entonces él siguió su camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "9d2b94db-5bab-4c1f-8479-24a60d212edb"
+}

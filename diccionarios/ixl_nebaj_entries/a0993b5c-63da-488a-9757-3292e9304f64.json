@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼayal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Amargura",
+  "definitionDialect": "",
+  "additional_text": "SInv Akʼayal Adj Kʼay",
+  "examples": [
+    {
+      "example_maya": "Kat iyaansa in ikʼayal u arranxhaxheʼ",
+      "example_spa": "La amargura de la naranja agria me hizo mal",
+      "dialect": null
+    }
+  ],
+  "uuid": "a0993b5c-63da-488a-9757-3292e9304f64"
+}

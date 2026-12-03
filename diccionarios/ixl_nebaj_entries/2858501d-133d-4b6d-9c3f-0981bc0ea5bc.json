@@ -1,0 +1,19 @@
+{
+  "entryWord": "Seteʼr ichʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Luna llena",
+  "definitionDialect": "",
+  "additional_text": "SCl p Set s Ichʼ",
+  "examples": [
+    {
+      "example_maya": "La unkuʼsa maʼl u tzeʼ tul seteʼr ichʼ",
+      "example_spa": "Cuando sea luna llena botaré un árbol",
+      "dialect": null
+    }
+  ],
+  "uuid": "2858501d-133d-4b6d-9c3f-0981bc0ea5bc"
+}

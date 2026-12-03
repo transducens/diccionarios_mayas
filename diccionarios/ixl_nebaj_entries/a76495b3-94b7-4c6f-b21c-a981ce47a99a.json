@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼaʼla vitz",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tierra caliente",
+  "definitionDialect": "",
+  "additional_text": "SCL",
+  "examples": [
+    {
+      "example_maya": "Qʼantu veʼt jal siinxeʼ tu tzʼaʼla vitz",
+      "example_spa": "Ya tengo elotes sazones en tierra caliente",
+      "dialect": null
+    }
+  ],
+  "uuid": "a76495b3-94b7-4c6f-b21c-a981ce47a99a"
+}

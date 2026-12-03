@@ -1,0 +1,19 @@
+{
+  "entryWord": "Taykin",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cosa suave como hule; mal cocido como carne",
+  "definitionDialect": "",
+  "additional_text": "SAdj Taykinaj",
+  "examples": [
+    {
+      "example_maya": "Taykin txikon chit uvaʼ tan yeʼl labʼ kat ibʼan itzaqʼeʼ",
+      "example_spa": "Este frijol esta duro porque no se coció bien",
+      "dialect": null
+    }
+  ],
+  "uuid": "970c84d0-de5b-41de-88f9-fc163ec5365f"
+}

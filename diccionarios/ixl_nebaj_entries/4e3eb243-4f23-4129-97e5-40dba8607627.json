@@ -1,0 +1,19 @@
+{
+  "entryWord": "Taʼneʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sólo, solamente, nada más",
+  "definitionDialect": "",
+  "additional_text": "Adv",
+  "examples": [
+    {
+      "example_maya": "Taʼn kuxh puajeʼ vaaʼ tuk vaqʼ see tan yeʼl veʼteʼ",
+      "example_spa": "Solamente este dinero te doy porque ya no hay",
+      "dialect": null
+    }
+  ],
+  "uuid": "4e3eb243-4f23-4129-97e5-40dba8607627"
+}

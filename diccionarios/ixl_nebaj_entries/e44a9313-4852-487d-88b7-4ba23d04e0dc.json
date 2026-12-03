@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txʼutuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cortar cogollo u hoja",
+  "definitionDialect": "",
+  "additional_text": "VT Atxuʼta",
+  "examples": [
+    {
+      "example_maya": "Txʼutuʼm ni bʼan ixoj El ni vileʼ",
+      "example_spa": "Yo veo que Elena está cortando",
+      "dialect": null
+    }
+  ],
+  "uuid": "e44a9313-4852-487d-88b7-4ba23d04e0dc"
+}

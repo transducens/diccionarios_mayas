@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaas",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gas",
+  "definitionDialect": "",
+  "additional_text": "SInv Akaas, kaasaj s Kaas Gas",
+  "examples": [
+    {
+      "example_maya": "Jeʼnajlu chit veʼt u kaaseʼ",
+      "example_spa": "El gas está muy caro",
+      "dialect": null
+    }
+  ],
+  "uuid": "b0381ff5-7c29-48a8-b100-b6b984d18b0e"
+}

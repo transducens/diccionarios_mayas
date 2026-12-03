@@ -1,0 +1,19 @@
+{
+  "entryWord": "¡Ixbʼaʼle!",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "¡Ay Dios!",
+  "definitionDialect": "",
+  "additional_text": "Exc Pron Ex S Bʼaal",
+  "examples": [
+    {
+      "example_maya": "¡Ixbʼaʼle! kam kat unbʼana",
+      "example_spa": "¡Ay Dios! qué me pasó",
+      "dialect": null
+    }
+  ],
+  "uuid": "5109b88d-9548-45bc-a710-e9ae5a87bd77"
+}

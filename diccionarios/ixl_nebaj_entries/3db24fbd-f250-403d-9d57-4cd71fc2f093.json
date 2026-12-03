@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼoriibʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacerse chibolitas (cosas como harina al echarse en agua)",
+  "definitionDialect": "",
+  "additional_text": "VRefl P Bʼor",
+  "examples": [
+    {
+      "example_maya": "Kat ibʼori tibʼ kʼaa xeʼ aʼ",
+      "example_spa": "El pinol se hizo chibolitas en el agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "3db24fbd-f250-403d-9d57-4cd71fc2f093"
+}

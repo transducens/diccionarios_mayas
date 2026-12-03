@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ukʼabʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Instrumento o vaso para tomar bebida, bebedero",
+  "definitionDialect": "",
+  "additional_text": "SInv Ookʼabʼal, ukʼabʼalaj",
+  "examples": [
+    {
+      "example_maya": "Tuk unloqʼ maʼj unpicheel ukʼabʼal",
+      "example_spa": "Voy a comprar un mi vaso para tomar algo",
+      "dialect": null
+    }
+  ],
+  "uuid": "e48e73cf-ded9-486a-bca2-ee7b4d742092"
+}

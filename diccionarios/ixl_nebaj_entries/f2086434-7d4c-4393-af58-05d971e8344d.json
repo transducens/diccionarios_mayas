@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mamaʼy",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Zopilote viudo (cabeza roja)",
+  "definitionDialect": "",
+  "additional_text": "SInv Amamaʼy, mamaʼyaj s Mamaʼy",
+  "examples": [
+    {
+      "example_maya": "Vaʼl techbʼut mamaʼy maʼl u kamnaj txʼiʼ",
+      "example_spa": "El zopilote viudo está comiendo un perro muerto",
+      "dialect": null
+    }
+  ],
+  "uuid": "f2086434-7d4c-4393-af58-05d971e8344d"
+}

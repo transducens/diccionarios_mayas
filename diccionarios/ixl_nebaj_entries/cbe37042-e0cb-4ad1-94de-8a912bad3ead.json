@@ -1,0 +1,24 @@
+{
+  "entryWord": "Uqʼiʼbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Religión",
+  "definitionDialect": "",
+  "additional_text": "SInv Auqʼiʼbʼal, uqʼibʼalaj",
+  "examples": [
+    {
+      "example_maya": "Ni bʼanax uqʼibʼal",
+      "example_spa": "Están haciendo devoción",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ni chus veʼt chaʼmaj uqʼibʼal",
+      "example_spa": "Ellas ya están practicando la religión",
+      "dialect": null
+    }
+  ],
+  "uuid": "cbe37042-e0cb-4ad1-94de-8a912bad3ead"
+}

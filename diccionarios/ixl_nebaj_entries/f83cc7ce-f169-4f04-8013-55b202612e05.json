@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzuʼleʼl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cosa tirada en el suelo que apesta",
+  "definitionDialect": "spa",
+  "additional_text": "P",
+  "examples": [
+    {
+      "example_maya": "Tzuʼcheʼl kuxh veʼt maʼl ok txʼiʼ jaqʼ koʼm ve kam taʼn veneeno",
+      "example_spa": "Sólo está tirado un perro apestoso entre la milpa, que murio envenenado",
+      "dialect": null
+    }
+  ],
+  "uuid": "f83cc7ce-f169-4f04-8013-55b202612e05"
+}

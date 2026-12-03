@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vaakaxh",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Vaca, ganado",
+  "definitionDialect": "",
+  "additional_text": "SInv Avaakaxh, vaakaxhaj",
+  "examples": [
+    {
+      "example_maya": "At laval unvaakaxh aaleecha",
+      "example_spa": "Tengo diez vacas que son lecheras",
+      "dialect": null
+    }
+  ],
+  "uuid": "30966b03-0ca1-46ef-9fa9-f1604cd24dcf"
+}

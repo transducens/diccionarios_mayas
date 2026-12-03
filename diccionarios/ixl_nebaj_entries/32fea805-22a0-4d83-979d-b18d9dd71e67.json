@@ -1,0 +1,19 @@
+{
+  "entryWord": "Umul",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Conejo",
+  "definitionDialect": "",
+  "additional_text": "SInv Avumul, umulaj",
+  "examples": [
+    {
+      "example_maya": "Oʼvaʼl umul kat untxiya",
+      "example_spa": "Yo agarré cinco conejos",
+      "dialect": null
+    }
+  ],
+  "uuid": "32fea805-22a0-4d83-979d-b18d9dd71e67"
+}

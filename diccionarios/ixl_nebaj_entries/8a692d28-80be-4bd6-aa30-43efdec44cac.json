@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jeʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Para arriba Es una partícula direccional que sigue a verbos transitivos e intransitivos y a palabras de otras clases",
+  "definitionDialect": "",
+  "additional_text": "PartDir Part Jeʼ",
+  "examples": [
+    {
+      "example_maya": "Il naj maʼt jeʼ",
+      "example_spa": "El se fue para arriba",
+      "dialect": null
+    }
+  ],
+  "uuid": "8a692d28-80be-4bd6-aa30-43efdec44cac"
+}

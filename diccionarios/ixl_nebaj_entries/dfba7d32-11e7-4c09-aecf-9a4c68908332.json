@@ -1,0 +1,19 @@
+{
+  "entryWord": "Rumkabʼanchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Caer varios objetos, como piedras tiradas por alguien",
+  "definitionDialect": "",
+  "additional_text": "VI Rumkabʼani Rumkabʼan Af Rum",
+  "examples": [
+    {
+      "example_maya": "Maamaʼla kʼubʼ rumkabʼan toon viʼ unkabʼal aqʼbʼal",
+      "example_spa": "Anoche cayeron muchas piedras sobre el techo de mi casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "dfba7d32-11e7-4c09-aecf-9a4c68908332"
+}

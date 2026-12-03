@@ -1,0 +1,19 @@
+{
+  "entryWord": "Echbʼubʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Comida, alimento Cosas comestibles",
+  "definitionDialect": "",
+  "additional_text": "SInv Avechbʼubʼal, echbʼubalaj VT Echbʼu",
+  "examples": [
+    {
+      "example_maya": "Kat mutxyu techbʼubʼal unqʼa neʼ akʼatx",
+      "example_spa": "Ya se terminó el alimento de los pollitos",
+      "dialect": null
+    }
+  ],
+  "uuid": "b64ae50f-2973-4099-98a0-ce8545f998fd"
+}

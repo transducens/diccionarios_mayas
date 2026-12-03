@@ -1,0 +1,19 @@
+{
+  "entryWord": "Siʼbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Lugar donde se saca leña o guatal",
+  "definitionDialect": "",
+  "additional_text": "SLoc Asiʼbʼal, siʼbʼalaj s Siʼ",
+  "examples": [
+    {
+      "example_maya": "At unbʼiil unkoobʼal, siʼbʼal kuxhtuʼ",
+      "example_spa": "Tengo un poco de bosque, sólo para leña",
+      "dialect": null
+    }
+  ],
+  "uuid": "3a9d4b0f-29ee-4b8b-9bc6-958f2ecdce48"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "Nur",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Suave, tierno (a); Liso, sa",
+  "definitionDialect": "",
+  "additional_text": "Adj Adj Nur",
+  "examples": [
+    {
+      "example_maya": "Nur chit u tal txʼimayeʼ",
+      "example_spa": "El güisquilito está muy tierno",
+      "dialect": null
+    },
+    {
+      "example_maya": "Nur chit ixiʼl u tal mes",
+      "example_spa": "Tan liso el pelo del gatito",
+      "dialect": null
+    }
+  ],
+  "uuid": "194b96a7-91e2-47ab-a9c5-7d7293b35b57"
+}

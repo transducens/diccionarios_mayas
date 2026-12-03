@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzuʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mal olor",
+  "definitionDialect": "spa",
+  "additional_text": "Adj",
+  "examples": [
+    {
+      "example_maya": "Nach ok chibʼeʼ asoj tzuʼ veʼt labʼ as yeʼxhkam laʼ atxakonsa veteʼ",
+      "example_spa": "Huele la carne, si ya apesta entonces no la uses",
+      "dialect": null
+    }
+  ],
+  "uuid": "bf76ea79-8605-445c-9f88-9b4c114b673a"
+}

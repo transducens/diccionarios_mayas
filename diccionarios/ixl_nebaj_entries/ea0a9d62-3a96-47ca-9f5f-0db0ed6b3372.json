@@ -1,0 +1,19 @@
+{
+  "entryWord": "Toroompaxh",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Violineta",
+  "definitionDialect": "",
+  "additional_text": "sInv Atoroompaxh, toroompaxhaj",
+  "examples": [
+    {
+      "example_maya": "Toroompaxh ni toqʼsa ixoj Xhiv tu tostiixh",
+      "example_spa": "Juana está tocando violineta en la iglesia",
+      "dialect": null
+    }
+  ],
+  "uuid": "ea0a9d62-3a96-47ca-9f5f-0db0ed6b3372"
+}

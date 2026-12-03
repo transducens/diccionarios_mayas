@@ -1,0 +1,19 @@
+{
+  "entryWord": "Koete",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hace cinco días",
+  "definitionDialect": "",
+  "additional_text": "AdvT Adv Koe",
+  "examples": [
+    {
+      "example_maya": "Koete bʼex in tu tenam",
+      "example_spa": "Hace cinco días que fui al pueblo",
+      "dialect": null
+    }
+  ],
+  "uuid": "3161c4b7-1987-4800-affb-e6680f09e27d"
+}

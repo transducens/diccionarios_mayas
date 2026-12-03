@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chebʼuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Llevar cosa grande (morral, red, etc)",
+  "definitionDialect": "",
+  "additional_text": "vт Achebʼu, chebʼun",
+  "examples": [
+    {
+      "example_maya": "Kat ichebʼu bʼen naj Teʼk maʼl u kʼach tu vitz",
+      "example_spa": "Diego llevó una red grande al campo",
+      "dialect": null
+    }
+  ],
+  "uuid": "92828ac7-ed18-463a-9629-a1c27df31ba9"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yookʼichil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Deshacerse, destruir",
+  "definitionDialect": "",
+  "additional_text": "VT Yookʼi Sinón Jinkʼichil",
+  "examples": [
+    {
+      "example_maya": "Yookʼichil kat ibaʼn maakina",
+      "example_spa": "Se deshizo la máquina",
+      "dialect": null
+    }
+  ],
+  "uuid": "f080b2d0-cb44-4615-9c57-2aff431d6a7e"
+}

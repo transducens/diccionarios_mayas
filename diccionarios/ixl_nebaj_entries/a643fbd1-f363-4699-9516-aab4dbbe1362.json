@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xacham",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Horcón",
+  "definitionDialect": "",
+  "additional_text": "SInv Axacham, xachamaj",
+  "examples": [
+    {
+      "example_maya": "Maʼt unchuk maʼj unxacham tu koobʼal",
+      "example_spa": "Voy a buscar un mi horcón en el bosque",
+      "dialect": null
+    }
+  ],
+  "uuid": "a643fbd1-f363-4699-9516-aab4dbbe1362"
+}

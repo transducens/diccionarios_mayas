@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xhermon",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Plática, ceremonia, sermón",
+  "definitionDialect": "",
+  "additional_text": "SInv",
+  "examples": [
+    {
+      "example_maya": "Aʼ chit mamaʼla yoleʼ kat tal ak paʼ Veʼs tu xhermon",
+      "example_spa": "Don Vicente dijo buenas cosas en sus sermones",
+      "dialect": null
+    }
+  ],
+  "uuid": "c2ee98f1-246e-4c4a-937f-c3a7b9454774"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xakʼbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Nombre de un río cerca de Ilom Xacbal",
+  "definitionDialect": "",
+  "additional_text": "Topón",
+  "examples": [
+    {
+      "example_maya": "La bʼenin xakʼbʼal tu saavaduʼ",
+      "example_spa": "Iré a Xacbal el sábado",
+      "dialect": null
+    }
+  ],
+  "uuid": "82a8e12e-4e13-445b-95c5-b7693559b912"
+}

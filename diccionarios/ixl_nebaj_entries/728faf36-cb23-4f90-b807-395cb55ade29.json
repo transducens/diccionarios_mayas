@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼitʼmichil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Romper",
+  "definitionDialect": "spa",
+  "additional_text": "VI Bʼitʼmi Sinón Ritxʼmichil, litxʼmichil Bʼitʼm At Bʼitʼm",
+  "examples": [
+    {
+      "example_maya": "Kat bʼitʼmiy unsakurixh",
+      "example_spa": "Ya se rompió mi pantalón",
+      "dialect": null
+    }
+  ],
+  "uuid": "728faf36-cb23-4f90-b807-395cb55ade29"
+}

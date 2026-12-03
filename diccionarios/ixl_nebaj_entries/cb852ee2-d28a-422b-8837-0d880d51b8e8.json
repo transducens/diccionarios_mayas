@@ -1,0 +1,19 @@
+{
+  "entryWord": "Votʼleʼl",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Solo, triste, zonzo y acurrucado",
+  "definitionDialect": "Español",
+  "additional_text": "P",
+  "examples": [
+    {
+      "example_maya": "Votʼleʼl kuxh veʼt akʼatx tu muu",
+      "example_spa": "La gallina ya está zonza en la sombra",
+      "dialect": null
+    }
+  ],
+  "uuid": "cb852ee2-d28a-422b-8837-0d880d51b8e8"
+}

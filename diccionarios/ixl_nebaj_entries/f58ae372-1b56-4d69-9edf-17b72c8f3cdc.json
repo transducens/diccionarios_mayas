@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzuʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hediondez",
+  "definitionDialect": "spa",
+  "additional_text": "SInv Atzuʼal",
+  "examples": [
+    {
+      "example_maya": "Vaʼl chit itzuʼal veʼt avoj tu voota",
+      "example_spa": "Está muy apestoso tu pie en la bota de hule",
+      "dialect": null
+    }
+  ],
+  "uuid": "f58ae372-1b56-4d69-9edf-17b72c8f3cdc"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tʼuʼbʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sonido de una piedra tirada cayendo en la tierra",
+  "definitionDialect": "",
+  "additional_text": "Af",
+  "examples": [
+    {
+      "example_maya": "Tʼuʼbʼ taqʼ chit toon kʼubʼ tiʼ iqul imool naj staʼn",
+      "example_spa": "Le tiró una piedra en la espalda a su compañero y cómo sonó",
+      "dialect": null
+    }
+  ],
+  "uuid": "68ab2249-8fb5-4c71-8eb7-8d0d97e0db07"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Saapichil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Desatarse",
+  "definitionDialect": "",
+  "additional_text": "vi Saapi vi Saap",
+  "examples": [
+    {
+      "example_maya": "Kat saapiy ijvil tiʼ iqul u vaakaxh",
+      "example_spa": "El lazo se ha desatado del cuello de la vaca",
+      "dialect": null
+    }
+  ],
+  "uuid": "c220bf71-bb30-407e-a869-c09c1a3cc43c"
+}

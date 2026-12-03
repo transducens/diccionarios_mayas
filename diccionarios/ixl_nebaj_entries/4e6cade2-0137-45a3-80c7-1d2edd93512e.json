@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jekʼbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Torno para hilar",
+  "definitionDialect": "",
+  "additional_text": "SInv Ajekʼbʼal, jekʼbʼalaj VT Jekʼ",
+  "examples": [
+    {
+      "example_maya": "Kat yanyu jekʼbʼal",
+      "example_spa": "El torno para hilar se descompuso",
+      "dialect": null
+    }
+  ],
+  "uuid": "4e6cade2-0137-45a3-80c7-1d2edd93512e"
+}

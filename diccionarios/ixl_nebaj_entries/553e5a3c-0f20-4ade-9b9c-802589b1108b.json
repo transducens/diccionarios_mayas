@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ijmaʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Contagiar",
+  "definitionDialect": "",
+  "additional_text": "VT Avijma ijman VRefl Ijamiibʼ Contagiarse VT Ijma",
+  "examples": [
+    {
+      "example_maya": "Yeʼ ok axh tzitziʼ tan la eejma chʼoʼm",
+      "example_spa": "No se meta allí porque le puede contagiar la enfermedad",
+      "dialect": null
+    }
+  ],
+  "uuid": "553e5a3c-0f20-4ade-9b9c-802589b1108b"
+}

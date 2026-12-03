@@ -1,0 +1,19 @@
+{
+  "entryWord": "Patxuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Llevar cosas no pesadas o en montón",
+  "definitionDialect": "",
+  "additional_text": "VT Apatxu, patxun PP Patxumal Llevado por montón VT Patxu",
+  "examples": [
+    {
+      "example_maya": "Kat ipatxubʼen naj Meʼk unqʼa tetz skajayil",
+      "example_spa": "Miguel se llevó todas sus cosas",
+      "dialect": null
+    }
+  ],
+  "uuid": "e8efb064-c629-44bb-b58e-53ff3bb7549b"
+}

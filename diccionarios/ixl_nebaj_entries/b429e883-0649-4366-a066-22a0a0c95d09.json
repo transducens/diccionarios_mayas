@@ -1,0 +1,19 @@
+{
+  "entryWord": "Siira",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Toronja, cidra",
+  "definitionDialect": "",
+  "additional_text": "SInv Asiira, siiraaj Cidra",
+  "examples": [
+    {
+      "example_maya": "Kat oyal maʼl unsiira",
+      "example_spa": "Me regalaron una toronja",
+      "dialect": null
+    }
+  ],
+  "uuid": "b429e883-0649-4366-a066-22a0a0c95d09"
+}

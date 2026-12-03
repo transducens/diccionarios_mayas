@@ -1,0 +1,19 @@
+{
+  "entryWord": "In",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pronombre absolutivo de la primera persona singular",
+  "definitionDialect": "",
+  "additional_text": "PrónAbs Prón In",
+  "examples": [
+    {
+      "example_maya": "Kat vat in chaqʼaal qʼii",
+      "example_spa": "Me dormí a mediodía",
+      "dialect": null
+    }
+  ],
+  "uuid": "8b6a0be5-5d83-4838-9e5a-7894fb95224f"
+}

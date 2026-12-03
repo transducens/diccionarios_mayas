@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vatz qul",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Garganta, úvula, faringe",
+  "definitionDialect": "",
+  "additional_text": "SDS",
+  "examples": [
+    {
+      "example_maya": "Vaʼl ichʼoʼn vatz unqul cheel",
+      "example_spa": "Me duele la garganta ahora",
+      "dialect": null
+    }
+  ],
+  "uuid": "29a09509-d79e-4d92-9e3c-d204c57edbdb"
+}

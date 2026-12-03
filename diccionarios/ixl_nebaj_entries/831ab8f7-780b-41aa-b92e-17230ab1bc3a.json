@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼaʼtichil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sudar",
+  "definitionDialect": "",
+  "additional_text": "VT Tzʼaʼti",
+  "examples": [
+    {
+      "example_maya": "Aʼ chit tzʼaʼtichileʼ kat ibʼan u xvaakeʼ",
+      "example_spa": "La patoja estuvo sudando mucho",
+      "dialect": null
+    }
+  ],
+  "uuid": "831ab8f7-780b-41aa-b92e-17230ab1bc3a"
+}

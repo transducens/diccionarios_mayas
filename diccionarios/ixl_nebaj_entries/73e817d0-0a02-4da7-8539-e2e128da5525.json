@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼooyaxh",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Buey",
+  "definitionDialect": "",
+  "additional_text": "SInv Abʼooyaxh s Bʼooyaxh Buey",
+  "examples": [
+    {
+      "example_maya": "Nim chit itxakebʼ u bʼooyaxh",
+      "example_spa": "El buey está muy alto",
+      "dialect": null
+    }
+  ],
+  "uuid": "73e817d0-0a02-4da7-8539-e2e128da5525"
+}

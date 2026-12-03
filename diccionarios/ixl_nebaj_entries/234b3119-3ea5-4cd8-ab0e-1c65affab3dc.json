@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vatzinchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Dar frutos",
+  "definitionDialect": "",
+  "additional_text": "VI Vatzini",
+  "examples": [
+    {
+      "example_maya": "Vatzinchil yeʼ kat ibʼan ok naraanjaeʼ",
+      "example_spa": "El naranjal no dio fruto",
+      "dialect": null
+    }
+  ],
+  "uuid": "234b3119-3ea5-4cd8-ab0e-1c65affab3dc"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yuxibʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Piedra para hacer filo",
+  "definitionDialect": "",
+  "additional_text": "SInv Ayuxibʼal, yuxibʼalaj",
+  "examples": [
+    {
+      "example_maya": "Yuxibʼal tee chʼichʼ maʼl u kʼubʼaʼ",
+      "example_spa": "Esta piedra es para afilar machete",
+      "dialect": null
+    }
+  ],
+  "uuid": "4ce43864-b2f6-4711-ae68-4d43b1b63d40"
+}

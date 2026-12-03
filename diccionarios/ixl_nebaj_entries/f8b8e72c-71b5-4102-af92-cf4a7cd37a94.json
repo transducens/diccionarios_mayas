@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pop",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Petate",
+  "definitionDialect": "",
+  "additional_text": "SInv Apop, popaj",
+  "examples": [
+    {
+      "example_maya": "At maʼl unpop nim chituʼ",
+      "example_spa": "Tengo un petate bien grande",
+      "dialect": null
+    }
+  ],
+  "uuid": "f8b8e72c-71b5-4102-af92-cf4a7cd37a94"
+}

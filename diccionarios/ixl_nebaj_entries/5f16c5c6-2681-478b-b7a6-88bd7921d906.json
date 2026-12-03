@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lasqʼichil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Caerse una costra, despegarse, brincarse",
+  "definitionDialect": "",
+  "additional_text": "vi Lasqʼ-i var Laspichil",
+  "examples": [
+    {
+      "example_maya": "Kat lasqʼu ivatz u chin ve atik tiʼ unqʼabʼ",
+      "example_spa": "Se me cayó la costra del grano que tenía en el brazo",
+      "dialect": null
+    }
+  ],
+  "uuid": "5f16c5c6-2681-478b-b7a6-88bd7921d906"
+}

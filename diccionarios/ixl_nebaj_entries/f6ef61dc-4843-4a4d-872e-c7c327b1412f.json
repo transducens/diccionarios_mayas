@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼuykabʼanchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Chillar varios perros",
+  "definitionDialect": "",
+  "additional_text": "VI Tzʼuykabʼani",
+  "examples": [
+    {
+      "example_maya": "Vaʼl kuxh itzʼukabʼan unqʼa txʼiʼ aqʼbʼal",
+      "example_spa": "Los perros están chillando en la noche",
+      "dialect": null
+    }
+  ],
+  "uuid": "f6ef61dc-4843-4a4d-872e-c7c327b1412f"
+}

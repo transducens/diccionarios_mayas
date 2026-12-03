@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txansaʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Curar",
+  "definitionDialect": "",
+  "additional_text": "VT Atxansa, txansan",
+  "examples": [
+    {
+      "example_maya": "Txansaʼm nibʼan ok tzʼakabʼaleʼ siinxeʼ",
+      "example_spa": "La medicina que tengo, sana",
+      "dialect": null
+    }
+  ],
+  "uuid": "90f82c89-f4ad-4e05-bb1a-26fd7ea09f5a"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yol",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Palabra",
+  "definitionDialect": "",
+  "additional_text": "SInv Ayol",
+  "examples": [
+    {
+      "example_maya": "Kat tzojpiy oʼ tiʼ kuyol",
+      "example_spa": "Ya terminamos nuestro trato",
+      "dialect": null
+    }
+  ],
+  "uuid": "c83b58ab-3165-439d-964a-c2a4c2d0fde9"
+}

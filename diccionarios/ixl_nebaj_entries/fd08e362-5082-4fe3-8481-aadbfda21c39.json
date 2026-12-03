@@ -1,0 +1,19 @@
+{
+  "entryWord": "Sebʼaʼm",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Apurarse, madrugar",
+  "definitionDialect": "",
+  "additional_text": "VT Asebʼa SInv Sebʼanaal Persona que madruga a otra persona",
+  "examples": [
+    {
+      "example_maya": "Laʼ asebʼa eebʼ tan sebʼ laʼ bʼenoʼ",
+      "example_spa": "Madrugás porque nos vamos temprano",
+      "dialect": null
+    }
+  ],
+  "uuid": "fd08e362-5082-4fe3-8481-aadbfda21c39"
+}

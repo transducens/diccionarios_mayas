@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼiil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Poco, poquito",
+  "definitionDialect": "spa",
+  "additional_text": "Adj Var Bʼooj",
+  "examples": [
+    {
+      "example_maya": "Bʼiil kuxh kʼay at tu picheel",
+      "example_spa": "En la taza hay un poco de café",
+      "dialect": null
+    }
+  ],
+  "uuid": "e40c2ec7-0bd7-4225-a05f-9a9c8113a88d"
+}

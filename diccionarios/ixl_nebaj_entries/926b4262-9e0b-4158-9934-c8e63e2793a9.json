@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vankabʼanchil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer ruido:",
+  "definitionDialect": "spa",
+  "additional_text": "VI Vankabʼani",
+  "examples": [
+    {
+      "example_maya": "Vankabʼan chit unchʼichʼ tulnuntzokʼoneʼ",
+      "example_spa": "Como suena mi machete cuando corto",
+      "dialect": null
+    }
+  ],
+  "uuid": "926b4262-9e0b-4158-9934-c8e63e2793a9"
+}

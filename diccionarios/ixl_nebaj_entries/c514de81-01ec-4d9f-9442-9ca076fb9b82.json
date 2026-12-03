@@ -1,0 +1,24 @@
+{
+  "entryWord": "Qaqʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Guayaba",
+  "definitionDialect": "",
+  "additional_text": "SInv Aqaqʼ, qaqʼaj VarKaqʼ Qaqʼ",
+  "examples": [
+    {
+      "example_maya": "Qaqʼ ni techbʼu ixoj Tel",
+      "example_spa": "Teresa está comiendo guayabas",
+      "dialect": null
+    },
+    {
+      "example_maya": "At txoo tu qaqʼ",
+      "example_spa": "La guayaba tiene gusanos",
+      "dialect": null
+    }
+  ],
+  "uuid": "c514de81-01ec-4d9f-9442-9ca076fb9b82"
+}

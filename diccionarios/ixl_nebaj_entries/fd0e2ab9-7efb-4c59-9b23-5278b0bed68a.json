@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jutxebʼchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estarse quieto, aquietarse Callarse",
+  "definitionDialect": "",
+  "additional_text": "vi Jutxebʼi Jutxebʼ p Jutx",
+  "examples": [
+    {
+      "example_maya": "As kat jutxebʼ veʼt u xaakeʼ",
+      "example_spa": "Entonces el niño se aquietó",
+      "dialect": null
+    }
+  ],
+  "uuid": "fd0e2ab9-7efb-4c59-9b23-5278b0bed68a"
+}

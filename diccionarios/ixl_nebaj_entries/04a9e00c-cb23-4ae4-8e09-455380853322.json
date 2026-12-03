@@ -1,0 +1,19 @@
+{
+  "entryWord": "Sopoʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pegarle con bodoque o piedra",
+  "definitionDialect": "",
+  "additional_text": "VT Asopa, sopon VT Sop",
+  "examples": [
+    {
+      "example_maya": "Kat isop naj Luʼ maʼl vas umul taʼn kʼubʼ",
+      "example_spa": "Pedro le pegó a un conejo con piedra",
+      "dialect": null
+    }
+  ],
+  "uuid": "04a9e00c-cb23-4ae4-8e09-455380853322"
+}

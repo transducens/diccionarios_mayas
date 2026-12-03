@@ -1,0 +1,19 @@
+{
+  "entryWord": "Varisaan",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tipo de machete",
+  "definitionDialect": "",
+  "additional_text": "SInv Avarisaan, varisaanaj",
+  "examples": [
+    {
+      "example_maya": "At maʼl unvarisaan",
+      "example_spa": "Tengo un mi machete",
+      "dialect": null
+    }
+  ],
+  "uuid": "9b9ca989-e2f6-4930-a30b-ce234085051d"
+}

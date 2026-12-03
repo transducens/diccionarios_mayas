@@ -1,0 +1,19 @@
+{
+  "entryWord": "Nimla bʼey",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Carretera",
+  "definitionDialect": "",
+  "additional_text": "SCL Adj Nim s Bʼey",
+  "examples": [
+    {
+      "example_maya": "Ech ibʼen chanaj tu nimla bʼey",
+      "example_spa": "Ellos se fueron en la carretera",
+      "dialect": null
+    }
+  ],
+  "uuid": "deba3d05-7cfe-4b56-bbe9-22ba2a483917"
+}

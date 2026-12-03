@@ -1,0 +1,19 @@
+{
+  "entryWord": "Memtichil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Enmudecer",
+  "definitionDialect": "",
+  "additional_text": "VI Memti",
+  "examples": [
+    {
+      "example_maya": "Kat memtu in taʼn tuul iviʼ voompa",
+      "example_spa": "Me enmudecí por el sonido de la bomba",
+      "dialect": null
+    }
+  ],
+  "uuid": "f8d65d97-59ba-4217-9b27-e20da18855bb"
+}

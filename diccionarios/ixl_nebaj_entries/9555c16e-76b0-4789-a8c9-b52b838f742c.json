@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼaa sip",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Piojillo",
+  "definitionDialect": "",
+  "additional_text": "Scs Akʼaa sip, kʼaa asip, kʼaa sipaj s Kʼaa s Sip",
+  "examples": [
+    {
+      "example_maya": "Maas chit kʼaa sip tiʼ ok qʼejiʼ kaayeʼ",
+      "example_spa": "El caballo negro tiene muchos piojillos",
+      "dialect": null
+    }
+  ],
+  "uuid": "9555c16e-76b0-4789-a8c9-b52b838f742c"
+}

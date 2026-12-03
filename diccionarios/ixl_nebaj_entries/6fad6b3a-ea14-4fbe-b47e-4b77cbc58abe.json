@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mul",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Calzado o surcado de milpa Hormiguero",
+  "definitionDialect": "",
+  "additional_text": "SInv Amul, mulaj",
+  "examples": [
+    {
+      "example_maya": "Ijetu akʼatxʼ mul xeʼ toj kʼoʼm",
+      "example_spa": "La gallina escarbó el calzado de la milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "6fad6b3a-ea14-4fbe-b47e-4b77cbc58abe"
+}

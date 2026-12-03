@@ -1,0 +1,24 @@
+{
+  "entryWord": "Telemuun",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Té de limón",
+  "definitionDialect": "",
+  "additional_text": "SInv Atelemuun Té de limón",
+  "examples": [
+    {
+      "example_maya": "Maas chit bʼaʼnla tzʼakabʼal u telemuuneʼ",
+      "example_spa": "El té de limón es buena medicina",
+      "dialect": null
+    },
+    {
+      "example_maya": "At telemuun xiinxeʼ",
+      "example_spa": "Tengo té de limón",
+      "dialect": null
+    }
+  ],
+  "uuid": "3a89ced1-2828-41d6-acd1-03b9604b53a5"
+}

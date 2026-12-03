@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chinam",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Algodón",
+  "definitionDialect": "",
+  "additional_text": "SInv Achinam, chinamaj",
+  "examples": [
+    {
+      "example_maya": "Kat iloqʼ ak unbʼaal maʼl voolsa chinam",
+      "example_spa": "Mi papá compró una bolsa de algodón",
+      "dialect": null
+    }
+  ],
+  "uuid": "575b46a3-8423-4796-ac39-b626de9fd488"
+}

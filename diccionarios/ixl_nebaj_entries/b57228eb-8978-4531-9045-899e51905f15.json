@@ -1,0 +1,19 @@
+{
+  "entryWord": "Armiita",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hogar",
+  "definitionDialect": "",
+  "additional_text": "SInv Avarmiita s Armiita",
+  "examples": [
+    {
+      "example_maya": "Tarmiita untalintxaʼil uvaaʼ",
+      "example_spa": "Este es el hogar donde viví mi infancia",
+      "dialect": null
+    }
+  ],
+  "uuid": "b57228eb-8978-4531-9045-899e51905f15"
+}

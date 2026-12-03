@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vueelto",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Vuelto",
+  "definitionDialect": "Español",
+  "additional_text": "SInv Avuelto",
+  "examples": [
+    {
+      "example_maya": "Yeʼl unvueelto kat taqʼ ixoj",
+      "example_spa": "La mujer no me dio mi vuelto",
+      "dialect": null
+    }
+  ],
+  "uuid": "a61d3426-f00e-45c6-b39f-a019481ec2ab"
+}

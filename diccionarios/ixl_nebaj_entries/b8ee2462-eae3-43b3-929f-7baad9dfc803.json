@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txokʼoʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tocar puertas u otra cosa",
+  "definitionDialect": "",
+  "additional_text": "VT Atxokʼa, txokʼon SAgent Txokʼonaal Persona que toca Txokʼoʼyuʼm Tocar varias veces alguna cosa",
+  "examples": [
+    {
+      "example_maya": "Kat atxokʼ ijajbʼal ixoj kat",
+      "example_spa": "Tocaste la puerta de Catarina",
+      "dialect": null
+    }
+  ],
+  "uuid": "b8ee2462-eae3-43b3-929f-7baad9dfc803"
+}

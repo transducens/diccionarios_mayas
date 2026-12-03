@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kobʼan jal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Maíz de tierra calida de Cobán de color amarillo",
+  "definitionDialect": "",
+  "additional_text": "SCl Akobʼan jal s Kobʼan s Jal",
+  "examples": [
+    {
+      "example_maya": "Nim chit unqʼa kobʼan jaleʼ",
+      "example_spa": "El maíz de Cobán es muy grande",
+      "dialect": null
+    }
+  ],
+  "uuid": "f726ed6f-ce8f-4669-9297-af7ade16e7c2"
+}

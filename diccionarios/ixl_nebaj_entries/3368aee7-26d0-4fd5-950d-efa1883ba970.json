@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txakbʼabʼ tetz",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Semáforo Donde paran los choferes es porque hay semáforos, policía o letrero de alto",
+  "definitionDialect": "",
+  "additional_text": "SNP",
+  "examples": [
+    {
+      "example_maya": "Kat ichuk naj Luʼ txakbʼaʼbʼ tetz",
+      "example_spa": "Pedro buscó con qué pararlo",
+      "dialect": null
+    }
+  ],
+  "uuid": "3368aee7-26d0-4fd5-950d-efa1883ba970"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "Venal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Duro",
+  "definitionDialect": "",
+  "additional_text": "Adj",
+  "examples": [
+    {
+      "example_maya": "Vaʼl ivenal u txʼixeʼ",
+      "example_spa": "Tan duro el tamal",
+      "dialect": null
+    },
+    {
+      "example_maya": "Vaʼl chit ivenal maʼl ok tzeʼ",
+      "example_spa": "Muy duro ese palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "f3005fba-e60f-4d9d-96d5-68c8ca6ebc18"
+}

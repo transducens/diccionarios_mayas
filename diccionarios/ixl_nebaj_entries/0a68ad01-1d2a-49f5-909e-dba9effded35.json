@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txanchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cicatrizar, sanar, (heridas)",
+  "definitionDialect": "",
+  "additional_text": "VI Txani",
+  "examples": [
+    {
+      "example_maya": "Txanchil chit ni bʼan unqʼabʼ veʼ untzokʼa",
+      "example_spa": "Se está sanando la mano que me corté",
+      "dialect": null
+    }
+  ],
+  "uuid": "0a68ad01-1d2a-49f5-909e-dba9effded35"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kano",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sí",
+  "definitionDialect": "",
+  "additional_text": "PartAfirm Part Kano",
+  "examples": [
+    {
+      "example_maya": "¿Ma la bʼen axh tiʼ naj?, kano la bʼen in",
+      "example_spa": "¿Te vas con él? sí, me voy",
+      "dialect": null
+    }
+  ],
+  "uuid": "8cc2bba4-c486-4c01-b1d2-c28a5a9c120a"
+}

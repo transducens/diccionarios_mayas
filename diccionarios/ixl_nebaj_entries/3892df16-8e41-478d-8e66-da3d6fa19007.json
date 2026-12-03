@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaʼviinqil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cuarenta",
+  "definitionDialect": "",
+  "additional_text": "NúmCard Núm Kaʼ Núm Viinqil",
+  "examples": [
+    {
+      "example_maya": "At kaʼviinqil kʼaʼaj untxʼavaʼ",
+      "example_spa": "Tengo cuarenta cuerdas de terreno",
+      "dialect": null
+    }
+  ],
+  "uuid": "3892df16-8e41-478d-8e66-da3d6fa19007"
+}

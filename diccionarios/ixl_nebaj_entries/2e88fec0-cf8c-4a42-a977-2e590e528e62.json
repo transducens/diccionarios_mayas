@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txʼex",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Préstamo",
+  "definitionDialect": "spa",
+  "additional_text": "SInv Atxʼex, txʼexaj",
+  "examples": [
+    {
+      "example_maya": "Txʼex kuxh unbʼiil vas unkapeej kat unbʼana",
+      "example_spa": "Este poquito de café sólo prestado lo pedí",
+      "dialect": null
+    }
+  ],
+  "uuid": "2e88fec0-cf8c-4a42-a977-2e590e528e62"
+}

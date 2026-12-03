@@ -1,0 +1,24 @@
+{
+  "entryWord": "Txeqʼol chʼichʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Herrero (artífice)",
+  "definitionDialect": "",
+  "additional_text": "SCL",
+  "examples": [
+    {
+      "example_maya": "Nimal txeqʼol chʼichʼ at Chinaʼpul",
+      "example_spa": "Hay muchos herreros en Huehuetenango",
+      "dialect": null
+    },
+    {
+      "example_maya": "Txeqʼol chʼichʼ ak pap Viktor",
+      "example_spa": "Don Víctor era herrero",
+      "dialect": null
+    }
+  ],
+  "uuid": "94afe274-8e32-43e9-84e6-38b9c9aad39f"
+}

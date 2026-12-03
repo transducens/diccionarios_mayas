@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼayibʼ chibʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Carnicería",
+  "definitionDialect": "",
+  "additional_text": "SCL Akʼayib chibʼ VT Kʼayi s Chibʼ",
+  "examples": [
+    {
+      "example_maya": "Il naj Laʼp at vatz u kʼayibʼ chibʼ",
+      "example_spa": "Rafael está enfrente de la carnicería",
+      "dialect": null
+    }
+  ],
+  "uuid": "441f02ff-7140-49d8-9013-e0fc9f5cba7a"
+}

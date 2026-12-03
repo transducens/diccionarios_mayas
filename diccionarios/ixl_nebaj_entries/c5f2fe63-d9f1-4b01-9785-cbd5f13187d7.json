@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qinux",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Largo",
+  "definitionDialect": "",
+  "additional_text": "Adj P Qin",
+  "examples": [
+    {
+      "example_maya": "Qinux kuxh ikamiʼxh naj Meʼk",
+      "example_spa": "La camisa de Miguel está larga",
+      "dialect": null
+    }
+  ],
+  "uuid": "c5f2fe63-d9f1-4b01-9785-cbd5f13187d7"
+}

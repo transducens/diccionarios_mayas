@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzaʼlbʼisaʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Prohibir",
+  "definitionDialect": "",
+  "additional_text": "vT Atzaʼlbʼisa, tzaʼlbʼisan",
+  "examples": [
+    {
+      "example_maya": "Kam itxaʼk ixoj ameʼal kat atzaʼlbʼisa teleʼ?",
+      "example_spa": "Por qué le prohibiste la salida a tu hija?",
+      "dialect": null
+    }
+  ],
+  "uuid": "b7f701cc-17f9-4fd8-bd9e-0a89414a02d6"
+}

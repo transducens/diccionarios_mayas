@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chem",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tipo de avispa de color negro, generalmente más grande que las otras y están provistas de un aguijón cuya pinchadura produce inflamación, normalmente sus nidos son en forma de campana",
+  "definitionDialect": "spa",
+  "additional_text": "Snp Chemaj S Chem",
+  "examples": [
+    {
+      "example_maya": "Kat vil maʼl u chem chʼuylu tzan txoo viʼ tzeʼ",
+      "example_spa": "Yo vi un nido de este tipo de avispa que está colgado de un árbol",
+      "dialect": null
+    }
+  ],
+  "uuid": "96409ea6-0b34-42b1-99b8-42972cae05f8"
+}

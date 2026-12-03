@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chan",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Siempre, otra vez, luego Sufijo de verbo intransitivo que indica la repetición de la acción",
+  "definitionDialect": "",
+  "additional_text": "PT",
+  "examples": [
+    {
+      "example_maya": "Kat ulchan u xoʼ aqʼbʼal umpajte as kat teqʼocha txoo maʼt akʼatx",
+      "example_spa": "El coyote vino otra vez anoche y se robó otra gallina",
+      "dialect": null
+    }
+  ],
+  "uuid": "ca816b9c-d175-48d8-a7ac-df64d9b1ce2d"
+}

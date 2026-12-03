@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xilel",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Maguey arreglado, cepillado",
+  "definitionDialect": "",
+  "additional_text": "Adj",
+  "examples": [
+    {
+      "example_maya": "Meresteel xilel veʼt sajchee as la txakonsal veʼteʼ",
+      "example_spa": "Primero hay que arreglar el maguey y luego se usa",
+      "dialect": null
+    }
+  ],
+  "uuid": "4f1565dc-7288-4257-8c5d-a4c10e2982e6"
+}

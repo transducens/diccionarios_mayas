@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vaʼuch",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Petrea",
+  "definitionDialect": "",
+  "additional_text": "SInv Avaʼuch, vaʼuchaj",
+  "examples": [
+    {
+      "example_maya": "Bʼaʼn u kʼopchaleʼ tiʼ ivatz vaʼch",
+      "example_spa": "Al coche de monte le gusta el fruto de la petrea",
+      "dialect": null
+    }
+  ],
+  "uuid": "5840d9a8-a0ac-4383-8446-af20c018fec8"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aama",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Alma Tipo de piedra que se usa para limpiar suciedad de hierros",
+  "definitionDialect": "",
+  "additional_text": "SInv Avaama s Aama",
+  "examples": [
+    {
+      "example_maya": "Vaʼl chit ichiʼbʼ veʼt vaama tul kat vil untxiyoʼm",
+      "example_spa": "Mi alma se alegró cuando vi a mi novia",
+      "dialect": null
+    }
+  ],
+  "uuid": "548abf0e-dfd1-4ae8-a1de-67b096ec9d2e"
+}

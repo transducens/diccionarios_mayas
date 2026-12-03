@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xhal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Personas desmayadas, raro para caminar, desordenadas",
+  "definitionDialect": "",
+  "additional_text": "Adj",
+  "examples": [
+    {
+      "example_maya": "Xhal chit ixxan unqʼa xaakeʼ",
+      "example_spa": "Los patojos caminan muy raros y feos",
+      "dialect": null
+    }
+  ],
+  "uuid": "5dfc040c-6c94-4a5b-b505-b535ff5e6e0b"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jaqʼ vatz",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cara, Rostro",
+  "definitionDialect": "",
+  "additional_text": "SCL Jaqʼ avatz Jaqʼ S Vatz",
+  "examples": [
+    {
+      "example_maya": "Nitxʼaa u xaak jaqʼ ivatz",
+      "example_spa": "El niño se lava la cara",
+      "dialect": null
+    }
+  ],
+  "uuid": "486c272e-0a46-4b51-a279-e2a51f1ec17c"
+}

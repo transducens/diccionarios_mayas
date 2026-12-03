@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tap",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Nombre de un lugar en Nebaj donde se hace costumbre",
+  "definitionDialect": "",
+  "additional_text": "Topón",
+  "examples": [
+    {
+      "example_maya": "Maʼt toksa ak paʼ Teʼk ichaj tu Tap",
+      "example_spa": "Don Diego se fue a hacer una costumbre al lugar Tap",
+      "dialect": null
+    }
+  ],
+  "uuid": "129ef1fe-37ce-42c4-812d-6dad5064f914"
+}

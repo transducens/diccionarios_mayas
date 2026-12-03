@@ -1,0 +1,24 @@
+{
+  "entryWord": "Nan",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tía, señora, doña",
+  "definitionDialect": "",
+  "additional_text": "SInv Anan, nanaj s Nan",
+  "examples": [
+    {
+      "example_maya": "Kat iqʼelu in ak unnan eʼte",
+      "example_spa": "Mi tía me visitó ayer",
+      "dialect": null
+    },
+    {
+      "example_maya": "¿Mo yeʼl ak nan Taa kat eel tu bʼey?",
+      "example_spa": "¿No vio usted a la señora Marta en el camino?",
+      "dialect": null
+    }
+  ],
+  "uuid": "04693a8b-0156-4714-989f-0eea9c0db94e"
+}

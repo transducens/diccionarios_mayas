@@ -1,0 +1,19 @@
+{
+  "entryWord": "An",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mismo, (a)",
+  "definitionDialect": "",
+  "additional_text": "Part Var Ante Part An",
+  "examples": [
+    {
+      "example_maya": "An kuxh in bʼen in",
+      "example_spa": "Yo mismo iré",
+      "dialect": null
+    }
+  ],
+  "uuid": "3b9ce077-1ef0-48fb-9805-d414f687dca9"
+}

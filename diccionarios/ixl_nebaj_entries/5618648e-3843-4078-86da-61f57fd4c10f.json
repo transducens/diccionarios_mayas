@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vueelta",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Vuelta",
+  "definitionDialect": "Español",
+  "additional_text": "SInv Avueelta, vueelta",
+  "examples": [
+    {
+      "example_maya": "Jatvaʼl vueelta kat bʼex aaqʼ, tu vatemaala",
+      "example_spa": "Cuántas vueltas fue a hacer en Guatemala?",
+      "dialect": null
+    }
+  ],
+  "uuid": "5618648e-3843-4078-86da-61f57fd4c10f"
+}

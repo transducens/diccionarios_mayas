@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pijmichil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Doblarse, pandearse",
+  "definitionDialect": "",
+  "additional_text": "vi Pijmi Pajm var Pajmichil vr Paj",
+  "examples": [
+    {
+      "example_maya": "Kat pijmu unqʼa aqʼen taʼn qʼii",
+      "example_spa": "Las tablas se pandearon por el sol",
+      "dialect": null
+    }
+  ],
+  "uuid": "408e8d58-74e7-4acb-9f07-f210517b29ef"
+}

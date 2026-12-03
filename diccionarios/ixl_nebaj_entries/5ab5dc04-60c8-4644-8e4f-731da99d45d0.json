@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yatxʼoʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Masticar (como hule)",
+  "definitionDialect": "",
+  "additional_text": "VT Ayatxʼa, yatxʼon PP Yatxʼel Masticado EN Yatxʼul Una masticada",
+  "examples": [
+    {
+      "example_maya": "Kam itxaʼk ok uula kat ayatxʼa tu atziʼ",
+      "example_spa": "Por qué estabas masticando el hule?",
+      "dialect": null
+    }
+  ],
+  "uuid": "5ab5dc04-60c8-4644-8e4f-731da99d45d0"
+}

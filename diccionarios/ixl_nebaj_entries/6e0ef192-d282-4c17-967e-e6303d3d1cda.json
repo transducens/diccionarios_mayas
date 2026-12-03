@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txʼexel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cosa devuelta, reemplazo",
+  "definitionDialect": "spa",
+  "additional_text": "SInv",
+  "examples": [
+    {
+      "example_maya": "Jatu laʼ aaqʼ itxʼexel vas vixiʼm?",
+      "example_spa": "Cuándo me vas a devolver mi maíz?",
+      "dialect": null
+    }
+  ],
+  "uuid": "6e0ef192-d282-4c17-967e-e6303d3d1cda"
+}

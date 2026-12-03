@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jatutzan",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cuándo (pasado)",
+  "definitionDialect": "",
+  "additional_text": "PartInterr Part Jat",
+  "examples": [
+    {
+      "example_maya": "¿Jatutzan qʼii ulaxh tu piinka?",
+      "example_spa": "¿Cuándo viniste de la finca?",
+      "dialect": null
+    }
+  ],
+  "uuid": "e4521a92-ab85-4dce-a9bd-eaab5a564d79"
+}

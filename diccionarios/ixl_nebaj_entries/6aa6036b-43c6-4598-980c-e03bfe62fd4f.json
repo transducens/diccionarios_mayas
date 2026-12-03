@@ -1,0 +1,19 @@
+{
+  "entryWord": "Etzalchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tener pesadillas",
+  "definitionDialect": "",
+  "additional_text": "VP Etzali Etzal Etz",
+  "examples": [
+    {
+      "example_maya": "Kat etzal u neʼ aqʼbʼal",
+      "example_spa": "Anoche el niño tuvo pesadillas",
+      "dialect": null
+    }
+  ],
+  "uuid": "6aa6036b-43c6-4598-980c-e03bfe62fd4f"
+}

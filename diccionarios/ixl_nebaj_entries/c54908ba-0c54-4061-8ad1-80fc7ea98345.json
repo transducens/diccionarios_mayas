@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzankin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Delgado y alto, persona o animal Pendiente",
+  "definitionDialect": "spa",
+  "additional_text": "Adj",
+  "examples": [
+    {
+      "example_maya": "Tzankin chit vitz veʼ elkat kaaro",
+      "example_spa": "El cerro por donde se embarrancó el carro es muy pendiente",
+      "dialect": null
+    }
+  ],
+  "uuid": "c54908ba-0c54-4061-8ad1-80fc7ea98345"
+}

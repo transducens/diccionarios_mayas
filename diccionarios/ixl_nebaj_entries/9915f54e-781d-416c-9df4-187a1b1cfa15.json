@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chem",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Banco, banca Tejido",
+  "definitionDialect": "spa",
+  "additional_text": "SInv Achem, chemaj",
+  "examples": [
+    {
+      "example_maya": "Xonleʼl u neʼ vi chem",
+      "example_spa": "El nene está sentado en la banca",
+      "dialect": null
+    }
+  ],
+  "uuid": "9915f54e-781d-416c-9df4-187a1b1cfa15"
+}

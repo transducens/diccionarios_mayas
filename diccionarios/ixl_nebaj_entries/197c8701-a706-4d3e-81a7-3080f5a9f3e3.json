@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jonjoliin",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ajonjolí",
+  "definitionDialect": "",
+  "additional_text": "SInv Ajonjoliin, Jonjoliinaj S Jonjoliin Ajonjolí",
+  "examples": [
+    {
+      "example_maya": "Nim veʼt u jonjoliin",
+      "example_spa": "El ajonjolí ya está grande",
+      "dialect": null
+    }
+  ],
+  "uuid": "197c8701-a706-4d3e-81a7-3080f5a9f3e3"
+}

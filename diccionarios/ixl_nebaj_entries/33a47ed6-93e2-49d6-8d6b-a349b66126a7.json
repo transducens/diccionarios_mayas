@@ -1,0 +1,19 @@
+{
+  "entryWord": "Sutuʼyuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tirarlo varias veces",
+  "definitionDialect": "",
+  "additional_text": "VT Asutuʼyu, sutuʼyun VT Suti",
+  "examples": [
+    {
+      "example_maya": "Yeʼ kuxh asutuʼyu vas tzeʼ",
+      "example_spa": "No tires varias veces el palo",
+      "dialect": null
+    }
+  ],
+  "uuid": "33a47ed6-93e2-49d6-8d6b-a349b66126a7"
+}

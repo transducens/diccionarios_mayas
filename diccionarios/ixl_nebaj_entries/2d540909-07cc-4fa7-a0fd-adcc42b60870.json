@@ -1,0 +1,24 @@
+{
+  "entryWord": "Txaluʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ir juntos",
+  "definitionDialect": "",
+  "additional_text": "VT Atxalu PP Txalumal A la par, al lado SAG Txalunaal Persona que se pone de lado",
+  "examples": [
+    {
+      "example_maya": "Laʼ kuʼaxh suntxala",
+      "example_spa": "Acostate a la par mía",
+      "dialect": null
+    },
+    {
+      "example_maya": "Laʼ kutxalu qibʼ",
+      "example_spa": "Vamos juntos",
+      "dialect": null
+    }
+  ],
+  "uuid": "2d540909-07cc-4fa7-a0fd-adcc42b60870"
+}

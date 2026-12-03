@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chokol",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gusano que daña maíz y frijol",
+  "definitionDialect": "",
+  "additional_text": "S S Chokol",
+  "examples": [
+    {
+      "example_maya": "Mamaʼla chokoleʼ xoʼl unqʼa txikoneʼ",
+      "example_spa": "Los frijoles tienen muchos gusanos",
+      "dialect": null
+    }
+  ],
+  "uuid": "1957187c-a3fe-41a2-a33e-79a4726e9c08"
+}

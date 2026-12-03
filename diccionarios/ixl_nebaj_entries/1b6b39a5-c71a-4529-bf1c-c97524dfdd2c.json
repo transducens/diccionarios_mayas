@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chʼemqʼichil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Caer un pedazo de la orilla de alguna cosa",
+  "definitionDialect": "",
+  "additional_text": "VI Chʼemqʼi Chʼemqʼ VT Chʼem",
+  "examples": [
+    {
+      "example_maya": "Kat chʼemqʼitziʼ u laj",
+      "example_spa": "Al trasto se le cayó un pedazo de la orilla",
+      "dialect": null
+    }
+  ],
+  "uuid": "1b6b39a5-c71a-4529-bf1c-c97524dfdd2c"
+}

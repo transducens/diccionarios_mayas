@@ -1,0 +1,24 @@
+{
+  "entryWord": "Uqʼuchee",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Izote de adornos",
+  "definitionDialect": "",
+  "additional_text": "Avuqnubʼal",
+  "examples": [
+    {
+      "example_maya": "Oora chit ni xalmit u uqʼuchee",
+      "example_spa": "Muy luego retoña el izote",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aʼ chit uqʼuchee tu itʼxavaʼ ak unbʼaal",
+      "example_spa": "Hay muchos izotes en el terreno de mi papá",
+      "dialect": null
+    }
+  ],
+  "uuid": "39995c0a-5c39-4828-887a-cfd1520db28e"
+}

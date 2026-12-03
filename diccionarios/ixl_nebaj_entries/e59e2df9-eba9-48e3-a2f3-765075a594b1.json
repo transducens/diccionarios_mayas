@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jatvatzul",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Varias clases ¿Cuántas clases?",
+  "definitionDialect": "",
+  "additional_text": "Adv En Vatzul",
+  "examples": [
+    {
+      "example_maya": "Jatvatzul kuxh unqʼa kʼoach kat teqʼo tzan naj",
+      "example_spa": "El trajo varias clases de plantas herbáceas",
+      "dialect": null
+    }
+  ],
+  "uuid": "e59e2df9-eba9-48e3-a2f3-765075a594b1"
+}

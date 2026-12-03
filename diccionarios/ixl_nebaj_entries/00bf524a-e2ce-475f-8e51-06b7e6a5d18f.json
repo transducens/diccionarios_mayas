@@ -1,0 +1,19 @@
+{
+  "entryWord": "Muruk",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cartílago",
+  "definitionDialect": "",
+  "additional_text": "SAS Amurukil, murukaj S Muruk",
+  "examples": [
+    {
+      "example_maya": "Vaʼl ichʼoʼn imurukil unxikin",
+      "example_spa": "Me duele el cartílago de la oreja",
+      "dialect": null
+    }
+  ],
+  "uuid": "00bf524a-e2ce-475f-8e51-06b7e6a5d18f"
+}

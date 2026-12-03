@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chiʼol",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cuerpo, tez",
+  "definitionDialect": "",
+  "additional_text": "SInv Achiʼol, chiʼolaj Var Chiʼoʼl S Chiʼo",
+  "examples": [
+    {
+      "example_maya": "Nichoʼn unchiʼol",
+      "example_spa": "A mí me duele el cuerpo",
+      "dialect": null
+    }
+  ],
+  "uuid": "a54136b6-cc5e-4608-a8dc-e5815c87dd05"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼupiʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacerlo pequeño",
+  "definitionDialect": "",
+  "additional_text": "VT Atzʼupi",
+  "examples": [
+    {
+      "example_maya": "Kam bʼan taʼn u kanteela maas chit kat atzʼupi",
+      "example_spa": "Por qué achiquitaste la candela",
+      "dialect": null
+    }
+  ],
+  "uuid": "aacaf6fc-51ff-4345-b6e5-1080cf1bef6a"
+}

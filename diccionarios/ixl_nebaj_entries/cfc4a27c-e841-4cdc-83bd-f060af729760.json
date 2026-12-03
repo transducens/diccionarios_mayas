@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jovkin",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ancho (a)",
+  "definitionDialect": "",
+  "additional_text": "Adj Jovkinaj Sinón Jomkin P Jov",
+  "examples": [
+    {
+      "example_maya": "Tzaji veʼt unqʼa jovkin xaj qʼanaqʼtzeʼ",
+      "example_spa": "Las hojas anchas del palo de canaque están secas",
+      "dialect": null
+    }
+  ],
+  "uuid": "cfc4a27c-e841-4cdc-83bd-f060af729760"
+}

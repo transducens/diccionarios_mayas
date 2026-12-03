@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kuʼk",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ardilla",
+  "definitionDialect": "",
+  "additional_text": "SInv Akuʼk, kuʼkaj",
+  "examples": [
+    {
+      "example_maya": "Il u kuʼk ileʼ viʼ u tzeʼaʼ",
+      "example_spa": "Allí está la ardilla en este árbol",
+      "dialect": null
+    }
+  ],
+  "uuid": "03f8d84b-be3d-4e54-828d-d7006a5847a7"
+}

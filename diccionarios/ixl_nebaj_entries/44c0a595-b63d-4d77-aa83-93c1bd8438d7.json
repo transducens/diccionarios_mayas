@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kamchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Muerte",
+  "definitionDialect": "",
+  "additional_text": "SInv Akamchil vi Kam",
+  "examples": [
+    {
+      "example_maya": "Nixoʼv chajnaj te u kamchileʼ",
+      "example_spa": "Ellos temen a la muerte",
+      "dialect": null
+    }
+  ],
+  "uuid": "44c0a595-b63d-4d77-aa83-93c1bd8438d7"
+}

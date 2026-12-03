@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chisi",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Zorrillo",
+  "definitionDialect": "",
+  "additional_text": "SInv",
+  "examples": [
+    {
+      "example_maya": "Nijuchʼi chisi xeʼ toj koʼm",
+      "example_spa": "El zorrillo hociquea al pie de la milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "d8cda1bd-c23b-4fe9-90fe-407e85c27c99"
+}

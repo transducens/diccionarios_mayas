@@ -1,0 +1,19 @@
+{
+  "entryWord": "Soqʼos",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tipo de árbol",
+  "definitionDialect": "",
+  "additional_text": "SInv Asoqʼos, soqʼosaj Tzeʼ",
+  "examples": [
+    {
+      "example_maya": "Tzajyu veʼt vas soqʼos taʼn qʼii",
+      "example_spa": "Este tipo de árbol se secó por el sol",
+      "dialect": null
+    }
+  ],
+  "uuid": "1fa773a3-a987-40c5-bd33-05fac4b4fc3d"
+}

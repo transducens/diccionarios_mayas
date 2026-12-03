@@ -1,0 +1,22 @@
+{
+  "entryWord": "Txabʼoʼm",
+  "entryWordDialect": null,
+  "altEntryWord": [
+    "Atxabʼa",
+    "txabʼon"
+  ],
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Morder como perro",
+  "definitionDialect": "",
+  "additional_text": "VT PP Txabʼel Mordido VR Txabʼiibʼ Morderse SAgent Txabʼol, txabʼonaal Mordedor",
+  "examples": [
+    {
+      "example_maya": "Txabʼoʼm kat bʼan untxʼiʼ as estiʼeʼ kat unqʼos labʼ",
+      "example_spa": "Mi perro me dio una mordida por eso le pegué",
+      "dialect": null
+    }
+  ],
+  "uuid": "d0a73ddc-dbe8-4949-981f-272b711ba3a8"
+}

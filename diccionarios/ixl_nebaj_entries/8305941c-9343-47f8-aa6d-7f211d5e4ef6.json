@@ -1,0 +1,19 @@
+{
+  "entryWord": "Nukʼbʼal ibʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Punto de reunión",
+  "definitionDialect": "",
+  "additional_text": "SCL var Molbʼal ibʼ, kʼulbʼalibʼ Af Nukʼ",
+  "examples": [
+    {
+      "example_maya": "Aʼechen kat nukʼbal ibʼ tan kabʼal",
+      "example_spa": "El punto de reunión será en mi casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "8305941c-9343-47f8-aa6d-7f211d5e4ef6"
+}

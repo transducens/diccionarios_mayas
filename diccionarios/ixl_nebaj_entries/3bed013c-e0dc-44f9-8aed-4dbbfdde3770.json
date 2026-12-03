@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ikʼabʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Lazo para agarrar animales",
+  "definitionDialect": "",
+  "additional_text": "SInv Avikʼabʼal ikʼabʼalaj VT Ikʼa",
+  "examples": [
+    {
+      "example_maya": "Kat ratʼmiy u ikʼabʼal",
+      "example_spa": "El lazo que sirve para amarrar se reventó",
+      "dialect": null
+    }
+  ],
+  "uuid": "3bed013c-e0dc-44f9-8aed-4dbbfdde3770"
+}

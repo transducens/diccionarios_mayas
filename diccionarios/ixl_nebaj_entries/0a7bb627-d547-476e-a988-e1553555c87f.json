@@ -1,0 +1,24 @@
+{
+  "entryWord": "Pixbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Nudo",
+  "definitionDialect": "",
+  "additional_text": "SInv Apixbʼal, pixbʼalaj VT Pix",
+  "examples": [
+    {
+      "example_maya": "Nim chit u pixbʼal nibʼan chaʼmaj",
+      "example_spa": "Ellas hacen muy grande el nudo",
+      "dialect": null
+    },
+    {
+      "example_maya": "At pixbʼal tetz unqʼa ijvil",
+      "example_spa": "Los lazos tienen nudos",
+      "dialect": null
+    }
+  ],
+  "uuid": "0a7bb627-d547-476e-a988-e1553555c87f"
+}

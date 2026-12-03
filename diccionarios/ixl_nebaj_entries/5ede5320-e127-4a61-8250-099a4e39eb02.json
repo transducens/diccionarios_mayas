@@ -1,0 +1,19 @@
+{
+  "entryWord": "Juevis",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Jueves",
+  "definitionDialect": "",
+  "additional_text": "Nom",
+  "examples": [
+    {
+      "example_maya": "Tu juevis la bʼen in tu tenam",
+      "example_spa": "El jueves iré al pueblo",
+      "dialect": null
+    }
+  ],
+  "uuid": "5ede5320-e127-4a61-8250-099a4e39eb02"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txaluxi",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Con lado inclinado",
+  "definitionDialect": "",
+  "additional_text": "Adj",
+  "examples": [
+    {
+      "example_maya": "Bʼantuch u xhiʼleʼ viʼ xamal tan maas kuxh txaluxi",
+      "example_spa": "Componga la olla sobre el fuego porque está muy inclinada",
+      "dialect": null
+    }
+  ],
+  "uuid": "696ba828-7c35-4f51-9042-d60cb0193368"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼijiyuibʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Menearse",
+  "definitionDialect": "spa",
+  "additional_text": "VRef Adj Bʼij",
+  "examples": [
+    {
+      "example_maya": "Vaʼl chit ibʼijiʼyut tibʼ u tal ixojeʼ tiʼ ixaaneʼ",
+      "example_spa": "La muchachita se menea mucho al caminar",
+      "dialect": null
+    }
+  ],
+  "uuid": "8c809dcb-d7ba-46cf-bf14-8b95467ed053"
+}

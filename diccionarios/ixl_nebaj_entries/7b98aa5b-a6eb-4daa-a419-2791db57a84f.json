@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xoʼl",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Distancia, espacio, entre",
+  "definitionDialect": "",
+  "additional_text": "SInv",
+  "examples": [
+    {
+      "example_maya": "At kʼuach xoʼl koʼm",
+      "example_spa": "Hay zacate entre la milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "7b98aa5b-a6eb-4daa-a419-2791db57a84f"
+}

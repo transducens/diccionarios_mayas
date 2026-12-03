@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aqʼbʼichil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Llegar",
+  "definitionDialect": "",
+  "additional_text": "VI Aqʼbʼi Sinón Oonchil Aqʼbʼ",
+  "examples": [
+    {
+      "example_maya": "Yeʼsebʼ kat aqʼbʼ oʼ tu tenam",
+      "example_spa": "Nosotros llegamos tarde al pueblo",
+      "dialect": null
+    }
+  ],
+  "uuid": "63d28196-28a8-4645-9b85-a044e369f9fb"
+}

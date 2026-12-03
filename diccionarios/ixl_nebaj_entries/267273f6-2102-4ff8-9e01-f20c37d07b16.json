@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txala",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "A su lado Ancho, anchura",
+  "definitionDialect": "",
+  "additional_text": "SInv",
+  "examples": [
+    {
+      "example_maya": "Maʼl kuchila kat ok txala ikuxh naj",
+      "example_spa": "A él le metieron una cuchillada al lado de la pierna",
+      "dialect": null
+    }
+  ],
+  "uuid": "267273f6-2102-4ff8-9e01-f20c37d07b16"
+}

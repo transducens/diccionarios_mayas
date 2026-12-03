@@ -1,0 +1,24 @@
+{
+  "entryWord": "Tzʼalbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Aldea de Nebaj (Tzalbal)",
+  "definitionDialect": "",
+  "additional_text": "Topón",
+  "examples": [
+    {
+      "example_maya": "Aʼ Alkat in tu tzʼalbʼal",
+      "example_spa": "Yo vivo en Tzalbal",
+      "dialect": null
+    },
+    {
+      "example_maya": "Nim veʼt u alteeyaeʼ veʼ tzʼalbʼal",
+      "example_spa": "La aldea de Tzalbal ya es muy grande",
+      "dialect": null
+    }
+  ],
+  "uuid": "84a677f9-b339-4ea8-b48c-f5b6fbe9aa02"
+}

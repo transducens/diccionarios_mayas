@@ -1,0 +1,24 @@
+{
+  "entryWord": "Txay",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pescado, pez",
+  "definitionDialect": "",
+  "additional_text": "SInv Atxay",
+  "examples": [
+    {
+      "example_maya": "Ni techbʼu unqʼa txay kajnoʼr xeʼ aʼ",
+      "example_spa": "Los pescados comen babosas en el agua",
+      "dialect": null
+    },
+    {
+      "example_maya": "Yeʼl txay tu kutenam",
+      "example_spa": "En nuestro pueblo no hay pescado",
+      "dialect": null
+    }
+  ],
+  "uuid": "81396d45-6ac7-4910-b650-04cf5105a74a"
+}

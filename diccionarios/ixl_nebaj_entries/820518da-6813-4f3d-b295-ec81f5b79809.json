@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txʼexensaʼm",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Devolver algo prestado",
+  "definitionDialect": "spa",
+  "additional_text": "VT Atxʼexesa",
+  "examples": [
+    {
+      "example_maya": "Yeʼ kuxh taqʼ peena see tan txʼexenchil na bʼaneʼ",
+      "example_spa": "No te apenes porque estás devolviendo algo",
+      "dialect": null
+    }
+  ],
+  "uuid": "820518da-6813-4f3d-b295-ec81f5b79809"
+}

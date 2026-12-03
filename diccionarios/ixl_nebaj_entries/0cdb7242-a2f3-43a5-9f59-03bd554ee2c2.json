@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xeʼ tiixh",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Caserío de la aldea Vicalmá Un lugar al sur de la aldea de Acul",
+  "definitionDialect": "",
+  "additional_text": "Topón",
+  "examples": [
+    {
+      "example_maya": "Maʼtoʼ ku chuk vaakaxh xeʼ tiixh",
+      "example_spa": "Vamos a buscar ganado en el caserío de Vicalmá",
+      "dialect": null
+    }
+  ],
+  "uuid": "0cdb7242-a2f3-43a5-9f59-03bd554ee2c2"
+}

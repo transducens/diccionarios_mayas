@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kotpiʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Poner la soga al cuello",
+  "definitionDialect": "",
+  "additional_text": "VT Akotpi, kotpin VT Kotpi",
+  "examples": [
+    {
+      "example_maya": "Kat ikotpi kuʼ naj Meʼk ijvil tiʼiqul u vaakaxheʼ",
+      "example_spa": "Miguel puso la soga al cuello de la vaca",
+      "dialect": null
+    }
+  ],
+  "uuid": "7f026728-79e9-40c2-823d-af04cf6c4ac2"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chapiin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Astuto,ta, mañoso, sa Asesino",
+  "definitionDialect": "",
+  "additional_text": "SAdj Adj Chapiin",
+  "examples": [
+    {
+      "example_maya": "Kuenteex te u bʼanol paan tan chapiin chit naj",
+      "example_spa": "Tengan cuidado con el panadero porque es muy mañoso",
+      "dialect": null
+    }
+  ],
+  "uuid": "25d0a326-c0b3-4ed9-8a69-2306077f38cd"
+}

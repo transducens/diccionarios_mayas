@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzamoʼm",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Morder (pan, tortilla, etc), comer",
+  "definitionDialect": "spa",
+  "additional_text": "VT Atzama, tzamon VT Tzamaʼyuʼm Comer en pedazos varias veces",
+  "examples": [
+    {
+      "example_maya": "Tzameʼl unbʼooj apaan",
+      "example_spa": "Muerde un pedazo de pan",
+      "dialect": null
+    }
+  ],
+  "uuid": "8d5f555d-44d5-4fcd-8ad5-974026066144"
+}

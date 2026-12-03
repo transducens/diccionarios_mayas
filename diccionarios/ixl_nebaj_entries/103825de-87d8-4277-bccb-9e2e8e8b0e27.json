@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼiqʼisaʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Despeltrarlo",
+  "definitionDialect": "",
+  "additional_text": "VT Atzʼitqʼisa, tzʼitqʼisan",
+  "examples": [
+    {
+      "example_maya": "Abʼil kat tzʼitqʼisan u lajeʼ",
+      "example_spa": "Quién despeltró la taza?",
+      "dialect": null
+    }
+  ],
+  "uuid": "103825de-87d8-4277-bccb-9e2e8e8b0e27"
+}

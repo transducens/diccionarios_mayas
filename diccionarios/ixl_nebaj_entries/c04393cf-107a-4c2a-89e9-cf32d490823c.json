@@ -1,0 +1,19 @@
+{
+  "entryWord": "Voqʼkabʼanchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer ruido al hacer lodo, chapotear",
+  "definitionDialect": "",
+  "additional_text": "VI Voqʼkabʼani",
+  "examples": [
+    {
+      "example_maya": "Vaʼl kuxh kuvoqʼkabʼan tiʼ kutzaqʼsat xooqʼol",
+      "example_spa": "Cómo estamos haciendo de ruido al batir lodo",
+      "dialect": null
+    }
+  ],
+  "uuid": "c04393cf-107a-4c2a-89e9-cf32d490823c"
+}

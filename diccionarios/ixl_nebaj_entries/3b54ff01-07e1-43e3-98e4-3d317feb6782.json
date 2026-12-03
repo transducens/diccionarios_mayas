@@ -1,0 +1,19 @@
+{
+  "entryWord": "Paqʼonchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Aletear el gallo antes de cantar Hacer ruido el arma al dispararla y también el cohete al quemarlo",
+  "definitionDialect": "",
+  "additional_text": "VI Paqʼoni Paqʼon P Paqʼ",
+  "examples": [
+    {
+      "example_maya": "Ni paqʼon u peleʼxh tul ni toqʼ akʼatx",
+      "example_spa": "El gallo aletea al cantar",
+      "dialect": null
+    }
+  ],
+  "uuid": "3b54ff01-07e1-43e3-98e4-3d317feb6782"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaaxhta",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Fierro para marcar animales",
+  "definitionDialect": "",
+  "additional_text": "SInv Akaaxhta, kaaxhtaaj s Kaaxhta",
+  "examples": [
+    {
+      "example_maya": "At maʼl ikaaxhta ak unbʼaal",
+      "example_spa": "Mi papá tiene un fierro para marcar a los animales",
+      "dialect": null
+    }
+  ],
+  "uuid": "559d5112-6b5c-4c81-83ae-d4385e3b425a"
+}

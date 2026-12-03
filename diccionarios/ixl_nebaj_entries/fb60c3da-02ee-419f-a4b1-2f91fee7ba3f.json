@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzujmichil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Arrancarse",
+  "definitionDialect": "",
+  "additional_text": "VI Tzujmi",
+  "examples": [
+    {
+      "example_maya": "Tzujmichil kat ibʼan xiʼl iviʼ ixoj ti qabʼ itzumel",
+      "example_spa": "El esposo le arrancó pelo a ella con la mano",
+      "dialect": null
+    }
+  ],
+  "uuid": "fb60c3da-02ee-419f-a4b1-2f91fee7ba3f"
+}

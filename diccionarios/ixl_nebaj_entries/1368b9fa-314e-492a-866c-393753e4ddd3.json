@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzumuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Molestar, provocar",
+  "definitionDialect": "spa",
+  "additional_text": "VT Atzuma, tzumun SInv Tzumonaal Provocar",
+  "examples": [
+    {
+      "example_maya": "Kam itxaʼk u qʼantzʼuchu kat atzuma",
+      "example_spa": "Por qué te pusiste a molestar a la avispa amarilla?",
+      "dialect": null
+    }
+  ],
+  "uuid": "1368b9fa-314e-492a-866c-393753e4ddd3"
+}

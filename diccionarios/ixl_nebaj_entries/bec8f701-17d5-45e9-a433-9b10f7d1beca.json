@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xiluʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Desenredar, sacudir, mover las alas",
+  "definitionDialect": "",
+  "additional_text": "VT Axilu, xilun",
+  "examples": [
+    {
+      "example_maya": "Kuxh xilu ixichʼ u tal tzʼikin",
+      "example_spa": "Anda a mover las alas del pichoncito",
+      "dialect": null
+    }
+  ],
+  "uuid": "bec8f701-17d5-45e9-a433-9b10f7d1beca"
+}

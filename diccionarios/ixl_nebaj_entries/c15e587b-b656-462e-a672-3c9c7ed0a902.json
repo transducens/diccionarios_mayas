@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼarkin",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Grueso, (sólo se usa para hilo, pita) Granudo (granos)",
+  "definitionDialect": "",
+  "additional_text": "Adj P Bʼar",
+  "examples": [
+    {
+      "example_maya": "At u bʼarkin ijvil tu sam",
+      "example_spa": "El lazo grueso está en el morral",
+      "dialect": null
+    }
+  ],
+  "uuid": "c15e587b-b656-462e-a672-3c9c7ed0a902"
+}

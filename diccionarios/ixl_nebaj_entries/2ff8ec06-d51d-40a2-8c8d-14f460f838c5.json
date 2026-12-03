@@ -1,0 +1,19 @@
+{
+  "entryWord": "Suumpa",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Paraguas",
+  "definitionDialect": "",
+  "additional_text": "SInv Asuumpa",
+  "examples": [
+    {
+      "example_maya": "Laʼ unloqʼ maʼj unsuumpa",
+      "example_spa": "Voy a comprar un mi paraguas Sombra",
+      "dialect": null
+    }
+  ],
+  "uuid": "2ff8ec06-d51d-40a2-8c8d-14f460f838c5"
+}

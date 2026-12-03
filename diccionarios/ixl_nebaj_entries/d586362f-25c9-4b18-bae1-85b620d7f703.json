@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qapbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Seña que deja el azadón en la tierra",
+  "definitionDialect": "",
+  "additional_text": "SInv Aqapbʼal",
+  "examples": [
+    {
+      "example_maya": "At iqapbʼal u asaroon tu txʼavaʼ",
+      "example_spa": "El azadón hace los bocados en la tierra",
+      "dialect": null
+    }
+  ],
+  "uuid": "d586362f-25c9-4b18-bae1-85b620d7f703"
+}

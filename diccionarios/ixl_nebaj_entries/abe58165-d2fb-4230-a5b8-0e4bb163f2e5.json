@@ -1,0 +1,19 @@
+{
+  "entryWord": "Veernixh",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Viernes",
+  "definitionDialect": "",
+  "additional_text": "Nom",
+  "examples": [
+    {
+      "example_maya": "Tu veernixh la bʼenin tu tenam",
+      "example_spa": "El viernes me voy para el pueblo",
+      "dialect": null
+    }
+  ],
+  "uuid": "abe58165-d2fb-4230-a5b8-0e4bb163f2e5"
+}

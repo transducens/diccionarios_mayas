@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chusul",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Maestro, tra, educador",
+  "definitionDialect": "",
+  "additional_text": "SInv Achusul, Chusulaj S Chusul",
+  "examples": [
+    {
+      "example_maya": "Yeʼ sebʼ chit kat ul u chusuleʼ",
+      "example_spa": "El maestro vino muy tarde",
+      "dialect": null
+    }
+  ],
+  "uuid": "3bfd9a25-f1a0-49ca-a046-961356f3908a"
+}

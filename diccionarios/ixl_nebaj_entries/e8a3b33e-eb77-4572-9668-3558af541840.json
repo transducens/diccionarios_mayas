@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼajil tiʼ qul",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Columna vertebral",
+  "definitionDialect": "",
+  "additional_text": "SAs Bʼajil tiʼ aqul Sinón Chemil tiʼ qul",
+  "examples": [
+    {
+      "example_maya": "Maʼl vas tal xaak qʼaalinal bʼajil tiʼ iqul",
+      "example_spa": "Un niño tiene fracturada la columna vertebral",
+      "dialect": null
+    }
+  ],
+  "uuid": "e8a3b33e-eb77-4572-9668-3558af541840"
+}

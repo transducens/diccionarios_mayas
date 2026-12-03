@@ -1,0 +1,19 @@
+{
+  "entryWord": "Cheqʼmichil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Despellejarse",
+  "definitionDialect": "spa",
+  "additional_text": "vi Cheqʼmi",
+  "examples": [
+    {
+      "example_maya": "Kat cheqʼmu iqʼabʼ naj Xhas taʼn aqʼon",
+      "example_spa": "A Jacinto se le despellejó la mano por el trabajo",
+      "dialect": null
+    }
+  ],
+  "uuid": "a4280d37-daa2-434f-9584-14aa1d53d8c8"
+}

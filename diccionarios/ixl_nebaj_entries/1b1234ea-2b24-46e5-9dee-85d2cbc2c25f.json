@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aa",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Caña de carrizo, cohete, chirimía",
+  "definitionDialect": "",
+  "additional_text": "SInv Avaa Aa",
+  "examples": [
+    {
+      "example_maya": "Kat ibʼan ak unnan maʼl xuʼk taʼn aa",
+      "example_spa": "Mi tía hizo un canasto de caña de carrizo",
+      "dialect": null
+    }
+  ],
+  "uuid": "1b1234ea-2b24-46e5-9dee-85d2cbc2c25f"
+}

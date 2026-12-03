@@ -1,0 +1,19 @@
+{
+  "entryWord": "Sol",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Soldado",
+  "definitionDialect": "",
+  "additional_text": "SInv Asol, solaj Soldado",
+  "examples": [
+    {
+      "example_maya": "Kat ok unqʼa sol tulaj kukabʼal",
+      "example_spa": "Los soldados entraron a nuestras casas",
+      "dialect": null
+    }
+  ],
+  "uuid": "8121385b-452f-4923-a46e-a29766d41667"
+}

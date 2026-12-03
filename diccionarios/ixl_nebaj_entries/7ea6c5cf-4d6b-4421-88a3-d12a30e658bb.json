@@ -1,0 +1,19 @@
+{
+  "entryWord": "Abʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hamaca",
+  "definitionDialect": "",
+  "additional_text": "SInv Avabʼ, Abʼaj s Abʼ",
+  "examples": [
+    {
+      "example_maya": "Ni tzanku tibʼ naj Meʼk tu abʼ",
+      "example_spa": "Miguel está columpiandose en la hamaca",
+      "dialect": null
+    }
+  ],
+  "uuid": "7ea6c5cf-4d6b-4421-88a3-d12a30e658bb"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txokpil aqʼbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tecolote, tipo de ave nocturna",
+  "definitionDialect": "",
+  "additional_text": "SNP",
+  "examples": [
+    {
+      "example_maya": "Maʼ axh txokpil aqʼbʼal vaʼ nu kuxh axaan aqʼbʼal?",
+      "example_spa": "Vos sos tecolote que estás paseando en la noche?",
+      "dialect": null
+    }
+  ],
+  "uuid": "70f3a91a-264c-4798-a60b-0b68cbc4e846"
+}

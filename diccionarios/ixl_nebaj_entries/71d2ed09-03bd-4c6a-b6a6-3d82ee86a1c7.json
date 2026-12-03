@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzaasaʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Apagar, extinguir",
+  "definitionDialect": "",
+  "additional_text": "VT Atzaasa, tzaasan PP Tzaasamal Apagado: fuego SAgent Tzaasanaal Apagador",
+  "examples": [
+    {
+      "example_maya": "Tzaasa kan u kantiineʼ",
+      "example_spa": "Deja apagado el candil",
+      "dialect": null
+    }
+  ],
+  "uuid": "71d2ed09-03bd-4c6a-b6a6-3d82ee86a1c7"
+}

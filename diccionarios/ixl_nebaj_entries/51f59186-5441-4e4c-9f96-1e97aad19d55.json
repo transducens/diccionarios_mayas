@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xaʼpul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Una doble puñada, cantidad que llena las 2 manos, juntas",
+  "definitionDialect": "",
+  "additional_text": "EN",
+  "examples": [
+    {
+      "example_maya": "Xaʼpul kuxh kapeej kat aqʼax sve",
+      "example_spa": "Sólo un puño de café me dieron",
+      "dialect": null
+    }
+  ],
+  "uuid": "51f59186-5441-4e4c-9f96-1e97aad19d55"
+}

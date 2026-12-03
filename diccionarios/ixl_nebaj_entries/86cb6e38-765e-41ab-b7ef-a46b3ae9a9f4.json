@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼoaʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Remendar, rellenar, tapar",
+  "definitionDialect": "",
+  "additional_text": "VT Akʼoa, kʼoan PP Kʼoamal Remendado, relleno VT Kʼoa",
+  "examples": [
+    {
+      "example_maya": "Kat ikʼoa naj Maxh isakurixh",
+      "example_spa": "Tomás remendó un pantalón",
+      "dialect": null
+    }
+  ],
+  "uuid": "86cb6e38-765e-41ab-b7ef-a46b3ae9a9f4"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Riaata",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Riata Un lazo que se usa para amarrar la carga de la bestia",
+  "definitionDialect": "",
+  "additional_text": "SInv Ariaata, riaataaj Riata",
+  "examples": [
+    {
+      "example_maya": "Yeʼl veʼt u riaata tu kabʼal",
+      "example_spa": "Ya no está la riata en la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "28a350d8-0935-4077-8c1c-6c5a3ab003ea"
+}

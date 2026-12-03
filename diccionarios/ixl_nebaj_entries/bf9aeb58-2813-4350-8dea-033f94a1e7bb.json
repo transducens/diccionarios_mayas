@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xamal oon",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gripe, fiebre",
+  "definitionDialect": "",
+  "additional_text": "SCL",
+  "examples": [
+    {
+      "example_maya": "Maas chit xamal oon cheel",
+      "example_spa": "Ahora hay mucha gripe",
+      "dialect": null
+    }
+  ],
+  "uuid": "bf9aeb58-2813-4350-8dea-033f94a1e7bb"
+}

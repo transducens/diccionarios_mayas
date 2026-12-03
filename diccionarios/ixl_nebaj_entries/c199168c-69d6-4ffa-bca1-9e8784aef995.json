@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txakʼoʼm",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Morder",
+  "definitionDialect": "",
+  "additional_text": "VT Atxakʼa, txakʼon PP Txakʼel",
+  "examples": [
+    {
+      "example_maya": "Ech chit ni bʼan txʼiʼ, ni kuxh itxakʼon labʼ tiʼ ineʼ",
+      "example_spa": "La perra muerde a sus hijos",
+      "dialect": null
+    }
+  ],
+  "uuid": "c199168c-69d6-4ffa-bca1-9e8784aef995"
+}

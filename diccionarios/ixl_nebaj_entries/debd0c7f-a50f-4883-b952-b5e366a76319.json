@@ -1,0 +1,19 @@
+{
+  "entryWord": "Saj por",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mimbre",
+  "definitionDialect": "",
+  "additional_text": "SCl Asaj por, saj poraj",
+  "examples": [
+    {
+      "example_maya": "Qal bʼen unkʼayi kaʼvaʼl kintaal unsajpor qʼejal",
+      "example_spa": "Mañana iré a vender un quintal de mimbres",
+      "dialect": null
+    }
+  ],
+  "uuid": "debd0c7f-a50f-4883-b952-b5e366a76319"
+}

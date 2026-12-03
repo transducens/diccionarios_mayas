@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txokpil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Microbio",
+  "definitionDialect": "",
+  "additional_text": "SNP",
+  "examples": [
+    {
+      "example_maya": "Maas itxokpil unqʼa kʼon tzuu veʼ kaj tiʼ",
+      "example_spa": "Los hongos rojos tienen muchos microbios",
+      "dialect": null
+    }
+  ],
+  "uuid": "93c5d333-26b4-4b5e-acfb-e1b7297ae8d4"
+}

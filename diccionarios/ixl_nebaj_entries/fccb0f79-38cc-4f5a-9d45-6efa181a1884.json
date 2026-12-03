@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼaʼj txoo",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Bejuquillo (culebra)",
+  "definitionDialect": "",
+  "additional_text": "SCS s Kʼaʼj s Txoo",
+  "examples": [
+    {
+      "example_maya": "Kat vil maʼl u kʼaʼj txoo xoʼl kapee",
+      "example_spa": "Vi un bejuquillo entre el cafetal",
+      "dialect": null
+    }
+  ],
+  "uuid": "fccb0f79-38cc-4f5a-9d45-6efa181a1884"
+}

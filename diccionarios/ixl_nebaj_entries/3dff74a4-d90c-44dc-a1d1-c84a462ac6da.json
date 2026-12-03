@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xichʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gavilán",
+  "definitionDialect": "",
+  "additional_text": "SInv Axichʼ, xichʼaj",
+  "examples": [
+    {
+      "example_maya": "Ala Kat teqʼo xichʼ u neʼ akʼatx",
+      "example_spa": "El gavilán se llevó el pollito",
+      "dialect": null
+    }
+  ],
+  "uuid": "3dff74a4-d90c-44dc-a1d1-c84a462ac6da"
+}

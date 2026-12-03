@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼey tzʼuu",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Canal",
+  "definitionDialect": "",
+  "additional_text": "Sds Bʼey atzʼuu, bʼeyaj tzʼuu s Bʼey s Tzʼuu",
+  "examples": [
+    {
+      "example_maya": "Kat chajpiy tzan u bʼey tzʼuu",
+      "example_spa": "El canal se cayó",
+      "dialect": null
+    }
+  ],
+  "uuid": "59b48265-dc8b-4f22-afd2-578dda2bd64c"
+}

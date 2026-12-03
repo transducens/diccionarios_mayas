@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chiʼbʼeʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mordedura",
+  "definitionDialect": "",
+  "additional_text": "SInv Achiʼbʼeʼm Var Chiʼbʼal VT Chiʼ",
+  "examples": [
+    {
+      "example_maya": "Vaʼl chit ichʼoʼn ichiʼbʼeʼm txʼiʼ sviʼ",
+      "example_spa": "Cómo me duele la mordedura del perro",
+      "dialect": null
+    }
+  ],
+  "uuid": "304afa77-5140-4b0c-a939-1281d841ce0d"
+}

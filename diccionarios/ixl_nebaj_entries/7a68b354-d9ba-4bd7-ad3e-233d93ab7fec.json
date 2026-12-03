@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼitz",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Canto, canción",
+  "definitionDialect": "",
+  "additional_text": "SInv Abʼitz, bʼitzaj S Bʼitz",
+  "examples": [
+    {
+      "example_maya": "Achaʼv chit bʼitz at tu liivroaʼ",
+      "example_spa": "Este libro tiene buenas canciones",
+      "dialect": null
+    }
+  ],
+  "uuid": "7a68b354-d9ba-4bd7-ad3e-233d93ab7fec"
+}

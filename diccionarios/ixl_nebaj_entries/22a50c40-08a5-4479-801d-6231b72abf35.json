@@ -1,0 +1,19 @@
+{
+  "entryWord": "Joxich",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pulique, tipo de comida a la que se le agrega masa para que salga espesa",
+  "definitionDialect": "",
+  "additional_text": "SCS Ajoxich, joxichaj VT Jox S Ich",
+  "examples": [
+    {
+      "example_maya": "Taama chit ak unnan joxich",
+      "example_spa": "A mi tía le gusta este tipo de comida",
+      "dialect": null
+    }
+  ],
+  "uuid": "22a50c40-08a5-4479-801d-6231b72abf35"
+}

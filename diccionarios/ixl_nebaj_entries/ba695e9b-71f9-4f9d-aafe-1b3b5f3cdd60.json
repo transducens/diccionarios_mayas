@@ -1,0 +1,19 @@
+{
+  "entryWord": "Poo",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pus, materia",
+  "definitionDialect": "",
+  "additional_text": "SInv Apoo s Poo",
+  "examples": [
+    {
+      "example_maya": "Ni telchʼuʼl poo tu ixikin u xaakeʼ",
+      "example_spa": "Al niño le está saliendo materia del oído",
+      "dialect": null
+    }
+  ],
+  "uuid": "ba695e9b-71f9-4f9d-aafe-1b3b5f3cdd60"
+}

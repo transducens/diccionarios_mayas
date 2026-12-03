@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xituʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mover las frutas de un árbol, regar Cortar las frutas",
+  "definitionDialect": "",
+  "additional_text": "VT Axitu, xitun PP Xitumal Frutas cortadas, frutas aporreadas, regado",
+  "examples": [
+    {
+      "example_maya": "Mamaʼla ixiʼm ni xituel naj Kuʼ",
+      "example_spa": "Mucho maíz está regando Domingo",
+      "dialect": null
+    }
+  ],
+  "uuid": "c6000e10-daef-4526-8c0d-51f2fd733595"
+}

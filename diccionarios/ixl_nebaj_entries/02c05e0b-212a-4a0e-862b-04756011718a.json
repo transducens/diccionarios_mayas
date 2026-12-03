@@ -1,0 +1,24 @@
+{
+  "entryWord": "Qasamaanchil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ponerse grande (fruta) hincharse engordarse,",
+  "definitionDialect": "",
+  "additional_text": "vi Qasamaani",
+  "examples": [
+    {
+      "example_maya": "Kat qasamaanyu veʼt unqʼa oo",
+      "example_spa": "Los aguacates se han puesto grandes",
+      "dialect": null
+    },
+    {
+      "example_maya": "Aal kuxh iqasamaan viʼ iqʼabʼ ak pap Kuʼ taʼn txʼiʼla txoo",
+      "example_spa": "Todavía sigue hinchado el dedo de don Domingo, por la culebra",
+      "dialect": null
+    }
+  ],
+  "uuid": "02c05e0b-212a-4a0e-862b-04756011718a"
+}

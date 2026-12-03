@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txaoʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Escoger, seleccionar, analizar",
+  "definitionDialect": "",
+  "additional_text": "VT Atxaa, txaon PP Txael Escogido SAG Txaol Escogedor",
+  "examples": [
+    {
+      "example_maya": "Txao jal nunbʼan tzitzaʼ",
+      "example_spa": "Aquí estoy escogiendo mazorca",
+      "dialect": null
+    }
+  ],
+  "uuid": "f92e3a16-ae37-4ee6-866f-3bd8a0a292b7"
+}

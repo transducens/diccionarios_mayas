@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yeʼle",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "No",
+  "definitionDialect": "",
+  "additional_text": "PartNeg",
+  "examples": [
+    {
+      "example_maya": "Yeʼle: chʼelel oʼ asoj jit ijaʼmil kʼaʼy la qaleʼ",
+      "example_spa": "No: nos dicen si no es el valor de una venta",
+      "dialect": null
+    }
+  ],
+  "uuid": "f6d2f546-4d73-4433-85eb-7ec6bc676dbe"
+}

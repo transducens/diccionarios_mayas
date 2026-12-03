@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vaaxaj",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Octavo",
+  "definitionDialect": "",
+  "additional_text": "NúmO",
+  "examples": [
+    {
+      "example_maya": "Maʼt veʼt naj Veʼs tiʼ vaaxaj grado",
+      "example_spa": "Vicente ya esta cursando octavo grado",
+      "dialect": null
+    }
+  ],
+  "uuid": "8ae5f609-1c14-4652-93c3-70b135944e6f"
+}

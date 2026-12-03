@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vatzibʼaʼl",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Foto, imagen",
+  "definitionDialect": "",
+  "additional_text": "SInv Avatzibʼal, vatzibʼalaj",
+  "examples": [
+    {
+      "example_maya": "Kat teesa naj ivatzibʼaʼl tukʼ ixoj",
+      "example_spa": "El se tomó una foto con ella",
+      "dialect": null
+    }
+  ],
+  "uuid": "18d903ba-7201-4e0d-abed-70857ca5c786"
+}

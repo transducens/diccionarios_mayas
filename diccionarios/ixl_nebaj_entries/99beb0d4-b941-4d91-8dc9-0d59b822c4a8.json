@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vot",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ampolla",
+  "definitionDialect": "",
+  "additional_text": "SNP",
+  "examples": [
+    {
+      "example_maya": "Vot chit ok Poqʼol tu unqʼab",
+      "example_spa": "Tan grande la ampolla en mi mano",
+      "dialect": null
+    }
+  ],
+  "uuid": "99beb0d4-b941-4d91-8dc9-0d59b822c4a8"
+}

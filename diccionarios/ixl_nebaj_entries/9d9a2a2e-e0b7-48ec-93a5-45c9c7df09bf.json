@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼit xamal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Chispa de fuego",
+  "definitionDialect": "",
+  "additional_text": "SDS Tzʼit axamal",
+  "examples": [
+    {
+      "example_maya": "Tzʼeʼikʼaxh taʼn itzʼit xamal",
+      "example_spa": "No te vas a quemar con la chispa del fuego",
+      "dialect": null
+    }
+  ],
+  "uuid": "9d9a2a2e-e0b7-48ec-93a5-45c9c7df09bf"
+}

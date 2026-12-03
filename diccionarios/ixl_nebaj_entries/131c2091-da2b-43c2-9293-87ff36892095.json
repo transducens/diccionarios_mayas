@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vataʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sueño (de dormir)",
+  "definitionDialect": "",
+  "additional_text": "SInv Avataʼm, vataʼmaj PP Vatamal Cuidado en la noche",
+  "examples": [
+    {
+      "example_maya": "Maas kuxh vataʼm ni bʼanon in",
+      "example_spa": "Yo tengo mucho sueño",
+      "dialect": null
+    }
+  ],
+  "uuid": "131c2091-da2b-43c2-9293-87ff36892095"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzolqʼichil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Recorrerse, pasear",
+  "definitionDialect": "",
+  "additional_text": "VI",
+  "examples": [
+    {
+      "example_maya": "Mamaʼla tzolqʼichil kat unbʼanlu taʼn ok meʼbʼaʼleʼ",
+      "example_spa": "Ya recorrí mucho por causa de la pobreza",
+      "dialect": null
+    }
+  ],
+  "uuid": "abf73fd9-52cd-4d95-81f8-f3afb5259f13"
+}

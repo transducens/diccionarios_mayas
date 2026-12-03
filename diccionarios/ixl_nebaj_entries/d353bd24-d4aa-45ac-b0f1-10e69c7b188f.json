@@ -1,0 +1,19 @@
+{
+  "entryWord": "Venkin",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tieso",
+  "definitionDialect": "",
+  "additional_text": "Adj",
+  "examples": [
+    {
+      "example_maya": "Aʼ chit veʼt venkin tzeʼeʼ taʼn qʼii",
+      "example_spa": "Ese palo cómo está de duro por el sol",
+      "dialect": null
+    }
+  ],
+  "uuid": "d353bd24-d4aa-45ac-b0f1-10e69c7b188f"
+}

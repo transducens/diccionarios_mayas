@@ -1,0 +1,19 @@
+{
+  "entryWord": "Paasko",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Nochebuena, pascua",
+  "definitionDialect": "",
+  "additional_text": "Snp Pascua",
+  "examples": [
+    {
+      "example_maya": "Maʼt kuxh ichʼ tul paasko",
+      "example_spa": "Sólo queda un mes para la pascua",
+      "dialect": null
+    }
+  ],
+  "uuid": "e315ee7e-a9e5-47e4-8cec-ade5a7cfe90d"
+}

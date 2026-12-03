@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chʼar",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Urraca, tipo de pájaro parecido al zanate Voz de este pájaro",
+  "definitionDialect": "",
+  "additional_text": "SInv Achʼar, chʼaraj Al Chʼar",
+  "examples": [
+    {
+      "example_maya": "Kat tuuli u xaakeʼ maʼl u chʼar",
+      "example_spa": "El patojo le tiró a una urraca con honda",
+      "dialect": null
+    }
+  ],
+  "uuid": "a9680095-40f3-4c90-b66c-c1a04ac391f4"
+}

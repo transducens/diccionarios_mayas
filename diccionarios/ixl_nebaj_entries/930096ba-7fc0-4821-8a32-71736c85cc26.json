@@ -1,0 +1,19 @@
+{
+  "entryWord": "Liima",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Limero, lima",
+  "definitionDialect": "es",
+  "additional_text": "SInv Aliima, Liimaaj S Liima Lima",
+  "examples": [
+    {
+      "example_maya": "Vokel chit u liima",
+      "example_spa": "El limero está muy frondoso",
+      "dialect": null
+    }
+  ],
+  "uuid": "930096ba-7fc0-4821-8a32-71736c85cc26"
+}

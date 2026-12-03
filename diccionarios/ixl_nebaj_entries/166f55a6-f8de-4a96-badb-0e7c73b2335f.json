@@ -1,0 +1,19 @@
+{
+  "entryWord": "Naar",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sonido del gato cuando ronronea",
+  "definitionDialect": "",
+  "additional_text": "At At Naar",
+  "examples": [
+    {
+      "example_maya": "Naar, naar taqʼ kuxh u viʼxh tu iqʼabʼ u xvaak",
+      "example_spa": "El gato ronronea en el brazo de la niña",
+      "dialect": null
+    }
+  ],
+  "uuid": "166f55a6-f8de-4a96-badb-0e7c73b2335f"
+}

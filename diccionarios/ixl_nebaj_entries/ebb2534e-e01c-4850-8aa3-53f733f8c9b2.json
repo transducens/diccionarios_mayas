@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chun",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Salida del colmenar",
+  "definitionDialect": "",
+  "additional_text": "Sas Ichunil s Chun",
+  "examples": [
+    {
+      "example_maya": "Nim chit ichun u uskabʼeʼ",
+      "example_spa": "El panal de las avispas tienen una puerta muy grande",
+      "dialect": null
+    }
+  ],
+  "uuid": "ebb2534e-e01c-4850-8aa3-53f733f8c9b2"
+}

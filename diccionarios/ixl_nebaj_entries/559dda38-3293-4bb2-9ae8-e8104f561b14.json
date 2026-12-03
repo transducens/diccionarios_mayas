@@ -1,0 +1,19 @@
+{
+  "entryWord": "Siʼch",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Lagartija",
+  "definitionDialect": "",
+  "additional_text": "SInv Asiʼch, siʼchaj s Siʼch",
+  "examples": [
+    {
+      "example_maya": "Kat jeʼ u siʼch viʼ maʼl u tzeʼ",
+      "example_spa": "La lagartija se subió en un árbol",
+      "dialect": null
+    }
+  ],
+  "uuid": "559dda38-3293-4bb2-9ae8-e8104f561b14"
+}

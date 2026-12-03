@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xeʼtebʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Principio, cosecha",
+  "definitionDialect": "",
+  "additional_text": "SInv Axeʼtebʼal",
+  "examples": [
+    {
+      "example_maya": "Tu ixeʼtebʼal ichʼ la bʼen in Chual",
+      "example_spa": "Yo iré a principios del mes a Sacapulas",
+      "dialect": null
+    }
+  ],
+  "uuid": "4eedcfb8-74ec-4f64-94ad-97831839c9c3"
+}

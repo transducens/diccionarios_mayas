@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chapoor",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Chapeo, chapodo",
+  "definitionDialect": "",
+  "additional_text": "SInv Achapoor, chapooraj Chapoor s Chapeo",
+  "examples": [
+    {
+      "example_maya": "Cheel tok tzojpojkan chapoor jaqʼ koʼm",
+      "example_spa": "Hoy quedará terminado el chapeo de la milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "d25c6a91-ecff-463d-8f08-29a4ec3c2250"
+}

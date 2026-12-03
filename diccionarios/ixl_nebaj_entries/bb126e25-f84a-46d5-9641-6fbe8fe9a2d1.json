@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qaamichil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Derrumbar, disminuir",
+  "definitionDialect": "",
+  "additional_text": "vi Qaami Var Qoomichil vi Qaam",
+  "examples": [
+    {
+      "example_maya": "Qaamik tzan u piʼuʼn taʼn jabʼal eʼte",
+      "example_spa": "Ayer se derrumbó el paredón por la lluvia",
+      "dialect": null
+    }
+  ],
+  "uuid": "bb126e25-f84a-46d5-9641-6fbe8fe9a2d1"
+}

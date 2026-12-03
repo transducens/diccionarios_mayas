@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vokʼkabʼanchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Andar sonando el tacón del zapato",
+  "definitionDialect": "",
+  "additional_text": "VI Vokʼkabʼani",
+  "examples": [
+    {
+      "example_maya": "Vaʼl kuxh ivokʼkabʼan juʼ toj axaʼp",
+      "example_spa": "Cómo estás sonando el tacón de tu zapato",
+      "dialect": null
+    }
+  ],
+  "uuid": "450da20d-7663-4338-8a03-f090c60f947d"
+}

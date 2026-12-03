@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txʼevex",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Anona",
+  "definitionDialect": "spa",
+  "additional_text": "SInv Atxʼevex, txʼevexaj Var Chʼevex",
+  "examples": [
+    {
+      "example_maya": "Vaama chit iloʼp txʼevex",
+      "example_spa": "Me gusta mucho comer anona",
+      "dialect": null
+    }
+  ],
+  "uuid": "a8b14ddb-a8d4-40b9-b7da-78fe0ed624d4"
+}

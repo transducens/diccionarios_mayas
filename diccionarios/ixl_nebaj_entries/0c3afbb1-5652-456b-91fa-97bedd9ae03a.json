@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼapoʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pegar",
+  "definitionDialect": "",
+  "additional_text": "VT Atzʼapa, tzʼapon Tzʼapiibʼ VRefl Pegarse",
+  "examples": [
+    {
+      "example_maya": "Naj Xhas kat tzʼapon suj tiʼ u aqʼaneʼ",
+      "example_spa": "Jacinto es el que pegó el lodo a la tabla",
+      "dialect": null
+    }
+  ],
+  "uuid": "0c3afbb1-5652-456b-91fa-97bedd9ae03a"
+}

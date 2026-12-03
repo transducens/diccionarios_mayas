@@ -1,0 +1,19 @@
+{
+  "entryWord": "Nimla tenam",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ciudad",
+  "definitionDialect": "",
+  "additional_text": "SCL Adj Nim s Tenam",
+  "examples": [
+    {
+      "example_maya": "Tu tumiinkuʼ la bʼenin xaon tu unqʼa nimla tenam",
+      "example_spa": "El domingo iré a pasear a las ciudades",
+      "dialect": null
+    }
+  ],
+  "uuid": "57a5ab3e-f995-4076-aaa7-f5f6b6d08431"
+}

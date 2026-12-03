@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mursiʼl",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Chorizo",
+  "definitionDialect": "",
+  "additional_text": "SInv Amursiʼl, mursiʼlaj",
+  "examples": [
+    {
+      "example_maya": "Kat qechbʼu mursiʼl qʼalaʼm",
+      "example_spa": "En la mañana comimos chorizos",
+      "dialect": null
+    }
+  ],
+  "uuid": "bc54e556-2023-4ed0-8981-366c64efee95"
+}

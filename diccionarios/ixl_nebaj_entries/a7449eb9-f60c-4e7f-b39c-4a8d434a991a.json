@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chʼexensaʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Reponer cosas prestadas, devolver, restituir",
+  "definitionDialect": "",
+  "additional_text": "VT Achʼexensa, chʼexesan",
+  "examples": [
+    {
+      "example_maya": "Kat ichʼexensal naj Lixh untzeʼ",
+      "example_spa": "Andrés repuso mi madera",
+      "dialect": null
+    }
+  ],
+  "uuid": "a7449eb9-f60c-4e7f-b39c-4a8d434a991a"
+}

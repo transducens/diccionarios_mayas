@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xeval",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hediondez",
+  "definitionDialect": "",
+  "additional_text": "SInv Axeval, ixeval",
+  "examples": [
+    {
+      "example_maya": "Umaʼl ok txʼiʼ at tu bʼey as vaʼl ixeval labʼ",
+      "example_spa": "Un perro está en el camino, ya apesta",
+      "dialect": null
+    }
+  ],
+  "uuid": "cc0e0ec9-8597-4f58-a774-86c703fe3e60"
+}

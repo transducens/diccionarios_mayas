@@ -1,0 +1,19 @@
+{
+  "entryWord": "Samich",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Comal, rótulo",
+  "definitionDialect": "",
+  "additional_text": "SInv Asamich, samichaj Var Semich",
+  "examples": [
+    {
+      "example_maya": "Tetz ixoj Maʼl kaʼvaʼl unqʼa samich",
+      "example_spa": "Los dos comales son de María",
+      "dialect": null
+    }
+  ],
+  "uuid": "14074469-026a-4660-bd42-92dfa4a9add7"
+}

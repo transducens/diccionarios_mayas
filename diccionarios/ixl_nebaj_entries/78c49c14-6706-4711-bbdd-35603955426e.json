@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼaatzʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Nombre de uno de los veinte días del calendario sagrado Maya",
+  "definitionDialect": "",
+  "additional_text": "N s Bʼaatzʼ Var Bʼaʼtzʼ",
+  "examples": [
+    {
+      "example_maya": "Tu bʼeluval, bʼaatzʼ la ul ak unbʼaal",
+      "example_spa": "Mi papá vendrá el día 9 Bʼaatz",
+      "dialect": null
+    }
+  ],
+  "uuid": "78c49c14-6706-4711-bbdd-35603955426e"
+}

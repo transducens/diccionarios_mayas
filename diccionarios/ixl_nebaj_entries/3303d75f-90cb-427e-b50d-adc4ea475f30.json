@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzanuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estirar",
+  "definitionDialect": "spa",
+  "additional_text": "VT Atzanu, tzanun EN Tzanul Una estirada PP Tzanumal Estirado SAgent Tzanunaal Persona que estira",
+  "examples": [
+    {
+      "example_maya": "Tzanuʼm kuxh ni bʼan naj tiʼ ikʼaʼj unqʼa kʼameʼ",
+      "example_spa": "Sólo estirar pita es el trabajo de los mozos",
+      "dialect": null
+    }
+  ],
+  "uuid": "3303d75f-90cb-427e-b50d-adc4ea475f30"
+}

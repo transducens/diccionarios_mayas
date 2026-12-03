@@ -1,0 +1,19 @@
+{
+  "entryWord": "Raaja",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Herraje de bestia",
+  "definitionDialect": "",
+  "additional_text": "SInv Araaja, raajaj Herraje",
+  "examples": [
+    {
+      "example_maya": "Maʼt voksa raaja tu toj unkaay tu tenam",
+      "example_spa": "Voy a poner herraje a mi caballo en el pueblo",
+      "dialect": null
+    }
+  ],
+  "uuid": "98f1805b-ce69-4023-bd38-826813b9b507"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Taʼliʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Comer (comida)",
+  "definitionDialect": "",
+  "additional_text": "VT Ataʼli, taʼlin S Taʼl",
+  "examples": [
+    {
+      "example_maya": "Chibʼ kat untaʼli qʼalaʼm tukʼ txikon",
+      "example_spa": "En la mañana comí carne y frijol",
+      "dialect": null
+    }
+  ],
+  "uuid": "60f439c7-5903-44db-b858-7c9887675c32"
+}

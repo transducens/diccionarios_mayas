@@ -1,0 +1,19 @@
+{
+  "entryWord": "Seeyo",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sello",
+  "definitionDialect": "",
+  "additional_text": "SInv Aseeyo Sello",
+  "examples": [
+    {
+      "example_maya": "Atoʼk seeyo tiʼ uʼuj",
+      "example_spa": "El papel está sellado",
+      "dialect": null
+    }
+  ],
+  "uuid": "2aa81072-c901-4695-b52e-c88f412a8867"
+}

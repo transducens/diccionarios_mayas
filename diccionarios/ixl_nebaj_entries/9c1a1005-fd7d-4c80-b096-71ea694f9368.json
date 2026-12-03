@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼaxbʼichil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Accidente",
+  "definitionDialect": "",
+  "additional_text": "SInv Akʼaxbʼichil VI Kʼaxbʼ",
+  "examples": [
+    {
+      "example_maya": "Atik kaʼvaʼl kʼaxbʼichil eʼte",
+      "example_spa": "Ayer hubo dos accidentes",
+      "dialect": null
+    }
+  ],
+  "uuid": "9c1a1005-fd7d-4c80-b096-71ea694f9368"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kabʼeen",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pasado mañana",
+  "definitionDialect": "",
+  "additional_text": "AdvT Var Kabʼi RAdvT Kabʼeen",
+  "examples": [
+    {
+      "example_maya": "Kabʼeen laʼ bʼenin aqʼonmoj",
+      "example_spa": "Pasado mañana iré a trabajar",
+      "dialect": null
+    }
+  ],
+  "uuid": "9b7e5273-18ea-4607-a005-dfa2ddfbe548"
+}

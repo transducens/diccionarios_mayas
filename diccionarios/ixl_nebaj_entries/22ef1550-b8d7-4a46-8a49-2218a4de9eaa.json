@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chapunchil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Encogerse fruto",
+  "definitionDialect": "",
+  "additional_text": "VI Chapuni",
+  "examples": [
+    {
+      "example_maya": "Kat chapun unqʼa txʼimay taʼn qʼii ve kat chajpiktzan xeʼ tzeʼ",
+      "example_spa": "Los güisquiles que cayeron al suelo se encogieron por el sol",
+      "dialect": null
+    }
+  ],
+  "uuid": "22ef1550-b8d7-4a46-8a49-2218a4de9eaa"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xhaʼkin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Persona o animal con mala gana de caminar",
+  "definitionDialect": "spa",
+  "additional_text": "SAdj Axhaʼkin",
+  "examples": [
+    {
+      "example_maya": "Xhaʼkin chit veʼt untxʼiʼ",
+      "example_spa": "Está muy decaído mi perro",
+      "dialect": null
+    }
+  ],
+  "uuid": "cd942a17-8f4b-4fb8-84b6-1847a5b8f8b2"
+}

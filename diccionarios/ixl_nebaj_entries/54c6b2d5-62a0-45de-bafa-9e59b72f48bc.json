@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yolonchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Platicar, hablar",
+  "definitionDialect": "",
+  "additional_text": "VI Yoloni",
+  "examples": [
+    {
+      "example_maya": "Yolon ixoj Maʼl tukʼ maʼl u naj, kat vila",
+      "example_spa": "Yo vi que María platicó con un hombre, ",
+      "dialect": null
+    }
+  ],
+  "uuid": "54c6b2d5-62a0-45de-bafa-9e59b72f48bc"
+}

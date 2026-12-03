@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chemil tiʼ qul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Región lumbar",
+  "definitionDialect": "spa",
+  "additional_text": "SDS Chemil tiʼ aqul s Chem SR Iʼ s Qul",
+  "examples": [
+    {
+      "example_maya": "Nichʼoʼn chemil tiʼ unqul",
+      "example_spa": "A mí me duele la región lumbar",
+      "dialect": null
+    }
+  ],
+  "uuid": "7aa79f3e-f138-4ada-abe6-b90515d85b5d"
+}

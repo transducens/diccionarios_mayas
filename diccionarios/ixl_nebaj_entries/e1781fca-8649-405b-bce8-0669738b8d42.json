@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tapeʼch",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tapesco",
+  "definitionDialect": "",
+  "additional_text": "SInv Atapeʼch, tapechaj Del Nahuatl Hapechtli",
+  "examples": [
+    {
+      "example_maya": "La qoksa itapeʼch vas txʼimayeʼ",
+      "example_spa": "Le vamos a poner tapesco al güisquilar",
+      "dialect": null
+    }
+  ],
+  "uuid": "e1781fca-8649-405b-bce8-0669738b8d42"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Sanich tzeʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Arbol de hormiga",
+  "definitionDialect": "",
+  "additional_text": "SDS Asanich tzeʼ, sanichaj tzeʼ Tzeʼ",
+  "examples": [
+    {
+      "example_maya": "Axh kuʼsan u sanich tzeʼ eʼte",
+      "example_spa": "Usted botó el árbol de hormiga ayer",
+      "dialect": null
+    }
+  ],
+  "uuid": "5ed15f0b-cc70-4c32-ae81-cc974fab1650"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vaatzil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Símbolos, herencia, pertenencia, reemplazo",
+  "definitionDialect": "",
+  "additional_text": "SInv Avaatzil, vaatzilaj",
+  "examples": [
+    {
+      "example_maya": "At veʼt untxʼavaʼ unvaatzil taʼn ak unbʼaal",
+      "example_spa": "Ya tengo herencia de tierra por mi padre",
+      "dialect": null
+    }
+  ],
+  "uuid": "7a1a8df7-4af1-46de-a1ef-2b725a0ee0e0"
+}

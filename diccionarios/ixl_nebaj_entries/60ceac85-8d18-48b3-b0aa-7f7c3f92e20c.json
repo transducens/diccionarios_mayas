@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pachʼbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Huella, pisada Lugar donde pasa uno diariamente",
+  "definitionDialect": "",
+  "additional_text": "SLoc Apachʼbʼal, pachʼbʼalaj VT Pach",
+  "examples": [
+    {
+      "example_maya": "Ipachʼbʼal karneeloʼ uvaaʼ",
+      "example_spa": "Esta huella es del carnero",
+      "dialect": null
+    }
+  ],
+  "uuid": "60ceac85-8d18-48b3-b0aa-7f7c3f92e20c"
+}

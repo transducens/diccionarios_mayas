@@ -1,0 +1,24 @@
+{
+  "entryWord": "Suyuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Celar, calumniar",
+  "definitionDialect": "",
+  "additional_text": "VT Asuya, suyun PP Suyel Acusado, denunciado, chismoseado SAgen Suyul, suyunaal Celador, calumniador VT Suy",
+  "examples": [
+    {
+      "example_maya": "Kat isuy u vixqel ixoj Maʼl sviʼ",
+      "example_spa": "Mi esposa me celó con María",
+      "dialect": null
+    },
+    {
+      "example_maya": "Isuy tibʼ ixoj Xhiv tiʼ naj Luʼ",
+      "example_spa": "Juana le echó la culpa a Pedro de una violencia",
+      "dialect": null
+    }
+  ],
+  "uuid": "18e643eb-e3ae-4159-9f98-66f3b3a028c1"
+}

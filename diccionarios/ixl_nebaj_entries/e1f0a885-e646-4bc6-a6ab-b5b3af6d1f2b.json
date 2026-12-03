@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaalaval",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Catorce",
+  "definitionDialect": "",
+  "additional_text": "NúmCard Núm Kaa Núm Lav",
+  "examples": [
+    {
+      "example_maya": "Maʼt ixee u xaak kaalaval kaneeroʼ",
+      "example_spa": "El niño se fue a pastorear catorce ovejas",
+      "dialect": null
+    }
+  ],
+  "uuid": "e1f0a885-e646-4bc6-a6ab-b5b3af6d1f2b"
+}

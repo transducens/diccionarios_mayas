@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pataqʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mapache",
+  "definitionDialect": "",
+  "additional_text": "SInv Apataqʼ, tataqʼaj s Pataqʼ",
+  "examples": [
+    {
+      "example_maya": "Maas toqʼsat unqʼa pataqʼ koʼm",
+      "example_spa": "Los mapaches comen mucha milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "9687bf91-c13d-4e1c-96dd-4ce1fbadc768"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Koliʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Echar llave",
+  "definitionDialect": "",
+  "additional_text": "VT Akoli, kolin VT Koli",
+  "examples": [
+    {
+      "example_maya": "Kat ikoli kan ak untxutx u kabʼaleʼ",
+      "example_spa": "Mi mamá le echó llave a la puerta",
+      "dialect": null
+    }
+  ],
+  "uuid": "708e0b64-1332-4fd4-94bc-45d7ffde8a68"
+}

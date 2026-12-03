@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yip",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Jeep",
+  "definitionDialect": "",
+  "additional_text": "SInv Ayip, yipaj",
+  "examples": [
+    {
+      "example_maya": "Chʼiʼmal maʼl u yip veʼ kat ul aqʼon kan oʼ",
+      "example_spa": "Está bueno el jeep que nos vino a dejar",
+      "dialect": null
+    }
+  ],
+  "uuid": "82acf4c5-a3f6-4d09-b0c6-03d875d0ed8d"
+}

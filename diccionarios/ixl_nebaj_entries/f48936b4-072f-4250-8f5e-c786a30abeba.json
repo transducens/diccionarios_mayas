@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vatz qʼabʼyax",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Es un tipo de espina como aguja",
+  "definitionDialect": "",
+  "additional_text": "SCL",
+  "examples": [
+    {
+      "example_maya": "Kat bʼen ichʼiʼxal maʼl vatz qʼabʼ yax tu voj",
+      "example_spa": "Se me ensartó una espina en el pie",
+      "dialect": null
+    }
+  ],
+  "uuid": "f48936b4-072f-4250-8f5e-c786a30abeba"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "Vekʼel",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tieso, duro",
+  "definitionDialect": "",
+  "additional_text": "Adj",
+  "examples": [
+    {
+      "example_maya": "Ech unbʼaneʼ pajul vaʼl chit ivekʼal lee vechbʼu",
+      "example_spa": "Así me pasó una vez, me comí la tortilla muy tiesa",
+      "dialect": null
+    },
+    {
+      "example_maya": "Vekʼel chit vas vijvileʼ",
+      "example_spa": "Es muy tieso mi lazo",
+      "dialect": null
+    }
+  ],
+  "uuid": "756c2450-baec-4187-8b52-b54b9067735a"
+}

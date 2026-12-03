@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xeʼ jalvinteʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cantón de Nebaj",
+  "definitionDialect": "",
+  "additional_text": "Topón",
+  "examples": [
+    {
+      "example_maya": "Aʼ ni kuʼ kat unqʼa avioon xeʼjalvinteʼ",
+      "example_spa": "Los aviones bajan en el cantón Xejalvinte",
+      "dialect": null
+    }
+  ],
+  "uuid": "da33f8cc-0ea1-4a48-9233-f89fab9627f5"
+}

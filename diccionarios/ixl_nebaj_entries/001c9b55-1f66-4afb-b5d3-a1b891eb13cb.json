@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xikin",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Oreja",
+  "definitionDialect": "",
+  "additional_text": "SInv Axikin, xikinaj",
+  "examples": [
+    {
+      "example_maya": "Bʼenin tu ospitaal cheel tan ni chʼoʼn unxikin",
+      "example_spa": "Me voy al hospital ahora porque tengo dolor de oído",
+      "dialect": null
+    }
+  ],
+  "uuid": "001c9b55-1f66-4afb-b5d3-a1b891eb13cb"
+}

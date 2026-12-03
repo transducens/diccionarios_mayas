@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xeleʼm",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Dejar a medias (trabajo, fruto)",
+  "definitionDialect": "",
+  "additional_text": "VT Axele, xelen PP Xelemal Dejado a medias",
+  "examples": [
+    {
+      "example_maya": "Kam bʼantaʼn aqʼon kat axele",
+      "example_spa": "Por qué dejaste a medias el trabajo?",
+      "dialect": null
+    }
+  ],
+  "uuid": "9186226f-24dc-4e72-9596-1cba922518f2"
+}

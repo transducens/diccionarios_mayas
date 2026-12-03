@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txiliin",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sonido que hace el filo de un machete",
+  "definitionDialect": "",
+  "additional_text": "Af",
+  "examples": [
+    {
+      "example_maya": "Txilin taqʼ kuxh lemeeta xeʼ isam naj Luʼ",
+      "example_spa": "Como suena la botella entre el morral de Pedro",
+      "dialect": null
+    }
+  ],
+  "uuid": "27a17f3a-7cc1-40df-a60b-193687ca6a59"
+}

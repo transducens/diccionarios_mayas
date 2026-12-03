@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzakbʼay",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Saiján Arbol con usos medicinales",
+  "definitionDialect": "",
+  "additional_text": "SInv Atzakbʼay",
+  "examples": [
+    {
+      "example_maya": "Maas bʼaʼn u tzakbʼeyeʼ tiʼ meso tzʼis",
+      "example_spa": "Es bueno el palo de saiján para barrer",
+      "dialect": null
+    }
+  ],
+  "uuid": "0e44282b-0776-4b2e-93b4-4a5530aebd65"
+}

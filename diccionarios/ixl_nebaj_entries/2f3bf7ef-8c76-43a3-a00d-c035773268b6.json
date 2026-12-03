@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jatxmichil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Partirse de en medio, hacerse pedazos, despedazarse",
+  "definitionDialect": "",
+  "additional_text": "VI Jatxmi Jatxm VT Jatx",
+  "examples": [
+    {
+      "example_maya": "Kat jatxmiy ukʼal tuipokʼoʼch",
+      "example_spa": "Ya se partió de en medio la olla",
+      "dialect": null
+    }
+  ],
+  "uuid": "2f3bf7ef-8c76-43a3-a00d-c035773268b6"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Preexho",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Preso, prisionero",
+  "definitionDialect": "",
+  "additional_text": "SInv Preso",
+  "examples": [
+    {
+      "example_maya": "Elyu chʼuʼl maʼl u preexho tu kaarsa",
+      "example_spa": "Ya salió un preso de la cárcel",
+      "dialect": null
+    }
+  ],
+  "uuid": "723e38ee-3b9b-4938-bb45-cdcb35a68c4e"
+}

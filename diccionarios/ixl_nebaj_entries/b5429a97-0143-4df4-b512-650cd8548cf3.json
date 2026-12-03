@@ -1,0 +1,19 @@
+{
+  "entryWord": "Matxbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Candelero, encendedor",
+  "definitionDialect": "",
+  "additional_text": "SInv Amatxbʼal, matxbʼalaj VT Matx",
+  "examples": [
+    {
+      "example_maya": "Echen u matxbʼaleʼ tu kusiʼn",
+      "example_spa": "El candelero está en la cocina",
+      "dialect": null
+    }
+  ],
+  "uuid": "b5429a97-0143-4df4-b512-650cd8548cf3"
+}

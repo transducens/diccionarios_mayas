@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼeluchiil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "De nueve en nueve",
+  "definitionDialect": "",
+  "additional_text": "NúmDist Núm Bʼelu",
+  "examples": [
+    {
+      "example_maya": "Bʼeluchiil tok unqʼa najeʼ tu kabʼal",
+      "example_spa": "Los hombres entran de nueve en nueve a la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "cd7bd07c-46bb-47bc-950c-bae17aa6a0e8"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ornamaar",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Taltuza",
+  "definitionDialect": "",
+  "additional_text": "SInv Oornamaar Var Bʼay",
+  "examples": [
+    {
+      "example_maya": "Eyen kuxh u ornamaar jaqʼ txʼavaʼ",
+      "example_spa": "La taltuza se encuentra abajo de la tierra",
+      "dialect": null
+    }
+  ],
+  "uuid": "c20f6070-2f2a-4410-b01f-7b812715e315"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼitonchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Chispear",
+  "definitionDialect": "",
+  "additional_text": "VI Tzʼitoni Var Tzʼitunchil",
+  "examples": [
+    {
+      "example_maya": "Tzʼitonchil kat ibʼan u xamal tiʼ chʼichʼ",
+      "example_spa": "El fuego está chispeando por el hierro",
+      "dialect": null
+    }
+  ],
+  "uuid": "2e94d26d-187d-4212-8aae-9001682fd5e1"
+}

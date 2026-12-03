@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼaj aqʼombʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Utensilio de barro",
+  "definitionDialect": "",
+  "additional_text": "SDS",
+  "examples": [
+    {
+      "example_maya": "Varaato chit unqʼa tzʼaj aqʼombʼaleʼ Chinaʼpul",
+      "example_spa": "En Huehuetenango son baratos los utensilios de barro",
+      "dialect": null
+    }
+  ],
+  "uuid": "0c703fd8-5dc4-494f-be1f-5b28604413ab"
+}

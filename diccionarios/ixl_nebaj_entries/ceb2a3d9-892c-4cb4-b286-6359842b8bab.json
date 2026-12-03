@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aalmo",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Almud",
+  "definitionDialect": "",
+  "additional_text": "SInv Avaalmo Aalmoaj var Almul s Almo",
+  "examples": [
+    {
+      "example_maya": "Kat ikʼayi ak unpap kaʼvaʼl aalmo ixiʼm",
+      "example_spa": "Mi tío vendió dos almudes de maíz",
+      "dialect": null
+    }
+  ],
+  "uuid": "ceb2a3d9-892c-4cb4-b286-6359842b8bab"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzaloʼm",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Regañar en voz alta",
+  "definitionDialect": "spa",
+  "additional_text": "VT Atzala, tzalon SAG Tzalol Regañador",
+  "examples": [
+    {
+      "example_maya": "Tzaloʼm ni bʼan u tixqel naj ste",
+      "example_spa": "La mujer de él le está regañando",
+      "dialect": null
+    }
+  ],
+  "uuid": "d7dff7c4-c51d-4da9-81a2-441b70bb3b13"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼiqʼimaanchil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar decaído (por cansancio físico o mental)",
+  "definitionDialect": "spa",
+  "additional_text": "VT Bʼiqʼmaani VI Bʼiqiʼmaan P Bʼiqʼ",
+  "examples": [
+    {
+      "example_maya": "Ni kuxh ibʼiqʼimaan taʼn naj Luʼ taʼn koolichil",
+      "example_spa": "Pedro está muy decaído por el cansancio",
+      "dialect": null
+    }
+  ],
+  "uuid": "745ff4e5-cdac-4672-87cd-a2c21a3d161b"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Cheʼr",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "¡Babosadas! Esta interjección se usa para indicar que lo dicho por una persona no es cierto",
+  "definitionDialect": "",
+  "additional_text": "Inj Inj Chʼer",
+  "examples": [
+    {
+      "example_maya": "ichʼer! yeleʼ ibʼan naj",
+      "example_spa": "¡Babosadas, él no lo hace",
+      "dialect": null
+    }
+  ],
+  "uuid": "f8aeb9d4-e2c9-43da-9d66-c9f44941895d"
+}

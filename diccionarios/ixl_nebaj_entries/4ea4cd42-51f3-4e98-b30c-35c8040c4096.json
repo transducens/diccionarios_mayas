@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aqʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Lengua, Bejuco",
+  "definitionDialect": "",
+  "additional_text": "SInv Aqʼaj Aqʼa s Aqʼ",
+  "examples": [
+    {
+      "example_maya": "Kat iloqʼ ixoj El miul taʼqʼ vaakaxh",
+      "example_spa": "Elena compró media libra de lengua",
+      "dialect": null
+    }
+  ],
+  "uuid": "4ea4cd42-51f3-4e98-b30c-35c8040c4096"
+}

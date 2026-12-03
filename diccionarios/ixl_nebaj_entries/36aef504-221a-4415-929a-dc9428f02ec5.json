@@ -1,0 +1,19 @@
+{
+  "entryWord": "Cheel",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ahora; Hoy",
+  "definitionDialect": "",
+  "additional_text": "AdvT Var Cheelaʼ Adv Cheel",
+  "examples": [
+    {
+      "example_maya": "Yeʼl naj Xhaʼp kat aqʼonmu cheel",
+      "example_spa": "Sebastián no trabajó hoy",
+      "dialect": null
+    }
+  ],
+  "uuid": "36aef504-221a-4415-929a-dc9428f02ec5"
+}

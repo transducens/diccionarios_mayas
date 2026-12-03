@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chitkin",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Regado (granos)",
+  "definitionDialect": "",
+  "additional_text": "Adj VT Chit",
+  "examples": [
+    {
+      "example_maya": "Chitkin ixiʼm at tu txʼavaʼ",
+      "example_spa": "En el suelo hay mucho maíz regado",
+      "dialect": null
+    }
+  ],
+  "uuid": "6d043b10-d530-4466-9602-a7dbb741abc8"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vatzikʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sueño (de soñar)",
+  "definitionDialect": "",
+  "additional_text": "SInv Avatzikʼ, vatzikʼaj",
+  "examples": [
+    {
+      "example_maya": "Aʼn chit in nunvateʼ as vatzikʼ nunbʼan cha veʼteʼ",
+      "example_spa": "Cuando me acabo de dormir empiezo a soñar",
+      "dialect": null
+    }
+  ],
+  "uuid": "94a5ea5e-cefe-4ac9-bdc4-afa907bf9715"
+}

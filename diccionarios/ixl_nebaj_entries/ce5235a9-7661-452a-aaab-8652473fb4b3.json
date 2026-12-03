@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ariina",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Harina",
+  "definitionDialect": "",
+  "additional_text": "SInv Avariina Harina",
+  "examples": [
+    {
+      "example_maya": "Kat iloqʼ ixoj Xhiv kaʼvaʼl liivra ariina",
+      "example_spa": "Juana compró dos libras de harina",
+      "dialect": null
+    }
+  ],
+  "uuid": "ce5235a9-7661-452a-aaab-8652473fb4b3"
+}

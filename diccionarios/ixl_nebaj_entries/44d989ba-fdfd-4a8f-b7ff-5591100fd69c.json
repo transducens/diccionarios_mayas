@@ -1,0 +1,19 @@
+{
+  "entryWord": "Cheqʼubʼeʼm",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Raspadura",
+  "definitionDialect": "spa",
+  "additional_text": "SInv Acheqʼubʼeʼm, cheqʼubʼeʼmaj Var Cheqʼubʼal vt Cheqʼu",
+  "examples": [
+    {
+      "example_maya": "Nim chit u cheqʼubʼeʼm tiʼ unqʼabʼ",
+      "example_spa": "La raspadura de mi mano está muy grande",
+      "dialect": null
+    }
+  ],
+  "uuid": "44d989ba-fdfd-4a8f-b7ff-5591100fd69c"
+}

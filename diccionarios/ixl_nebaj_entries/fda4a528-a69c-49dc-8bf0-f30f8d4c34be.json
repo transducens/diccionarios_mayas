@@ -1,0 +1,19 @@
+{
+  "entryWord": "Avoono",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Abono, fertilizante",
+  "definitionDialect": "",
+  "additional_text": "SInv Avavoon Avoono Abono",
+  "examples": [
+    {
+      "example_maya": "Kat unloqʼ oxvaʼl kintaal avoono",
+      "example_spa": "Yo compré tres quintales de abono",
+      "dialect": null
+    }
+  ],
+  "uuid": "fda4a528-a69c-49dc-8bf0-f30f8d4c34be"
+}

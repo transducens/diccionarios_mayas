@@ -1,0 +1,19 @@
+{
+  "entryWord": "Roman",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Romana, instrumento para medir peso",
+  "definitionDialect": "",
+  "additional_text": "SInv Aroman, romanaj Var Romaan Romana",
+  "examples": [
+    {
+      "example_maya": "Kat iloqʼ ak unpap maʼl iroman",
+      "example_spa": "Mi tío compró una romana",
+      "dialect": null
+    }
+  ],
+  "uuid": "e9481706-6ed7-49c9-bdc2-4c7675f75ac5"
+}

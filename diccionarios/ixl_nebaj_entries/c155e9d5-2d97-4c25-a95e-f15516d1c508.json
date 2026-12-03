@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kux",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Muslo",
+  "definitionDialect": "",
+  "additional_text": "SInv Akux, kuxaj s Kux",
+  "examples": [
+    {
+      "example_maya": "Vaʼl ichʼoʼn unkux taʼn koolichil",
+      "example_spa": "A mí me duele el muslo por el cansancio",
+      "dialect": null
+    }
+  ],
+  "uuid": "c155e9d5-2d97-4c25-a95e-f15516d1c508"
+}

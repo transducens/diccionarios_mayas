@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tʼekoʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Somatar, golpear la planta del pie en el suelo Tocar puerta",
+  "definitionDialect": "",
+  "additional_text": "VT Atʼeka, tʼekon VT Tʼek",
+  "examples": [
+    {
+      "example_maya": "Nitʼek u xaak toj tu txʼavaʼ",
+      "example_spa": "El niño se golpea la planta del pie en el suelo",
+      "dialect": null
+    }
+  ],
+  "uuid": "6d5f625e-7995-4b64-8ccd-98b589df9039"
+}

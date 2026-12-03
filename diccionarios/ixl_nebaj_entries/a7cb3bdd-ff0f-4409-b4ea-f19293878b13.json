@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼen",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Para allá, hacia allá Es direccional que siguen los verbos transitivos y palabras de otras clases",
+  "definitionDialect": "",
+  "additional_text": "Dir",
+  "examples": [
+    {
+      "example_maya": "Kat teqʼo bʼen naj u xhiila",
+      "example_spa": "El se llevó la silla para allá",
+      "dialect": null
+    }
+  ],
+  "uuid": "a7cb3bdd-ff0f-4409-b4ea-f19293878b13"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chon",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Raíz principal",
+  "definitionDialect": "",
+  "additional_text": "SInv Ichon S Chon",
+  "examples": [
+    {
+      "example_maya": "Aʼ kat itzokʼkat naj Lixh u tzʼeʼ xeʼ ichon",
+      "example_spa": "Andrés cortó el árbol desde la raíz principal",
+      "dialect": null
+    }
+  ],
+  "uuid": "18dfac8f-7479-412d-a400-8113e7ee5ffd"
+}

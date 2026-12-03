@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kukuy",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Luciérnaga, cocuyo",
+  "definitionDialect": "",
+  "additional_text": "SInv Akukuy, kukuyaj Kukuy",
+  "examples": [
+    {
+      "example_maya": "Taama chit naj xaak itxiyat unqʼa kukuy",
+      "example_spa": "Al niño le gusta agarrar las luciérnagas",
+      "dialect": null
+    }
+  ],
+  "uuid": "13fd6db4-3d0d-4ca6-b93c-e945933f1a24"
+}

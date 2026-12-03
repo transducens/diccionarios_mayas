@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aarma",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Arma de fuego, carabina",
+  "definitionDialect": "",
+  "additional_text": "SInv Avaarma Arma",
+  "examples": [
+    {
+      "example_maya": "Eqʼomal taarma chajnaj staʼn",
+      "example_spa": "Ellos llevaban armas",
+      "dialect": null
+    }
+  ],
+  "uuid": "d3e410b2-5285-4105-9ee5-09b09da718d3"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chee",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Venado",
+  "definitionDialect": "",
+  "additional_text": "sInv Achee, cheaj s Chee",
+  "examples": [
+    {
+      "example_maya": "Kat itxiy naj Luʼ maʼl u chee tu txʼakabʼeʼn",
+      "example_spa": "Pedro agarró un venado en la montaña",
+      "dialect": null
+    }
+  ],
+  "uuid": "b1bde09a-eeac-4236-ada3-18a29123b298"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Asoj",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Si",
+  "definitionDialect": "",
+  "additional_text": "Conj",
+  "examples": [
+    {
+      "example_maya": "Asoj nasaʼ, kʼayin skukʼatz",
+      "example_spa": "Si quieres, vende con nosotros",
+      "dialect": null
+    }
+  ],
+  "uuid": "0b454b86-0d94-4a46-95a1-2bba74c233cf"
+}

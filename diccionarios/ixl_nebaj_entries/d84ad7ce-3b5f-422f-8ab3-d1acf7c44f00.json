@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xonlebʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Asiento",
+  "definitionDialect": "",
+  "additional_text": "SInv Axonlebʼal, xonlebʼalaj",
+  "examples": [
+    {
+      "example_maya": "Ma at xonlebʼal tu kamioneeta",
+      "example_spa": "Sí hay asiento en la camioneta",
+      "dialect": null
+    }
+  ],
+  "uuid": "d84ad7ce-3b5f-422f-8ab3-d1acf7c44f00"
+}

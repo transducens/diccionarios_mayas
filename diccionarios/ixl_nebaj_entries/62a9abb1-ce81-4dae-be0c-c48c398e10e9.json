@@ -1,0 +1,19 @@
+{
+  "entryWord": "Nachbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Prueba (pedazo de fruta), presentimiento, recordatorio",
+  "definitionDialect": "",
+  "additional_text": "SInv Anachbʼal, nachbʼalaj VT Nach",
+  "examples": [
+    {
+      "example_maya": "Taqʼ ixoj Taa Kunachbʼal tiʼ u oo",
+      "example_spa": "Marta nos dio un pedazo de aguacate como prueba",
+      "dialect": null
+    }
+  ],
+  "uuid": "62a9abb1-ce81-4dae-be0c-c48c398e10e9"
+}

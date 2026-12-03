@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qaatax",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Un buen rato",
+  "definitionDialect": "",
+  "additional_text": "AdvT",
+  "examples": [
+    {
+      "example_maya": "Qaatax nik abʼeneʼ tul bʼex paloj naj",
+      "example_spa": "Usted ya tenía rato de haberse ido cuando él pasó",
+      "dialect": null
+    }
+  ],
+  "uuid": "5f2fb62a-8776-4ff6-ad34-a3ad095fed3c"
+}

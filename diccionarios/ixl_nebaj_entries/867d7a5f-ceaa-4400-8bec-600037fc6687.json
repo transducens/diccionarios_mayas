@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacia acá Es una partícula direccional que sigue a verbos transitivos e intransitivos y a palabras de otras clases",
+  "definitionDialect": "spa",
+  "additional_text": "Part",
+  "examples": [
+    {
+      "example_maya": "Tu tzan maʼx xhemaana bʼexʼin tu tenam",
+      "example_spa": "Hace una semana fui al pueblo",
+      "dialect": null
+    }
+  ],
+  "uuid": "867d7a5f-ceaa-4400-8bec-600037fc6687"
+}

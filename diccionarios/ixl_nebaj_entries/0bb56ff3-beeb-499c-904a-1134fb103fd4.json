@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼujlichil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Desmayarse, debilitarse, agotarse",
+  "definitionDialect": "",
+  "additional_text": "VI Bʼujli Bʼujl VT Bʼuj",
+  "examples": [
+    {
+      "example_maya": "Kat bʼujlu naj Xhaʼp tul jeʼ naj vatz vitz",
+      "example_spa": "Sebastián se agotó al subir al cerro",
+      "dialect": null
+    }
+  ],
+  "uuid": "0bb56ff3-beeb-499c-904a-1134fb103fd4"
+}

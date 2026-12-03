@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ivatz chin",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Costra, (grano, llaga)",
+  "definitionDialect": "",
+  "additional_text": "Sds S Vatz S Chin",
+  "examples": [
+    {
+      "example_maya": "Kat lasqʼiy ivatz u chin tiʼ unqʼabʼ",
+      "example_spa": "Ya se me despegó la costra del grano",
+      "dialect": null
+    }
+  ],
+  "uuid": "63e2354d-bfff-4fb5-8d2b-a70d52255c7b"
+}

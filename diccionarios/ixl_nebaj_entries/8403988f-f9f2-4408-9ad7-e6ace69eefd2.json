@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aqʼbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Nombre de uno de los veinte días del calendario sagrado",
+  "definitionDialect": "",
+  "additional_text": "",
+  "examples": [
+    {
+      "example_maya": "Oxvaʼl aqʼbʼal cheel",
+      "example_spa": "Hoy es el día Oxvaʼl Aqʼbʼal",
+      "dialect": null
+    }
+  ],
+  "uuid": "8403988f-f9f2-4408-9ad7-e6ace69eefd2"
+}

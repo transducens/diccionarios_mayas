@@ -1,0 +1,24 @@
+{
+  "entryWord": "Uvaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Esto",
+  "definitionDialect": "",
+  "additional_text": "Dem",
+  "examples": [
+    {
+      "example_maya": "Uvaʼ laʼ kʼayicha svej chii",
+      "example_spa": "Quiero que me vendas este",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kat iloqʼ ixoj Sin kaʼl uvaʼ tu kʼayibʼal",
+      "example_spa": "Jacinta compró unas cosas en el mercado",
+      "dialect": null
+    }
+  ],
+  "uuid": "5fb3d647-8789-4bd9-bfa9-e8632460cf0e"
+}

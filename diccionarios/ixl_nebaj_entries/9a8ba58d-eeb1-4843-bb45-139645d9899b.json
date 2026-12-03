@@ -1,0 +1,24 @@
+{
+  "entryWord": "Tzʼin",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Yuca",
+  "definitionDialect": "",
+  "additional_text": "SInv Atzʼin, tzʼinaj",
+  "examples": [
+    {
+      "example_maya": "At tzʼin siinxeʼ tu tzʼalavitz",
+      "example_spa": "Tengo yuca en tierra caliente",
+      "dialect": null
+    },
+    {
+      "example_maya": "Maas vukʼu u tzʼineʼ xoʼl taʼl",
+      "example_spa": "Es bien rica la yuca para la comida",
+      "dialect": null
+    }
+  ],
+  "uuid": "9a8ba58d-eeb1-4843-bb45-139645d9899b"
+}

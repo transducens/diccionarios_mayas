@@ -1,0 +1,19 @@
+{
+  "entryWord": "Atzʼam tzeʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tipo de planta leñosa",
+  "definitionDialect": "",
+  "additional_text": "Scl Avatzʼam tzeʼ s Atzʼam s Tzeʼ",
+  "examples": [
+    {
+      "example_maya": "Aʼ chit atzʼam tzeʼ at tu untxʼavaʼ",
+      "example_spa": "En mi terreno hay mucho de este tipo de planta",
+      "dialect": null
+    }
+  ],
+  "uuid": "b7010373-b8e7-4cd9-97e7-78fc8343a595"
+}

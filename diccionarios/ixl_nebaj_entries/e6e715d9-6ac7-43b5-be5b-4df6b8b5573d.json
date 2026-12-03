@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vujubʼixtzan",
+  "entryWordDialect": null,
+  "altEntryWord": "Vujubʼite",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hace ocho días",
+  "definitionDialect": "",
+  "additional_text": "AdvT Var Vujubʼite",
+  "examples": [
+    {
+      "example_maya": "Vujubʼixtzan qʼii cheel",
+      "example_spa": "Hace 8 días ahora",
+      "dialect": null
+    }
+  ],
+  "uuid": "e6e715d9-6ac7-43b5-be5b-4df6b8b5573d"
+}

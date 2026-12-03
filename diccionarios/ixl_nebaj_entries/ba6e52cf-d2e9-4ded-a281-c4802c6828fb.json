@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tapaʼl",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Nance",
+  "definitionDialect": "",
+  "additional_text": "SInv Atapaʼl, tapaʼlaj S Tapaʼl",
+  "examples": [
+    {
+      "example_maya": "Tapaʼl ni techbʼu unqʼa talintxaʼ",
+      "example_spa": "Los niños están comiendo nance",
+      "dialect": null
+    }
+  ],
+  "uuid": "ba6e52cf-d2e9-4ded-a281-c4802c6828fb"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mochʼkin",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Arrugado, da, ropa",
+  "definitionDialect": "",
+  "additional_text": "SAdj P Muchʼ",
+  "examples": [
+    {
+      "example_maya": "Il u mochʼkin kamiʼxh chʼuyleʼl tiʼ laavuxh",
+      "example_spa": "La camisa arrugada está colgada en el clavo",
+      "dialect": null
+    }
+  ],
+  "uuid": "1f88679d-85f5-4695-a5a4-b8f87ab06e47"
+}

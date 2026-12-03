@@ -1,0 +1,19 @@
+{
+  "entryWord": "Sanabʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Arena de río",
+  "definitionDialect": "",
+  "additional_text": "SInv Asanabʼ, sanabʼaj s Sanabʼ",
+  "examples": [
+    {
+      "example_maya": "Maas nitxakon sanabʼ aʼ tetz kabʼal",
+      "example_spa": "La arena de río se utiliza para hacer casas",
+      "dialect": null
+    }
+  ],
+  "uuid": "4df278c7-65a2-4dc0-9eae-ed354b62980e"
+}

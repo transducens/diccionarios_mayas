@@ -1,0 +1,19 @@
+{
+  "entryWord": "Saachom",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mosqueadora, tipo de pájaro Juguetón",
+  "definitionDialect": "",
+  "additional_text": "SAgen Asaachom, saachomaj vi Saach",
+  "examples": [
+    {
+      "example_maya": "Kat unjubʼa maʼl tal saachom taʼn uula",
+      "example_spa": "Yo le tiré con honda a la mosqueadora",
+      "dialect": null
+    }
+  ],
+  "uuid": "caf27ba6-9558-4317-9a35-60659965ce8b"
+}

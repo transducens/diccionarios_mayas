@@ -1,0 +1,24 @@
+{
+  "entryWord": "Xhooqʼichil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Caerse",
+  "definitionDialect": "",
+  "additional_text": "vI Xhooqʼi sinón Xhalkʼichil",
+  "examples": [
+    {
+      "example_maya": "Xhooqʼichil kat ibʼan ak untxutx tu bʼey",
+      "example_spa": "Mi mamá se cayó en el camino",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kat xhooqʼiy ixachmil u pach",
+      "example_spa": "Se cayeron los horcones del rancho",
+      "dialect": null
+    }
+  ],
+  "uuid": "c3c9954c-0488-4b1b-9194-7bac93b1715c"
+}

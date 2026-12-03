@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kanteela",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Candela",
+  "definitionDialect": "",
+  "additional_text": "SInv Akanteela, kanteelaaj Kantecla Candela",
+  "examples": [
+    {
+      "example_maya": "Kat txʼaj miy u kanteela",
+      "example_spa": "Se quebró la candela",
+      "dialect": null
+    }
+  ],
+  "uuid": "76e0806a-6c89-4c3a-8966-5099cbb9e491"
+}

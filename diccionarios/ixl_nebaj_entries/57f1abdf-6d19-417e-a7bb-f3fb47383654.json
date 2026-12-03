@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txʼitxʼonchil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Zumbar avispa o mosca",
+  "definitionDialect": "",
+  "additional_text": "vi Txʼitxʼoni",
+  "examples": [
+    {
+      "example_maya": "Aat kat techbʼu unqʼa txitxbʼileʼ veneeno as kat xeʼt txoo txʼitxʼoni",
+      "example_spa": "Cuando las moscas comen veneno entonces empiezan a hacer ruido",
+      "dialect": null
+    }
+  ],
+  "uuid": "57f1abdf-6d19-417e-a7bb-f3fb47383654"
+}

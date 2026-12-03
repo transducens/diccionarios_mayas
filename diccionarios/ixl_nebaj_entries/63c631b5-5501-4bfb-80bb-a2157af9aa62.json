@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lejkin",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ancho: tablas, platos, personas",
+  "definitionDialect": "",
+  "additional_text": "Adj Lejkinaj P Lej",
+  "examples": [
+    {
+      "example_maya": "Qʼaʼleʼl u lejkin aqʼen vatz kabʼal",
+      "example_spa": "La tabla ancha está en la pared",
+      "dialect": null
+    }
+  ],
+  "uuid": "63c631b5-5501-4bfb-80bb-a2157af9aa62"
+}

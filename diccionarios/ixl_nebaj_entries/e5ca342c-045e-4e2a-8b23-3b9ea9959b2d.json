@@ -1,0 +1,19 @@
+{
+  "entryWord": "Sutiibʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tirarse, bracear, dar vueltas",
+  "definitionDialect": "",
+  "additional_text": "VRefl VT Suti",
+  "examples": [
+    {
+      "example_maya": "Vaʼl chit isutit tibʼ unqʼa talaj ixoj",
+      "example_spa": "Los muchachos bracean mucho",
+      "dialect": null
+    }
+  ],
+  "uuid": "e5ca342c-045e-4e2a-8b23-3b9ea9959b2d"
+}

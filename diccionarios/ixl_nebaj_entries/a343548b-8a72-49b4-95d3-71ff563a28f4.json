@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼaariʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Varear, medir con vara",
+  "definitionDialect": "",
+  "additional_text": "VT Abʼaari Bʼaarin PP Bʼaarimal Medido por vara Var Bʼaaraiʼm VT Bʼaari",
+  "examples": [
+    {
+      "example_maya": "Nibʼaari aakʼaʼy ijvil",
+      "example_spa": "El vendedor mide por vara el lazo",
+      "dialect": null
+    }
+  ],
+  "uuid": "a343548b-8a72-49b4-95d3-71ff563a28f4"
+}

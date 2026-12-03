@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txʼitonchil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cantar chompipe",
+  "definitionDialect": "",
+  "additional_text": "vi Txʼitoni",
+  "examples": [
+    {
+      "example_maya": "Txʼitonchil nibʼan yiʼj tu koobʼal",
+      "example_spa": "Está gritando el chompipe en el monte",
+      "dialect": null
+    }
+  ],
+  "uuid": "2c4e0697-44b3-4ce4-bcae-e3eb32ae4c45"
+}

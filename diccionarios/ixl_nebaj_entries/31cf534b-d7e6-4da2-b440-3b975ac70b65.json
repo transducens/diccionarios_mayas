@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txʼojoʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pedir fiado",
+  "definitionDialect": "",
+  "additional_text": "VT Atxʼoja SAg Txʼojol, txʼojonaal Persona que pide fiado VI Txʼojonchil Pedir fiado",
+  "examples": [
+    {
+      "example_maya": "Txʼojoʼm kat bʼex unbʼana tu tyeenta",
+      "example_spa": "A pedir fiado fui a la tienda",
+      "dialect": null
+    }
+  ],
+  "uuid": "31cf534b-d7e6-4da2-b440-3b975ac70b65"
+}

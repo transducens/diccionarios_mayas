@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ex",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ustedes",
+  "definitionDialect": "",
+  "additional_text": "PrónPers Prón Ex",
+  "examples": [
+    {
+      "example_maya": "¿Mo kat lakpiy ex?",
+      "example_spa": "¿Ya despertaron ustedes?",
+      "dialect": null
+    }
+  ],
+  "uuid": "c1370b93-eb2e-475f-9107-a8c347844e2a"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "Sotzsaʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tachar, gastar, borrar, acabar",
+  "definitionDialect": "",
+  "additional_text": "VT Asotzsa, sotzsan Sotzsa vi Sotz",
+  "examples": [
+    {
+      "example_maya": "Kat unsotzsa unpuaj tu nimla qʼii",
+      "example_spa": "Gasté mi dinero en la fiesta",
+      "dialect": null
+    },
+    {
+      "example_maya": "Oʼlaval ketzaal isotzsa kan ak unbʼaal tu kaʼvaʼl loqʼoʼm",
+      "example_spa": "Mi papá gastó veinticinco quetzales en dos compras",
+      "dialect": null
+    }
+  ],
+  "uuid": "c92cc23a-ab49-467d-930c-09a94356c42e"
+}

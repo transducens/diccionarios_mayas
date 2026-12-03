@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼilmichil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Astillar",
+  "definitionDialect": "",
+  "additional_text": "VI Tzʼilmi",
+  "examples": [
+    {
+      "example_maya": "Tzʼilmichil bʼantaʼn u patzoʼm taʼn qʼii",
+      "example_spa": "La viga está astillada por el sol",
+      "dialect": null
+    }
+  ],
+  "uuid": "de7b53c7-7f95-40e8-a67a-82d47a8b8298"
+}

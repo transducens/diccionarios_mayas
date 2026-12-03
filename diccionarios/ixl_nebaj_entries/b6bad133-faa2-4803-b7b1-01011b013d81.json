@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yatzʼbʼal txokop",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rastro",
+  "definitionDialect": "",
+  "additional_text": "SCL",
+  "examples": [
+    {
+      "example_maya": "Aʼ chit mamaʼla quʼseʼ ni kuʼ tu yatzʼbʼal txokop",
+      "example_spa": "En el rastro cómo abundan los zopilotes",
+      "dialect": null
+    }
+  ],
+  "uuid": "b6bad133-faa2-4803-b7b1-01011b013d81"
+}

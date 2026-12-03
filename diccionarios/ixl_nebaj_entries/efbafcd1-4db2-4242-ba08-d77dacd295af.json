@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼaapiʼlanchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Andar descalzo",
+  "definitionDialect": "",
+  "additional_text": "vi Tzʼaapiʼlani",
+  "examples": [
+    {
+      "example_maya": "At chajlabʼ taamaa kuxh tzʼaapiʼlanchil",
+      "example_spa": "Hay personas que quieren andar descalzas",
+      "dialect": null
+    }
+  ],
+  "uuid": "efbafcd1-4db2-4242-ba08-d77dacd295af"
+}

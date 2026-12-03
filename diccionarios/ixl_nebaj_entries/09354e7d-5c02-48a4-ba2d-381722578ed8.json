@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ixiʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Maíz",
+  "definitionDialect": "",
+  "additional_text": "SInv Avixiʼm, ixiʼmaj s Ixiʼm",
+  "examples": [
+    {
+      "example_maya": "Nikʼayi ak unpap ixiʼm",
+      "example_spa": "Mi tío vende maíz",
+      "dialect": null
+    }
+  ],
+  "uuid": "09354e7d-5c02-48a4-ba2d-381722578ed8"
+}

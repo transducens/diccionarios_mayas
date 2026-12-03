@@ -1,0 +1,19 @@
+{
+  "entryWord": "Akʼeʼl",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "maíz nuevo, maíz recién secado",
+  "definitionDialect": "",
+  "additional_text": "SInv Avakʼeʼl, akʼeʼlaj Adj Akʼ",
+  "examples": [
+    {
+      "example_maya": "Nikʼayi ixoj Roʼs akʼeʼl tu kʼayibʼal",
+      "example_spa": "Rosa vende maíz nuevo en el mercado",
+      "dialect": null
+    }
+  ],
+  "uuid": "e2933592-7a2b-4045-944b-12a49dad6268"
+}

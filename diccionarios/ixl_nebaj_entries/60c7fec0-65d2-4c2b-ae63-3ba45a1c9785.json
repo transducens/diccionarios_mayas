@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaapaj",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cuarto",
+  "definitionDialect": "",
+  "additional_text": "NúmOrd Var Kaj, kajpu",
+  "examples": [
+    {
+      "example_maya": "Kaapaj vojeʼ uvaaʼ",
+      "example_spa": "Vengo por cuarta vez",
+      "dialect": null
+    }
+  ],
+  "uuid": "60c7fec0-65d2-4c2b-ae63-3ba45a1c9785"
+}

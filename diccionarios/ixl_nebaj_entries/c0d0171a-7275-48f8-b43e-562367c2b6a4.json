@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txakay",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Viudo, viuda; persona divorciada",
+  "definitionDialect": "",
+  "additional_text": "sInv Atxakay",
+  "examples": [
+    {
+      "example_maya": "Kat kaay veʼt vas tal ixoj txakay",
+      "example_spa": "Se quedó viuda la mujercita",
+      "dialect": null
+    }
+  ],
+  "uuid": "c0d0171a-7275-48f8-b43e-562367c2b6a4"
+}

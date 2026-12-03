@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xheluʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Abrir para ver si tiene algo malo: elote, ojo, raspar la piel",
+  "definitionDialect": "",
+  "additional_text": "VT Axhelu, xhelun PP Xhelumal Elote destapado por una parte; raspada la piel",
+  "examples": [
+    {
+      "example_maya": "Kam itxaʼk vas jaleʼ kat axhelu?",
+      "example_spa": "Porqué revisaste ese elote?",
+      "dialect": null
+    }
+  ],
+  "uuid": "7a163973-69e6-4035-b901-19566242164f"
+}

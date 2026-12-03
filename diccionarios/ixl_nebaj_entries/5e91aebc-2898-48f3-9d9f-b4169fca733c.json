@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ixmaʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Contar dinero, número",
+  "definitionDialect": "",
+  "additional_text": "VT Avixma ixman Sinón Achoʼm VT Ixma",
+  "examples": [
+    {
+      "example_maya": "Kat tixma naj Xhas ipuaj as tzʼajelik kuxhuʼ",
+      "example_spa": "Jacinto contó su dinero y estaba cabal",
+      "dialect": null
+    }
+  ],
+  "uuid": "5e91aebc-2898-48f3-9d9f-b4169fca733c"
+}

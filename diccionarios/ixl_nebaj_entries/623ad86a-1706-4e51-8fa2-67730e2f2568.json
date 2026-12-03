@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xhaal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Baltazar",
+  "definitionDialect": "",
+  "additional_text": "Nom",
+  "examples": [
+    {
+      "example_maya": "Xhaal itzumel ixoj Sil",
+      "example_spa": "Baltazar se llama el esposo de Cecilia",
+      "dialect": null
+    }
+  ],
+  "uuid": "623ad86a-1706-4e51-8fa2-67730e2f2568"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Amtichil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Descomponerse (cosa líquida)",
+  "definitionDialect": "",
+  "additional_text": "vi Amti Sinón Txʼamtichil vi Amt",
+  "examples": [
+    {
+      "example_maya": "Kat amtiy u aʼ ve at tu lemeeta",
+      "example_spa": "El agua que está en la botella ya se descompuso",
+      "dialect": null
+    }
+  ],
+  "uuid": "070a1bbe-fe5d-4d27-ab05-bf1142ed67cc"
+}

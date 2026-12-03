@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vokaal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Vocal (oficial de organización)",
+  "definitionDialect": "",
+  "additional_text": "SInv Avokaal",
+  "examples": [
+    {
+      "example_maya": "In vokaal xoʼl komite tu iskueela",
+      "example_spa": "Yo soy vocal del comité de la escuela",
+      "dialect": null
+    }
+  ],
+  "uuid": "86e1a920-5fd7-4f30-bf63-6b23dd929b27"
+}

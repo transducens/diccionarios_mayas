@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xalam",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tallo, espiga de milpa, retoño, hijo (a)",
+  "definitionDialect": "",
+  "additional_text": "SAS Xalamil, xalmil",
+  "examples": [
+    {
+      "example_maya": "At veʼt ixalmil vas xuʼm veʼ vava",
+      "example_spa": "La flor que yo sembré ya tiene su retoño",
+      "dialect": null
+    }
+  ],
+  "uuid": "07c9d81c-7230-4dd4-8010-9bc734713941"
+}

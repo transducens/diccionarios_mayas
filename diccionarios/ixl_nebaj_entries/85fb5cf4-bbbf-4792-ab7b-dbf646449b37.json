@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vroocha",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Brocha (para barbería)",
+  "definitionDialect": "",
+  "additional_text": "SInv Avroocha, vroochaaj",
+  "examples": [
+    {
+      "example_maya": "Tuk unbʼan maj unvroocha tetz xeʼviʼ",
+      "example_spa": "Voy a hacer una mi brocha para barbería",
+      "dialect": null
+    }
+  ],
+  "uuid": "85fb5cf4-bbbf-4792-ab7b-dbf646449b37"
+}

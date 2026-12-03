@@ -1,0 +1,19 @@
+{
+  "entryWord": "Titzʼkin",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Lleno (a)",
+  "definitionDialect": "",
+  "additional_text": "Adj P Titzʼ",
+  "examples": [
+    {
+      "example_maya": "Aʼ chit bʼooj titzʼkineʼ ok chʼichʼeʼ",
+      "example_spa": "El carro está muy lleno de gente",
+      "dialect": null
+    }
+  ],
+  "uuid": "a2ed9ec3-ea1e-40ff-a0fc-a62882bddf0b"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Teleepun",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Teléfono",
+  "definitionDialect": "",
+  "additional_text": "SInv Teléfono",
+  "examples": [
+    {
+      "example_maya": "Eʼt yolon bʼen in tu teleepun te ak unbʼaal",
+      "example_spa": "Ayer le hablé a mi papá por teléfono",
+      "dialect": null
+    }
+  ],
+  "uuid": "41582ff1-d655-4a3b-9b57-09dfd4855c40"
+}

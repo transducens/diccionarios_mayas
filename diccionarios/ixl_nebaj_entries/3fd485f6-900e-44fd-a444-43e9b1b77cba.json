@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chetmichil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Deshacerse (lazo, ropa) Desatarse",
+  "definitionDialect": "spa",
+  "additional_text": "vi Chetmi Chetm P Chet",
+  "examples": [
+    {
+      "example_maya": "Kat chetmiy veʼt vas qʼaʼl kamiʼxh",
+      "example_spa": "Ya se deshizo la camisa vieja",
+      "dialect": null
+    }
+  ],
+  "uuid": "3fd485f6-900e-44fd-a444-43e9b1b77cba"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vekʼoʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pegar con palo, tocar",
+  "definitionDialect": "",
+  "additional_text": "VT Avekʼa, vekʼon EN Vekʼul Un reglazo, un golpe",
+  "examples": [
+    {
+      "example_maya": "Kat ivekʼ naj Xhun naj Laʼs",
+      "example_spa": "Juan le pegó a Francisco",
+      "dialect": null
+    }
+  ],
+  "uuid": "9f8fd9f7-3524-49af-81d5-e956377981e8"
+}

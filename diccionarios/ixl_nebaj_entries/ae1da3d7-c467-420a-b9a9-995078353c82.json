@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qaskin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Grande",
+  "definitionDialect": "",
+  "additional_text": "Adj P Qas",
+  "examples": [
+    {
+      "example_maya": "Aʼ chit qaskin akʼatxeʼ u uetzaʼ",
+      "example_spa": "Qué gallina tan grande la mía",
+      "dialect": null
+    }
+  ],
+  "uuid": "ae1da3d7-c467-420a-b9a9-995078353c82"
+}

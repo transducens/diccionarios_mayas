@@ -1,0 +1,24 @@
+{
+  "entryWord": "Rancheʼl",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Persona o palo largo tendido en el suelo",
+  "definitionDialect": "",
+  "additional_text": "P",
+  "examples": [
+    {
+      "example_maya": "Rancheʼl kuxh u tzeʼ vatz qʼanal",
+      "example_spa": "El palo largo está en el patio",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ranchʼel kuxh u tzeʼ viʼ aʼ",
+      "example_spa": "Ese palo está sólo tirado sobre el río",
+      "dialect": null
+    }
+  ],
+  "uuid": "138cd27b-a8a2-49da-b19d-c4bd8ae914fc"
+}

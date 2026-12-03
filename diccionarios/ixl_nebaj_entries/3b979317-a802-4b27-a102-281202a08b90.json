@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼitqʼichil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Astillarse un objeto",
+  "definitionDialect": "",
+  "additional_text": "VI Tzʼitqʼi Var Tzʼitmichil",
+  "examples": [
+    {
+      "example_maya": "Tzʼitqʼichil bʼataʼ kat ibʼan",
+      "example_spa": "Entonces se astilló la olla",
+      "dialect": null
+    }
+  ],
+  "uuid": "3b979317-a802-4b27-a102-281202a08b90"
+}

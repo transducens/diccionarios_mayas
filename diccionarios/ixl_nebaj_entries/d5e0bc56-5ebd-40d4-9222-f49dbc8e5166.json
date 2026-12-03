@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzuy",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ratón Bolsillo",
+  "definitionDialect": "spa",
+  "additional_text": "SInv Atzuy, tzuyaj",
+  "examples": [
+    {
+      "example_maya": "Maas chit tzuy viʼ unkabʼal",
+      "example_spa": "Hay mucho ratón en el tapanco de mi casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "d5e0bc56-5ebd-40d4-9222-f49dbc8e5166"
+}

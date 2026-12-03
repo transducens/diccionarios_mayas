@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vaqʼel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Grande (fruto)",
+  "definitionDialect": "spa",
+  "additional_text": "Adj",
+  "examples": [
+    {
+      "example_maya": "Vaqʼel chit veʼt chaaxh oo viʼtzeʼ",
+      "example_spa": "Ya están muy grandes los aguacates sobre el árbol",
+      "dialect": null
+    }
+  ],
+  "uuid": "6c29a851-f09b-4e4c-a8b2-59f28f984457"
+}

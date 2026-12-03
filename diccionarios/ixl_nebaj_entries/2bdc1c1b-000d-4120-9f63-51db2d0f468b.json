@@ -1,0 +1,19 @@
+{
+  "entryWord": "Sakʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Saltamontes, langosta",
+  "definitionDialect": "",
+  "additional_text": "SInv Asakʼ, sakʼaj s Sakʼ",
+  "examples": [
+    {
+      "example_maya": "Kat itxiy u xaak maʼl sakʼ xoʼl koʼm",
+      "example_spa": "El niño agarró un saltamontes entre la milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "2bdc1c1b-000d-4120-9f63-51db2d0f468b"
+}

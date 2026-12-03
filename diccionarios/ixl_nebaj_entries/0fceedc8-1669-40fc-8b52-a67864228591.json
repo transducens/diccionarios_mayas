@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chik",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Corte, falda",
+  "definitionDialect": "",
+  "additional_text": "SInv Achik Chikaj s Chik",
+  "examples": [
+    {
+      "example_maya": "Kat iloqʼ naj Luʼ kaʼvaʼl ichik u tixqel",
+      "example_spa": "Pedro compró dos cortes para su esposa",
+      "dialect": null
+    }
+  ],
+  "uuid": "0fceedc8-1669-40fc-8b52-a67864228591"
+}

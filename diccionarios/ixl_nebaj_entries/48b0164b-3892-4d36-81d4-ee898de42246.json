@@ -1,0 +1,19 @@
+{
+  "entryWord": "Oorimal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Por horas",
+  "definitionDialect": "",
+  "additional_text": "AdvT Oora (del español)",
+  "examples": [
+    {
+      "example_maya": "Oorimal kuxh ni vaqʼonmukat",
+      "example_spa": "Yo trabajo por horas",
+      "dialect": null
+    }
+  ],
+  "uuid": "48b0164b-3892-4d36-81d4-ee898de42246"
+}

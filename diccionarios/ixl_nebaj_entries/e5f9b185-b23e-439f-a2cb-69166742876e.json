@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼanol txʼiʼlaʼmil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Uno que hace daño, hechicero",
+  "definitionDialect": "",
+  "additional_text": "SCI Bʼanol onkonil s Bʼan s Txʼiʼlaʼmil",
+  "examples": [
+    {
+      "example_maya": "Yeʼl bʼanol txʼiʼlaʼmil at tu untenam",
+      "example_spa": "En mi pueblo no hay hechiceros",
+      "dialect": null
+    }
+  ],
+  "uuid": "e5f9b185-b23e-439f-a2cb-69166742876e"
+}

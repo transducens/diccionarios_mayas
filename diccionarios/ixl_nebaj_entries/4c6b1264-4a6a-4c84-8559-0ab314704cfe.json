@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzuʼiʼm",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Abundar carne apestosa",
+  "definitionDialect": "spa",
+  "additional_text": "VT Atzuʼi, tzuʼin",
+  "examples": [
+    {
+      "example_maya": "Vʼal kuxh itzuʼin chibʼ tu tenam",
+      "example_spa": "En el pueblo cómo abunda la carne apestosa",
+      "dialect": null
+    }
+  ],
+  "uuid": "4c6b1264-4a6a-4c84-8559-0ab314704cfe"
+}

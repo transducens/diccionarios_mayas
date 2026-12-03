@@ -1,0 +1,19 @@
+{
+  "entryWord": "Maysaʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Desgastar",
+  "definitionDialect": "",
+  "additional_text": "VT Amaysa, maysan Sinón Jujiʼm Maysa VI May",
+  "examples": [
+    {
+      "example_maya": "Kat imaysa naj Meʼk ixaj ibʼoobʼal taʼn maʼl u kʼubʼ",
+      "example_spa": "Miguel desgastó el ala de su sombrero con una piedra",
+      "dialect": null
+    }
+  ],
+  "uuid": "9410e03c-a59d-428e-8ad1-abee8e020fc3"
+}

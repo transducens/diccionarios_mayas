@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xetzʼkʼuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Arrimar, mover",
+  "definitionDialect": "",
+  "additional_text": "VT Axetzʼkʼu, xetzʼkʼun Var Jetzʼkʼuʼm",
+  "examples": [
+    {
+      "example_maya": "In kat xetzʼkʼun kʼubʼ tu bʼey",
+      "example_spa": "Yo arrimé la piedra en el camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "2d64fc1e-8c80-49f7-b80e-38f661075f68"
+}

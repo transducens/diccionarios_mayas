@@ -1,0 +1,19 @@
+{
+  "entryWord": "Siiniko",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Síndico",
+  "definitionDialect": "",
+  "additional_text": "SInv Asiiniko Síndico",
+  "examples": [
+    {
+      "example_maya": "Eʼttzan el u siiniko tu ikomisyoon",
+      "example_spa": "Desde ayer salió el síndico a comisión",
+      "dialect": null
+    }
+  ],
+  "uuid": "8703b484-4667-4d11-b604-043d85a9d6fc"
+}

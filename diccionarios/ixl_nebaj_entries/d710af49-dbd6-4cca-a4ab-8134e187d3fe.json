@@ -1,0 +1,24 @@
+{
+  "entryWord": "Yatzʼoʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Matar, asesinar",
+  "definitionDialect": "",
+  "additional_text": "VT Ayatzʼa, yatzʼon PP Yatzʼel Matado Var Yetzʼoʼm",
+  "examples": [
+    {
+      "example_maya": "Kat iyatzʼ chajnaj maʼl u peleʼxh, as kat ichiʼ chajnaj",
+      "example_spa": "Mataron un gallo y se lo comieron",
+      "dialect": null
+    },
+    {
+      "example_maya": "In yatzʼon u vaakaxh",
+      "example_spa": "Yo maté a la vaca",
+      "dialect": null
+    }
+  ],
+  "uuid": "d710af49-dbd6-4cca-a4ab-8134e187d3fe"
+}

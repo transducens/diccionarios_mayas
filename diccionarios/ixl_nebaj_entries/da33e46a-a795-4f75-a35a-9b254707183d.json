@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aqʼoljeʼ kabʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Constructor de casas, levantador de casas",
+  "definitionDialect": "",
+  "additional_text": "sd Aqʼol S Jeʼ PartDir s Kabʼal",
+  "examples": [
+    {
+      "example_maya": "Ul unqʼa aqʼol jeʼ kabʼal eʼte",
+      "example_spa": "Ayer vinieron los constructores",
+      "dialect": null
+    }
+  ],
+  "uuid": "da33e46a-a795-4f75-a35a-9b254707183d"
+}

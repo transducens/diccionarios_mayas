@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txakpinaj uul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Descompustura del estómago",
+  "definitionDialect": "",
+  "additional_text": "SCL",
+  "examples": [
+    {
+      "example_maya": "Maas kuxh ichʼoʼn vuul, kamal txakpinaj uul bʼan vaʼn",
+      "example_spa": "Tengo mucho dolor del estomago, tal vez tengo descompostura",
+      "dialect": null
+    }
+  ],
+  "uuid": "2a6e19f7-c0c7-4d2c-9824-0bcba20c6e3f"
+}

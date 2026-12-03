@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼoʼkoʼptichil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gatear",
+  "definitionDialect": "",
+  "additional_text": "VI Kʼoʼkoʼpti Kʼoʼkoʼpt p Kʼoʼ",
+  "examples": [
+    {
+      "example_maya": "U nuxh ikʼoʼkoʼpt ok tal neʼ vatz qʼanal",
+      "example_spa": "El niño está gateando en el patio",
+      "dialect": null
+    }
+  ],
+  "uuid": "0b377e3c-887e-486a-b1e1-d18bb698e008"
+}

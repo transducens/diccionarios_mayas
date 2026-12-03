@@ -1,0 +1,19 @@
+{
+  "entryWord": "Umaʼj",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Uno, una",
+  "definitionDialect": "",
+  "additional_text": "NúmCard Var Umaj",
+  "examples": [
+    {
+      "example_maya": "Axh la aqʼon maʼj unliivro",
+      "example_spa": "Usted me va a dar un libro",
+      "dialect": null
+    }
+  ],
+  "uuid": "0447247c-b06a-4730-ad2a-30c31d4a16ce"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼatunchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Empeorarse una cortadura en cualquier parte del cuerpo o ponerse tieso",
+  "definitionDialect": "",
+  "additional_text": "VI Kʼatuni VT Kʼatu",
+  "examples": [
+    {
+      "example_maya": "Kat kʼatunyu veʼt ok tzokʼbʼeʼneʼ",
+      "example_spa": "La cortadura ya se empeoró",
+      "dialect": null
+    }
+  ],
+  "uuid": "fd7c82d3-9ebd-420c-818d-57fd5f3fc6d6"
+}

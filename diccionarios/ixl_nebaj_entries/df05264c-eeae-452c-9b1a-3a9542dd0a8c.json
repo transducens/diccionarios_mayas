@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txeʼl",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Río de un caserío de Nebaj cerca de Sumal Chiquito",
+  "definitionDialect": "",
+  "additional_text": "Topón",
+  "examples": [
+    {
+      "example_maya": "At laval kʼaʼj unkoʼm tu txeʼl",
+      "example_spa": "Tengo diez cuerdas de milpa en la aldea Chel",
+      "dialect": null
+    }
+  ],
+  "uuid": "df05264c-eeae-452c-9b1a-3a9542dd0a8c"
+}

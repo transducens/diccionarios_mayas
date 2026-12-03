@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txalamaansaʼm",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Poner con lado inclinado",
+  "definitionDialect": "",
+  "additional_text": "VT Atxalamaansa, txalamansan",
+  "examples": [
+    {
+      "example_maya": "Kam bʼantaʼn u kabʼaleʼ maas kuxh kat atxalamaansa",
+      "example_spa": "Por qué ladeaste mucho la casa?",
+      "dialect": null
+    }
+  ],
+  "uuid": "316a9030-15f2-49aa-9ca6-de0c404e51cc"
+}

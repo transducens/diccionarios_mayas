@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txaʼ chʼichʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pedacito de hierro",
+  "definitionDialect": "",
+  "additional_text": "SDS Atxaʼ chʼichʼ",
+  "examples": [
+    {
+      "example_maya": "Maʼmaʼla txaʼ chʼichʼ ni tel taʼn mayejoon",
+      "example_spa": "Cómo salen pedacitos de metal por el mollejón",
+      "dialect": null
+    }
+  ],
+  "uuid": "ab848f47-b195-415b-838b-4f7ef07bc64d"
+}

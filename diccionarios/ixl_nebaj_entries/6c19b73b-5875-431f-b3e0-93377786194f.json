@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yansanaal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Nocivo (a)",
+  "definitionDialect": "",
+  "additional_text": "SAgen",
+  "examples": [
+    {
+      "example_maya": "Yansanaal kuxh unqʼa txokop tiʼ unqʼa chiko",
+      "example_spa": "Los insectos son los que arruinan los cultivos",
+      "dialect": null
+    }
+  ],
+  "uuid": "6c19b73b-5875-431f-b3e0-93377786194f"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Koʼmitbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Lugar donde se siembra milpa",
+  "definitionDialect": "",
+  "additional_text": "SInv Akoʼmitbʼal, koʼmitbʼalaj s Kʼoʼm",
+  "examples": [
+    {
+      "example_maya": "Oʼvaʼl kuxh kʼaʼj unkoʼmitbʼal ati",
+      "example_spa": "Tengo sólo cinco cuerdas de terreno para sembrar milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "b871a79b-9e49-4734-b44a-37f4d7877f2c"
+}

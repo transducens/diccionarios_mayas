@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xeʼaibʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Apoyarse",
+  "definitionDialect": "",
+  "additional_text": "VRefl",
+  "examples": [
+    {
+      "example_maya": "Xeʼaibʼ kuxh kat unbʼan tiʼ tzeʼ as tatzʼmu tu unqʼabʼ",
+      "example_spa": "Sólo me apoyé en ese palito y se me quebró en las manos",
+      "dialect": null
+    }
+  ],
+  "uuid": "ab7c9cb3-655c-4b32-a3cd-3bf03df9a6ff"
+}

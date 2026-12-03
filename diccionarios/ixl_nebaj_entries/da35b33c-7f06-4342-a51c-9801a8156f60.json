@@ -1,0 +1,19 @@
+{
+  "entryWord": "Toxhiʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mover una estaca para arrancarla",
+  "definitionDialect": "",
+  "additional_text": "vr Atoxhi, toxhin sInv Toxhibʼal Instrumento para mover estaca SAgen",
+  "examples": [
+    {
+      "example_maya": "Nitoxhi naj Laʼp u chʼeebʼal",
+      "example_spa": "Rafael está moviendo la estaca",
+      "dialect": null
+    }
+  ],
+  "uuid": "da35b33c-7f06-4342-a51c-9801a8156f60"
+}

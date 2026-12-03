@@ -1,0 +1,24 @@
+{
+  "entryWord": "Veʼl",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Manuel, Manuela",
+  "definitionDialect": "",
+  "additional_text": "Nom",
+  "examples": [
+    {
+      "example_maya": "Chʼoʼm nibʼanon naj Veʼl",
+      "example_spa": "Manuel está enfermo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kat bʼex ixoj Veʼl tu tenam eʼte",
+      "example_spa": "Ayer se fue Manuela al pueblo",
+      "dialect": null
+    }
+  ],
+  "uuid": "70796a11-5f60-46f7-99b2-dbcd9b05fe65"
+}

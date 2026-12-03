@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼitzʼonchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gritar: el ratón y cerdos chicos",
+  "definitionDialect": "",
+  "additional_text": "VI Tzʼitzʼoni",
+  "examples": [
+    {
+      "example_maya": "At isok tzuy xoʼl jal tan kat tzʼitzʼoni kat vabʼi",
+      "example_spa": "La rata tendrá su nido entre el maíz porque oí que gritó",
+      "dialect": null
+    }
+  ],
+  "uuid": "f9dec230-b320-45cc-a6c4-987515f58827"
+}

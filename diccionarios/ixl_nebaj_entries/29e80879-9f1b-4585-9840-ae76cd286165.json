@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzap",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ropa rota, remendado",
+  "definitionDialect": "spa",
+  "additional_text": "Adj",
+  "examples": [
+    {
+      "example_maya": "Tzap chit veʼt ikʼoo ok sakurixheʼ",
+      "example_spa": "Ya está todo roto el remiendo del pantalón",
+      "dialect": null
+    }
+  ],
+  "uuid": "29e80879-9f1b-4585-9840-ae76cd286165"
+}

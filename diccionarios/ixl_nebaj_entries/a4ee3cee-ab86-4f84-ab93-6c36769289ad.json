@@ -1,0 +1,19 @@
+{
+  "entryWord": "Laval",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Diez (10)",
+  "definitionDialect": "",
+  "additional_text": "NúmCard",
+  "examples": [
+    {
+      "example_maya": "Vetz laval unqʼa karneeloʼ",
+      "example_spa": "Las diez ovejas son mías",
+      "dialect": null
+    }
+  ],
+  "uuid": "a4ee3cee-ab86-4f84-ab93-6c36769289ad"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Maxuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Lavar nixtamal",
+  "definitionDialect": "",
+  "additional_text": "VT Amaxu, maxun VT Maxu",
+  "examples": [
+    {
+      "example_maya": "Nimaxu ak untxutx chanal tu nimla aʼ",
+      "example_spa": "Mi mamá lava el nixtamal en el río",
+      "dialect": null
+    }
+  ],
+  "uuid": "d0f08633-30b7-481e-b19a-34d7e208c98e"
+}

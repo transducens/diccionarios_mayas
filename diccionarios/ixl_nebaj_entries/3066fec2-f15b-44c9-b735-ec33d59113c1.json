@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kuchiilo",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cuchillo",
+  "definitionDialect": "",
+  "additional_text": "SInv Kuchiilo Cuchillo",
+  "examples": [
+    {
+      "example_maya": "Tetz ixoj Roʼs u kuchiilo",
+      "example_spa": "El cuchillo es de Rosa",
+      "dialect": null
+    }
+  ],
+  "uuid": "3066fec2-f15b-44c9-b735-ec33d59113c1"
+}

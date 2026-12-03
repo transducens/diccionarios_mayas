@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chikonaal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cultivador, ra, agricultor, ra",
+  "definitionDialect": "",
+  "additional_text": "SInv vT Chik",
+  "examples": [
+    {
+      "example_maya": "Maʼt unqʼa chikonaaleʼ kʼayin",
+      "example_spa": "Los cultivadores se fueron a vender",
+      "dialect": null
+    }
+  ],
+  "uuid": "9639b64b-b83a-4f20-9ba0-856d253270e6"
+}

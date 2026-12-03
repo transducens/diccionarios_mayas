@@ -1,0 +1,24 @@
+{
+  "entryWord": "Vaʼlexh",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Que no sirve, malo (a), falso (a)",
+  "definitionDialect": "",
+  "additional_text": "Adj",
+  "examples": [
+    {
+      "example_maya": "Vaʼleʼxh kuxh ok raavyo",
+      "example_spa": "No sirve el radio",
+      "dialect": null
+    },
+    {
+      "example_maya": "Vaʼlexh kuxh u aqʼoneʼ kat abʼana",
+      "example_spa": "No sirve el trabajo que hizo",
+      "dialect": null
+    }
+  ],
+  "uuid": "1979740e-82e2-46b6-9ab4-ec0f0dfdcc43"
+}

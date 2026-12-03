@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kupix",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Corto",
+  "definitionDialect": "",
+  "additional_text": "Adj",
+  "examples": [
+    {
+      "example_maya": "Kupix kuxh ok ijvileʼ",
+      "example_spa": "El lazo está corto",
+      "dialect": null
+    }
+  ],
+  "uuid": "1e8413ae-ae13-441a-af5b-2bfbafad69e3"
+}

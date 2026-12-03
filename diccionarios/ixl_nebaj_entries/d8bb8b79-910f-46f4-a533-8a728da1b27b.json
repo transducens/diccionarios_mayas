@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txʼet",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Voz de zanate",
+  "definitionDialect": "spa",
+  "additional_text": "Al",
+  "examples": [
+    {
+      "example_maya": "Txʼet txʼet taqʼ u chʼuu",
+      "example_spa": "Chet chet dice el zanate",
+      "dialect": null
+    }
+  ],
+  "uuid": "d8bb8b79-910f-46f4-a533-8a728da1b27b"
+}

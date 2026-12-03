@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzonleʼl",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Zonzo",
+  "definitionDialect": "",
+  "additional_text": "Adj",
+  "examples": [
+    {
+      "example_maya": "Tzonleʼl kuxh veʼt u chichameʼ yeʼxh ni chʼii veʼt txoo",
+      "example_spa": "El cerdo se mantiene zonzo y ya no crece",
+      "dialect": null
+    }
+  ],
+  "uuid": "04172a1d-e00c-4133-bf76-27f3b71d17b3"
+}

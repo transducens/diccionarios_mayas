@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txinonchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sonido de algun hierro, campana",
+  "definitionDialect": "",
+  "additional_text": "Vi Txinoni",
+  "examples": [
+    {
+      "example_maya": "Kam ok veeʼ kat txinoni kat vabʼi?",
+      "example_spa": "Qué es lo que escuché que estuvo sonando?",
+      "dialect": null
+    }
+  ],
+  "uuid": "0a5c6be9-3da0-4de4-94b2-728122a4959e"
+}

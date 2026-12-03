@@ -1,0 +1,19 @@
+{
+  "entryWord": "Joʼpiʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Empujarlo",
+  "definitionDialect": "",
+  "additional_text": "VT Ajoʼpi, joʼpin VRefl Joʼpiibʼ Empujarse VT Joʼpi",
+  "examples": [
+    {
+      "example_maya": "Kat ijoʼpi in maʼl u naj",
+      "example_spa": "Un hombre me empujó",
+      "dialect": null
+    }
+  ],
+  "uuid": "e18a039c-15c8-4578-baca-e170fb093276"
+}

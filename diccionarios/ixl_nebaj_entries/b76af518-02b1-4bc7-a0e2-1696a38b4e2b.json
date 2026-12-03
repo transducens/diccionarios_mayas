@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xaavil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Andador, paseador, vago",
+  "definitionDialect": "",
+  "additional_text": "SNP Axaavil, xaavilaj",
+  "examples": [
+    {
+      "example_maya": "Chiannalu kuxh see veʼ axh kuxh xaavil",
+      "example_spa": "Estás acostumbrado a andar vagando",
+      "dialect": null
+    }
+  ],
+  "uuid": "b76af518-02b1-4bc7-a0e2-1696a38b4e2b"
+}

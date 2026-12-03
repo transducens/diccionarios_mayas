@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chʼixvichil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Avergonzarse",
+  "definitionDialect": "",
+  "additional_text": "VI Chʼixvi VT Chʼixvisaʼm Avergonzarlo VI Chixv",
+  "examples": [
+    {
+      "example_maya": "Yeʼl naj Teʼk kat chʼixvi vatz unqa tenameʼ",
+      "example_spa": "Diego no se avergonzó ante el público",
+      "dialect": null
+    }
+  ],
+  "uuid": "40fd66bb-19e0-4fbf-b36d-b0a71cc30c09"
+}

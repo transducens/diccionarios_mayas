@@ -1,0 +1,19 @@
+{
+  "entryWord": "Votʼkin",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Acurrucado, zonzo Andado pero algo malo",
+  "definitionDialect": "Español",
+  "additional_text": "Adj",
+  "examples": [
+    {
+      "example_maya": "Aʼ chit votʼkin akʼatxeʼ maʼl ok veeʼ",
+      "example_spa": "Tan zonza esa gallina",
+      "dialect": null
+    }
+  ],
+  "uuid": "ea9e34b0-0567-4724-9cfd-5bd5de9cae5b"
+}

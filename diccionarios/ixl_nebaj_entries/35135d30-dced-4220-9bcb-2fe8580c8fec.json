@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼintzʼoch",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Silencio",
+  "definitionDialect": "",
+  "additional_text": "Adj Tzʼintzʼonchil",
+  "examples": [
+    {
+      "example_maya": "Vaʼl chit itzʼintzʼochil jaqʼ txʼakabʼeʼn",
+      "example_spa": "Cómo está de silencio entre la montaña",
+      "dialect": null
+    }
+  ],
+  "uuid": "35135d30-dced-4220-9bcb-2fe8580c8fec"
+}

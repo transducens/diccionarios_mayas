@@ -1,0 +1,19 @@
+{
+  "entryWord": "Suchel",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "De paso, salir a un viaje y regresar el mismo día",
+  "definitionDialect": "",
+  "additional_text": "AdvT VT Such",
+  "examples": [
+    {
+      "example_maya": "Maʼt in tu tenam as suchel kuxh in",
+      "example_spa": "Voy a ir al pueblo pero regreso hoy mismo",
+      "dialect": null
+    }
+  ],
+  "uuid": "056b441b-430f-4f60-96fe-d812ff4da607"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼajsaʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ajustar, completar Agregar a una cantidad ya medida, o a ropa hacerla más grande",
+  "definitionDialect": "",
+  "additional_text": "VT Atzʼajsa, tzʼajsan",
+  "examples": [
+    {
+      "example_maya": "Laʼ bʼan bʼaʼnil laʼ atzʼajsa vas vixiʼmeʼ tan atil isaʼ",
+      "example_spa": "Me haces el favor de completar mi maíz que le hace falta",
+      "dialect": null
+    }
+  ],
+  "uuid": "20b45e87-1e89-47d5-8f76-69fc340cfc92"
+}

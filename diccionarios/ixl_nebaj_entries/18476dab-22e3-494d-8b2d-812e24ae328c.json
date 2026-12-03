@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzumul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Un par, una pareja",
+  "definitionDialect": "spa",
+  "additional_text": "EN",
+  "examples": [
+    {
+      "example_maya": "At tzumul unkarneeloʼ",
+      "example_spa": "Tengo un par de carneros",
+      "dialect": null
+    }
+  ],
+  "uuid": "18476dab-22e3-494d-8b2d-812e24ae328c"
+}

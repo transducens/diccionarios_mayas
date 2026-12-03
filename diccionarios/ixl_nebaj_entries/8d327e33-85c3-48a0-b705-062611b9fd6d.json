@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txʼexuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pedir prestado, comida u otra cosa, tomar prestado",
+  "definitionDialect": "spa",
+  "additional_text": "VT Atxʼexu, txʼexun VT Txʼexeʼyuʼm Prestarlo varias veces VR Txʼexuibʼ Prestarse, cambiarse En Txʼexul Un préstamo",
+  "examples": [
+    {
+      "example_maya": "Txʼexumal kuxh unbʼiil ok xun svaʼn",
+      "example_spa": "Yo tengo prestado un poco de cal",
+      "dialect": null
+    }
+  ],
+  "uuid": "8d327e33-85c3-48a0-b705-062611b9fd6d"
+}

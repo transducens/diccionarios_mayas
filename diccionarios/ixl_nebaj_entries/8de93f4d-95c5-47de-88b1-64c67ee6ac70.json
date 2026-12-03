@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tenam",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pueblo, habitantes y municipio",
+  "definitionDialect": "",
+  "additional_text": "SInv Atenam, tenamaj",
+  "examples": [
+    {
+      "example_maya": "Tu luunixh la bʼen in tuuntenam",
+      "example_spa": "El lunes iré a mi pueblo",
+      "dialect": null
+    }
+  ],
+  "uuid": "8de93f4d-95c5-47de-88b1-64c67ee6ac70"
+}

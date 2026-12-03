@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yeʼkʼaal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Nunca",
+  "definitionDialect": "",
+  "additional_text": "PartNeg",
+  "examples": [
+    {
+      "example_maya": "Yeʼkʼaal iqʼabʼan chajnaj",
+      "example_spa": "Ellos nunca se embolan",
+      "dialect": null
+    }
+  ],
+  "uuid": "0afaf97d-a664-4a01-afc0-877e360b6d71"
+}

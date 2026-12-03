@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pamaʼyuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sonar tambor varias veces",
+  "definitionDialect": "",
+  "additional_text": "VT Apamaʼyu, pamaʼyun Pamaʼyu AL Pam",
+  "examples": [
+    {
+      "example_maya": "Oora apamayu unbʼooj tambʼor",
+      "example_spa": "Apurate a sonar un poco el tambor",
+      "dialect": null
+    }
+  ],
+  "uuid": "124dfbec-7da1-4801-9282-5617c45739a7"
+}

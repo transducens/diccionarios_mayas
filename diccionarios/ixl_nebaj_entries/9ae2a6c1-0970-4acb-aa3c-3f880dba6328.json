@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzopoʼpanchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Picotear con frecuencia",
+  "definitionDialect": "",
+  "additional_text": "VI Tzopoʼpani",
+  "examples": [
+    {
+      "example_maya": "Vaʼl kuxh itzopoʼpan ok peleʼxheʼ",
+      "example_spa": "Cómo está picoteando el gallo",
+      "dialect": null
+    }
+  ],
+  "uuid": "9ae2a6c1-0970-4acb-aa3c-3f880dba6328"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vaakʼamal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cubierto con ramas: corral",
+  "definitionDialect": "",
+  "additional_text": "PP",
+  "examples": [
+    {
+      "example_maya": "Vaakʼamal unqʼa chiko taʼn qʼabʼ tzeʼ",
+      "example_spa": "Los cultivos están cubiertos de ramas",
+      "dialect": null
+    }
+  ],
+  "uuid": "b2271921-d3b9-4b39-8c68-7705a8b7f22c"
+}

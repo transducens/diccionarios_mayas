@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vareena",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Barrena",
+  "definitionDialect": "",
+  "additional_text": "SInv Avareena, vareenaaj",
+  "examples": [
+    {
+      "example_maya": "Maʼt unloqʼ vareena kʼotbaʼl txaʼvaʼ",
+      "example_spa": "Voy a comprar una barrena para escarbar tierra",
+      "dialect": null
+    }
+  ],
+  "uuid": "3ff86804-f7ef-4fed-8d36-b6430d27f6e3"
+}

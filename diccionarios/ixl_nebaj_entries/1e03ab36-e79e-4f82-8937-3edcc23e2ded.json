@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xoʼl qʼabʼul",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Una medida de la mano",
+  "definitionDialect": "",
+  "additional_text": "EN",
+  "examples": [
+    {
+      "example_maya": "Xoʼl qʼabʼul kuxh ivatz chem kat unbʼana",
+      "example_spa": "El ancho del tejido que hice sólo tiene un jeme",
+      "dialect": null
+    }
+  ],
+  "uuid": "1e03ab36-e79e-4f82-8937-3edcc23e2ded"
+}

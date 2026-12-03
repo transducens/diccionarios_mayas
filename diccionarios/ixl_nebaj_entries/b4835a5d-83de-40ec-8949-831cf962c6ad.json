@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xhunimal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Terreno lleno de un tipo de cebolla",
+  "definitionDialect": "",
+  "additional_text": "PP",
+  "examples": [
+    {
+      "example_maya": "Maas chit xhunimal ok taʼleʼ aʼn",
+      "example_spa": "A la comida le echaste mucha planta como cebolla",
+      "dialect": null
+    }
+  ],
+  "uuid": "b4835a5d-83de-40ec-8949-831cf962c6ad"
+}

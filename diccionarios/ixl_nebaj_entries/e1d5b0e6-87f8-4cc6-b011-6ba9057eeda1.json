@@ -1,0 +1,19 @@
+{
+  "entryWord": "Sip",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Garrapata; piojo de cerdo",
+  "definitionDialect": "",
+  "additional_text": "SInv Asip, sipaj s Sip",
+  "examples": [
+    {
+      "example_maya": "Yeʼl sip at tiʼ unqʼa unvaakaxh",
+      "example_spa": "Mi ganado no tiene garrapatas",
+      "dialect": null
+    }
+  ],
+  "uuid": "e1d5b0e6-87f8-4cc6-b011-6ba9057eeda1"
+}

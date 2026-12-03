@@ -1,0 +1,19 @@
+{
+  "entryWord": "Leʼuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Extenderlo",
+  "definitionDialect": "es",
+  "additional_text": "VT Aleʼu, leʼun VT Leʼu",
+  "examples": [
+    {
+      "example_maya": "Kat ileʼu ixoj El u naayle vatz qʼii",
+      "example_spa": "Elena extendió el nailon bajo el sol",
+      "dialect": null
+    }
+  ],
+  "uuid": "b24e2efc-2cdc-4ddd-a633-1fc901f98cdb"
+}

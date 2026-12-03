@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vatzkʼaʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Soñar",
+  "definitionDialect": "",
+  "additional_text": "VT PP Vatzkʼamal Soñado",
+  "examples": [
+    {
+      "example_maya": "Kamcha kuxh maʼl ok vaaʼ kat nvatzkʼa",
+      "example_spa": "Tuve un sueño muy extraño",
+      "dialect": null
+    }
+  ],
+  "uuid": "43e19c16-2ce7-4e65-bf4f-bc0a65863c3b"
+}

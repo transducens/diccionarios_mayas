@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yapoʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cerrar y abrir los ojos, mover los párpados",
+  "definitionDialect": "",
+  "additional_text": "VT Ayapa, yapon",
+  "examples": [
+    {
+      "example_maya": "Kam itxaʼk avatz kat ayopa tul kat eel in",
+      "example_spa": "Por qué parpadeaste cuando me viste?",
+      "dialect": null
+    }
+  ],
+  "uuid": "d414bbe7-31ff-495c-9819-a64fdefd53cd"
+}

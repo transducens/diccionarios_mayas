@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aa tzʼak",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Médico, doctor, enfermero, (a)",
+  "definitionDialect": "",
+  "additional_text": "Scl Avaatzʼak vT Tzʼak",
+  "examples": [
+    {
+      "example_maya": "Laʼ bʼen in xeʼ aa tzʼak qʼejal",
+      "example_spa": "Mañana iré donde el médico",
+      "dialect": null
+    }
+  ],
+  "uuid": "879ea0e7-c690-461d-8735-c5cff9f7d131"
+}

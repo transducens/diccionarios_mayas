@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chetkin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Grande (sombrero, ropa) Grueso y pesado (objetos)",
+  "definitionDialect": "spa",
+  "additional_text": "Adj P Chet",
+  "examples": [
+    {
+      "example_maya": "Il u chetkin kamiʼxh at viʼ meexha",
+      "example_spa": "La camisa grande está sobre la mesa",
+      "dialect": null
+    }
+  ],
+  "uuid": "73a959d1-f5f1-4b06-81c5-b8cfb4bfe9b7"
+}

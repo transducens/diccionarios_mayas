@@ -1,0 +1,19 @@
+{
+  "entryWord": "Eʼte",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ayer",
+  "definitionDialect": "",
+  "additional_text": "AdvT Var Evete Adv Eʼt",
+  "examples": [
+    {
+      "example_maya": "Bʼex in tu tenam eʼte",
+      "example_spa": "Ayer fui al pueblo",
+      "dialect": null
+    }
+  ],
+  "uuid": "d32d9d6d-7298-4ee2-8fe1-2c64e56dffd5"
+}

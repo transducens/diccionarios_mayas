@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vatemaala",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Guatemala",
+  "definitionDialect": "",
+  "additional_text": "Topón",
+  "examples": [
+    {
+      "example_maya": "Tu maʼt xhemaana laʼ bʼen in tu vatemaala",
+      "example_spa": "La otra semana me voy a Guatemala",
+      "dialect": null
+    }
+  ],
+  "uuid": "ff48876d-dd98-456b-8440-be623e8715e7"
+}

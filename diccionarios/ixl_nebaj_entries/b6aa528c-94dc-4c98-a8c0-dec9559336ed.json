@@ -1,0 +1,19 @@
+{
+  "entryWord": "Saajan",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Zumbadora (tipo de culebra)",
+  "definitionDialect": "",
+  "additional_text": "Snp",
+  "examples": [
+    {
+      "example_maya": "Kat itilu in maʼl u saajan eʼte",
+      "example_spa": "Ayer me correteó una zumbadora",
+      "dialect": null
+    }
+  ],
+  "uuid": "b6aa528c-94dc-4c98-a8c0-dec9559336ed"
+}

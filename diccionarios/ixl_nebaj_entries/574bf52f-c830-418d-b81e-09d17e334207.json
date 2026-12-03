@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txeqʼbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mazo",
+  "definitionDialect": "",
+  "additional_text": "SInv Atxeqʼbʼal, txeqʼbʼalaj",
+  "examples": [
+    {
+      "example_maya": "Txeqʼbʼal kʼuach ok jukʼubʼeʼ",
+      "example_spa": "La canoa es para machacar tabaco",
+      "dialect": null
+    }
+  ],
+  "uuid": "574bf52f-c830-418d-b81e-09d17e334207"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Varakʼunchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rechinar los dientes Galopar",
+  "definitionDialect": "",
+  "additional_text": "VI Varakʼuni",
+  "examples": [
+    {
+      "example_maya": "Vaʼl chit ivarakʼun veʼt tee naj Luʼ taʼn cheʼv",
+      "example_spa": "Están rechinando los dientes de Pedro por el frío",
+      "dialect": null
+    }
+  ],
+  "uuid": "60dfed29-a0b9-47db-bdd9-7d8ee977836a"
+}

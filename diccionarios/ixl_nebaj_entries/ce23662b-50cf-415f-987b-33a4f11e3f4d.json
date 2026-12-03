@@ -1,0 +1,19 @@
+{
+  "entryWord": "Atzika",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hermano, (na) mayor",
+  "definitionDialect": "",
+  "additional_text": "SInv Avatzik, atzikaaj",
+  "examples": [
+    {
+      "example_maya": "Maʼt naj vatzik tu Tzʼalbʼal",
+      "example_spa": "Mi hermano mayor se fue a Tzalbal",
+      "dialect": null
+    }
+  ],
+  "uuid": "ce23662b-50cf-415f-987b-33a4f11e3f4d"
+}

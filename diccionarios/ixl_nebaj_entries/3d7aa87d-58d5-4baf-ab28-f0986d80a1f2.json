@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼelu",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Noveno",
+  "definitionDialect": "",
+  "additional_text": "NúmOrd Var bʼelepaj",
+  "examples": [
+    {
+      "example_maya": "Kat itxʼebʼ in naj tibʼelu bʼey",
+      "example_spa": "El me esperó en la novena calle",
+      "dialect": null
+    }
+  ],
+  "uuid": "3d7aa87d-58d5-4baf-ab28-f0986d80a1f2"
+}

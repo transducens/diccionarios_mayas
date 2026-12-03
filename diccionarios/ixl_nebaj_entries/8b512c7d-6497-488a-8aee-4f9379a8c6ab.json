@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xochol",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Acusador",
+  "definitionDialect": "",
+  "additional_text": "SAgent Axochol",
+  "examples": [
+    {
+      "example_maya": "Axh kuxh xochol aama nu vileʼ",
+      "example_spa": "",
+      "dialect": null
+    }
+  ],
+  "uuid": "8b512c7d-6497-488a-8aee-4f9379a8c6ab"
+}

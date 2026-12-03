@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tiqʼiʼchanchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Moverse (agua en una cosa)",
+  "definitionDialect": "",
+  "additional_text": "VI Tiqʼiʼchani Tiqʼiʼchan Af Tiqʼ",
+  "examples": [
+    {
+      "example_maya": "Vaʼl chit itiqʼiʼchan aʼ tu tzimay",
+      "example_spa": "Cómo esta moviéndose el agua en la jícara",
+      "dialect": null
+    }
+  ],
+  "uuid": "68f2c3da-7e9f-4df2-8caf-fcf374ef6a06"
+}

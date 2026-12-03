@@ -1,0 +1,19 @@
+{
+  "entryWord": "Resaal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rezo",
+  "definitionDialect": "",
+  "additional_text": "SInv Aresaal, resaalaj Rezo",
+  "examples": [
+    {
+      "example_maya": "Ak pap Meʼk ul oksan resaal kabʼite",
+      "example_spa": "Don Miguel fue el que vino a hacer el rezo hace 2 días",
+      "dialect": null
+    }
+  ],
+  "uuid": "c942e7f8-38ed-4809-b9bc-5895586f1c46"
+}

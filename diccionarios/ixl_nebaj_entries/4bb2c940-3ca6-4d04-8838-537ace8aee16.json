@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txaʼtzeʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Aserrín",
+  "definitionDialect": "",
+  "additional_text": "SCS Atxaʼtzeʼ, txaʼaj tzeʼ",
+  "examples": [
+    {
+      "example_maya": "Kaniʼch maʼl saako txaʼtzeʼ",
+      "example_spa": "Cuánto cuesta un costal de aserrín?",
+      "dialect": null
+    }
+  ],
+  "uuid": "4bb2c940-3ca6-4d04-8838-537ace8aee16"
+}

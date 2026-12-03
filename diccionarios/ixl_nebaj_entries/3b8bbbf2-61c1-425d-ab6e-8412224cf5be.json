@@ -1,0 +1,19 @@
+{
+  "entryWord": "Veyuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Despedazar (hacer pedazos)",
+  "definitionDialect": "",
+  "additional_text": "VT Aveyu, veyun VT Veyeʼyuʼm Despedazar varias veces PP Veyumal Despedazado",
+  "examples": [
+    {
+      "example_maya": "Kat chit iveyu tzuy u xaʼpeʼ",
+      "example_spa": "La rata despedazó el zapato",
+      "dialect": null
+    }
+  ],
+  "uuid": "3b8bbbf2-61c1-425d-ab6e-8412224cf5be"
+}

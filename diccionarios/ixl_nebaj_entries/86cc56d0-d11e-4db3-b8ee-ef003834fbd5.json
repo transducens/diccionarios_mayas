@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aqʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Para que",
+  "definitionDialect": "",
+  "additional_text": "Part Part Aqʼal",
+  "examples": [
+    {
+      "example_maya": "Kat vaqʼ maʼl kabʼ te u neʼ aqʼal yeʼ laʼ yakeb tiʼ toqʼeʼ",
+      "example_spa": "Yo le di un dulce al niño para que no siguiera llorando",
+      "dialect": null
+    }
+  ],
+  "uuid": "86cc56d0-d11e-4db3-b8ee-ef003834fbd5"
+}

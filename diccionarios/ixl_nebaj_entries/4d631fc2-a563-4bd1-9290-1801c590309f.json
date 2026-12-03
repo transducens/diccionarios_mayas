@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Esta palabra indica el diminutivo de sustantivo",
+  "definitionDialect": "",
+  "additional_text": "Part Part Tal",
+  "examples": [
+    {
+      "example_maya": "Tetz ixoj Aneʼ u tal meexha",
+      "example_spa": "La mesita es de Ana",
+      "dialect": null
+    }
+  ],
+  "uuid": "4d631fc2-a563-4bd1-9290-1801c590309f"
+}

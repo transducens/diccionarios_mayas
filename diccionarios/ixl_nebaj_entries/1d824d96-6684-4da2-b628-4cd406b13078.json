@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aqʼomvil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Trabajador, (a) obrero, empleado",
+  "definitionDialect": "",
+  "additional_text": "SInv Avaqʼomvil s Aqʼon",
+  "examples": [
+    {
+      "example_maya": "Yeʼl unqʼa aqʼomvil laʼ aqʼommu sqʼejal",
+      "example_spa": "Los empleados no trabajarán mañana",
+      "dialect": null
+    }
+  ],
+  "uuid": "1d824d96-6684-4da2-b628-4cd406b13078"
+}

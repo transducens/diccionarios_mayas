@@ -1,0 +1,19 @@
+{
+  "entryWord": "Peliya",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Limpia de caña",
+  "definitionDialect": "",
+  "additional_text": "Snp",
+  "examples": [
+    {
+      "example_maya": "Peliiya kat bʼex ibʼan unqʼa kʼam tu piinka",
+      "example_spa": "Los mozos fueron a limpiar caña a la finca",
+      "dialect": null
+    }
+  ],
+  "uuid": "378c27c3-d052-4b45-b8e7-7fa7415d1ca9"
+}

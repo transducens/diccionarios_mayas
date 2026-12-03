@@ -1,0 +1,19 @@
+{
+  "entryWord": "Alkaalte",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Alcalde",
+  "definitionDialect": "",
+  "additional_text": "SInv Avalkaalte",
+  "examples": [
+    {
+      "example_maya": "Kat imol u alkaalte unqʼa tenam tu Akʼul eʼte",
+      "example_spa": "Ayer el Alcalde reunió a toda la población de Acul",
+      "dialect": null
+    }
+  ],
+  "uuid": "e0b6a2bf-4b3b-49a0-8569-8737251da35a"
+}

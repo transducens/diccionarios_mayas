@@ -1,0 +1,19 @@
+{
+  "entryWord": "Laaviʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Echar llave",
+  "definitionDialect": "",
+  "additional_text": "VT Alaavi, laavin PP Laavimal Echada: llave VT Lavi",
+  "examples": [
+    {
+      "example_maya": "Yeʼ kat ilaavi ixoj Maʼl u tziʼ kabʼal",
+      "example_spa": "María no le echó llave a la puerta",
+      "dialect": null
+    }
+  ],
+  "uuid": "e9e3f347-c93d-4725-ab26-73b9d4ad25b9"
+}

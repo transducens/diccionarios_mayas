@@ -1,0 +1,19 @@
+{
+  "entryWord": "Taʼl",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Comida",
+  "definitionDialect": "",
+  "additional_text": "SInv Ataʼl S Taʼl",
+  "examples": [
+    {
+      "example_maya": "Vaʼl chit itxʼuntxʼul u taʼleʼ ve kat ibʼan ak untxutxeʼ",
+      "example_spa": "La comida que hizo mi mamá está muy olorosa",
+      "dialect": null
+    }
+  ],
+  "uuid": "ce408382-6d92-4c5c-bca1-8d5266993769"
+}

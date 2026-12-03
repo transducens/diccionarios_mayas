@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lepkin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ancho, grande: cosas planas",
+  "definitionDialect": "es",
+  "additional_text": "Adj P Lep",
+  "examples": [
+    {
+      "example_maya": "Teqʼo tzan ixoj Sin kaʼl unqʼa lepkin xokom",
+      "example_spa": "Jacinta trajo algunos hongos grandes",
+      "dialect": null
+    }
+  ],
+  "uuid": "cd0157cb-8724-48ba-befd-693e995512b9"
+}

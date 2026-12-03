@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txʼiabʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Un tipo de hilo que se usa para tejer",
+  "definitionDialect": "",
+  "additional_text": "SInv Atxʼiabʼal, txʼiabʼalaj",
+  "examples": [
+    {
+      "example_maya": "Kat isapul akʼatx vas untxʼiabʼal",
+      "example_spa": "La gallina ya enredó mi hilo de tejer",
+      "dialect": null
+    }
+  ],
+  "uuid": "70f69c19-acae-4805-9d6b-377b6d4937d6"
+}

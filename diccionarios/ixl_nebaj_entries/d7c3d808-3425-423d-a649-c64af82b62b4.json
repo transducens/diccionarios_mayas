@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txakpichil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Levantarse",
+  "definitionDialect": "",
+  "additional_text": "vi",
+  "examples": [
+    {
+      "example_maya": "Txakpichil kat ibʼanlu chanaj",
+      "example_spa": "Ellos se levantaron",
+      "dialect": null
+    }
+  ],
+  "uuid": "d7c3d808-3425-423d-a649-c64af82b62b4"
+}

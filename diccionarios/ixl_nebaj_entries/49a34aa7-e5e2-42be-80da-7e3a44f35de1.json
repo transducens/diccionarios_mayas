@@ -1,0 +1,19 @@
+{
+  "entryWord": "As",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Y, entonces",
+  "definitionDialect": "",
+  "additional_text": "Conj",
+  "examples": [
+    {
+      "example_maya": "At kaʼvaʼl ivaakaxh naj as maʼt kaay",
+      "example_spa": "El tiene dos vacas y un caballo",
+      "dialect": null
+    }
+  ],
+  "uuid": "49a34aa7-e5e2-42be-80da-7e3a44f35de1"
+}

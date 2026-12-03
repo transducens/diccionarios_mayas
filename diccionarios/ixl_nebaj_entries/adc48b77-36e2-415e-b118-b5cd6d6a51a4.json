@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chelchoʼlanchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Correr (agua)",
+  "definitionDialect": "",
+  "additional_text": "Chelchoʼlani Var Chelchoʼlan, cheleqʼunchil Afirm Chel",
+  "examples": [
+    {
+      "example_maya": "Vaʼl chit ichelchoʼlan aʼ vatz vitz",
+      "example_spa": "El agua del río corre rápidamente por la pendiente",
+      "dialect": null
+    }
+  ],
+  "uuid": "adc48b77-36e2-415e-b118-b5cd6d6a51a4"
+}

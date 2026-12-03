@@ -1,0 +1,19 @@
+{
+  "entryWord": "Cheʼval",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Frialdad, lo frío",
+  "definitionDialect": "",
+  "additional_text": "SInv Acheʼval Var Chʼichʼal Adj Cheʼv",
+  "examples": [
+    {
+      "example_maya": "Nichʼoʼn unqʼabʼ taʼn icheʼval aʼ",
+      "example_spa": "A mí me duele la mano por lo frío del agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "6ecd2f03-292e-4709-b872-d5915be613bd"
+}

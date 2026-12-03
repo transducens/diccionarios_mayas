@@ -1,0 +1,19 @@
+{
+  "entryWord": "Verekʼet",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pájaro carpintero",
+  "definitionDialect": "",
+  "additional_text": "SInv Averekʼet, varekʼetaj",
+  "examples": [
+    {
+      "example_maya": "Kat unyatzʼ maʼl vas verekʼet",
+      "example_spa": "Yo maté a un pájaro carpintero",
+      "dialect": null
+    }
+  ],
+  "uuid": "9c45b5f0-56b0-4619-9893-f929e96555cb"
+}

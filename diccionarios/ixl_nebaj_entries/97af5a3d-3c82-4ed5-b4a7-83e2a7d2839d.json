@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aʼabʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "Akʼsabʼal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Regadera",
+  "definitionDialect": "",
+  "additional_text": "SInv Avaʼabʼal, aʼabʼalaj Var Akʼsabʼal s Aʼ",
+  "examples": [
+    {
+      "example_maya": "Qopoʼl veʼt u aʼabʼaleʼ",
+      "example_spa": "La regadera ya está rota",
+      "dialect": null
+    }
+  ],
+  "uuid": "97af5a3d-3c82-4ed5-b4a7-83e2a7d2839d"
+}

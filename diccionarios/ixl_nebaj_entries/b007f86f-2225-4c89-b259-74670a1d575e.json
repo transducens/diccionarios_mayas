@@ -1,0 +1,24 @@
+{
+  "entryWord": "Vokaliito",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Eucalipto",
+  "definitionDialect": "",
+  "additional_text": "SInv Avokaliito, vokaliitoaj",
+  "examples": [
+    {
+      "example_maya": "At vokaliito tziʼ yal tu untenam",
+      "example_spa": "Hay eucalipto en la laguna de mi pueblo",
+      "dialect": null
+    },
+    {
+      "example_maya": "At unviʼl u vokaliito tu txʼavaʼ",
+      "example_spa": "En mi terreno hay una mata de eucalipto",
+      "dialect": null
+    }
+  ],
+  "uuid": "b007f86f-2225-4c89-b259-74670a1d575e"
+}

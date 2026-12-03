@@ -1,0 +1,24 @@
+{
+  "entryWord": "Vatxonchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer mucho ruido",
+  "definitionDialect": "",
+  "additional_text": "VI Vatxoni",
+  "examples": [
+    {
+      "example_maya": "Ni vatxon labʼ jaqʼtzeʼ ni vabʼi",
+      "example_spa": "Me parece que está haciendo bulla en el monte",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kat vabʼi ivatxon txoo xoʼl utzʼaʼl",
+      "example_spa": "Oí ruido de un animal entre la caña de azúcar",
+      "dialect": null
+    }
+  ],
+  "uuid": "7176a1fd-6a6c-451a-ad50-f268bf5747e6"
+}

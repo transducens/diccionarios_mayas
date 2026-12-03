@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txikol",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cocinera, fabricante de cuxa",
+  "definitionDialect": "",
+  "additional_text": "SInv Atxikol, txikolaj Hacedor de cuxa",
+  "examples": [
+    {
+      "example_maya": "Txikol tzʼeʼnaʼj kaxh ak pap Luʼ",
+      "example_spa": "Don Pedro es el fabricante de cuxa",
+      "dialect": null
+    }
+  ],
+  "uuid": "bda529ca-19cc-4e40-b689-8cced49996d3"
+}

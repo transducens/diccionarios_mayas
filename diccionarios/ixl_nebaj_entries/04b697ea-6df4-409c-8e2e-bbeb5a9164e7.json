@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼaxa",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Primero, ra, primer, primogénito",
+  "definitionDialect": "",
+  "additional_text": "NumOrd Adj Bʼax",
+  "examples": [
+    {
+      "example_maya": "Maxh ibʼii naj bʼaxa unkʼaol",
+      "example_spa": "Mi primer hijo se llama Tomás",
+      "dialect": null
+    }
+  ],
+  "uuid": "04b697ea-6df4-409c-8e2e-bbeb5a9164e7"
+}

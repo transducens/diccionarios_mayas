@@ -1,0 +1,19 @@
+{
+  "entryWord": "Seteʼr",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rueda",
+  "definitionDialect": "",
+  "additional_text": "SInv Aseteʼr, seteʼraj p Set",
+  "examples": [
+    {
+      "example_maya": "Laʼ umbʼan maj seteʼr tzeʼ tu tumiinkuʼ",
+      "example_spa": "El domingo haré una rueda de madera",
+      "dialect": null
+    }
+  ],
+  "uuid": "ed9d2c5f-6e25-4f99-b45a-f58dab68c078"
+}

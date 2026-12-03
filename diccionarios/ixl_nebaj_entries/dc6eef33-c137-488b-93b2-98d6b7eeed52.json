@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mox",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Esta partícula indica \"todos o muchos\"",
+  "definitionDialect": "",
+  "additional_text": "Par var Max, mux Part Motx",
+  "examples": [
+    {
+      "example_maya": "As mox bʼen vetʼ chajnaj tu itenam",
+      "example_spa": "Entonces ellos se fueron a su pueblo",
+      "dialect": null
+    }
+  ],
+  "uuid": "dc6eef33-c137-488b-93b2-98d6b7eeed52"
+}

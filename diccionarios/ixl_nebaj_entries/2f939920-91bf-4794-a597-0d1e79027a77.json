@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kachʼuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cerrar bien la puerta",
+  "definitionDialect": "",
+  "additional_text": "VT Akachʼu, kachʼun PP Kachʼumal Cerrada, la puerta Var Kachʼoʼm VT Kachʼu",
+  "examples": [
+    {
+      "example_maya": "Kat ikachʼu kan ixoj El u tziʼ kabʼal",
+      "example_spa": "Elena dejó bien cerrada la puerta de la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "2f939920-91bf-4794-a597-0d1e79027a77"
+}

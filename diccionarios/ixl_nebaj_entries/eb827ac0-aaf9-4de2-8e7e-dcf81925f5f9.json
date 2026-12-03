@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vatz por pin",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cerro al sur de Salquil",
+  "definitionDialect": "",
+  "additional_text": "TP",
+  "examples": [
+    {
+      "example_maya": "Maʼt veqʼo kaʼl vixiʼm vatz por pin",
+      "example_spa": "Voy a traer un mi poco de maíz al cerro por el sur de Salquil",
+      "dialect": null
+    }
+  ],
+  "uuid": "eb827ac0-aaf9-4de2-8e7e-dcf81925f5f9"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼeʼbʼeʼn",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Quemadura",
+  "definitionDialect": "",
+  "additional_text": "SInv Atzʼeʼbʼeʼn, tzʼeʼbʼeʼnaj",
+  "examples": [
+    {
+      "example_maya": "Vaʼl chit ichʼoʼn vas unqʼabʼeʼ ech chiteʼ tzʼeʼbʼeʼn",
+      "example_spa": "Cómo me duele la mano, pura quemadura parece",
+      "dialect": null
+    }
+  ],
+  "uuid": "c7551175-73e4-434d-81c8-f230f0001bf6"
+}

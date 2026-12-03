@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tʼujuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Formar bolas de masa",
+  "definitionDialect": "",
+  "additional_text": "VT Atʼuja SAgent Tʼujunaal Persona que hace bola la masa VT Tʼujuʼyuʼm Hacer bola la masa varias veces",
+  "examples": [
+    {
+      "example_maya": "Ixoj kat tʼujun u cheʼ",
+      "example_spa": "Ella hizo bola la masa",
+      "dialect": null
+    }
+  ],
+  "uuid": "4dfea305-ab40-49b5-bc2f-34c6a45a5f83"
+}

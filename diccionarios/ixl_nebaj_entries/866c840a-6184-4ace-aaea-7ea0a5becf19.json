@@ -1,0 +1,19 @@
+{
+  "entryWord": "Sutqʼiibʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Darse vuelta, marearse",
+  "definitionDialect": "",
+  "additional_text": "VRefl VT Sutqʼi",
+  "examples": [
+    {
+      "example_maya": "Isutqʼi tibʼ unvatz, estiʼeʼ jit unnach voon tu txʼavaʼ",
+      "example_spa": "Me mareé por eso cuando sentí ya estaba en el suelo",
+      "dialect": null
+    }
+  ],
+  "uuid": "866c840a-6184-4ace-aaea-7ea0a5becf19"
+}

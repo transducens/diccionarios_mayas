@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vuyul",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pedazo",
+  "definitionDialect": "",
+  "additional_text": "EN",
+  "examples": [
+    {
+      "example_maya": "Jat vuyul kuxh kat tutlbʼe naj u txʼiʼlatxoeʼ",
+      "example_spa": "En muchos pedazos hizo a la culebra",
+      "dialect": null
+    }
+  ],
+  "uuid": "1e96a3d0-65b9-40b2-8674-ec29d5d6e7c4"
+}

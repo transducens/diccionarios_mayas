@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼixhbʼaʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Fruncir la frente",
+  "definitionDialect": "",
+  "additional_text": "VT Akʼixhbʼaʼ VT Kʼixh",
+  "examples": [
+    {
+      "example_maya": "Kat ikʼixhbʼa naj Xhun ivatz te imeʼal",
+      "example_spa": "Juan frunció la frente a su hija",
+      "dialect": null
+    }
+  ],
+  "uuid": "49d6c3c0-cb5d-4d44-b5e9-9b3c38635149"
+}

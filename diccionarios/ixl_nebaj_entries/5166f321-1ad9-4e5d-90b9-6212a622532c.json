@@ -1,0 +1,19 @@
+{
+  "entryWord": "Onkonil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ignorancia, tontera",
+  "definitionDialect": "",
+  "additional_text": "SInv Oonkonil, onkonilaj Adj Onkon",
+  "examples": [
+    {
+      "example_maya": "Yeʼ kat isaʼ ixoj El u aqʼon taʼn onkonil",
+      "example_spa": "Elena no aceptó el trabajo por ignorancia",
+      "dialect": null
+    }
+  ],
+  "uuid": "5166f321-1ad9-4e5d-90b9-6212a622532c"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xheela xuʼm kʼuach",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sal de venado, tipo de zacate",
+  "definitionDialect": "spa",
+  "additional_text": "SCL",
+  "examples": [
+    {
+      "example_maya": "Maas chit tzʼakabʼal u xheela xuʼm kʼoach",
+      "example_spa": "La sal de venado es una planta",
+      "dialect": null
+    }
+  ],
+  "uuid": "24b1ad26-541f-4fb7-ae4e-e8eb7840d511"
+}

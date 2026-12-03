@@ -1,0 +1,19 @@
+{
+  "entryWord": "Nachubʼchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hablar, andar, levantarse entre el sueño",
+  "definitionDialect": "",
+  "additional_text": "VI Nachubʼi VT Nach",
+  "examples": [
+    {
+      "example_maya": "Nachubʼ naj Meʼk aqʼbʼal",
+      "example_spa": "Anoche Miguel se levantó entre el sueño",
+      "dialect": null
+    }
+  ],
+  "uuid": "151deb24-0a00-4e2f-a4ad-045dcf67cb33"
+}

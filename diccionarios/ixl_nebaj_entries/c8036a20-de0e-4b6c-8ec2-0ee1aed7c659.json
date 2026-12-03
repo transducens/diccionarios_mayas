@@ -1,0 +1,19 @@
+{
+  "entryWord": "Voy",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pulmón",
+  "definitionDialect": "Español",
+  "additional_text": "SInv Avoy, voyaj",
+  "examples": [
+    {
+      "example_maya": "Kat taqʼ naj ivoy u karneeloʼ te txʼiʼ",
+      "example_spa": "El le dio el pulmón del carnero al perro",
+      "dialect": null
+    }
+  ],
+  "uuid": "c8036a20-de0e-4b6c-8ec2-0ee1aed7c659"
+}

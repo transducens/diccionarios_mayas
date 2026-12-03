@@ -1,0 +1,19 @@
+{
+  "entryWord": "Eesan tzeʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Aserrador",
+  "definitionDialect": "",
+  "additional_text": "SCL Aveesan tzeʼ VT Eesa S Tzeʼ",
+  "examples": [
+    {
+      "example_maya": "Iʼlichil nibʼan unqʼa eesan tzeʼ",
+      "example_spa": "Los aserradores están descansando",
+      "dialect": null
+    }
+  ],
+  "uuid": "893d1891-0669-460a-96c2-37e20646b3f8"
+}

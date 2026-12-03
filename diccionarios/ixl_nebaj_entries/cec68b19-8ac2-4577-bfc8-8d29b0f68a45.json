@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vaakabʼanchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Remojarse varias veces",
+  "definitionDialect": "",
+  "additional_text": "Vi Vaakabʼani",
+  "examples": [
+    {
+      "example_maya": "Vaʼl kuxh ivaakabʼan chaʼmaj tiʼ oksaʼm",
+      "example_spa": "Ellas están remojando la ropa",
+      "dialect": null
+    }
+  ],
+  "uuid": "cec68b19-8ac2-4577-bfc8-8d29b0f68a45"
+}

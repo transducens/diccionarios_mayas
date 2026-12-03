@@ -1,0 +1,19 @@
+{
+  "entryWord": "Avvil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sembrador",
+  "definitionDialect": "",
+  "additional_text": "SInv Avavil VT Ava",
+  "examples": [
+    {
+      "example_maya": "Kaʼvaʼl avbʼal tzeʼ teqʼo u avvil",
+      "example_spa": "El sembrador llevó dos macanas",
+      "dialect": null
+    }
+  ],
+  "uuid": "bd95a19e-7ca3-4c60-88e3-dc1010e92d4c"
+}

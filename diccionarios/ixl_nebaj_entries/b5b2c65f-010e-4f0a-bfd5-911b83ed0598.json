@@ -1,0 +1,24 @@
+{
+  "entryWord": "Ratʼuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Azotar, varejonear (pegar con varejón)",
+  "definitionDialect": "",
+  "additional_text": "VT Aratʼu, ratʼun VT Ratʼaʼyuʼm Varejonear varias veces SAgen Ratʼunaal Persona que pega VT Ratʼu",
+  "examples": [
+    {
+      "example_maya": "Bʼan bʼaʼnil see yeʼ kuxh aratʼu txoo",
+      "example_spa": "Por favor no le pegues al animal",
+      "dialect": null
+    },
+    {
+      "example_maya": "¿Abʼil kat ratʼun u xaakeʼ taʼn xiʼxabʼ?",
+      "example_spa": "¿Quién le pegó al niño con varejón?",
+      "dialect": null
+    }
+  ],
+  "uuid": "b5b2c65f-010e-4f0a-bfd5-911b83ed0598"
+}

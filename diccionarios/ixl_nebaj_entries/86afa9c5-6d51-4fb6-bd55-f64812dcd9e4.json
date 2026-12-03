@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xuʼmaʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Florear Adornar con flor (iglesia, casa)",
+  "definitionDialect": "",
+  "additional_text": "VT Axuʼma, xuʼman",
+  "examples": [
+    {
+      "example_maya": "Maʼ kat axuʼma kurus tan tok uchoj kuresaal",
+      "example_spa": "Ya adornaste nuestro altar porque va a ser nuestro rezo",
+      "dialect": null
+    }
+  ],
+  "uuid": "86afa9c5-6d51-4fb6-bd55-f64812dcd9e4"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chiʼbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "chiʼbʼeʼm",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mordedura, piquete",
+  "definitionDialect": "",
+  "additional_text": "s",
+  "examples": [
+    {
+      "example_maya": "Kat sipkʼu iqʼabʼ naj Meʼk taʼn ichiʼbʼal kabʼ",
+      "example_spa": "A Miguel se le hinchó el brazo por el piquete de la abeja",
+      "dialect": null
+    }
+  ],
+  "uuid": "2dd9d119-92b1-46c4-8925-2a5dea224193"
+}

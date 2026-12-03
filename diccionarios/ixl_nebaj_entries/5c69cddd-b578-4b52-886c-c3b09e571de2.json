@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xhooko",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cuero tieso",
+  "definitionDialect": "",
+  "additional_text": "SInv Axhooko, xhookoaj",
+  "examples": [
+    {
+      "example_maya": "Kat raʼtmiy ixhooko unkaay",
+      "example_spa": "Se reventó el cuero tieso de mi caballo",
+      "dialect": null
+    }
+  ],
+  "uuid": "5c69cddd-b578-4b52-886c-c3b09e571de2"
+}

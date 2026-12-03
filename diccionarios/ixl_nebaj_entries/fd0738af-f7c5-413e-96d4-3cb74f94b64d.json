@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼanol qʼii",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Romerista",
+  "definitionDialect": "",
+  "additional_text": "SC VT Bʼan s Qʼii",
+  "examples": [
+    {
+      "example_maya": "Aʼ chit maamaʼla bʼanol qʼii kat ul tu yaabʼaʼ",
+      "example_spa": "Este año vinieron más romeristas",
+      "dialect": null
+    }
+  ],
+  "uuid": "fd0738af-f7c5-413e-96d4-3cb74f94b64d"
+}

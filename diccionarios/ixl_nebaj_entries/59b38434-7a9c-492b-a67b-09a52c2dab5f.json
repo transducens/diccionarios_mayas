@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chuuchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Media cuarta",
+  "definitionDialect": "",
+  "additional_text": "En Unchuuchil En Chuuchil",
+  "examples": [
+    {
+      "example_maya": "Unchuuchil kuxh ivatz u kʼalbʼaleʼ",
+      "example_spa": "La faja sólo tiene media cuarta de anchura",
+      "dialect": null
+    }
+  ],
+  "uuid": "59b38434-7a9c-492b-a67b-09a52c2dab5f"
+}

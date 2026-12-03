@@ -1,0 +1,24 @@
+{
+  "entryWord": "Vinaj junul",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "(21) Veintiuno",
+  "definitionDialect": "",
+  "additional_text": "NúmCard",
+  "examples": [
+    {
+      "example_maya": "Vinaj junul kesaal kat taqʼ naj te ixoj",
+      "example_spa": "Veintiún quetzales le dio a ella",
+      "dialect": null
+    },
+    {
+      "example_maya": "Vinaj junul kessa kat vaqʼ unchicham",
+      "example_spa": "Veintiún quetzales me costó mi marrano",
+      "dialect": null
+    }
+  ],
+  "uuid": "e1cb77b4-8b21-4d22-887a-adca1250b6c5"
+}

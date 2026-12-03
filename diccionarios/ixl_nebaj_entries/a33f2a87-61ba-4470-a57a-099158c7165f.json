@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xhan",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Juan",
+  "definitionDialect": "",
+  "additional_text": "Nom",
+  "examples": [
+    {
+      "example_maya": "Maʼt val tok leksyoon xeʼ naj Xhan",
+      "example_spa": "Voy a pedirle a Juan que me venga a poner inyección",
+      "dialect": null
+    }
+  ],
+  "uuid": "a33f2a87-61ba-4470-a57a-099158c7165f"
+}

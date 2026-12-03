@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼooqʼol",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Líder, encabezado Uno que nace primero",
+  "definitionDialect": "",
+  "additional_text": "SInv Abʼooqʼol F Bʼooqʼol tenam Líder del pueblo Var Bʼoʼqʼol s Bʼooqʼ",
+  "examples": [
+    {
+      "example_maya": "Teʼk ibʼii ibʼooqʼol unqʼa tenam ve xeʼ xuxkabʼ",
+      "example_spa": "El líder de la población de Xexuxcap se llama Diego",
+      "dialect": null
+    }
+  ],
+  "uuid": "108d14a9-58c2-4efb-aba8-cd818fd0aebd"
+}

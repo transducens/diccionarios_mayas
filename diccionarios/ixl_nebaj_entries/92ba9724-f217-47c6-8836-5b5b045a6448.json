@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼaj",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Acera, muro, monumento, estatua, figura hecha de barro",
+  "definitionDialect": "",
+  "additional_text": "SInv Atzʼaj, tzʼajaj",
+  "examples": [
+    {
+      "example_maya": "Nim chit maʼl u tzʼaj tziʼleʼ",
+      "example_spa": "Es muy grande un muro allá",
+      "dialect": null
+    }
+  ],
+  "uuid": "92ba9724-f217-47c6-8836-5b5b045a6448"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txʼotxʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Infierno",
+  "definitionDialect": "",
+  "additional_text": "SNP",
+  "examples": [
+    {
+      "example_maya": "Tul laʼ kam axh as yakleʼl axh tu txʼotxʼ",
+      "example_spa": "Cuando te mueras tienes que ir al infierno",
+      "dialect": null
+    }
+  ],
+  "uuid": "73e8f0c0-ba54-46f5-85c2-1f63e9406741"
+}

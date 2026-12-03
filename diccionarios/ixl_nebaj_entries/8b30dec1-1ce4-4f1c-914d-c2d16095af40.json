@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txʼinoʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cortar",
+  "definitionDialect": "",
+  "additional_text": "VT Atxʼina, txʼinon PP Txʼinel Cortado SAG Txʼinol Cortador EN Txʼinul Una cortada",
+  "examples": [
+    {
+      "example_maya": "Texh ni tuch txʼinoʼm xoʼl koʼm",
+      "example_spa": "Parece que están cortando entre la milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "8b30dec1-1ce4-4f1c-914d-c2d16095af40"
+}

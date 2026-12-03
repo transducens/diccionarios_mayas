@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzaqʼsabʼ txun",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Horno de cal",
+  "definitionDialect": "spa",
+  "additional_text": "SCL Tzaqʼsabʼ atxun, tzaqʼsabʼ txunaj",
+  "examples": [
+    {
+      "example_maya": "At maʼl u tzaqʼsabʼ txun viʼxsan",
+      "example_spa": "Hay un horno de cal en el cantón heucalípto",
+      "dialect": null
+    }
+  ],
+  "uuid": "c027fcf0-e09b-438f-acc2-893dfc9a7f62"
+}

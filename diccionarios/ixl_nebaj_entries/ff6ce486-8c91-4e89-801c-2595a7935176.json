@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txikonil oj",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tobillo",
+  "definitionDialect": "",
+  "additional_text": "SDS Txikonil avoj",
+  "examples": [
+    {
+      "example_maya": "Kat itxachʼ kʼubʼ txikonil voj as vaʼl ichʼoʼn veteʼ",
+      "example_spa": "Me lastimé el tobillo con una piedra y me duele mucho",
+      "dialect": null
+    }
+  ],
+  "uuid": "ff6ce486-8c91-4e89-801c-2595a7935176"
+}

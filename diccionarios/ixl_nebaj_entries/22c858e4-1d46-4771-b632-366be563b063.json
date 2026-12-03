@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yolbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Idioma, dialecto",
+  "definitionDialect": "",
+  "additional_text": "Sinv Ayolbʼal, yolbʼalaj",
+  "examples": [
+    {
+      "example_maya": "Yolonoj oʼ tu kuyolbʼal tan yeʼ ni vabʼi kastiiya",
+      "example_spa": "Vamos a hablar en nuestro idioma, porque no entiendo el castellano",
+      "dialect": null
+    }
+  ],
+  "uuid": "22c858e4-1d46-4771-b632-366be563b063"
+}

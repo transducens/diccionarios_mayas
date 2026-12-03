@@ -1,0 +1,24 @@
+{
+  "entryWord": "Xheepu",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sebo",
+  "definitionDialect": "",
+  "additional_text": "SInv Axheepu, xheepuaj",
+  "examples": [
+    {
+      "example_maya": "Asoj tzaqʼal chit u vaakaxheʼ ni qileʼ pes maas veʼt xheepu tiʼ txoo",
+      "example_spa": "Si al ganado lo vemos ya bien gordo, pues es el que ya tiene mucho sebo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ni loqʼ ak paʼ Lu oo xhepu",
+      "example_spa": "Don Pedro compra aguacate de sebo",
+      "dialect": null
+    }
+  ],
+  "uuid": "302f9448-9fa0-4820-aa88-cbc750102eec"
+}

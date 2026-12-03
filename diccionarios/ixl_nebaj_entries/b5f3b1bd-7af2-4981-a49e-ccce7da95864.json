@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mayul",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mayor, alguacil",
+  "definitionDialect": "",
+  "additional_text": "SInv Amayul, mayulaj s Mayul Xaol Mayor",
+  "examples": [
+    {
+      "example_maya": "Kat teesal u alkaalte bʼaxa muyul",
+      "example_spa": "El alcalde sacó al primer mayor",
+      "dialect": null
+    }
+  ],
+  "uuid": "b5f3b1bd-7af2-4981-a49e-ccce7da95864"
+}

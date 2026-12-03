@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yatzʼol",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Matador, asesino",
+  "definitionDialect": "",
+  "additional_text": "SInv Ayatzʼol, yatzʼolaj",
+  "examples": [
+    {
+      "example_maya": "In yatzʼol vaakaxh",
+      "example_spa": "Soy destazador de ganado vacuno",
+      "dialect": null
+    }
+  ],
+  "uuid": "be92a2c8-98f5-471b-a60d-8b1d833a73f0"
+}

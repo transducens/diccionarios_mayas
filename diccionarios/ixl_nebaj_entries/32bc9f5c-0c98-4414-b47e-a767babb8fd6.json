@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tʼisnabʼtichil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estornudar",
+  "definitionDialect": "",
+  "additional_text": "Vi Tʼisnabʼti Tʼisnabʼt Tʼis",
+  "examples": [
+    {
+      "example_maya": "Kat tʼisnabʼ ixoj Maʼl taʼn ich",
+      "example_spa": "María estornudó por el chile",
+      "dialect": null
+    }
+  ],
+  "uuid": "32bc9f5c-0c98-4414-b47e-a767babb8fd6"
+}

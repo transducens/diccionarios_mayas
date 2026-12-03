@@ -1,0 +1,19 @@
+{
+  "entryWord": "Saach peleʼxh",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pelea de gallos",
+  "definitionDialect": "",
+  "additional_text": "Scl s Saach s Peleʼxh",
+  "examples": [
+    {
+      "example_maya": "At saach peleʼxh qʼejal",
+      "example_spa": "Mañana va a haber pelea de gallos",
+      "dialect": null
+    }
+  ],
+  "uuid": "38670fa0-6b2b-48f4-8bb9-a99d77ca5cbf"
+}

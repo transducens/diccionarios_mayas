@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yatxʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Con la piel levantada, de un dedo del pie",
+  "definitionDialect": "",
+  "additional_text": "SInv Ayatxʼ, yatxʼaj",
+  "examples": [
+    {
+      "example_maya": "Vaʼl chit ichʼoʼn maʼl u yatxʼ tu voj",
+      "example_spa": "Cómo me duele la piel abajo del dedo que tengo reventado",
+      "dialect": null
+    }
+  ],
+  "uuid": "71bb8037-fa8e-4aa0-9a08-4bbf02687481"
+}

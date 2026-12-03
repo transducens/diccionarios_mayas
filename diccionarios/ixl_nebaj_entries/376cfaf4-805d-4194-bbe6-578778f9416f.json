@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzutkin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cosa, bien dura",
+  "definitionDialect": "spa",
+  "additional_text": "Adj",
+  "examples": [
+    {
+      "example_maya": "Aʼchit tzutkin chibʼeʼ ok vaaʼ",
+      "example_spa": "Esta carne está muy dura",
+      "dialect": null
+    }
+  ],
+  "uuid": "376cfaf4-805d-4194-bbe6-578778f9416f"
+}

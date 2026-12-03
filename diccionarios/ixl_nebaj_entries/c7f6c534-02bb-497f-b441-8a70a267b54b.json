@@ -1,0 +1,19 @@
+{
+  "entryWord": "May",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tabaco del monte, tabaco machacado compuesto con cal",
+  "definitionDialect": "",
+  "additional_text": "SInv Amay, mayaj",
+  "examples": [
+    {
+      "example_maya": "Tzajyu xaj may",
+      "example_spa": "Ya se está secando la hoja de tabaco",
+      "dialect": null
+    }
+  ],
+  "uuid": "c7f6c534-02bb-497f-b441-8a70a267b54b"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vaqʼumal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "cargarlo",
+  "definitionDialect": "",
+  "additional_text": "VT",
+  "examples": [
+    {
+      "example_maya": "Vaqʼumal kuxh ineʼ labʼ staʼn",
+      "example_spa": "Ella sólo anda cargando a su bebé",
+      "dialect": null
+    }
+  ],
+  "uuid": "1a3dbaaf-32cf-44f5-b166-c840f5dc9f5c"
+}

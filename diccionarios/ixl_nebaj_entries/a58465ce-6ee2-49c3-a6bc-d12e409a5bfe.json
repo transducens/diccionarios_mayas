@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaʼpaqʼil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Güipil hecho en dos partes",
+  "definitionDialect": "",
+  "additional_text": "SInv Akaʼpaqʼil Enum Paqʼil",
+  "examples": [
+    {
+      "example_maya": "Kat unkʼayil unkaʼpaqʼil",
+      "example_spa": "Ya vendí el güipil hecho en dos partes",
+      "dialect": null
+    }
+  ],
+  "uuid": "a58465ce-6ee2-49c3-a6bc-d12e409a5bfe"
+}

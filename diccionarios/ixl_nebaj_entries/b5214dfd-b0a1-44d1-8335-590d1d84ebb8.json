@@ -1,0 +1,34 @@
+{
+  "entryWord": "Ayaʼl",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Todo, todos, Sólo",
+  "definitionDialect": "",
+  "additional_text": "PartAdv",
+  "examples": [
+    {
+      "example_maya": "Ayaʼl chit kukʼuʼl ni qaqʼomveʼ",
+      "example_spa": "Trabajamos con todo el gusto",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ayaʼl kuxheʼ taqʼ naj sve",
+      "example_spa": "Sólo esto me dio él",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ayaʼl kʼuʼl",
+      "example_spa": "Con todo gusto",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ayaʼl tachul",
+      "example_spa": "En total",
+      "dialect": null
+    }
+  ],
+  "uuid": "b5214dfd-b0a1-44d1-8335-590d1d84ebb8"
+}

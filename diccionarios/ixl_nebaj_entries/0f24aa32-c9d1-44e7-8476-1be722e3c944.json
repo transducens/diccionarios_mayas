@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzambʼaʼm",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estirar",
+  "definitionDialect": "spa",
+  "additional_text": "VT",
+  "examples": [
+    {
+      "example_maya": "Maʼ kat atzambʼaʼkan u aachʼoʼmeʼ viʼ chʼech",
+      "example_spa": "Ya dejaste tendido al paciente sobre la cama",
+      "dialect": null
+    }
+  ],
+  "uuid": "0f24aa32-c9d1-44e7-8476-1be722e3c944"
+}

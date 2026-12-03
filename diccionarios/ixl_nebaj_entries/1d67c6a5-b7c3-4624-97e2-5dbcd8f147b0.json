@@ -1,0 +1,19 @@
+{
+  "entryWord": "Koxhebʼchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Acostarse",
+  "definitionDialect": "",
+  "additional_text": "vi Koxhebʼ=i Koxhebʼ Koxh",
+  "examples": [
+    {
+      "example_maya": "Kat koxhebʼ u txʼi tu teenta",
+      "example_spa": "El perro se acostó en el corredor",
+      "dialect": null
+    }
+  ],
+  "uuid": "1d67c6a5-b7c3-4624-97e2-5dbcd8f147b0"
+}

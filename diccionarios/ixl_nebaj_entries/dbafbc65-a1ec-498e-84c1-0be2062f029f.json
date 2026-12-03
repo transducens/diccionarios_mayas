@@ -1,0 +1,19 @@
+{
+  "entryWord": "Piip",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Bocina de un carro",
+  "definitionDialect": "",
+  "additional_text": "At At Piip",
+  "examples": [
+    {
+      "example_maya": "Yeʼ kat tabʼi vas txʼiʼ tul piip taqʼ u kaaro kat ibʼana",
+      "example_spa": "No oyó el pobre perro cuando bocinó el carro",
+      "dialect": null
+    }
+  ],
+  "uuid": "dbafbc65-a1ec-498e-84c1-0be2062f029f"
+}

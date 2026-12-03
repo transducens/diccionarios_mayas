@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼakaʼkanchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer ruido el reloj",
+  "definitionDialect": "",
+  "additional_text": "Vi Tzʼakaʼkani",
+  "examples": [
+    {
+      "example_maya": "Bʼaʼn kuxh u relojeʼ tan ni tzʼakaʼkaneʼ nu vabʼi",
+      "example_spa": "El reloj está bueno, yo oigo que está haciendo ruido",
+      "dialect": null
+    }
+  ],
+  "uuid": "36f26bd6-17c7-44cc-b018-2b54ec5d1ede"
+}

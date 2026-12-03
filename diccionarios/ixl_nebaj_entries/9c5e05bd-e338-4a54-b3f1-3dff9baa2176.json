@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txaʼ bʼitzʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tipo de monte medicinal",
+  "definitionDialect": "",
+  "additional_text": "SInv",
+  "examples": [
+    {
+      "example_maya": "Chʼiʼmaleʼ u txaʼ bʼitzʼaʼ tetz tolpal",
+      "example_spa": "Este tipo de monte es bueno para alguien que defeca mucho",
+      "dialect": null
+    }
+  ],
+  "uuid": "9c5e05bd-e338-4a54-b3f1-3dff9baa2176"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Koʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Milpa",
+  "definitionDialect": "",
+  "additional_text": "SInv Akoʼm, koʼmaj s Kʼom",
+  "examples": [
+    {
+      "example_maya": "Nim veʼt u koʼmeʼ",
+      "example_spa": "La milpa ya está grande",
+      "dialect": null
+    }
+  ],
+  "uuid": "f04cfe59-5780-459c-a13a-44dfc6094dba"
+}

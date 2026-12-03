@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vetkʼuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Dejar caer una cosa, palmear",
+  "definitionDialect": "",
+  "additional_text": "VT Avetkʼu, vetkʼun",
+  "examples": [
+    {
+      "example_maya": "Kuxh vetkʼukan picheel viʼ istaante",
+      "example_spa": "Vaya a mover los vasos en el estante",
+      "dialect": null
+    }
+  ],
+  "uuid": "abb06c7f-9f13-461c-9dfc-0fa39a41b1af"
+}

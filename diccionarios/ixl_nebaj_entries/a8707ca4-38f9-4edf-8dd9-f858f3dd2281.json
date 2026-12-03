@@ -1,0 +1,24 @@
+{
+  "entryWord": "Peʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cerco, corral, sitio",
+  "definitionDialect": "",
+  "additional_text": "SInv Apeʼ, peʼaj s Peʼ",
+  "examples": [
+    {
+      "example_maya": "Kat ok u kaay tu peʼ",
+      "example_spa": "El caballo se entró en el cerco",
+      "dialect": null
+    },
+    {
+      "example_maya": "Ni taltziʼi naj vatzik ipeʼ sve",
+      "example_spa": "Mi hermano me está ofreciendo su sitio",
+      "dialect": null
+    }
+  ],
+  "uuid": "a8707ca4-38f9-4edf-8dd9-f858f3dd2281"
+}

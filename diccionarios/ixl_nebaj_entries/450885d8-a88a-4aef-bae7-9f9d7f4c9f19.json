@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzaruʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Romper (tela, papel)",
+  "definitionDialect": "",
+  "additional_text": "vT Atzaru, tzarun SInv Instrumento PP Tzarumal PP Manta rota",
+  "examples": [
+    {
+      "example_maya": "Kam itxaʼt vas naayle kat atzaru",
+      "example_spa": "Por qué rompiste ese nailon",
+      "dialect": null
+    }
+  ],
+  "uuid": "450885d8-a88a-4aef-bae7-9f9d7f4c9f19"
+}

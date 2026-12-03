@@ -1,0 +1,19 @@
+{
+  "entryWord": "Meaʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer media cuerda de trabajo",
+  "definitionDialect": "",
+  "additional_text": "VT Amea, mean VT Mea",
+  "examples": [
+    {
+      "example_maya": "Kat kuxh imea kan u xaak aqʼon as kat bʼen naj",
+      "example_spa": "EL muchacho sólo hizo media cuerda del trabajo y se fue",
+      "dialect": null
+    }
+  ],
+  "uuid": "fb28abeb-1f94-40f2-abb5-349c4e7e2ebb"
+}

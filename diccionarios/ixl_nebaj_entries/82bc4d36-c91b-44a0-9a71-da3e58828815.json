@@ -1,0 +1,19 @@
+{
+  "entryWord": "Komis",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ciempiés",
+  "definitionDialect": "",
+  "additional_text": "SInv Akomis, komisaj S Komis Lombriz",
+  "examples": [
+    {
+      "example_maya": "Kat techbʼu ok akʼatxeʼ komis",
+      "example_spa": "La gallina se comió un ciempiés",
+      "dialect": null
+    }
+  ],
+  "uuid": "82bc4d36-c91b-44a0-9a71-da3e58828815"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vaajchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "De seis en seis",
+  "definitionDialect": "",
+  "additional_text": "NúmDist",
+  "examples": [
+    {
+      "example_maya": "Vajchiil kuxh teqʼot tibʼ siʼ tu xamal",
+      "example_spa": "De seis en seis se va poniendo la leña al fuego",
+      "dialect": null
+    }
+  ],
+  "uuid": "5ad84df2-868a-4cea-8cf6-e749348e9cc5"
+}

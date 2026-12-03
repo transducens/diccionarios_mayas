@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chelel",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ancho, cha (mesa, tela, carretera, etc)",
+  "definitionDialect": "",
+  "additional_text": "Adj P Chel",
+  "examples": [
+    {
+      "example_maya": "Chelel chit ivatz meexha",
+      "example_spa": "La mesa está muy ancha",
+      "dialect": null
+    }
+  ],
+  "uuid": "5c0f9a6a-c7c7-4fd3-91b7-5ec954cab08f"
+}

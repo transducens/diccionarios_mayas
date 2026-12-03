@@ -1,0 +1,24 @@
+{
+  "entryWord": "Yikuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "Ayiku, yiku",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Agitar",
+  "definitionDialect": "",
+  "additional_text": "VT SInv Yikubʼal Instrumento para mover VRel Yikuibʼ Moverse Yikul Una movida SAgen Yikunaal Persona que hace mover",
+  "examples": [
+    {
+      "example_maya": "Yiku unbʼooj vas ukʼaʼ viʼ xamal",
+      "example_spa": "Mové un poco la bebida sobre el fuego",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kuxh yiku u kampaano",
+      "example_spa": "Vas a mover la campana",
+      "dialect": null
+    }
+  ],
+  "uuid": "238b1384-fff8-41bb-b795-0408525840cf"
+}

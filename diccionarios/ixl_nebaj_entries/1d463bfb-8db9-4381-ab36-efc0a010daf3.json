@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qaatzan",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hace rato",
+  "definitionDialect": "",
+  "additional_text": "AdvT",
+  "examples": [
+    {
+      "example_maya": "Kat ul in qaatzan as yeʼl axh at axh",
+      "example_spa": "Hace rato que vine y no estabas",
+      "dialect": null
+    }
+  ],
+  "uuid": "1d463bfb-8db9-4381-ab36-efc0a010daf3"
+}

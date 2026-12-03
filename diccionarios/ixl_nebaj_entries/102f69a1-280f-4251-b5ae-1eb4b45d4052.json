@@ -1,0 +1,19 @@
+{
+  "entryWord": "Taxhtiivo",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Testigo",
+  "definitionDialect": "",
+  "additional_text": "SInv Ataxhtiivo Testigo",
+  "examples": [
+    {
+      "example_maya": "Inik taxhtiivo tul uvaʼ stok puaj",
+      "example_spa": "Yo fui testigo cuando entregaron el dinero",
+      "dialect": null
+    }
+  ],
+  "uuid": "102f69a1-280f-4251-b5ae-1eb4b45d4052"
+}

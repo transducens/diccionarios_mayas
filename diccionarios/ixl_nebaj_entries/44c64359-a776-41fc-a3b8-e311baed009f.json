@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼituʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rociar, salpicar, chisparlo",
+  "definitionDialect": "",
+  "additional_text": "VT Atzʼitu, tzʼitun PP Tzʼitumal Rociado, salpicado",
+  "examples": [
+    {
+      "example_maya": "Tzʼituʼm",
+      "example_spa": "El fuego me chispó",
+      "dialect": null
+    }
+  ],
+  "uuid": "44c64359-a776-41fc-a3b8-e311baed009f"
+}

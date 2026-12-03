@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tavloon",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tablón: de madera y de verduras",
+  "definitionDialect": "",
+  "additional_text": "SInv Atavloon, tavloonaj Tablón",
+  "examples": [
+    {
+      "example_maya": "Tavloon unkabʼal laʼ unbʼaneʼ aqʼal vaʼ yeʼ laʼ kuʼi taʼn kabʼlaano",
+      "example_spa": "Construiré mi casa de tablón para que no se caiga por el temblor",
+      "dialect": null
+    }
+  ],
+  "uuid": "c1ed9280-5ecb-49ee-922c-5cc4009fe2ab"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tosleʼl",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar en cualquier posición (cosas gruesas)",
+  "definitionDialect": "",
+  "additional_text": "P P Tos",
+  "examples": [
+    {
+      "example_maya": "Tosleʼl kuxh maʼl ok txʼiʼlatxoo xoʼl kʼoach",
+      "example_spa": "Una culebra está tendida entre el monte",
+      "dialect": null
+    }
+  ],
+  "uuid": "f4a00dd6-1c88-40be-8d18-dd35932fcbb0"
+}

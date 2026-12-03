@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xichiibʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Comer mucho",
+  "definitionDialect": "",
+  "additional_text": "VRefl",
+  "examples": [
+    {
+      "example_maya": "Xichiibʼ kat ibʼan tuul u xvaakeʼ tan kamkuxh kat tenchbʼu ixoj",
+      "example_spa": "La patoja tuvo complicación en el estómago porque comió muchas cosas",
+      "dialect": null
+    }
+  ],
+  "uuid": "a911e3b2-7f04-4e78-bf7e-070285bf08c4"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txakaytichi",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Enviudar",
+  "definitionDialect": "",
+  "additional_text": "vI Txakayti",
+  "examples": [
+    {
+      "example_maya": "Asoj laʼ kam qixqel as estieʼ laʼ txakaytoʼ",
+      "example_spa": "Si se muere nuestra esposa enviudamos",
+      "dialect": null
+    }
+  ],
+  "uuid": "68ea8a4b-3c03-4219-81b9-8831bc44d30d"
+}

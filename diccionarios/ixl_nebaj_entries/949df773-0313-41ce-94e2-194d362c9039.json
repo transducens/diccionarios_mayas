@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chaxumay",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tamagás; Tipo de culebra verde que vuela",
+  "definitionDialect": "",
+  "additional_text": "s Adj Chax s May (tabaco)",
+  "examples": [
+    {
+      "example_maya": "Kat iyatzʼ naj Lixh maʼl u chaxumay cheel",
+      "example_spa": "Andrés mató hoy una tamagás",
+      "dialect": null
+    }
+  ],
+  "uuid": "949df773-0313-41ce-94e2-194d362c9039"
+}

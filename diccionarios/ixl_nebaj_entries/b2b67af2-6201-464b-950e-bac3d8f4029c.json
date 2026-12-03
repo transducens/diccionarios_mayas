@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼuʼn",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gorrión, frijol enredador",
+  "definitionDialect": "",
+  "additional_text": "SInv Atzʼuʼn, tzʼuʼnaj",
+  "examples": [
+    {
+      "example_maya": "Taʼl xuʼm kuxh ni tzʼuʼu u tal tzʼuʼne",
+      "example_spa": "El gorrión sólo chupa el polen de las flores",
+      "dialect": null
+    }
+  ],
+  "uuid": "b2b67af2-6201-464b-950e-bac3d8f4029c"
+}

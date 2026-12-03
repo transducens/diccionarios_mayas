@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼitbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Fábrica",
+  "definitionDialect": "spa",
+  "additional_text": "SInv Abʼitbʼal, bʼitbʼalaj VT Bʼit",
+  "examples": [
+    {
+      "example_maya": "Kat bʼex iloqʼ naj Toʼn ixaʼp tu bʼitbʼal",
+      "example_spa": "Antonio fue a comprar zapatos a la fábrica",
+      "dialect": null
+    }
+  ],
+  "uuid": "14672b22-236d-4ec4-9f1a-1e254dd0d162"
+}

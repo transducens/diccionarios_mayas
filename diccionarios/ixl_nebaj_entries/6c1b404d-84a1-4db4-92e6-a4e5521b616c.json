@@ -1,0 +1,19 @@
+{
+  "entryWord": "Semchil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Nombre de un cantón de Nebaj",
+  "definitionDialect": "",
+  "additional_text": "Topón",
+  "examples": [
+    {
+      "example_maya": "Maʼt umbʼan unchaj semchil",
+      "example_spa": "Voy a hacer mi mandado a Semchil",
+      "dialect": null
+    }
+  ],
+  "uuid": "6c1b404d-84a1-4db4-92e6-a4e5521b616c"
+}

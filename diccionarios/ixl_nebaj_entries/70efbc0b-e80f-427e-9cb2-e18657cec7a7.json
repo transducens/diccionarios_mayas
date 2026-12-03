@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tan",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Nombre que se da a los primeros equilibrios que hacen los niños para sostenerse parados",
+  "definitionDialect": "",
+  "additional_text": "SInv Atan",
+  "examples": [
+    {
+      "example_maya": "Nibʼan veʼt u neʼ itan",
+      "example_spa": "El niño ya hace tan",
+      "dialect": null
+    }
+  ],
+  "uuid": "70efbc0b-e80f-427e-9cb2-e18657cec7a7"
+}

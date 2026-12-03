@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼoroxhtichil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Encogerse, las hojas al secarse",
+  "definitionDialect": "",
+  "additional_text": "vi Kʼoroxht Adj Kʼoroxh",
+  "examples": [
+    {
+      "example_maya": "Kat kʼoroxhtu unqʼa xaj tzeʼ taʼn qʼii",
+      "example_spa": "Las hojas se encogieron al secarse por el sol",
+      "dialect": null
+    }
+  ],
+  "uuid": "0b645a44-3dd9-48c2-b99d-fab85e2cda4c"
+}

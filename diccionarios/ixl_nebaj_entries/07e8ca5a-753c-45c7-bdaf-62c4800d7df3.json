@@ -1,0 +1,19 @@
+{
+  "entryWord": "Rip",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Vampiro, murciélago",
+  "definitionDialect": "",
+  "additional_text": "SInv Arip, ripaj Var Sotzʼ s Rip",
+  "examples": [
+    {
+      "example_maya": "Kat ichiʼ rip ixikin unvaakaxh",
+      "example_spa": "El murciélago le mordió las orejas a mi ganado",
+      "dialect": null
+    }
+  ],
+  "uuid": "07e8ca5a-753c-45c7-bdaf-62c4800d7df3"
+}

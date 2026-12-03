@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lameeta",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Botella",
+  "definitionDialect": "",
+  "additional_text": "SInv Alameeta, lameetaaj Var Lemeeta limeeta",
+  "examples": [
+    {
+      "example_maya": "Noonaj chit u lameeta taʼn aʼ",
+      "example_spa": "La botella está llena de agua Botella",
+      "dialect": null
+    }
+  ],
+  "uuid": "f9438d02-59bd-4179-a65c-0322140563b6"
+}

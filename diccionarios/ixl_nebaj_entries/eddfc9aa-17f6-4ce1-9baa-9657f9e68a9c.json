@@ -1,0 +1,22 @@
+{
+  "entryWord": "Txaabʼal",
+  "entryWordDialect": null,
+  "altEntryWord": [
+    "Atxaabʼal",
+    "txaabʼalaj"
+  ],
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Colador",
+  "definitionDialect": "",
+  "additional_text": "S Inv",
+  "examples": [
+    {
+      "example_maya": "Laʼ unloqʼ untxaabʼal tu nimla qʼii",
+      "example_spa": "Voy a comprar mi colador en la fiesta",
+      "dialect": null
+    }
+  ],
+  "uuid": "eddfc9aa-17f6-4ce1-9baa-9657f9e68a9c"
+}

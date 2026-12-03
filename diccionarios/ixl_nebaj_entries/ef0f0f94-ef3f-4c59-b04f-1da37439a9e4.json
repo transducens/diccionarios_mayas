@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼuchebʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rótulo, letrero",
+  "definitionDialect": "",
+  "additional_text": "SInv Akʼuchebʼal, kʼuchebʼalaj Kʼuch",
+  "examples": [
+    {
+      "example_maya": "Taqʼ jeʼ naj Kul maʼl u kʼuchebʼal vatz kʼaʼy",
+      "example_spa": "Nicolás puso un rótulo enfrente de su tienda",
+      "dialect": null
+    }
+  ],
+  "uuid": "ef0f0f94-ef3f-4c59-b04f-1da37439a9e4"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Novieempre",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Noviembre",
+  "definitionDialect": "",
+  "additional_text": "N Noviembre",
+  "examples": [
+    {
+      "example_maya": "Vaajil tachbʼal novieempre cheel",
+      "example_spa": "Hoy es 6 de noviembre",
+      "dialect": null
+    }
+  ],
+  "uuid": "ffa895c5-b9d6-4119-a062-e376c419fb87"
+}

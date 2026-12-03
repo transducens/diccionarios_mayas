@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ukʼtichil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Empaparse",
+  "definitionDialect": "",
+  "additional_text": "VI Ukʼti",
+  "examples": [
+    {
+      "example_maya": "Ukʼtichil kuxh bʼantaʼn xkoʼm taʼn jabʼal",
+      "example_spa": "La teja está bien empapada",
+      "dialect": null
+    }
+  ],
+  "uuid": "a221383a-a6ba-4c95-956e-95b0cca0cec2"
+}

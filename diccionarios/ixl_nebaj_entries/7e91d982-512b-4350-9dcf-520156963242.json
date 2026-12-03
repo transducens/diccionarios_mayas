@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mesbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Instrumento para barrer: escoba",
+  "definitionDialect": "",
+  "additional_text": "SInv Amesbʼal, mesbʼalaj Sinón Chʼisbʼal",
+  "examples": [
+    {
+      "example_maya": "At u mesbʼal tu kabʼal",
+      "example_spa": "La escoba está en la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "7e91d982-512b-4350-9dcf-520156963242"
+}

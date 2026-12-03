@@ -1,0 +1,19 @@
+{
+  "entryWord": "Veerso",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Canción",
+  "definitionDialect": "",
+  "additional_text": "SInv",
+  "examples": [
+    {
+      "example_maya": "Veerso ni bʼan naj xaak tu bʼey",
+      "example_spa": "Aquel está haciendo canción en la calle",
+      "dialect": null
+    }
+  ],
+  "uuid": "e70f224a-f1bf-445b-ae09-1361c69b8f26"
+}

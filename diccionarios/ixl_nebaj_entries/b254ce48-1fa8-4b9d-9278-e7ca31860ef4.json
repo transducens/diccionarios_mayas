@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xeʼtisaʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Comenzar, empezar, iniciar",
+  "definitionDialect": "",
+  "additional_text": "VT Axeʼtisa, xeʼtisan",
+  "examples": [
+    {
+      "example_maya": "In kat xeʼtisan ikabʼal naj Kul",
+      "example_spa": "Yo comencé la casa de Nicolás",
+      "dialect": null
+    }
+  ],
+  "uuid": "b254ce48-1fa8-4b9d-9278-e7ca31860ef4"
+}

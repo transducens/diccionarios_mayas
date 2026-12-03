@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tox",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tercero",
+  "definitionDialect": "",
+  "additional_text": "NúmOrd Var Toxpu, toxvaʼ Núm Ox",
+  "examples": [
+    {
+      "example_maya": "Tox meertoma chan ak paʼ Meʼk chi",
+      "example_spa": "Dicen que don Miguel es tercer mayordomo",
+      "dialect": null
+    }
+  ],
+  "uuid": "b8ba3f3a-350e-4a57-b7d9-19295952f84f"
+}

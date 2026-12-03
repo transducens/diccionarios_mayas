@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jutbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Molinillo, objeto para mover una bebida",
+  "definitionDialect": "",
+  "additional_text": "SInv Ajutbʼal, jutbʼalaj Var Jutibʼal vt Jut",
+  "examples": [
+    {
+      "example_maya": "At jutbʼal tu xuʼk",
+      "example_spa": "El molinillo está en el canasto",
+      "dialect": null
+    }
+  ],
+  "uuid": "3e98a05b-5239-4ca8-aef9-aa83008c4b68"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tʼenkin",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gordo (a), galán (a)",
+  "definitionDialect": "",
+  "additional_text": "SInv P Tʼen",
+  "examples": [
+    {
+      "example_maya": "Aʼ chit tʼenkin ixojeʼ ak unnaneʼ",
+      "example_spa": "Qué gordota está mi tía",
+      "dialect": null
+    }
+  ],
+  "uuid": "6c3f8a9b-2461-4910-9025-d12eece2f4c6"
+}

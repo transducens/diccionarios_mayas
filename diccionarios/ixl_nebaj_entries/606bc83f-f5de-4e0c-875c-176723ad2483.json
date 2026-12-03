@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qalaʼlanchil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rascar",
+  "definitionDialect": "",
+  "additional_text": "vi Qalaʼlan=i",
+  "examples": [
+    {
+      "example_maya": "Qalaʼlan kuxh oʼ tiʼ txʼavaʼ",
+      "example_spa": "Nosotros estamos rascando tierra",
+      "dialect": null
+    }
+  ],
+  "uuid": "606bc83f-f5de-4e0c-875c-176723ad2483"
+}

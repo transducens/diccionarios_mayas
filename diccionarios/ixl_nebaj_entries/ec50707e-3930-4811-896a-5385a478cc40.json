@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aʼlchukʼunbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mingitorio",
+  "definitionDialect": "",
+  "additional_text": "SInv Avaʼlchukʼunbʼal s Aʼlchukʼ",
+  "examples": [
+    {
+      "example_maya": "Nim chit u aʼlchukʼunbʼal",
+      "example_spa": "El mingitorio es muy grande",
+      "dialect": null
+    }
+  ],
+  "uuid": "ec50707e-3930-4811-896a-5385a478cc40"
+}

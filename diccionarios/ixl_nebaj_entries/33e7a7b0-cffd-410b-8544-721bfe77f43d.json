@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaj suchkum",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Remolino",
+  "definitionDialect": "",
+  "additional_text": "SCL Var Kaj suchkon s Suchkum",
+  "examples": [
+    {
+      "example_maya": "Kat mutx ixev taʼn u kaj suchkum",
+      "example_spa": "Se ahogó por el remolino",
+      "dialect": null
+    }
+  ],
+  "uuid": "33e7a7b0-cffd-410b-8544-721bfe77f43d"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txaʼ paan",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tipo de pan de Cunen",
+  "definitionDialect": "",
+  "additional_text": "SCL",
+  "examples": [
+    {
+      "example_maya": "Vaʼl chit ipuykabʼan itxaʼ u paaneʼ",
+      "example_spa": "Cómo se le esta cayendo la miga al pan",
+      "dialect": null
+    }
+  ],
+  "uuid": "2cf85305-5c55-438e-80a8-ce0821ec97c5"
+}

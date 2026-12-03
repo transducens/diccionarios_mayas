@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼeʼchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Quemar",
+  "definitionDialect": "",
+  "additional_text": "vi Tzʼeʼi PP Tzʼeʼnaj Quemado (a)",
+  "examples": [
+    {
+      "example_maya": "Tzʼeʼchil kat ibʼan vas untxʼiʼ taʼn xamal",
+      "example_spa": "Se quemó mi perro por el fuego",
+      "dialect": null
+    }
+  ],
+  "uuid": "f5c83675-8eb7-40c9-b3b8-d01c37467c07"
+}

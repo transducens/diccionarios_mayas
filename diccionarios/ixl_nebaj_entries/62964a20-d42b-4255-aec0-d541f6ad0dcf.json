@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼolmichil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pelarse, descascarar, despegarse",
+  "definitionDialect": "",
+  "additional_text": "VI Tzʼolmi",
+  "examples": [
+    {
+      "example_maya": "Tzʼolmichil kat ibʼan tiʼ unqul, taʼn chʼach",
+      "example_spa": "Se peló mi espalda por la cama",
+      "dialect": null
+    }
+  ],
+  "uuid": "62964a20-d42b-4255-aec0-d541f6ad0dcf"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Oxeen",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Dentro de tres días",
+  "definitionDialect": "",
+  "additional_text": "AdvT Var Oxi Núm Ox",
+  "examples": [
+    {
+      "example_maya": "Oxeen la bʼenin tu piinka",
+      "example_spa": "Dentro de tres días me voy a la finca",
+      "dialect": null
+    }
+  ],
+  "uuid": "323ea627-98d2-40d0-bede-f7e78f116a4b"
+}

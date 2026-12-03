@@ -1,0 +1,19 @@
+{
+  "entryWord": "Uxil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Paludismo, enfermedad de la costa que hace que uno sienta frío de vez en cuando",
+  "definitionDialect": "",
+  "additional_text": "SNP",
+  "examples": [
+    {
+      "example_maya": "Maas chit ichʼoʼn naj Xheʼl taʼn uxil",
+      "example_spa": "Jerónimo se enferma mucho de paludismo",
+      "dialect": null
+    }
+  ],
+  "uuid": "80637160-f9b4-4e9c-a9f8-996ae24aa4fb"
+}

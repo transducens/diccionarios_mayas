@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼiqʼbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tragadero, faringe",
+  "definitionDialect": "spa",
+  "additional_text": "SInv Abʼiqʼbʼal, bʼiqʼbʼalaj VT Bʼiqʼ",
+  "examples": [
+    {
+      "example_maya": "Kat qʼamax maʼl bʼaj tu ibʼiqʼbʼal txʼiʼ",
+      "example_spa": "Al perro se le trabó un hueso en la faringe",
+      "dialect": null
+    }
+  ],
+  "uuid": "5a9f2e82-5449-4457-aaf6-64d0b27ac485"
+}

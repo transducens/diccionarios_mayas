@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xhakʼbʼichil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Crecer sin hojas",
+  "definitionDialect": "",
+  "additional_text": "VI Xhakʼbʼi",
+  "examples": [
+    {
+      "example_maya": "Xhakʼbʼichil kuxh bʼantaʼn vas tal ich xoʼl kʼoach",
+      "example_spa": "La mata de chile ha crecido mucho sin hojas, entre el monte",
+      "dialect": null
+    }
+  ],
+  "uuid": "9cdccf12-e52f-4f07-8f4d-0b982e832c1e"
+}

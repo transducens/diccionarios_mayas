@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jolol",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Un grupo de gente o animales",
+  "definitionDialect": "",
+  "additional_text": "En Unjolol En Jol",
+  "examples": [
+    {
+      "example_maya": "Kat unkʼul kaʼjolol kaneeroʼ tu bʼey",
+      "example_spa": "Encontré dos grupos de ovejas en el camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "6e4c1da5-9132-4ff0-bad4-25f720886670"
+}

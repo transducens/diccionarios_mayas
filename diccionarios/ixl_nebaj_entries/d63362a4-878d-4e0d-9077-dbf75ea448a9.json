@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼamol",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Inquilino,-na, persona que pide un préstamo",
+  "definitionDialect": "",
+  "additional_text": "SAgen Akʼamol, kʼamolaj",
+  "examples": [
+    {
+      "example_maya": "Yeʼl ibʼaal u kabʼaleʼ ati aʼ kuxh unqʼa kʼamoleʼ ati",
+      "example_spa": "No está el dueño de la casa, sólo los inquilinos",
+      "dialect": null
+    }
+  ],
+  "uuid": "d63362a4-878d-4e0d-9077-dbf75ea448a9"
+}

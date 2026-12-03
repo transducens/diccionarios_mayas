@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aqʼombʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Utensilio para cocina Instrumento para trabajar",
+  "definitionDialect": "",
+  "additional_text": "SInv s Aqʼon",
+  "examples": [
+    {
+      "example_maya": "Achaʼv chit unqʼa taqʼonbʼal ixoj Kateʼ",
+      "example_spa": "Los utensilios de Catarina son muy bonitos",
+      "dialect": null
+    }
+  ],
+  "uuid": "421047b3-2bd7-4174-a046-85fa628a719e"
+}

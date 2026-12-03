@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼajubʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Molde (instrumento que se utiliza para moldear teja y ladrillo)",
+  "definitionDialect": "",
+  "additional_text": "SInv Atzʼajubʼal, tzʼajubʼalaj",
+  "examples": [
+    {
+      "example_maya": "Laʼ kubʼan latriil poro laʼ kubʼekʼ tzʼajubʼal",
+      "example_spa": "Vamos a fabricar ladrillos pero tenemos que encargar moldes",
+      "dialect": null
+    }
+  ],
+  "uuid": "b375b2fe-377d-4f9b-8c30-f7bff19090bb"
+}

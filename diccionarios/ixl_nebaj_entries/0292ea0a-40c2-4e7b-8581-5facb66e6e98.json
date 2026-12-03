@@ -1,0 +1,19 @@
+{
+  "entryWord": "Veʼt",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Luego, ya",
+  "definitionDialect": "",
+  "additional_text": "Part",
+  "examples": [
+    {
+      "example_maya": "Maʼt veʼt naj tu kabʼal, as texh yeʼl kuxh naj la bʼeni ni vabʼi",
+      "example_spa": "El ya se fue a su casa, me pareció que ya no se iría",
+      "dialect": null
+    }
+  ],
+  "uuid": "0292ea0a-40c2-4e7b-8581-5facb66e6e98"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chetbʼaʼm",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer flojo algo",
+  "definitionDialect": "spa",
+  "additional_text": "vt Achetbʼaʼ, Chetbʼaʼn Chetbʼaʼ PChet",
+  "examples": [
+    {
+      "example_maya": "Loqʼ chit kat ichetbʼaʼ u tzʼisoleʼ unsakurixh",
+      "example_spa": "El sastre me hizo muy flojo el pantalón",
+      "dialect": null
+    }
+  ],
+  "uuid": "eb045ed3-452b-400d-86d1-d5034a46ff3f"
+}

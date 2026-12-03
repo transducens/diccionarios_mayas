@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jixkʼuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mover una cosa muy pesada sin levantarla",
+  "definitionDialect": "",
+  "additional_text": "VT Ajixkʼu, jixkʼun VT Jixkʼu",
+  "examples": [
+    {
+      "example_maya": "Kat ijixkʼu naj Luʼ maʼl u sivan",
+      "example_spa": "Pedro movió una piedra grande",
+      "dialect": null
+    }
+  ],
+  "uuid": "6cd5f967-43a0-4d53-9aae-6df51452a3e1"
+}

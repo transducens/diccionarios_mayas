@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼaʼbʼichil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Calentarse",
+  "definitionDialect": "",
+  "additional_text": "vi Tzʼaʼbʼi",
+  "examples": [
+    {
+      "example_maya": "Tzʼaʼbʼichil ni bʼanoʼk u aʼ vatz xamal",
+      "example_spa": "Está calentando el agua contra el fuego",
+      "dialect": null
+    }
+  ],
+  "uuid": "e1d4a796-7849-4957-8776-c54279a9054c"
+}

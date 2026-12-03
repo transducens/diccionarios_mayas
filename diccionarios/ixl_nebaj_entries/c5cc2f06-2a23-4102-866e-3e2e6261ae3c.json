@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xamliʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Procurar",
+  "definitionDialect": "",
+  "additional_text": "VT Axamli, xamlin",
+  "examples": [
+    {
+      "example_maya": "Oora laʼ axamli unbʼooj vaʼ txʼojeʼ tan laʼ txakon labʼ sviʼ",
+      "example_spa": "Te ruego que procures un poco tu deuda porque me va a servir",
+      "dialect": null
+    }
+  ],
+  "uuid": "c5cc2f06-2a23-4102-866e-3e2e6261ae3c"
+}

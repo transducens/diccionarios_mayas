@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tul",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cuando",
+  "definitionDialect": "",
+  "additional_text": "AdvT",
+  "examples": [
+    {
+      "example_maya": "Maʼtik itxʼaʼn veʼt naj tul svooneʼ",
+      "example_spa": "Cuando llegué él ya había comido",
+      "dialect": null
+    }
+  ],
+  "uuid": "a655603c-184f-480f-9fea-c799b6768d9f"
+}

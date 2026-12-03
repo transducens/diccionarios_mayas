@@ -1,0 +1,19 @@
+{
+  "entryWord": "Poy",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Espantapájaro",
+  "definitionDialect": "",
+  "additional_text": "SInv Apoy, poyaj",
+  "examples": [
+    {
+      "example_maya": "Ni chit ixoʼv chan unqʼa talaj tzʼikʼin taʼn u poy veʼ at jeʼ viʼ koʼm",
+      "example_spa": "Siempre se asustan los pájaros por el espantapájaro que está sobre la milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "9f2c5a69-b4ee-4a88-88a8-fe6ccd53b785"
+}

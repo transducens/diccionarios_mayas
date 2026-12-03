@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chiko",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Planta sembrada, cultivo (legumbres, verduras, frutas sembradas)",
+  "definitionDialect": "",
+  "additional_text": "s Achiko, chicoaj",
+  "examples": [
+    {
+      "example_maya": "At oxvaʼl kʼaʼj ichiko naj vatzik",
+      "example_spa": "Mi hermano mayor tiene tres cuerdas de cultivo",
+      "dialect": null
+    }
+  ],
+  "uuid": "170b0ca5-07c4-4dce-ba2b-f1b4a6fdf1ce"
+}

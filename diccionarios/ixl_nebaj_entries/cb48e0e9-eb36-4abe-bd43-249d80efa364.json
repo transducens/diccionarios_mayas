@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tichʼkin",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Bien lleno",
+  "definitionDialect": "",
+  "additional_text": "Adj P Tichʼ",
+  "examples": [
+    {
+      "example_maya": "Aʼchit umbʼooj tichʼkin tatin tuul u kamion taʼn tenam",
+      "example_spa": "El camión está bien lleno de gente",
+      "dialect": null
+    }
+  ],
+  "uuid": "cb48e0e9-eb36-4abe-bd43-249d80efa364"
+}

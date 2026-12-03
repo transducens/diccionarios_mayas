@@ -1,0 +1,24 @@
+{
+  "entryWord": "Atchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar (en un lugar)",
+  "definitionDialect": "",
+  "additional_text": "VI Ati",
+  "examples": [
+    {
+      "example_maya": "At u liivro viʼ meexha",
+      "example_spa": "El libro está en la mesa",
+      "dialect": null
+    },
+    {
+      "example_maya": "At chit uvaʼ",
+      "example_spa": "A veces",
+      "dialect": null
+    }
+  ],
+  "uuid": "8e7c5b92-86a9-4a0d-af4c-a0b9d0b61c55"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xoʼvisaʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Asustarlo, espantar a alguien",
+  "definitionDialect": "",
+  "additional_text": "VT Axoʼvisa, xoʼvisan SAgent Xoʼvisanaal Espantador",
+  "examples": [
+    {
+      "example_maya": "Abʼil kat xoʼvisan u neʼ?",
+      "example_spa": "Quién asustó al nene?",
+      "dialect": null
+    }
+  ],
+  "uuid": "d10e4d17-407f-4018-b9f1-70ac503fbcc2"
+}

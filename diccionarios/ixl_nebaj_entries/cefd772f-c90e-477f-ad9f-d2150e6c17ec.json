@@ -1,0 +1,19 @@
+{
+  "entryWord": "Motxchil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Terminar, acabarse Desafilarse, como machete",
+  "definitionDialect": "",
+  "additional_text": "Vi Motxi PP Motxnaj Terminado acabado Var Muxchil",
+  "examples": [
+    {
+      "example_maya": "Kat mutxyu ixiʼm",
+      "example_spa": "El maíz se ha acabado",
+      "dialect": null
+    }
+  ],
+  "uuid": "cefd772f-c90e-477f-ad9f-d2150e6c17ec"
+}

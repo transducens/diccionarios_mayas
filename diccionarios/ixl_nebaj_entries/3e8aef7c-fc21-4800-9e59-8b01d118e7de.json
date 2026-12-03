@@ -1,0 +1,19 @@
+{
+  "entryWord": "Siom",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Guarda barranco",
+  "definitionDialect": "",
+  "additional_text": "SInv Asiom, siomaj Tzʼikin",
+  "examples": [
+    {
+      "example_maya": "Achaʼv chit toqʼ u tal siom",
+      "example_spa": "El guarda barranco canta bien bonito",
+      "dialect": null
+    }
+  ],
+  "uuid": "3e8aef7c-fc21-4800-9e59-8b01d118e7de"
+}

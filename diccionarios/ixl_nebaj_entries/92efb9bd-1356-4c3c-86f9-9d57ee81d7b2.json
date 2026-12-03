@@ -1,0 +1,19 @@
+{
+  "entryWord": "Valuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Chapear",
+  "definitionDialect": "spa",
+  "additional_text": "VT Avalu, valun SInv Valubʼal Instrumento para chapear PP Valumal Chapeado",
+  "examples": [
+    {
+      "example_maya": "Oora kuxh avalu ok kʼoacheʼ tziʼ bʼey",
+      "example_spa": "Chapea rápido un poco el monte a la orilla del camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "92efb9bd-1356-4c3c-86f9-9d57ee81d7b2"
+}

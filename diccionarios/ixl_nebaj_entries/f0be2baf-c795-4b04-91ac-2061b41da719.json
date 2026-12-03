@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzutqʼichil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Reventarse",
+  "definitionDialect": "spa",
+  "additional_text": "VI Tzutqʼi",
+  "examples": [
+    {
+      "example_maya": "Tzutqʼichil kat ibʼanlu kʼaʼj",
+      "example_spa": "La pita se reventó",
+      "dialect": null
+    }
+  ],
+  "uuid": "f0be2baf-c795-4b04-91ac-2061b41da719"
+}

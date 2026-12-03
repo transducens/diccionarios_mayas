@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yaa bʼii",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Apellido",
+  "definitionDialect": "",
+  "additional_text": "SCL",
+  "examples": [
+    {
+      "example_maya": "Kam yaabʼii",
+      "example_spa": "Cuál es tu apellido?",
+      "dialect": null
+    }
+  ],
+  "uuid": "05218008-07ee-4ef3-8127-08b29689eb11"
+}

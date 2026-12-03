@@ -1,0 +1,24 @@
+{
+  "entryWord": "Chʼiibʼichil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Crecer",
+  "definitionDialect": "",
+  "additional_text": "VI Chʼiibʼi Chiibʼ VI Chii",
+  "examples": [
+    {
+      "example_maya": "Kat chiibʼiy unviʼl vas",
+      "example_spa": "El aguacatal ya creció",
+      "dialect": null
+    },
+    {
+      "example_maya": "Chʼiibʼichil chit nabʼan bʼenameen",
+      "example_spa": "Cada poco estás creciendo",
+      "dialect": null
+    }
+  ],
+  "uuid": "75d81683-eb60-4658-bbea-d828d8c3dc23"
+}

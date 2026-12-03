@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼenameen",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Diario, todos los días siempre, varias veces",
+  "definitionDialect": "",
+  "additional_text": "Adv",
+  "examples": [
+    {
+      "example_maya": "Bʼenameen chit nipal naj Lixh vatz ikabʼal naj Luʼ",
+      "example_spa": "Andrés pasa a diario frente a la casa de Pedro",
+      "dialect": null
+    }
+  ],
+  "uuid": "c45fd120-e747-4233-9e1c-4e12b726eb4a"
+}

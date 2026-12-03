@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzutmichil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Reventarse",
+  "definitionDialect": "spa",
+  "additional_text": "VI Tzutmi",
+  "examples": [
+    {
+      "example_maya": "Tzutmichil kat ibʼan tijvil chanaj",
+      "example_spa": "Se reventó el lazo de los muchachos",
+      "dialect": null
+    }
+  ],
+  "uuid": "87503d5b-451d-4cb1-976a-c71cf6ae8e69"
+}

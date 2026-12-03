@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Piedra de moler, metate",
+  "definitionDialect": "",
+  "additional_text": "SInv Akaʼ Sinón Cheʼbʼal, cheʼebʼal SInv Kaʼ",
+  "examples": [
+    {
+      "example_maya": "Kat paxyu ikaʼ ixoj Kat",
+      "example_spa": "La piedra de moler de Catarina, se quebró",
+      "dialect": null
+    }
+  ],
+  "uuid": "d3cb3161-029e-4349-a099-673db9d1edd5"
+}

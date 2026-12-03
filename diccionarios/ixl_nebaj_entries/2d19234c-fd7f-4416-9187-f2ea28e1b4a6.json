@@ -1,0 +1,19 @@
+{
+  "entryWord": "Veʼltxikon",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tamal colorado con frijol adentro",
+  "definitionDialect": "",
+  "additional_text": "SCL Aveʼl txikon",
+  "examples": [
+    {
+      "example_maya": "Veʼl txikon ni techbʼul chaqʼaalqʼii tul uvaʼ ni tuch aval",
+      "example_spa": "Tamal colorado y relleno de frijol, es el que se come cuando es día de siembra",
+      "dialect": null
+    }
+  ],
+  "uuid": "2d19234c-fd7f-4416-9187-f2ea28e1b4a6"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Papaloʼt",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Barrilete, papalote",
+  "definitionDialect": "",
+  "additional_text": "SInv Apapaloʼt Papaloʼt Del Nahualt papalotl = mariposa",
+  "examples": [
+    {
+      "example_maya": "Qaqʼ jeʼ kupapaloʼt txa Kuʼ vatz chaqʼaala",
+      "example_spa": "Domingo, volemos nuestros barriletes en el llano",
+      "dialect": null
+    }
+  ],
+  "uuid": "afbe97de-36b6-46ae-b714-7ed9416b65a9"
+}

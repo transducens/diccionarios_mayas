@@ -1,0 +1,19 @@
+{
+  "entryWord": "Putzʼiibʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Chocarse",
+  "definitionDialect": "",
+  "additional_text": "VRefl VT Putzʼ",
+  "examples": [
+    {
+      "example_maya": "Iputzʼ tibʼ unqʼa kaaro tu tokto eʼte",
+      "example_spa": "Anoche los carros se chocaron en la obscuridad",
+      "dialect": null
+    }
+  ],
+  "uuid": "eee10af3-41c7-4a3b-93f6-8f34b688e85a"
+}

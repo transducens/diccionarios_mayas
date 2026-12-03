@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼotzoʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pegar un objeto a otro lanzándoselo, darle un puñetazo, darle una manada",
+  "definitionDialect": "",
+  "additional_text": "VT Abʼotza, bʼotzon VT Bʼotz",
+  "examples": [
+    {
+      "example_maya": "Kat unbʼotz bʼen maʼl u tzʼikin tu ibʼooqʼ tzeʼ",
+      "example_spa": "Yo le pegué a un pájaro que estaba en la punta del árbol",
+      "dialect": null
+    }
+  ],
+  "uuid": "a640f902-e44d-4a84-a721-2bc89d595c41"
+}

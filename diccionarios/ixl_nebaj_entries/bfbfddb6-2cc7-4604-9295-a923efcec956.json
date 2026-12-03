@@ -1,0 +1,19 @@
+{
+  "entryWord": "Toseena",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Docena",
+  "definitionDialect": "",
+  "additional_text": "s Sinón Kabʼlaval Docena",
+  "examples": [
+    {
+      "example_maya": "Kaniʼch maʼl toseena kʼolobʼ",
+      "example_spa": "Cuánto cuesta la docena de huevos",
+      "dialect": null
+    }
+  ],
+  "uuid": "bfbfddb6-2cc7-4604-9295-a923efcec956"
+}

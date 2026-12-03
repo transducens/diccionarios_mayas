@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xuliʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Soplar Curar un sacerdote maya a las personas fracturadas o enfermas",
+  "definitionDialect": "",
+  "additional_text": "VT Axuli, xulin PP Xulimal Soplado, curado por los sacerdotes mayas o curanderos",
+  "examples": [
+    {
+      "example_maya": "In kat xulin u xamal",
+      "example_spa": "Yo soplé el fuego",
+      "dialect": null
+    }
+  ],
+  "uuid": "d18739d0-5f43-41af-825b-43ce1935b4fb"
+}

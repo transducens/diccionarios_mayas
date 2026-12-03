@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tan",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Porque",
+  "definitionDialect": "",
+  "additional_text": "PartConj",
+  "examples": [
+    {
+      "example_maya": "Yeʼsebʼ chit kat ul in tan kat veqʼo tzan siʼ",
+      "example_spa": "Vine muy tarde porque traje leña",
+      "dialect": null
+    }
+  ],
+  "uuid": "d0cbdd18-5f9d-4fab-adef-cc88dd068a4d"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jaʼmil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Precio sueldo, salario, pago",
+  "definitionDialect": "",
+  "additional_text": "SInv Ajaʼmil Jaʼmilaj S Jaʼmil",
+  "examples": [
+    {
+      "example_maya": "¿Kaniʼch ijaʼmil unqʼa oo?",
+      "example_spa": "¿Qué precio tienen los aguacates?",
+      "dialect": null
+    }
+  ],
+  "uuid": "c527f6b4-a886-4c31-9719-fa0a9c2795bf"
+}

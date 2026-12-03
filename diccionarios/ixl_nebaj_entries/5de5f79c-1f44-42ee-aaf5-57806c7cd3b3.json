@@ -1,0 +1,19 @@
+{
+  "entryWord": "Paqʼpaʼx",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tipo de raíz que se usa como jabón",
+  "definitionDialect": "",
+  "additional_text": "SInv P Paqʼ",
+  "examples": [
+    {
+      "example_maya": "Chʼiʼmaʼl ok paqʼpaʼx sxhabʼoon",
+      "example_spa": "Este tipo de raíz es bueno usarla en lugar de jabón",
+      "dialect": null
+    }
+  ],
+  "uuid": "5de5f79c-1f44-42ee-aaf5-57806c7cd3b3"
+}

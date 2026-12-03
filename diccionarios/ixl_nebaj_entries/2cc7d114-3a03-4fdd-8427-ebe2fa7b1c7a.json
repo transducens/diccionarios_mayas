@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qapkin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Grande, redondo",
+  "definitionDialect": "",
+  "additional_text": "Adj",
+  "examples": [
+    {
+      "example_maya": "Kat bʼen u kaneeroʼ tu maʼl qapkin jul",
+      "example_spa": "La oveja se cayó en un hoyo grande",
+      "dialect": null
+    }
+  ],
+  "uuid": "2cc7d114-3a03-4fdd-8427-ebe2fa7b1c7a"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼolbʼichil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Poner huevos las gallinas",
+  "definitionDialect": "",
+  "additional_text": "VI Kʼolbʼi Kʼolbʼ S Kʼolobʼ",
+  "examples": [
+    {
+      "example_maya": "Yeʼl u akʼatxeʼ kat kʼolbʼu eʼte",
+      "example_spa": "La gallina no puso huevo ayer",
+      "dialect": null
+    }
+  ],
+  "uuid": "705fcf0e-8d5a-44da-b01d-7922aefdf3f3"
+}

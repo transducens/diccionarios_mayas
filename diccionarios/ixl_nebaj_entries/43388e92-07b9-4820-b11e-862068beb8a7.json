@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xheruchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cloquear",
+  "definitionDialect": "",
+  "additional_text": "VI Xheruni",
+  "examples": [
+    {
+      "example_maya": "Abʼiste ok akʼatxeʼ veʼ kat xheruni",
+      "example_spa": "Cuál será la gallina que está cloqueando?",
+      "dialect": null
+    }
+  ],
+  "uuid": "43388e92-07b9-4820-b11e-862068beb8a7"
+}

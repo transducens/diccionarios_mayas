@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ekʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pie de gallo (tipo de planta)",
+  "definitionDialect": "",
+  "additional_text": "SInv Avekʼ s Ekʼ",
+  "examples": [
+    {
+      "example_maya": "Kat ivej ak unpap ikabʼal taʼn ekʼ",
+      "example_spa": "Mi tío adornó su casa con pie de gallo",
+      "dialect": null
+    }
+  ],
+  "uuid": "1b25a826-a48a-4018-aca0-1cce7b1111a8"
+}

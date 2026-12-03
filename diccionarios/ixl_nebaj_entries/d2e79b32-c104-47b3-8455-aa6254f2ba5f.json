@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mul sanich",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hormiguero",
+  "definitionDialect": "",
+  "additional_text": "SCL Amul sanich, mul asanich s Mul s Sanich",
+  "examples": [
+    {
+      "example_maya": "Tul laʼ kupeku unqʼa mul sanich as mamaʼla itxul txoo at stuul",
+      "example_spa": "Cuando rasgamos los hormigueros cómo salen las hormigas",
+      "dialect": null
+    }
+  ],
+  "uuid": "d2e79b32-c104-47b3-8455-aa6254f2ba5f"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Elaqʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Robo",
+  "definitionDialect": "",
+  "additional_text": "SInv Avelaqʼ, elaqʼaj, s Elaqʼ",
+  "examples": [
+    {
+      "example_maya": "Nitxʼolon unqʼa elqʼom tiʼ elaqʼ",
+      "example_spa": "Los ladrones se benefician del robo",
+      "dialect": null
+    }
+  ],
+  "uuid": "6e1d968a-759c-4a6b-a241-068bc50edafc"
+}

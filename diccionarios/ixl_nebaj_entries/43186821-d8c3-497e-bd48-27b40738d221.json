@@ -1,0 +1,19 @@
+{
+  "entryWord": "Akʼatxaj",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gallina",
+  "definitionDialect": "",
+  "additional_text": "SInv Avakʼatx, akʼatxaj s Akʼatx",
+  "examples": [
+    {
+      "example_maya": "Yeʼl unqʼa akʼatx kat kʼolbʼu eʼteʼ",
+      "example_spa": "Ayer no pusieron huevos las gallinas",
+      "dialect": null
+    }
+  ],
+  "uuid": "43186821-d8c3-497e-bd48-27b40738d221"
+}

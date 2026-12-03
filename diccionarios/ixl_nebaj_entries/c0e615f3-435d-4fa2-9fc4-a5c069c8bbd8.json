@@ -1,0 +1,19 @@
+{
+  "entryWord": "Sel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Guacal Guardia de hacienda",
+  "definitionDialect": "",
+  "additional_text": "SInv Asel, selaj s Sel",
+  "examples": [
+    {
+      "example_maya": "Vinaj oʼl sentaavo kat vaqʼ junun sel",
+      "example_spa": "Cada guacal me costó veinticinco centavos",
+      "dialect": null
+    }
+  ],
+  "uuid": "c0e615f3-435d-4fa2-9fc4-a5c069c8bbd8"
+}

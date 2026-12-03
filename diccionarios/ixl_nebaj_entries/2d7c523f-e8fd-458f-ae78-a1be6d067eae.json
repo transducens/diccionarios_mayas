@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yojkabʼanchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Moverse el techo de una casa",
+  "definitionDialect": "",
+  "additional_text": "VI Yojkabʼani",
+  "examples": [
+    {
+      "example_maya": "Ni yojkabʼan unqʼa ixkʼoʼm",
+      "example_spa": "Están moviéndose las tejas",
+      "dialect": null
+    }
+  ],
+  "uuid": "2d7c523f-e8fd-458f-ae78-a1be6d067eae"
+}

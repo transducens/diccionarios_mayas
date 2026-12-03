@@ -1,0 +1,19 @@
+{
+  "entryWord": "Seʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cangrejo",
+  "definitionDialect": "",
+  "additional_text": "SInv Aseʼm, seʼmaj Var Tap",
+  "examples": [
+    {
+      "example_maya": "Kat itxiy naj Meʼk maʼl u seʼm jaqʼ kʼubʼ",
+      "example_spa": "Miguel agarró un cangrejo debajo de una piedra",
+      "dialect": null
+    }
+  ],
+  "uuid": "7a65b586-8ebb-4b0e-b39e-bebda042ed67"
+}

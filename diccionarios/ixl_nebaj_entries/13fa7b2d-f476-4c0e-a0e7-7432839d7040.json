@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txoʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Camarón",
+  "definitionDialect": "",
+  "additional_text": "SInv Atxoʼm, txoʼmaj",
+  "examples": [
+    {
+      "example_maya": "Aʼchit unbʼoj txoʼmeʼ xeʼ maar",
+      "example_spa": "Qué camarones los que hay en el mar",
+      "dialect": null
+    }
+  ],
+  "uuid": "13fa7b2d-f476-4c0e-a0e7-7432839d7040"
+}

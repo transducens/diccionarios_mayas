@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chaqʼaalqʼii",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Medio día",
+  "definitionDialect": "",
+  "additional_text": "SCS",
+  "examples": [
+    {
+      "example_maya": "Kat achin unqʼa xaak chaqʼaalqʼii",
+      "example_spa": "Los niños se bañaron al medio día",
+      "dialect": null
+    }
+  ],
+  "uuid": "b384a10a-e983-4270-80f3-918bc07f4d42"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "Xaol",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gente",
+  "definitionDialect": "",
+  "additional_text": "SInv Axaol, xaolaj",
+  "examples": [
+    {
+      "example_maya": "Mamaʼla xaol tu bʼey",
+      "example_spa": "Qué gente en el camino",
+      "dialect": null
+    },
+    {
+      "example_maya": "Mamaʼla xaol at tu bʼey",
+      "example_spa": "Hay mucha gente en el camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "1a668c59-0536-4d72-b4ec-6854e722ba9b"
+}

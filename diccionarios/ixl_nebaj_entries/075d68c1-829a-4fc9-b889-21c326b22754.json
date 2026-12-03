@@ -1,0 +1,19 @@
+{
+  "entryWord": "Voʼxhol",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Un puño",
+  "definitionDialect": "Español",
+  "additional_text": "EN Unvoʼxhol",
+  "examples": [
+    {
+      "example_maya": "Voʼxhol kuxh avoono la kaa xeʼ junun viʼl koʼm",
+      "example_spa": "Solo un puño de abono se deja en cada mata de milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "075d68c1-829a-4fc9-b889-21c326b22754"
+}

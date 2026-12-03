@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tankin",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tanate grande",
+  "definitionDialect": "",
+  "additional_text": "Adj Atankin, tankinaj",
+  "examples": [
+    {
+      "example_maya": "Aʼ chit tankin ijatzeʼ bʼantaʼn ak paʼ Teʼk",
+      "example_spa": "Don Diego lleva un tanate de carga grande",
+      "dialect": null
+    }
+  ],
+  "uuid": "c7bf38f1-13a9-471a-a39d-38b18e794dea"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼuu",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gotera Agua del techo que cae al llover",
+  "definitionDialect": "",
+  "additional_text": "SAS Itzʼuil",
+  "examples": [
+    {
+      "example_maya": "Maas chit ikuʼ veʼt tzʼuu tu kukabʼal",
+      "example_spa": "El techo de nuestra casa ya tiene mucha gotera",
+      "dialect": null
+    }
+  ],
+  "uuid": "7a837eb0-fc41-451d-b7ed-18f669699067"
+}

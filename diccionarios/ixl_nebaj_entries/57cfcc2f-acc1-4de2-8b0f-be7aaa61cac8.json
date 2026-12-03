@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kolibʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Aldaba, pasador Pieza de madera giratoria que asegura por dentro puertas, ventanas, etc",
+  "definitionDialect": "",
+  "additional_text": "SInst Akolibʼal, kolibʼalaj SInv Kol",
+  "examples": [
+    {
+      "example_maya": "Kat toksa naj Lixh ikolibʼal u kabʼaleʼ",
+      "example_spa": "Andrés le puso aldaba a la puerta",
+      "dialect": null
+    }
+  ],
+  "uuid": "57cfcc2f-acc1-4de2-8b0f-be7aaa61cac8"
+}

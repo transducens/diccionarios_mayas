@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ventaano",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ventana",
+  "definitionDialect": "",
+  "additional_text": "SInv Aventaano, ventaanoaj",
+  "examples": [
+    {
+      "example_maya": "Kat paxyu u ventaano",
+      "example_spa": "Ya se quebró la ventana",
+      "dialect": null
+    }
+  ],
+  "uuid": "7f97f0fd-2a36-4978-96da-8a8b16fea83e"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txaktxonchil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tardarse parado con alguien",
+  "definitionDialect": "",
+  "additional_text": "VI Txaktxoni",
+  "examples": [
+    {
+      "example_maya": "Vaʼl kuxh itxaxtxon ixoj tukʼ ok najeʼ",
+      "example_spa": "Ella se mantiene parada con el hombre",
+      "dialect": null
+    }
+  ],
+  "uuid": "031cceea-d745-4821-bcd4-97a354fef16e"
+}

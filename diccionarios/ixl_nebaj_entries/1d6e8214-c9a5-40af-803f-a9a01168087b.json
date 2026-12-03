@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzuʼbʼichil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Apestar",
+  "definitionDialect": "spa",
+  "additional_text": "VI Tzuʼbʼi",
+  "examples": [
+    {
+      "example_maya": "Tzuʼbʼichil chit ni bʼan u chibʼeʼ",
+      "example_spa": "Cómo se está apestando la carne",
+      "dialect": null
+    }
+  ],
+  "uuid": "1d6e8214-c9a5-40af-803f-a9a01168087b"
+}

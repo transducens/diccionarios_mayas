@@ -1,0 +1,19 @@
+{
+  "entryWord": "Alkapus",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Escopeta, Arcabuz",
+  "definitionDialect": "",
+  "additional_text": "SInv Avalkapus, Alkapusaj, s Alkapus",
+  "examples": [
+    {
+      "example_maya": "Yeʼ kat teqʼo naj Kuʼ talkapus tu vitz",
+      "example_spa": "Domingo no llevó su escopeta al campo",
+      "dialect": null
+    }
+  ],
+  "uuid": "1ecbdef9-00d6-443a-9708-be58e2656149"
+}

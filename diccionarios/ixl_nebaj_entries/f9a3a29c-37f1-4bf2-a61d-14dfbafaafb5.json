@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chaqʼaalqʼii txʼix",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Almuerzo",
+  "definitionDialect": "",
+  "additional_text": "SCL Achaqʼaalqʼii txʼix s Chaqʼaalqʼii s Txʼix",
+  "examples": [
+    {
+      "example_maya": "Kat teqʼo naj Meʼk ichaqʼaalqʼii txʼix tu vitz",
+      "example_spa": "Miguel llevó almuerzo al campo",
+      "dialect": null
+    }
+  ],
+  "uuid": "f9a3a29c-37f1-4bf2-a61d-14dfbafaafb5"
+}

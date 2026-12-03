@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xuqʼleʼl",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Una enfermedad que da sensaciones como una pelota en el estómago",
+  "definitionDialect": "",
+  "additional_text": "P",
+  "examples": [
+    {
+      "example_maya": "Ok veeʼ ve xuqʼleʼl tu vuul as vaʼl chit ichʼoʼn labʼ",
+      "example_spa": "La bola que tengo en el estómago, cómo me está doliendo",
+      "dialect": null
+    }
+  ],
+  "uuid": "d874f9c6-323c-44bb-a415-56e0ba6c33c5"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Motxebʼchil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar en silencio, callarse",
+  "definitionDialect": "",
+  "additional_text": "Vi Motxebʼi Motxebʼ Var Mutxebʼchil Motx P",
+  "examples": [
+    {
+      "example_maya": "Eʼt kuxh motxebʼ in tu kabʼal",
+      "example_spa": "Ayer estuve en silencio en la casa",
+      "dialect": null
+    }
+  ],
+  "uuid": "136ecb3d-45ac-48b4-8960-355affaadb2a"
+}

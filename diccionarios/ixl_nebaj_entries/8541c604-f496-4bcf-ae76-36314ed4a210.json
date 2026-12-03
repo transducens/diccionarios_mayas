@@ -1,0 +1,24 @@
+{
+  "entryWord": "Jajbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Llave Lugar donde piden o hacen ofrendas",
+  "definitionDialect": "",
+  "additional_text": "SInv Ajajbʼal, jajbʼalaj VT Jaj Jajebʼchil VI Abrirse Jajebʼ P Jaj",
+  "examples": [
+    {
+      "example_maya": "Kat tatzʼmiy u jajbʼal tzʼi kabʼal",
+      "example_spa": "Ya se quebró la llave de la puerta",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kat jajebʼ u tziʼ kabʼal taʼn kajiqʼ",
+      "example_spa": "La puerta se abrió por el aire",
+      "dialect": null
+    }
+  ],
+  "uuid": "8541c604-f496-4bcf-ae76-36314ed4a210"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txʼebʼonchil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Esperar, tener esperanza",
+  "definitionDialect": "spa",
+  "additional_text": "VI Txʼebʼoni",
+  "examples": [
+    {
+      "example_maya": "Yeʼleʼ ok chʼoʼmeʼ laʼ koj txʼebʼoni",
+      "example_spa": "La enfermedad nunca espera",
+      "dialect": null
+    }
+  ],
+  "uuid": "e3b4d5e3-4502-41ff-80f1-c0c46b492981"
+}

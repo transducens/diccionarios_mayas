@@ -1,0 +1,19 @@
+{
+  "entryWord": "Verveeno",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Verbena",
+  "definitionDialect": "",
+  "additional_text": "SInv Averveeno",
+  "examples": [
+    {
+      "example_maya": "Ixoj Sil kat uxun u verveeno",
+      "example_spa": "Cecilia cortó la verbena",
+      "dialect": null
+    }
+  ],
+  "uuid": "e3f23cda-b412-47a1-9f64-9586c30b19e2"
+}

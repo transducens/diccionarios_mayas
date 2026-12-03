@@ -1,0 +1,19 @@
+{
+  "entryWord": "Prentaal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Empeño, prenda)",
+  "definitionDialect": "",
+  "additional_text": "SInv Aprentaal",
+  "examples": [
+    {
+      "example_maya": "Prentaal kat taqʼ kat kan naj itxʼavaʼ",
+      "example_spa": "El dejó su terreno en prenda",
+      "dialect": null
+    }
+  ],
+  "uuid": "e5a00ee6-05a5-4ced-adf8-027c8d6bf391"
+}

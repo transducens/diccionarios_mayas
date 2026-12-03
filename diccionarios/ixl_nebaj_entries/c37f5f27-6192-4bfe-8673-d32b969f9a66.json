@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kumpaale",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Compadre",
+  "definitionDialect": "",
+  "additional_text": "SInv Akumpaale, kumpaaleaj s Kumpaale Compadre",
+  "examples": [
+    {
+      "example_maya": "Maʼt unqʼelu ak unkumpaale",
+      "example_spa": "Voy a visitar a mi compadre",
+      "dialect": null
+    }
+  ],
+  "uuid": "c37f5f27-6192-4bfe-8673-d32b969f9a66"
+}

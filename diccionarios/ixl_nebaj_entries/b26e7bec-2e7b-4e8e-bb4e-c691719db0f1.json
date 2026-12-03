@@ -1,0 +1,24 @@
+{
+  "entryWord": "Bʼoosiʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Envolver (en tela, sábana, u otros) Taparle con rebozo, tela etc",
+  "definitionDialect": "",
+  "additional_text": "VT Abʼoosi, bʼoosin PP Bʼoosimal Tapado con rebozo, envuelto Bʼoosi",
+  "examples": [
+    {
+      "example_maya": "Ibʼoosi Tel iqʼota tu isuʼt",
+      "example_spa": "Teresa tapó su masa con el rebozo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Nibʼoosi ixoj An ineʼ tu ixbʼuʼj",
+      "example_spa": "Ana envolvió a su bebé en el rebozo",
+      "dialect": null
+    }
+  ],
+  "uuid": "b26e7bec-2e7b-4e8e-bb4e-c691719db0f1"
+}

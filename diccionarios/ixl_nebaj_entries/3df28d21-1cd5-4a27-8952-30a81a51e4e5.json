@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xhaltin",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sartén",
+  "definitionDialect": "",
+  "additional_text": "SInv Axhaltin",
+  "examples": [
+    {
+      "example_maya": "Axh kat paxin unxhaltin",
+      "example_spa": "Usted quebró mi sartén",
+      "dialect": null
+    }
+  ],
+  "uuid": "3df28d21-1cd5-4a27-8952-30a81a51e4e5"
+}

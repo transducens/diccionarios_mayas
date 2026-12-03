@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kampaano tzeʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Floripondio",
+  "definitionDialect": "",
+  "additional_text": "SCL Akampaano tzeʼ",
+  "examples": [
+    {
+      "example_maya": "Kat tzajyu vas kampaana tzeʼeʼ",
+      "example_spa": "El floripondio ya se secó",
+      "dialect": null
+    }
+  ],
+  "uuid": "4a7db881-2622-47d9-b5d5-c9e69b34860d"
+}

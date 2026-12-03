@@ -1,0 +1,19 @@
+{
+  "entryWord": "Miispera",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Níspero",
+  "definitionDialect": "",
+  "additional_text": "SInv Amiispera, miisperaaj Níspero",
+  "examples": [
+    {
+      "example_maya": "Bʼex unqʼa vitzʼin ijuna maʼl xuʼk miispera",
+      "example_spa": "Mis hermanitos fueron a recoger una canasta de níspero",
+      "dialect": null
+    }
+  ],
+  "uuid": "c9fcae45-6fa6-4201-9b92-ab37203e997c"
+}

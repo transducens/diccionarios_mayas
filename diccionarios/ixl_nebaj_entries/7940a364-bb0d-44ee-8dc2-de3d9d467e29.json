@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chajpaj",
+  "entryWordDialect": null,
+  "altEntryWord": "Junchajpaj",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cada vez",
+  "definitionDialect": "",
+  "additional_text": "En",
+  "examples": [
+    {
+      "example_maya": "Chajpaj chit unbʼen tu vitz as ni chit veqʼo untxʼiʼ sviʼ",
+      "example_spa": "Cada vez que voy al campo siempre llevo a mi perro",
+      "dialect": null
+    }
+  ],
+  "uuid": "7940a364-bb0d-44ee-8dc2-de3d9d467e29"
+}

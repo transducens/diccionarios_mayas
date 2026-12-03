@@ -1,0 +1,19 @@
+{
+  "entryWord": "Prentaaliʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Empeñar",
+  "definitionDialect": "",
+  "additional_text": "VT Aprentaali, prentaalin Prentaali s Prentaal",
+  "examples": [
+    {
+      "example_maya": "Kat iprentaali naj Kaxh itxʼavaʼ te naj Laʼp",
+      "example_spa": "Gaspar empeñó su terreno a Rafael",
+      "dialect": null
+    }
+  ],
+  "uuid": "59f67568-3019-473f-a50d-73541a29c3cf"
+}

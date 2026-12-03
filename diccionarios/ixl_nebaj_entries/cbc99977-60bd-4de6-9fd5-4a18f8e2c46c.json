@@ -1,0 +1,19 @@
+{
+  "entryWord": "Meʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "Miʼal",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hija de hombre",
+  "definitionDialect": "",
+  "additional_text": "SInv Ameʼal, meʼalaj Var Miʼal s Meʼal",
+  "examples": [
+    {
+      "example_maya": "Nitxʼoon imeʼal ak pap Kaxh tu nimla aʼ",
+      "example_spa": "La hija de don Gaspar está lavando en el río",
+      "dialect": null
+    }
+  ],
+  "uuid": "cbc99977-60bd-4de6-9fd5-4a18f8e2c46c"
+}

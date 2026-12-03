@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aatzʼibʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Secretario, escribiente, escritor, (a)",
+  "definitionDialect": "",
+  "additional_text": "s Avaatzʼibʼ, aatzʼibʼaj s Tzʼibʼ",
+  "examples": [
+    {
+      "example_maya": "Teʼk ibʼii u aatzʼibʼ",
+      "example_spa": "El secretario se llama Diego",
+      "dialect": null
+    }
+  ],
+  "uuid": "9a0cf930-a2f5-4b04-b55b-8e0cc395085b"
+}

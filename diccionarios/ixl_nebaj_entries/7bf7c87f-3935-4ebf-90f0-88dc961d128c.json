@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chaj",
+  "entryWordDialect": null,
+  "altEntryWord": "Achaj, chajaj",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mandado Se usa en vez de decir lo que realmente se va a hacer en un lugar",
+  "definitionDialect": "",
+  "additional_text": "SInv",
+  "examples": [
+    {
+      "example_maya": "Laʼ bʼen unbʼan maʼl unchaj tu tenam kuʼ qʼii",
+      "example_spa": "A la tarde iré a hacer un mandado al pueblo",
+      "dialect": null
+    }
+  ],
+  "uuid": "7bf7c87f-3935-4ebf-90f0-88dc961d128c"
+}

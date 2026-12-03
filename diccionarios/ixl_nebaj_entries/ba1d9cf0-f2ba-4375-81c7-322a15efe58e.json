@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ikan",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pariente",
+  "definitionDialect": "",
+  "additional_text": "SInv Avikan ikanaj s Ikan",
+  "examples": [
+    {
+      "example_maya": "Tu luunixh laʼ bʼen unqʼelu unqʼa ikan",
+      "example_spa": "El lunes iré a visitar a mis parientes",
+      "dialect": null
+    }
+  ],
+  "uuid": "ba1d9cf0-f2ba-4375-81c7-322a15efe58e"
+}

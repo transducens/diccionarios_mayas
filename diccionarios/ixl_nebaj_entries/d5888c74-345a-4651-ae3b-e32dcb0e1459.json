@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vaajil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Seis",
+  "definitionDialect": "",
+  "additional_text": "NúmC",
+  "examples": [
+    {
+      "example_maya": "Vaajil toseena kʼolobʼ kat paxi",
+      "example_spa": "Se quebraron seis docenas de huevos",
+      "dialect": null
+    }
+  ],
+  "uuid": "d5888c74-345a-4651-ae3b-e32dcb0e1459"
+}

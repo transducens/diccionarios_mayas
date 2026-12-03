@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼujuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cansar, agotar, debilitar",
+  "definitionDialect": "",
+  "additional_text": "VT Abʼuja, bʼujun SInv Bʼujunaal Algo que cansa VT Bʼuj",
+  "examples": [
+    {
+      "example_maya": "Ibʼuj u aqʼoneʼ naj Kuʼ",
+      "example_spa": "El trabajo agotó a Domingo,",
+      "dialect": null
+    }
+  ],
+  "uuid": "6b9e2b39-d943-4d77-8656-2fe0d5f961f0"
+}

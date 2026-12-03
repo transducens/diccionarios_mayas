@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chʼoʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Enfermedad",
+  "definitionDialect": "",
+  "additional_text": "SInv Chʼoʼmaj Achʼoʼm, Sinón Yaabʼil s Chʼoʼm",
+  "examples": [
+    {
+      "example_maya": "At itzakal ichʼoʼm u najeʼ",
+      "example_spa": "La enfermedad del hombre es curable",
+      "dialect": null
+    }
+  ],
+  "uuid": "a9560e88-2fc0-409f-a000-ce15a59fb7d1"
+}

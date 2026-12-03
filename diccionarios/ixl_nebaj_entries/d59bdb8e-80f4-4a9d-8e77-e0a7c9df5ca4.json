@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ajninchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Llegar su tiempo",
+  "definitionDialect": "",
+  "additional_text": "VI Ajnini VI ajni",
+  "examples": [
+    {
+      "example_maya": "Kat ajninyu veʼt tieempo vaʼ la bʼen veʼt oʼ",
+      "example_spa": "Ya llegó el tiempo de imos",
+      "dialect": null
+    }
+  ],
+  "uuid": "d59bdb8e-80f4-4a9d-8e77-e0a7c9df5ca4"
+}

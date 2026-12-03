@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼaʼbʼisaʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Calentar",
+  "definitionDialect": "",
+  "additional_text": "VT Atzʼaʼbʼisa, tzʼaʼbʼisan",
+  "examples": [
+    {
+      "example_maya": "Maʼ yeʼ laʼ uch axh la atzʼaʼbʼisa unbʼooj vaaʼ",
+      "example_spa": "No tienes tiempo de calentar un mi poco de agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "6aeaa9c7-ed6e-4f4f-8938-009763cef482"
+}

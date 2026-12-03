@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼoola",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hijo (de hombre)",
+  "definitionDialect": "",
+  "additional_text": "SQS Akʼool, kʼoolaaj var Kʼaol s Kʼool",
+  "examples": [
+    {
+      "example_maya": "Xhas ibʼii ikʼool kunpapeʼ",
+      "example_spa": "El hijo de mi tío se llama Jacinto",
+      "dialect": null
+    }
+  ],
+  "uuid": "621dc364-8b49-4f37-9889-ecf73ebf6644"
+}

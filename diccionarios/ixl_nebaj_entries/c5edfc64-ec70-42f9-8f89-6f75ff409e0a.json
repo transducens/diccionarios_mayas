@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mutzkin",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Amontonado (a) Humilde; persona callada que no habla mucho",
+  "definitionDialect": "",
+  "additional_text": "Adj Amutzkin P Mutz",
+  "examples": [
+    {
+      "example_maya": "Akʼal u mutzkin ixiʼm",
+      "example_spa": "El maíz amontonado está mojado",
+      "dialect": null
+    }
+  ],
+  "uuid": "c5edfc64-ec70-42f9-8f89-6f75ff409e0a"
+}

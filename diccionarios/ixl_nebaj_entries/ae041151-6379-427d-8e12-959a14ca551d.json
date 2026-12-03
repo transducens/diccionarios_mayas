@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼayaʼtichil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tener agrura",
+  "definitionDialect": "",
+  "additional_text": "VI Kʼayaʼti Kʼayaʼt SCS Kʼayaʼ",
+  "examples": [
+    {
+      "example_maya": "Kat kʼayaʼt in taʼn ok txikon",
+      "example_spa": "El frijol me dio agrura",
+      "dialect": null
+    }
+  ],
+  "uuid": "ae041151-6379-427d-8e12-959a14ca551d"
+}

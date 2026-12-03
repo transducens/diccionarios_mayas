@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aa koʼm",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Aldeano",
+  "definitionDialect": "",
+  "additional_text": "Gent Aa koʼmaj s Koʼm",
+  "examples": [
+    {
+      "example_maya": "Kat tzumebʼ ixoj Ei tukʼ maʼl u aa koʼm",
+      "example_spa": "Elena se casó con un aldeano",
+      "dialect": null
+    }
+  ],
+  "uuid": "b45dde01-28e8-4c44-ac1c-ebec7f3e06bf"
+}

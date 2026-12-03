@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txaklebʼal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Parada, estacionamiento",
+  "definitionDialect": "es",
+  "additional_text": "SInv Atxaklebʼal, txaklebʼalaj",
+  "examples": [
+    {
+      "example_maya": "Aʼ kat vaqʼ katkan u kaaro tu txaklebʼal",
+      "example_spa": "Yo dejé el carro en el estacionamiento",
+      "dialect": null
+    }
+  ],
+  "uuid": "3a72008c-1303-4198-95c4-e2f2e1ef1433"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xulinaal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Curandero de nacidos o quemaduras",
+  "definitionDialect": "",
+  "additional_text": "SInv Axulinaal, xulinaalaj",
+  "examples": [
+    {
+      "example_maya": "Ni kusaʼ maj xulinaal tetz tzʼeʼchil",
+      "example_spa": "Necesitamos un curandero para quemadura",
+      "dialect": null
+    }
+  ],
+  "uuid": "0f89f173-d8db-4066-8a49-0fc4f56ac2af"
+}

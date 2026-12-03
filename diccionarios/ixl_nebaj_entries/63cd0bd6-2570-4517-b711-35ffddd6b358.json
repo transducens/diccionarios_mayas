@@ -1,0 +1,19 @@
+{
+  "entryWord": "Taraatiʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer trato",
+  "definitionDialect": "",
+  "additional_text": "VT Ataraati, taraatin",
+  "examples": [
+    {
+      "example_maya": "¿Kam kat ataraati tukʼ ixoj El eʼte?",
+      "example_spa": "¿Qué trato hiciste con Elena ayer?",
+      "dialect": null
+    }
+  ],
+  "uuid": "63cd0bd6-2570-4517-b711-35ffddd6b358"
+}

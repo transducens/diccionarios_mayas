@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jankʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cuánto,(s) Todo Más que",
+  "definitionDialect": "",
+  "additional_text": "PartInter PartInter Jankʼal",
+  "examples": [
+    {
+      "example_maya": "¿Jankʼal aqʼon kat abʼana?",
+      "example_spa": "¿Qué cantidad de trabajo hiciste?",
+      "dialect": null
+    }
+  ],
+  "uuid": "50fa61d3-2a04-4f94-b59a-36d6d1cf62e5"
+}

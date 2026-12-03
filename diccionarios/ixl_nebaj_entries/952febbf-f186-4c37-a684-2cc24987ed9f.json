@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lekbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Guacal, huacal, cuchara, pala",
+  "definitionDialect": "",
+  "additional_text": "SInst Alekbʼal lekbʼalaj",
+  "examples": [
+    {
+      "example_maya": "Il u lekbʼal at xeʼ aʼ",
+      "example_spa": "El guacal está en el agua",
+      "dialect": null
+    }
+  ],
+  "uuid": "952febbf-f186-4c37-a684-2cc24987ed9f"
+}

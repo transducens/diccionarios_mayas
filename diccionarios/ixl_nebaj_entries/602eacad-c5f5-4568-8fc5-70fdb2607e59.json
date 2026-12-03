@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kakav",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cacao",
+  "definitionDialect": "",
+  "additional_text": "SInv Akakav, kakavaj s Kakav Cacao",
+  "examples": [
+    {
+      "example_maya": "Vava kaʼvaʼl kʼaʼj kakav maʼx yaabʼ",
+      "example_spa": "El año pasado sembré dos cuerdas de cacao",
+      "dialect": null
+    }
+  ],
+  "uuid": "602eacad-c5f5-4568-8fc5-70fdb2607e59"
+}

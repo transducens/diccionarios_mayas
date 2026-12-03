@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼolobʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Huevo",
+  "definitionDialect": "",
+  "additional_text": "SInv Akʼolobʼ, kʼolobʼaj s Kʼolobʼ",
+  "examples": [
+    {
+      "example_maya": "Maʼt ikʼayi ak unnan kʼolobʼ tu kʼayibʼal",
+      "example_spa": "Mi tía se fue a vender huevos al mercado",
+      "dialect": null
+    }
+  ],
+  "uuid": "a0adf212-95a3-47f6-85e6-c6fcae41696d"
+}

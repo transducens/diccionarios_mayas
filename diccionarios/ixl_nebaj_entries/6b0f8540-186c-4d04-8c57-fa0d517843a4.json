@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xamel",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Después",
+  "definitionDialect": "",
+  "additional_text": "AdvT",
+  "examples": [
+    {
+      "example_maya": "Xamel laʼ jajin te ak unbʼaal",
+      "example_spa": "Después me vas a pedir a mi papá",
+      "dialect": null
+    }
+  ],
+  "uuid": "6b0f8540-186c-4d04-8c57-fa0d517843a4"
+}

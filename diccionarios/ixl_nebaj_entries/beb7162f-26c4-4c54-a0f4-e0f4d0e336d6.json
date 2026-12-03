@@ -1,0 +1,19 @@
+{
+  "entryWord": "Voxhiʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Llevar puñito como sal, azúcar",
+  "definitionDialect": "Español",
+  "additional_text": "VT Avoxhi, voxhin",
+  "examples": [
+    {
+      "example_maya": "Voxhitzan unbʼooj vatzʼam",
+      "example_spa": "Traeme un puñito de sal",
+      "dialect": null
+    }
+  ],
+  "uuid": "beb7162f-26c4-4c54-a0f4-e0f4d0e336d6"
+}

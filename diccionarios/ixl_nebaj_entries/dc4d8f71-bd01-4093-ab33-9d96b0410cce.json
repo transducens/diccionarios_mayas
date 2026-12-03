@@ -1,0 +1,24 @@
+{
+  "entryWord": "Valkin",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pesado en andar o trabajar; decaído",
+  "definitionDialect": "spa",
+  "additional_text": "Adj",
+  "examples": [
+    {
+      "example_maya": "Aʼ chit valki nixojeʼ vas veeʼ",
+      "example_spa": "Está muy decaída la mujer",
+      "dialect": null
+    },
+    {
+      "example_maya": "Valkin chit maʼl ok najeʼ tiʼ ixaaneʼ",
+      "example_spa": "Ese hombre es pesado para andar",
+      "dialect": null
+    }
+  ],
+  "uuid": "dc4d8f71-bd01-4093-ab33-9d96b0410cce"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Maxil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Broma, engaño, chiste",
+  "definitionDialect": "",
+  "additional_text": "SInv Amaxil, maxilaj",
+  "examples": [
+    {
+      "example_maya": "Yeʼ nisaʼ ixoj Roʼs maxil",
+      "example_spa": "A Rosa no le gusta la broma",
+      "dialect": null
+    }
+  ],
+  "uuid": "c7d411f2-d1d2-4e63-b649-46a7390bb633"
+}

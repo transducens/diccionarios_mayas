@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼenemeen",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Diario, siempre, toda la vida",
+  "definitionDialect": "",
+  "additional_text": "AdvT Var Bʼenameen Adv Bʼenemeen",
+  "examples": [
+    {
+      "example_maya": "Bʼenemeen chit ni tachin u xaak",
+      "example_spa": "El niño se baña a diario",
+      "dialect": null
+    }
+  ],
+  "uuid": "4af1fac5-9515-4439-972f-f7762a305e8f"
+}

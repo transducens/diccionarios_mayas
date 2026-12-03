@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vinaj vaaxil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Veintiocho (28)",
+  "definitionDialect": "",
+  "additional_text": "NúmCard",
+  "examples": [
+    {
+      "example_maya": "Vinaj vaaxiil ichʼ laʼ ul ak unbʼaal tu piinka",
+      "example_spa": "El veintiocho de este mes viene mi papá de la costa",
+      "dialect": null
+    }
+  ],
+  "uuid": "346f7639-30e2-40a1-b96f-18d3a4aaaa92"
+}

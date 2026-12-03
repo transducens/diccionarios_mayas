@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yutqʼichil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Reventarse",
+  "definitionDialect": "",
+  "additional_text": "VI Yutqʼi",
+  "examples": [
+    {
+      "example_maya": "Yutqʼichil kat ibʼan u ijvil tan qʼaʼl veʼteʼ",
+      "example_spa": "El lazo se reventó sólo porque ya está todo viejo",
+      "dialect": null
+    }
+  ],
+  "uuid": "8fdc42ff-a19e-4dab-8d9b-7c41bb916315"
+}

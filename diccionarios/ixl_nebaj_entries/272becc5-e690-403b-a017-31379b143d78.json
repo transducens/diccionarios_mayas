@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chaskin",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Aperchado, da (tortillas, papeles, platos, etc)",
+  "definitionDialect": "",
+  "additional_text": "Adj P Chas",
+  "examples": [
+    {
+      "example_maya": "Aʼ chit mamaʼla chaskin uʼuj at viʼ meexha",
+      "example_spa": "Sobre la mesa hay muchos papeles aperchados",
+      "dialect": null
+    }
+  ],
+  "uuid": "272becc5-e690-403b-a017-31379b143d78"
+}

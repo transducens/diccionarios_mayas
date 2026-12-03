@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼujlich",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Frijol de mata",
+  "definitionDialect": "",
+  "additional_text": "SInv Akʼujlich Kʼujlich",
+  "examples": [
+    {
+      "example_maya": "Ni tava ak unbʼaal kʼujlich",
+      "example_spa": "Mi papá siembra frijol de mata",
+      "dialect": null
+    }
+  ],
+  "uuid": "0dd52e44-0f38-4de1-b8e6-e4e320a39568"
+}

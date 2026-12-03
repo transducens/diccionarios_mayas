@@ -1,0 +1,19 @@
+{
+  "entryWord": "Simaroon",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Arisco, cimarrón",
+  "definitionDialect": "",
+  "additional_text": "Adj Cimarrón",
+  "examples": [
+    {
+      "example_maya": "Simaroon chit maʼl ichicham ak unbʼaal ati as aʼ chit mamʼla chʼuʼjeʼ",
+      "example_spa": "Tan arisco y bravo que es el marrano que tiene mi papá",
+      "dialect": null
+    }
+  ],
+  "uuid": "afe2a260-bb34-4ca4-b211-97d5c6576697"
+}

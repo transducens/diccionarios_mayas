@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼajoʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tamalón para llevar al trabajo",
+  "definitionDialect": "",
+  "additional_text": "SInv Atzʼajoʼm, tzʼajoʼmaj",
+  "examples": [
+    {
+      "example_maya": "Okoj tzʼajoʼm tan laʼ bʼen oʼ tu kuviaaja",
+      "example_spa": "Hagan tamales grandes porque nos vamos al viaje",
+      "dialect": null
+    }
+  ],
+  "uuid": "d35ae7d2-6497-48af-a6a7-4b77fd181c1b"
+}

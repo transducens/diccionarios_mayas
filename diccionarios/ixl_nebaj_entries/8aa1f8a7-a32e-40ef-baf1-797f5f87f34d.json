@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzeʼleibʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sonreírse",
+  "definitionDialect": "",
+  "additional_text": "VRefl",
+  "examples": [
+    {
+      "example_maya": "Asoj laʼ uch tzeʼle ibʼ pes echeʼ kʼaxkʼo koj tul unviʼ",
+      "example_spa": "Si se van a sonreír de uno yo me enojo",
+      "dialect": null
+    }
+  ],
+  "uuid": "8aa1f8a7-a32e-40ef-baf1-797f5f87f34d"
+}

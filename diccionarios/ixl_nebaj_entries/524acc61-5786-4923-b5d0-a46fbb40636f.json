@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txʼumil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estrella",
+  "definitionDialect": "",
+  "additional_text": "SInv Atxʼumil",
+  "examples": [
+    {
+      "example_maya": "Saqʼi veʼt sqʼejal tan at txʼumil",
+      "example_spa": "Mañana estará claro porque hay estrellas",
+      "dialect": null
+    }
+  ],
+  "uuid": "524acc61-5786-4923-b5d0-a46fbb40636f"
+}

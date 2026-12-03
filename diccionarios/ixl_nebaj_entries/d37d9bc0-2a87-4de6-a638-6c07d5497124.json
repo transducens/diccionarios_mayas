@@ -1,0 +1,19 @@
+{
+  "entryWord": "Rumiʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tirar",
+  "definitionDialect": "",
+  "additional_text": "VT Arumi, rumin PP Rumimal Tirado SAgen Ruminaal Persona que tira SInst Rumibʼal Instrumento para tirar VT Rumi",
+  "examples": [
+    {
+      "example_maya": "Kat unrumi maʼl kʼubʼ tiʼ txoo",
+      "example_spa": "Yo le tiré una piedra al animal",
+      "dialect": null
+    }
+  ],
+  "uuid": "d37d9bc0-2a87-4de6-a638-6c07d5497124"
+}

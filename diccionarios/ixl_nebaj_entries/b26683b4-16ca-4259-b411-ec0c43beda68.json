@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzamkabʼanchil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Rajarse varias cosas",
+  "definitionDialect": "spa",
+  "additional_text": "VT",
+  "examples": [
+    {
+      "example_maya": "Taʼn chiteʼ kat xeʼt unqʼa txʼiʼ tzamkabʼani tiʼ lee",
+      "example_spa": "Los perros tan rápido empezaron a comer y despedazar las tortillas",
+      "dialect": null
+    }
+  ],
+  "uuid": "b26683b4-16ca-4259-b411-ec0c43beda68"
+}

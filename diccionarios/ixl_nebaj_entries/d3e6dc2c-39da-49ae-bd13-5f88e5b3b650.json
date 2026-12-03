@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼoʼl",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Bola de lodo, arena o masa",
+  "definitionDialect": "",
+  "additional_text": "SInv Akʼoʼl Var Oʼl s Kʼoʼl",
+  "examples": [
+    {
+      "example_maya": "Kat ibʼan ixoj Xhiv kʼoʼl te u cheʼ",
+      "example_spa": "Juana hizo una bola de masa",
+      "dialect": null
+    }
+  ],
+  "uuid": "d3e6dc2c-39da-49ae-bd13-5f88e5b3b650"
+}

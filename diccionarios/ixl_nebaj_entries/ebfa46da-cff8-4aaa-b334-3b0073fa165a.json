@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼaqʼ kampaano",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Badajo",
+  "definitionDialect": "",
+  "additional_text": "Sds s Bʼaqʼ s Kampaano",
+  "examples": [
+    {
+      "example_maya": "Kat ichukʼul tibʼ u bʼaqʼ kampaano",
+      "example_spa": "Ya se oxidó el badajo de la campana",
+      "dialect": null
+    }
+  ],
+  "uuid": "ebfa46da-cff8-4aaa-b334-3b0073fa165a"
+}

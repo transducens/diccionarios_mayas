@@ -1,0 +1,19 @@
+{
+  "entryWord": "Votzʼkabʼanchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer ruido la tostada al partirla, hacer ruido",
+  "definitionDialect": "Español",
+  "additional_text": "VI Vootzʼkabʼan-i",
+  "examples": [
+    {
+      "example_maya": "Votzʼkabʼan kuxh axh tukʼ vootzʼ",
+      "example_spa": "Que tronazón la que haces con la tostada",
+      "dialect": null
+    }
+  ],
+  "uuid": "5bcb3cc0-6ca4-4bef-84d9-965b77368995"
+}

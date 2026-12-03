@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chʼoniibʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Colgarse",
+  "definitionDialect": "",
+  "additional_text": "VRefl Achʼon avibʼ P Chʼon",
+  "examples": [
+    {
+      "example_maya": "Kat ichʼon tibʼ u xaak tiʼ maʼl u kaaro",
+      "example_spa": "El niño se colgó de un carro",
+      "dialect": null
+    }
+  ],
+  "uuid": "fe5272b6-bb6f-4190-8158-a8e3e1bc98af"
+}

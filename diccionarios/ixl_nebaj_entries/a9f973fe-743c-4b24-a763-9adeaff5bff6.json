@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼaatzʼo",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Húmedo (terreno)",
+  "definitionDialect": "",
+  "additional_text": "Adj Tzʼaatzʼoaj",
+  "examples": [
+    {
+      "example_maya": "Tzʼaatzʼomin kuxh unbʼiil ok txʼavaʼ",
+      "example_spa": "El terreno es muy húmedo",
+      "dialect": null
+    }
+  ],
+  "uuid": "a9f973fe-743c-4b24-a763-9adeaff5bff6"
+}

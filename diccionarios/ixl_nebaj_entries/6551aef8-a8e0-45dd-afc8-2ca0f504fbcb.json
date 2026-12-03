@@ -1,0 +1,24 @@
+{
+  "entryWord": "Yakol",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Negociante, comerciante",
+  "definitionDialect": "",
+  "additional_text": "SInv Ayakol, yakolaj",
+  "examples": [
+    {
+      "example_maya": "Yakol kʼolobʼ kuxh ixojeʼ",
+      "example_spa": "Esa mujer es negociante de huevos",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kalabʼ chit yakol ixiʼm at tu bʼey",
+      "example_spa": "Hay muchos negociantes de maíz en el camino",
+      "dialect": null
+    }
+  ],
+  "uuid": "6551aef8-a8e0-45dd-afc8-2ca0f504fbcb"
+}

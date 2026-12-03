@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txakonsaʼm",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Utilizarlo, usarlo, servir",
+  "definitionDialect": "",
+  "additional_text": "VT Atxakonsa, txakonsan",
+  "examples": [
+    {
+      "example_maya": "Ma kat abʼanlu tuch atxakonsaʼm?",
+      "example_spa": "Ya preparaste todo lo necesario?",
+      "dialect": null
+    }
+  ],
+  "uuid": "7b3a19fd-fb8e-491f-ae12-49878836d1d0"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Alav",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tepezcuintle",
+  "definitionDialect": "",
+  "additional_text": "SInv Avalav s Alav",
+  "examples": [
+    {
+      "example_maya": "Kat itxiy untxʼiʼ maʼl u alav eʼte",
+      "example_spa": "Mi perro cazó ayer un tepezcuintle ",
+      "dialect": null
+    }
+  ],
+  "uuid": "a6e10560-0730-4896-977a-f2b0c277194e"
+}

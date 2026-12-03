@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pechich",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Malacate",
+  "definitionDialect": "",
+  "additional_text": "SInv Apechich, pechichaj",
+  "examples": [
+    {
+      "example_maya": "Kat taqʼ ixoj Xhiv ipechich kʼam te ixoj Maʼl",
+      "example_spa": "Juana le prestó su malacate a María",
+      "dialect": null
+    }
+  ],
+  "uuid": "5331f65f-31a3-4c73-b4d7-620dbe122381"
+}

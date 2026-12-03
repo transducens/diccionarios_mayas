@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼaxchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Adelantarse",
+  "definitionDialect": "",
+  "additional_text": "VI Bʼaxi VI Bʼax",
+  "examples": [
+    {
+      "example_maya": "Kat bʼax naj Luʼ vatz unqʼa imool",
+      "example_spa": "Pedro se adelantó a sus compañeros",
+      "dialect": null
+    }
+  ],
+  "uuid": "445f23ad-c2eb-4940-8975-d74e9d7fd37c"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼaʼlaʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Echar agua caliente",
+  "definitionDialect": "",
+  "additional_text": "VT Atzʼaʼla, tzʼaʼlan",
+  "examples": [
+    {
+      "example_maya": "Tzʼaʼlamal toj ixoj chi nu vabʼi",
+      "example_spa": "Me parece que se quemó su pie con agua caliente",
+      "dialect": null
+    }
+  ],
+  "uuid": "4de56c7b-d22d-4d27-a2aa-386bfb373223"
+}

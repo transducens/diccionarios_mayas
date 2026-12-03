@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ekʼiʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Adornar con pie de gallo",
+  "definitionDialect": "",
+  "additional_text": "VT Evekʼi, ekʼin Ekʼi s Ekʼ",
+  "examples": [
+    {
+      "example_maya": "Kat tekʼil chajnaj ikabʼal",
+      "example_spa": "Ellos ya adornaron sus casas con pie de gallo",
+      "dialect": null
+    }
+  ],
+  "uuid": "cf5c5e43-65d2-47a7-bd65-81171a337b42"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pom",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Copal para quemar",
+  "definitionDialect": "",
+  "additional_text": "SInv Apom, pomaj",
+  "examples": [
+    {
+      "example_maya": "Ni kʼachpu pom vatz kurus",
+      "example_spa": "Se quema copal frente a la cruz",
+      "dialect": null
+    }
+  ],
+  "uuid": "79a243fd-abfd-46e9-ac73-7261a104d2c9"
+}

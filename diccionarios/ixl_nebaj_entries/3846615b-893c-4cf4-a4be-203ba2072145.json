@@ -1,0 +1,19 @@
+{
+  "entryWord": "Koe",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Dentro de cinco días",
+  "definitionDialect": "",
+  "additional_text": "AdvT",
+  "examples": [
+    {
+      "example_maya": "Koe la oon in",
+      "example_spa": "Llegaré dentro de cinco días",
+      "dialect": null
+    }
+  ],
+  "uuid": "3846615b-893c-4cf4-a4be-203ba2072145"
+}

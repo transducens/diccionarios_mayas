@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yutzʼunchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Causar picazones",
+  "definitionDialect": "",
+  "additional_text": "VI Yutzʼuni",
+  "examples": [
+    {
+      "example_maya": "Kat xeʼt chan yok ukʼeʼ yutzʼuni tu unviʼ",
+      "example_spa": "Ya empezó a causar picazón el piojo en mi cabeza",
+      "dialect": null
+    }
+  ],
+  "uuid": "5cad7f7e-e61a-49f3-b607-d8202ba0547b"
+}

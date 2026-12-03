@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼaluʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Revolcar (perros)",
+  "definitionDialect": "",
+  "additional_text": "VT Abʼalu, bʼalun SInv",
+  "examples": [
+    {
+      "example_maya": "Kat Ibʼalu yaabʼtxʼiʼ vas untxʼiʼ",
+      "example_spa": "El perro con rabia revolcó a mi perro",
+      "dialect": null
+    }
+  ],
+  "uuid": "1d27ad66-4408-45d2-a6e4-63981de70a63"
+}

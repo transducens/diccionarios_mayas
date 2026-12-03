@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pakʼunchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estar boca arriba",
+  "definitionDialect": "",
+  "additional_text": "vi Pakʼuni",
+  "examples": [
+    {
+      "example_maya": "Vaʼl kuxh ipakʼun unqʼa talintxaʼ vatz qʼanal",
+      "example_spa": "Los niños están boca arriba en el patio",
+      "dialect": null
+    }
+  ],
+  "uuid": "e8cbc045-bcef-4bf6-a132-876b4a0d65ea"
+}

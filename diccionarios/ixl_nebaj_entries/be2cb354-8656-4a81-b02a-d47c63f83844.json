@@ -1,0 +1,19 @@
+{
+  "entryWord": "Poro",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pero",
+  "definitionDialect": "",
+  "additional_text": "Conj Pero",
+  "examples": [
+    {
+      "example_maya": "Poro antik naj lochoni vila",
+      "example_spa": "Pero yo vi que él estuvo ayudando",
+      "dialect": null
+    }
+  ],
+  "uuid": "be2cb354-8656-4a81-b02a-d47c63f83844"
+}

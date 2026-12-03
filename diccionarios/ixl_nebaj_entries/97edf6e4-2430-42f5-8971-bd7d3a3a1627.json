@@ -1,0 +1,19 @@
+{
+  "entryWord": "Saachbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Campo para jugar",
+  "definitionDialect": "",
+  "additional_text": "sInv Asaachbʼal, saachbʼalaj vi Saach",
+  "examples": [
+    {
+      "example_maya": "Kat untzʼej kan unsuʼt tu saachbʼal",
+      "example_spa": "Dejé perdido mi pañuelo en el campo",
+      "dialect": null
+    }
+  ],
+  "uuid": "97edf6e4-2430-42f5-8971-bd7d3a3a1627"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "Txakleʼle",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Parado",
+  "definitionDialect": "",
+  "additional_text": "P var Txakli var Txaklich",
+  "examples": [
+    {
+      "example_maya": "Txakleʼl kuxh naj Teʼk junqʼii tiʼ itxʼebʼlu ixoj Maʼleʼ",
+      "example_spa": "Diego se mantiene parado por esperar a María",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kat kuxh kam naj txakli",
+      "example_spa": "El se murió estando de pie",
+      "dialect": null
+    }
+  ],
+  "uuid": "aa392757-3c3f-4f5a-90ec-85a6a00d4010"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaom",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Quetzalillo Tipo de pájaro parecido al quetzal",
+  "definitionDialect": "",
+  "additional_text": "SInv Akaom Kaom",
+  "examples": [
+    {
+      "example_maya": "Kat vil maʼl u kaom eʼte",
+      "example_spa": "Ayer vi un quetzalillo",
+      "dialect": null
+    }
+  ],
+  "uuid": "e28dba34-7fdb-45d3-84cf-d1efa9b1eb3d"
+}

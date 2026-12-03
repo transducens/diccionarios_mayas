@@ -1,0 +1,24 @@
+{
+  "entryWord": "Xaʼvaʼm",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Arrojar, vomitar",
+  "definitionDialect": "",
+  "additional_text": "VT Xaʼvan PP Xaʼvamal Vomitado",
+  "examples": [
+    {
+      "example_maya": "Kat axaʼva u tzʼeʼnaʼj",
+      "example_spa": "Vomitaste el trago",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kat ixaʼva naj u tzʼeʼnaʼj",
+      "example_spa": "El hombre arrojó por el trago",
+      "dialect": null
+    }
+  ],
+  "uuid": "76f9bbe3-0720-4db8-ba96-8df872e37135"
+}

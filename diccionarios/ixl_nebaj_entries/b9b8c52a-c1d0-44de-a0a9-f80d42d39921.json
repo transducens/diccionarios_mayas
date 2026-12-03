@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yak",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gato de monte",
+  "definitionDialect": "",
+  "additional_text": "SInv Ayak, yakaj",
+  "examples": [
+    {
+      "example_maya": "Kat vil maʼl u yak",
+      "example_spa": "Yo vi un gato de monte",
+      "dialect": null
+    }
+  ],
+  "uuid": "b9b8c52a-c1d0-44de-a0a9-f80d42d39921"
+}

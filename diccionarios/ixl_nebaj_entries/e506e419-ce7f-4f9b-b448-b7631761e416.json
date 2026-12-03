@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xeʼt",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Dijo",
+  "definitionDialect": "",
+  "additional_text": "Par",
+  "examples": [
+    {
+      "example_maya": "Kam stiʼ yeʼ niik eteqʼotzan etuʼuj? taqʼ ixet naj sqiʼ",
+      "example_spa": "Por qué no trajeron sus papeles? Nos dijo él",
+      "dialect": null
+    }
+  ],
+  "uuid": "e506e419-ce7f-4f9b-b448-b7631761e416"
+}

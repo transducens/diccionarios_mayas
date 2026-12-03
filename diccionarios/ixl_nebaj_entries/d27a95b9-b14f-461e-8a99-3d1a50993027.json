@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tʼiʼkin",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gordo (a), galán (a)",
+  "definitionDialect": "",
+  "additional_text": "SInv Tʼiʼkinaj P Tʼiʼ",
+  "examples": [
+    {
+      "example_maya": "Aʼ chit tʼiʼkin ixojeʼ u vixqeleʼ",
+      "example_spa": "Qué galana es mi esposa",
+      "dialect": null
+    }
+  ],
+  "uuid": "d27a95b9-b14f-461e-8a99-3d1a50993027"
+}

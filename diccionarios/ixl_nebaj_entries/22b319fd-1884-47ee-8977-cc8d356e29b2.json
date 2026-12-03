@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vekʼkabʼanchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hacer ruido",
+  "definitionDialect": "",
+  "additional_text": "VI Vekʼkabʼani",
+  "examples": [
+    {
+      "example_maya": "Vekʼkabʼan chit unqʼa tzuy viʼ kabʼal",
+      "example_spa": "Cómo hacen de ruido las ratas en el tapanco",
+      "dialect": null
+    }
+  ],
+  "uuid": "22b319fd-1884-47ee-8977-cc8d356e29b2"
+}

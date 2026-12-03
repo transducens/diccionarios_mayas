@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txeqʼoʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Macear con el extremo de un palo, amartillar",
+  "definitionDialect": "",
+  "additional_text": "VT Atxeqʼa, txeqʼon",
+  "examples": [
+    {
+      "example_maya": "Txeqʼoʼm kat ibʼan naj Luxh cheel",
+      "example_spa": "Luis estuvo maceando",
+      "dialect": null
+    }
+  ],
+  "uuid": "a6c72d0a-c540-4b63-b9ab-1504f88506b1"
+}

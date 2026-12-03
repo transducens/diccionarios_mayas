@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chʼex",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Préstamo",
+  "definitionDialect": "",
+  "additional_text": "SInv Achʼex, chʼexaj s Chʼex",
+  "examples": [
+    {
+      "example_maya": "Yeʼl unchʼex unqʼavisate",
+      "example_spa": "No he devuelto el préstamo",
+      "dialect": null
+    }
+  ],
+  "uuid": "1e7ac8f5-e2d2-4541-bdda-fdfd64d7a9f1"
+}

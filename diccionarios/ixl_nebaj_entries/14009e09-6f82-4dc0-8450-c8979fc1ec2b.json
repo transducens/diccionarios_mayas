@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lasel",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Buen mandadero, ra Dícese de la tortilla que se levanta fácilmente del comal sin pegarse",
+  "definitionDialect": "",
+  "additional_text": "Adj P Las",
+  "examples": [
+    {
+      "example_maya": "Lasel chit itxakpu u lee tu samich",
+      "example_spa": "La tortilla se levanta fácilmente del comal",
+      "dialect": null
+    }
+  ],
+  "uuid": "14009e09-6f82-4dc0-8450-c8979fc1ec2b"
+}

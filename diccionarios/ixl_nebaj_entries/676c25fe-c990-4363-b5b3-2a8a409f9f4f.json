@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qiʼleʼl",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Persona acostada, palo tendido en el suelo",
+  "definitionDialect": "",
+  "additional_text": "P P Qiʼ",
+  "examples": [
+    {
+      "example_maya": "Qiʼleʼl maʼl u txʼiʼla txoo tu bʼey tul kat pal in",
+      "example_spa": "Cuando pasé, una culebra estaba tendida en el suelo",
+      "dialect": null
+    }
+  ],
+  "uuid": "676c25fe-c990-4363-b5b3-2a8a409f9f4f"
+}

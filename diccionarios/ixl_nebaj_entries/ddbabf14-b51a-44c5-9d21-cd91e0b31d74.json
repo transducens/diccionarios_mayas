@@ -1,0 +1,24 @@
+{
+  "entryWord": "Bʼiitel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Falta un poco",
+  "definitionDialect": "spa",
+  "additional_text": "En En Bʼiitel",
+  "examples": [
+    {
+      "example_maya": "Bʼiitel tolebʼ naj Xhun tiʼ taqʼon",
+      "example_spa": "A Juan le falta un poco para terminar su trabajo",
+      "dialect": null
+    },
+    {
+      "example_maya": "Bʼiitel tuleʼ",
+      "example_spa": "Viene entre poco, falta un poco (que venga)",
+      "dialect": null
+    }
+  ],
+  "uuid": "ddbabf14-b51a-44c5-9d21-cd91e0b31d74"
+}

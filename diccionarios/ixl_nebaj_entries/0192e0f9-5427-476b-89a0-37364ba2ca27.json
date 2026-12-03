@@ -1,0 +1,19 @@
+{
+  "entryWord": "Taxh",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Parece",
+  "definitionDialect": "",
+  "additional_text": "Part Var Texh",
+  "examples": [
+    {
+      "example_maya": "Taxh tul jabʼal nu vileʼ",
+      "example_spa": "Parece que va a llover",
+      "dialect": null
+    }
+  ],
+  "uuid": "0192e0f9-5427-476b-89a0-37364ba2ca27"
+}

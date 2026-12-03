@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzaqʼchil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Engordarse, cocer, madurarse",
+  "definitionDialect": "spa",
+  "additional_text": "VI Tzaqʼi",
+  "examples": [
+    {
+      "example_maya": "Tzaqʼchil maas kat ibʼan vas oo",
+      "example_spa": "El aguacate está pasado de maduro",
+      "dialect": null
+    }
+  ],
+  "uuid": "0cba891a-723c-404c-b296-ec9c3739d8eb"
+}

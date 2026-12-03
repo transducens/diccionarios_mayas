@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txaʼ txun",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Xinga de cal",
+  "definitionDialect": "",
+  "additional_text": "SCL Txaʼ atxun",
+  "examples": [
+    {
+      "example_maya": "Aʼ chit mamaʼla txaʼ txuneʼ xoʼl chanal",
+      "example_spa": "Entre el nixtamal hay mucha xinga de cal",
+      "dialect": null
+    }
+  ],
+  "uuid": "2f489c91-a73d-4920-8220-02054145be90"
+}

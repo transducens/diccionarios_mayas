@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pap",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tío, señor, don",
+  "definitionDialect": "",
+  "additional_text": "SInv Apap, papaj S Pap",
+  "examples": [
+    {
+      "example_maya": "At maʼl ikaay ak unpap",
+      "example_spa": "Mi tío tiene un caballo",
+      "dialect": null
+    }
+  ],
+  "uuid": "5d6d6d56-9eb9-4dd6-83a5-ee2a01272f37"
+}

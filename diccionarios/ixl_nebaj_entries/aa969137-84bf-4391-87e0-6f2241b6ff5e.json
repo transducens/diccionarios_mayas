@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mes",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gato",
+  "definitionDialect": "",
+  "additional_text": "SInv Ames, mesaj",
+  "examples": [
+    {
+      "example_maya": "Tzʼejxiy maʼl vas tal unmes",
+      "example_spa": "Ya se perdió un mi gatito",
+      "dialect": null
+    }
+  ],
+  "uuid": "aa969137-84bf-4391-87e0-6f2241b6ff5e"
+}

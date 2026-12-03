@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xuqʼpiʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tragar comida sin masticar Hacer objetos mal",
+  "definitionDialect": "",
+  "additional_text": "VT Axuqʼpi, xuqʼpin",
+  "examples": [
+    {
+      "example_maya": "Ok txʼiʼ kat xuqʼpin u chibʼ",
+      "example_spa": "El perro se tragó la carne",
+      "dialect": null
+    }
+  ],
+  "uuid": "733fe9dc-c7c3-4e9d-8029-f1a98e92d9d6"
+}

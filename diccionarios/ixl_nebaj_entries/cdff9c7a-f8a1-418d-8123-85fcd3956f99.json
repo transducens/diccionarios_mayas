@@ -1,0 +1,19 @@
+{
+  "entryWord": "Mam kajiqʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "Mam kaqiqʼ",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Huracán",
+  "definitionDialect": "",
+  "additional_text": "SCL Var Mam kaqiqʼ s Kakiqʼ",
+  "examples": [
+    {
+      "example_maya": "Eʼt kuʼ maʼl u tzeʼ taʼn mam kajqʼ",
+      "example_spa": "Ayer se cayó un árbol por el huracán",
+      "dialect": null
+    }
+  ],
+  "uuid": "cdff9c7a-f8a1-418d-8123-85fcd3956f99"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yakixh",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Inmediatamente, de una vez, al instante",
+  "definitionDialect": "",
+  "additional_text": "Par",
+  "examples": [
+    {
+      "example_maya": "Tul til ibʼuuqʼ maʼl u bʼalam, as yakixh xoʼvoj taʼn txoo",
+      "example_spa": "Cuando vio venir al león se asustó de una vez",
+      "dialect": null
+    }
+  ],
+  "uuid": "46e4d4ca-406c-47fc-b032-87b9f663452a"
+}

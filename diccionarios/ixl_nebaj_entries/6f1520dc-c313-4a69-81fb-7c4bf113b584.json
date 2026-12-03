@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tatxʼbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mordedura",
+  "definitionDialect": "",
+  "additional_text": "SLoc Atatxʼbʼal VT Tatxʼ",
+  "examples": [
+    {
+      "example_maya": "Kʼuch u tatxʼbʼal te aatzʼak",
+      "example_spa": "Muéstrele la mordedura al doctor",
+      "dialect": null
+    }
+  ],
+  "uuid": "6f1520dc-c313-4a69-81fb-7c4bf113b584"
+}

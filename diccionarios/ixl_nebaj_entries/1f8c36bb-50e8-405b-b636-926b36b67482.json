@@ -1,0 +1,19 @@
+{
+  "entryWord": "Palebʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pasarela; rastro (donde camina), vía",
+  "definitionDialect": "",
+  "additional_text": "SInv Apalebʼal, palebʼalaj vi Pal",
+  "examples": [
+    {
+      "example_maya": "Mam tenam nipal viʼ palebʼal",
+      "example_spa": "En la pasarela pasa mucha gente",
+      "dialect": null
+    }
+  ],
+  "uuid": "1f8c36bb-50e8-405b-b636-926b36b67482"
+}

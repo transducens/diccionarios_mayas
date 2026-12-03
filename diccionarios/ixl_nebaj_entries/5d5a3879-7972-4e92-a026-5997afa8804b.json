@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yaʼtz",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Aguacatecos",
+  "definitionDialect": "",
+  "additional_text": "SGen Ayaʼtz, yaʼtzaj",
+  "examples": [
+    {
+      "example_maya": "Taama chit unqʼa yaʼtz chaʼx sebʼooryo",
+      "example_spa": "A los aguacatecos les gusta mucho la cebolla cruda",
+      "dialect": null
+    }
+  ],
+  "uuid": "5d5a3879-7972-4e92-a026-5997afa8804b"
+}

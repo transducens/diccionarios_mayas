@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jaqʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Abajo, debajo",
+  "definitionDialect": "",
+  "additional_text": "AdvL AdvL Jaqʼ",
+  "examples": [
+    {
+      "example_maya": "Il u bʼoobʼal at jaqʼ meexha",
+      "example_spa": "El sombrero está debajo de la mesa",
+      "dialect": null
+    }
+  ],
+  "uuid": "b4d68ff6-25b9-49af-883e-cbcbb62adf0e"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼajiʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Despertar, desvelar",
+  "definitionDialect": "",
+  "additional_text": "VT Akʼaji, kʼajin VT Kʼaji",
+  "examples": [
+    {
+      "example_maya": "Kat ikʼaji in u sikʼiʼm aqʼbʼal",
+      "example_spa": "El grito que hubo anoche me despertó",
+      "dialect": null
+    }
+  ],
+  "uuid": "e76e7960-35ae-4495-afac-307445e43041"
+}

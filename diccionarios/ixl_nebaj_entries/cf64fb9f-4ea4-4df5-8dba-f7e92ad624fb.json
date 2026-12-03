@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzuʼk",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hierba parecida al güisquil con hojas pequeñas",
+  "definitionDialect": "spa",
+  "additional_text": "SInv Atzuʼk, tzuʼkaj",
+  "examples": [
+    {
+      "example_maya": "Aʼ chit veʼt mamaʼla tzuʼk kat itxiylu tibʼ viʼ koʼm",
+      "example_spa": "Mucha familia de güisquil que se enredó sobre la milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "cf64fb9f-4ea4-4df5-8dba-f7e92ad624fb"
+}

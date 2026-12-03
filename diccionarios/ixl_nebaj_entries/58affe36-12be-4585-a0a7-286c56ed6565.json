@@ -1,0 +1,19 @@
+{
+  "entryWord": "Seol",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Carpintero",
+  "definitionDialect": "",
+  "additional_text": "SAgen Aseol VT See",
+  "examples": [
+    {
+      "example_maya": "Kat teqʼo naj seol kaʼvaʼl xhiila tu kʼayibʼal",
+      "example_spa": "El carpintero se llevó dos sillas al mercado",
+      "dialect": null
+    }
+  ],
+  "uuid": "58affe36-12be-4585-a0a7-286c56ed6565"
+}

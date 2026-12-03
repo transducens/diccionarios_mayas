@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼulbʼalibʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Encuentro, punto de reunión",
+  "definitionDialect": "",
+  "additional_text": "Snp VT Kʼul",
+  "examples": [
+    {
+      "example_maya": "Echen kʼulbʼalibʼ Xeʼxuxkabʼ",
+      "example_spa": "El punto de reunión será en Xexuxcap",
+      "dialect": null
+    }
+  ],
+  "uuid": "80a74da3-5632-4453-8515-0458270da36c"
+}

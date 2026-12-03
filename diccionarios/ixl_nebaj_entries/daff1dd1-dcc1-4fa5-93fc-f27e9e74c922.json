@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vak",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Palo de cohete",
+  "definitionDialect": "",
+  "additional_text": "SInv Avak, vakaj",
+  "examples": [
+    {
+      "example_maya": "Maas itzʼeʼ u vakeʼ",
+      "example_spa": "El palo de cohete se quema bien",
+      "dialect": null
+    }
+  ],
+  "uuid": "daff1dd1-dcc1-4fa5-93fc-f27e9e74c922"
+}

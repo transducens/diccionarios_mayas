@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xach",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Lugar entre las ramas de un horcón o entre las piernas de un pantalón",
+  "definitionDialect": "",
+  "additional_text": "SInv",
+  "examples": [
+    {
+      "example_maya": "Maʼt unchuk unxacham tu xach vitz",
+      "example_spa": "Voy a buscar dos horcones al boquerón",
+      "dialect": null
+    }
+  ],
+  "uuid": "f37e4af6-3e70-4f0e-a8da-ecb87ed3b4cf"
+}

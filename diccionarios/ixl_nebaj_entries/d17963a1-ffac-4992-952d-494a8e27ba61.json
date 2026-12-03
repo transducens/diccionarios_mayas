@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jatu",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "¿Cuándo? Sólo se usa para preguntar en el futuro",
+  "definitionDialect": "",
+  "additional_text": "PartInterr Jat",
+  "examples": [
+    {
+      "example_maya": "¿Jatu la tzumebʼ axh tukʼ naj?",
+      "example_spa": "¿Cuándo te vas a casar con él?",
+      "dialect": null
+    }
+  ],
+  "uuid": "d17963a1-ffac-4992-952d-494a8e27ba61"
+}

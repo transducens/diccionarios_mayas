@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xalam",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Chicharra, retoño de cualquier planta",
+  "definitionDialect": "",
+  "additional_text": "SInv Axalam, xalamaj",
+  "examples": [
+    {
+      "example_maya": "Axh kat tzokʼon u xalam xuʼm",
+      "example_spa": "Usted cortó el retoño de la flor",
+      "dialect": null
+    }
+  ],
+  "uuid": "9d2730c8-9019-4fbe-a054-178c5c225b3f"
+}

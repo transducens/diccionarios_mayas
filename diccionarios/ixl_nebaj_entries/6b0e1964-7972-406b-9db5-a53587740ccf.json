@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼalam",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "León",
+  "definitionDialect": "",
+  "additional_text": "SInv Abʼalam, bʼalamaj S Bʼalam",
+  "examples": [
+    {
+      "example_maya": "Ibʼan u xaak ivatzibʼal maʼl bʼalam tu taʼuj,",
+      "example_spa": "El niño dibujó un león en su cuaderno",
+      "dialect": null
+    }
+  ],
+  "uuid": "6b0e1964-7972-406b-9db5-a53587740ccf"
+}

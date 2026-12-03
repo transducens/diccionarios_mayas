@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kapee",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Café",
+  "definitionDialect": "",
+  "additional_text": "SInv Akapee, kapeejaj S Kapee Café",
+  "examples": [
+    {
+      "example_maya": "Kat vukʼa maʼl picheel kapee",
+      "example_spa": "Me tomé un vaso de café",
+      "dialect": null
+    }
+  ],
+  "uuid": "1e1eec15-9b61-49b9-a978-262940dc8fbd"
+}

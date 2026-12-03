@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzaqʼta ibʼ",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Despedirse de, encargarse, recomendarse",
+  "definitionDialect": "spa",
+  "additional_text": "VRef",
+  "examples": [
+    {
+      "example_maya": "Tzaqʼta ibʼ kuxheʼ nibʼan chaʼmaj tan bʼen itzumel txuʼ tu piinka",
+      "example_spa": "Se están despidiendo ellos porque el esposo de ella se va a la costa",
+      "dialect": null
+    }
+  ],
+  "uuid": "9968e7ce-bb9c-428b-ab50-77bd646d7cb3"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Avan",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Animal doméstico",
+  "definitionDialect": "",
+  "additional_text": "SInv Avavan, avanaj s Avan",
+  "examples": [
+    {
+      "example_maya": "Nimal tavan ak unpap ati",
+      "example_spa": "Mi tío tiene muchos animales domésticos",
+      "dialect": null
+    }
+  ],
+  "uuid": "cdd31598-01d9-45a6-972b-af98d6ff2de3"
+}

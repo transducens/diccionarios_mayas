@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼuchbʼaʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Medir por cuartas",
+  "definitionDialect": "",
+  "additional_text": "VT Akʼuchbʼa, kʼuchbʼan VT Kʼuchbʼa",
+  "examples": [
+    {
+      "example_maya": "Nikʼuchbʼa ixoj Xhiv ichem",
+      "example_spa": "Juana mide su tejido por cuartas",
+      "dialect": null
+    }
+  ],
+  "uuid": "3278ec20-7c7d-4690-ab3f-1fdca57f2a14"
+}

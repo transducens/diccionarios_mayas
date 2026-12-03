@@ -1,0 +1,19 @@
+{
+  "entryWord": "Lajabʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Trampa para cazar hecha de madera",
+  "definitionDialect": "",
+  "additional_text": "SInv Alajabʼ, lajabʼaj",
+  "examples": [
+    {
+      "example_maya": "Kamnaj veʼt maʼl u txoo tu lajabʼ",
+      "example_spa": "En la trampa está muerto un animal",
+      "dialect": null
+    }
+  ],
+  "uuid": "71c14d7b-b850-4eb1-998c-63f0f38d6a42"
+}

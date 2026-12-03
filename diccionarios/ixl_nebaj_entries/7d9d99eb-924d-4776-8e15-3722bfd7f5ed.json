@@ -1,0 +1,19 @@
+{
+  "entryWord": "Sebʼooryo",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cebolla",
+  "definitionDialect": "",
+  "additional_text": "SInv Asebʼooryo, sebʼooryoaj Var Sibʼooryo Cebolla",
+  "examples": [
+    {
+      "example_maya": "Oʼvaʼl kaʼj sebʼooryo tok vava",
+      "example_spa": "Voy a sembrar cinco cuerdas de cebolla",
+      "dialect": null
+    }
+  ],
+  "uuid": "7d9d99eb-924d-4776-8e15-3722bfd7f5ed"
+}

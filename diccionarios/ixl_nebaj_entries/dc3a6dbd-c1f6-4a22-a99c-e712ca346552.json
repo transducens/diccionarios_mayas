@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chanaʼm",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Poner apodo o sobrenombre",
+  "definitionDialect": "",
+  "additional_text": "VT Achana, chanan VT Chana",
+  "examples": [
+    {
+      "example_maya": "Kat ichana naj Luʼ ibʼii itxiyoʼm",
+      "example_spa": "Pedro le puso apodo a su novia",
+      "dialect": null
+    }
+  ],
+  "uuid": "dc3a6dbd-c1f6-4a22-a99c-e712ca346552"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chixil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tipo de planta herbácea cuya hoja es parecida a la hoja de chilacayote",
+  "definitionDialect": "",
+  "additional_text": "SIinv Achixil Var Txixil S Chixil",
+  "examples": [
+    {
+      "example_maya": "Taama chit u vaakaxh chixil",
+      "example_spa": "A la vaca le gusta comer de este tipo de planta",
+      "dialect": null
+    }
+  ],
+  "uuid": "8939f873-a08d-4392-a645-503f852232f8"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tantariʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Calcular, tantear",
+  "definitionDialect": "",
+  "additional_text": "VT Atantari",
+  "examples": [
+    {
+      "example_maya": "Tok untantari jatvaʼl kintaal talal u chibʼeʼ",
+      "example_spa": "Voy a calcular cuántos quintales pesa la carne",
+      "dialect": null
+    }
+  ],
+  "uuid": "faac67d0-8498-4a68-bdab-7ce940c22fb2"
+}

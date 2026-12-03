@@ -1,0 +1,19 @@
+{
+  "entryWord": "Anabʼa",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hermana (de hombre)",
+  "definitionDialect": "",
+  "additional_text": "sqs Avanabʼ Anabʼaaj s Anabʼ",
+  "examples": [
+    {
+      "example_maya": "Maʼt ixoj vanabʼ tu tenam",
+      "example_spa": "Mi hermana se fue al pueblo",
+      "dialect": null
+    }
+  ],
+  "uuid": "e1d4b49c-9166-4f29-9df9-e6657cd58ced"
+}

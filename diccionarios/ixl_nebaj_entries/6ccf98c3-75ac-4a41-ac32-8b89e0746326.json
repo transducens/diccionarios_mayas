@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txaʼ sikʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Café en cáscara",
+  "definitionDialect": "",
+  "additional_text": "SDS Atxaʼ sikʼ, txaʼ asikʼ",
+  "examples": [
+    {
+      "example_maya": "Laʼ eeqʼotzan maʼj liivro unkapeej txaʼ sikʼ",
+      "example_spa": "Me traes una libra de café en cáscara",
+      "dialect": null
+    }
+  ],
+  "uuid": "6ccf98c3-75ac-4a41-ac32-8b89e0746326"
+}

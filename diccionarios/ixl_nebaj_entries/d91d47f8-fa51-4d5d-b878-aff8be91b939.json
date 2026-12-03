@@ -1,0 +1,19 @@
+{
+  "entryWord": "Yaʼnaj",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Terminado",
+  "definitionDialect": "",
+  "additional_text": "PP",
+  "examples": [
+    {
+      "example_maya": "Aʼ kuxh yaʼnaj katkan ineʼ tiʼ u aqʼoneʼ veʼ akʼuchkan sve",
+      "example_spa": "Yo sólo terminé el trabajo donde me habías indicado",
+      "dialect": null
+    }
+  ],
+  "uuid": "d91d47f8-fa51-4d5d-b878-aff8be91b939"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzanakʼbʼay",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tipo de gusano amarillo",
+  "definitionDialect": "spa",
+  "additional_text": "SInv Atzanakʼbʼay, tzanakʼbʼayaj",
+  "examples": [
+    {
+      "example_maya": "Kalabʼ chit tzanakʼ bʼay tu tyeempo koʼm",
+      "example_spa": "Hay muchos gusanos en tiempo de milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "20aab0ce-ee3e-421e-ae3a-31ec11611f1d"
+}

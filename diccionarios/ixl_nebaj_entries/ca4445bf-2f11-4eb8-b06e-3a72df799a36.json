@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xeembʼey",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Callejero",
+  "definitionDialect": "",
+  "additional_text": "SCL",
+  "examples": [
+    {
+      "example_maya": "Xeembʼey kuxh axheʼ estaneʼ yeʼl kuxh apuaj",
+      "example_spa": "Usted es un callejero por eso es que no tiene dinero",
+      "dialect": null
+    }
+  ],
+  "uuid": "ca4445bf-2f11-4eb8-b06e-3a72df799a36"
+}

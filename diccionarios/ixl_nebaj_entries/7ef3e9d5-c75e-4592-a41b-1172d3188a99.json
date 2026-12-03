@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kubʼaal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sol Dios",
+  "definitionDialect": "",
+  "additional_text": "SSP Bʼaal",
+  "examples": [
+    {
+      "example_maya": "Maʼt ibʼuuqʼ kubʼaal tul kat tzaa in tu tenam",
+      "example_spa": "Ya había salido el sol cuando me vine de mi pueblo",
+      "dialect": null
+    }
+  ],
+  "uuid": "7ef3e9d5-c75e-4592-a41b-1172d3188a99"
+}

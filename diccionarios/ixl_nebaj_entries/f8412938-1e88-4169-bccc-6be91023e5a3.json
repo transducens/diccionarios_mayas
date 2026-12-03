@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ibʼaal qʼesla bʼaal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Bisabuelo",
+  "definitionDialect": "",
+  "additional_text": "Sds Ibʼaal qʼesla abʼaal s Bʼaal Adj Qʼes",
+  "examples": [
+    {
+      "example_maya": "At laval ivajkʼal iyaabʼ ak unqʼesla bʼaal",
+      "example_spa": "Mi bisabuelo tiene ciento diez años",
+      "dialect": null
+    }
+  ],
+  "uuid": "f8412938-1e88-4169-bccc-6be91023e5a3"
+}

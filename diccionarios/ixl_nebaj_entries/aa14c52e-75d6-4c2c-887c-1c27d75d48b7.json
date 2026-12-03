@@ -1,0 +1,19 @@
+{
+  "entryWord": "Plaastiko",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Plástico",
+  "definitionDialect": "",
+  "additional_text": "SInv Aplaastiko Plástico",
+  "examples": [
+    {
+      "example_maya": "Maas chit tii unqʼa plaastiko xaʼp",
+      "example_spa": "Los zapatos de plástico son durables",
+      "dialect": null
+    }
+  ],
+  "uuid": "aa14c52e-75d6-4c2c-887c-1c27d75d48b7"
+}

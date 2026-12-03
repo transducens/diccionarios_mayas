@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xulukʼinchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Correr con velocidad",
+  "definitionDialect": "",
+  "additional_text": "VI Xulukʼini",
+  "examples": [
+    {
+      "example_maya": "Vaʼl chit ixulikʼin txʼiʼ tiʼ u chee",
+      "example_spa": "El perro cómo corre al venado",
+      "dialect": null
+    }
+  ],
+  "uuid": "5e4fe65a-48fc-4afa-9f8e-382a3ab256cc"
+}

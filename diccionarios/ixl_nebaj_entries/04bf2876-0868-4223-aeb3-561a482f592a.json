@@ -1,0 +1,19 @@
+{
+  "entryWord": "Peloote",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pelota",
+  "definitionDialect": "",
+  "additional_text": "SInv Apeloote, pelooteaj Pelota",
+  "examples": [
+    {
+      "example_maya": "Koʼ saachoj peloote txa Xhas",
+      "example_spa": "Vos Jacinto, vamos a jugar pelota",
+      "dialect": null
+    }
+  ],
+  "uuid": "04bf2876-0868-4223-aeb3-561a482f592a"
+}

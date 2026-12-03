@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chiriyon",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "tacuacín",
+  "definitionDialect": "",
+  "additional_text": "SInv Sinón Eqʼon Akʼatx s Chiriyon",
+  "examples": [
+    {
+      "example_maya": "Kat teqʼo ok chiriyon maʼl vas vakʼatx",
+      "example_spa": "El tacuacín me robó una gallina",
+      "dialect": null
+    }
+  ],
+  "uuid": "98cb8e37-a299-441d-969a-78ec31aa5810"
+}

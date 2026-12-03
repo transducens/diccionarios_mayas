@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chaxpoj",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Arena (amarilla)",
+  "definitionDialect": "",
+  "additional_text": "SInv Achaxpoj, chaxpojaj Var Txaxpoj s Poj",
+  "examples": [
+    {
+      "example_maya": "At chaxpoj tu untxʼavaʼ",
+      "example_spa": "En mi terreno hay arena amarilla",
+      "dialect": null
+    }
+  ],
+  "uuid": "da1a0a23-fe62-4b58-91d4-f1f9ded79b05"
+}

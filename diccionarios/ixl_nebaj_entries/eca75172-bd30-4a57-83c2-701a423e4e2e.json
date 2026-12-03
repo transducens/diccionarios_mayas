@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼajsal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ajuste",
+  "definitionDialect": "",
+  "additional_text": "SSP Itzʼajsal, tzʼajsalaj",
+  "examples": [
+    {
+      "example_maya": "Aʼ kuxh tzʼajsal vixiʼm tul veqʼo",
+      "example_spa": "Sólo el ajuste de mi maíz vengo a traer",
+      "dialect": null
+    }
+  ],
+  "uuid": "eca75172-bd30-4a57-83c2-701a423e4e2e"
+}

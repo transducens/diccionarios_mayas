@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chʼemoʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Desorillar quitarle un pedazo de la orilla a una cosa",
+  "definitionDialect": "",
+  "additional_text": "VT Achʼema, chʼemon",
+  "examples": [
+    {
+      "example_maya": "Kat ichʼem naj Luʼ itzʼi u ixkʼoʼm",
+      "example_spa": "Pedro le quitó un pedazo de la orilla a la teja",
+      "dialect": null
+    }
+  ],
+  "uuid": "3ac56b3c-5e88-4c3a-87d1-e89b56307b20"
+}

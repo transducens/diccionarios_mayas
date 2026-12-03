@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼanol xaʼp",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Zapatero",
+  "definitionDialect": "",
+  "additional_text": "scl vt Bʼan s Xaʼp",
+  "examples": [
+    {
+      "example_maya": "Kat ichus in u bʼanol xaʼp tiʼ ibʼanax xaʼp",
+      "example_spa": "El zapatero me enseñó a hacer zapatos",
+      "dialect": null
+    }
+  ],
+  "uuid": "58218ca3-ac8f-400e-9001-2b2e2317158e"
+}

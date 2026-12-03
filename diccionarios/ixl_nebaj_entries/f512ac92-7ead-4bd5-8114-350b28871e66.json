@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼey aʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Zanja, cuneta, arroyo, desagüe",
+  "definitionDialect": "",
+  "additional_text": "SDS Abʼey aʼ, bʼeyaj aʼ",
+  "examples": [
+    {
+      "example_maya": "At kaʼvaʼl bʼey aʼ tu unxʼavaʼ",
+      "example_spa": "En mi terreno hay dos arroyos",
+      "dialect": null
+    }
+  ],
+  "uuid": "f512ac92-7ead-4bd5-8114-350b28871e66"
+}

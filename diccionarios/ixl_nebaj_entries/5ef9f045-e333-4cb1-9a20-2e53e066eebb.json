@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼitzʼkabʼanchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gritar varios ratones con frecuencia",
+  "definitionDialect": "",
+  "additional_text": "VI Tzʼitzʼkabʼani",
+  "examples": [
+    {
+      "example_maya": "Vaʼl itzʼitzʼkabʼan tzuy tu oxkʼoʼm",
+      "example_spa": "Cómo gritan los ratones en las tejas",
+      "dialect": null
+    }
+  ],
+  "uuid": "5ef9f045-e333-4cb1-9a20-2e53e066eebb"
+}

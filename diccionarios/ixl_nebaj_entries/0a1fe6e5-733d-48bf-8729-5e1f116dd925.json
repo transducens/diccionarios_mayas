@@ -1,0 +1,19 @@
+{
+  "entryWord": "Salchʼil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Aldea Salquil, Nebaj",
+  "definitionDialect": "",
+  "additional_text": "Topón",
+  "examples": [
+    {
+      "example_maya": "Qal bʼen in tu salchʼil tukʼ vixqel",
+      "example_spa": "Mañana me voy a Salquil con mi esposa",
+      "dialect": null
+    }
+  ],
+  "uuid": "0a1fe6e5-733d-48bf-8729-5e1f116dd925"
+}

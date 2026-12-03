@@ -1,0 +1,19 @@
+{
+  "entryWord": "Echabʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Medida",
+  "definitionDialect": "",
+  "additional_text": "SInv Avechabʼal, echabʼalaj VT Echa",
+  "examples": [
+    {
+      "example_maya": "Kat ichuk naj maʼl u techabʼal tiʼ techal ijvil",
+      "example_spa": "El buscó una medida para medir el lazo",
+      "dialect": null
+    }
+  ],
+  "uuid": "dfb5e239-ef1b-4e72-a12a-c62cb3824a95"
+}

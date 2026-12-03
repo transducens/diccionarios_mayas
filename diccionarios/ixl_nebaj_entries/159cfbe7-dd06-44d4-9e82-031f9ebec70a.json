@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼayinaal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Vendedor (a)",
+  "definitionDialect": "",
+  "additional_text": "SInv Akʼayinaal, kʼayinaalaj, Var Kʼayvil VT Kʼayi",
+  "examples": [
+    {
+      "example_maya": "Nisaʼp maʼl kʼayinaal tu Naabʼaj",
+      "example_spa": "En Nebaj se necesita un vendedor",
+      "dialect": null
+    }
+  ],
+  "uuid": "159cfbe7-dd06-44d4-9e82-031f9ebec70a"
+}

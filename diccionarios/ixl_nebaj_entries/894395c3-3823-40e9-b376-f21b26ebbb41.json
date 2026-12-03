@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txunaʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Encalar",
+  "definitionDialect": "",
+  "additional_text": "VT Atxuna, txunan PP Txunamal Encalado SAgent Txunanaal Encalador",
+  "examples": [
+    {
+      "example_maya": "Txunaʼm kuxh ni unbʼaneʼ",
+      "example_spa": "Sólo encalando estoy",
+      "dialect": null
+    }
+  ],
+  "uuid": "894395c3-3823-40e9-b376-f21b26ebbb41"
+}

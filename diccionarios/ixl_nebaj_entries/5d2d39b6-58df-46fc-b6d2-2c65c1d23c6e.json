@@ -1,0 +1,24 @@
+{
+  "entryWord": "Kabʼlaval",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Doce",
+  "definitionDialect": "",
+  "additional_text": "NúmCard Núm Kabʼlaval",
+  "examples": [
+    {
+      "example_maya": "At kabʼlaval takʼatx ak qʼesla untxutx",
+      "example_spa": "Mi abuela tiene doce pavas",
+      "dialect": null
+    },
+    {
+      "example_maya": "At kabʼlaval ikaneeroʼ ak unnan",
+      "example_spa": "Mi tía tiene doce ovejas",
+      "dialect": null
+    }
+  ],
+  "uuid": "5d2d39b6-58df-46fc-b6d2-2c65c1d23c6e"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xamoj",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Después",
+  "definitionDialect": "",
+  "additional_text": "AdvT",
+  "examples": [
+    {
+      "example_maya": "Xamoj laʼ bʼenaxh tu piinka",
+      "example_spa": "Te vas después a la finca",
+      "dialect": null
+    }
+  ],
+  "uuid": "8cc6ff66-5626-40e2-852b-abbe2a72e206"
+}

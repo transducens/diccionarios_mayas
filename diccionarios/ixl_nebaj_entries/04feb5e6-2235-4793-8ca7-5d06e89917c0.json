@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼulbʼaltibʼ bʼey",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Entronque, empalme",
+  "definitionDialect": "",
+  "additional_text": "SCL VT Kʼul",
+  "examples": [
+    {
+      "example_maya": "Laʼ untxʼebʼ axh tu kʼulbʼal tibʼ bʼey",
+      "example_spa": "Te espero en el entronque",
+      "dialect": null
+    }
+  ],
+  "uuid": "04feb5e6-2235-4793-8ca7-5d06e89917c0"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Av",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Prefijo del pronombre ergativo de segunda persona singular",
+  "definitionDialect": "",
+  "additional_text": "PronErg PronErg Av",
+  "examples": [
+    {
+      "example_maya": "Oxvaʼl avotzotz",
+      "example_spa": "Usted tiene tres casas",
+      "dialect": null
+    }
+  ],
+  "uuid": "f8dec401-5dd0-4c98-9bf0-c87a464e8afa"
+}

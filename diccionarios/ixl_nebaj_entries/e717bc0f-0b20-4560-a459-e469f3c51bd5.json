@@ -1,0 +1,19 @@
+{
+  "entryWord": "Ijtzom",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cargador",
+  "definitionDialect": "",
+  "additional_text": "SInv Avijtzom VI Ijtzʼ",
+  "examples": [
+    {
+      "example_maya": "Kat veqʼo kaʼvaʼl vijtzon tiʼ itzaa u ixiʼmeʼ tu tenam",
+      "example_spa": "Yo llevé dos cargadores para traerme el maíz del pueblo",
+      "dialect": null
+    }
+  ],
+  "uuid": "e717bc0f-0b20-4560-a459-e469f3c51bd5"
+}

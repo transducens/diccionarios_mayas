@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼubʼul xuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Chupaflor",
+  "definitionDialect": "",
+  "additional_text": "SCL Atzʼubʼul xuʼm",
+  "examples": [
+    {
+      "example_maya": "Tzʼubʼal xuʼm kuxheʼ unqʼa tzʼuʼneʼ",
+      "example_spa": "Los gorrioncillos son chupaflores",
+      "dialect": null
+    }
+  ],
+  "uuid": "20fc4d52-1eb2-41a0-bed6-723462fd4c1d"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kaj chee",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Especie de venado chiquito",
+  "definitionDialect": "",
+  "additional_text": "SCL Akaj chee Adj Kaj s Chee",
+  "examples": [
+    {
+      "example_maya": "Kat untxʼol maʼl u kaj chee eʼte",
+      "example_spa": "Ayer cacé un venado",
+      "dialect": null
+    }
+  ],
+  "uuid": "ef9572da-2564-4550-b89f-e3c060bfbddd"
+}

@@ -1,0 +1,24 @@
+{
+  "entryWord": "Xeenaal",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Guardián, cuidador",
+  "definitionDialect": "",
+  "additional_text": "SInv Axeenaal, xeenaalaj Var Xeonaal",
+  "examples": [
+    {
+      "example_maya": "Abʼil xeenaal cheel",
+      "example_spa": "Quién será el cuidador ahora",
+      "dialect": null
+    },
+    {
+      "example_maya": "At xeenaal tu txʼavaʼ",
+      "example_spa": "Hay guardián en esa tierra",
+      "dialect": null
+    }
+  ],
+  "uuid": "9c434ab3-a67b-494f-9042-455b259a338a"
+}

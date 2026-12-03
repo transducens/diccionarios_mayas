@@ -1,0 +1,19 @@
+{
+  "entryWord": "Bʼelbʼoʼch",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Gallina que pone huevos a diario",
+  "definitionDialect": "",
+  "additional_text": "Adj",
+  "examples": [
+    {
+      "example_maya": "Bʼelbʼoʼch chit u vakʼatxeʼ",
+      "example_spa": "Mi gallina pone huevos a diario",
+      "dialect": null
+    }
+  ],
+  "uuid": "e197fc90-6da2-433e-844d-8f60398733a2"
+}

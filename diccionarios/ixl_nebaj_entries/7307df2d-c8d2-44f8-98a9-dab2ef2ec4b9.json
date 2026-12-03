@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzuyleʼl",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Amarrado en un solo lugar muchas horas o días",
+  "definitionDialect": "spa",
+  "additional_text": "P",
+  "examples": [
+    {
+      "example_maya": "Kam bʼantaʼn vas vaakaxheʼ tzuyleʼl kuxh vatz qʼii as yeʼ naaqʼ tukʼaʼ",
+      "example_spa": "Por que está amarrado el ganado al puro sol y no le das agua?",
+      "dialect": null
+    }
+  ],
+  "uuid": "7307df2d-c8d2-44f8-98a9-dab2ef2ec4b9"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Maartixh",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Martes",
+  "definitionDialect": "",
+  "additional_text": "Nom Martes",
+  "examples": [
+    {
+      "example_maya": "Tu maartixh laʼ bʼen ak paale tu Akʼul",
+      "example_spa": "El padre se va el martes para Acul",
+      "dialect": null
+    }
+  ],
+  "uuid": "c7d779ea-7c6b-4b0c-b94b-d53cd8b8d8be"
+}

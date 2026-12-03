@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chapul",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Palo grande Ceiba",
+  "definitionDialect": "",
+  "additional_text": "SSP Achapul Sinón Txʼakabʼeʼn s Chapul",
+  "examples": [
+    {
+      "example_maya": "Kat ibʼan txoo u pam sok viʼ chapul",
+      "example_spa": "El pájaro cucharrón hizo su nido en la Ceiba",
+      "dialect": null
+    }
+  ],
+  "uuid": "20278aa3-49b6-40ad-8ff4-31d3cf13a49e"
+}

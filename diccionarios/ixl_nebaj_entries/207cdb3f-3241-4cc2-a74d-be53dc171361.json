@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼit",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Chispa",
+  "definitionDialect": "",
+  "additional_text": "SSP Itzʼit",
+  "examples": [
+    {
+      "example_maya": "Tzʼit xamal kuxheʼ chi kat tzeʼsan vas tal neʼeʼ",
+      "example_spa": "Dicen que el nene se quemó sólo con chispa de fuego",
+      "dialect": null
+    }
+  ],
+  "uuid": "207cdb3f-3241-4cc2-a74d-be53dc171361"
+}

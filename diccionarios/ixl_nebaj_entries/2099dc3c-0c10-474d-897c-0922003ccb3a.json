@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tʼuliʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Perjudicar: hierba o milpa",
+  "definitionDialect": "",
+  "additional_text": "VT Atʼuli, tʼulin Tʼulinaal SAgent Persona que deja una planta sin hojas",
+  "examples": [
+    {
+      "example_maya": "Ok chicham kat tʼulin vas tal unkoʼm",
+      "example_spa": "El cerdo se comió mi pobre milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "2099dc3c-0c10-474d-897c-0922003ccb3a"
+}

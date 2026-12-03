@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼaʼy",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Venta, mercadería, mercancía",
+  "definitionDialect": "",
+  "additional_text": "SInv Akʼaʼy, kʼaʼyaj S Kʼaʼy",
+  "examples": [
+    {
+      "example_maya": "At ikʼaʼy ak unpap tu kʼayibʼal",
+      "example_spa": "Mi tío tiene venta en el mercado",
+      "dialect": null
+    }
+  ],
+  "uuid": "63a52f8f-95db-4dee-bdaa-f67c718a5f8d"
+}

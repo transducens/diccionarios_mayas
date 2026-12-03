@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼayibʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Mercado, plaza",
+  "definitionDialect": "",
+  "additional_text": "SInv Akʼayibʼal, kʼayibʼalaj VT Kʼayi",
+  "examples": [
+    {
+      "example_maya": "Bʼex in tu kʼayibʼal eʼte",
+      "example_spa": "Ayer fui al mercado",
+      "dialect": null
+    }
+  ],
+  "uuid": "77789e62-de3d-41c3-85ba-9c9741788628"
+}

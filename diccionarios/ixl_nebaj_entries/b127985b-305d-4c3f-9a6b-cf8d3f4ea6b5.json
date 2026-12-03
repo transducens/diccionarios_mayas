@@ -1,0 +1,19 @@
+{
+  "entryWord": "Naʼyla yol",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Historia",
+  "definitionDialect": "",
+  "additional_text": "SCl",
+  "examples": [
+    {
+      "example_maya": "Naʼyla yol kuxh at tu liivroaʼ",
+      "example_spa": "Este libro contiene sólo historias",
+      "dialect": null
+    }
+  ],
+  "uuid": "b127985b-305d-4c3f-9a6b-cf8d3f4ea6b5"
+}

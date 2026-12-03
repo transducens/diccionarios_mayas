@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qiʼuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Arreglar una fractura",
+  "definitionDialect": "",
+  "additional_text": "vT Aqiʼu, qiʼun vT Qiʼu",
+  "examples": [
+    {
+      "example_maya": "Kat qʼaal toj naj Teʼk tiʼ pelooota as in tok qiʼun",
+      "example_spa": "Diego se fracturó la pierna por jugar pelota y yo se la voy a arreglar",
+      "dialect": null
+    }
+  ],
+  "uuid": "3d8500ea-c057-4009-a12d-929dbe04bf51"
+}

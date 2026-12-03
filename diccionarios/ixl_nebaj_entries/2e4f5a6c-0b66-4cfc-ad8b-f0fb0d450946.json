@@ -1,0 +1,19 @@
+{
+  "entryWord": "Cheʼenchil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Moler",
+  "definitionDialect": "spa",
+  "additional_text": "vi cheʼeni Cheʼen vt Cheʼe",
+  "examples": [
+    {
+      "example_maya": "Yeʼl ixoj Xhiv kat cheʼen eʼte",
+      "example_spa": "Ayer Juana no molió",
+      "dialect": null
+    }
+  ],
+  "uuid": "2e4f5a6c-0b66-4cfc-ad8b-f0fb0d450946"
+}

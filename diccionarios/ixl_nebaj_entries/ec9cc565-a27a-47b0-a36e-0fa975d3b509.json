@@ -1,0 +1,19 @@
+{
+  "entryWord": "Jokbʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Terreno (para cultivo)",
+  "definitionDialect": "",
+  "additional_text": "Loc Ajokbʼal, jokbʼalaj vT Jok",
+  "examples": [
+    {
+      "example_maya": "Laval kuxh kʼaʼj unjokbʼal ati",
+      "example_spa": "Tengo sólo diez cuerdas de terreno",
+      "dialect": null
+    }
+  ],
+  "uuid": "ec9cc565-a27a-47b0-a36e-0fa975d3b509"
+}

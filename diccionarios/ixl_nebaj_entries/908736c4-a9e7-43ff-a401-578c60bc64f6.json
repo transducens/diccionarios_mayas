@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chʼanaʼyuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Dejar caer gotas varias veces, sonar varias veces (campana)",
+  "definitionDialect": "",
+  "additional_text": "VT Achʼanayu Chanayun",
+  "examples": [
+    {
+      "example_maya": "Kat ichʼanaʼyu kan u neʼ taʼl txikon tu txʼavaʼ",
+      "example_spa": "El niño dejó caer gotas de caldo de frijol al suelo",
+      "dialect": null
+    }
+  ],
+  "uuid": "908736c4-a9e7-43ff-a401-578c60bc64f6"
+}

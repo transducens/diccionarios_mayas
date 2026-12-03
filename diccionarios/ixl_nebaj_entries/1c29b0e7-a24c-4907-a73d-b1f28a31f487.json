@@ -1,0 +1,19 @@
+{
+  "entryWord": "Eʼpuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Quebrarse: olla, huevo",
+  "definitionDialect": "",
+  "additional_text": "VT Aveʼpu, eʼpun VI Eʼp",
+  "examples": [
+    {
+      "example_maya": "Kat teʼpu u xaak ukʼal",
+      "example_spa": "El niño quebró la olla",
+      "dialect": null
+    }
+  ],
+  "uuid": "1c29b0e7-a24c-4907-a73d-b1f28a31f487"
+}

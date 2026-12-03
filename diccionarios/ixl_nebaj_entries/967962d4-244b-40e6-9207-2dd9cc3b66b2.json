@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txanabʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cicatriz",
+  "definitionDialect": "",
+  "additional_text": "SInv Atxanabʼal, txanabʼalaj",
+  "examples": [
+    {
+      "example_maya": "Naʼl chit txanabʼal chin tiʼ voj",
+      "example_spa": "Se me nota bien la cicatriz en el pie",
+      "dialect": null
+    }
+  ],
+  "uuid": "967962d4-244b-40e6-9207-2dd9cc3b66b2"
+}

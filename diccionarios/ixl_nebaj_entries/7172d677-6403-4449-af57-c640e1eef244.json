@@ -1,0 +1,19 @@
+{
+  "entryWord": "Oora",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hora",
+  "definitionDialect": "",
+  "additional_text": "SInv Avoora, ooraaj Hora",
+  "examples": [
+    {
+      "example_maya": "¿Kam oora oon axh?",
+      "example_spa": "¿A qué hora llegaste?",
+      "dialect": null
+    }
+  ],
+  "uuid": "7172d677-6403-4449-af57-c640e1eef244"
+}

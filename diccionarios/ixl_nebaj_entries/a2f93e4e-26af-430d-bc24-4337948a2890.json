@@ -1,0 +1,19 @@
+{
+  "entryWord": "Max",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Izquierda",
+  "definitionDialect": "",
+  "additional_text": "SInv Amax, maxaj",
+  "examples": [
+    {
+      "example_maya": "Yeʼ ni untxʼol tzʼibʼ tukʼ unmax",
+      "example_spa": "No puedo escribir con la mano izquierda",
+      "dialect": null
+    }
+  ],
+  "uuid": "a2f93e4e-26af-430d-bc24-4337948a2890"
+}

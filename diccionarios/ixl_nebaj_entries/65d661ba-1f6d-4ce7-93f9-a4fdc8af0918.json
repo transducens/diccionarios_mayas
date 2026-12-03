@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vuy",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pedazo, migaja, partícula",
+  "definitionDialect": "",
+  "additional_text": "SInv Avuy, vuyaj",
+  "examples": [
+    {
+      "example_maya": "Vuy chit vas unpaaneʼ kat aaqʼa",
+      "example_spa": "Tan pequeñito el pedazo de pan que me diste",
+      "dialect": null
+    }
+  ],
+  "uuid": "65d661ba-1f6d-4ce7-93f9-a4fdc8af0918"
+}

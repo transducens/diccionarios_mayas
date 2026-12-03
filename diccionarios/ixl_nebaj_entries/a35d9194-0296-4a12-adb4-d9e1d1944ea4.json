@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aantaxh",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Anda (para cargar imágenes)",
+  "definitionDialect": "",
+  "additional_text": "SInv Avaantaxh",
+  "examples": [
+    {
+      "example_maya": "Kat ibʼan u seol maʼl u aantaxh",
+      "example_spa": "El carpintero hizo un anda",
+      "dialect": null
+    }
+  ],
+  "uuid": "a35d9194-0296-4a12-adb4-d9e1d1944ea4"
+}

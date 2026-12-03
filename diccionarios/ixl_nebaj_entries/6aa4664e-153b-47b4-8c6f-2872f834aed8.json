@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aqʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Raíz",
+  "definitionDialect": "",
+  "additional_text": "SAS Taqʼil, avaqʼil s Aqʼ",
+  "examples": [
+    {
+      "example_maya": "Nim chit tiʼ taqʼil ok oo",
+      "example_spa": "La raíz del aguacatal está muy gruesa",
+      "dialect": null
+    }
+  ],
+  "uuid": "6aa4664e-153b-47b4-8c6f-2872f834aed8"
+}

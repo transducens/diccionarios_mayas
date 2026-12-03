@@ -1,0 +1,19 @@
+{
+  "entryWord": "Map",
+  "entryWordDialect": "Ne",
+  "altEntryWord": "Maʼp",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Coyol",
+  "definitionDialect": "",
+  "additional_text": "SInv Amap, mapaj Var Maʼp s Map",
+  "examples": [
+    {
+      "example_maya": "Nikʼayi unqʼa aachual map",
+      "example_spa": "Los sacapultecos venden coyol",
+      "dialect": null
+    }
+  ],
+  "uuid": "348b326c-a5ba-4f1b-b65f-fc26ee2f06f1"
+}

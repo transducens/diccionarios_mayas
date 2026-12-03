@@ -1,0 +1,19 @@
+{
+  "entryWord": "Voʼtzʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Totopostle",
+  "definitionDialect": "Español",
+  "additional_text": "SInv Avoʼtzʼ, voʼtzʼaj",
+  "examples": [
+    {
+      "example_maya": "Tul la bʼenoʼ tu kubʼey as laʼ qeqʼo kuvoʼtzʼ",
+      "example_spa": "Al irnos a nuestro viaje debemos llevar totoposte",
+      "dialect": null
+    }
+  ],
+  "uuid": "16decb2d-2812-43bd-9097-4966ba41919b"
+}

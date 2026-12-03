@@ -1,0 +1,19 @@
+{
+  "entryWord": "Cheʼel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Molendera",
+  "definitionDialect": "",
+  "additional_text": "SInv Acheʼel, cheʼelaj VT Cheʼe",
+  "examples": [
+    {
+      "example_maya": "Oʼkʼalal ketzaal chi kat itxʼol u cheʼel tu piinka",
+      "example_spa": "La molendera dice que ganó cien quetzales en la finca",
+      "dialect": null
+    }
+  ],
+  "uuid": "6fe3b556-1937-4a7d-aeb7-583da0ba3d27"
+}

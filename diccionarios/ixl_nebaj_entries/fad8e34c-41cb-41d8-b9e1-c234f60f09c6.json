@@ -1,0 +1,19 @@
+{
+  "entryWord": "Naachen",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Lejos",
+  "definitionDialect": "",
+  "additional_text": "Adv Var Naachan, naach Adv Naach",
+  "examples": [
+    {
+      "example_maya": "Kat bʼen kat axh? -Maʼtʼin naachen",
+      "example_spa": "A dónde vas? Me voy lejos",
+      "dialect": null
+    }
+  ],
+  "uuid": "fad8e34c-41cb-41d8-b9e1-c234f60f09c6"
+}

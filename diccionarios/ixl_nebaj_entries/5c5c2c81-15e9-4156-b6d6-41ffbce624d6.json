@@ -1,0 +1,19 @@
+{
+  "entryWord": "Pet",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Pero",
+  "definitionDialect": "",
+  "additional_text": "Part",
+  "examples": [
+    {
+      "example_maya": "Pet asoj la bʼenaxh tu vatemaala as axh la ilon kam laʼ abʼaneʼ",
+      "example_spa": "Pero si te vas a Guatemala mira que haces",
+      "dialect": null
+    }
+  ],
+  "uuid": "5c5c2c81-15e9-4156-b6d6-41ffbce624d6"
+}

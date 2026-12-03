@@ -1,0 +1,19 @@
+{
+  "entryWord": "Laalavil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "De diez en diez",
+  "definitionDialect": "",
+  "additional_text": "NúmDist Var Laaliil Núm Laa",
+  "examples": [
+    {
+      "example_maya": "Laala vil teqʼot tibʼ unqʼa karmeeloʼ",
+      "example_spa": "Las ovejas se van de diez en diez",
+      "dialect": null
+    }
+  ],
+  "uuid": "dde1408c-3961-45af-b038-65fa8058e422"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Preecho",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Afrecho",
+  "definitionDialect": "",
+  "additional_text": "SInv Apreecho Afrecho",
+  "examples": [
+    {
+      "example_maya": "Kaʼvaʼl kintaal preecho eqʼomal taʼn u kaay",
+      "example_spa": "Dos quintales de afrecho lleva el caballo",
+      "dialect": null
+    }
+  ],
+  "uuid": "57b2a4c7-1fb4-40df-81de-778b1c79d716"
+}

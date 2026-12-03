@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tʼuutʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sonido de pedo con larga duración",
+  "definitionDialect": "",
+  "additional_text": "Af",
+  "examples": [
+    {
+      "example_maya": "Nu kuxh techa ok ixojeʼ as tʼuutʼ taqʼ ixeʼ labʼ",
+      "example_spa": "La mujer a cada rato está echando pedos",
+      "dialect": null
+    }
+  ],
+  "uuid": "8ec85033-1818-49bd-b76c-afbea3a777e8"
+}

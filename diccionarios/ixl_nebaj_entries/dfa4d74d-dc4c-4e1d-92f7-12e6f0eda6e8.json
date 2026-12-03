@@ -1,0 +1,19 @@
+{
+  "entryWord": "Nompriis",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Lombriz de estómago",
+  "definitionDialect": "",
+  "additional_text": "SInv Anompriis, nompriisaj Lombriz",
+  "examples": [
+    {
+      "example_maya": "Yeʼ kat taqʼtzan tzʼakabʼal unqʼa nompriis tu tuul u xaakeʼ",
+      "example_spa": "La medicina no eliminó las lombrices del estómago del niño",
+      "dialect": null
+    }
+  ],
+  "uuid": "dfa4d74d-dc4c-4e1d-92f7-12e6f0eda6e8"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Oʼlaval peesu",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Moneda de 25 centavos",
+  "definitionDialect": "",
+  "additional_text": "SCL Oʼlaval apeesu",
+  "examples": [
+    {
+      "example_maya": "Oʼlaval peesu kat vaqʼ ok paʼich tiʼ liivro",
+      "example_spa": "Me costó 25 centavos cada libra de tomate",
+      "dialect": null
+    }
+  ],
+  "uuid": "62237ca2-982a-426c-a51e-3c56a5bfa60b"
+}

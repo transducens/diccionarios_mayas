@@ -1,0 +1,19 @@
+{
+  "entryWord": "Antel",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Todavía",
+  "definitionDialect": "",
+  "additional_text": "PartAdvT Part Antel",
+  "examples": [
+    {
+      "example_maya": "¿Ma antel koolinaj axh?",
+      "example_spa": "¿Todavía estás cansado?",
+      "dialect": null
+    }
+  ],
+  "uuid": "27c5f131-8b6e-4983-9cda-0cef6cf7e21f"
+}

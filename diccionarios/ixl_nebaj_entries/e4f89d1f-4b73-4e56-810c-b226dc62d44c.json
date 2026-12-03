@@ -1,0 +1,19 @@
+{
+  "entryWord": "cha",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Otra vez, Sufijo de verbo transitivo que indica la repetición de la acción",
+  "definitionDialect": "",
+  "additional_text": "Sufij",
+  "examples": [
+    {
+      "example_maya": "Kat ixopi u xaak titzʼin umpajte",
+      "example_spa": "El niño pellizcó a su hermanito otra vez",
+      "dialect": null
+    }
+  ],
+  "uuid": "e4f89d1f-4b73-4e56-810c-b226dc62d44c"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Viichʼi viichʼi",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Canto de pollitos recién nacidos",
+  "definitionDialect": "",
+  "additional_text": "Af",
+  "examples": [
+    {
+      "example_maya": "Viichʼi viichʼi taqʼ chit chaaxh tal akatx taʼn cheʼv",
+      "example_spa": "Los pollitos cómo están piando por el frío",
+      "dialect": null
+    }
+  ],
+  "uuid": "d6e6b452-27c9-4b6e-abeb-315e7ada556f"
+}

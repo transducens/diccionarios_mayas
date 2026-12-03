@@ -1,0 +1,24 @@
+{
+  "entryWord": "Viʼ aarko",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Un lugar al norte de Tzalbal",
+  "definitionDialect": "",
+  "additional_text": "Topón",
+  "examples": [
+    {
+      "example_maya": "At kaʼl kʼaʼj unkoʼm vi aarko",
+      "example_spa": "Tengo dos cuerdas de milpa en Vi Arco",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kat pal maʼl qʼabʼareel viʼ aarko chuaal",
+      "example_spa": "Pasó un bolo en el puente de Sacapulas",
+      "dialect": null
+    }
+  ],
+  "uuid": "c106ff3c-6967-4a5f-840b-fdf5c3909e3d"
+}

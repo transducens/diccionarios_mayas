@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kʼoolabʼal",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hijastro, entenado",
+  "definitionDialect": "",
+  "additional_text": "SQS Akʼoolabʼal, kʼoolabʼalaj s Kʼool",
+  "examples": [
+    {
+      "example_maya": "At kaʼvaʼl ikʼoolabʼal ak pap Toʼn",
+      "example_spa": "Don Antonio tiene dos hijastros",
+      "dialect": null
+    }
+  ],
+  "uuid": "c6d0381f-f726-4865-9e7b-563d18e37108"
+}

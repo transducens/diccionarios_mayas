@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chotel",
+  "entryWordDialect": null,
+  "altEntryWord": "choʼtol",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Grueso, sa (tela, libro, tabla, etc)",
+  "definitionDialect": "",
+  "additional_text": "Adj Var Piqʼel P Chot",
+  "examples": [
+    {
+      "example_maya": "Chotel chit u aqʼaneʼ",
+      "example_spa": "La tabla está muy gruesa",
+      "dialect": null
+    }
+  ],
+  "uuid": "4d6f8d56-33ba-4995-8d74-1e02ed0c084f"
+}

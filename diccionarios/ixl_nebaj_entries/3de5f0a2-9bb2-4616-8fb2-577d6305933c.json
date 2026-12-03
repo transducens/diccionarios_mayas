@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txaala chʼoʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "Atxaala chʼoʼm",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ataque",
+  "definitionDialect": "",
+  "additional_text": "SCL",
+  "examples": [
+    {
+      "example_maya": "Maas kuxh kʼaxkʼo ok txaala chʼoʼmeʼ, tan laʼ koj kunach kubʼana taʼn labʼ",
+      "example_spa": "El ataque es una enfermedad muy peligrosa, porque nadie se imagina lo que le pasa",
+      "dialect": null
+    }
+  ],
+  "uuid": "3de5f0a2-9bb2-4616-8fb2-577d6305933c"
+}

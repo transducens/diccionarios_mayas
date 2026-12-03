@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzʼilte",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sucio (a)",
+  "definitionDialect": "",
+  "additional_text": "Adj",
+  "examples": [
+    {
+      "example_maya": "Asoj yeʼl ok suʼteʼ tzʼilte pes eqʼo",
+      "example_spa": "Si no está sucio el pañuelo pues lléveselo",
+      "dialect": null
+    }
+  ],
+  "uuid": "03e36fcf-5079-431e-9a42-2959f652d2ae"
+}

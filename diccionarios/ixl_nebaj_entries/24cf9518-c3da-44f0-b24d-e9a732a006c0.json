@@ -1,0 +1,19 @@
+{
+  "entryWord": "Qatux",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tramo largo, morral, red rala",
+  "definitionDialect": "",
+  "additional_text": "Adj P Qat",
+  "examples": [
+    {
+      "example_maya": "Qatux kuxh ikʼach naj Xhun",
+      "example_spa": "Es algo rala la red de Juan",
+      "dialect": null
+    }
+  ],
+  "uuid": "24cf9518-c3da-44f0-b24d-e9a732a006c0"
+}

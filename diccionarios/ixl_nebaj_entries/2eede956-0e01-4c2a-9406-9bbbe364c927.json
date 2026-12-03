@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txa kapeej",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Xinga de café",
+  "definitionDialect": "",
+  "additional_text": "scL Txaʼ akapeej",
+  "examples": [
+    {
+      "example_maya": "Maas iyansan u txaʼ kapeej asoj laʼ qexhbʼu labʼ",
+      "example_spa": "La xinga de café es dañina si comemos mucha",
+      "dialect": null
+    }
+  ],
+  "uuid": "2eede956-0e01-4c2a-9406-9bbbe364c927"
+}

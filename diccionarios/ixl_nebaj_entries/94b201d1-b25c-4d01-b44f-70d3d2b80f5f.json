@@ -1,0 +1,19 @@
+{
+  "entryWord": "Nebʼebʼchil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Estancarse una corriente",
+  "definitionDialect": "",
+  "additional_text": "vi Nebʼebʼi",
+  "examples": [
+    {
+      "example_maya": "Kat kuxh nebʼebʼ u aʼ xoʼl koʼm ve kat tzaa vatz vitz",
+      "example_spa": "El agua que vino del cerro se estancó entre la milpa",
+      "dialect": null
+    }
+  ],
+  "uuid": "94b201d1-b25c-4d01-b44f-70d3d2b80f5f"
+}

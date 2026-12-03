@@ -1,0 +1,24 @@
+{
+  "entryWord": "Vujlaval",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Diecisiete",
+  "definitionDialect": "Español",
+  "additional_text": "NúmCard",
+  "examples": [
+    {
+      "example_maya": "Vujlaval tachbʼal ichʼ cheel",
+      "example_spa": "Hoy tenemos 17 días del mes",
+      "dialect": null
+    },
+    {
+      "example_maya": "Vujlaval sol kat txiyonin",
+      "example_spa": "Me agarraron diecisiete",
+      "dialect": null
+    }
+  ],
+  "uuid": "f30ffacd-ac33-4a08-ad66-c4a99cb695aa"
+}

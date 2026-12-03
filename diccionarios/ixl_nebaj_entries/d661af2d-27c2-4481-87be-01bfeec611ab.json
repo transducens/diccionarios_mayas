@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzaqʼtichil",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Despedirse, testar Dejar dicho algo sobre la disposición de su propiedad después de morir",
+  "definitionDialect": "spa",
+  "additional_text": "VI",
+  "examples": [
+    {
+      "example_maya": "Tzaqʼtichil ni bʼan veʼt vas aachʼomeʼ",
+      "example_spa": "Ya está expirando el enfermo",
+      "dialect": null
+    }
+  ],
+  "uuid": "d661af2d-27c2-4481-87be-01bfeec611ab"
+}

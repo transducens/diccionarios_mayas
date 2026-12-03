@@ -1,0 +1,19 @@
+{
+  "entryWord": "Velekʼekʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Ruido que hace el ratón cuando pasa sobre alguna cosa",
+  "definitionDialect": "",
+  "additional_text": "AL",
+  "examples": [
+    {
+      "example_maya": "Velekʼekʼ taqʼ u reekla viʼ meexha",
+      "example_spa": "Sonó la regla sobre la mesa",
+      "dialect": null
+    }
+  ],
+  "uuid": "e897d94c-00ff-4e8d-a2e6-4808b3b18aab"
+}

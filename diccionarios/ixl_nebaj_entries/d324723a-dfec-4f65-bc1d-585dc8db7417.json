@@ -1,0 +1,19 @@
+{
+  "entryWord": "Maychil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Desgastarse",
+  "definitionDialect": "",
+  "additional_text": "VI Mayi May",
+  "examples": [
+    {
+      "example_maya": "Oora chit kat may ibʼoobʼal u xaak vatz tetz titzʼin",
+      "example_spa": "El sombrero del niño se desgastó más rápido que el de su hermanito",
+      "dialect": null
+    }
+  ],
+  "uuid": "d324723a-dfec-4f65-bc1d-585dc8db7417"
+}

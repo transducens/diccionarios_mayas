@@ -1,0 +1,24 @@
+{
+  "entryWord": "Paaja",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Faja Ceñidor",
+  "definitionDialect": "",
+  "additional_text": "SInv Apaaja, paajaaj Paaja Faja",
+  "examples": [
+    {
+      "example_maya": "At ixoj chʼiumal ibʼanat paaja",
+      "example_spa": "Hay mujeres que hacen bonitas fajas",
+      "dialect": null
+    },
+    {
+      "example_maya": "Kat ratʼmiy ipaaja u motoor tetz cheʼ",
+      "example_spa": "Se reventó la faja del molino de nixtamal",
+      "dialect": null
+    }
+  ],
+  "uuid": "fc407b3c-1754-492d-8b91-7482364df134"
+}

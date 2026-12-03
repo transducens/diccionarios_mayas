@@ -1,0 +1,24 @@
+{
+  "entryWord": "Il",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Allá, allí",
+  "definitionDialect": "",
+  "additional_text": "PartDem",
+  "examples": [
+    {
+      "example_maya": "Il u neʼ ileʼ",
+      "example_spa": "Allí está el niño",
+      "dialect": null
+    },
+    {
+      "example_maya": "Il aneʼ xvaak at vatz qʼanal",
+      "example_spa": "Tu niña está allí en el patio",
+      "dialect": null
+    }
+  ],
+  "uuid": "c19f94b9-3e59-4ab5-b4a9-2cea9eccc651"
+}

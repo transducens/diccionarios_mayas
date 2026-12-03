@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xayam",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tierra esponjosa por hojas, o raíces debajo de la montaña Musgos",
+  "definitionDialect": "",
+  "additional_text": "SNP",
+  "examples": [
+    {
+      "example_maya": "At ixayam ok qʼan tzeʼ",
+      "example_spa": "El palo aliso tiene parte esponjosa",
+      "dialect": null
+    }
+  ],
+  "uuid": "7bd1dd2a-66a4-4e13-aa43-ff0d09a3fe90"
+}

@@ -1,0 +1,19 @@
+{
+  "entryWord": "Siviil",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Policía",
+  "definitionDialect": "",
+  "additional_text": "SInv Asiviil, siviilaj Civil",
+  "examples": [
+    {
+      "example_maya": "Qʼabʼareelik kuxh in as ech stiʼeʼ teqʼo veʼt in siviil tu kaarsa",
+      "example_spa": "Yo estaba ebrio por eso la policía me llevó para la cárcel",
+      "dialect": null
+    }
+  ],
+  "uuid": "736f5782-c0c8-4123-81be-123dc2a465ff"
+}

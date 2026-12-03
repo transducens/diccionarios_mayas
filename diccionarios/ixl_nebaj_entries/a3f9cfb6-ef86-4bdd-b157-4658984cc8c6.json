@@ -1,0 +1,19 @@
+{
+  "entryWord": "Vitz",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cerro, montaña, volcán, monte",
+  "definitionDialect": "",
+  "additional_text": "SInv Avitz, vitzaj",
+  "examples": [
+    {
+      "example_maya": "Maʼt ixoj An tu vitz",
+      "example_spa": "Ana se fue al monte",
+      "dialect": null
+    }
+  ],
+  "uuid": "a3f9cfb6-ef86-4bdd-b157-4658984cc8c6"
+}

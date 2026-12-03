@@ -1,0 +1,19 @@
+{
+  "entryWord": "Aqʼan",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tabla",
+  "definitionDialect": "",
+  "additional_text": "SInv Avaqʼan, aqʼanaj Var Aqʼen s Aqʼan",
+  "examples": [
+    {
+      "example_maya": "Kaʼvaʼl aqʼan teqʼo naj Teʼk",
+      "example_spa": "Diego llevó dos tablas",
+      "dialect": null
+    }
+  ],
+  "uuid": "9fb5b848-cfc7-4db8-9498-0ae93cf86b6a"
+}

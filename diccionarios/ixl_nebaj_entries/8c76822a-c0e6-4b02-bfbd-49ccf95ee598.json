@@ -1,0 +1,19 @@
+{
+  "entryWord": "Xokom",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Hongo (comestible)",
+  "definitionDialect": "",
+  "additional_text": "SInv Axokom, xokomaj",
+  "examples": [
+    {
+      "example_maya": "Saj ikaʼy u xokom, as eyen tiʼ qʼuʼm tzeʼ",
+      "example_spa": "El hongo es blanco y está en palos podridos",
+      "dialect": null
+    }
+  ],
+  "uuid": "8c76822a-c0e6-4b02-bfbd-49ccf95ee598"
+}

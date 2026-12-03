@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txaʼx",
+  "entryWordDialect": null,
+  "altEntryWord": "Chaʼx",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Verde",
+  "definitionDialect": "",
+  "additional_text": "Adj Txaʼxaj Var Chaʼx",
+  "examples": [
+    {
+      "example_maya": "Kam itxaʼk u qʼooqʼeʼ nooxeʼ tan txaʼxnale",
+      "example_spa": "Por qué estás cortando el chilacayote si está verde",
+      "dialect": null
+    }
+  ],
+  "uuid": "ffe7d440-2f5b-49d7-a29b-dcb538533cce"
+}

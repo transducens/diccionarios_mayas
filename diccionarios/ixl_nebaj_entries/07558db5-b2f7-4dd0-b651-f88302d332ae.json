@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chʼejuʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Abocar Este verbo sólo se usa con aves",
+  "definitionDialect": "",
+  "additional_text": "VT Acheʼeju chʼejun VT Cheju",
+  "examples": [
+    {
+      "example_maya": "Kat ichʼeju bʼen u akʼatx maʼl noʼr",
+      "example_spa": "La gallina abocó una lombriz",
+      "dialect": null
+    }
+  ],
+  "uuid": "07558db5-b2f7-4dd0-b651-f88302d332ae"
+}

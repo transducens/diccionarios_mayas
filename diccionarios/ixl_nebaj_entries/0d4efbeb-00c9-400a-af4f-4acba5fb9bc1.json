@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txeʼn",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tinaja, copete",
+  "definitionDialect": "",
+  "additional_text": "SInv Atxeʼn, txeʼnaj",
+  "examples": [
+    {
+      "example_maya": "Tu tumiinkuʼ la unlaqʼ maʼl untxeʼn",
+      "example_spa": "El domingo voy a comprar una tinaja",
+      "dialect": null
+    }
+  ],
+  "uuid": "0d4efbeb-00c9-400a-af4f-4acba5fb9bc1"
+}

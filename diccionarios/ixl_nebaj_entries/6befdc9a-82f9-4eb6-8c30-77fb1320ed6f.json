@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txot",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Sonido de pegar vasos o trastos en piedra de moler, chocar dos cosas",
+  "definitionDialect": "",
+  "additional_text": "AL",
+  "examples": [
+    {
+      "example_maya": "Txot taqʼ chit iviʼ vas neʼeʼ kat vabʼi",
+      "example_spa": "Yo oí que sono la cabeza del nene",
+      "dialect": null
+    }
+  ],
+  "uuid": "6befdc9a-82f9-4eb6-8c30-77fb1320ed6f"
+}

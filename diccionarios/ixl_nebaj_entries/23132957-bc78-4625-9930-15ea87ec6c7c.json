@@ -1,0 +1,19 @@
+{
+  "entryWord": "Chax",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Bebida de masa con agua Agua tibia para tomar Tipo de pozol que se le hecha agua fría con masa sin cocer",
+  "definitionDialect": "",
+  "additional_text": "SInv Achax, chaxaj Sinón Chax",
+  "examples": [
+    {
+      "example_maya": "Kat ijaj naj Maxh maʼl picheel ichax te ixoj",
+      "example_spa": "Tomás le pidió un vaso de agua tibia a Jacinta",
+      "dialect": null
+    }
+  ],
+  "uuid": "23132957-bc78-4625-9930-15ea87ec6c7c"
+}

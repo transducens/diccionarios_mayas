@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzalel",
+  "entryWordDialect": null,
+  "altEntryWord": null,
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Palo suave que se raja fácilmente",
+  "definitionDialect": "spa",
+  "additional_text": "Adj",
+  "examples": [
+    {
+      "example_maya": "Tzalel chit tzeʼ tiʼ itzʼeʼeʼ",
+      "example_spa": "Es bien bueno el palo para arder",
+      "dialect": null
+    }
+  ],
+  "uuid": "3608b72e-b282-432a-b330-6950d8db0e6a"
+}

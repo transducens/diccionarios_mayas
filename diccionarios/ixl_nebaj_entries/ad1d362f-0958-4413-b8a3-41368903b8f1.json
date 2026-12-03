@@ -1,0 +1,19 @@
+{
+  "entryWord": "Tzatoʼm",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Cortarlo, reventarlo",
+  "definitionDialect": "",
+  "additional_text": "vT Atzata, tzaton SInv Tzatbʼal Objeto que se utiliza para reventar SAgent Tzatol Cortador, reventador EN Tzatul Una cortada, una estirada",
+  "examples": [
+    {
+      "example_maya": "Abʼiste naj tzaton u uulaeʼ?",
+      "example_spa": "Quién reventó el hule?",
+      "dialect": null
+    }
+  ],
+  "uuid": "ad1d362f-0958-4413-b8a3-41368903b8f1"
+}

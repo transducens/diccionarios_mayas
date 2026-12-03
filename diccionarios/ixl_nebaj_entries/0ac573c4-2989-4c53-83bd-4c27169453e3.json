@@ -1,0 +1,19 @@
+{
+  "entryWord": "Kabʼ",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Panela, dulce, abeja",
+  "definitionDialect": "",
+  "additional_text": "SInv Akabʼ, kabʼaj SInv Kabʼ",
+  "examples": [
+    {
+      "example_maya": "Eqʼomal kaʼvaʼl kabʼ taʼn ixoj Maʼl tu ixuʼk",
+      "example_spa": "María lleva dos panelas en su canasto",
+      "dialect": null
+    }
+  ],
+  "uuid": "0ac573c4-2989-4c53-83bd-4c27169453e3"
+}

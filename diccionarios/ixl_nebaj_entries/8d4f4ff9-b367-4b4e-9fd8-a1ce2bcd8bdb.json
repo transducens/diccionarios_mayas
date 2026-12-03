@@ -1,0 +1,19 @@
+{
+  "entryWord": "Untzʼupul",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Un poquito",
+  "definitionDialect": "",
+  "additional_text": "AdvC",
+  "examples": [
+    {
+      "example_maya": "Yibʼe u kabʼeʼ as la aaqʼ untzʼupul tetz vas eetzʼineʼ",
+      "example_spa": "Tenga el dulce y le da un pedacito a su hermano",
+      "dialect": null
+    }
+  ],
+  "uuid": "8d4f4ff9-b367-4b4e-9fd8-a1ce2bcd8bdb"
+}

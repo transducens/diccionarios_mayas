@@ -1,0 +1,19 @@
+{
+  "entryWord": "Koʼrkʼum",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Tortolita",
+  "definitionDialect": "",
+  "additional_text": "SInv Akoʼrkʼum, koʼrkʼumaj At Koʼr",
+  "examples": [
+    {
+      "example_maya": "Kat untxiy maʼl tal koʼrkʼum tu vitz",
+      "example_spa": "Yo agarré una tortolita en el campo",
+      "dialect": null
+    }
+  ],
+  "uuid": "f5aff551-a2f3-4b9d-b594-4fde7011473b"
+}

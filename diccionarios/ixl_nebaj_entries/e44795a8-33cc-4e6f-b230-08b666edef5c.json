@@ -1,0 +1,19 @@
+{
+  "entryWord": "Uʼuj",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Papel",
+  "definitionDialect": "",
+  "additional_text": "SInv Avuʼuj, uʼujaj",
+  "examples": [
+    {
+      "example_maya": "Aʼ bʼanaxkat uʼujaʼ tu departameento iqʼobʼ tzʼibʼ",
+      "example_spa": "Este folleto fue elaborado en el departamento de alfabetización",
+      "dialect": null
+    }
+  ],
+  "uuid": "e44795a8-33cc-4e6f-b230-08b666edef5c"
+}

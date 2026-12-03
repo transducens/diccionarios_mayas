@@ -1,0 +1,19 @@
+{
+  "entryWord": "Txaʼtxʼoo",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Chile pasa",
+  "definitionDialect": "",
+  "additional_text": "SCS Atxaʼtxʼoo",
+  "examples": [
+    {
+      "example_maya": "La eeqʼotzan maʼj liivro vich vaʼ txaʼtxʼoo",
+      "example_spa": "Me traes una libra de chile, pero de los más pequeñitos",
+      "dialect": null
+    }
+  ],
+  "uuid": "bf644d08-71b4-4cc4-a9ba-a0fc7f0acfb9"
+}

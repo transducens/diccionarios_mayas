@@ -1,0 +1,19 @@
+{
+  "entryWord": "Oorno",
+  "entryWordDialect": null,
+  "altEntryWord": "",
+  "altEntryWordDialect": null,
+  "altEntryWord2": null,
+  "altEntryWordDialect2": null,
+  "definition": "Horno (para pan)",
+  "definitionDialect": "",
+  "additional_text": "SInv Avoorno, oornoaj Oorno Horno",
+  "examples": [
+    {
+      "example_maya": "Nitzaqʼ paan tu oorno",
+      "example_spa": "Se está cociendo pan en el horno",
+      "dialect": null
+    }
+  ],
+  "uuid": "67b2af5e-b624-4263-a030-ac72e5055664"
+}
