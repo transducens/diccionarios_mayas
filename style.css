@@ -25,57 +25,52 @@ body {
 }
 
 /* =========================================
-   Header & Institutional Logos
+   Header & Institutional Logos (Equal Widths)
    ========================================= */
 .foundation-header {
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
     align-items: center;
-    justify-content: space-between;
-    gap: 15px;
+    gap: 16px;
     margin-bottom: 15px;
 }
 
-.logo-branding {
+.logo-slot {
     display: flex;
     align-items: center;
-    gap: 12px;
-    flex: 1.5;
+    min-width: 0;
 }
 
-.header-text {
-    text-align: center;
-    flex: 2;
+.logo-left {
+    justify-content: flex-start;
+    gap: 10px;
 }
 
-.logo-branding-right {
-    display: flex;
-    align-items: center;
+.logo-center {
+    justify-content: center;
+}
+
+.logo-right {
     justify-content: flex-end;
-    flex: 2;
 }
 
-.logo-branding .foundation-logo {
-    max-height: 65px;
-    width: auto;
-    object-fit: contain;
-}
-
-/* Wider right-hand logo */
-.logo-branding-right .foundation-logo,
-.ua-logo {
-    max-width: 150px;
-    max-height: 65px;
-    width: auto;
+/* Uniform width across all 3 logos on desktop */
+.foundation-logo,
+.ua-logo,
+.third-logo {
+    width: 110px;
+    max-width: 100%;
     height: auto;
+    max-height: 75px;
     object-fit: contain;
+    flex-shrink: 0;
 }
 
 .foundation-name {
-    font-size: 0.95rem;
+    font-size: 0.85rem;
     font-weight: 700;
     color: #1a365d;
     line-height: 1.2;
-    max-width: 160px;
 }
 
 .divider {
@@ -334,33 +329,37 @@ button:hover {
     }
 
     .foundation-header {
-        flex-wrap: wrap;
-        justify-content: space-between;
-        gap: 12px;
+        grid-template-columns: repeat(3, 1fr);
+        align-items: center;
+        gap: 10px;
     }
 
-    .logo-branding {
-        flex: 1 1 auto;
-        min-width: 0;
-    }
-
+    /* Hide text label so all 3 logos share a single row on mobile */
     .foundation-name {
-        font-size: 0.85rem;
-        max-width: 140px;
+        display: none;
     }
 
-    .logo-branding .foundation-logo {
-        max-height: 48px;
+    .logo-left {
+        justify-content: flex-start;
     }
 
-    .logo-branding-right {
-        flex: 0 0 auto;
+    .logo-center {
+        justify-content: center;
     }
 
-    .logo-branding-right .foundation-logo,
-    .ua-logo {
-        max-width: 110px;
-        max-height: 48px;
+    .logo-right {
+        justify-content: flex-end;
+    }
+
+    /* Uniform width across all 3 logos on mobile */
+    .foundation-logo,
+    .ua-logo,
+    .third-logo {
+        width: 85px;
+        max-width: 100%;
+        height: auto;
+        max-height: 55px;
+        object-fit: contain;
     }
 
     h1 {
